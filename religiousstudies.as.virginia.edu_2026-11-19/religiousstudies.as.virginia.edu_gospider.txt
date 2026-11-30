@@ -1,0 +1,82 @@
+https://religiousstudies.as.virginia.edu
+https://religiousstudies.as.virginia.edu/core/*.css$
+https://religiousstudies.as.virginia.edu/core/*.css?
+https://religiousstudies.as.virginia.edu/core/*.js$
+https://religiousstudies.as.virginia.edu/core/*.js?
+https://religiousstudies.as.virginia.edu/core/*.avif
+https://religiousstudies.as.virginia.edu/core/*.gif
+https://religiousstudies.as.virginia.edu/core/*.jpg
+https://religiousstudies.as.virginia.edu/core/*.jpeg
+https://religiousstudies.as.virginia.edu/core/*.png
+https://religiousstudies.as.virginia.edu/core/*.svg
+https://religiousstudies.as.virginia.edu/core/*.webp
+https://religiousstudies.as.virginia.edu/profiles/*.css$
+https://religiousstudies.as.virginia.edu/profiles/*.css?
+https://religiousstudies.as.virginia.edu/profiles/*.js$
+https://religiousstudies.as.virginia.edu/profiles/*.js?
+https://religiousstudies.as.virginia.edu/profiles/*.avif
+https://religiousstudies.as.virginia.edu/profiles/*.gif
+https://religiousstudies.as.virginia.edu/profiles/*.jpg
+https://religiousstudies.as.virginia.edu/profiles/*.jpeg
+https://religiousstudies.as.virginia.edu/profiles/*.png
+https://religiousstudies.as.virginia.edu/profiles/*.svg
+https://religiousstudies.as.virginia.edu/profiles/*.webp
+https://religiousstudies.as.virginia.edu/core/
+https://religiousstudies.as.virginia.edu/profiles/
+https://religiousstudies.as.virginia.edu/README.md
+https://religiousstudies.as.virginia.edu/composer/Metapackage/README.txt
+https://religiousstudies.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://religiousstudies.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://religiousstudies.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://religiousstudies.as.virginia.edu/composer/Template/README.txt
+https://religiousstudies.as.virginia.edu/modules/README.txt
+https://religiousstudies.as.virginia.edu/sites/README.txt
+https://religiousstudies.as.virginia.edu/themes/README.txt
+https://religiousstudies.as.virginia.edu/admin/
+https://religiousstudies.as.virginia.edu/comment/reply/
+https://religiousstudies.as.virginia.edu/filter/tips
+https://religiousstudies.as.virginia.edu/node/add/
+https://religiousstudies.as.virginia.edu/search/
+https://religiousstudies.as.virginia.edu/search?
+https://religiousstudies.as.virginia.edu/user/register
+https://religiousstudies.as.virginia.edu/user/password
+https://religiousstudies.as.virginia.edu/user/login
+https://religiousstudies.as.virginia.edu/user/logout
+https://religiousstudies.as.virginia.edu/media/oembed
+https://religiousstudies.as.virginia.edu/*/media/oembed
+https://religiousstudies.as.virginia.edu/index.php/admin/
+https://religiousstudies.as.virginia.edu/index.php/comment/reply/
+https://religiousstudies.as.virginia.edu/index.php/filter/tips
+https://religiousstudies.as.virginia.edu/index.php/node/add/
+https://religiousstudies.as.virginia.edu/index.php/search/
+https://religiousstudies.as.virginia.edu/index.php/search?
+https://religiousstudies.as.virginia.edu/index.php/user/password
+https://religiousstudies.as.virginia.edu/index.php/user/register
+https://religiousstudies.as.virginia.edu/index.php/user/login
+https://religiousstudies.as.virginia.edu/index.php/user/logout
+https://religiousstudies.as.virginia.edu/index.php/media/oembed
+https://religiousstudies.as.virginia.edu/index.php/*/media/oembed
+https://religiousstudies.as.virginia.edu/
+https://religiousstudies.as.virginia.edu/search/node
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly82
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly82
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly82
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/themes/claro/js/messages.js?toly82
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/message.js?v=11.4.11
+
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/themes/claro/js/ajax.js?toly82
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://religiousstudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js

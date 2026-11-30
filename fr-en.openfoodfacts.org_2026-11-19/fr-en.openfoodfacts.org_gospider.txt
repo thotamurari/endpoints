@@ -1,0 +1,27 @@
+https://fr-en.openfoodfacts.org/api
+https://fr-en.openfoodfacts.org/cgi
+https://fr-en.openfoodfacts.org/facets
+https://fr-en.openfoodfacts.org/cgi/product_image.pl
+https://fr-en.openfoodfacts.org/cgi/opensearch.pl
+https://fr-en.openfoodfacts.org/
+https://fr-en.openfoodfacts.org
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+https://fr-en.openfoodfacts.org/discover
+https://fr-en.openfoodfacts.org/contribute
+https://fr-en.openfoodfacts.org/cgi/manifest.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+https://fr-en.openfoodfacts.org/science

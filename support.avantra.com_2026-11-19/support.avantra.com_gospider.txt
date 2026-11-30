@@ -1,0 +1,63 @@
+https://support.avantra.com/children
+https://support.avantra.com/groups
+https://support.avantra.com/organizations
+https://support.avantra.com/requests
+https://support.avantra.com/registration
+https://support.avantra.com/plans
+https://support.avantra.com/accounts
+https://support.avantra.com/account
+https://support.avantra.com/proxy
+https://support.avantra.com/rules
+https://support.avantra.com/tags
+https://support.avantra.com/ticket_fields
+https://support.avantra.com/reports
+https://support.avantra.com/search
+https://support.avantra.com/slas
+https://support.avantra.com/integrations
+https://support.avantra.com/users
+https://support.avantra.com/suspended_tickets
+https://support.avantra.com/events
+https://support.avantra.com/console
+https://support.avantra.com/requests/*/satisfaction/
+https://support.avantra.com/hc/activity
+https://support.avantra.com/hc/change_language/
+https://support.avantra.com/hc/communities/public/topics/*?*filter=
+https://support.avantra.com/hc/communities/public/questions$
+https://support.avantra.com/hc/communities/public/questions?*filter=
+https://support.avantra.com/hc/communities/public/questions/unanswered
+https://support.avantra.com/hc/*/signin
+https://support.avantra.com/hc/requests/
+https://support.avantra.com/hc/*/requests/
+https://support.avantra.com/hc/*/requests/new
+https://support.avantra.com/hc/*/search
+https://support.avantra.com/api/v2/help_center/*/articles/*/stats/view
+https://support.avantra.com/api/v2/help_center/community/posts/*/stats/view
+https://support.avantra.com/access/normal
+https://support.avantra.com/access/sso_bypass
+https://support.avantra.com/access/unauthenticated
+https://support.avantra.com/theming
+https://support.avantra.com/knowledge
+https://support.avantra.com/access/
+https://support.avantra.com/auth/
+https://support.avantra.com/cdn-cgi/
+https://support.avantra.com/tickets
+https://support.avantra.com
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.avantra.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Favantra.zendesk.com&auth_origin=4844092162207%2Ctrue%2Ctrue&brand_id=4844092162207&locale=1176&return_to=https%3A%2F%2Fsupport.avantra.com%2F&theme=hc
+https://support.avantra.com/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.avantra.com/hc
+https://support.avantra.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.avantra.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://support.avantra.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.avantra.com/auth/v3/_next/

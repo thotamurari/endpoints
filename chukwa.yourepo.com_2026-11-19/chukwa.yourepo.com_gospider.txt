@@ -1,0 +1,10 @@
+https://chukwa.yourepo.com/
+https://chukwa.yourepo.com/.well-known/
+https://chukwa.yourepo.com/Release
+https://chukwa.yourepo.com/cgi-bin
+https://chukwa.yourepo.com/payment_endpoint
+https://chukwa.yourepo.com/*.inc$
+https://chukwa.yourepo.com/*.cgi
+https://chukwa.yourepo.com/*.bz2$
+https://chukwa.yourepo.com/*.deb$
+https://chukwa.yourepo.com

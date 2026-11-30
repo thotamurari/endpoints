@@ -1,0 +1,10 @@
+https://extranet2.yourepo.com/
+https://extranet2.yourepo.com/.well-known/
+https://extranet2.yourepo.com/Release
+https://extranet2.yourepo.com/cgi-bin
+https://extranet2.yourepo.com/payment_endpoint
+https://extranet2.yourepo.com/*.inc$
+https://extranet2.yourepo.com/*.cgi
+https://extranet2.yourepo.com/*.bz2$
+https://extranet2.yourepo.com/*.deb$
+https://extranet2.yourepo.com

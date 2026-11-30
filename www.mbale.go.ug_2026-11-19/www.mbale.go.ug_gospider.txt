@@ -1,0 +1,81 @@
+https://www.mbale.go.ug/misc/*.css$
+https://www.mbale.go.ug/misc/*.css?
+https://www.mbale.go.ug/misc/*.js$
+https://www.mbale.go.ug/misc/*.js?
+https://www.mbale.go.ug/misc/*.gif
+https://www.mbale.go.ug/misc/*.jpg
+https://www.mbale.go.ug/misc/*.jpeg
+https://www.mbale.go.ug/misc/*.png
+https://www.mbale.go.ug/modules/*.css$
+https://www.mbale.go.ug/modules/*.css?
+https://www.mbale.go.ug/modules/*.js$
+https://www.mbale.go.ug/modules/*.js?
+https://www.mbale.go.ug/modules/*.gif
+https://www.mbale.go.ug/modules/*.jpg
+https://www.mbale.go.ug/modules/*.jpeg
+https://www.mbale.go.ug/modules/*.png
+https://www.mbale.go.ug/profiles/*.css$
+https://www.mbale.go.ug/profiles/*.css?
+https://www.mbale.go.ug/profiles/*.js$
+https://www.mbale.go.ug/profiles/*.js?
+https://www.mbale.go.ug/profiles/*.gif
+https://www.mbale.go.ug/profiles/*.jpg
+https://www.mbale.go.ug/profiles/*.jpeg
+https://www.mbale.go.ug/profiles/*.png
+https://www.mbale.go.ug/themes/*.css$
+https://www.mbale.go.ug/themes/*.css?
+https://www.mbale.go.ug/themes/*.js$
+https://www.mbale.go.ug/themes/*.js?
+https://www.mbale.go.ug/themes/*.gif
+https://www.mbale.go.ug/themes/*.jpg
+https://www.mbale.go.ug/themes/*.jpeg
+https://www.mbale.go.ug/themes/*.png
+https://www.mbale.go.ug/includes/
+https://www.mbale.go.ug/misc/
+https://www.mbale.go.ug/modules/
+https://www.mbale.go.ug/profiles/
+https://www.mbale.go.ug/scripts/
+https://www.mbale.go.ug/themes/
+https://www.mbale.go.ug/CHANGELOG.txt
+https://www.mbale.go.ug/cron.php
+https://www.mbale.go.ug/INSTALL.mysql.txt
+https://www.mbale.go.ug/INSTALL.pgsql.txt
+https://www.mbale.go.ug/INSTALL.sqlite.txt
+https://www.mbale.go.ug/install.php
+https://www.mbale.go.ug/INSTALL.txt
+https://www.mbale.go.ug/LICENSE.txt
+https://www.mbale.go.ug/MAINTAINERS.txt
+https://www.mbale.go.ug/update.php
+https://www.mbale.go.ug/UPGRADE.txt
+https://www.mbale.go.ug/xmlrpc.php
+https://www.mbale.go.ug/admin/
+https://www.mbale.go.ug/comment/reply/
+https://www.mbale.go.ug/filter/tips/
+https://www.mbale.go.ug/node/add/
+https://www.mbale.go.ug/search/
+https://www.mbale.go.ug/user/register/
+https://www.mbale.go.ug/user/password/
+https://www.mbale.go.ug/user/login/
+https://www.mbale.go.ug/user/logout/
+https://www.mbale.go.ug/?q=admin/
+https://www.mbale.go.ug/?q=comment/reply/
+https://www.mbale.go.ug/?q=filter/tips/
+https://www.mbale.go.ug/?q=node/add/
+https://www.mbale.go.ug/?q=search/
+https://www.mbale.go.ug/?q=user/password/
+https://www.mbale.go.ug/?q=user/register/
+https://www.mbale.go.ug/?q=user/login/
+https://www.mbale.go.ug/?q=user/logout/
+https://www.mbale.go.ug
+[url] - [code-200] - https://www.mbale.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://www.mbale.go.ug/sites/all/themes/lgs/js/custom.js?st3tpv
+[url] - [code-200] - https://www.mbale.go.ug/misc/drupal.js?st3tpv
+[url] - [code-200] - https://www.mbale.go.ug/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://www.mbale.go.ug/misc/form-single-submit.js?v=7.99
+[url] - [code-200] - https://www.mbale.go.ug/sites/all/modules/google_analytics/googleanalytics.js?st3tpv
+[url] - [code-200] - https://www.mbale.go.ug/sites/all/modules/jquery_update/replace/jquery/1.12/jquery.min.js?v=1.12.4
+[url] - [code-200] - https://www.mbale.go.ug/misc/jquery-extend-3.4.0.js?v=1.12.4
+https://www.mbale.go.ug/rss.xml
+[url] - [code-200] - https://www.mbale.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.12.4
+[url] - [code-200] - https://www.mbale.go.ug/sites/all/libraries/nivo-slider/jquery.nivo.slider.pack.js?st3tpv

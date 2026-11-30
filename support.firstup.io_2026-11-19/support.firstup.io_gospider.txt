@@ -1,0 +1,70 @@
+https://support.firstup.io
+https://support.firstup.io/children
+https://support.firstup.io/groups
+https://support.firstup.io/organizations
+https://support.firstup.io/requests
+https://support.firstup.io/registration
+https://support.firstup.io/plans
+https://support.firstup.io/accounts
+https://support.firstup.io/account
+https://support.firstup.io/proxy
+https://support.firstup.io/rules
+https://support.firstup.io/tags
+https://support.firstup.io/ticket_fields
+https://support.firstup.io/reports
+https://support.firstup.io/search
+https://support.firstup.io/slas
+https://support.firstup.io/integrations
+https://support.firstup.io/users
+https://support.firstup.io/suspended_tickets
+https://support.firstup.io/events
+https://support.firstup.io/console
+https://support.firstup.io/requests/*/satisfaction/
+https://support.firstup.io/hc/activity
+https://support.firstup.io/hc/change_language/
+https://support.firstup.io/hc/communities/public/topics/*?*filter=
+https://support.firstup.io/hc/communities/public/questions$
+https://support.firstup.io/hc/communities/public/questions?*filter=
+https://support.firstup.io/hc/communities/public/questions/unanswered
+https://support.firstup.io/hc/*/signin
+https://support.firstup.io/hc/requests/
+https://support.firstup.io/hc/*/requests/
+https://support.firstup.io/hc/*/requests/new
+https://support.firstup.io/hc/*/search
+https://support.firstup.io/api/v2/help_center/*/articles/*/stats/view
+https://support.firstup.io/api/v2/help_center/community/posts/*/stats/view
+https://support.firstup.io/access/normal
+https://support.firstup.io/access/sso_bypass
+https://support.firstup.io/access/unauthenticated
+https://support.firstup.io/theming
+https://support.firstup.io/knowledge
+https://support.firstup.io/access/
+https://support.firstup.io/auth/
+https://support.firstup.io/cdn-cgi/
+https://support.firstup.io/tickets
+https://support.firstup.io/agent/admin/ticket_fields
+https://support.firstup.io/auth/v3/signin?role=end_user
+https://support.firstup.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.firstup.io%2Ftags&role=end_user
+https://support.firstup.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.firstup.io%2Fsuspended_tickets&role=end_user
+https://support.firstup.io/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Ffirstup.zendesk.com&auth_origin=1500000397081%2Ctrue%2Ctrue&brand_id=1500000397081&locale=1&return_to=https%3A%2F%2Fsupport.firstup.io%2F&theme=hc
+https://support.firstup.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.firstup.io%2Frules&role=end_user
+https://firstup.okta.com/app/zendesk/exk5qkw10AcegE0y3696/sso/saml?RelayState=https%3A%2F%2Fsupport.firstup.io%2Freports&brand_id=1500000397081&SAMLRequest=fZHNasMwEITveQqhu2zLKU4iYgeTUDCkpaQ%2Fh96EtCailuRq5TTt05e4DaSH%0A5ro7H7M7s1wdbUcOENB4V1KeZHRVTZYobdeLeoh7t4P3ATCSo%2B0cinFR0iE4%0A4SUaFE5aQBGVeKzvtiJPMtEHH73yHb1ArhMSEUI03lHSbEp6AgLjxVzpaaYZ%0AqFnObuYFsMU8Bzabz6RuswLaQlPSIA7QOIzSxZLmWV4wzhlfPPGFmOaCZ6%2BU%0AvJy%2Fy5OMkvpstvYOBwvhEcLBKHjebUu6j7FHkaatCRiHPvkCpwHfEuVtKpUC%0AxPR0Ha3GhMToHqor1DK9FP7mei8tNJsH3xn1Sequ8x%2FrADJCSWMYgJJbH6yM%0A%2F2fGEz5OjGbtKBVgpelqrQMg0rT6cf1bYDX5Bg%3D%3D%0A
+https://firstup.okta.com/app/zendesk/exk5qkw10AcegE0y3696/sso/saml?RelayState=https%3A%2F%2Fsupport.firstup.io%2Ftickets&brand_id=1500000397081&SAMLRequest=fZFLa8MwEITv%2BRVGd9mWHykWsYNJKBjSUtLHoTdZ3hBRS3K1cpr215e4DaSH%0A5ro7H7M7s1gedR8cwKGypiQsjMmymi1Q6H7g9ej3ZgvvI6APjro3yKdFSUZn%0AuBWokBuhAbmX%2FLG%2B2%2FAkjPngrLfS9uQCuU4IRHBeWUOCZl2SE%2BBoms9Zl6Q5%0AlUUc0yxLW9oWLKPFPG9vWNbmu3lHggZxhMagF8aXJImTOWWMsuKJFTxNOItf%0ASfBy%2Fi4JYxLUZ7OVNThqcI%2FgDkrC83ZTkr33A%2FIo2imHfhzCLzAd4FsorY6E%0AlIAYna4j1ZQQn9xddYVaRJfC31zvhYZm%2FWB7JT%2BDuu%2Ftx8qB8FAS70Ygwa11%0AWvj%2FM2Mhmyaqo7tJykEL1ddd5wCRRNWP698Cq9k3%0A
+https://support.firstup.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.firstup.io%2Forganizations&role=end_user
+https://support.firstup.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.firstup.io%2Fusers&role=end_user
+https://support.firstup.io/auth/v3/signin?brand_id=1500000397081&return_to=https%3A%2F%2Fsupport.firstup.io%2Ftheming&role=end_user
+https://support.firstup.io/hc/favicon
+https://support.firstup.io/hc
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.firstup.io/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+

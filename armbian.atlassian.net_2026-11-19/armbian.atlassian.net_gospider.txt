@@ -1,0 +1,16 @@
+https://armbian.atlassian.net/
+https://armbian.atlassian.net/wiki/
+https://armbian.atlassian.net/sr/
+https://armbian.atlassian.net/si/
+https://armbian.atlassian.net/charts
+https://armbian.atlassian.net/secure/ConfigureReport.jspa
+https://armbian.atlassian.net/secure/ConfigureReport!default.jspa
+https://armbian.atlassian.net/secure/admin/
+https://armbian.atlassian.net/l/cx/
+https://armbian.atlassian.net/login
+https://armbian.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fcbdc6de3-47c4-459e-b328-acbb655bfc32%26continue%3Dhttps%253A%252F%252Farmbian.atlassian.net&application=jira&orgId=11730aff-37b8-41d7-a146-1f360c57e3f7
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fcbdc6de3-47c4-459e-b328-acbb655bfc32%26continue%3Dhttps%253A%252F%252Farmbian.atlassian.net%252Fwiki%252F&application=confluence&orgId=11730aff-37b8-41d7-a146-1f360c57e3f7
+https://armbian.atlassian.net/jira/projects
+https://id.atlassian.com/logout?continue=https%3A%2F%2Farmbian.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fcbdc6de3-47c4-459e-b328-acbb655bfc32%26continue%3Dhttps%253A%252F%252Farmbian.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=11730aff-37b8-41d7-a146-1f360c57e3f7

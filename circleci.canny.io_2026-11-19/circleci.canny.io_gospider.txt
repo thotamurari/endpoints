@@ -1,0 +1,65 @@
+https://circleci.canny.io
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/2776.js
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/5426.js
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/2026.js
+https://circleci.canny.io/
+https://circleci.canny.io/cloud-feature-requests
+https://circleci.canny.io/server-feature-requests
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/SubdomainBundle.js
+https://circleci.canny.io/server-feature-requests?sort=top
+https://circleci.canny.io/server-feature-requests?sort=trending
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/7359.js
+https://circleci.canny.io/server-feature-requests?category=vcs-specific-asks
+https://circleci.canny.io/server-feature-requests/p/request-a-count-only-endpoint-for-queued-builds
+https://circleci.canny.io/server-feature-requests/p/request-resource-class-filter-on-admin-builds-endpoint
+https://circleci.canny.io/server-feature-requests?status=planned
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/2537.js
+https://circleci.canny.io/server-feature-requests?status=complete
+https://circleci.canny.io/server-feature-requests?category=plans-pricing
+https://circleci.canny.io/server-feature-requests/p/real-time-ui-updates-for-re-run-workflows
+https://circleci.canny.io/server-feature-requests/p/build-metrics-for-circleci-server
+https://circleci.canny.io/cloud-feature-requests?category=plans-pricing
+https://circleci.canny.io/server-feature-requests/p/trigger-a-pipeline-as-a-specific-user-not-the-owner-of-the-session-token-or-acce
+https://circleci.canny.io/server-feature-requests/p/ui-error-when-a-scheduled-workflow-doesnt-run
+https://circleci.canny.io/server-feature-requests/p/server-masking-secrets
+https://circleci.canny.io/server-feature-requests/p/ability-to-specify-which-environment-variables-are-masked-by-secret-masking
+https://circleci.canny.io/server-feature-requests?category=ui-ux
+https://circleci.canny.io/server-feature-requests?category=security
+https://circleci.canny.io/server-feature-requests/p/2-leo
+https://circleci.canny.io/cloud-feature-requests/p/feedback-commit-status-links-and-failure-descriptions
+https://circleci.canny.io/cloud-feature-requests/p/use-tabular-numbers-for-numerics-used-for-status
+https://circleci.canny.io/server-feature-requests?category=other-1
+https://circleci.canny.io/cloud-feature-requests?category=dynamic-config-set-up-jobs
+https://circleci.canny.io/cloud-feature-requests?category=roles-permissions
+https://circleci.canny.io/cloud-feature-requests?category=legacy-functionality
+https://circleci.canny.io/server-feature-requests/p/add-rerun-failed-tests-to-server
+https://circleci.canny.io/server-feature-requests?category=build-options
+https://circleci.canny.io/server-feature-requests?sort=new
+https://circleci.canny.io/cloud-feature-requests/p/rss-feed-for-deprecated-features
+[url] - [code-200] - https://assets.canny.io/724b4c4ce559724021ca33cf231b6b28d31d84f6/7967.js
+https://circleci.canny.io/server-feature-requests?status=in-progress
+https://circleci.canny.io/cloud-feature-requests/p/allow-for-multiple-default-branches-when-only-build-pull-requests
+https://circleci.canny.io/server-feature-requests?status=under-review
+https://circleci.canny.io/cloud-feature-requests?category=caching
+https://circleci.canny.io/cloud-feature-requests?category=smarter-testing
+https://circleci.canny.io/server-feature-requests?category=data-monitoring
+https://circleci.canny.io/cloud-feature-requests?category=contexts
+https://circleci.canny.io/cloud-feature-requests/p/show-job-group-name-in-pipelines-ui
+https://circleci.canny.io/cloud-feature-requests?category=chunk-ai
+https://circleci.canny.io/cloud-feature-requests/p/ai-approval-gates
+https://circleci.canny.io/cloud-feature-requests/p/outbound-webhooks-improvements
+https://circleci.canny.io/cloud-feature-requests?category=ip-ranges-open-preview
+https://circleci.canny.io/cloud-feature-requests/p/allow-re-run-failed-tests-to-be-triggered-via-api
+https://circleci.canny.io/cloud-feature-requests?sort=trending
+https://circleci.canny.io/cloud-feature-requests/p/webhook-event-log
+https://circleci.canny.io/cloud-feature-requests/p/let-me-export-the-list-of-pipeline-runs-to-a-csv-file
+https://circleci.canny.io/cloud-feature-requests?category=ui-ux
+https://circleci.canny.io/cloud-feature-requests?category=other
+https://circleci.canny.io/cloud-feature-requests?category=security
+https://circleci.canny.io/cloud-feature-requests/create
+https://circleci.canny.io/cloud-feature-requests?category=monorepo
+https://circleci.canny.io/cloud-feature-requests?category=workflow-mgmt
+https://circleci.canny.io/cloud-feature-requests?status=in-progress
+https://circleci.canny.io/cloud-feature-requests?sort=new
+https://circleci.canny.io/cloud-feature-requests?category=testing
+https://circleci.canny.io/cloud-feature-requests?status=under-review

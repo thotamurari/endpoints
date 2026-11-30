@@ -1,0 +1,43 @@
+https://sse.vestas.com/login
+https://sse.vestas.com
+https://sse.vestas.com/home
+https://sse.vestas.com/home/about-us
+https://sse.vestas.com/home/resources
+https://sse.vestas.com/home/events
+https://sse.vestas.com/home/updates
+https://sse.vestas.com/home/contact-us
+https://sse.vestas.com/error-pages
+https://sse.vestas.com/error-pages/404
+https://sse.vestas.com/error-pages/500
+https://sse.vestas.com/config
+[url] - [code-200] - https://sse.vestas.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js
+
+[url] - [code-200] - https://policy.app.cookieinformation.com/uc.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-base.lc-cda34350b38910289f985f4d3c79afcc-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js
+https://vestas.showpad.biz/api/v3/oauth2/authorize?response_type=code&client_id=MTZkOThkZTcyZjczNjFjNjZmNGMzNjI1MGU2MmZjYjVlYTBkNmQ4Mg%3D%3D&redirect_uri=https://sse.vestas.com/bin/showpad/authorization&state=/content/abm/sse/home
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-abm.lc-d41d8cd98f00b204e9800998ecf8427e-lc.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/jquery/granite/csrf.lc-652a558c3774088b61b0530c184710d1-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-abm.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-site.lc-79ccea740f29efa025034523018cde78-lc.min.js
+[url] - [code-200] - https://assets.adobedtm.com/6581b1e25d8a/65e2b09b6e62/launch-c364ada46a01.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/vestas/clientlibs/clientlib-site.lc-79ccea740f29efa025034523018cde78-lc.js
+[url] - [code-200] - https://assets.adobedtm.com/6581b1e25d8a/65e2b09b6e62/launch-c364ada46a01.js
+[url] - [code-200] - https://sse.vestas.com/libs/granite/csrf/token.json
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/typekit.lc-bab06fbce830d5136ea32c4188f6055e-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/granite/ui/components/coral/foundation/clientlibs/foundation.lc-5faf084c50829bfc4d50ce972ef44055-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/history.lc-3d4717263e17d52cb2d7bde719d49e96-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/uritemplate.lc-bdda8d9062b3b0e1bc91b9ebebb349f3-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/jquery.lc-7842899024219bcbdb5e72c946870b79-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/jquery/granite.lc-543d214c88dfa6f4a3233b630c82d875-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/utils.lc-e7bf340a353e643d198b25d0c8ccce47-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/dompurify.lc-d365f95660191aaa4f0daa10525e70e8-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/moment.lc-487defc096be6a29b107b4d67208c785-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/granite/ui/components/coral/foundation/components/clientlibs/components.lc-0698fdce80188a3c77f6ea00d802ddd3-lc.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/granite/ui/components/coral/foundation/components/clientlibs/components.lc-0698fdce80188a3c77f6ea00d802ddd3-lc.min.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/coralui3.lc-baae2710aba1b3bb09584d847c843101-lc.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/clientlibs/granite/coralui3.lc-baae2710aba1b3bb09584d847c843101-lc.min.js
+[url] - [code-200] - https://acrobatservices.adobe.com/view-sdk/viewer.js
+[url] - [code-200] - https://sse.vestas.com/etc.clientlibs/toggles.json

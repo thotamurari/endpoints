@@ -1,0 +1,47 @@
+https://cybersecuritywerkt.nl/joomla/administrator/
+https://cybersecuritywerkt.nl/*.js*
+https://cybersecuritywerkt.nl/*.css*
+https://cybersecuritywerkt.nl/*.png*
+https://cybersecuritywerkt.nl/*.jpg*
+https://cybersecuritywerkt.nl/*.gif*
+https://cybersecuritywerkt.nl/administrator/
+https://cybersecuritywerkt.nl/bin/
+https://cybersecuritywerkt.nl/cache/
+https://cybersecuritywerkt.nl/cli/
+https://cybersecuritywerkt.nl/includes/
+https://cybersecuritywerkt.nl/installation/
+https://cybersecuritywerkt.nl/language/
+https://cybersecuritywerkt.nl/layouts/
+https://cybersecuritywerkt.nl/libraries/
+https://cybersecuritywerkt.nl/logs/
+https://cybersecuritywerkt.nl/tmp/
+https://cybersecuritywerkt.nl
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/slick/slick.min.js
+https://cybersecuritywerkt.nl/
+[url] - [code-200] - https://cybersecuritywerkt.nl/templates/csw_tpl-j4/js/jquery.fitvids.js?c0ceef
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/js/vimeo.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/slick/slick.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/js/default-homepage.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/system/js/core.min.js?a3d8f8
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/js/vimeo.min.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/templates/csw_tpl-j4/js/jquery.fitvids.min.js?c0ceef
+
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/js/default-homepage.min.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/com_csw/js/player.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/system/js/core.js?a3d8f8
+https://cybersecuritywerkt.nl/privacy-cookies
+[url] - [code-200] - https://cybersecuritywerkt.nl/templates/csw_tpl-j4/js/template.js?c0ceef
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/legacy/js/jquery-noconflict.js?504da4
+[url] - [code-200] - https://cybersecuritywerkt.nl/templates/csw_tpl-j4/js/template.min.js?c0ceef
+[url] - [code-200] - https://consent.cookiefirst.com/sites/cybersecuritywerkt.nl-8f7e10c5-01db-497f-844c-0227c791bc55/consent.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/vendor/jquery/js/jquery.min.js?3.7.1
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/vendor/jquery/js/jquery.js?3.7.1
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/legacy/js/jquery-noconflict.min.js?504da4
+[url] - [code-200] - https://consent.cookiefirst.com/additional-polyfills.js
+[url] - [code-200] - https://consent.cookiefirst.com/consentBanner.no-autoblock.js
+[url] - [code-200] - https://consent.cookiefirst.com/consentBanner-legacy.no-autoblock.js
+[url] - [code-200] - https://consent.cookiefirst.com/consentBanner-polyfills-legacy.no-autoblock.js
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/system/js/joomla-hidden-mail.js?80d9c7
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/vendor/webcomponentsjs/js/webcomponents-bundle.js?2.8.0
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/system/js/joomla-hidden-mail.min.js?80d9c7
+[url] - [code-200] - https://cybersecuritywerkt.nl/media/vendor/webcomponentsjs/js/webcomponents-bundle.min.js?2.8.0

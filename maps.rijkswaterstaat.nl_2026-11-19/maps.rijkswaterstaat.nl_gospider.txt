@@ -1,0 +1,15 @@
+https://maps.rijkswaterstaat.nl/services/ogc/*/j_spring_security_check
+https://maps.rijkswaterstaat.nl/services/ogc/*/web/wicket/bookmarkable/org.geoserver.web.GeoServerLoginPage
+https://maps.rijkswaterstaat.nl/services/ogc/*?*request=GetFeature
+https://maps.rijkswaterstaat.nl/services/ogc/*?*REQUEST=GetFeature
+https://maps.rijkswaterstaat.nl/services/ogc/*?*request=GetCoverage
+https://maps.rijkswaterstaat.nl/services/ogc/*?*REQUEST=GetCoverage
+https://maps.rijkswaterstaat.nl/*/ogc/*/collections/*/items
+https://maps.rijkswaterstaat.nl/services/ogc/*/rest
+https://maps.rijkswaterstaat.nl/dataregister/*/catalog.signin
+https://maps.rijkswaterstaat.nl/dataregister/srv/*/formatters/zip?
+https://maps.rijkswaterstaat.nl/dataregister/srv/*/formatters/xsl-view?*output=pdf
+https://maps.rijkswaterstaat.nl/dataregister/srv/*/formatters/xml_view
+https://maps.rijkswaterstaat.nl/dataregister-publicatie
+https://maps.rijkswaterstaat.nl/
+https://maps.rijkswaterstaat.nl

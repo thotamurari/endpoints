@@ -1,0 +1,17 @@
+https://gov.1inch.io
+https://gov.1inch.io/
+https://gov.1inch.io/admin/
+https://gov.1inch.io/auth/
+https://gov.1inch.io/assets/js/browser-update*.js
+https://gov.1inch.io/email/
+https://gov.1inch.io/session
+https://gov.1inch.io/user-api-key
+https://gov.1inch.io/*?api_key*
+https://gov.1inch.io/*?*api_key*
+https://gov.1inch.io/badges
+https://gov.1inch.io/my
+https://gov.1inch.io/search
+https://gov.1inch.io/tag/*/l
+https://gov.1inch.io/g
+https://gov.1inch.io/t/*/*.rss
+https://gov.1inch.io/c/*.rss

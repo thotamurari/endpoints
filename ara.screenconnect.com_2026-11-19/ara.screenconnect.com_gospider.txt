@@ -1,0 +1,25 @@
+https://ara.screenconnect.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ng-dialog/1.4.0/js/ngDialog.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.2/angular-route.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.2/angular-route.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui-utils/0.1.1/angular-ui-utils.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui/0.4.0/angular-ui.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui-select/0.12.0/select.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui-select/0.12.0/select.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ng-dialog/1.4.0/js/ngDialog.js
+[url] - [code-200] - https://ara.screenconnect.com/scripts/base.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js
+[url] - [code-200] - https://ara.screenconnect.com/scripts/polyfill.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-animate/1.8.2/angular-animate.js
+[url] - [code-200] - https://ara.screenconnect.com/CommonScript.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui/0.4.0/angular-ui.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-animate/1.8.2/angular-animate.min.js
+[url] - [code-200] - https://ara.screenconnect.com/scripts/app.js?v2
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.js
+https://ara.screenconnect.com/Service/GetSecurityContext
+https://ara.screenconnect.com/Service/GetWebScriptTypes
+https://ara.screenconnect.com/views/tabs.html?v1
+https://ara.screenconnect.com/

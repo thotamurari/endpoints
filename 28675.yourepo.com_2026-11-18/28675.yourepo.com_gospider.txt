@@ -1,0 +1,10 @@
+https://28675.yourepo.com/
+https://28675.yourepo.com/.well-known/
+https://28675.yourepo.com/Release
+https://28675.yourepo.com/cgi-bin
+https://28675.yourepo.com/payment_endpoint
+https://28675.yourepo.com/*.inc$
+https://28675.yourepo.com/*.cgi
+https://28675.yourepo.com/*.bz2$
+https://28675.yourepo.com/*.deb$
+https://28675.yourepo.com

@@ -1,0 +1,50 @@
+#{WebApp.BaseAddress}
+https://aurora.visma.com
+[url] - [code-200] - https://aurora.visma.com/bundles/cookies.js?v=r94FhJQtf8iXW3NsH3-gnJvGlYU
+https://aurora.visma.com/
+https://aurora.visma.com/oslo
+https://aurora.visma.com/site.webmanifest
+[url] - [code-200] - https://aurora.visma.com/bundles/utils.js?v=cG2B1q_203L8pPJH8W9pvNR0IPs
+
+https://aurora.visma.com/common/Layout/ChangeLanguage?language=nb-NO&redirectUrl=%2F
+[url] - [code-200] - https://aurora.visma.com/bundles/jqueryplugins.js?v=4yl-Pw0EbFUDWDpTwuJpJmlU5a4
+[url] - [code-200] - https://aurora.visma.com/bundles/jquery.js?v=FYv_jJHcyev0TUCZwB4rEy9HTW0
+https://aurora.visma.com/common/Layout/ChangeLanguage?language=nn-NO&redirectUrl=%2F
+[url] - [code-200] - https://aurora.visma.com/bundles/MicrosoftAjax.js?v=w5ZUQ_S2ZVelio28zLZLWaMYd9k
+https://aurora.visma.com/common/Layout/ChangeLanguage?language=en-US&redirectUrl=%2F
+[url] - [code-200] - https://aurora.visma.com/bundles/jqueryval.js?v=YG5ci6JJAJjodl7cnzERNx1Zipg
+[url] - [code-200] - https://aurora.visma.com/bundles/jqueryui.js?v=WtLX70bsDdITGVlO9P6hcUqGXyw
+[url] - [code-200] - https://aurora.visma.com/bundles/login.js?v=qtIf5dzJjmuljYAw-B5wmHpgZNo
+https://aurora.visma.com/common/CookiePolicy
+[url] - [code-200] - https://aurora.visma.com/bundles/nc.js?v=zK5qHfH58zbHmX1X609cfFk2SL8
+[url] - [code-200] - https://aurora.visma.com/bundles/datadogRum.js?v=vOptqHjoQAYPSI0BtVf15y4_zag
+https://aurora.visma.com/text/html
+https://aurora.visma.com/bundles/text/html
+https://aurora.visma.com/Home/Ping
+https://aurora.visma.com/HangfireProgress/GetStatus
+https://aurora.visma.com/%7Bcustomerkey%7D
+https://aurora.visma.com/Home/GetNewMessageCount
+https://aurora.visma.com/hc
+https://aurora.visma.com/Zip/GetMunicipalityName
+https://aurora.visma.com/Home/GetCountForPendingChanges
+[url] - [code-200] - https://www.datadoghq-browser-agent.com/eu1/v7/datadog-rum.js
+https://aurora.visma.com/Zip/GetCity
+https://aurora.visma.com/application/x-www-form-urlencoded
+https://aurora.visma.com/bundles/application/x-www-form-urlencoded
+https://aurora.visma.com/bundles/text/plain
+https://aurora.visma.com/text/plain
+https://aurora.visma.com/M/d/yyyy
+https://aurora.visma.com/text/xml
+https://aurora.visma.com/bundles/M/d/yyyy
+https://aurora.visma.com/bundles/text/xml
+https://aurora.visma.com/MM/dd/yyyy
+https://aurora.visma.com/application/json
+https://aurora.visma.com/text/javascript
+https://aurora.visma.com/bundles/text/javascript
+https://aurora.visma.com/application/x-javascript
+https://aurora.visma.com/bundles/application/json
+https://aurora.visma.com/bundles/MM/dd/yyyy
+https://aurora.visma.com/bundles/application/x-javascript
+https://aurora.visma.com/bundles/mm/dd/yy
+https://aurora.visma.com/mm/dd/yy
+https://aurora.visma.com/widgets/datepicker

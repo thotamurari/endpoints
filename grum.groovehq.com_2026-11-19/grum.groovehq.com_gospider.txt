@@ -1,0 +1,12 @@
+https://grum.groovehq.com/
+https://grum.groovehq.com/$
+https://grum.groovehq.com/assets
+https://grum.groovehq.com/help_center
+https://grum.groovehq.com/help
+https://grum.groovehq.com/knowledge_base/
+https://grum.groovehq.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=default,Object.values,Object.assign,Array.prototype.includes,Array.prototype.find,Array.prototype.findIndex,Array.from,Promise,Number.isInteger,String.prototype.padStart,ResizeObserver
+[url] - [code-200] - https://cdn.helply.com/_widget/widget.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js?features=default,Object.values,Object.assign,Array.prototype.includes,Array.prototype.find,Array.prototype.findIndex,Array.from,Promise,Number.isInteger,String.prototype.padStart,ResizeObserver
+[url] - [code-200] - https://app.groovehq.com/app-release/code/874.18029a4892dec87a6255.js
+[url] - [code-200] - https://app.groovehq.com/app-release/code/609.f281c4c5246783f221c0.js

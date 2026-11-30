@@ -1,0 +1,5 @@
+https://coverage.nodejs.org/sitemap.xml
+https://coverage.nodejs.org/robots.txt
+https://coverage.nodejs.org/
+[ Google Cloud Storage ] https://storage.googleapis.com/codecov-cdn/static/Codecov-icon-600x600.png in https://app.codecov.io/gh/nodejs/node
+[ PHP error ] syntax error in https://app.codecov.io/gh/nodejs/node

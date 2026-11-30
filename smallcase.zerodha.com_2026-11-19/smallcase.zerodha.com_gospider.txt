@@ -1,0 +1,18 @@
+https://smallcase.zerodha.com/leprechaun/
+https://smallcase.zerodha.com/__dev__/
+https://smallcase.zerodha.com/*.js
+https://smallcase.zerodha.com/*.js.map
+https://smallcase.zerodha.com/*.LICENSE.txt
+https://smallcase.zerodha.com
+https://smallcase.zerodha.com/assets/favicon/manifest.json
+[url] - [code-200] - https://smallcase.zerodha.com/polyfill.a6febebdaf06266f12b9.bundle.js
+[url] - [code-200] - https://smallcase.zerodha.com/main.3e3b326e5211b41b8942.bundle.js
+[url] - [code-200] - https://smallcase.zerodha.com/vendors.98046ef889cd770e4ba0.bundle.js
+
+https://smallcase.zerodha.com/nativeBrokerLogin
+https://smallcase.zerodha.com/brokerLogin
+https://smallcase.zerodha.com/smallcases/discover
+https://smallcase.zerodha.com/brokerLogout
+https://smallcase.zerodha.com/user/sc/auto-recon/orders
+https://smallcase.zerodha.com/user/sc/dt/confirmOrders
+https://smallcase.zerodha.com/user/sc/smallcase/access

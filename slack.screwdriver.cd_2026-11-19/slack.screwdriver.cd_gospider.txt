@@ -1,0 +1,7 @@
+https://slack.screwdriver.cd
+[url] - [code-200] - https://slack.screwdriver.cd/assets/client.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/socket.io/1.7.4/socket.io.slim.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/socket.io/1.7.4/socket.io.slim.js
+[url] - [code-200] - https://slack.screwdriver.cd/assets/superagent.js
+

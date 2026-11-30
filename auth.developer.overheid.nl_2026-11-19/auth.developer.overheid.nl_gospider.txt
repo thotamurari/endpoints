@@ -1,0 +1,120 @@
+https://auth.developer.overheid.nl/admin/master/console/
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/main-Y-5lkOv4.js
+
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/attack-detection/brute-force
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/authentication
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/client-policies
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/clients
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/identity-provider
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/components
+https://auth.developer.overheid.nl/admin/realms
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/workflows
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/organizations
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/ssf
+https://auth.developer.overheid.nl/admin/serverinfo
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/users
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/PageList-Dem_gQcZ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AuthenticationSection-_Szc7_FT.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/Dashboard-BT1SAeDK.js
+https://auth.developer.overheid.nl/admin/realms/%7Brealm%7D/user-storage
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateFlow-BJHGCuyZ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/Page-C4JmccLY.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/MappingDetails-CzFEnh0I.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ClientScopesSection-D2cDv-tf.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateClientScope-BCIPrJiD.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ClientsSection-CZ40zoKP.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NewClientForm-onjyLLTn.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ClientDetails-Bla3GZAl.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/EditClientScope-Bfjvm3-f.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/RealmRoleTabs-U99hIcF8.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ImportForm-m5ITCuT6.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DetailProvider-DhzkUNkV.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/FlowDetails-D0N25k4k.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DedicatedScopes-CV5ZySnH.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateInitialAccessToken-DstanSvF.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/PermissionDetails-DkygvbzH.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ScopeDetails-BT4qTm6T.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddSamlConnect-C_YMEd6e.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ResourceDetails-Dzofq86T.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateClientRole-CkhnXple.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NewPolicyDialog-DjZ5zpHW.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddSpiffeConnect-DTeAljqP.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddKubernetesConnect-DvtUOmi5.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DetailSettings-CR5LCfmu.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/GroupsSection-B0T-1wfV.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/EventsSection-Cq8mowMF.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddOpenIdConnect-C_xo8R3D.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddMapper-BuHrstn6.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NewOrganization-Ccp_YRjM.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddDefaultTrust-C_H64aJG.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DetailOrganization--w64c7il.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddIdentityProvider-BWa8kwMP.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/IdentityProvidersSection-nrEPFKWA.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddOid4Vp-DMpPBTRQ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AttributesGroupDetails-TsgFZbOV.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddJWTAuthorizationGrant-Crudh4Bi.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/OrganizationsSection-DR_sYiqL.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/PermissionConfigurationDetails-DE9zKXoU.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NewAttributeSettings-C8K2nL0c.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/PermissionsConfigurationSection-Dn6gZbS0.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/AddOAuth2-DRt8DXLI.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ExecutorForm-DozqTsHJ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/RealmSettingsSection-D2BQeyM3.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NewClientPolicy-6qouS3yi.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/RealmRolesSection-7Y5KDNeu.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/RealmSection-BSZeaQf0.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateRealmRole-B81o-IBz.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NewClientPolicyCondition-CuQIW2TV.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/KeyProviderForm-B7H4PEYG.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CustomProviderSettings-jbpHX7f6.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ClientProfileForm-BEnQBwYY.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateUserFederationLdapSettings-CYPG6hh_.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/SessionsSection-COBV4IKB.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/UserFederationSection-Bq9exvUI.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/UserFederationLdapSettings-C6ep7HXz.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/LdapMapperDetails-DygxHYcD.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/UserFederationKerberosSettings-BsvB8pX4.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/WorkflowDetailForm-t65rbdgF.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/UsersSection-CZ07H16i.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ViewHeader-BSkaZ21g.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/EditUser-GsMGbykB.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ConfirmDialog-BKvkNvxZ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/useLocaleSort-BygHpLmY.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DuplicateFlowModal-BwWDss3-.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/constants-BclHbWtx.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/RoutableTabs-CmRjKVYL.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/CreateUser-CV1umjJ7.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/sortBy-DER8yWLN.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/WorkflowsSection-D_5hv5Yb.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/TimeSelectorControl-DDubNvfP.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/trash-icon-B_Zpx4_k.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/RoleMapping-GNbbiJyV.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/cog-icon-CGyVg9fJ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/useParams-BQbwP5sq.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/Policies-BFo0-uBR.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/Tabs-DxmjAjTA.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/MultiLineInput-DbYL65hU.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/question-circle-icon-CvnA9b8D.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/IdentityProviderSelect-RPnbSB5s.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/TimeSelector-DS3d_Itx.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/_baseFlatten-C9Tewynh.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/PageHandler-BFE3e141.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DynamicComponents-BQ3tjmQP.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ActionListItem-7faroBoZ.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ExpandableSection-b-BQ5zlc.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/utils-C-TUnOch.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/SearchFilter-BXhFsPss.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/translationFormatter-DULriUId.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ClientSelect-D9kRJiWy.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/Trans-CFiWYGoH.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/FileUploadForm-BU_PWefI.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DataListItemRow-DXz36E71.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/FormAccess-CkNyUOob.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/NameDescription-BH-uAOYn.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/GroupPickerDialog-B80k9Ail.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/DescriptionListTerm-am-8hkTE.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/ClientScopeTypes-Cirye8H2.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/SwitchControl-CR2O7Xvd.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/Brand-G927XYpr.js
+[url] - [code-200] - https://auth.developer.overheid.nl/resources/2x5jt/admin/keycloak.v2/assets/PermissionTab-CAC1WXHW.js

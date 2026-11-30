@@ -1,0 +1,16 @@
+https://profile.ccli.com/Account/SignIn?ReturnUrl=%2F
+https://profile.ccli.com/
+https://profile.ccli.com/Account/SignIn
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js
+[url] - [code-200] - https://profile.ccli.com/Scripts/passwordtoggle/index-C8J21hRz.js
+https://profile.ccli.com/Home/Contact
+[url] - [code-200] - https://profile.ccli.com/bundles/app.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.js
+https://profile.ccli.com/TermsOfUse
+https://profile.ccli.com/Account/ForgotPassword
+https://profile.ccli.com/account/create
+[url] - [code-200] - https://profile.ccli.com/Scripts/noopener-guard.js
+[url] - [code-200] - https://profile.ccli.com/Scripts/passwordstrength/index-BWs5lp-o.js
+
+https://profile.ccli.com/Account/SignIn?ReturnUrl=%2FMyInfo%2FGetAvatar%3Ft%3D
+https://profile.ccli.com/Account/SignIn?ReturnUrl=%2FAccount%2FOrganizationSelection%3Fcontext%3DUserProfile

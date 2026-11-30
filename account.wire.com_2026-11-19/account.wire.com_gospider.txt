@@ -1,0 +1,28 @@
+https://account.wire.com/
+https://account.wire.com
+[url] - [code-200] - https://account.wire.com/config.js?v=2.11.2
+
+[url] - [code-200] - https://account.wire.com/libs/wire/telemetry/embed.js
+[url] - [code-200] - https://account.wire.com/script/runtime.js?v=2.11.2
+[url] - [code-200] - https://account.wire.com/script/script.js?v=2.11.2
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/boomerang.min.js
+https://account.wire.com/text/css
+https://account.wire.com/o/sdk/content
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/countly_boomerang.js
+https://account.wire.com/libs/wire/telemetry/text/css
+[url] - [code-200] - https://account.wire.com/views/heatmap.js
+https://account.wire.com/feedback/nps
+https://account.wire.com/libs/wire/telemetry/text/javascript
+https://account.wire.com/feedback/survey
+https://account.wire.com/me
+https://account.wire.com/feedback?widget_id=
+https://account.wire.com/o/feedback/widget
+https://account.wire.com/feedback/rating
+https://account.wire.com/application/x-www-form-urlencoded
+https://account.wire.com/o/feedback/multiple-widgets-by-id
+https://account.wire.com/libs/wire/telemetry/application/x-www-form-urlencoded
+https://account.wire.com/o/surveys/rating/widget
+https://account.wire.com/text/javascript
+https://account.wire.com/o/sdk
+https://account.wire.com/o/surveys/survey/widget
+https://account.wire.com/o/surveys/nps/widget

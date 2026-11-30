@@ -1,0 +1,12 @@
+https://deepknowledge1.accenture.com/login/index.php
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?delayStartupUntil=configured
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.js
+[url] - [code-200] - https://deepknowledge1.accenture.com/lib/javascript.php/1740642840/lib/javascript-static.js
+https://deepknowledge1.accenture.com/login/forgot_password.php
+[url] - [code-200] - https://deepknowledge1.accenture.com/lib/javascript.php/1740642840/lib/requirejs/require.min.js
+[url] - [code-200] - https://deepknowledge1.accenture.com/lib/javascript.php/1740642840/lib/requirejs/require.js
+
+https://deepknowledge1.accenture.com/admin/tool/dataprivacy/summary.php
+[url] - [code-200] - https://deepknowledge1.accenture.com/lib/javascript.php/1740642840/lib/polyfills/polyfill.js
+https://deepknowledge1.accenture.com/theme/styles.php/boost_union/1740642828_1/all

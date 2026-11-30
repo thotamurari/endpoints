@@ -1,0 +1,18 @@
+https://api.bobshop.co.za
+https://api.bobshop.co.za/manifest.json
+[url] - [code-200] - https://api.bobshop.co.za/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+https://api.bobshop.co.za/
+[url] - [code-200] - https://api.bobshop.co.za/mobilejquery/html/js/global-431.js
+[url] - [code-200] - https://api.bobshop.co.za/mobilejquery/html/js/templates-104.js
+[url] - [code-200] - https://api.bobshop.co.za/mobilejquery/html/js/init-firebase.js?v=2
+[url] - [code-200] - https://api.bobshop.co.za/mobilejquery/html/js/global-lib-089.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js
+[url] - [code-200] - https://api.bobshop.co.za/firebase-messaging-sw.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js
+https://api.bobshop.co.za/mobilejquery/jsp/firebase/FirebaseUpdateTokenAjaxHandler.jsp
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js
+[url] - [code-200] - https://api.bobshop.co.za/mobilejquery/html/js/firebase-utils-sw.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/idb@7/build/umd.js

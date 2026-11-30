@@ -1,0 +1,7 @@
+https://dms-awsapi.ciostage.accenture.com/robots.txt
+https://dms-awsapi.ciostage.accenture.com/
+https://dms-awsapi.ciostage.accenture.com/sitemap.xml
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://dms-awsapi.ciostage.accenture.com/sitemap.xml matched!
+[ txt ] https://dms-awsapi.ciostage.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://dms-awsapi.ciostage.accenture.com/

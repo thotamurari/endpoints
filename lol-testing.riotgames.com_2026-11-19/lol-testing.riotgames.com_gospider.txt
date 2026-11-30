@@ -1,0 +1,67 @@
+https://lol-testing.riotgames.com/children
+https://lol-testing.riotgames.com/groups
+https://lol-testing.riotgames.com/organizations
+https://lol-testing.riotgames.com/requests
+https://lol-testing.riotgames.com/registration
+https://lol-testing.riotgames.com/plans
+https://lol-testing.riotgames.com/accounts
+https://lol-testing.riotgames.com/account
+https://lol-testing.riotgames.com/proxy
+https://lol-testing.riotgames.com/rules
+https://lol-testing.riotgames.com/tags
+https://lol-testing.riotgames.com/ticket_fields
+https://lol-testing.riotgames.com/reports
+https://lol-testing.riotgames.com/search
+https://lol-testing.riotgames.com/slas
+https://lol-testing.riotgames.com/integrations
+https://lol-testing.riotgames.com/users
+https://lol-testing.riotgames.com/suspended_tickets
+https://lol-testing.riotgames.com/events
+https://lol-testing.riotgames.com/console
+https://lol-testing.riotgames.com/requests/*/satisfaction/
+https://lol-testing.riotgames.com/hc/activity
+https://lol-testing.riotgames.com/hc/change_language/
+https://lol-testing.riotgames.com/hc/communities/public/topics/*?*filter=
+https://lol-testing.riotgames.com/hc/communities/public/questions$
+https://lol-testing.riotgames.com/hc/communities/public/questions?*filter=
+https://lol-testing.riotgames.com/hc/communities/public/questions/unanswered
+https://lol-testing.riotgames.com/hc/*/signin
+https://lol-testing.riotgames.com/hc/requests/
+https://lol-testing.riotgames.com/hc/*/requests/
+https://lol-testing.riotgames.com/hc/*/requests/new
+https://lol-testing.riotgames.com/hc/*/search
+https://lol-testing.riotgames.com/api/v2/help_center/*/articles/*/stats/view
+https://lol-testing.riotgames.com/api/v2/help_center/community/posts/*/stats/view
+https://lol-testing.riotgames.com/access/normal
+https://lol-testing.riotgames.com/access/sso_bypass
+https://lol-testing.riotgames.com
+https://lol-testing.riotgames.com/access/unauthenticated
+https://lol-testing.riotgames.com/theming
+https://lol-testing.riotgames.com/knowledge
+https://lol-testing.riotgames.com/access/
+https://lol-testing.riotgames.com/auth/
+https://lol-testing.riotgames.com/cdn-cgi/
+https://lol-testing.riotgames.com/tickets
+https://lol-testing.riotgames.com/agent/admin/ticket_fields
+https://sso.riotgames.com/app/riotgamesinc_zendeskprodsupportriotgamescom_2/exk1jbeva5jTUSxPt0h8/sso/saml?RelayState=https%3A%2F%2Flol-testing.riotgames.com%2Freports&brand_id=360001655434&SAMLRequest=fZHNTsMwEITvfQrLdyd20p%2FUalJFrZAqFYRa4MDNcRYaEdvF65TC06MGKhUJ%0AuO7OaGa%2Fnc2PpiUH8Ng4m1MRcTovBjNUpt3Lsgs7u4HXDjCQo2ktyn6R085b%0A6RQ2KK0ygDJouS2v1zKJuNx7F5x2Lb2w%2FO9QiOBD4ywlq2VOTwbPplOeAuiK%0ACUgFG%2FI0YdVEj9komwyzKhN8rCpKVogdrCwGZUNOE56MmRBMTO%2FESKYTybNH%0ASh7O1yURp6Q8hy2cxc6A34I%2FNBruN%2Buc7kLYo4xj37jwfOoZfYCtAV8i7Uys%0AtAbE%2BNSPFj0j2ef74lf9LL6UfDO9UQZWy1vXNvqdlG3r3hYeVICcBt8BJVfO%0AGxX%2B5iUi0U%2Bamj31UglGNW1Z1x4QaVx8pf58XjH4BA%3D%3D%0A
+https://sso.riotgames.com/app/riotgamesinc_zendeskprodsupportriotgamescom_2/exk1jbeva5jTUSxPt0h8/sso/saml?RelayState=https%3A%2F%2Flol-testing.riotgames.com%2Ftickets&brand_id=360001655434&SAMLRequest=fZFPT8JAEMXvfIrN3rfttqXAhpY0EBMSNAbUg7e1HWTj%2FsGdLaKf3lAlwUS9%0AzryX9%2BY309nRaHIAj8rZkvIoobNqMEVp9F7UXdjZNbx2gIEcjbYo%2BkVJO2%2BF%0Ak6hQWGkARWjEpr5eiTRKxN674Bqn6YXlf4dEBB%2BUs5QsFyU9GTwrsiJPC84Z%0A5E%2FA8nZbsPFWjlmW8XE%2BKhLJh0NKlogdLC0GaUNJ0yQtGOeMT%2B74UGQjkUwe%0AKXk4X5dGCSX1OWzuLHYG%2FAb8QTVwv16VdBfCHkUce%2BXC86ln9AG2BXyJGmdi%0A2TSAGJ%2F60apnJPp8X%2F2qn8aXkm%2BmN9LAcnHrtGreSa21e5t7kAFKGnwHlFw5%0Ab2T4mxePeD9RLdv2UgFGKl23rQdEGldfqT%2BfVw0%2BAQ%3D%3D%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://lol-testing.riotgames.com/hc/favicon
+https://lol-testing.riotgames.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Friotgames.zendesk.com&auth_origin=360001655434%2Ctrue%2Ctrue&brand_id=360001655434&locale=1&return_to=https%3A%2F%2Flol-testing.riotgames.com%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://lol-testing.riotgames.com/hc
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://lol-testing.riotgames.com/auth/v3/_next/
+[url] - [code-200] - https://ok1static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+https://lol-testing.riotgames.com/auth/v3/_next/static/chunks/static/chunks/
+https://lol-testing.riotgames.com/static/chunks/

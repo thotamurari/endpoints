@@ -1,0 +1,25 @@
+https://app.supersidestaging.com/
+https://app.supersidestaging.com/account/
+https://app.supersidestaging.com/projects
+https://app.supersidestaging.com/project
+https://app.supersidestaging.com/my-profile
+https://app.supersidestaging.com/start/*
+https://app.supersidestaging.com/order-wizard/*
+https://app.supersidestaging.com/brand-assets
+https://app.supersidestaging.com/*.css
+https://app.supersidestaging.com/*.js
+https://app.supersidestaging.com
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/inbox/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/superloop/f651afc9/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/customModels/ab158154/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/assets/81ac3722/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/subscription/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://rum-static.pingdom.net/pa-5ad9fb7146534f0007000744.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/briefing/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/microfairy/5e181ad5/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/editor/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/apps/dashboard/aa5e6fdd/main.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/staffing/d3832bc7/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/projectMgmt/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/activation/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn.supersidestaging.com/microfronts/fms/b7ddafb3/remoteEntry.js

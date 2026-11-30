@@ -1,0 +1,136 @@
+https://10xbanking.zendesk.com/children
+https://10xbanking.zendesk.com/groups
+https://10xbanking.zendesk.com/organizations
+https://10xbanking.zendesk.com/requests
+https://10xbanking.zendesk.com/registration
+https://10xbanking.zendesk.com/plans
+https://10xbanking.zendesk.com/accounts
+https://10xbanking.zendesk.com/account
+https://10xbanking.zendesk.com/proxy
+https://10xbanking.zendesk.com/rules
+https://10xbanking.zendesk.com/tags
+https://10xbanking.zendesk.com/ticket_fields
+https://10xbanking.zendesk.com/reports
+https://10xbanking.zendesk.com/search
+https://10xbanking.zendesk.com/slas
+https://10xbanking.zendesk.com/integrations
+https://10xbanking.zendesk.com/users
+https://10xbanking.zendesk.com/suspended_tickets
+https://10xbanking.zendesk.com/events
+https://10xbanking.zendesk.com/console
+https://10xbanking.zendesk.com/requests/*/satisfaction/
+https://10xbanking.zendesk.com/hc/activity
+https://10xbanking.zendesk.com/hc/change_language/
+https://10xbanking.zendesk.com/hc/communities/public/topics/*?*filter=
+https://10xbanking.zendesk.com/hc/communities/public/questions$
+https://10xbanking.zendesk.com/hc/communities/public/questions?*filter=
+https://10xbanking.zendesk.com/hc/communities/public/questions/unanswered
+https://10xbanking.zendesk.com/hc/*/signin
+https://10xbanking.zendesk.com/hc/requests/
+https://10xbanking.zendesk.com/hc/*/requests/
+https://10xbanking.zendesk.com/hc/*/requests/new
+https://10xbanking.zendesk.com/hc/*/search
+https://10xbanking.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://10xbanking.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://10xbanking.zendesk.com/access/normal
+https://10xbanking.zendesk.com/access/sso_bypass
+https://10xbanking.zendesk.com/access/unauthenticated
+https://10xbanking.zendesk.com/theming
+https://10xbanking.zendesk.com/knowledge
+https://10xbanking.zendesk.com/access/
+https://10xbanking.zendesk.com/auth/
+https://10xbanking.zendesk.com/cdn-cgi/
+https://10xbanking.zendesk.com/tickets
+https://10xbanking.zendesk.com
+https://login.microsoftonline.com/05ca5652-4a57-4e89-ac75-dbadbd10e46f/saml2?RelayState=https%3A%2F%2F10xbanking.zendesk.com%2Freports&brand_id=360000229599&SAMLRequest=fZFPT8JAEMXvfIrN3rfdLVpxQ0saiEkTNAbUg7dlO0jD%2FsGdLaKf3lAlwYNc%0AZ94v782b8eRgDdlDwNa7goqE00k5GKOyZierLm7cAt47wEgO1jiU%2FaKgXXDS%0AK2xROmUBZdRyWd3PZZZwuQs%2Beu0NPUMuEwoRQmy9o6SeFfQIBDZsbvQqVzkD%0AvdbsimecrUa310yMBOSiGfI1ACU1Yge1w6hcLGjGs5wJwcToKcskv5VcvFLy%0AcrouSzgl1cls6h12FsISwr7V8LyYF3QT4w5lmgp%2BWCm3bd1b8gWuAdwm2ttU%0AaQ2I6TEgLfuSZB8glJfBcXqu%2FW33QVmoZ4%2FetPqTVMb4j2kAFaGgMXRAyZ0P%0AVsX%2FmxOJ6Cdtw9a9VIJVramaJgAiTcsf179vLAff%0A
+https://support.10xbanking.com/auth/v3/signin?brand_id=360000229599&return_to=https%3A%2F%2F10xbanking.zendesk.com%2Ftheming&role=end_user
+https://login.microsoftonline.com/05ca5652-4a57-4e89-ac75-dbadbd10e46f/saml2?RelayState=https%3A%2F%2F10xbanking.zendesk.com%2Ftickets&brand_id=360000229599&SAMLRequest=fZFPT8JAEMXvfIrN3rftrqSWDS1pICYkaAyoB2%2FLdpCG%2FYM7W0Q%2FvaFKgge5%0Azrxf3ps348nRGnKAgK13JeVJRifVYIzKmr2su7h1S3jvACM5WuNQ9ouSdsFJ%0Ar7BF6ZQFlFHLVX2%2FkCLJ5D746LU39AK5TihECLH1jpL5rKQnIDAxvMkhh4YJ%0AzTUbZreCjQq9ZiA2a1BFkxdFTskcsYO5w6hcLKnIRM44Z7x4EkJmI5nxV0pe%0AzteJJKOkPptNvcPOQlhBOLQanpeLkm5j3KNMU54d18rtWveWfIFrAHeJ9jZV%0AWgNiegpIq74k2QcI1XVwnF5qf9t9UBbms0dvWv1JamP8xzSAilDSGDqg5M4H%0Aq%2BL%2FzfGE95O2YZteKsGq1tRNEwCRptWP6983VoNv%0A
+https://support.10xbanking.com/auth/v3/signin?return_to=https%3A%2F%2F10xbanking.zendesk.com%2Fusers&role=end_user
+https://support.10xbanking.com/auth/v3/signin?return_to=https%3A%2F%2F10xbanking.zendesk.com%2Fsuspended_tickets&role=end_user
+https://support.10xbanking.com/auth/v3/signin?return_to=https%3A%2F%2F10xbanking.zendesk.com%2Forganizations&role=end_user
+https://10xbanking.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2F10xbanking.zendesk.com&auth_origin=360000229599%2Cfalse%2Ctrue&brand_id=360000229599&locale=1176&return_to=https%3A%2F%2F10xbanking.zendesk.com%2F&theme=hc
+https://10xbanking.zendesk.com/agent/admin/ticket_fields
+https://support.10xbanking.com/auth/v3/signin?return_to=https%3A%2F%2F10xbanking.zendesk.com%2Frules&role=end_user
+https://support.10xbanking.com/auth/v3/signin?return_to=https%3A%2F%2F10xbanking.zendesk.com%2Ftags&role=end_user
+https://10xbanking.zendesk.com/hc/favicon
+https://10xbanking.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/37b9fbeff426e4b409a7e53d1b90e009a40bee4b/v2/host-without-iframe.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://10xbanking.zendesk.com/_error
+https://10xbanking.zendesk.com/_app
+https://10xbanking.zendesk.com/password/forgot
+https://10xbanking.zendesk.com/sso_bypass
+https://10xbanking.zendesk.com/password/set
+https://10xbanking.zendesk.com/tsv
+https://10xbanking.zendesk.com/error
+https://10xbanking.zendesk.com/static/chunks/
+https://10xbanking.zendesk.com/mfa/required
+https://10xbanking.zendesk.com/auth/v3/_next/
+https://10xbanking.zendesk.com/mfa/manage
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://10xbanking.zendesk.com/signin
+https://10xbanking.zendesk.com/mfa
+https://10xbanking.zendesk.com/mfa/setup
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://10xbanking.zendesk.com/application/json
+https://10xbanking.zendesk.com/access/token
+https://10xbanking.zendesk.com/password/reset
+https://10xbanking.zendesk.com/register
+https://10xbanking.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://login.microsoftonline.com/05ca5652-4a57-4e89-ac75-dbadbd10e46f/saml2?RelayState=https%3A%2F%2F10xbanking.zendesk.com&brand_id=360000229599&SAMLRequest=fZFRT8IwFIXf%2BRVL37uthQE2bGSBmCxBY0B98K3rLtKwttjbIfrrDVMTfJDX%0Ae8%2BXc%2B65s%2FnJtNERPGpnc8LilMyLwQylaQ%2Bi7MLOruGtAwzRybQWRb%2FISeet%0AcBI1CisNoAhKbMq7leBxKg7eBadcSy6Q64REBB%2B0sySqljk5A56mWZ2NhzCm%0A46zO6IjXIzqVGadbOZpMaglKqoxEFWIHlcUgbcgJT%2FmYMkbZ9JFzkd4INnwh%0A0fPvdTxOSVT%2Bmi2cxc6A34A%2FagVP61VOdiEcUCQJS0%2B1tHttX%2BNPsA3gPlbO%0AJFIpQEzOAUnRlyT6AL64Ds6SS%2B1Pu%2FfSQLV8cK1WH1HZtu594UEGyEnwHZDo%0A1nkjw%2F%2FNsZj1E93QbS8VYKRuy6bxgEiS4tv17xuLwRc%3D%0A
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.10xbanking.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://10xbanking.zendesk.com/a/i
+https://10xbanking.zendesk.com/YY/MM/DD
+https://10xbanking.zendesk.com/
+https://10xbanking.zendesk.com/YYYY/MM/DD
+https://10xbanking.zendesk.com/a/b
+https://10xbanking.zendesk.com/api
+https://10xbanking.zendesk.com/:path*
+https://10xbanking.zendesk.com/api/
+https://10xbanking.zendesk.com/_next/image
+https://10xbanking.zendesk.com/next/router
+https://10xbanking.zendesk.com/_next/data/
+https://10xbanking.zendesk.com/index/
+https://10xbanking.zendesk.com/_global-error
+https://10xbanking.zendesk.com/text/plain
+https://10xbanking.zendesk.com/_next/
+https://10xbanking.zendesk.com/_next
+https://10xbanking.zendesk.com/#?
+https://10xbanking.zendesk.com/_not-found
+https://10xbanking.zendesk.com/auth/v3/_next/image
+https://10xbanking.zendesk.com/text/css
+https://10xbanking.zendesk.com/index
+https://10xbanking.zendesk.com/image/webp
+https://10xbanking.zendesk.com/_next/development/request-insights
+https://10xbanking.zendesk.com/404
+https://10xbanking.zendesk.com/500
+https://10xbanking.zendesk.com/text/partytown
+https://10xbanking.zendesk.com/_document
+https://10xbanking.zendesk.com/fantasy-land/map
+https://10xbanking.zendesk.com/i18next/PATH_KEY
+https://10xbanking.zendesk.com/fantasy-land/filter
+https://10xbanking.zendesk.com/public/locales
+https://10xbanking.zendesk.com/fantasy-land/equals
+https://10xbanking.zendesk.com/fantasy-land/reduce

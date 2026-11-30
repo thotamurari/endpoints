@@ -1,0 +1,68 @@
+https://help.flywire.com/children
+https://help.flywire.com/groups
+https://help.flywire.com/organizations
+https://help.flywire.com/requests
+https://help.flywire.com/registration
+https://help.flywire.com/plans
+https://help.flywire.com/accounts
+https://help.flywire.com/account
+https://help.flywire.com/proxy
+https://help.flywire.com/rules
+https://help.flywire.com/tags
+https://help.flywire.com/ticket_fields
+https://help.flywire.com/reports
+https://help.flywire.com/search
+https://help.flywire.com/slas
+https://help.flywire.com/integrations
+https://help.flywire.com/users
+https://help.flywire.com/suspended_tickets
+https://help.flywire.com/events
+https://help.flywire.com/console
+https://help.flywire.com/requests/*/satisfaction/
+https://help.flywire.com/hc/activity
+https://help.flywire.com/hc/change_language/
+https://help.flywire.com/hc/communities/public/topics/*?*filter=
+https://help.flywire.com/hc/communities/public/questions$
+https://help.flywire.com/hc/communities/public/questions?*filter=
+https://help.flywire.com/hc/communities/public/questions/unanswered
+https://help.flywire.com/hc/*/signin
+https://help.flywire.com/hc/requests/
+https://help.flywire.com/hc/*/requests/
+https://help.flywire.com/hc/*/requests/new
+https://help.flywire.com/hc/*/search
+https://help.flywire.com/api/v2/help_center/*/articles/*/stats/view
+https://help.flywire.com/api/v2/help_center/community/posts/*/stats/view
+https://help.flywire.com/access/normal
+https://help.flywire.com/access/sso_bypass
+https://help.flywire.com/access/unauthenticated
+https://help.flywire.com/theming
+https://help.flywire.com/knowledge
+https://help.flywire.com/access/
+https://help.flywire.com/auth/
+https://help.flywire.com/cdn-cgi/
+https://help.flywire.com/tickets
+https://help.flywire.com
+https://help.flywire.com/auth/v3/signin?role=end_user
+https://flywire.okta.com/app/zendesk/exkjtx4xuhdbYSiRc0x7/sso/saml?RelayState=https%3A%2F%2Fhelp.flywire.com%2Freports&brand_id=687529&SAMLRequest=hZFLb8IwEITv%2FIrI9yR2CAEsEhSBKkWiVQVtD70ZZxFR%2FUi9Do%2F%2B%2Boq0SPTQ%0A9ro7n2Z2djY%2FaRUcwGFjTU5YRMm8GMxQaNXysvN7s4b3DtAHJ60M8n6Rk84Z%0AbgU2yI3QgNxLvinvVzyJKG%2Bd9VZaRW6QvwmBCM431pCgWubkArhQsHGaptMs%0ApEzUYUq3NNxmSRZmVEKdTupsNK5JUCF2UBn0wvicJDTJQsZCNn1iQz4ccTp5%0AJcHL9bokoiQor2YLa7DT4DbgDo2E5%2FUqJ3vvW%2BRxvFPnY%2BMAu7a1zkcfYGrA%0At0haHQspATG%2BhCRFXxTvQ7jif3gW3%2Bq%2FW34QGqrlo1WNPAelUva4cCA85MS7%0ADkhwZ50W%2FvcGWcT6SVOHu17KQYtGlXXtAJHExZfrz3cWg08%3D%0A
+https://help.flywire.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.flywire.com%2Forganizations&role=end_user
+https://help.flywire.com/agent/admin/ticket_fields
+https://help.flywire.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.flywire.com%2Fsuspended_tickets&role=end_user
+https://help.flywire.com/hc/favicon
+https://help.flywire.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.flywire.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://help.flywire.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.flywire.com%2Ftags&role=end_user
+https://help.flywire.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fflywiresupport.zendesk.com&auth_origin=687529%2Ctrue%2Ctrue&brand_id=687529&locale=1&return_to=https%3A%2F%2Fhelp.flywire.com%2F&theme=hc
+https://help.flywire.com/auth/v3/signin?brand_id=687529&return_to=https%3A%2F%2Fhelp.flywire.com%2Ftheming&role=end_user
+https://flywire.okta.com/app/zendesk/exkjtx4xuhdbYSiRc0x7/sso/saml?RelayState=https%3A%2F%2Fhelp.flywire.com%2Ftickets&brand_id=687529&SAMLRequest=hZFLT8MwEITv%2FRWR706cpCmN1aSKWiFVKgi1wIGbcTZqhB%2FB6%2FTBr0cNVCoH%0A4Lo7n2Z2djY%2FahXswWFrTUHikJF5OZqh0KrjVe93ZgPvPaAPjloZ5MOiIL0z%0A3ApskRuhAbmXfFvdrXkSMt456620ilwhfxMCEZxvrSHBalmQM%2BBoxqYybcav%0ANBcC6JhlN1QwyOkkbaaQTfJM1ECCFWIPK4NeGF%2BQhCUTGsc0zh%2FjlKcZZ%2FkL%0ACZ4v1yUhI0F1MVtYg70GtwW3byU8bdYF2XnfIY%2BiRp0OrQPsu846H36AqQHf%0AQml1JKQExOgckpRDUXwI4cr%2F4Vl0rf9u%2BV5oWC0frGrlKaiUsoeFA%2BGhIN71%0AQIJb67TwvzcYh%2FEwaWvaDFIOWrSqqmsHiCQqv1x%2FvrMcfQI%3D%0A
+https://help.flywire.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.flywire.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://help.flywire.com/hc
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.flywire.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js

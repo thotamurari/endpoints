@@ -1,0 +1,56 @@
+https://www.dba.dk/map?*
+https://www.dba.dk/map/*
+https://www.dba.dk/profile*
+https://www.dba.dk/contact*
+https://www.dba.dk/report*
+https://www.dba.dk/globalsearchlander*
+https://www.dba.dk/favorite-frontend-api/*
+https://www.dba.dk/report/item/
+https://www.dba.dk/*?sort=
+https://www.dba.dk/*&sort=
+https://www.dba.dk/my-page
+https://www.dba.dk/privacy$
+https://www.dba.dk/backoffice
+https://www.dba.dk/notifications$
+https://www.dba.dk/create-item
+https://www.dba.dk/my-items
+https://www.dba.dk/my-reviews
+https://www.dba.dk/saved-searches
+https://www.dba.dk/messages
+https://www.dba.dk/favorites
+https://www.dba.dk/recommerce/buy/new
+https://www.dba.dk/min-dbadk
+https://www.dba.dk/mobility/
+https://www.dba.dk
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Freport%2Fitem%2F
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Frecommerce%2Fbuy%2Fnew
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fmy-reviews
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fmy-page
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Ffavorites
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fsaved-searches
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fmessages
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fmy-items
+[url] - [code-200] - https://www.dba.dk/auth/bundle/login-redirect-identity-sdk/main.js?cachebuster=27
+https://www.dba.dk/
+[url] - [code-200] - https://cdn.trackjs.com/agent/v3/latest/t.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.min.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.js
+[url] - [code-200] - https://static.finncdn.no/_c/polyfill/v2.0.0/polyfills.js
+[url] - [code-200] - https://static.finncdn.no/_c/cookie-whitelist/v1.0.22/clean.min.js
+[url] - [code-200] - https://log.medietall.no/analytics.js
+
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.js
+https://www.dba.dk/virksomheder
+[url] - [code-200] - https://assets.dba.dk/pkg/broadcast-podlet/1.0.62/main.js
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.min.js
+https://www.dba.dk/auth/login
+https://www.dba.dk/manifest.json
+[url] - [code-200] - https://assets.dba.dk/pkg/topbar/1.0.437/header.js
+[url] - [code-200] - https://www.dba.dk/sourcepoint/anonymous.js
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fnotifications
+https://www.dba.dk/auth/login?redirectUrl=https%3A%2F%2Fwww.dba.dk%2Fcreate-item%2Fstart
+[url] - [code-200] - https://assets.dba.dk/pkg/@warp-ds/elements/~2/index.js
+[url] - [code-200] - https://assets.dba.dk/pkg/map-podlet/1.0.848/index.js
+https://www.dba.dk/preference-sync
+[url] - [code-200] - https://static.pro.cmp.m10s.io/dist/retrieve.js
+[url] - [code-200] - https://static.pro.cmp.m10s.io/dist/index.js

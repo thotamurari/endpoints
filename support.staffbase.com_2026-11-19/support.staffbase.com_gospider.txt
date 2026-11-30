@@ -1,0 +1,94 @@
+https://support.staffbase.com/children
+https://support.staffbase.com/groups
+https://support.staffbase.com/organizations
+https://support.staffbase.com/requests
+https://support.staffbase.com/registration
+https://support.staffbase.com/plans
+https://support.staffbase.com/accounts
+https://support.staffbase.com/account
+https://support.staffbase.com/proxy
+https://support.staffbase.com/rules
+https://support.staffbase.com/tags
+https://support.staffbase.com/ticket_fields
+https://support.staffbase.com/reports
+https://support.staffbase.com/search
+https://support.staffbase.com/slas
+https://support.staffbase.com/integrations
+https://support.staffbase.com/users
+https://support.staffbase.com/suspended_tickets
+https://support.staffbase.com/events
+https://support.staffbase.com/console
+https://support.staffbase.com/requests/*/satisfaction/
+https://support.staffbase.com/hc/activity
+https://support.staffbase.com/hc/change_language/
+https://support.staffbase.com/hc/communities/public/topics/*?*filter=
+https://support.staffbase.com/hc/communities/public/questions$
+https://support.staffbase.com/hc/communities/public/questions?*filter=
+https://support.staffbase.com/hc/communities/public/questions/unanswered
+https://support.staffbase.com/hc/*/signin
+https://support.staffbase.com/hc/requests/
+https://support.staffbase.com/hc/*/requests/
+https://support.staffbase.com/hc/*/requests/new
+https://support.staffbase.com/hc/*/search
+https://support.staffbase.com/api/v2/help_center/*/articles/*/stats/view
+https://support.staffbase.com/api/v2/help_center/community/posts/*/stats/view
+https://support.staffbase.com/access/normal
+https://support.staffbase.com/access/sso_bypass
+https://support.staffbase.com/access/unauthenticated
+https://support.staffbase.com/theming
+https://support.staffbase.com/knowledge
+https://support.staffbase.com/access/
+https://support.staffbase.com/auth/
+https://support.staffbase.com/cdn-cgi/
+https://support.staffbase.com/tickets
+https://support.staffbase.com
+https://support.staffbase.com/auth/v3/signin?role=end_user
+https://support.staffbase.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fstaffbase-support.zendesk.com&auth_origin=821021%2Ctrue%2Ctrue&brand_id=821021&locale=1&return_to=https%3A%2F%2Fsupport.staffbase.com%2F&theme=hc
+https://support.staffbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.staffbase.com%2Fusers&role=end_user
+https://support.staffbase.com/agent/admin/ticket_fields
+https://support.staffbase.com/auth/v3/signin?brand_id=821021&return_to=https%3A%2F%2Fsupport.staffbase.com%2Ftheming&role=end_user
+https://support.staffbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.staffbase.com%2Fsuspended_tickets&role=end_user
+https://support.staffbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.staffbase.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.staffbase.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.staffbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.staffbase.com%2Forganizations&role=end_user
+https://support.staffbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.staffbase.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.staffbase.com/hc/favicon
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://support.staffbase.com/access/request_oauth?profile=facebook&brand_id=821021
+https://support.staffbase.com/auth/v3/_next/
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://support.staffbase.com/auth/v3/password/forgot?brand_id=821021&return_to=null&locale=en-us
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://support.staffbase.com/auth/v3/register?brand_id=821021&return_to=null&locale=en-us
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+https://support.staffbase.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.staffbase.com/auth/v3/_next/image
+https://support.staffbase.com/auth/v3/api/v1/login/magic
+[url] - [code-200] - https://support.staffbase.com/api/v2/users/me.json
+https://support.staffbase.com/mobile/redirect
+https://support.staffbase.com/access/login
+https://support.staffbase.com/auth/v3/password/forgot
+https://support.staffbase.com/auth/v3/signin
+[url] - [code-200] - https://support.staffbase.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://support.staffbase.com/
+https://support.staffbase.com/mobile/switcher?is_mobile=false
+https://support.staffbase.com/404
+https://support.staffbase.com/_next/image
+https://support.staffbase.com/500
+https://support.staffbase.com/auth/v3/api/v1/password/forgot
+https://support.staffbase.com/auth/v3/register
+https://support.staffbase.com/#?
+https://support.staffbase.com/password/validate_password

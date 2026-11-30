@@ -1,0 +1,100 @@
+https://apps.wso2.com
+https://apps.wso2.com/manifest.json
+[url] - [code-200] - https://apps.wso2.com/assets/index-c5qrG_9A.js
+[url] - [code-200] - https://apps.wso2.com/config.js
+
+https://apps.wso2.com/assets/lazy.action
+https://apps.wso2.com/admin
+https://apps.wso2.com/RTKQ/skipToken
+[url] - [code-200] - https://apps.wso2.com/assets/assets/AppCard-Cj_loURf.js
+https://apps.wso2.com/react-router/dom
+https://apps.wso2.com/lazy.action
+https://apps.wso2.com/app/fetchUserApps
+https://apps.wso2.com/apps/upsertAppFavourite
+https://apps.wso2.com/app/fetchApps
+https://apps.wso2.com/assets/tag/createTags
+https://apps.wso2.com/pending
+[url] - [code-200] - https://apps.wso2.com/Profile-D56aAuHg.js
+https://apps.wso2.com/employees
+https://apps.wso2.com/multipart/form-data
+https://apps.wso2.com/fulfilled
+https://apps.wso2.com/apps/createApp
+https://apps.wso2.com/assets/MM/DD/YYYY
+https://apps.wso2.com/app-config
+https://apps.wso2.com/themes
+https://apps.wso2.com/tags
+https://apps.wso2.com/tag/fetchGroups
+[url] - [code-200] - https://apps.wso2.com/Home-BSoNs4iu.js
+https://apps.wso2.com/app/updateApp
+https://apps.wso2.com/a/b
+[url] - [code-200] - https://apps.wso2.com/assets/Favourite-D4cT8d3a.js
+[url] - [code-200] - https://apps.wso2.com/assets/assets/Chip-CYC5SDM7.js
+https://apps.wso2.com/user-groups
+https://apps.wso2.com/application/javascript
+https://apps.wso2.com/assets/text/plain
+[url] - [code-200] - https://apps.wso2.com/assets/AppCard-Cj_loURf.js
+https://apps.wso2.com/rejected
+https://apps.wso2.com/assets/application/x-www-form-urlencoded
+[url] - [code-200] - https://apps.wso2.com/assets/TabsPage-BMet33k2.js
+[url] - [code-200] - https://apps.wso2.com/assets/Chip-CYC5SDM7.js
+[url] - [code-200] - https://apps.wso2.com/Favourite-D4cT8d3a.js
+[url] - [code-200] - https://apps.wso2.com/assets/Admin-Bid2-a07.js
+https://apps.wso2.com/tag/createTags
+https://apps.wso2.com/assets/react-router/dom
+https://apps.wso2.com/a/i
+https://apps.wso2.com/assets/tag/fetchGroups
+https://apps.wso2.com/text/plain
+[url] - [code-200] - https://apps.wso2.com/assets/assets/Favourite-D4cT8d3a.js
+https://apps.wso2.com/
+[url] - [code-200] - https://apps.wso2.com/assets/assets/Help-CibQ32cO.js
+https://apps.wso2.com/help
+https://apps.wso2.com/assets/application/json
+[url] - [code-200] - https://apps.wso2.com/Admin-Bid2-a07.js
+https://apps.wso2.com/apps
+https://apps.wso2.com/application/x-www-form-urlencoded
+https://apps.wso2.com/assets/multipart/form-data
+[url] - [code-200] - https://apps.wso2.com/assets/assets/Home-BSoNs4iu.js
+https://apps.wso2.com/assets/user/getUserInfo
+https://apps.wso2.com/assets/auth/loadPrivileges
+[url] - [code-200] - https://apps.wso2.com/assets/assets/Profile-D56aAuHg.js
+https://apps.wso2.com/assets/tag/fetchTags
+https://apps.wso2.com/user-info
+https://apps.wso2.com/tag/fetchTags
+[url] - [code-200] - https://apps.wso2.com/Help-CibQ32cO.js
+https://apps.wso2.com/assets/application/javascript
+https://apps.wso2.com/assets/appConfig/fetchAppConfig
+[url] - [code-200] - https://apps.wso2.com/assets/Home-BSoNs4iu.js
+https://apps.wso2.com/user/getUserInfo
+[url] - [code-200] - https://apps.wso2.com/assets/assets/TabsPage-BMet33k2.js
+https://apps.wso2.com/assets/apps/upsertAppFavourite
+[url] - [code-200] - https://apps.wso2.com/assets/Help-CibQ32cO.js
+https://apps.wso2.com/favourites
+https://apps.wso2.com/assets/apps/createApp
+https://apps.wso2.com/auth/loadPrivileges
+https://apps.wso2.com/assets/app/fetchUserApps
+https://apps.wso2.com/assets/RTKQ/skipToken
+https://apps.wso2.com/appConfig/fetchAppConfig
+https://apps.wso2.com/application/json
+https://apps.wso2.com/assets/app/fetchApps
+[url] - [code-200] - https://apps.wso2.com/assets/assets/Admin-Bid2-a07.js
+[url] - [code-200] - https://apps.wso2.com/assets/Profile-D56aAuHg.js
+https://apps.wso2.com/profile
+https://apps.wso2.com/MM/DD/YYYY
+https://apps.wso2.com/assets/app/updateApp
+[url] - [code-200] - https://apps.wso2.com/index-c5qrG_9A.js
+[url] - [code-200] - https://apps.wso2.com/AppCard-Cj_loURf.js
+[url] - [code-200] - https://apps.wso2.com/Chip-CYC5SDM7.js
+[url] - [code-200] - https://apps.wso2.com/TabsPage-BMet33k2.js
+https://apps.wso2.com/mod
+https://apps.wso2.com/assets/application/xml
+https://apps.wso2.com/assets/text/xml
+https://apps.wso2.com/text/xml
+https://apps.wso2.com/assets/text/css
+https://apps.wso2.com/.source+
+https://apps.wso2.com/inputs/outputs
+https://apps.wso2.com/assets/text/html
+https://apps.wso2.com/assets/inputs/outputs
+https://apps.wso2.com/README.md
+https://apps.wso2.com/text/css
+https://apps.wso2.com/text/html
+https://apps.wso2.com/application/xml

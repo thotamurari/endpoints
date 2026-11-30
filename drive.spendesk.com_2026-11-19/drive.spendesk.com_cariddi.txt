@@ -1,0 +1,4 @@
+https://drive.spendesk.com/robots.txt
+https://drive.spendesk.com/
+https://drive.spendesk.com/sitemap.xml
+[ continue - OpenRedir SSRF ]  in https://www.google.com/a/spendesk.com/ServiceLogin?service=wise&passive=1209600&osid=1&continue=https://drive.google.com/a/spendesk.com/&followup=https://drive.google.com/a/spendesk.com/&faa=1

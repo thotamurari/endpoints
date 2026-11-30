@@ -1,0 +1,18 @@
+https://perform.isaca.org/*/confirmation
+https://perform.isaca.org/*/pricing
+https://perform.isaca.org/act/*
+https://perform.isaca.org/ocl/*
+https://perform.isaca.org/purchase/
+https://perform.isaca.org/purchases/
+https://perform.isaca.org/signup
+https://perform.isaca.org/sso/*
+https://perform.isaca.org/thank-you
+https://perform.isaca.org/groupon
+https://perform.isaca.org/no-enrollments
+https://perform.isaca.org/status
+https://perform.isaca.org
+[aws-s3] - wmx-api-production.s3.amazonaws.com
+https://perform.isaca.org/api/v1/branding/branding?
+[aws-s3] - //s3.amazonaws.com/wmx-api-production
+https://perform.isaca.org/logout
+[url] - [code-200] - https://d2to8dvdqb8lhi.cloudfront.net/marketing/assets/application-d15d8c394e07b3681c89cd3ac00b5eca002e78fe4a844b5d7b673d62587b5eeb.js

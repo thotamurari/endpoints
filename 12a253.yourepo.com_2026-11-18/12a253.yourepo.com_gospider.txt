@@ -1,0 +1,10 @@
+https://12a253.yourepo.com/
+https://12a253.yourepo.com/.well-known/
+https://12a253.yourepo.com/Release
+https://12a253.yourepo.com/cgi-bin
+https://12a253.yourepo.com/payment_endpoint
+https://12a253.yourepo.com/*.inc$
+https://12a253.yourepo.com/*.cgi
+https://12a253.yourepo.com/*.bz2$
+https://12a253.yourepo.com/*.deb$
+https://12a253.yourepo.com

@@ -1,0 +1,93 @@
+https://my.eur.nl
+https://my.eur.nl/core/*.css$
+https://my.eur.nl/core/*.css?
+https://my.eur.nl/core/*.js$
+https://my.eur.nl/core/*.js?
+https://my.eur.nl/core/*.avif
+https://my.eur.nl/core/*.gif
+https://my.eur.nl/core/*.jpg
+https://my.eur.nl/core/*.jpeg
+https://my.eur.nl/core/*.png
+https://my.eur.nl/core/*.svg
+https://my.eur.nl/core/*.webp
+https://my.eur.nl/profiles/*.css$
+https://my.eur.nl/profiles/*.css?
+https://my.eur.nl/profiles/*.js$
+https://my.eur.nl/profiles/*.js?
+https://my.eur.nl/profiles/*.avif
+https://my.eur.nl/profiles/*.gif
+https://my.eur.nl/profiles/*.jpg
+https://my.eur.nl/profiles/*.jpeg
+https://my.eur.nl/profiles/*.png
+https://my.eur.nl/profiles/*.svg
+https://my.eur.nl/profiles/*.webp
+https://my.eur.nl/core/
+https://my.eur.nl/profiles/
+https://my.eur.nl/README.md
+https://my.eur.nl/composer/Metapackage/README.txt
+https://my.eur.nl/composer/Plugin/ProjectMessage/README.md
+https://my.eur.nl/composer/Plugin/Scaffold/README.md
+https://my.eur.nl/composer/Plugin/VendorHardening/README.txt
+https://my.eur.nl/composer/Template/README.txt
+https://my.eur.nl/modules/README.txt
+https://my.eur.nl/sites/README.txt
+https://my.eur.nl/themes/README.txt
+https://my.eur.nl/admin/
+https://my.eur.nl/comment/reply/
+https://my.eur.nl/filter/tips
+https://my.eur.nl/node/add/
+https://my.eur.nl/search/
+https://my.eur.nl/search
+https://my.eur.nl/search?
+https://my.eur.nl/zoeken?
+https://my.eur.nl/zoeken
+https://my.eur.nl/?f=
+https://my.eur.nl/*?f%5B0%5D=
+https://my.eur.nl/user/register
+https://my.eur.nl/user/password
+https://my.eur.nl/user/login
+https://my.eur.nl/user/logout
+https://my.eur.nl/media/oembed
+https://my.eur.nl/*/media/oembed
+https://my.eur.nl/index.php/admin/
+https://my.eur.nl/index.php/comment/reply/
+https://my.eur.nl/index.php/filter/tips
+https://my.eur.nl/index.php/node/add/
+https://my.eur.nl/index.php/search/
+https://my.eur.nl/index.php/search
+https://my.eur.nl/index.php/search?
+https://my.eur.nl/index.php/zoeken?
+https://my.eur.nl/index.php/zoeken
+https://my.eur.nl/index.php/?f=
+https://my.eur.nl/index.php/*?f%5B0%5D=
+https://my.eur.nl/index.php/user/password
+https://my.eur.nl/index.php/user/register
+https://my.eur.nl/index.php/user/login
+https://my.eur.nl/index.php/user/logout
+https://my.eur.nl/index.php/media/oembed
+https://my.eur.nl/index.php/*/media/oembed
+https://my.eur.nl/en/user/password
+https://my.eur.nl/en/user/@url
+https://my.eur.nl/en/privacy-statement-erasmus-university-rotterdam-eur
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.js
+https://my.eur.nl/en/node/16683
+[url] - [code-200] - https://my.eur.nl/sites/myeur/files/js/js_Q7s8Sbn0BerlwGXSc9P-ciiYjuzpg2bhHHoM9BoIQSc.js?scope=header&delta=0&language=en&theme=myeur&include=eJx1klGSwyAIhi-U1CM5RKmh0eAgZre3X5p2u5md9EFFPvxBFMgB-ZR5gjzAqjSxutd6ubKUIbBUFlB0gUvlFVdtFwjmjsTrOY4EmdM5q1x5QzmHTXu8P_YgeIjAjGXnG0XkI-hHoStlRRmVU8rH4xUSWmKbR_y2iBXymGld2nmMYLN6Gm0fNFoQzvkDswInkHO4EX6ZV8cZKc16CGoqPWi3zNZ0thIHu5kPVoVd2z-6QuwsL1V9EV4Iq7B7Wz5p8WHGsPye7k25uDCziZiG5Wl-EooJdx5BIcMdxeH2aO7uTMK9Nvdmu7OiNLamUQO1N3f_9sMVgrNxsXG0fc090R8uIMut-RDXodxN1z2_3XhrP-qR_Tc
+https://my.eur.nl/en
+[url] - [code-200] - https://my.eur.nl/sites/myeur/files/js/js_oBBGm1ov2z62hBG_5BAnQJ-W6kxPe3iPovl23721snQ.js?scope=footer&delta=3&language=en&theme=myeur&include=eJx1klGSwyAIhi-U1CM5RKmh0eAgZre3X5p2u5md9EFFPvxBFMgB-ZR5gjzAqjSxutd6ubKUIbBUFlB0gUvlFVdtFwjmjsTrOY4EmdM5q1x5QzmHTXu8P_YgeIjAjGXnG0XkI-hHoStlRRmVU8rH4xUSWmKbR_y2iBXymGld2nmMYLN6Gm0fNFoQzvkDswInkHO4EX6ZV8cZKc16CGoqPWi3zNZ0thIHu5kPVoVd2z-6QuwsL1V9EV4Iq7B7Wz5p8WHGsPye7k25uDCziZiG5Wl-EooJdx5BIcMdxeH2aO7uTMK9Nvdmu7OiNLamUQO1N3f_9sMVgrNxsXG0fc090R8uIMut-RDXodxN1z2_3XhrP-qR_Tc
+[url] - [code-200] - https://my.eur.nl/sites/myeur/files/js/js_8wR8Sb-N35lEEj9YufIJFkWxzdnTirY7cMZFXzL7WIc.js?scope=header&delta=2&language=en&theme=myeur&include=eJx1klGSwyAIhi-U1CM5RKmh0eAgZre3X5p2u5md9EFFPvxBFMgB-ZR5gjzAqjSxutd6ubKUIbBUFlB0gUvlFVdtFwjmjsTrOY4EmdM5q1x5QzmHTXu8P_YgeIjAjGXnG0XkI-hHoStlRRmVU8rH4xUSWmKbR_y2iBXymGld2nmMYLN6Gm0fNFoQzvkDswInkHO4EX6ZV8cZKc16CGoqPWi3zNZ0thIHu5kPVoVd2z-6QuwsL1V9EV4Iq7B7Wz5p8WHGsPye7k25uDCziZiG5Wl-EooJdx5BIcMdxeH2aO7uTMK9Nvdmu7OiNLamUQO1N3f_9sMVgrNxsXG0fc090R8uIMut-RDXodxN1z2_3XhrP-qR_Tc
+
+[url] - [code-200] - https://my.eur.nl/modules/custom/eur_consent_studio/js/banner.js?toq1k1
+[url] - [code-200] - https://my.eur.nl/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+https://my.eur.nl/en/comparestudy
+[url] - [code-200] - https://my.eur.nl/core/assets/vendor/jquery/jquery.js?v=4.0.0
+https://my.eur.nl/sites/myeur/files/js/application/json
+https://my.eur.nl/application/json
+https://my.eur.nl/core/assets/vendor/jquery/text/xml
+https://my.eur.nl/text/xml
+https://my.eur.nl/text/html
+https://my.eur.nl/core/assets/vendor/jquery/text/plain
+https://my.eur.nl/core/assets/vendor/jquery/text/html
+https://my.eur.nl/text/plain
+https://my.eur.nl/application/x-www-form-urlencoded
+https://my.eur.nl/core/assets/vendor/jquery/application/x-www-form-urlencoded

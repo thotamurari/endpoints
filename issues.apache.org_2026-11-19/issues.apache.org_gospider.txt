@@ -1,0 +1,71 @@
+https://issues.apache.org
+https://issues.apache.org/
+https://issues.apache.org/bugzilla/
+https://issues.apache.org/SpamAssassin/
+https://issues.apache.org/ooo/
+https://issues.apache.org/jira/issues/
+https://issues.apache.org/jira/osd.jsp
+https://issues.apache.org/jira/secure/CreateSubTaskIssue!default.jspa?parentIssueId={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/Dashboard.jspa
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib.js
+
+https://issues.apache.org/jira/secure/AddComment!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/MoveIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/AboutPage.jspa
+https://issues.apache.org/jira/secure/RankBottom.jspa?issueId={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/AboutPage.jspa/secure/AboutPage.jspa
+https://issues.apache.org/jira/secure/ViewKeyboardShortcuts!default.jspa
+[url] - [code-200] - https://issues.apache.org/jira/s/1b7de574adf1e90fdadb2cb42620e62f-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-banner-component/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-banner-component.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://issues.apache.org/jira/secure/AssignIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/AttachFile!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/SelectUpdateIssueCommentTextAction!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/login.jsp?os_destination=%2Fissues%2F
+https://issues.apache.org/jira/secure/VoteOrWatchIssue.jspa?atl_token=A5KQ-2QAV-T4JA-FDED_1900536cd8e194aec38a27f32b7013203ade5b00_lout&id={0}&watch=watch&returnUrl=/secure/issues
+[url] - [code-200] - https://issues.apache.org/jira/s/c9099841bfd0bb0af59530ec2ba2bbff-CDN/-vkcwa2/10030026/lmwi1i/af8eae3c0252a35795acb1b47c04186b/_/download/contextbatch/js/atl.global,-_super/batch.js?locale=en-UK&plugins.jquery.migrate.not.load=false
+https://issues.apache.org/jira/secure/ShowAttachScreenshotFormAction!default.jspa?id={0}&returnUrl=/secure/issues
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+https://issues.apache.org/jira/secure/SelectUpdateIssueCommentVisibilityAction!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/ViewVoters!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/VoteOrWatchIssue.jspa?atl_token=A5KQ-2QAV-T4JA-FDED_1900536cd8e194aec38a27f32b7013203ade5b00_lout&id={0}&vote=unvote&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/DeleteIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/BulkMoveAttachments.jspa?parentIssueId=${issue.id}&projectKey=${issue.project.key}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/ConvertIssue.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/SelectUpdateIssueCommenterAction!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/EditIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/VoteOrWatchIssue.jspa?atl_token=A5KQ-2QAV-T4JA-FDED_1900536cd8e194aec38a27f32b7013203ade5b00_lout&id={0}&vote=vote&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/RankTop.jspa?issueId={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/VoteOrWatchIssue.jspa?atl_token=A5KQ-2QAV-T4JA-FDED_1900536cd8e194aec38a27f32b7013203ade5b00_lout&id={0}&watch=unwatch&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/BulkCopyAttachments.jspa?parentIssueId=${issue.id}&projectKey=${issue.project.key}&returnUrl=/secure/issues
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js?plugins.jquery.migrate.not.load=false
+https://issues.apache.org/jira/secure/CreateIssue!default.jspa
+https://issues.apache.org/jira/secure/CreateWorklog!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/ConvertSubTask.jspa?id={0}&returnUrl=/secure/issues
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+https://issues.apache.org/jira/secure/CloneIssueDetails!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/FindOnBoard.jspa?issueId={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/ManageWatchers!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/MyJiraHome.jspa
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib/banner/tzdetect-banner-init.js
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/1.0/_/download/batch/jira.webresources:auto-theme-handler/jira.webresources:auto-theme-handler.js
+https://issues.apache.org/jira/secure/SelectDeleteIssueCommentAction!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/DeleteAttachAction!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/LinkJiraIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/MoveSubTaskChooseOperation!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/AssignIssue.jspa?atl_token=A5KQ-2QAV-T4JA-FDED_1900536cd8e194aec38a27f32b7013203ade5b00_lout&id={0}&&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/ArchiveIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/secure/credits/AroundTheWorld!default.jspa
+https://issues.apache.org/jira/secure/EditLabels!default.jspa?id={0}&returnUrl=/secure/issues
+https://issues.apache.org/jira/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.apache.org%2Fjira%2Fs
+[url] - [code-200] - https://issues.apache.org/jira/s/b08b93481543593e903fea1023cf8f59-CDN/-vkcwa2/10030026/lmwi1i/4f14f7bfacec02544027e8dd71a1fde1/_/download/contextbatch/js/_super,-flush-app-header-early-inline-resources,-jira.filter.deletion.warning:styles,-jira.webresources:auto-theme-handler,-jira.webresources:event-deferrer,-jira.webresources:resource-phase-checkpoint-init/batch.js?i18n-function-namespace-disabled=false&locale=en-UK&plugins.jquery.migrate.not.load=false
+https://issues.apache.org/jira
+https://issues.apache.org/jira/secure/BrowseProjects.jspa
+[url] - [code-200] - https://issues.apache.org/jira/s/1b7de574adf1e90fdadb2cb42620e62f-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-banner-component/banner/tzdetect-banner.js
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib/banner/banner/tzdetect-banner-init.js
+https://issues.apache.org/jira/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.apache.org%2Fjira%2Fmoment
+[url] - [code-200] - https://issues.apache.org/jira/s/1b7de574adf1e90fdadb2cb42620e62f-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-banner-component/banner/tzdetect-banner-templates.js
+https://issues.apache.org/jira/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.apache.org%2Fjira%2Fcalendar%2Flocalisation-moment
+https://issues.apache.org/jira/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.apache.org%2Fjira%2Flibs%2Fcalendar
+https://issues.apache.org/jira/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.apache.org%2Fjira%2Futil%2Flogger
+https://issues.apache.org/jira/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.apache.org%2Fjira%2Fflag
+[url] - [code-200] - https://issues.apache.org/jira/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-vkcwa2/10030026/lmwi1i/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib/banner/banner/banner/tzdetect-banner-init.js

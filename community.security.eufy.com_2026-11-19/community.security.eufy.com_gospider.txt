@@ -1,0 +1,17 @@
+https://community.security.eufy.com/
+https://community.security.eufy.com/admin/
+https://community.security.eufy.com/auth/
+https://community.security.eufy.com/assets/js/browser-update*.js
+https://community.security.eufy.com/email/
+https://community.security.eufy.com/session
+https://community.security.eufy.com/user-api-key
+https://community.security.eufy.com/*?api_key*
+https://community.security.eufy.com/*?*api_key*
+https://community.security.eufy.com/badges
+https://community.security.eufy.com/my
+https://community.security.eufy.com/search
+https://community.security.eufy.com/tag/*/l
+https://community.security.eufy.com/g
+https://community.security.eufy.com/t/*/*.rss
+https://community.security.eufy.com/c/*.rss
+https://community.security.eufy.com

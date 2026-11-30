@@ -1,0 +1,13 @@
+https://mathem.se/*/?*filter_*
+https://mathem.se/*/cart/partial/
+https://mathem.se/*/cart/products/
+https://mathem.se/*/cart/toggle/
+https://mathem.se/*/delivery/ajax/delivery-availability/
+https://mathem.se/*/recipes/*/print/
+https://mathem.se/*/shopping-lists/ajax/0/products/
+https://mathem.se/*/shopping-lists/ajax/new/
+https://mathem.se/*/support/product-suggestion/
+https://mathem.se/*/user/login/?
+https://mathem.se/*/user/verify/?
+https://mathem.se/
+https://www.mathem.se/se/

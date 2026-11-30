@@ -1,0 +1,97 @@
+https://support.vtex.com/children
+https://support.vtex.com/groups
+https://support.vtex.com/organizations
+https://support.vtex.com/requests
+https://support.vtex.com/registration
+https://support.vtex.com/plans
+https://support.vtex.com/accounts
+https://support.vtex.com/account
+https://support.vtex.com/proxy
+https://support.vtex.com/rules
+https://support.vtex.com/tags
+https://support.vtex.com/ticket_fields
+https://support.vtex.com/reports
+https://support.vtex.com/search
+https://support.vtex.com/slas
+https://support.vtex.com/integrations
+https://support.vtex.com/users
+https://support.vtex.com/suspended_tickets
+https://support.vtex.com/events
+https://support.vtex.com/console
+https://support.vtex.com/requests/*/satisfaction/
+https://support.vtex.com/hc/activity
+https://support.vtex.com/hc/change_language/
+https://support.vtex.com/hc/communities/public/topics/*?*filter=
+https://support.vtex.com/hc/communities/public/questions$
+https://support.vtex.com/hc/communities/public/questions?*filter=
+https://support.vtex.com/hc/communities/public/questions/unanswered
+https://support.vtex.com/hc/*/signin
+https://support.vtex.com/hc/requests/
+https://support.vtex.com/hc/*/requests/
+https://support.vtex.com/hc/*/requests/new
+https://support.vtex.com/hc/*/search
+https://support.vtex.com/api/v2/help_center/*/articles/*/stats/view
+https://support.vtex.com/api/v2/help_center/community/posts/*/stats/view
+https://support.vtex.com/access/normal
+https://support.vtex.com/access/sso_bypass
+https://support.vtex.com/access/unauthenticated
+https://support.vtex.com/theming
+https://support.vtex.com/knowledge
+https://support.vtex.com/access/
+https://support.vtex.com/auth/
+https://support.vtex.com/cdn-cgi/
+https://support.vtex.com/tickets
+https://support.vtex.com
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Forganizations&role=end_user
+https://support.vtex.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fvtexhelp.zendesk.com&auth_origin=144968%2Ctrue%2Ctrue&brand_id=144968&locale=1&return_to=https%3A%2F%2Fsupport.vtex.com%2F&theme=hc
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Fsuspended_tickets&role=end_user
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Frules&role=end_user
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Fusers&role=end_user
+https://support.vtex.com/auth/v3/signin?role=end_user
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Ftickets&role=agent
+https://support.vtex.com/agent/admin/ticket_fields
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Ftags&role=end_user
+https://support.vtex.com/auth/v3/signin?brand_id=144968&return_to=https%3A%2F%2Fsupport.vtex.com%2Ftheming&role=end_user
+https://support.vtex.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.vtex.com%2Freports&role=agent
+https://support.vtex.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.vtex.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://support.vtex.com/auth/v3/password/forgot?brand_id=144968&return_to=null&locale=en-us
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://support.vtex.com/auth/v3/register?brand_id=144968&return_to=null&locale=en-us
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://support.vtex.com/auth/v3/password/forgot?brand_id=144968&return_to=https%253A%252F%252Fsupport.vtex.com%252Ftickets%253Fbrand_id%253D144968&locale=en-us
+https://support.vtex.com/auth/v3/password/forgot?brand_id=144968&return_to=https%253A%252F%252Fsupport.vtex.com%252Freports%253Fbrand_id%253D144968&locale=en-us
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+https://support.vtex.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.vtex.com/auth/v3/_next/
+https://support.vtex.com/auth/v3/_next/image
+[url] - [code-200] - https://support.vtex.com/api/v2/users/me.json
+https://support.vtex.com/mobile/redirect
+https://support.vtex.com/auth/v3/api/v1/login/magic
+https://support.vtex.com/access/login
+https://support.vtex.com/auth/v3/password/forgot
+https://support.vtex.com/auth/v3/signin
+[url] - [code-200] - https://support.vtex.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://support.vtex.com/mobile/switcher?is_mobile=false
+https://support.vtex.com/
+https://support.vtex.com/_next/image
+https://support.vtex.com/500
+https://support.vtex.com/404
+https://support.vtex.com/auth/v3/register
+https://support.vtex.com/auth/v3/api/v1/password/forgot
+https://support.vtex.com/password/validate_password
+https://support.vtex.com/#?

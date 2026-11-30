@@ -1,0 +1,81 @@
+https://cricket.zendesk.com/children
+https://cricket.zendesk.com/groups
+https://cricket.zendesk.com/organizations
+https://cricket.zendesk.com/requests
+https://cricket.zendesk.com/registration
+https://cricket.zendesk.com/plans
+https://cricket.zendesk.com/accounts
+https://cricket.zendesk.com/account
+https://cricket.zendesk.com/proxy
+https://cricket.zendesk.com/rules
+https://cricket.zendesk.com/tags
+https://cricket.zendesk.com/ticket_fields
+https://cricket.zendesk.com/reports
+https://cricket.zendesk.com/search
+https://cricket.zendesk.com/slas
+https://cricket.zendesk.com/integrations
+https://cricket.zendesk.com/users
+https://cricket.zendesk.com/suspended_tickets
+https://cricket.zendesk.com/events
+https://cricket.zendesk.com/console
+https://cricket.zendesk.com/requests/*/satisfaction/
+https://cricket.zendesk.com/hc/activity
+https://cricket.zendesk.com/hc/change_language/
+https://cricket.zendesk.com/hc/communities/public/topics/*?*filter=
+https://cricket.zendesk.com/hc/communities/public/questions$
+https://cricket.zendesk.com/hc/communities/public/questions?*filter=
+https://cricket.zendesk.com/hc/communities/public/questions/unanswered
+https://cricket.zendesk.com/hc/*/signin
+https://cricket.zendesk.com/hc/requests/
+https://cricket.zendesk.com/hc/*/requests/
+https://cricket.zendesk.com/hc/*/requests/new
+https://cricket.zendesk.com/hc/*/search
+https://cricket.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://cricket.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://cricket.zendesk.com/access/normal
+https://cricket.zendesk.com/access/sso_bypass
+https://cricket.zendesk.com/access/unauthenticated
+https://cricket.zendesk.com/theming
+https://cricket.zendesk.com/knowledge
+https://cricket.zendesk.com/access/
+https://cricket.zendesk.com/auth/
+https://cricket.zendesk.com/cdn-cgi/
+https://cricket.zendesk.com/tickets
+https://cricket.zendesk.com
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Fusers&brand_id=360002545531&SAMLRequest=fZHNbsIwEITvPEXkuxM7ogQsEhSBKkWiVQVtD70ZexER%2FqFeh9I%2BfUVaJHoo%0A1935NLsz09nJmuQIAVvvSsJTRmbVYIrSmoOou7hzK3jvAGNyssah6Bcl6YIT%0AXmKLwkkLKKIS6%2FphKfKUiUPw0StvyBVym5CIEGLrHUmaRUnOQKCTgo23ajOm%0AWkugw4nWdDwCoEqz4YazYlRITZIGsYPGYZQuliRn%2BYhyTvnkmRWC34kheyPJ%0A6%2BW7PGUkqS9mc%2B%2BwsxDWEI6tgpfVsiS7GA8oskyFVu0hpl%2FgNOA%2BVd5mUilA%0AzM7XkapPSPTuobpBTbNr4W%2Buj9JCs3jyplWfSW2M%2F5gHkBFKEkMHJLn3wcr4%0Af2Y85f2k1XTbSwVY2Zpa6wCIJKt%2BXP8WWA2%2BAQ%3D%3D%0A
+https://cricket.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcricket.zendesk.com&auth_origin=360002545531%2Cfalse%2Ctrue&brand_id=360002545531&locale=1277&return_to=https%3A%2F%2Fcricket.zendesk.com%2F&theme=hc
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Ftickets&brand_id=360002545531&SAMLRequest=fZHNbsIwEITvPIXluxM7BSIsEhSBKkWiVQVtD70ZZxER%2FqFeh9I%2BfUVaJHoo%0A1935NLsz09nJGnKEgK13BRUJp7NyMEVlzUFWXdy5Fbx3gJGcrHEo%2B0VBu%2BCk%0AV9iidMoCyqjlunpYyizh8hB89NobeoXcJhQihNh6R0m9KOgZCEyIkd7kmWDN%0A3WTDhnojmBrlig3HMBH5lo8V31JSI3ZQO4zKxYJmPBszIZiYPPNcipEc8jdK%0AXi%2FfZQmnpLqYzb3DzkJYQzi2Gl5Wy4LuYjygTFMdWr2HmHyBawD3ifY2VVoD%0AYnq%2BjpZ9QrJ3D%2BUNappeC39zfVQW6sWTN63%2BJJUx%2FmMeQEUoaAwdUHLvg1Xx%0A%2F8xEIvpJ27BtL5VgVWuqpgmASNPyx%2FVvgeXgGw%3D%3D%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Fsuspended_tickets&brand_id=360002545531&SAMLRequest=fZFLb8IwEITv%2FArLdydxCC%2BLBEWgSki0qqDtoTfjbIWFH9TrUNpfX5EWiR7K%0AdXc%2Bze7MdHayhhwhoPaupDzJ6KzqTVFacxB1G3duDe8tYCQnaxyKblHSNjjh%0AJWoUTlpAEZXY1PcrkSeZOAQfvfKGXiG3CYkIIWrvKFkuSnoGAlO52spBIVkD%0AasiKYjtkMhs3bMS5gvFEFf3%2BlpIlYgtLh1G6WNI8y4eMc8YnT9lI8IEo%2BCsl%0AL5fv8iSjpL6Yzb3D1kLYQDhqBc%2FrVUl3MR5QpKkKWu0hJl%2FgGsB9orxNpVKA%0AmJ6vo1WXkOjcQ3WDmqbXwt9cH6SF5eLRG60%2BSW2M%2F5gHkBFKGkMLlNz5YGX8%0APzOe8G6iG%2FbWSQVYqU3dNAEQaVr9uP4tsOp9Aw%3D%3D%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Forganizations&brand_id=360002545531&SAMLRequest=fZHNbsIwEITvPEXku5M4BEIsEhSBKkWiVQVtD71ZziIs%2FEO9DqV9%2Boq0leih%0AXHfn0%2BzOzBdno6MTeFTOVoTFKVnUozkKo4%2B86cPebuCtBwzR2WiLfFhUpPeW%0AO4EKuRUGkAfJt839mmdxyo%2FeBSedJlfIbUIggg%2FKWRK1q4pcAE%2FHErqsmDBa%0AlpDTvCtzOitKoJ2YFum4E7uZmJCoReyhtRiEDRXJ0mxKGaOsfEoLziY8T19J%0A9PL7XRanJGp%2BzZbOYm%2FAb8GflITnzboi%2BxCOyJNEeiUPEOJPsB3gIZbOJEJK%0AQEwu15F6SIgP7r6%2BQc2Ta%2BFPrg%2FCQLt6dFrJj6jR2r0vPYgAFQm%2BBxLdOW9E%0A%2BD8zFrNhojq6G6QcjFC66ToPiCSpv13%2FFliPvgA%3D%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Ftheming&brand_id=360002545531&SAMLRequest=fZHBbsIwEETvfIXlexI7hAIWCYpAlSLRqoK2h96MsxEWsU29DqX9%2Boq0SPRQ%0ArrvzNLszs%2FnJtOQIHrWzOeUxo%2FNiMENp2oMou7Cza3jvAAM5mdai6Bc57bwV%0ATqJGYaUBFEGJTfmwEmnMxMG74JRr6RVym5CI4IN2lpJqmdMz4KNmMp7IUV1H%0A46yZRlnNhtF2qCCSLGOsHkLDtxNKKsQOKotB2pDTlKV3EecRnz6zseAjkfE3%0ASl4v36Uxo6S8mC2cxc6A34A%2FagUv61VOdyEcUCSJ8lrtIcRfYGvAfaycSaRS%0AgJicr6NFn5Do3X1xg5ol18LfXB%2BlgWr55FqtPknZtu5j4UEGyGnwHVBy77yR%0A4f%2FMeMz7ia6jppcKMFK3ZV17QKRJ8eP6t8Bi8A0%3D%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com&brand_id=360002545531&SAMLRequest=fZFLb8IwEITv%2FArL9zwcCKgWCYpAlSLRqoK2h94cZyMs%2FKBeh9L%2B%2Boq0SPRQ%0ArrvzaXZn5ouT0eQIHpWzBWVxShflaI7C6AOv%2BrCzG3jvAQM5GW2RD4uC9t5y%0AJ1Aht8IA8iD5tnpY8yxO%2BcG74KTT9Aq5TQhE8EE5S0m9KugZ8BFrmik0WRt1%0A43QcTfIWoiZvRJR3sxkb56nosgklNWIPtcUgbCholmbTiLGI3T2nM85yPmFv%0AlLxevsvilJLqYrZ0FnsDfgv%2BqCS8bNYF3YVwQJ4k0iu5hxB%2FgW0B97F0JhFS%0AAmJyvo6WQ0J8cPflDWqeXAt%2Fc30UBurVk9NKfpJKa%2Fex9CACFDT4Hii5d96I%0A8H9mLGbDRLVRN0g5GKF01bYeEGlS%2Frj%2BLbAcfQM%3D%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Frules&brand_id=360002545531&SAMLRequest=fZFLb8IwEITv%2FArLdydxlBSwSFAEqhSJVhV9HHpznUVY%2BEG9DqX99RVpkeih%0AXHfn0%2BzOzOZHa8gBAmrvKsqTjM7r0QylNXvR9HHr1vDeA0ZytMahGBYV7YMT%0AXqJG4aQFFFGJx%2BZuJfIkE%2Fvgo1fe0AvkOiERIUTtHSXtsqInILBiWk66jBcM%0AOpmxonzbsElZAAMO3XgKvFDjKSUtYg%2BtwyhdrGie5TeMc8anT9lY8FIU%2FJWS%0Al%2FN3eZJR0pzNFt5hbyE8QjhoBc%2FrVUW3Me5RpKkKWu0gJl%2FgOsBdorxNpVKA%0AmJ6uo%2FWQkBjcQ32FmqWXwt9c76WFdvngjVafpDHGfywCyAgVjaEHSm59sDL%2B%0AnxlP%2BDDRHdsMUgFWatN0XQBEmtY%2Frn8LrEff%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com&brand_id=360002545531&SAMLRequest=fZFLT8MwEITv%2FRWW73k4fYRaTaqoFVKkghAFDtwWZ6taje3idUrh16MGKpUD%0Ave7Op9mdmc2PpmUH9KSdLbiIUz4vBzMC0%2B5l1YWtfcT3Dimwo2ktyX5R8M5b%0A6YA0SQsGSQYl19XdSmZxKvfeBadcyy%2BQ6wQQoQ%2FaWc7qZcFPgI%2FyHIZjpVQ0%0AyYeTaKTexhHADUabJofptIERKOCsJuqwthTAhoJnaTaJhIjE9CnNpRjLkXjl%0A7OX8XRannFVns4Wz1Bn0a%2FQHrfD5cVXwbQh7kkmivFY7DPEX2gZpFytnElAK%0AiZLTdbzsE5K9uy%2BvULPkUvib6z0YrJcPrtXqk1Vt6z4WHiFgwYPvkLNb5w2E%0A%2FzMTsegnuok2vVSiAd1WTeORiCflj%2BvfAsvBNw%3D%3D%0A
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Ftags&brand_id=360002545531&SAMLRequest=fZHBbsIwEETvfIXlu5PYCVRYJCgCVUKiVQVtD70ZZxEWsU29DqX9%2Boq0SPRQ%0ArrvzNLszk%2BnJtuQIAY13JeVJRqfVYILKtgdZd3HnVvDeAUZysq1D2S9K2gUn%0AvUKD0ikLKKOW6%2FphKUWSyUPw0Wvf0ivkNqEQIUTjHSWLeUnPQGCbERSgc8HE%0AWAEruBixzSYfMgFimIt82xRCUbJA7GDhMCoXSyoyMWKcMz5%2Bzu4kH8qCv1Hy%0AevlOJBkl9cVs5h12FsIawtFoeFktS7qL8YAyTXUweg8x%2BQLXAO4T7W2qtAbE%0A9HwdrfqEZO8eqhvUJL0W%2Fub6qCws5k%2B%2BNfqT1G3rP2YBVISSxtABJfc%2BWBX%2F%0Az4wnvJ%2BYhm17qQSrTFs3TQBEmlY%2Frn8LrAbf%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://cricket.zendesk.com/agent/admin/ticket_fields
+https://cricket.zendesk.com/hc/favicon
+https://login.microsoftonline.com/387455cc-c3fd-431b-a5a4-e56147c2e9db/saml2?RelayState=https%3A%2F%2Fcricket.zendesk.com%2Freports&brand_id=360002545531&SAMLRequest=fZFLb8IwEITv%2FArLdydxxCNYJCgCVYpEqwraHnozziIs%2FKBeh9L%2B%2Boq0leih%0AXHfn0%2BzOzOZna8gJAmrvSsqTjM6rwQylNUdRd3Hv1vDWAUZytsah6Bcl7YIT%0AXqJG4aQFFFGJTX2%2FEnmSiWPw0Stv6BVym5CIEKL2jpJmWdILEJjcKlXIQrFi%0AO5ZsmO9aJkdTyRQvtsW4ncAUCkoaxA4ah1G6WNI8y8eMc8anT9lE8JEY8ldK%0AXn6%2Fy5OMkvrXbOEddhbCBsJJK3her0q6j%2FGIIk1V0OoAMfkE1wIeEuVtKpUC%0AxPRyHa36hETvHqob1Cy9Fv7k%2BiAtNMtHb7T6ILUx%2Fn0RQEYoaQwdUHLng5Xx%0A%2F8x4wvuJbtmulwqwUpu6bQMg0rT6dv1bYDX4Ag%3D%3D%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://cricket.zendesk.com/hc
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://cricket.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://cricket.zendesk.com/auth/v3/_next/
+https://cricket.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://cricket.zendesk.com/auth/v3/_next/image
+https://cricket.zendesk.com/_next/image
+https://cricket.zendesk.com/500
+https://cricket.zendesk.com/404
+https://cricket.zendesk.com/
+https://cricket.zendesk.com/#?

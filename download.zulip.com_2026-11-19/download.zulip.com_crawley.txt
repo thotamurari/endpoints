@@ -1,0 +1,11 @@
+https://zulip.com/static/images/favicon.png
+https://unpkg.com/vue@2.6.14/dist/vue.min.js
+https://use.fontawesome.com/releases/v5.8.1/css/all.css
+https://cdn.materialdesignicons.com/5.3.45/css/materialdesignicons.min.css
+https://unpkg.com/buefy@0.9.22/dist/buefy.min.js
+https://unpkg.com/buefy@0.9.22/dist/buefy.min.css
+https://unpkg.com/moment@2.29.4/min/moment.min.js
+https://zulip.com/static/images/favicon.svg
+https://zulip.readthedocs.io/en/stable/production/install.html
+https://zulip.readthedocs.io/en/latest/production/upgrade.html
+https://zulip.com/help/desktop-app-install-guide

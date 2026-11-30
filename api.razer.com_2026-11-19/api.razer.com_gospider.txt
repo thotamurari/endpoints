@@ -1,0 +1,55 @@
+https://api.razer.com
+[url] - [code-200] - https://api.razer.com/static/js/main.7e17621a.chunk.js
+https://api.razer.com/manifest.json
+[url] - [code-200] - https://api.razer.com/static/js/2.bf999afe.chunk.js
+[aws-s3] - rzravatar.s3-website-us
+
+https://api.razer.com/api/totp/get
+https://api.razer.com/static/js/application/x-www-form-urlencoded
+https://api.razer.com/services/sso
+https://api.razer.com/api/token/get
+https://api.razer.com/api/tos/user-consent
+https://api.razer.com/api/oauth2-mgm/api/1/projects?q=
+https://api.razer.com/application/x-www-form-urlencoded
+https://api.razer.com/application/json
+https://api.razer.com/otp/?container=1&theme=dark&l=en&valign=top&clientId=
+https://api.razer.com/projects/:id/:tab/:tabId
+https://api.razer.com/consent
+https://api.razer.com/credentials/create-log-in
+https://api.razer.com/projects
+https://api.razer.com/projects/create
+https://api.razer.com/credentials/
+https://api.razer.com/services/logout?q=
+[url] - [code-200] - https://sso-static.razer.com/rzid-webauthn-v1.3.5.js
+https://api.razer.com/projects/:id/:tab
+https://api.razer.com/api/golddoc/accept
+https://api.razer.com/settings
+https://api.razer.com/api/nda/email
+https://api.razer.com/static/js/text/html
+https://api.razer.com/api/golddoc/has-accept
+https://api.razer.com/apikey
+https://api.razer.com/api/human-identity/api/v1/open-id-status/statistics?client_id=
+https://api.razer.com/api/golddoc/nda-content
+https://api.razer.com/api/email/send
+https://api.razer.com/api/image/resize
+https://api.razer.com/credentials?q=
+https://api.razer.com/credentials
+[url] - [code-200] - https://api.razer.com/gtm.js
+https://api.razer.com/analytics?q=
+[url] - [code-200] - https://api.razer.com/static/js/gtm.js
+https://api.razer.com/projects/
+https://api.razer.com/account
+[url] - [code-200] - https://sso-static.razer.com/rzid-webauthn-stg.js
+https://api.razer.com/text/html
+[url] - [code-200] - https://sso-static.razer.com/rzid-webauthn-v1.1.0.js
+https://api.razer.com/api/golddoc/download
+https://api.razer.com/docs
+[url] - [code-200] - https://sso-static.razer.com/rzid-webauthn-v1.1.0.min.js
+https://api.razer.com/api/1/projects/
+https://api.razer.com/api/tos
+https://api.razer.com/api/oauth2-mgm/api/1/projects
+https://api.razer.com/api/image/url
+[url] - [code-200] - https://sso-static.razer.com/rzid-tos-consent-sdk-v1.0.1.js
+https://api.razer.com/services/login_sso
+https://api.razer.com/api/tos/consent
+https://api.razer.com/static/js/application/json

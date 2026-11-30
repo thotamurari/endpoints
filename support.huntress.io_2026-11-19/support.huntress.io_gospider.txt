@@ -1,0 +1,80 @@
+https://support.huntress.io/children
+https://support.huntress.io/groups
+https://support.huntress.io/organizations
+https://support.huntress.io/requests
+https://support.huntress.io/registration
+https://support.huntress.io/plans
+https://support.huntress.io/accounts
+https://support.huntress.io/account
+https://support.huntress.io/proxy
+https://support.huntress.io/rules
+https://support.huntress.io/tags
+https://support.huntress.io/ticket_fields
+https://support.huntress.io/reports
+https://support.huntress.io/search
+https://support.huntress.io/slas
+https://support.huntress.io/integrations
+https://support.huntress.io/users
+https://support.huntress.io/suspended_tickets
+https://support.huntress.io/events
+https://support.huntress.io/console
+https://support.huntress.io/requests/*/satisfaction/
+https://support.huntress.io/hc/activity
+https://support.huntress.io/hc/change_language/
+https://support.huntress.io/hc/communities/public/topics/*?*filter=
+https://support.huntress.io/hc/communities/public/questions$
+https://support.huntress.io/hc/communities/public/questions?*filter=
+https://support.huntress.io/hc/communities/public/questions/unanswered
+https://support.huntress.io/hc/*/signin
+https://support.huntress.io/hc/requests/
+https://support.huntress.io/hc/*/requests/
+https://support.huntress.io/hc/*/requests/new
+https://support.huntress.io/hc/*/search
+https://support.huntress.io/api/v2/help_center/*/articles/*/stats/view
+https://support.huntress.io/api/v2/help_center/community/posts/*/stats/view
+https://support.huntress.io/access/normal
+https://support.huntress.io/access/sso_bypass
+https://support.huntress.io/access/unauthenticated
+https://support.huntress.io/theming
+https://support.huntress.io/knowledge
+https://support.huntress.io/access/
+https://support.huntress.io/auth/
+https://support.huntress.io/cdn-cgi/
+https://support.huntress.io/tickets
+https://support.huntress.io
+https://support.huntress.io/agent/admin/ticket_fields
+https://support.huntress.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.huntress.io%2Ftags&role=end_user
+https://login.microsoftonline.com/74b6ff1b-c36b-4455-9aea-1c4fc5ffb8cc/saml2?RelayState=https%3A%2F%2Fsupport.huntress.io%2Freports&brand_id=1500000232522&SAMLRequest=fZFNb8IwDIbv%2FIoo97RNS4uIaFEFmlSJTRNsO%2BwWUiOq5YPFKWP79RPdkNhh%0AXG0%2FeuzXs%2FnJaHIEj52zJeVRQufVaIbS6IOo%2B7C3a3jvAQM5GW1RDI2S9t4K%0AJ7FDYaUBFEGJTX2%2FEmmUiIN3wSmn6RVym5CI4EPnLCXNsqRnwLNdlkHSyoSl%0AhcrYOMmBbWU6YZNcbmXBs4LLMSUNYg%2BNxSBtKGmapAXjnPHpE5%2BKPBcZf6Xk%0A5XJdGiWU1BfZwlnsDfgN%2BGOn4Hm9Kuk%2BhAOKON73NnhAjL7AtoBvkXImlkoB%0AYnxej1ZDRGLQ%2B%2BoWNouvJ3%2BTfZAGmuWj0536JLXW7mPhQQYoafA9UHLnvJHh%0A%2F9R4xIdK17LdMCrAyE7XbXvW07j6sf59YTX6Bg%3D%3D%0A
+https://support.huntress.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.huntress.io%2Fsuspended_tickets&role=end_user
+https://support.huntress.io/auth/v3/signin?role=end_user
+https://support.huntress.io/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fhuntress.zendesk.com&auth_origin=1500000232522%2Ctrue%2Ctrue&brand_id=1500000232522&locale=1&return_to=https%3A%2F%2Fsupport.huntress.io%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.huntress.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.huntress.io%2Frules&role=end_user
+https://support.huntress.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.huntress.io%2Forganizations&role=end_user
+https://support.huntress.io/auth/v3/signin?brand_id=1500000232522&return_to=https%3A%2F%2Fsupport.huntress.io%2Ftheming&role=end_user
+https://login.microsoftonline.com/74b6ff1b-c36b-4455-9aea-1c4fc5ffb8cc/saml2?RelayState=https%3A%2F%2Fsupport.huntress.io%2Ftickets&brand_id=1500000232522&SAMLRequest=fZFNT8MwDIbv%2BxVR7mmbdoUlajtVm5AqDYQ24MAttEaryMeI0zH49WiFSePA%0ArrYfPfbrYn4wmuzBY%2B9sSXmU0Hk1KVAZvZP1ELZ2De8DYCAHoy3KsVHSwVvp%0AFPYorTKAMrRyU9%2BuZBolcuddcK3T9Ay5TChE8KF3lpJmWdIj4BkkmZqlXLBZ%0AIq7ZVIBgszwTLBNTkb6Irssho6RBHKCxGJQNJU2T9Ipxzrh44ELmuczSZ0qe%0ATtelUUJJfZItnMXBgN%2BA3%2FctPK5XJd2GsEMZx9vBBg%2BI0RfYDvAtap2JVdsC%0AYnxcj1ZjRHLU%2B%2BoSVsTnk7%2FJ3ikDzfLe6b79JLXW7mPhQQUoafADUHLjvFHh%0A%2F9R4xMdK37HXcVSCUb2uu%2B6op3H1Y%2F37wmryDQ%3D%3D%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.huntress.io/hc/favicon
+https://support.huntress.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.huntress.io%2Fusers&role=end_user
+https://support.huntress.io/hc
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://support.huntress.io/auth/v3/_next/static/chunks/static/chunks/
+https://support.huntress.io/auth/v3/_next/
+https://support.huntress.io/auth/v3/password/forgot?brand_id=1500000232522&return_to=null&locale=en-us
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+https://support.huntress.io/auth/v3/register?brand_id=1500000232522&return_to=null&locale=en-us
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support.huntress.io/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js

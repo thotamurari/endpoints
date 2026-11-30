@@ -1,0 +1,75 @@
+https://support.gatehub.net/children
+https://support.gatehub.net/groups
+https://support.gatehub.net/organizations
+https://support.gatehub.net/requests
+https://support.gatehub.net/registration
+https://support.gatehub.net/plans
+https://support.gatehub.net/accounts
+https://support.gatehub.net/account
+https://support.gatehub.net/proxy
+https://support.gatehub.net/rules
+https://support.gatehub.net/tags
+https://support.gatehub.net/ticket_fields
+https://support.gatehub.net/reports
+https://support.gatehub.net/search
+https://support.gatehub.net/slas
+https://support.gatehub.net/integrations
+https://support.gatehub.net/users
+https://support.gatehub.net/suspended_tickets
+https://support.gatehub.net/events
+https://support.gatehub.net/console
+https://support.gatehub.net/requests/*/satisfaction/
+https://support.gatehub.net/hc/activity
+https://support.gatehub.net/hc/change_language/
+https://support.gatehub.net/hc/communities/public/topics/*?*filter=
+https://support.gatehub.net/hc/communities/public/questions$
+https://support.gatehub.net/hc/communities/public/questions?*filter=
+https://support.gatehub.net/hc/communities/public/questions/unanswered
+https://support.gatehub.net/hc/*/signin
+https://support.gatehub.net/hc/requests/
+https://support.gatehub.net/hc/*/requests/
+https://support.gatehub.net/hc/*/requests/new
+https://support.gatehub.net/hc/*/search
+https://support.gatehub.net/api/v2/help_center/*/articles/*/stats/view
+https://support.gatehub.net/api/v2/help_center/community/posts/*/stats/view
+https://support.gatehub.net/access/normal
+https://support.gatehub.net/access/sso_bypass
+https://support.gatehub.net/access/unauthenticated
+https://support.gatehub.net/theming
+https://support.gatehub.net/knowledge
+https://support.gatehub.net/access/
+https://support.gatehub.net/auth/
+https://support.gatehub.net/cdn-cgi/
+https://support.gatehub.net/tickets
+https://support.gatehub.net
+https://support.gatehub.net/auth/v3/signin?role=end_user
+https://support.gatehub.net/agent/admin/ticket_fields
+https://support.gatehub.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gatehub.net%2Fsuspended_tickets&role=end_user
+https://gatehub.okta-emea.com/app/zendesk/exk1tc4so94yNODwK0i7/sso/saml?RelayState=https%3A%2F%2Fsupport.gatehub.net%2Freports&brand_id=688165&SAMLRequest=fZFPT8JAEMXvfIrN3rfdbSvSDS1pICYkaAyoB2%2FbdpDG%2FYM7W0Q%2FvaFKoge5%0Azrxf3sx709nRaHIAj52zBRURp7NyNEVl9F5WfdjZNbz1gIEcjbYoh0VBe2%2Bl%0AU9ihtMoAytDITXW7kknE5d674Bqn6S%2FkMqEQwYfOWUqWi4KeAM%2B2PMsmouaM%0Ap3XNsjRrmRpDzVJe80me86tabClZIvawtBiUDQVNeDJmQjCRP4hcpkLy62dK%0Ans7fJRGnpDqbzZ3F3oDfgD90DTyuVwXdhbBHGccvKsCur6NPsC3ga9Q4E6um%0AAcT4dB0th4Tk4O7LC9Q0%2Fi38yfVOGVgu7p3umg9Sae3e5x5UgIIG3wMlN84b%0AFf7PTERimHQt2w5SCUZ1umpbD4g0Lr9d%2FxZYjr4A%0A
+https://support.gatehub.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gatehub.net%2Fusers&role=end_user
+https://support.gatehub.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gatehub.net%2Ftags&role=end_user
+https://support.gatehub.net/hc/favicon
+https://support.gatehub.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gatehub.net%2Frules&role=end_user
+https://support.gatehub.net/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgatehub.zendesk.com&auth_origin=688165%2Ctrue%2Ctrue&brand_id=688165&locale=1&return_to=https%3A%2F%2Fsupport.gatehub.net%2F&theme=hc
+https://support.gatehub.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gatehub.net%2Forganizations&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.gatehub.net/hc
+https://support.gatehub.net/auth/v3/signin?brand_id=688165&return_to=https%3A%2F%2Fsupport.gatehub.net%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://gatehub.okta-emea.com/app/zendesk/exk1tc4so94yNODwK0i7/sso/saml?RelayState=https%3A%2F%2Fsupport.gatehub.net%2Ftickets&brand_id=688165&SAMLRequest=fZFPT8JAEMXvfIrN3rftFot205Y0EJMmaAyoB2%2FLdpDG%2FYM7W0Q%2FvaFKgge5%0Azrxf3sx7xfRgNNmDx87ZkvIoodNqVKA0eifqPmztEt57wEAORlsUw6KkvbfC%0ASexQWGkARVBiVd8tRBolYuddcMppeoZcJiQi%2BNA5S0kzL%2BkR8Ay4TNKWJyyT%0AN2t2tc45y1OlWMazDU8ncpxdt5Q0iD00FoO0oaRpkk4Y54znjzwXYy6SyQsl%0Az6fv0iihpD6ZzZzF3oBfgd93Cp6Wi5JuQ9ihiONXGWDbr6MvsC3gW6SciaVS%0AgBgfr6PVkJAY3H11gSric%2BFvrvfSQDN%2FcLpTn6TW2n3MPMgAJQ2%2BB0punTcy%0A%2FJ8Zj%2Fgw6Vq2GaQCjOx03bYeEGlc%2Fbj%2BLbAafQM%3D%0A
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+https://support.gatehub.net/auth/v3/password/forgot?brand_id=688165&return_to=null&locale=en-us
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://support.gatehub.net/auth/v3/register?brand_id=688165&return_to=null&locale=en-us
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.gatehub.net/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js

@@ -1,0 +1,10 @@
+https://connect.smartcar.com
+[url] - [code-200] - https://connect.smartcar.com/bundle.js
+
+https://connect.smartcar.com/redirect?error=login_cancelled
+https://connect.smartcar.com/oauth/brand-selector
+https://connect.smartcar.com/errorCorrectionLevel:
+https://connect.smartcar.com/battery-capacity/select
+https://connect.smartcar.com/reauth/after-grant?component=virtual-key-pairing
+https://connect.smartcar.com/reauth/after-grant?component=battery-capacity-selection
+https://connect.smartcar.com/reauthenticate/tos-acceptance

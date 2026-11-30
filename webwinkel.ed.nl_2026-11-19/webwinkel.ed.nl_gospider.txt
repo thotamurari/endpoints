@@ -1,0 +1,99 @@
+https://webwinkel.ed.nl/
+https://webwinkel.ed.nl/products/account
+https://webwinkel.ed.nl/products/orders
+https://webwinkel.ed.nl/products/checkout
+https://webwinkel.ed.nl/*/products/account
+https://webwinkel.ed.nl/*/products/orders
+https://webwinkel.ed.nl/*/products/checkout
+https://webwinkel.ed.nl/collections/account
+https://webwinkel.ed.nl/collections/orders
+https://webwinkel.ed.nl/collections/checkout
+https://webwinkel.ed.nl/*/collections/account
+https://webwinkel.ed.nl/*/collections/orders
+https://webwinkel.ed.nl/*/collections/checkout
+https://webwinkel.ed.nl/pages/checkout
+https://webwinkel.ed.nl/*/pages/checkout
+https://webwinkel.ed.nl/blogs/*account
+https://webwinkel.ed.nl/blogs/*orders
+https://webwinkel.ed.nl/blogs/*checkout
+https://webwinkel.ed.nl/*/blogs/*account
+https://webwinkel.ed.nl/*/blogs/*orders
+https://webwinkel.ed.nl/*/blogs/*checkout
+https://webwinkel.ed.nl/admin
+https://webwinkel.ed.nl/cart/
+https://webwinkel.ed.nl/*/cart/
+https://webwinkel.ed.nl/checkout
+https://webwinkel.ed.nl/*/checkout
+https://webwinkel.ed.nl/checkouts/
+https://webwinkel.ed.nl/*/checkouts/
+https://webwinkel.ed.nl/orders
+https://webwinkel.ed.nl/*/orders
+https://webwinkel.ed.nl/account/login
+https://webwinkel.ed.nl/*/account/login
+https://webwinkel.ed.nl/account
+https://webwinkel.ed.nl/*/account
+https://webwinkel.ed.nl/97077395780
+https://webwinkel.ed.nl/cdn/wpm/*.js
+https://webwinkel.ed.nl/services
+https://webwinkel.ed.nl/sf_*
+https://webwinkel.ed.nl/.well-known/shopify/monorail
+https://webwinkel.ed.nl/cart.js
+https://webwinkel.ed.nl/*/cart.js
+https://webwinkel.ed.nl/recommendations/products
+https://webwinkel.ed.nl/*/recommendations/products
+https://webwinkel.ed.nl/collections/*sort_by*
+https://webwinkel.ed.nl/*/collections/*sort_by*
+https://webwinkel.ed.nl/collections/*+*
+https://webwinkel.ed.nl/collections/*%2B*
+https://webwinkel.ed.nl/collections/*%2b*
+https://webwinkel.ed.nl/*/collections/*+*
+https://webwinkel.ed.nl/*/collections/*%2B*
+https://webwinkel.ed.nl/*/collections/*%2b*
+https://webwinkel.ed.nl/collections/*filter*&*filter*
+https://webwinkel.ed.nl/*/collections/*filter*&*filter*
+https://webwinkel.ed.nl/blogs/*+*
+https://webwinkel.ed.nl/blogs/*%2B*
+https://webwinkel.ed.nl/blogs/*%2b*
+https://webwinkel.ed.nl/*/blogs/*+*
+https://webwinkel.ed.nl/*/blogs/*%2B*
+https://webwinkel.ed.nl/*/blogs/*%2b*
+https://webwinkel.ed.nl/*?*ls=*&ls=*
+https://webwinkel.ed.nl/*?*ls%3*ls%3*
+https://webwinkel.ed.nl/*?*oseid=*
+https://webwinkel.ed.nl/*?*preview_theme_id=*
+https://webwinkel.ed.nl/*?*preview_script_id=*
+https://webwinkel.ed.nl/products/
+https://webwinkel.ed.nl/*/products/
+https://webwinkel.ed.nl/collections/
+https://webwinkel.ed.nl/*/collections/
+https://webwinkel.ed.nl/pages/
+https://webwinkel.ed.nl/*/pages/
+https://webwinkel.ed.nl/blogs/
+https://webwinkel.ed.nl/*/blogs/
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/nf-sso.min.js?v=16110255977580173361793608104
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.nl.esm.js
+https://webwinkel.ed.nl/.well-known/ucp
+
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/localization.js?v=165830939209485909551777996044
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/TZVDvP/klaviyo.js?company_id=TZVDvP
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/nf-sso-append-klaviyo-id.min.js?v=53686710594893862621792338807
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/main.js?v=20674947452351374361793608103
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/nf-sso.js?v=16110255977580173361793608104
+[url] - [code-200] - https://myprivacy-static.dpgmedia.net/consent.js
+[url] - [code-200] - https://webwinkel.ed.nl/checkouts/internal/preloads.js?locale=nl-NL
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/theme.js?v=49833631371821815251793193367
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/vendor.js?v=171999034329291802321782576199
+https://webwinkel.ed.nl/pages/algemene-voorwaarden
+https://webwinkel.ed.nl/collections/groepsreizen
+https://webwinkel.ed.nl/cart
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/cart-drawer.js
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/cart-store.js
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shop/t/2/assets/cart-toast.js
+https://webwinkel.ed.nl/cart/add
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.C3ORHIAZ.js
+[url] - [code-200] - https://webwinkel.ed.nl/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.IkW-SfM7.js

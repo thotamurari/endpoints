@@ -1,0 +1,14 @@
+https://future-farm.iota.org
+https://future-farm.iota.org/favicon/site.webmanifest
+[url] - [code-200] - https://future-farm.iota.org/static/js/main.c9d69fa0.chunk.js
+[url] - [code-200] - https://future-farm.iota.org/static/js/2.fdfffb55.chunk.js
+
+https://future-farm.iota.org/tour
+https://future-farm.iota.org/login
+https://future-farm.iota.org/list
+https://future-farm.iota.org/new
+https://future-farm.iota.org/balesconsume/:cutId
+https://future-farm.iota.org/balespurchase/:cutId
+https://future-farm.iota.org/analysis/:cutId
+https://future-farm.iota.org/balebatchcreate/:cutId
+https://future-farm.iota.org/cultivate/:cutId

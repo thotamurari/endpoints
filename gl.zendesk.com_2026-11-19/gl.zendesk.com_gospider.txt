@@ -1,0 +1,99 @@
+https://gl.zendesk.com
+https://gl.zendesk.com/children
+https://gl.zendesk.com/groups
+https://gl.zendesk.com/organizations
+https://gl.zendesk.com/requests
+https://gl.zendesk.com/registration
+https://gl.zendesk.com/plans
+https://gl.zendesk.com/accounts
+https://gl.zendesk.com/account
+https://gl.zendesk.com/proxy
+https://gl.zendesk.com/rules
+https://gl.zendesk.com/tags
+https://gl.zendesk.com/ticket_fields
+https://gl.zendesk.com/reports
+https://gl.zendesk.com/search
+https://gl.zendesk.com/slas
+https://gl.zendesk.com/integrations
+https://gl.zendesk.com/users
+https://gl.zendesk.com/suspended_tickets
+https://gl.zendesk.com/events
+https://gl.zendesk.com/console
+https://gl.zendesk.com/requests/*/satisfaction/
+https://gl.zendesk.com/hc/activity
+https://gl.zendesk.com/hc/change_language/
+https://gl.zendesk.com/hc/communities/public/topics/*?*filter=
+https://gl.zendesk.com/hc/communities/public/questions$
+https://gl.zendesk.com/hc/communities/public/questions?*filter=
+https://gl.zendesk.com/hc/communities/public/questions/unanswered
+https://gl.zendesk.com/hc/*/signin
+https://gl.zendesk.com/hc/requests/
+https://gl.zendesk.com/hc/*/requests/
+https://gl.zendesk.com/hc/*/requests/new
+https://gl.zendesk.com/hc/*/search
+https://gl.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://gl.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://gl.zendesk.com/access/normal
+https://gl.zendesk.com/access/sso_bypass
+https://gl.zendesk.com/access/unauthenticated
+https://gl.zendesk.com/theming
+https://gl.zendesk.com/knowledge
+https://gl.zendesk.com/access/
+https://gl.zendesk.com/auth/
+https://gl.zendesk.com/cdn-cgi/
+https://gl.zendesk.com/tickets
+https://gl.zendesk.com/auth/v3/signin?role=end_user
+https://gl-systemhaus.okta.com/login/login.htm?fromURI=%2Fapp%2Fzendesk%2Fexk1ew32q1esAMCiT0h8%2Fsso%2Fsaml%3FRelayState%3Dhttps%253A%252F%252Fgl.zendesk.com%252Freports%26brand_id%3D14613%26SAMLRequest%3DfZFPT8JAEMXvfIrN3rfd1lLSDS1pICZN0BhAD96W7SiN%252Bwd3toh%252BekOVBA56%250Anfde3sxvprOj0eQAHjtnS5pEnM6q0RSl0XtR92FnV%252FDeAwZyNNqiGISS9t4K%250AJ7FDYaUBFEGJdX23FGnExd674JTT9CLyf0Iigg%252Bds5Q0i5KeAp7xbZupidqy%250AST7hLBvf5GybZQWDgreFGmdQtJySBrGHxmKQNpQ05WnOkoQlxSZJRZqKLH%252Bm%250A5Ol8XRpxSupz2dxZ7A34NfhDp%252BBxtSzpLoQ9ijh%252B1dEX2BbwLVLOxFIpQIxP%250Ai9FqgCOGYl9dG6fxpfZL8V4aaBYPTnfqk9Rau4%252B5BxmgpMH3QMmt80aGvwkl%250AUTJMupa9DFYBRna6blsPiDSuflqv31WNvgE%253D%250A
+https://gl.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fgl.zendesk.com%2Fsuspended_tickets&role=end_user
+https://gl.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgl.zendesk.com&auth_origin=14613%2Cfalse%2Ctrue&brand_id=14613&locale=1&return_to=https%3A%2F%2Fgl.zendesk.com%2F&theme=hc
+https://gl.zendesk.com/agent/admin/ticket_fields
+https://gl.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fgl.zendesk.com%2Frules&role=end_user
+https://gl.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fgl.zendesk.com%2Fusers&role=end_user
+https://gl.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fgl.zendesk.com%2Ftags&role=end_user
+https://gl.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fgl.zendesk.com%2Forganizations&role=end_user
+https://gl.zendesk.com/hc/favicon
+https://gl-systemhaus.okta.com/login/login.htm?fromURI=%2Fapp%2Fzendesk%2Fexk1ew32q1esAMCiT0h8%2Fsso%2Fsaml%3FRelayState%3Dhttps%253A%252F%252Fgl.zendesk.com%252Ftickets%26brand_id%3D14613%26SAMLRequest%3DfZFPT8JAEMXvfIrN3rftrgVkQ0saiEkTNAbUg7d1O0jj%252FsGdLaKf3lAlgYNe%250A572XN%252FOb6exgDdlDwNa7gvIko7NyMEVlzU5WXdy6Fbx3gJEcrHEoe6GgXXDS%250AK2xROmUBZdRyXd0upUgyuQs%252Beu0NPYv8n1CIEGLrHSX1oqDHQGA5vIybEQCD%250APBcsH6sxm1w3nE0Uv8o2GoZDLiipETuoHUblYkFFJkaMc8YnD1xIIWQ%252Beqbk%250A6XSdSDJKqlPZ3DvsLIQ1hH2r4XG1LOg2xh3KNH01yRe4BvAt0d6mSmtATI%252BL%250A0bKHI%252FviUF4ap%252Bm59kvxTlmoF%252FfetPqTVMb4j3kAFaGgMXRAyY0PVsW%252FCfGE%250A95O2YZveKsGq1lRNEwCRpuVP6%252BW7ysE3%250A
+https://gl.zendesk.com/auth/v3/signin?brand_id=14613&return_to=https%3A%2F%2Fgl.zendesk.com%2Ftheming&role=end_user
+https://gl.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://gl-systemhaus.okta.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://gl-systemhaus.okta.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://gl.zendesk.com/error
+[url] - [code-200] - https://gl-systemhaus.okta.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+https://gl.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://gl.zendesk.com/auth/v3/register?brand_id=14613&return_to=null&locale=en-us
+https://gl.zendesk.com/tsv
+https://gl.zendesk.com/auth/v3/password/forgot?brand_id=14613&return_to=null&locale=en-us
+https://gl.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://gl.zendesk.com/mfa/setup
+https://gl.zendesk.com/mfa/required
+https://gl.zendesk.com/password/forgot
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://gl.zendesk.com/password/reset
+https://gl.zendesk.com/register
+https://gl.zendesk.com/signin
+https://gl.zendesk.com/sso_bypass
+https://gl.zendesk.com/access/request_oauth?profile=facebook&brand_id=14613
+https://gl.zendesk.com/static/chunks/
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://gl.zendesk.com/access/token
+https://gl.zendesk.com/mfa
+[url] - [code-200] - https://gl.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://gl.zendesk.com/mfa/manage
+https://gl.zendesk.com/_error
+https://gl.zendesk.com/_app
+https://gl-systemhaus.okta.com/login/login.htm?fromURI=%2Fapp%2Fzendesk%2Fexk1ew32q1esAMCiT0h8%2Fsso%2Fsaml%3FRelayState%3Dhttps%253A%252F%252Fgl.zendesk.com%26brand_id%3D14613%26SAMLRequest%3DfZFLT8MwEITv%252FRWW786LpA%252BrSRW1QqpUEGqBAzfX3tAIP4rXKYVfjxqo1B7g%250AujOj2f12OjsaTQ7gsXW2pGmU0Fk1mKIwes%252FrLuzsGt47wECORlvkvVDSzlvu%250ABLbIrTCAPEi%252Bqe9WPIsSvvcuOOk0vYj8nxCI4EPrLCXLRUlPAc%252B2yWSkCpkz%250AKHJgebFNmBg2ko3VuBllE6EK1VCyROxgaTEIG0qaJdmQpSlLJ49pxrMbnuQv%250AlDyfr8uihJL6XDZ3FjsDfgP%252B0Ep4Wq9KugthjzyOX3X0BVYBvkXSmVhICYjx%250AaTFa9XB4X%252Byra%252BM0vtR%252BKd4LA8vFg9Ot%252FCS11u5j7kEEKGnwHVBy67wR4W9C%250AaZT2k1axprdyMKLVtVIeEGlc%252FbRev6safAM%253D%250A
+https://gl.zendesk.com/password/set

@@ -1,0 +1,39 @@
+https://help.github.com/ticket
+https://help.github.com/tickets
+https://help.github.com/search
+https://help.github.com/premium
+https://help.github.com/*tags=*
+https://help.github.com/*return_to=*
+https://help.github.com/*form%5Bsubject%5D=*
+https://help.github.com/*client_id=*
+https://help.github.com/dl
+https://help.github.com/
+https://help.github.com/request/landing
+https://help.github.com/request
+https://help.github.com/contact
+https://help.github.com/enterprise/server-upgrade
+https://help.github.com
+https://github.com/login?client_id=d8c828399d2253fd7276&return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3Dd8c828399d2253fd7276%26redirect_uri%3Dhttps%253A%252F%252Fhelp.github.com%252Fsession%252Fcallback%26scope%255B%255D%3Dread%253Aorg%26scope%255B%255D%3Dread%253Auser%26scope%255B%255D%3Duser%253Aemail%26state%3D4b408c8db1c14298bf64b22b992161d0
+https://github.com/login?client_id=d8c828399d2253fd7276&return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3Dd8c828399d2253fd7276%26redirect_uri%3Dhttps%253A%252F%252Fhelp.github.com%252Fsession%252Fcallback%26scope%255B%255D%3Dread%253Aorg%26scope%255B%255D%3Dread%253Auser%26scope%255B%255D%3Duser%253Aemail%26state%3D530401d629ce229b08b96e2e5300450a
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/timing-stats-ac6b0a405bef2917aaf3.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/runtime-b724b2da510b0db16961.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/636-b981899fb02125ad580f.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/924-c064c71c737f924191da.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/813-54b5952d296f263d1b30.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/263-bcc3bc32515d2fec35c4.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/969-883fcfcb40ad9ac61612.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/application-a3ab7b1990bcc98b77ee.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/analytics-d66c99dfeb838e986a36.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/440-83e7859f09dfb5d1809b.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/virtual-agent-c3b3264eb4734948e14d.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/340-cf0210cff0d4c776fe50.js
+[aws-s3] - github-cloud.s3.amazonaws.com
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/react-f2bf1a417536b71bc984.js
+[url] - [code-200] - https://github.githubassets.com/assets/sessions-5df4656855567987.js
+[url] - [code-200] - https://github.githubassets.com/assets/high-contrast-cookie-74ae35aa09cc7c63.js
+https://github.com/join?return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3Dd8c828399d2253fd7276%26redirect_uri%3Dhttps%253A%252F%252Fhelp.github.com%252Fsession%252Fcallback%26scope%255B%255D%3Dread%253Aorg%26scope%255B%255D%3Dread%253Auser%26scope%255B%255D%3Duser%253Aemail%26state%3D4b408c8db1c14298bf64b22b992161d0&source=oauth
+[url] - [code-200] - https://github.githubassets.com/assets/signup-f53cfccac33b3f34.js
+[url] - [code-200] - https://support-assets.githubassets.com/packs/js/911-fd88881beb259e08c065.js
+[url] - [code-200] - https://github.githubassets.com/assets/settings-2c8b6ba187dd0fdb.js
+[url] - [code-200] - https://github.githubassets.com/assets/core-2b49c093c869ff57.js
+https://github.com/join?return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3Dd8c828399d2253fd7276%26redirect_uri%3Dhttps%253A%252F%252Fhelp.github.com%252Fsession%252Fcallback%26scope%255B%255D%3Dread%253Aorg%26scope%255B%255D%3Dread%253Auser%26scope%255B%255D%3Duser%253Aemail%26state%3D530401d629ce229b08b96e2e5300450a&source=oauth

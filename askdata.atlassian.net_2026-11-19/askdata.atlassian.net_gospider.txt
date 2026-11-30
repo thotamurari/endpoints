@@ -1,0 +1,16 @@
+https://askdata.atlassian.net/
+https://askdata.atlassian.net/wiki/
+https://askdata.atlassian.net/sr/
+https://askdata.atlassian.net/si/
+https://askdata.atlassian.net/charts
+https://askdata.atlassian.net/secure/ConfigureReport.jspa
+https://askdata.atlassian.net/secure/ConfigureReport!default.jspa
+https://askdata.atlassian.net/secure/admin/
+https://askdata.atlassian.net/l/cx/
+https://askdata.atlassian.net/login
+https://askdata.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Faskdata.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa7fd69e5-aa88-4441-8ce8-66df5c5d4037%26continue%3Dhttps%253A%252F%252Faskdata.atlassian.net&application=jira&orgId=f06bacb7-73a5-47ba-968b-44759113d39a
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa7fd69e5-aa88-4441-8ce8-66df5c5d4037%26continue%3Dhttps%253A%252F%252Faskdata.atlassian.net%252F&application=jira&orgId=f06bacb7-73a5-47ba-968b-44759113d39a
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa7fd69e5-aa88-4441-8ce8-66df5c5d4037%26continue%3Dhttps%253A%252F%252Faskdata.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=f06bacb7-73a5-47ba-968b-44759113d39a
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fa7fd69e5-aa88-4441-8ce8-66df5c5d4037%26continue%3Dhttps%253A%252F%252Faskdata.atlassian.net%252Fwiki%252F&application=confluence&orgId=f06bacb7-73a5-47ba-968b-44759113d39a

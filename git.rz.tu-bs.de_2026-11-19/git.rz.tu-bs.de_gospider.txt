@@ -1,0 +1,103 @@
+https://git.rz.tu-bs.de/
+https://git.rz.tu-bs.de/autocomplete/users
+https://git.rz.tu-bs.de/autocomplete/projects
+https://git.rz.tu-bs.de/search
+https://git.rz.tu-bs.de/admin
+https://git.rz.tu-bs.de/profile
+https://git.rz.tu-bs.de/dashboard
+https://git.rz.tu-bs.de/users
+https://git.rz.tu-bs.de/api/v*
+https://git.rz.tu-bs.de/help
+https://git.rz.tu-bs.de/s/
+https://git.rz.tu-bs.de/-/profile
+https://git.rz.tu-bs.de/-/profile/
+https://git.rz.tu-bs.de/-/user_settings/
+https://git.rz.tu-bs.de/-/ide/
+https://git.rz.tu-bs.de/-/experiment
+https://git.rz.tu-bs.de/users/sign_in
+https://git.rz.tu-bs.de/users/sign_up
+https://git.rz.tu-bs.de/users/*/snippets
+https://git.rz.tu-bs.de/*/new
+https://git.rz.tu-bs.de/*/edit
+https://git.rz.tu-bs.de/*/raw
+https://git.rz.tu-bs.de/*/realtime_changes
+https://git.rz.tu-bs.de/groups/*/-/analytics
+https://git.rz.tu-bs.de/groups/*/-/analytics/
+https://git.rz.tu-bs.de/groups/*/-/insights/
+https://git.rz.tu-bs.de/groups/*/-/issues_analytics
+https://git.rz.tu-bs.de/groups/*/-/contribution_analytics
+https://git.rz.tu-bs.de/groups/*/-/group_members
+https://git.rz.tu-bs.de/groups/*/-/saml/
+https://git.rz.tu-bs.de/groups/*/-/saml_group_links
+https://git.rz.tu-bs.de/groups/*/-/settings/
+https://git.rz.tu-bs.de/groups/*/-/billings
+https://git.rz.tu-bs.de/groups/*/-/hooks
+https://git.rz.tu-bs.de/groups/*/-/projects
+https://git.rz.tu-bs.de/*/*.git$
+https://git.rz.tu-bs.de/*/*.git/*
+https://git.rz.tu-bs.de/*/archive/
+https://git.rz.tu-bs.de/*/repository/archive*
+https://git.rz.tu-bs.de/*/activity
+https://git.rz.tu-bs.de/*/-/project_members
+https://git.rz.tu-bs.de/*/-/blame/
+https://git.rz.tu-bs.de/*/-/branches
+https://git.rz.tu-bs.de/*/-/commits/
+https://git.rz.tu-bs.de/*/-/commit
+https://git.rz.tu-bs.de/*/commit/*.patch
+https://git.rz.tu-bs.de/*/commit/*.diff
+https://git.rz.tu-bs.de/*/-/compare/
+https://git.rz.tu-bs.de/*/-/network/
+https://git.rz.tu-bs.de/*/path_locks
+https://git.rz.tu-bs.de/*/merge_requests/*.patch
+https://git.rz.tu-bs.de/*/merge_requests/*.diff
+https://git.rz.tu-bs.de/*/merge_requests/*/diffs
+https://git.rz.tu-bs.de/*/services
+https://git.rz.tu-bs.de/*/uploads/
+https://git.rz.tu-bs.de/*/-/import
+https://git.rz.tu-bs.de/*/-/requirements_management/
+https://git.rz.tu-bs.de/*/-/pipelines
+https://git.rz.tu-bs.de/*/-/pipeline_schedules
+https://git.rz.tu-bs.de/*/-/jobs
+https://git.rz.tu-bs.de/*/-/ci/
+https://git.rz.tu-bs.de/*/-/quality/
+https://git.rz.tu-bs.de/*/-/licenses
+https://git.rz.tu-bs.de/*/-/security/
+https://git.rz.tu-bs.de/*/-/dependencies
+https://git.rz.tu-bs.de/*/-/audit_events
+https://git.rz.tu-bs.de/*/-/on_demand_scans
+https://git.rz.tu-bs.de/*/-/feature_flags
+https://git.rz.tu-bs.de/*/-/ml/
+https://git.rz.tu-bs.de/*/-/environments
+https://git.rz.tu-bs.de/*/-/clusters
+https://git.rz.tu-bs.de/*/-/terraform
+https://git.rz.tu-bs.de/*/-/terraform_module_registry
+https://git.rz.tu-bs.de/*/-/*/configuration
+https://git.rz.tu-bs.de/*/-/error_tracking
+https://git.rz.tu-bs.de/*/-/metrics
+https://git.rz.tu-bs.de/*/-/alert_management
+https://git.rz.tu-bs.de/*/-/incidents
+https://git.rz.tu-bs.de/*/-/oncall_schedules
+https://git.rz.tu-bs.de/*/-/escalation_policies
+https://git.rz.tu-bs.de/*/-/*/service_desk
+https://git.rz.tu-bs.de/*/-/analytics
+https://git.rz.tu-bs.de/*/-/analytics/
+https://git.rz.tu-bs.de/*/-/value_stream_analytics
+https://git.rz.tu-bs.de/*/-/graphs/
+https://git.rz.tu-bs.de/*/insights/
+https://git.rz.tu-bs.de/*/-/pipelines/
+https://git.rz.tu-bs.de/*/-/settings/
+https://git.rz.tu-bs.de/*/-/hooks
+https://git.rz.tu-bs.de/*/-/usage_quotas
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-super_sidebar-super_sidebar.vue3.e38d27a4.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.search.show-super_sidebar.e41625fd.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+https://git.rz.tu-bs.de/search/opensearch.xml
+https://git.rz.tu-bs.de/explore
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.service_accounts-p-03200518.ed8822a6.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.e1736b7d.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/super_sidebar.ff1bc863.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://git.rz.tu-bs.de/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js

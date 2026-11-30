@@ -1,0 +1,8 @@
+https://login.seznam.cz/?returnURL=https%3a%2f%2fkalendar.seznam.cz%2f%3f&serviceId=calendar&
+[url] - [code-200] - https://login.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://login.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+https://login.seznam.cz/?service=calendar&return_url=https%3A%2F%2Fkalendar.seznam.cz%2F%3F
+https://registrace.seznam.cz/?service=calendar&return_url=https%3A%2F%2Fkalendar.seznam.cz%2F%3F
+[url] - [code-200] - https://registrace.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://registrace.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e

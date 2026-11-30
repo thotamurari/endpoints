@@ -1,0 +1,15 @@
+https://dashboard.gorgias.com
+[url] - [code-200] - https://dashboard.gorgias.com/assets/main-DptWlJqo.js
+
+https://dashboard.gorgias.com/auth/session
+https://dashboard.gorgias.com/application/json
+https://dashboard.gorgias.com/text/plain
+https://dashboard.gorgias.com/api/collections/root
+https://dashboard.gorgias.com/assets/application/json
+https://dashboard.gorgias.com/dashboard/:id
+https://dashboard.gorgias.com/assets/text/plain
+https://dashboard.gorgias.com/assets/application/x-www-form-urlencoded
+https://dashboard.gorgias.com/multipart/form-data
+https://dashboard.gorgias.com/application/x-www-form-urlencoded
+https://dashboard.gorgias.com/auth/send-magic-link
+https://dashboard.gorgias.com/assets/multipart/form-data

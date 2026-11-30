@@ -1,0 +1,78 @@
+https://support.threatdown.com/children
+https://support.threatdown.com/groups
+https://support.threatdown.com/organizations
+https://support.threatdown.com/requests
+https://support.threatdown.com/registration
+https://support.threatdown.com/plans
+https://support.threatdown.com/accounts
+https://support.threatdown.com/account
+https://support.threatdown.com/proxy
+https://support.threatdown.com/rules
+https://support.threatdown.com/tags
+https://support.threatdown.com/ticket_fields
+https://support.threatdown.com/reports
+https://support.threatdown.com/search
+https://support.threatdown.com/slas
+https://support.threatdown.com/integrations
+https://support.threatdown.com/users
+https://support.threatdown.com/suspended_tickets
+https://support.threatdown.com/events
+https://support.threatdown.com/console
+https://support.threatdown.com/requests/*/satisfaction/
+https://support.threatdown.com/hc/activity
+https://support.threatdown.com/hc/change_language/
+https://support.threatdown.com/hc/communities/public/topics/*?*filter=
+https://support.threatdown.com/hc/communities/public/questions$
+https://support.threatdown.com/hc/communities/public/questions?*filter=
+https://support.threatdown.com/hc/communities/public/questions/unanswered
+https://support.threatdown.com/hc/*/signin
+https://support.threatdown.com/hc/requests/
+https://support.threatdown.com/hc/*/requests/
+https://support.threatdown.com/hc/*/requests/new
+https://support.threatdown.com/hc/*/search
+https://support.threatdown.com/api/v2/help_center/*/articles/*/stats/view
+https://support.threatdown.com/api/v2/help_center/community/posts/*/stats/view
+https://support.threatdown.com/access/normal
+https://support.threatdown.com/access/sso_bypass
+https://support.threatdown.com/access/unauthenticated
+https://support.threatdown.com/theming
+https://support.threatdown.com/knowledge
+https://support.threatdown.com/access/
+https://support.threatdown.com/auth/
+https://support.threatdown.com/cdn-cgi/
+https://support.threatdown.com/tickets
+https://support.threatdown.com
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&locale_id=1&return_to=https%3A%2F%2Fsupport.threatdown.com&timestamp=1795115537
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&return_to=https%3A%2F%2Fsupport.threatdown.com%2Frules&timestamp=1795115537
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&locale_id=1&return_to=https%3A%2F%2Fsupport.threatdown.com%2Ftheming&timestamp=1795115538
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&return_to=https%3A%2F%2Fsupport.threatdown.com%2Fsuspended_tickets&timestamp=1795115536
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&return_to=https%3A%2F%2Fsupport.threatdown.com%2Forganizations&timestamp=1795115537
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&return_to=https%3A%2F%2Fsupport.threatdown.com%2Fusers&timestamp=1795115537
+https://cloud.threatdown.com/auth/login?brand_id=360003472574&return_to=https%3A%2F%2Fsupport.threatdown.com%2Ftags&timestamp=1795115537
+https://support.threatdown.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fmwb.zendesk.com&auth_origin=360003472574%2Ctrue%2Ctrue&brand_id=360003472574&locale=1&return_to=https%3A%2F%2Fsupport.threatdown.com%2F&theme=hc
+https://support.threatdown.com/agent/admin/ticket_fields
+https://malwarebytes.okta.com/app/zendesk/exk1b5q4h2vhiEJ1N1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.threatdown.com%2Ftickets&brand_id=360003472574&SAMLRequest=fZFLa8MwEITv%2BRVCd9mWyQOL2MEkFAxpKUnTQ2%2ByvCameqRaOUn760vcBtJD%0Aet2dj9mdmS%2FORpMjeOyczSmPErooRnOURh9E2Ye93cBHDxjI2WiLYljktPdW%0AOIkdCisNoAhKbMvHtUijRBy8C045TW%2BQ%2FwmJCD50zlJSrXJ6ATxr2rpuJzBh%0AWZZmbDyWGctqXrOxmqZy1nIlJ5ySCrGHymKQNuQ0TdIp45zx7IVngqeCz94o%0Aeb1%2Bl0YJJeXVbOks9gb8FvyxU7DbrHO6D%2BGAIo7NqY6%2BwDaA75FyJpZKAWJ8%0AuYwWQzpicPbFHWIe34p%2B83ySBqrVs9Od%2BiSl1u609CAD5DT4Hih5cN7IcD8r%0AHvFh0jWsHaQCjOx02TQeEGlc%2FLj%2BLa4YfQM%3D%0A
+https://malwarebytes.okta.com/app/zendesk/exk1b5q4h2vhiEJ1N1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.threatdown.com%2Freports&brand_id=360003472574&SAMLRequest=fZFPT8JAEMXvfIrN3rftVkC6oSUNxKQJGgPqwduyO4bG%2FYM7W0A%2FvaFKgge8%0Azrxf3sx709nRGrKHgK13JeVJRmfVYIrSmp2ou7h1K%2FjoACM5WuNQ9IuSdsEJ%0AL7FF4aQFFFGJdX2%2FFHmSiV3w0Stv6AXyPyERIcTWO0qaRUlPQGAcYHgz0Rmb%0AjLlmQz3O2KTIMqZGnG%2FycaFHSlLSIHbQOIzSxZLmWT5mnDNePPFC8Fzw21dK%0AXs7f5UlGSX02m3uHnYWwhrBvFTyvliXdxrhDkab2sEm%2BwGnA90R5m0qlADE9%0AXUarPh3RO4fqCjFNL0W%2FeT5IC83i0ZtWfZLaGH%2BYB5ARShpDB5Tc%2BWBlvJ4V%0AT3g%2FaTV766UCrGxNrXUARJpWP65%2Fi6sG3w%3D%3D%0A
+https://support.threatdown.com/hc/favicon
+https://support.threatdown.com/hc
+[url] - [code-200] - https://cloud.threatdown.com/3293.6f5d685aaf8d268b267c.js?51694223690f4d88762c
+[url] - [code-200] - https://cloud.threatdown.com/app.f0e571c522690b291e90.js?51694223690f4d88762c
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://rum-static.pingdom.net/pa-5b632c6e54acd30016000074.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.threatdown.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://ok3static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok3static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://support.threatdown.com/auth/v3/_next/
+https://support.threatdown.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://ok3static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js

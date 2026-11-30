@@ -1,0 +1,12 @@
+https://demo.phished.io/login
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@alpinejs/sort@3.x.x/dist/cdn.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@alpinejs/sort@3.x.x/dist/cdn.min.js
+https://demo.phished.io/build/assets/app-CLduvs8Z.js
+[url] - [code-200] - https://demo.phished.io/flux/flux.min.js?id=fc69b0c5
+[url] - [code-200] - https://demo.phished.io/livewire/livewire.min.js?id=d73b2798
+https://demo.phished.io/login-partner
+[url] - [code-200] - https://demo.phished.io/flux/flux.js?id=fc69b0c5
+https://login.microsoftonline.com/9f7b0cc1-2df8-442e-b902-84371e12af00/oauth2/v2.0/authorize?client_id=e4251d34-6419-4e89-a737-b0282aa0effe&redirect_uri=https%3A%2F%2Fdemo.phished.io%2Fauth%2Fcallback&scope=User.Read&response_type=code&state=yCDaXRp4zoLGBbh6MPV41xGr6mNwWelDbtHZAB6n
+https://login.microsoftonline.com/9f7b0cc1-2df8-442e-b902-84371e12af00/oauth2/v2.0/authorize?client_id=e4251d34-6419-4e89-a737-b0282aa0effe&redirect_uri=https%3A%2F%2Fdemo.phished.io%2Fauth%2Fcallback&scope=User.Read&response_type=code&state=51zYY32WZOox3R2fqkLWimB2VnKxmhAZKmZl8Ubn
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+

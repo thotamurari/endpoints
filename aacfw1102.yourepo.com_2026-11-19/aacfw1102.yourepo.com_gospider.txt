@@ -1,0 +1,10 @@
+https://aacfw1102.yourepo.com/
+https://aacfw1102.yourepo.com/.well-known/
+https://aacfw1102.yourepo.com/Release
+https://aacfw1102.yourepo.com/cgi-bin
+https://aacfw1102.yourepo.com/payment_endpoint
+https://aacfw1102.yourepo.com/*.inc$
+https://aacfw1102.yourepo.com/*.cgi
+https://aacfw1102.yourepo.com/*.bz2$
+https://aacfw1102.yourepo.com/*.deb$
+https://aacfw1102.yourepo.com

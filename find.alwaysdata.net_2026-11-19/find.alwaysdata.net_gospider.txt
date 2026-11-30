@@ -1,0 +1,9 @@
+https://find.alwaysdata.net
+[url] - [code-200] - https://find.alwaysdata.net/js/app.js?v=7.2.2
+[url] - [code-200] - https://find.alwaysdata.net/js/vendor/jquery-3.7.1.min.js?v=7.2.2
+[url] - [code-200] - https://find.alwaysdata.net/js/api-catalog.js?v=7.2.2
+[url] - [code-200] - https://find.alwaysdata.net/js/api-client.js?v=7.2.2
+[url] - [code-200] - https://find.alwaysdata.net/js/md5.js?v=7.2.2
+
+https://find.alwaysdata.net/api-proxy.php?probe=redis
+https://find.alwaysdata.net/api-proxy.php

@@ -1,0 +1,17 @@
+https://coach.lecturio.com/$
+https://coach.lecturio.com/*/login
+https://coach.lecturio.com/
+https://coach.lecturio.com
+[url] - [code-200] - https://coach.lecturio.com/js/jquery/jquery-migrate-3.5.2.min.js
+https://coach.lecturio.com/en/auth/password/forgotten
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js
+https://coach.lecturio.com/en/auth/registration-flow/form
+
+https://coach.lecturio.com/es/login
+https://coach.lecturio.com/change/language/en
+[url] - [code-200] - https://coach.lecturio.com/app/core.js
+[url] - [code-200] - https://coach.lecturio.com/js/jquery/jquery-3.7.1.min.js
+https://coach.lecturio.com/change/language/en?ut=&t=&rp=auth_registration_flow
+https://coach.lecturio.com/es/auth/password/forgotten
+https://coach.lecturio.com/en/login
+https://coach.lecturio.com/es/auth/registration-flow/form

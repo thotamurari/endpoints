@@ -1,0 +1,6 @@
+https://data-doschem.univie.ac.at
+https://data-doschem.univie.ac.at/
+https://data-doschem.univie.ac.at/about
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.js
+https://data-doschem.univie.ac.at/saml2/login/?idp=https://weblogin.univie.ac.at/shibboleth

@@ -1,0 +1,305 @@
+https://formswim.com/
+https://formswim.com/products/account
+https://formswim.com/products/orders
+https://formswim.com/products/checkout
+https://formswim.com/*/products/account
+https://formswim.com/*/products/orders
+https://formswim.com/*/products/checkout
+https://formswim.com/collections/account
+https://formswim.com/collections/orders
+https://formswim.com/collections/checkout
+https://formswim.com/*/collections/account
+https://formswim.com/*/collections/orders
+https://formswim.com/*/collections/checkout
+https://formswim.com/pages/checkout
+https://formswim.com/*/pages/checkout
+https://formswim.com/blogs/*account
+https://formswim.com/blogs/*orders
+https://formswim.com/blogs/*checkout
+https://formswim.com/*/blogs/*account
+https://formswim.com/*/blogs/*orders
+https://formswim.com/*/blogs/*checkout
+https://formswim.com/admin
+https://formswim.com/cart/
+https://formswim.com/*/cart/
+https://formswim.com/checkout
+https://formswim.com/*/checkout
+https://formswim.com/checkouts/
+https://formswim.com/*/checkouts/
+https://formswim.com/orders
+https://formswim.com/*/orders
+https://formswim.com/account/login
+https://formswim.com/*/account/login
+https://formswim.com/account
+https://formswim.com/*/account
+https://formswim.com/21659910208
+https://formswim.com/cdn/wpm/*.js
+https://formswim.com/services
+https://formswim.com/sf_*
+https://formswim.com/.well-known/shopify/monorail
+https://formswim.com/cart.js
+https://formswim.com/*/cart.js
+https://formswim.com/recommendations/products
+https://formswim.com/*/recommendations/products
+https://formswim.com/collections/*sort_by*
+https://formswim.com/*/collections/*sort_by*
+https://formswim.com/collections/*+*
+https://formswim.com/collections/*%2B*
+https://formswim.com/collections/*%2b*
+https://formswim.com/*/collections/*+*
+https://formswim.com/*/collections/*%2B*
+https://formswim.com/*/collections/*%2b*
+https://formswim.com/collections/*filter*&*filter*
+https://formswim.com/*/collections/*filter*&*filter*
+https://formswim.com/blogs/*+*
+https://formswim.com/blogs/*%2B*
+https://formswim.com/blogs/*%2b*
+https://formswim.com/*/blogs/*+*
+https://formswim.com/*/blogs/*%2B*
+https://formswim.com/*/blogs/*%2b*
+https://formswim.com/*?*ls=*&ls=*
+https://formswim.com/*?*ls%3*ls%3*
+https://formswim.com/*?*oseid=*
+https://formswim.com/*?*preview_theme_id=*
+https://formswim.com/*?*preview_script_id=*
+https://formswim.com/products/
+https://formswim.com/*/products/
+https://formswim.com/collections/
+https://formswim.com/*/collections/
+https://formswim.com/pages/
+https://formswim.com/*/pages/
+https://formswim.com/blogs/
+https://formswim.com/*/blogs/
+https://www.formswim.com/cart.js
+https://www.formswim.com/cart
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=1282113607&shop_id=21659910208
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/vendor@template.cart.js?v=166537360071744615111794514512
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f37f-b2c9-7467-896a-9b6accac126a/judgeme-867/assets/loader.js
+https://support.formswim.com/hc/en-us
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/section.country-modal.js?v=110650708051084933701794514432
+https://support.formswim.com/hc/en-us/sections/4417186029843
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/vendor@section.header@snippet.cart-confirmation@snippet.mini-cart@template.cart@template.collection@template.product.js?v=15405826716236009371794514501
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/section.header.js?v=131436772188899295861794514440
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/template.cart.js?v=119040463456444273961794514490
+https://support.formswim.com/hc/en-us/requests/new
+https://support.formswim.com/hc/en-us/articles/45718714822291
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/vendor@section.footer@section.leadgen@section.newsletter@snippet.leadgen-form@snippet.newsletter-form.js?v=114894023473937974381794514501
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/vendor@section.collection-list@section.content-cards@section.featured-collection@section.header@section.product-overview@section.tabs@section.tracking-overview@section.workout-cards@snippet.cart-confirmation@snippet.mini-cart@template.blog.js?v=110789672124364926331794514497
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/layout.theme.js?v=138969920312794894371794514419
+https://support.formswim.com/hc/en-us/sections/360008818714
+https://www.formswim.com/.well-known/ucp
+[url] - [code-200] - https://geoip-js.com/js/apis/geoip2/v2.1/geoip2.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://support.formswim.com/hc/en-us/sections/4417192754451
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://www.formswim.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=1282113607
+https://support.formswim.com/hc/en-us/articles/360049421534-Privacy-Statement
+https://support.formswim.com/hc/en-us/articles/360050190753-Accessibility-Statement
+[url] - [code-200] - https://www.formswim.com/cdn/shop/files/pandectes-rules.js?v=15503192404725537453
+https://eu.formswim.com/cart
+https://ca.formswim.com/cart
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/vendor@layout.theme@section.country-modal.js?v=6169938207870617951794514495
+[url] - [code-200] - https://www.formswim.com/cdn/shop/t/304/assets/section.footer.js?v=182912877093708716941794514439
+https://au.formswim.com/cart
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/KyYsrS/klaviyo.js?company_id=KyYsrS
+https://support.formswim.com/hc/en-us/sections/360004163974
+[url] - [code-200] - https://www.formswim.com/cart.js
+https://uk.formswim.com/cart
+[url] - [code-200] - https://www.formswim.com/cart.js?view=max-qty
+[url] - [code-200] - https://www.formswim.com/cart/update.js
+[url] - [code-200] - https://www.formswim.com/cart/clear.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.LULKpHMw.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.BQNNsbUE.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.Cp-SYh0N.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.sJP_o5ca.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zToUVEHW.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DjcLieVu.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.CZ6riTKA.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.DLKuZ5QQ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.LULKpHMw.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.DvbP73xj.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.DOtH3esM.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.CZ6riTKA.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.SjW_qmz8.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.Se3hy2Za.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.8ZfDoQTm.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.SjW_qmz8.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.sJP_o5ca.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.DvbP73xj.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DyvgNADa.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.BtcB9HiX.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.DUsl_Rco.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DVskTZ80.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.D6two9i1.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.DOtH3esM.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.Cls9aDMV.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.DUsl_Rco.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.BzCjKrgJ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.BzCjKrgJ.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.8ZfDoQTm.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.BbA9jrAW.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.C1DPlSKY.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.Cp-SYh0N.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BWXvVikC.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zToUVEHW.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BWXvVikC.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.BbA9jrAW.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Dwsmruq6.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.Cls9aDMV.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.BDXej-sl.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.BeqLU2Yo.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.Se3hy2Za.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CY-dTnx2.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.R4_me9ZI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DyvgNADa.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CY-dTnx2.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.BDXej-sl.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.hDw6osgr.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C5AET_n2.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.CMNHcKTI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.CMNHcKTI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Dwsmruq6.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.BtcB9HiX.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.C1DPlSKY.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.BC-AQp18.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.D6two9i1.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.aT8fmRMH.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DVskTZ80.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.BeqLU2Yo.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/4205169c-legacy.Dxkj68a0.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.hDw6osgr.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0-legacy.NWRaJSwE.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2b0d1656-legacy.pYfaCa9p.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.7wtjuSsJ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.DZak6t-G.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e-legacy.CeaLe3Ho.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.7wtjuSsJ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.B5G8H7rI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DjcLieVu.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.DLKuZ5QQ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.43k55lFS.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2b0d1656-legacy.pYfaCa9p.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.YeTckPRj.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.R4_me9ZI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/8e2be3f2-legacy.B_Qbrbdh.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.B5G8H7rI.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.aT8fmRMH.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.CQT-61x9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.DZak6t-G.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.BC-AQp18.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/542b75cf-legacy.g9Stxh_S.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/64c3067d-legacy.drFH0six.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Cvwfs4DZ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DURRdQM7.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/542b75cf-legacy.g9Stxh_S.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.CQT-61x9.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0b704646-legacy.CKtb9hRT.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/64c3067d-legacy.drFH0six.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/114cc9d1-legacy.BvFx2qFg.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C5AET_n2.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/ea392d18-legacy.Dh-QAzEc.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a012ee00-legacy.CYV012Mm.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Cvwfs4DZ.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded-legacy.BmJ-AYpX.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36-legacy.hj2RQ1r5.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.ldYaSd_v.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff-legacy.BtOQy4aF.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.D5vdZmt9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0-legacy.NWRaJSwE.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/3839d836-legacy.CxgBP3S4.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/9e556116-legacy.CbBX27_i.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.YeTckPRj.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c380a132-legacy.BITme9Q2.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e-legacy.BVC571xr.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b290e37f-legacy.ahiMyODu.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7-legacy.BEWZchXL.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.D5vdZmt9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DURRdQM7.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/e1177f6f-legacy.IwLCaDIt.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/114cc9d1-legacy.BvFx2qFg.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/3c46c6f5-legacy.Bhsd5eJH.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a7ef2c81-legacy.DJrQbajW.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.0QwA866F.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7-legacy.BEWZchXL.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337-legacy.CQ8RWpqZ.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/70565d02-legacy.MxALu7vs.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/9e556116-legacy.CbBX27_i.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.0QwA866F.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.Kx6zlbhA.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7-legacy.B77j0qLD.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.CAuX5aBl.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.CAuX5aBl.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/70565d02-legacy.MxALu7vs.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5-legacy.DNCOAvYT.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.43k55lFS.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b2371320-legacy.BnUK4MxF.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/c380a132-legacy.BITme9Q2.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/e29daa9a-legacy.vIpBWxdG.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/71b36506-legacy.C_UB8NIF.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b290e37f-legacy.ahiMyODu.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.CBkbnm9M.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.ldYaSd_v.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded-legacy.BmJ-AYpX.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e-legacy.BVC571xr.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5f1fce8b-legacy.Dffn7rn9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a7ef2c81-legacy.DJrQbajW.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a012ee00-legacy.CYV012Mm.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/3839d836-legacy.CxgBP3S4.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/abf134e3-legacy.BPiDsRE6.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/71b36506-legacy.C_UB8NIF.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.Kx6zlbhA.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/99bfe9cf-legacy.CRnGYq8f.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.C2OTaorp.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.T-BdjNA9.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0d85278a-legacy.BTJCAVkt.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0be192b6-legacy.BGHQDRls.js
+[url] - [code-200] - https://www.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.BH5I9h2p.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.T-BdjNA9.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/139f607b-legacy.BGl2FiMW.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/b2ef26e8-legacy.Dv7ioBv_.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.BQNNsbUE.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/0be192b6-legacy.BGHQDRls.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/67e8c664-legacy.D8KTLAcm.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2bce9289-legacy.D4I5rvFL.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/a735741f-legacy.BRqAjW6J.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/8efef14b-legacy.DsY7Lf7w.js
+[url] - [code-200] - https://formswim.com/cdn/shopifycloud/checkout-web/assets/c1/5677c11b-legacy.CBhj_EQU.js

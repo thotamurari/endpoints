@@ -1,0 +1,15 @@
+https://huffpost.com/member
+https://huffpost.com/*?*err_code=404
+https://huffpost.com/search
+https://huffpost.com/search/?*
+https://huffpost.com/*?*page=
+https://huffpost.com/mapi/v4/*/user/*
+https://huffpost.com/embed
+https://huffpost.com/*/webview
+https://huffpost.com/api
+https://huffpost.com/
+https://huffpost.com/$
+https://huffpost.com/*
+https://www.huffpost.com/search/?*
+https://www.huffpost.com/
+https://www.huffpost.com/search

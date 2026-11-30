@@ -1,0 +1,19 @@
+https://ims.auo.com/sitemap.xml
+https://ims.auo.com/robots.txt
+https://ims.auo.com/
+https://ims.auo.com/iisstart.png
+[ HTML comment ] <!--
+body {
+	color:#000000;
+	background-color:#0072C6;
+	margin:0;
+}
+
+#container {
+	margin-left:auto;
+	margin-right:auto;
+	text-align:center;
+	}
+a img {
+	border:none;
+--> in https://ims.auo.com/

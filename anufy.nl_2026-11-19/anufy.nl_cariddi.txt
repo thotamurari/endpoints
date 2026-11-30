@@ -1,0 +1,6 @@
+https://anufy.nl/sitemap.xml
+https://anufy.nl/
+https://anufy.nl/robots.txt
+[ txt ] https://anufy.com/robots.txt matched!
+[ xml ] https://anufy.com/sitemap.xml matched!
+[ HTML comment ] <!--  Keep this css code to improve the font quality --> in https://anufy.com/

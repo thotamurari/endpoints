@@ -1,0 +1,109 @@
+https://9altitudes.zendesk.com/children
+https://9altitudes.zendesk.com/groups
+https://9altitudes.zendesk.com/organizations
+https://9altitudes.zendesk.com/requests
+https://9altitudes.zendesk.com/registration
+https://9altitudes.zendesk.com/plans
+https://9altitudes.zendesk.com/accounts
+https://9altitudes.zendesk.com/account
+https://9altitudes.zendesk.com/proxy
+https://9altitudes.zendesk.com/rules
+https://9altitudes.zendesk.com/tags
+https://9altitudes.zendesk.com/ticket_fields
+https://9altitudes.zendesk.com/reports
+https://9altitudes.zendesk.com/search
+https://9altitudes.zendesk.com/slas
+https://9altitudes.zendesk.com/integrations
+https://9altitudes.zendesk.com/users
+https://9altitudes.zendesk.com/suspended_tickets
+https://9altitudes.zendesk.com/events
+https://9altitudes.zendesk.com/console
+https://9altitudes.zendesk.com/requests/*/satisfaction/
+https://9altitudes.zendesk.com/hc/activity
+https://9altitudes.zendesk.com/hc/change_language/
+https://9altitudes.zendesk.com/hc/communities/public/topics/*?*filter=
+https://9altitudes.zendesk.com/hc/communities/public/questions$
+https://9altitudes.zendesk.com/hc/communities/public/questions?*filter=
+https://9altitudes.zendesk.com/hc/communities/public/questions/unanswered
+https://9altitudes.zendesk.com/hc/*/signin
+https://9altitudes.zendesk.com/hc/requests/
+https://9altitudes.zendesk.com/hc/*/requests/
+https://9altitudes.zendesk.com/hc/*/requests/new
+https://9altitudes.zendesk.com/hc/*/search
+https://9altitudes.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://9altitudes.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://9altitudes.zendesk.com/access/normal
+https://9altitudes.zendesk.com/access/sso_bypass
+https://9altitudes.zendesk.com/access/unauthenticated
+https://9altitudes.zendesk.com/theming
+https://9altitudes.zendesk.com/knowledge
+https://9altitudes.zendesk.com/access/
+https://9altitudes.zendesk.com/auth/
+https://9altitudes.zendesk.com/cdn-cgi/
+https://9altitudes.zendesk.com/tickets
+https://9altitudes.zendesk.com
+https://9altitudes.zendesk.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com&brand_id=24947944062620&SAMLRequest=fZHNTsMwEITvfYrIdyeOSaGxmlRRK6RIBaEWOHAzzla18E%2FxOqXw9KiBSuVA%0Ar7vzaWZnp7ODNckeAmrvKpKnjMzq0RSlNTvR9HHrVvDeA8bkYI1DMSwq0gcn%0AvESNwkkLKKIS6%2BZuKXjKxC746JU35Ay5TEhECFF7R5J2UZEjECjnTF2NO07z%0AgilaFGVJXyVMqLoZj2EzYR3jQJIWsYfWYZQuVoQzfk3znOblI8sFmwhWvJDk%0A%2BXQdTxlJmpPZ3DvsLYQ1hL1W8LRaVmQb4w5FlpXSRB37DjD9AtcBvqXK20wq%0ABYjZMSCph5LEECDUl8Fpdq79bfdeWmgXD95o9Zk0xviPeQAZoSIx9ECSWx%2Bs%0AjP83l6f5MNEd3QxSAVZq03RdAESS1T%2Buf99Yj74B%0A
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Ftheming&brand_id=24947944062620&SAMLRequest=fZFLT8MwEITv%2FRWR707skL6sJlXUCilSQagFDtzceKta%2BFG8Tin8etQAUjnQ%0A6%2B58mtnZ2fxkTXKEgNq7kvCUkXk1mKG05iDqLu7dGt46wJicrHEo%2BkVJuuCE%0Al6hROGkBRWzFpr5biTxl4hB89K035AK5TkhECFF7R5JmWZIzEKhSBZe82NIt%0AA6DFkBV0wsYFVePpbgg3MJpMGEkaxA4ah1G6WJKc5SPKOeXTR8YFmwg2fCHJ%0A8%2B91ecpIUv%2BaLbzDzkLYQDjqFp7Wq5LsYzygyLKpNFHHTgGmn%2BAU4GvaepvJ%0AtgXE7ByQVH1Jog8QquvgLLvU%2FrR7Ly00ywdvdPuR1Mb490UAGaEkMXRAklsf%0ArIz%2FN8dT3k%2B0orteKsBKbWqlAiCSrPp2%2FfvGavAF%0A
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Fusers&brand_id=24947944062620&SAMLRequest=fZFPT8JAEMXvfIrN3tvulkbKhpY0EJMmaAyoB2%2FLdgwb9w%2FubBH99IYqCR7k%0AOvN%2BeW%2FezOZHa8gBAmrvKspTRuf1aIbSmr1o%2Brhza3jvASM5WuNQDIuK9sEJ%0AL1GjcNICiqjEprlbiTxlYh989MobeoFcJyQihKi9o6RdVvQEhKTgihdb3iVj%0A1pVJUeRdsp1Ilown021e5mqSl0BJi9hD6zBKFyuas%2Fwm4Tzh00fGBSsFK14o%0AeT5fl6eMkuZstvAOewthA%2BGgFTytVxXdxbhHkWVTaaKOfQeYfoHrAN9S5W0m%0AlQLE7BSQ1kNJYggQ6uvgLLvU%2FrZ7Ly20ywdvtPokjTH%2BYxFARqhoDD1QcuuD%0AlfH%2F5njKh4nuktdBKsBKbZquC4BIs%2FrH9e8b69E3%0A
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Ftags&brand_id=24947944062620&SAMLRequest=fZFPTwIxEMXvfIqm9%2B62lSA07JINxGQTNAbUg7fSHcLG%2FsFOF9FPb1glwYNc%0AZ94v782b6ezoLDlAxDb4goqM01k5mKJ2dq%2BqLu38Ct47wESOznpU%2FaKgXfQq%0AaGxRee0AVTJqXd0vlcy42seQggmWXiDXCY0IMbXBU1IvCnoCIrvlNwAcgInJ%0AZsuGQw1sY6RgcqvFSMrGTEZjSmrEDmqPSftUUMnliAnBxOSJC8XHig9fKXk5%0AXyczTkl1NpsHj52DuIZ4aA08r5YF3aW0R5XnE21Tm7oGMPsC3wC%2BZSa4XBsD%0AiPkpIC37klQfIJbXwWl%2Bqf1t90E7qBePwbbmk1TWho95BJ2goCl2QMldiE6n%0A%2F5sTmegnbcO2vVSB062tmiYCIs3LH9e%2FbywH3w%3D%3D%0A
+https://9altitudes.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2F9altitudes.zendesk.com%2Freports&role=agent
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com&brand_id=24947944062620&SAMLRequest=fZFLT8MwEITv%2FRWW70lsk76sJlXUCilSQagFDtysZKNa%2BFG8Tin8etQAUjnQ%0A6%2B58mtnZxfJkDTlCQO1dQXnK6LIcLVBZc5BVH%2FduC289YCQnaxzKYVHQPjjp%0AFWqUTllAGRu5q%2B42UqRMHoKPvvGGXiDXCYUIIWrvKKnXBT0DIclBjNvpPE%2BE%0AyLsk7yazROXdNLlRrM35rBV8PKekRuyhdhiViwUVTEwSzhM%2Bf2Rcsplk%2BQsl%0Az7%2FXiZRRUv2arbzD3kLYQTjqBp62m4LuYzygzLK5MlHHvgVMP8G1gK9p422m%0AmgYQs3NAWg4lySFAKK%2BDi%2BxS%2B9PuvbJQrx%2B80c0HqYzx76sAKkJBY%2BiBklsf%0ArIr%2FN8dTPkx0m3SDVIJV2lRtGwCRZuW36983lqMv%0A
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Frules&brand_id=24947944062620&SAMLRequest=fZFPT8JAEMXvfIrN3rfttgRkQ0saiEkTNAbUg7d1Ow0b9w%2FubBH99IYqCR7k%0AOvN%2BeW%2FezBdHa8gBAmrvSsqTjC6q0RylNXtR93HnNvDeA0ZytMahGBYl7YMT%0AXqJG4aQFFFGJbX23FnmSiX3w0Stv6AVynZCIEKL2jpJmVdITENiUT7pCAjA%2B%0Aey3YmHNgUhUF4zDtYNpNOwBJSYPYQ%2BMwShdLmmf5hHHO%2BOwx4yK7Edn4hZLn%0A83V5klFSn82W3mFvIWwhHLSCp826pLsY9yjSdCZN1LFvAZMvcC3gW6K8TaVS%0AgJieAtJqKEkMAUJ1HZynl9rfdu%2BlhWb14I1Wn6Q2xn8sA8gIJY2hB0pufbAy%0A%2Ft8cT%2Fgw0S3rBqkAK7Wp2zYAIk2rH9e%2Fb6xG3w%3D%3D%0A
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Forganizations&brand_id=24947944062620&SAMLRequest=fZFLT8MwEITv%2FRWW707ikBZiNamiVkiRCkLlceBmORvVwo%2FidUrh16MGKpUD%0Ave7Op5mdnS8O1pA9BNTeVZQnGV3UkzlKa3aiGeLWbeB9AIzkYI1DMS4qOgQn%0AvESNwkkLKKISj83dWuRJJnbBR6%2B8oWfIZUIiQojaO0raVUWPQGBXs0KWfAos%0Al9Czout6JovympV8Kst%2BKmeq4JS0iAO0DqN0saJ5ls8Y54yXTxkX2Y3IildK%0AXk7X5UlGSXMyW3qHg4XwCGGvFTxv1hXdxrhDkaalNFHHoQNMvsB1gG%2BJ8jaV%0ASgFiegxI67EkMQYI9WVwnp5rf9u9lxba1YM3Wn2Sxhj%2FsQwgI1Q0hgEoufXB%0Ayvh%2Fczzh40R3rB%2BlAqzUpum6AIg0rX9c%2F76xnnwD%0A
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Fsuspended_tickets&brand_id=24947944062620&SAMLRequest=fZHNTsMwEITvfYrIdyd2CKGxmlRRK6RIBaEWOHAzzkaN8E%2FxOqXw9KiBSuVA%0Ar7vzaWZnZ%2FOD0dEePPbOloTHjMyryQyl0TtRD2Fr1%2FA%2BAIboYLRFMS5KMngr%0AnMQehZUGUAQlNvXdSqQxEzvvglNOkzPkMiERwYfeWRI1y5IcAU9fIeOdSlN6%0Aw7qCZhnPaHElc9qygqlcTvPumpOoQRygsRikDSVJWZpTzikvHhkXbCpY9kKi%0A59N1acxIVJ%2FMFs7iYMBvwO97BU%2FrVUm2IexQJEkhdejD0ALGX2BbwLdYOZNI%0ApQAxOQYk1ViSGAP46jI4S861v%2B3eSwPN8sHpXn1GtdbuY%2BFBBihJ8AOQ6NZ5%0AI8P%2FzfGYj5O%2Bpd0oFWBkr%2Bu29YBIkurH9e8bq8k3%0A
+https://9altitudes.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2F9altitudes.zendesk.com%2Ftickets&role=agent
+https://9altitudes.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://9altitudes.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://9altitudes.zendesk.com/auth/v3/password/forgot?brand_id=24947944062620&return_to=https%253A%252F%252F9altitudes.zendesk.com%252Freports%253Fbrand_id%253D24947944062620&locale=en-us
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com&brand_id=24947944062620&SAMLRequest=fZFLT8MwEITv%2FRWR70ns9EWsJlXUCilSQYgCB26Os1Et%2FChepxR%2BPWqgUjnQ%0A6%2B58mtnZxfJodHQAj8rZgrCEkmU5WqAwes%2BrPuzsI7z3gCE6Gm2RD4uC9N5y%0AJ1Aht8IA8iD5trrb8CyhfO9dcNJpcoFcJwQi%2BKCcJVG9LsgJ8PF0LOWYMhHP%0A5HwcTxqgcZ7Pm7jJu05MOjHNoSFRjdhDbTEIGwqS0WwWMxaz%2FIkyTm84m76S%0A6OV8XZZQElVns5Wz2BvwW%2FAHJeH5cVOQXQh75GmaCx1U6FvA5AtsC%2FiWSGdS%0AISUgpqeApBxK4kMAX14HF%2Bml9rfde2GgXj84reRnVGntPlYeRICCBN8DiW6d%0ANyL83xxL2DBRbdwNUg5GKF21rQdEkpY%2Frn%2FfWI6%2BAQ%3D%3D%0A
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Freports%3Fbrand_id%3D24947944062620&brand_id=24947944062620&SAMLRequest=fZFLb8IwEITv%2FArLdydxBClYJCgCVYpEq4o%2BDr05ziKs%2BkG9DqX99RVpkeih%0AXHfn08zOzhdHa8gBAmrvSsqTjC6q0RylNXtR93HnNvDeA0ZytMahGBYl7YMT%0AXqJG4aQFFFGJx%2FpuLfIkE%2Fvgo1fe0AvkOiERIUTtHSXNqqQnIDA1LaDtxi2T%0AsFVs3MKEzYpcMalUxtu8UDcwo6RB7KFxGKWLJc2zvGCcMz57yrjIpoJPXil5%0AOV%2BXJxkl9dls6R32FsIjhINW8LxZl3QX4x5Fms6kiTr2HWDyBa4DfEuUt6lU%0AChDTU0BaDSWJIUCoroPz9FL72%2B69tNCsHrzR6pPUxviPZQAZoaQx9EDJrQ9W%0Axv%2Bb4wkfJrpj20EqwEpt6q4LgEjT6sf17xur0Tc%3D%0A
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://9altitudes.zendesk.com/auth/v3/_next/
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com%2Ftickets%3Fbrand_id%3D24947944062620&brand_id=24947944062620&SAMLRequest=fZFLb8IwEITv%2FArLdydxeAWLBEWgSpFoVUHbQ2%2BOs4ioflCvQ2l%2FfUVaJHoo%0A1935NLOz88XJaHIEj62zOeVRQhfFYI7S6IMou7C3G3jvAAM5GW1R9Iucdt4K%0AJ7FFYaUBFEGJbXm%2FFmmUiIN3wSmn6RVym5CI4EPrLCXVKqdnwDMJWTqtxyO2%0Aq%2BshG82kYjXPRiybNrUEPk6Hw5SSCrGDymKQNuQ0TdIJ45zx2VPCRZIJPnml%0A5OVyXRollJQXs6Wz2BnwW%2FDHVsHzZp3TfQgHFHE8kzq0oWsAoy%2BwDeBbpJyJ%0ApVKAGJ8D0qIvSfQBfHEbnMfX2t92H6SBavXodKs%2BSam1%2B1h6kAFyGnwHlNw5%0Ab2T4vzke8X7SNmzXSwUY2eqyaTwg0rj4cf37xmLwDQ%3D%3D%0A
+https://9altitudes.zendesk.com/auth/v3/password/forgot?brand_id=24947944062620&return_to=https%253A%252F%252F9altitudes.zendesk.com%252Ftickets%253Fbrand_id%253D24947944062620&locale=en-us
+https://9altitudes.zendesk.com/static/chunks/
+https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://9altitudes.zendesk.com/mobile/redirect
+[url] - [code-200] - https://9altitudes.zendesk.com/api/v2/users/me.json
+https://9altitudes.zendesk.com/auth/v3/api/v1/login/magic
+https://9altitudes.zendesk.com/auth/v3/password/forgot
+https://9altitudes.zendesk.com/signin
+https://9altitudes.zendesk.com/access/login
+https://9altitudes.zendesk.com/mfa
+https://9altitudes.zendesk.com/application/json
+https://9altitudes.zendesk.com/_error
+https://9altitudes.zendesk.com/sso_bypass
+https://9altitudes.zendesk.com/mfa/setup
+https://9altitudes.zendesk.com/error
+https://9altitudes.zendesk.com/mfa/required
+https://9altitudes.zendesk.com/mfa/manage
+https://9altitudes.zendesk.com/password/reset
+https://9altitudes.zendesk.com/mobile/switcher?is_mobile=false
+https://9altitudes.zendesk.com/password/forgot
+https://9altitudes.zendesk.com/password/set
+https://login.microsoftonline.com/3c2c919b-877a-4cd6-be64-b25bbdaee76f/saml2?RelayState=https%3A%2F%2F9altitudes.zendesk.com&brand_id=24947944062620&SAMLRequest=fZHNTwIxEMXv%2FBVN792PCmS3YZdsICaboDGgHrzV7hAa%2B4GdLqJ%2FvWGVBA9y%0AnXm%2FvDdvZvOjNeQAAbV3Fc2TjM7r0QylNXvR9HHn1vDeA0ZytMahGBYV7YMT%0AXqJG4aQFFFGJTXO3EjzJxD746JU39AK5TkhECFF7R0m7rOgJCGx7I4tJueVs%0ArKRk40nBWdHxKeOyfAXOIVN5SUmL2EPrMEoXK8ozPmV5zvLyMctFVgjOXyh5%0APl%2FHk4yS5my28A57C2ED4aAVPK1XFd3FuEeRpqU0Uce%2BA0y%2BwHWAb4nyNpVK%0AAWJ6CkjroSQxBAj1dXCWXmp%2F272XFtrlgzdafZLGGP%2BxCCAjVDSGHii59cHK%0A%2BH9zeZIPE92x7SAVYKU2TdcFQKRp%2FeP694316Bs%3D%0A
+https://9altitudes.zendesk.com/Europe/Brussels
+https://9altitudes.zendesk.com/_app
+https://9altitudes.zendesk.com/register
+https://9altitudes.zendesk.com/auth/v3/_next/image
+https://9altitudes.zendesk.com/tsv
+https://9altitudes.zendesk.com/_next/static/immutable
+[url] - [code-200] - https://9altitudes.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js

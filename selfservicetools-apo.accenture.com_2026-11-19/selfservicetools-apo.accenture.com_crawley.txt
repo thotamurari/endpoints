@@ -1,0 +1,8 @@
+https://portal.accenture.com/images/favicon.ico
+https://cdnjs.cloudflare.com/ajax/libs/bluebird/3.7.2/bluebird.min.js
+https://alcdn.msftauth.net/browser/2.11.2/js/msal-browser.min.js
+https://selfservicetools-apo.accenture.com/
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb
+api://abdfe830-2061-4a99-b2d8-8f5039549a11/user_impersonation
+api://abdfe830-2061-4a99-b2d8-8f5039549a11/read_apo_selfservice
+api://abdfe830-2061-4a99-b2d8-8f5039549a11/write_apo_selfservice

@@ -1,0 +1,8 @@
+https://account.jetbrains.com.cn/login
+https://account.jetbrains.com.cn/
+https://account.jetbrains.com.cn/oauth/login/*
+https://account.jetbrains.com.cn
+https://account.jetbrains.com.cn/assets/bad/manifest.webmanifest
+https://account.jetbrains.com.cn/assets/bad/fonts-cn.less?v=e9c6b84f
+[url] - [code-200] - https://account.jetbrains.com.cn/assets/bad/menu.defe2aeb74b64be4f6a5.bundle.js?v=f725e2ac
+[url] - [code-200] - https://account.jetbrains.com.cn/assets/bad/AuthorizationPage.5dc79e54aa241315091d.bundle.js?v=e459b00a

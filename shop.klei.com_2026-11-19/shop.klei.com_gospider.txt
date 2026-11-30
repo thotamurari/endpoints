@@ -1,0 +1,101 @@
+https://shop.klei.com
+https://shop.klei.com/
+https://shop.klei.com/products/account
+https://shop.klei.com/products/orders
+https://shop.klei.com/products/checkout
+https://shop.klei.com/*/products/account
+https://shop.klei.com/*/products/orders
+https://shop.klei.com/*/products/checkout
+https://shop.klei.com/collections/account
+https://shop.klei.com/collections/orders
+https://shop.klei.com/collections/checkout
+https://shop.klei.com/*/collections/account
+https://shop.klei.com/*/collections/orders
+https://shop.klei.com/*/collections/checkout
+https://shop.klei.com/pages/checkout
+https://shop.klei.com/*/pages/checkout
+https://shop.klei.com/blogs/*account
+https://shop.klei.com/blogs/*orders
+https://shop.klei.com/blogs/*checkout
+https://shop.klei.com/*/blogs/*account
+https://shop.klei.com/*/blogs/*orders
+https://shop.klei.com/*/blogs/*checkout
+https://shop.klei.com/admin
+https://shop.klei.com/cart/
+https://shop.klei.com/*/cart/
+https://shop.klei.com/checkout
+https://shop.klei.com/*/checkout
+https://shop.klei.com/checkouts/
+https://shop.klei.com/*/checkouts/
+https://shop.klei.com/orders
+https://shop.klei.com/*/orders
+https://shop.klei.com/account/login
+https://shop.klei.com/*/account/login
+https://shop.klei.com/account
+https://shop.klei.com/*/account
+https://shop.klei.com/71206240573
+https://shop.klei.com/cdn/wpm/*.js
+https://shop.klei.com/services
+https://shop.klei.com/sf_*
+https://shop.klei.com/.well-known/shopify/monorail
+https://shop.klei.com/cart.js
+https://shop.klei.com/*/cart.js
+https://shop.klei.com/recommendations/products
+https://shop.klei.com/*/recommendations/products
+https://shop.klei.com/collections/*sort_by*
+https://shop.klei.com/*/collections/*sort_by*
+https://shop.klei.com/collections/*+*
+https://shop.klei.com/collections/*%2B*
+https://shop.klei.com/collections/*%2b*
+https://shop.klei.com/*/collections/*+*
+https://shop.klei.com/*/collections/*%2B*
+https://shop.klei.com/*/collections/*%2b*
+https://shop.klei.com/collections/*filter*&*filter*
+https://shop.klei.com/*/collections/*filter*&*filter*
+https://shop.klei.com/blogs/*+*
+https://shop.klei.com/blogs/*%2B*
+https://shop.klei.com/blogs/*%2b*
+https://shop.klei.com/*/blogs/*+*
+https://shop.klei.com/*/blogs/*%2B*
+https://shop.klei.com/*/blogs/*%2b*
+https://shop.klei.com/*?*ls=*&ls=*
+https://shop.klei.com/*?*ls%3*ls%3*
+https://shop.klei.com/*?*oseid=*
+https://shop.klei.com/*?*preview_theme_id=*
+https://shop.klei.com/*?*preview_script_id=*
+https://shop.klei.com/products/
+https://shop.klei.com/*/products/
+https://shop.klei.com/collections/
+https://shop.klei.com/*/collections/
+https://shop.klei.com/pages/
+https://shop.klei.com/*/pages/
+https://shop.klei.com/blogs/
+https://shop.klei.com/*/blogs/
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=949616957&shop_id=71206240573
+https://shop.klei.com/.well-known/ucp
+[url] - [code-200] - https://shop.klei.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=949616957
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/cart.js?v=53973376719736494311793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/details-disclosure.js?v=13653116266235556501793316266
+
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/pubsub.js?v=158357773527763999511793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/cart-notification.js?v=133508293167896966491793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/localization-form.js?v=144176611646395275351793316266
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1d425-89ac-7b51-a4ae-a6e950bcdd34/version_e4aa988e-2026-11-13_16h03m/assets/bss.bp.index.js
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/details-modal.js?v=25581673532751508451793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/quantity-popover.js?v=987015268078116491793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/global.js?v=152862011079830610291793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/compiled_assets/scripts.js?v=184325197989695213571793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/predictive-search.js?v=57209189334897115771793316266
+[url] - [code-200] - https://cdn.shopify.com/extensions/019efdc3-0b9e-7c46-8782-cd54df6e4157/qikify-timer-announcement-bar-12/assets/smartbar-v2.js
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/animations.js?v=88693664871331136111793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://shop.klei.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/search-form.js?v=133129549252120666541793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://shop.klei.com/cdn/shop/t/14/assets/constants.js?v=132983761750457495441793316266
+[url] - [code-200] - https://shop.klei.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+https://shop.klei.com/cart
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js

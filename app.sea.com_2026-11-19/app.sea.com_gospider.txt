@@ -1,0 +1,23 @@
+https://app.sea.com
+[url] - [code-200] - https://app.sea.com/static/js/main.c37aa229.js
+
+https://app.sea.com/static/js/static/js/
+https://app.sea.com/application/x-www-form-urlencoded
+[url] - [code-200] - https://app.sea.com/locales/%7B%7Blng%7D%7D/%7B%7Bns%7D%7D.json
+https://app.sea.com/locales/add/%7B%7Blng%7D%7D/%7B%7Bns%7D%7D
+https://app.sea.com/api/v1/oauth/seaauth/token
+https://app.sea.com/api/v1/logout
+https://app.sea.com/static/js/application/json
+https://app.sea.com/application/json
+https://app.sea.com/api/v1/oauth/token
+https://app.sea.com/?
+https://app.sea.com/me/
+https://app.sea.com/static/js/
+https://app.sea.com/api/v1/oauth/
+[url] - [code-200] - https://app.sea.com/locales/%7B%7Blng%7D%7D.json
+https://app.sea.com/static/js/application/x-www-form-urlencoded
+https://app.sea.com/api/v1
+https://auth.garenanow.com/app/clients/a6ebedd75b7f9833/login/?redirect_uri=https%3A%2F%2Fapp.sea.com%2Fapi%2Fv1%2Foauth%2Fseaauth%2Fcallback
+https://app.sea.com/locales/%7B%7Blng%7D%7D/image/x-icon
+https://app.sea.com/image/x-icon
+https://app.sea.com/locales/image/x-icon

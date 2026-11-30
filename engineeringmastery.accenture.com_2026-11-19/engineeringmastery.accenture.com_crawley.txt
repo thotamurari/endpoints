@@ -1,0 +1,14 @@
+https://engineeringmastery.accenture.com/msal-browser.min.js
+https://login.microsoftonline.com/
+https://graph.microsoft.com/User.Read
+https://login.microsoftonline.com/common/
+https://login.microsoftonline.com/common/discovery/instance?api-version=1.1&authorization_endpoint=
+https://engineeringmastery.accenture.com/
+http://169.254.169.254/metadata/instance/compute/location
+Max Age was requested and the ID token is missing the auth_time variable. auth_time is an optional claim and is not enabled by default - it must be enabled. See https://aka.ms/msaljs/optional-claims for more information.
+Client assertion must meet requirements described in https://tools.ietf.org/html/rfc7515
+https://login.microsoftonline.com
+https://login.windows-ppe.net
+https://login.chinacloudapi.cn
+https://login.microsoftonline.de
+https://login.microsoftonline.us

@@ -1,0 +1,46 @@
+https://naturalis.nl/core/*.css$
+https://naturalis.nl/core/*.css?
+https://naturalis.nl/core/*.js$
+https://naturalis.nl/core/*.js?
+https://naturalis.nl/core/*.gif
+https://naturalis.nl/core/*.jpg
+https://naturalis.nl/core/*.jpeg
+https://naturalis.nl/core/*.png
+https://naturalis.nl/core/*.svg
+https://naturalis.nl/profiles/*.css$
+https://naturalis.nl/profiles/*.css?
+https://naturalis.nl/profiles/*.js$
+https://naturalis.nl/profiles/*.js?
+https://naturalis.nl/profiles/*.gif
+https://naturalis.nl/profiles/*.jpg
+https://naturalis.nl/profiles/*.jpeg
+https://naturalis.nl/profiles/*.png
+https://naturalis.nl/profiles/*.svg
+https://naturalis.nl/core/
+https://naturalis.nl/profiles/
+https://naturalis.nl/admin/
+https://naturalis.nl/comment/reply/
+https://naturalis.nl/filter/tips/
+https://naturalis.nl/node/add/
+https://naturalis.nl/search/
+https://naturalis.nl/user/register/
+https://naturalis.nl/user/password/
+https://naturalis.nl/user/login/
+https://naturalis.nl/user/logout/
+https://naturalis.nl/index.php/
+https://naturalis.nl/
+https://www.naturalis.nl/
+https://www.naturalis.nl/admin/login?destination=/admin
+https://www.naturalis.nl/admin/login?destination=/node/add
+https://www.naturalis.nl/user/login
+https://www.naturalis.nl/filter/tips
+https://www.naturalis.nl/user/password
+https://www.naturalis.nl/zoeken
+[url] - [code-200] - https://www.naturalis.nl/themes/contrib/gin/dist/js/init.js?tor25t
+[url] - [code-200] - https://www.naturalis.nl/uploads/js/js_n-cCvBxQQK1mA4lJuq0XpbTgYv6-3knI2pAn2Q_q6G8.js?scope=footer&delta=1&language=nl&theme=backend&include=eJxVi9EKgCAMRX_I8pNizmFDneFm0N8nBUEP9-Gcww2AmST6VFqA4rB18rGPA8paSRUS_Zy1gTudJKaLkZpLLH5uA8QpP2ThF-o8z2jcRB-hxpivG6zCLcE
+[url] - [code-200] - https://www.naturalis.nl/uploads/js/js_xixBSOc2Ce6Y2pXTPn5NVIND1i97H-3RTrlofSjY2wU.js?scope=header&delta=1&language=nl&theme=backend&include=eJxVi9EKgCAMRX_I8pNizmFDneFm0N8nBUEP9-Gcww2AmST6VFqA4rB18rGPA8paSRUS_Zy1gTudJKaLkZpLLH5uA8QpP2ThF-o8z2jcRB-hxpivG6zCLcE
+
+https://naturalis.nl/application/json
+https://www.naturalis.nl/uploads/js/application/json
+[url] - [code-200] - https://www.naturalis.nl/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://www.naturalis.nl/core/assets/vendor/jquery/jquery.min.js?v=4.0.0

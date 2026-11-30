@@ -1,0 +1,45 @@
+https://csp.nccgroup.com
+https://csp.nccgroup.com/
+[url] - [code-200] - https://csp.nccgroup.com/app.2a20da5a.js
+
+https://csp.nccgroup.com/mfa/authenticators/
+https://csp.nccgroup.com/v1/connected-accounts/complete
+https://csp.nccgroup.com/application/javascript
+https://csp.nccgroup.com/oauth/token
+https://csp.nccgroup.com/mfa/associate
+https://csp.nccgroup.com/mfa/authenticators
+https://csp.nccgroup.com/application/x-www-form-urlencoded
+https://csp.nccgroup.com/v1/connected-accounts/connect
+https://csp.nccgroup.com/auth/state
+https://csp.nccgroup.com/image/x-icon
+https://csp.nccgroup.com/application/json
+https://identity.admin.uk.csp.nccgroup.com
+https://csp.nccgroup.com/v2/logout?
+https://csp.nccgroup.com/application/jwt
+https://csp.nccgroup.com/me/
+https://csp.nccgroup.com/authorize?
+https://csp.nccgroup.com/mfa/challenge
+https://sfe.web.uk.csp.nccgroup.com
+https://csp.nccgroup.com/v2/logout
+https://pentest.csp.nccgroup.com
+https://csp.nccgroup.com/.well-known/
+https://csp.nccgroup.com/login/discover
+[url] - [code-200] - https://pentest.csp.nccgroup.com/js/htmx.min.js
+[url] - [code-200] - https://pentest.csp.nccgroup.com/js/promise-queue.js
+[url] - [code-200] - https://pentest.csp.nccgroup.com/js/htmx.js
+https://pentest.csp.nccgroup.com/js/text/javascript
+[url] - [code-200] - https://csp.nccgroup.com/js/htmx.js
+[url] - [code-200] - https://csp.nccgroup.com/js/htmx.min.js
+https://csp.nccgroup.com/text/javascript
+[url] - [code-200] - https://pentest.csp.nccgroup.com/assets/index-COM3uASj.js
+[url] - [code-200] - https://csp.nccgroup.com/assets/index-COM3uASj.js
+[url] - [code-200] - https://csp.nccgroup.com/js/promise-queue.js
+https://identity.web.uk.csp.nccgroup.com/notifications/catalogue
+https://csp.nccgroup.com/text/html
+https://pentest.csp.nccgroup.com/js/text/html
+https://csp.nccgroup.com/multipart/form-data
+https://pentest.csp.nccgroup.com/js/multipart/form-data
+https://pentest.csp.nccgroup.com/js/application/x-www-form-urlencoded
+https://identity.web.uk.csp.nccgroup.com/notifications/sfe
+https://identity.web.uk.csp.nccgroup.com
+https://identity.web.uk.csp.nccgroup.com/notifications/pentest

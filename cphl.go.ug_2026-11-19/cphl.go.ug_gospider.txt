@@ -1,0 +1,70 @@
+https://cphl.go.ug
+https://cphl.go.ug/
+https://www.nhlds.go.ug/
+https://www.nhlds.go.ug/about.html
+https://www.nhlds.go.ug/services.html
+https://www.nhlds.go.ug/ldr.html
+https://www.nhlds.go.ug/news.html
+https://www.nhlds.go.ug/contact.html
+https://cphl.go.ug/ldr
+[url] - [code-200] - https://cphl.go.ug/js/news.js
+https://cphl.go.ug/about
+[url] - [code-200] - https://cphl.go.ug/js/chatbot.js
+[url] - [code-200] - https://cphl.go.ug/js/nav.js
+https://cphl.go.ug/events
+https://cphl.go.ug/news
+
+https://cphl.go.ug/contact
+https://cphl.go.ug/services
+[url] - [code-200] - https://cphl.go.ug/js/main.js
+https://cphl.go.ug/p/about-us
+[url] - [code-200] - https://cphl.go.ug/js/auth-session.js
+[url] - [code-200] - https://cphl.go.ug/js/home-stats.js
+[url] - [code-200] - https://cphl.go.ug/js/slideshow.js
+https://cphl.go.ug/library-resource
+[url] - [code-200] - https://cphl.go.ug/js/home-announcements.js
+[url] - [code-200] - https://cphl.go.ug/data/menu-public.json
+[url] - [code-200] - https://cphl.go.ug/js/home-highlights.js
+[url] - [code-200] - https://cphl.go.ug/js/events.js
+https://cphl.go.ug/api/chat/status
+https://cphl.go.ug/news?page=${page + 1}
+https://cphl.go.ug/news?page=${i}
+https://cphl.go.ug/index.html
+https://cphl.go.ug/api/menu
+https://cphl.go.ug/api/auth/me
+https://cphl.go.ug/news?page=${page - 1}
+https://cphl.go.ug/api/stats
+[url] - [code-200] - https://cphl.go.ug/data/news-public.json
+https://cphl.go.ug/admin/pages
+https://cphl.go.ug/api/articles
+https://cphl.go.ug/admin/highlights
+https://cphl.go.ug/admin/library
+https://cphl.go.ug/admin/news
+[url] - [code-200] - https://cphl.go.ug/data/slideshow.json
+https://cphl.go.ug/p/management-team
+https://cphl.go.ug/admin/articles
+https://cphl.go.ug/contact.html
+https://cphl.go.ug/p/awards
+https://cphl.go.ug/admin/users
+[url] - [code-200] - https://cphl.go.ug/js/library-resource.js
+https://cphl.go.ug/api/events
+https://cphl.go.ug/admin/events
+https://cphl.go.ug/p/nhlds-units
+https://cphl.go.ug/p/partners
+https://cphl.go.ug/p/biorepository-lab
+https://cphl.go.ug/p/genomics-lab
+https://irrds.cphl.go.ug/integrated-dashboard
+https://cphl.go.ug/p/sample-transportation
+https://cphl.go.ug/p/biosafety-biosecurity
+https://cphl.go.ug/api/highlights
+https://cphl.go.ug/tenders
+https://cphl.go.ug/api/news
+[url] - [code-200] - https://cphl.go.ug/data/transport-gallery.json
+https://cphl.go.ug/news?article=nhlds-graduates-first-cohort-of-national-laboratory-outbreak-preparedness-and-re
+https://cphl.go.ug/api/library-resources
+https://cphl.go.ug/news?article=announcement-5
+https://cphl.go.ug/news?article=nhlds-to-host-africa-cdc-laboratory-leadership-fellows
+https://cphl.go.ug/news?article=uganda-launches-medical-logistic-drones-to-improve-healthcare-access-in-hard-to-
+https://cphl.go.ug/news?article=nhlds-successfully-tests-medical-delivery-drones-in-kalangala-islands
+https://cphl.go.ug/news?article=uganda-launches-national-amr-ams-community-of-practice-as-surveillance-reveals-g
+[url] - [code-200] - https://cphl.go.ug/js/tenders.js

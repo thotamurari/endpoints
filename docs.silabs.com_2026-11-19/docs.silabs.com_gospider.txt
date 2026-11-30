@@ -1,0 +1,28 @@
+https://docs.silabs.com/resources/
+https://docs.silabs.com/*.pdf
+https://docs.silabs.com/d/*
+https://docs.silabs.com/shared-content/
+https://docs.silabs.com
+https://docs.silabs.com/search#q=shared-content/
+https://docs.silabs.com/search#q=resources/
+[url] - [code-200] - https://docs.silabs.com/assets/scripts/coveo-search.js
+[url] - [code-200] - https://static.cloud.coveo.com/searchui/v2.10112/js/templates/templates.js
+https://docs.silabs.com/
+[url] - [code-200] - https://docs.silabs.com/assets/scripts/client.js
+[url] - [code-200] - https://static.cloud.coveo.com/searchui/v2.10112/js/cultures/en.js
+
+[url] - [code-200] - https://cmp.osano.com/AzylaIU8jem7UPUAr/332847a6-c698-4b14-a66c-6d4a9082c9b2/osano.js
+[url] - [code-200] - https://widget.kapa.ai/kapa-widget.bundle.js
+[url] - [code-200] - https://static.cloud.coveo.com/searchui/v2.10112/js/CoveoJsSearch.Lazy.js
+[url] - [code-200] - https://static.cloud.coveo.com/searchui/v2.10112/js/CoveoJsSearch.Lazy.min.js
+[url] - [code-200] - https://docs.silabs.com/dsc-assets/js/app.2811f5b6.js
+https://docs.silabs.com/dev-tools
+[url] - [code-200] - https://docs.silabs.com/dsc-assets/js/962.5d1cb20d.js
+[url] - [code-200] - https://assets.adobedtm.com/0144d06d02c2/2c54aaf3cc70/launch-565181acbc03.js
+https://docs.silabs.com/software
+[url] - [code-200] - https://docs.silabs.com/dsc-assets/js/chunk-common.78e4f720.js
+[url] - [code-200] - https://docs.silabs.com/dsc-assets/js/735.f1db6b96.js
+[url] - [code-200] - https://docs.silabs.com/dsc-assets/js/vendor.30f5dc7e.js
+https://docs.silabs.com/api/v2/login-redirect
+https://docs.silabs.com/dsc-assets/js/text/css
+https://docs.silabs.com/dsc-assets/

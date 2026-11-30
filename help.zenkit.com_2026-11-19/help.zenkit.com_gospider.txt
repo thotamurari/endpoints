@@ -1,0 +1,79 @@
+https://help.zenkit.com/
+https://help.zenkit.com/support/search
+https://help.zenkit.com/support/tickets/
+https://help.zenkit.com/support/login
+https://help.zenkit.com/support/login-verification
+https://help.zenkit.com/en/support/search
+https://help.zenkit.com/en/support/tickets/
+https://help.zenkit.com/en/support/login
+https://help.zenkit.com/en/support/login-verification
+https://help.zenkit.com/de/support/search
+https://help.zenkit.com/de/support/tickets/
+https://help.zenkit.com/de/support/login
+https://help.zenkit.com/de/support/login-verification
+https://help.zenkit.com/login/normal/
+https://help.zenkit.com/helpdesk/attachments
+https://help.zenkit.com/helpdesk/
+https://help.zenkit.com/public/tickets/
+https://help.zenkit.com/*/hit$
+https://help.zenkit.com/en/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://zenkit.freshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fzenkit.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fhelp.zenkit.com
+https://help.zenkit.com/en/support/solutions
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/prism-96c3735a6ff19327135da540127d6909048554034f47dd1901366ba2f1c038e9.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/prism-96c3735a6ff19327135da540127d6909048554034f47dd1901366ba2f1c038e9.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+https://help.zenkit.com/de/support/search?term=
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/redactor-eef0d60809765e5c12fb5df79e77faec248cc5f349dbeb7e46f29345562d4462.js
+https://help.zenkit.com/de/support/tickets/new
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+https://help.zenkit.com/en/support/tickets/new
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/redactor-eef0d60809765e5c12fb5df79e77faec248cc5f349dbeb7e46f29345562d4462.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/i18n/portal/en-29627a12b788171ce22b27ff0d75f59ed16b93ed0d25d8ff8cc1050d1ebb377b.js
+https://help.zenkit.com/en/support/search/solutions?term=
+https://help.zenkit.com/sso/facebook
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/lang/de-249b90e767ca789f085d1b55e074ebf184867f7913ab9f960c5a5590fa4687bd.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/prism-96c3735a6ff19327135da540127d6909048554034f47dd1901366ba2f1c038e9.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/redactor-eef0d60809765e5c12fb5df79e77faec248cc5f349dbeb7e46f29345562d4462.js
+https://help.zenkit.com/en/support/search?term=
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/i18n/portal/de-1db13c6500005c2ca8ac452379148bb9cd4cd13d681ebdfcc7451e341653e0ec.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/portal_head_v2-42db32fda0d580ef2a2696d2a5027d91fc5799709f745764cc90fe00971eae55.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/i18n/portal/en-29627a12b788171ce22b27ff0d75f59ed16b93ed0d25d8ff8cc1050d1ebb377b.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/portal_bottom-5bc9667becba2b259696f850e3bbe649b1b627d23bd811e24c63c4781e70efbc.js
+https://help.zenkit.com/de/support/solutions
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/portal_head_v2-42db32fda0d580ef2a2696d2a5027d91fc5799709f745764cc90fe00971eae55.js
+https://help.zenkit.com/de/support/search/solutions?term=
+https://help.zenkit.com/de/support/home
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/portal_bottom-5bc9667becba2b259696f850e3bbe649b1b627d23bd811e24c63c4781e70efbc.js
+https://help.zenkit.com/en/support/solutions/folders/43000570607
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/portal_head_v2-42db32fda0d580ef2a2696d2a5027d91fc5799709f745764cc90fe00971eae55.js
+https://help.zenkit.com/en/support/solutions/folders/43000570608
+https://help.zenkit.com/en/support/solutions/articles/43000732944-charts-on-your-dashboard
+https://help.zenkit.com/en/support/solutions/folders/43000570615
+https://help.zenkit.com/en/support/solutions/articles/43000584446-zenkit-structure
+https://help.zenkit.com/en/support/solutions/articles/43000584444-welcome-to-zenkit-
+https://help.zenkit.com/en/support/solutions/articles/43000585786-an-introduction-to-views
+https://help.zenkit.com/en/support/solutions/folders/43000570609
+https://help.zenkit.com/en/support/solutions/articles/43000588757-formula-fields
+https://help.zenkit.com/en/support/solutions/articles/43000584954-creating-a-new-item
+https://help.zenkit.com/en/support/solutions/folders/43000570612
+https://help.zenkit.com/en/support/solutions/articles/43000588701-guide-to-basic-fields
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+https://help.zenkit.com/en/support/solutions/articles/43000584883-deleting-a-folder
+https://help.zenkit.com/en/support/solutions/articles/43000587622-guide-to-list-view
+https://help.zenkit.com/en/support/solutions/articles/43000588785-what-are-add-ons-
+https://help.zenkit.com/en/support/solutions/43000367283
+https://help.zenkit.com/en/support/solutions/folders/43000570619
+https://help.zenkit.com/en/support/solutions/folders/43000570617
+https://help.zenkit.com/en/support/solutions/articles/43000588702-guide-to-the-primary-field
+https://help.zenkit.com/en/support/solutions/articles/43000584890-duplicating-an-existing-list
+https://help.zenkit.com/en/support/solutions/articles/43000588746-customizing-and-converting-fields

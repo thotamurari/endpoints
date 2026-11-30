@@ -1,0 +1,2 @@
+https://emea.prod.alpha.sso.bmwgroup.com:443/auth/XUI/?realm=/alpha&goto=https://emea.prod.alpha.sso.bmwgroup.com:443/auth/oauth2/realms/root/realms/alpha/authorize?client_id%3D64b2a66a-9382-4aa8-90fe-9949cdc32719%26scope%3Dopenid%2520profile%26response_type%3Dcode%26redirect_uri%3Dhttps://configure-previous.bmw.com.br/login/oauth2/code/bmw%26state%3DLw#login/
+[url] - [code-200] - https://emea.prod.alpha.sso.bmwgroup.com:443/auth/XUI/main.b0bb94f4e7.js

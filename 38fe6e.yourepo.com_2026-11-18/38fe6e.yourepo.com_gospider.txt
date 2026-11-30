@@ -1,0 +1,10 @@
+https://38fe6e.yourepo.com/
+https://38fe6e.yourepo.com/.well-known/
+https://38fe6e.yourepo.com/Release
+https://38fe6e.yourepo.com/cgi-bin
+https://38fe6e.yourepo.com/payment_endpoint
+https://38fe6e.yourepo.com/*.inc$
+https://38fe6e.yourepo.com/*.cgi
+https://38fe6e.yourepo.com/*.bz2$
+https://38fe6e.yourepo.com/*.deb$
+https://38fe6e.yourepo.com

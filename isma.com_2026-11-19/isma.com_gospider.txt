@@ -1,0 +1,62 @@
+https://isma.com/administrator/
+https://isma.com/cache/
+https://isma.com/components/
+https://isma.com/images/
+https://isma.com/includes/
+https://isma.com/installation/
+https://isma.com/language/
+https://isma.com/libraries/
+https://isma.com/media/
+https://isma.com/modules/
+https://isma.com/plugins/
+https://isma.com/tmp/
+https://isma.com/xmlrpc/
+https://isma.com/mcdatafiles/
+https://isma.com/admin/
+https://isma.com/usage/
+https://isma.com/stats/
+https://isma.com/server-status/
+https://isma.com/manual/
+https://isma.com/mrtg/
+https://isma.com/error/
+https://isma.com/icons/
+https://isma.com/cgi-bin/
+https://isma.com/certification/
+https://isma.com/configuration/
+https://isma.com/core/
+https://isma.com/form/
+https://isma.com/invoice/
+https://isma.com/list/
+https://isma.com/membership/
+https://isma.com/message/
+https://isma.com/message2/
+https://isma.com/search/
+https://isma.com/unsubscribe/
+https://isma.com/mc/
+https://isma.com/services/
+https://isma.com/cp/
+https://www.isma.com/
+https://www.isma.com/administrator/
+https://www.isma.com/media/
+https://www.isma.com/images/
+https://www.isma.com/plugins/
+https://www.isma.com/components/
+https://www.isma.com/includes/
+[url] - [code-200] - https://www.isma.com/includes/js/joomla.javascript.js
+[url] - [code-200] - https://www.isma.com/administrator/includes/js/jquery.tablednd-0.5.js
+[url] - [code-200] - https://www.isma.com/administrator/includes/js/jQueryUIDialogInclude.js
+[url] - [code-200] - https://www.isma.com/ui-v2/js/libs/underscore/underscore.js
+https://www.isma.com/administrator/?servId=10506
+[url] - [code-200] - https://www.isma.com/ui-login/v1/dist/runtime.js
+[url] - [code-200] - https://www.isma.com/plugins/system/pc_includes/ajax_1.3.js
+[url] - [code-200] - https://www.isma.com/administrator/includes/js/jquery.dataTables.js
+[url] - [code-200] - https://www.isma.com/administrator/includes/js/jquery-migrate.min.js
+[url] - [code-200] - https://www.isma.com/administrator/includes/js/json2.js
+[url] - [code-200] - https://www.isma.com/media/system/js/modal.js
+[url] - [code-200] - https://www.isma.com/plugins/system/mtupgrade/mootools.js
+[url] - [code-200] - https://www.isma.com/ui-login/v1/dist/main.js
+[url] - [code-200] - https://www.isma.com/ui-login/v1/dist/polyfills-es5.js
+
+[url] - [code-200] - https://www.isma.com/ui-login/v1/dist/polyfills.js
+[url] - [code-200] - https://www.isma.com/administrator/includes/js/jquery.min.js
+https://www.isma.com/refreshSession.php

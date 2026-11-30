@@ -1,0 +1,21 @@
+https://external.rte.ie/remote/login
+https://external.rte.ie/css/main-blue.css
+https://external.rte.ie/remote/logincheck
+https://external.rte.ie/js/legacy_theme_setup.js
+https://external.rte.ie/sslvpn/js/login.js%20
+https://external.rte.ie/remote/fgt_lang?lang=en
+https://external.rte.ie/com_info/err_pwd_match
+https://external.rte.ie/com_info/err_range
+https://external.rte.ie/com_info/err_subnet
+https://external.rte.ie/customize_message/char
+https://external.rte.ie/customize_message/edit
+https://external.rte.ie/filter/input
+https://external.rte.ie/logindisable/login_failed
+https://external.rte.ie/password_policy/help
+Must start with http:// or https://
+This URL can only start with http://, https://, stix://, or fmg://
+This certificate will be automatically provisioned using the ACME protocol with the Let's Encrypt service. It's the easiest way to install a trusted certificate on your FortiGate. For more information, please visit: <a href=\"https://letsencrypt.org\">Let's Encrypt</a>.
+This certificate will be automatically provisioned using the ACME protocol with the Let's Encrypt service. It's the easiest way to install a trusted certificate on your FortiGate. For more information, please visit: <a href=\"https://letsencrypt.org\" target=\"_blank\">Let's Encrypt</a>.
+You must register your firewall unit in order for Push Update to work. Please visit http://www.fortinet.com/support/register and follow the directions to register.
+For Windows Client software that can be used to connect to the VPN, please visit http://www.forticlient.com
+The URL can only start with http:// or https://

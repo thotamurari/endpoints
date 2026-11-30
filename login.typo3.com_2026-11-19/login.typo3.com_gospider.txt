@@ -1,0 +1,7 @@
+https://login.typo3.com
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/typo3-universe.js
+[url] - [code-200] - https://login.typo3.com/resources/0jwhb/welcome/typo3/public/welcome.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/webcomponents-loader.js
+https://login.typo3.com/admin/TYPO3/console/
+
+[url] - [code-200] - https://login.typo3.com/resources/0jwhb/admin/keycloak.v2/assets/main-BXTsfcNv.js

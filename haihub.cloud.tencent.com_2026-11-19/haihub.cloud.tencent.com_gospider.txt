@@ -1,0 +1,6 @@
+https://haihub.cloud.tencent.com
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.min.js?max_age=31536000
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/portal/kit/full.daad6ae82.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.js?max_age=31536000
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/tea/app/hai-docker-center.fa801034d1.js?max_age=31536000
+[url] - [code-200] - https://dscache.tencent-cloud.cn/ecache/qcstat/other/qcloudStatApi.js?max_age=31536000

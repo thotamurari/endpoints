@@ -1,0 +1,32 @@
+https://dashboards.rijksoverheid.nl/app_direct/index/
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/shiny.app.js
+
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/shiny.ui.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/shiny.common.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/shiny.api.js
+https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/shiny.connections.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/shiny.instances.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/js/bootstrap.js
+https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/bootstrap-3.4.1/js/bootstrap.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/footer_nav.js
+https://dashboards.rijksoverheid.nl/api/proxy/
+https://dashboards.rijksoverheid.nl/api/proxy
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/bootstrap-3.4.1/accessibility/js/bootstrap-accessibility.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/bootstrap-3.4.1/js/bootstrap.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/shinyjs/shinyjs-default-funcs.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/shiny-javascript-1.14.0/shiny.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/shiny-javascript-1.14.0/shiny.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/footer_nav.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/shinyjs/shinyjs-default-funcs.js
+https://dashboards.rijksoverheid.nl/admin/data
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/jquery-3.7.1/jquery.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/jquery-3.7.1/jquery.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/inhuur-deploy-main/jquery-3.7.1/jquery.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/bootstrap-3.4.1/accessibility/js/bootstrap-accessibility.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/jquery-3.7.1/jquery.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/shiny-javascript-1.14.0/shiny.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/shiny-javascript-1.14.0/shiny.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/bootstrap-3.4.1/js/bootstrap.min.js
+[url] - [code-200] - https://dashboards.rijksoverheid.nl/app_direct/spreiding-rijkswerkgelegenheid/bootstrap-3.4.1/js/bootstrap.js

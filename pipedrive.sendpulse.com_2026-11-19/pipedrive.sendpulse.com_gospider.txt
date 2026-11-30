@@ -1,0 +1,7 @@
+https://pipedrive.sendpulse.com/en
+https://oauth.pipedrive.com/oauth/authorize?client_id=610c125b068c12d2&redirect_uri=https://pipedrive.sendpulse.com/callback
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.js
+https://pipedrive.sendpulse.com/ru
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js

@@ -1,0 +1,106 @@
+https://jobs.tvh.com/core/*.css$
+https://jobs.tvh.com/core/*.css?
+https://jobs.tvh.com/core/*.js$
+https://jobs.tvh.com/core/*.js?
+https://jobs.tvh.com/core/*.avif
+https://jobs.tvh.com/core/*.gif
+https://jobs.tvh.com/core/*.jpg
+https://jobs.tvh.com/core/*.jpeg
+https://jobs.tvh.com/core/*.png
+https://jobs.tvh.com/core/*.svg
+https://jobs.tvh.com/core/*.webp
+https://jobs.tvh.com/profiles/*.css$
+https://jobs.tvh.com/profiles/*.css?
+https://jobs.tvh.com/profiles/*.js$
+https://jobs.tvh.com/profiles/*.js?
+https://jobs.tvh.com/profiles/*.avif
+https://jobs.tvh.com/profiles/*.gif
+https://jobs.tvh.com/profiles/*.jpg
+https://jobs.tvh.com/profiles/*.jpeg
+https://jobs.tvh.com/profiles/*.png
+https://jobs.tvh.com/profiles/*.svg
+https://jobs.tvh.com/profiles/*.webp
+https://jobs.tvh.com/core/
+https://jobs.tvh.com/profiles/
+https://jobs.tvh.com/README.md
+https://jobs.tvh.com/composer/Metapackage/README.txt
+https://jobs.tvh.com/composer/Plugin/ProjectMessage/README.md
+https://jobs.tvh.com/composer/Plugin/Scaffold/README.md
+https://jobs.tvh.com/composer/Plugin/VendorHardening/README.txt
+https://jobs.tvh.com/composer/Template/README.txt
+https://jobs.tvh.com/modules/README.txt
+https://jobs.tvh.com/sites/README.txt
+https://jobs.tvh.com/themes/README.txt
+https://jobs.tvh.com/admin/
+https://jobs.tvh.com/comment/reply/
+https://jobs.tvh.com/filter/tips
+https://jobs.tvh.com/node/add/
+https://jobs.tvh.com/search/
+https://jobs.tvh.com/search?
+https://jobs.tvh.com/user/register
+https://jobs.tvh.com/user/password
+https://jobs.tvh.com/user/login
+https://jobs.tvh.com/user/logout
+https://jobs.tvh.com/media/oembed
+https://jobs.tvh.com/*/media/oembed
+https://jobs.tvh.com/index.php/admin/
+https://jobs.tvh.com/index.php/comment/reply/
+https://jobs.tvh.com/index.php/filter/tips
+https://jobs.tvh.com/index.php/node/add/
+https://jobs.tvh.com/index.php/search/
+https://jobs.tvh.com/index.php/search?
+https://jobs.tvh.com/index.php/user/password
+https://jobs.tvh.com/index.php/user/register
+https://jobs.tvh.com/index.php/user/login
+https://jobs.tvh.com/index.php/user/logout
+https://jobs.tvh.com/index.php/media/oembed
+https://jobs.tvh.com/index.php/*/media/oembed
+https://jobs.tvh.com/en
+https://jobs.tvh.com//filter/tips
+https://jobs.tvh.com//user/login
+https://jobs.tvh.com/fr-BE
+https://jobs.tvh.com//user/password
+https://jobs.tvh.com/en-BE
+https://jobs.tvh.com/fr-FR
+https://jobs.tvh.com/themes/custom/calibr8_easytheme/bookmark-icons/site.webmanifest
+https://jobs.tvh.com/en/jobs
+https://jobs.tvh.com/de-DE
+https://jobs.tvh.com/en-IN
+https://jobs.tvh.com/en/privacy-statement
+[url] - [code-200] - https://jobs.tvh.com/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+https://jobs.tvh.com/nl-BE
+[url] - [code-200] - https://jobs.tvh.com/sites/default/assets/js/js_nZrHpUCbbP9GFDgJ16YXjFPrMCvURfXiBaPPz9gw-v8.js?scope=header&delta=0&language=en&theme=calibr8_easytheme&include=eJx1kFtuAyEMRTdEh9_uBnngFmgNpmCmmd13GiWR8uiPpeNzr2TZE-e1vzsKJVdNKHDEim4L5Wr8xYLGfpYW9Xvmjhfmn0JByFRIfXohBxhen4VL4PZ4BNMuU906M4ebkw4b-mzEC00VL6UxFCaQ0lE4cisSbVn6MDgp5_p1zV_QRJHIcErRxmM88kKfdLpfFqNbclvGz7Af0ouZ2TXS42112IQuLklBo4jlj96udJcbKn1fzvMX8yiXcg
+https://jobs.tvh.com/nl-NL
+https://jobs.tvh.com/en/our-locations-job-openings
+https://jobs.tvh.com/en-DE
+https://jobs.tvh.com/de-BE
+[url] - [code-200] - https://jobs.tvh.com/modules/contrib/google_tag/js/gtag.js?tor1c5
+
+https://jobs.tvh.com/en/hr
+[url] - [code-200] - https://jobs.tvh.com/core/assets/vendor/jquery/jquery.js?v=4.0.0
+https://jobs.tvh.com/en/nudge
+[url] - [code-200] - https://jobs.tvh.com/sites/default/assets/js/js_lNCiGZPuZoyYIccUE7n9M0dPZa-sUdn_or2SPRkNu-s.js?scope=footer&delta=1&language=en&theme=calibr8_easytheme&include=eJx1kFtuAyEMRTdEh9_uBnngFmgNpmCmmd13GiWR8uiPpeNzr2TZE-e1vzsKJVdNKHDEim4L5Wr8xYLGfpYW9Xvmjhfmn0JByFRIfXohBxhen4VL4PZ4BNMuU906M4ebkw4b-mzEC00VL6UxFCaQ0lE4cisSbVn6MDgp5_p1zV_QRJHIcErRxmM88kKfdLpfFqNbclvGz7Af0ouZ2TXS42112IQuLklBo4jlj96udJcbKn1fzvMX8yiXcg
+https://jobs.tvh.com/en/faqs
+https://jobs.tvh.com/en/ecommerce-digital
+https://jobs.tvh.com/fr-CA
+[url] - [code-200] - https://jobs.tvh.com/modules/contrib/google_tag/js/gtm.js?tor1c5
+https://jobs.tvh.com/en-IT
+https://jobs.tvh.com/en-BR
+[url] - [code-200] - https://web.cmp.usercentrics.eu/ui/loader.js
+https://jobs.tvh.com/en-MX
+https://jobs.tvh.com/en-AU
+https://jobs.tvh.com/en/marketing-communications
+https://jobs.tvh.com/en-PT
+[url] - [code-200] - https://cdn.popt.in/pixel.js?id=b3456f7cc5268
+https://jobs.tvh.com/en/students-internships
+https://jobs.tvh.com/en-US
+https://jobs.tvh.com/es-MX
+https://jobs.tvh.com/en/management-trainee-program
+https://jobs.tvh.com/en/facilities-maintenance
+[url] - [code-200] - https://jobs.tvh.com/modules/contrib/google_tag/js/gtm.js
+https://jobs.tvh.com/en/tvh-society
+https://jobs.tvh.com/es-ES
+https://jobs.tvh.com/en/diversity-inclusion
+https://jobs.tvh.com/en/strategic-development
+https://jobs.tvh.com/en-CA
+https://jobs.tvh.com/de-CH

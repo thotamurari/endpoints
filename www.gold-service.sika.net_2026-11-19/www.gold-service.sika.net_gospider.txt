@@ -1,0 +1,29 @@
+https://www.gold-service.sika.net/typo3conf/*
+https://www.gold-service.sika.net/typo3temp/*
+https://www.gold-service.sika.net/typo3temp/*.css
+https://www.gold-service.sika.net/typo3temp/*.css*.gzip
+https://www.gold-service.sika.net/typo3temp/*.js
+https://www.gold-service.sika.net/typo3temp/*.js*.gzip
+https://www.gold-service.sika.net/typo3temp/*.jpg
+https://www.gold-service.sika.net/typo3temp/*.gif
+https://www.gold-service.sika.net/typo3temp/*.png
+https://www.gold-service.sika.net/typo3temp/*.svg
+https://www.gold-service.sika.net/*?
+https://www.gold-service.sika.net/*&id=*
+https://www.gold-service.sika.net/fileadmin/Resources/*
+https://www.gold-service.sika.net/fileadmin/Resources/fonts/*
+https://www.gold-service.sika.net
+[url] - [code-200] - https://www.gold-service.sika.net/typo3conf/ext/swe_sika_productfinder/Resources/Public/JavaScript/swe-map-construct.js?1644242270
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_products/JavaScript/swe-map-construct.js?1582634745
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_vertriebspartner/JavaScript/swe-ie.js?1582800232
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_vertriebspartner/JavaScript/swe-ajax.js?1582800231
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_products/JavaScript/listfilter.js?1687934588
+[url] - [code-200] - https://www.gold-service.sika.net/typo3conf/ext/swe_sika_downloads/Resources/Public/JavaScript/swe-helper.js?1731657172
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_vertriebspartner/JavaScript/swe-maps.js?1594301539
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_vertriebspartner/JavaScript/swe-map-construct.js?1593439508
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_products/JavaScript/swe-debugger.js?1582634745
+[url] - [code-200] - https://www.gold-service.sika.net/typo3conf/ext/swe_sika_downloads/Resources/Public/JavaScript/swe-map-construct.js?1731657172
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/Templates/Ext/swe_sika_products/JavaScript/swe-ajax.js?1594363101
+[url] - [code-200] - https://www.gold-service.sika.net/typo3conf/ext/powermail/Resources/Public/JavaScript/Libraries/jquery.datetimepicker.min.js?1759147673
+[url] - [code-200] - https://www.gold-service.sika.net/fileadmin/Resources/js/plugins/imagesloaded.pkgd.min.js?1530604504
+[url] - [code-200] - https://www.gold-service.sika.net/typo3conf/ext/swe_sika_downloads/Resources/Public/JavaScript/swe-ie.js?1731657172

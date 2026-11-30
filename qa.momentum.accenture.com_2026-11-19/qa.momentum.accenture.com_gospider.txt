@@ -1,0 +1,52 @@
+https://qa.momentum.accenture.com/
+https://qa.momentum.accenture.com
+[url] - [code-200] - https://qa.momentum.accenture.com/js/version-loader.js
+[url] - [code-200] - https://qa.momentum.accenture.com/envconf.js
+
+https://qa.momentum.accenture.com/application/javascript
+[url] - [code-200] - https://qa.momentum.accenture.com/js/system.min.js
+https://qa.momentum.accenture.com/uivd/build-version
+[url] - [code-200] - https://qa.momentum.accenture.com/js/single-spa.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/system.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/react.development.js
+https://qa.momentum.accenture.com/build-version
+[url] - [code-200] - https://qa.momentum.accenture.com/js/import-map-overrides.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/amd.js
+https://qa.momentum.accenture.com/uiins/build-version
+https://qa.momentum.accenture.com/js/application/javascript
+[url] - [code-200] - https://qa.momentum.accenture.com/js/single-spa.min.js
+https://qa.momentum.accenture.com/uive/build-version
+[url] - [code-200] - https://qa.momentum.accenture.com/app-root-config.js?v=
+[url] - [code-200] - https://qa.momentum.accenture.com/app-bootstrap.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/react.development.min.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/react-dom.development.min.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/amd.min.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/react-dom.development.js
+https://qa.momentum.accenture.com/text/css
+https://qa.momentum.accenture.com/text/javascript
+https://qa.momentum.accenture.com/js/text/javascript
+https://qa.momentum.accenture.com/js/image/x-icon
+https://qa.momentum.accenture.com/image/x-icon
+https://qa.momentum.accenture.com/js/text/css
+[url] - [code-200] - https://qa.momentum.accenture.com/node_modules/react/index.js
+[url] - [code-200] - https://qa.momentum.accenture.com/js/node_modules/react/cjs/react.development.js
+https://qa.momentum.accenture.com/js/MyComponent
+[url] - [code-200] - https://qa.momentum.accenture.com/node_modules/react/cjs/react.development.js
+https://qa.momentum.accenture.com/MyComponent
+[url] - [code-200] - https://qa.momentum.accenture.com/js/node_modules/react/index.js
+https://qa.momentum.accenture.com/node_modules/react/application/javascript
+https://qa.momentum.accenture.com/js/node_modules/react/cjs/image/x-icon
+https://qa.momentum.accenture.com/js/node_modules/react/cjs/application/javascript
+https://qa.momentum.accenture.com/node_modules/react/text/javascript
+https://qa.momentum.accenture.com/node_modules/react/text/css
+https://qa.momentum.accenture.com/node_modules/react/image/x-icon
+https://qa.momentum.accenture.com/node_modules/react/cjs/image/x-icon
+https://qa.momentum.accenture.com/node_modules/react/cjs/application/javascript
+https://qa.momentum.accenture.com/js/node_modules/react/cjs/text/javascript
+https://qa.momentum.accenture.com/js/node_modules/react/image/x-icon
+https://qa.momentum.accenture.com/js/node_modules/react/text/css
+https://qa.momentum.accenture.com/js/node_modules/react/text/javascript
+https://qa.momentum.accenture.com/node_modules/react/cjs/text/javascript
+https://qa.momentum.accenture.com/js/node_modules/react/application/javascript
+https://qa.momentum.accenture.com/node_modules/react/cjs/text/css
+https://qa.momentum.accenture.com/js/node_modules/react/cjs/text/css

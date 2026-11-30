@@ -1,0 +1,10 @@
+https://corinthia.yourepo.com/
+https://corinthia.yourepo.com/.well-known/
+https://corinthia.yourepo.com/Release
+https://corinthia.yourepo.com/cgi-bin
+https://corinthia.yourepo.com/payment_endpoint
+https://corinthia.yourepo.com/*.inc$
+https://corinthia.yourepo.com/*.cgi
+https://corinthia.yourepo.com/*.bz2$
+https://corinthia.yourepo.com/*.deb$
+https://corinthia.yourepo.com

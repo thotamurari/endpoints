@@ -1,0 +1,12 @@
+https://app.agendrix.com/en/sign-in
+https://app.agendrix.com/fr/connexion
+https://app.agendrix.com/clock/
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?hl=en
+[url] - [code-200] - https://assets.app.agendrix.com/packs/polyfills-87b0afc11edf122b.js
+[url] - [code-200] - https://assets.app.agendrix.com/packs/react-vendors-d7f2bc69e407c086.js
+[url] - [code-200] - https://assets.app.agendrix.com/packs/public-bd3067a56e5bf8e7.js
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?hl=fr
+[url] - [code-200] - https://assets.app.agendrix.com/packs/design-system-d22fb67d5e6728b5.js
+[url] - [code-200] - https://assets.app.agendrix.com/packs/i18n/en-CA-e1478b32d9bf40a5.js
+[url] - [code-200] - https://assets.app.agendrix.com/packs/i18n/fr-CA-152850d13727a2c1.js
+[url] - [code-200] - https://assets.app.agendrix.com/packs/commons-2a3607e70a865a3a.js

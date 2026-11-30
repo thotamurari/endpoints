@@ -1,0 +1,96 @@
+https://support.higherlogic.com/children
+https://support.higherlogic.com/groups
+https://support.higherlogic.com/organizations
+https://support.higherlogic.com/requests
+https://support.higherlogic.com/registration
+https://support.higherlogic.com/plans
+https://support.higherlogic.com/accounts
+https://support.higherlogic.com/account
+https://support.higherlogic.com/proxy
+https://support.higherlogic.com/rules
+https://support.higherlogic.com/tags
+https://support.higherlogic.com/ticket_fields
+https://support.higherlogic.com/reports
+https://support.higherlogic.com/search
+https://support.higherlogic.com/slas
+https://support.higherlogic.com/integrations
+https://support.higherlogic.com/users
+https://support.higherlogic.com/suspended_tickets
+https://support.higherlogic.com/events
+https://support.higherlogic.com/console
+https://support.higherlogic.com/requests/*/satisfaction/
+https://support.higherlogic.com/hc/activity
+https://support.higherlogic.com/hc/change_language/
+https://support.higherlogic.com/hc/communities/public/topics/*?*filter=
+https://support.higherlogic.com/hc/communities/public/questions$
+https://support.higherlogic.com/hc/communities/public/questions?*filter=
+https://support.higherlogic.com/hc/communities/public/questions/unanswered
+https://support.higherlogic.com/hc/*/signin
+https://support.higherlogic.com/hc/requests/
+https://support.higherlogic.com/hc/*/requests/
+https://support.higherlogic.com/hc/*/requests/new
+https://support.higherlogic.com/hc/*/search
+https://support.higherlogic.com/api/v2/help_center/*/articles/*/stats/view
+https://support.higherlogic.com/api/v2/help_center/community/posts/*/stats/view
+https://support.higherlogic.com/access/normal
+https://support.higherlogic.com/access/sso_bypass
+https://support.higherlogic.com/access/unauthenticated
+https://support.higherlogic.com/theming
+https://support.higherlogic.com/knowledge
+https://support.higherlogic.com/access/
+https://support.higherlogic.com/auth/
+https://support.higherlogic.com/cdn-cgi/
+https://support.higherlogic.com/tickets
+https://support.higherlogic.com/hc/en-us
+https://support.higherlogic.com/agent/admin/ticket_fields
+https://support.higherlogic.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fhigherlogic.zendesk.com&auth_origin=360002447391%2Ctrue%2Ctrue&brand_id=360002447391&locale=1&return_to=https%3A%2F%2Fsupport.higherlogic.com%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.higherlogic.com/hc/theming_assets/01KK9NEZBN142P0TCPRYX6QVWS
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://login.microsoftonline.com/25b7186b-f12b-48c9-ae62-3b286a234432/saml2?RelayState=https%3A%2F%2Fsupport.higherlogic.com%2Freports&brand_id=360002447391&SAMLRequest=hZFLT8MwEITv%2FRWR73nYjfqwmlRRK6RKBaEWOHBznU1j4UfxOqXw61EDlcoB%0AuO7Op5mdnc1PRkdH8KicLQhNMjIvBzMURh941YXWbuC1AwzRyWiLvF8UpPOW%0AO4EKuRUGkAfJt9XtmrMk4wfvgpNOkyvkb0Iggg%2FKWRKtlgU5Az6WICbjLBex%0AYKyJ85pO4t1kBDFtRtBku%2BGU5UMSrRA7WFkMwoaCsIyNYkpjOn2gU56Pecae%0ASfR0uY4lGYmqi9nCWewM%2BC34o5LwuFkXpA3hgDxNW7VvwWu3VzL5AFsDviTS%0AmVRICYjpOSEp%2B5Z4n8CX%2F5Cz9Fr83e%2BdMLBa3jut5HtUae3eFh5EgIIE3wGJ%0Abpw3IvzeHU1oP1F13PRSDkYoXdW1B0SSll%2BuPx9ZDj4B%0A
+https://login.microsoftonline.com/25b7186b-f12b-48c9-ae62-3b286a234432/saml2?RelayState=https%3A%2F%2Fsupport.higherlogic.com%2Ftickets&brand_id=360002447391&SAMLRequest=hZHNT8JAEMXv%2FBXN3rcfm1JgQ0saiAkJGgPqwduyHejG%2FcCdLaJ%2FvaFKggf1%0AOvN%2BeW%2FeTGcno6MjeFTOliSLUzKrBlMURh943YXWruG1AwzRyWiLvF%2BUpPOW%0AO4EKuRUGkAfJN%2FXtirM45QfvgpNOkyvkb0Iggg%2FKWRItFyU5A56OhlsoilzS%0AYsjGNJf5lk7EkNEmHQMrUthJBiRaInawtBiEDSVhKStoltFs8pBNeD7iKXsm%0A0dPlOhanJKovZnNnsTPgN%2BCPSsLjelWSNoQD8iRp1b4Fr91eyfgDbAP4Ektn%0AEiElICbnhKTqW%2BJ9Al%2F9Q06Ta%2FF3v3fCwHJx77SS71GttXubexABShJ8ByS6%0Acd6I8Ht3WZz1E9XQXS%2FlYITSddN4QCRJ9eX685HV4BM%3D%0A
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/organizations
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com
+https://support.higherlogic.com/hc/theming_assets/01HZP9K19HCDD5DTZZW9FMVT40
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/suspended_tickets
+https://support.higherlogic.com/hc/theming_assets/01HZP9K20P58KA9N89A8E7ZV3W
+https://support.higherlogic.com/hc/theming_assets/01HZP9K1PS6GF8EG5KPANDRSX2
+https://support.higherlogic.com/hc/theming_assets/01HZP9K06XPHQH82BGS08GRGMR
+[url] - [code-200] - https://static.zdassets.com/hc/assets/en-us.5357a97777d7f77bdf0a.js
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/rules
+https://support.higherlogic.com/hc/en-us/categories/40832496151316-Higher-Logic-Thrive-Communications
+[url] - [code-200] - https://code.jquery.com/ui/1.12.1/jquery-ui.min.js
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/users
+https://support.higherlogic.com/hc/en-us/sections/360012600911-Known-Issues
+https://support.higherlogic.com/hc/en-us/categories/360002086051-Higher-Logic-Community
+https://support.higherlogic.com/hc/theming_assets/01HZP9K0ZX6DYTC07V8BDT2356
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/tags
+[url] - [code-200] - https://static.zdassets.com/hc/assets/jquery-ed472032c65bb4295993684c673d706a.js
+[url] - [code-200] - https://static.zdassets.com/hc/assets/moment-3b62525bdab669b7b17d1a9d8b5d46b4.js
+https://support.higherlogic.com/hc/en-us/articles/4406531325460-Getting-Started-with-Higher-Logic-Thrive-Marketing-Enterprise
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/hc/en-us
+https://support.higherlogic.com/hc/en-us/articles/360039835112-Check-Product-Status
+https://support.higherlogic.com/hc/en-us/categories/360002075292-Higher-Logic-Marketing-Professional-Informz
+https://support.higherlogic.com/hc/en-us/categories/360002086171-Compliance-Security
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/hc/en-us/requests
+https://support.higherlogic.com/hc/en-us/categories/360002086111-Higher-Logic-Thrive-Community
+https://support.higherlogic.com/hc/en-us/categories/360004366532-Higher-Logic-Community-Integrations
+https://support.higherlogic.com/hc/en-us/articles/360045606671-How-to-Search-Our-Knowledge-Base
+https://support.higherlogic.com/hc/en-us/categories/360002086071-Higher-Logic-Marketing-Enterprise-Real-Magnet
+https://support.higherlogic.com/hc/en-us/categories/360002075272-Getting-Started
+https://support.higherlogic.com/hc/en-us/articles/360033919391-HUG-Education-Library-Video-Collections
+https://support.higherlogic.com/requests/new
+https://support.higherlogic.com/hc/en-us/categories/360004374911-Higher-Logic-Marketing-Enterprise-Real-Magnet-Integrations
+https://support.higherlogic.com/hc/en-us/articles/360045224652-What-s-New
+https://support.higherlogic.com/hc/en-us/articles/360036005852-Support-Resources
+[url] - [code-200] - https://www.envoydev.co/envoydev/higherlogic/envoy-dev.js
+https://support.higherlogic.com/hc/en-us/categories/360002086131-Higher-Logic-Marketing-Professional-Informz-Integrations
+https://support.higherlogic.com/hc/en-us/articles/360061597272-Resource-Center-and-In-App-Help
+https://support.higherlogic.com/hc/en-us/articles/360032690892-Getting-Started-with-Higher-Logic-Thrive-Community
+https://support.higherlogic.com/hc/en-us/articles/360034673612-Maintenance-and-Release-Schedules
+[url] - [code-200] - https://support.higherlogic.com/hc/theming_assets/9270033/360002447391/script.js?digest=55329100341908
+[url] - [code-200] - https://cdn-cookieyes.com/client_data/6d0a6449adf3ca7f42460953427e1cb9/script.js
+https://hug.higherlogic.com/login?ReturnUrl=https%3A%2F%2Fhug.higherlogic.com%2Fsupportdrowndown%2Fcreateacase?return_to=https://support.higherlogic.com/theming
+https://support.higherlogic.com/hc/en-us/articles/360033054111-Getting-Started-with-Higher-Logic-Thrive-Marketing-Professional
+https://support.higherlogic.com/hc/en-us/articles/360033983092-Knowledge-Base-Overview

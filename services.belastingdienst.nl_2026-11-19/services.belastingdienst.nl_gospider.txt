@@ -1,0 +1,42 @@
+https://services.belastingdienst.nl
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wt-blocks/build/frontend.js?ver=5.5.0
+https://services.belastingdienst.nl/home/feed/
+https://services.belastingdienst.nl/wp-login.php?redirect_to=https%3A%2F%2Fservices.belastingdienst.nl&wp_lang=nl_NL_formal
+https://services.belastingdienst.nl/
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/themes/webthema/build/js/wt.js?ver=8.0.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+https://services.belastingdienst.nl/copyright/
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wp-readspeaker//vendor/readspeaker/webReader.js?pids=wr&notools=1&disable=skipbuttons%2Cspeedbutton&ver=15.1.5
+https://services.belastingdienst.nl/cookies/
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/mu-no-plain-password/mu-no-plain-password-front.js?ver=1.1
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+https://services.belastingdienst.nl/rijksbreedprinten/
+https://services.belastingdienst.nl/rijksvideodienst/
+
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/wp-tooltip.js?ver=15.1.5
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wp-2fa-premium/extensions/authy/assets/js/authy.js?ver=4.2.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/clipboard.js?ver=2.0.11
+https://services.belastingdienst.nl/wp-login.php?action=lostpassword
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/themes/webthema/build/js/wt-login.js?ver=8.0.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wp-2fa-premium/js/wp2fa-dialog.js?ver=4.2.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://services.belastingdienst.nl/wp-admin/js/password-strength-meter.js?ver=15.1.5
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wp-2fa-premium/extensions/twilio/assets/js/twilio.js?ver=4.2.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/wp-util.min.js?ver=15.1.5
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wp-2fa-premium/extensions/yubico/assets/js/yubico.js?ver=4.2.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-content/plugins/wp-2fa-premium/extensions/clickatell/assets/js/clickatell.js?ver=4.2.0
+[url] - [code-200] - https://services.belastingdienst.nl/wp-admin/js/password-strength-meter.min.js?ver=15.1.5
+[url] - [code-200] - https://services.belastingdienst.nl/wp-includes/js/zxcvbn-async.js?ver=1.0

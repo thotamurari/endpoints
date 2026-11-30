@@ -1,0 +1,81 @@
+https://www.matomo.org/wp-admin/
+https://www.matomo.org/recommends/
+https://www.matomo.org/e-landing-page-sitemap.xml
+https://www.matomo.org/post_tag-sitemap.xml
+https://www.matomo.org/author-sitemap.xml
+https://www.matomo.org/category-sitemap.xml
+https://www.matomo.org/?s=
+https://www.matomo.org?previewDate
+https://www.matomo.org?sort_by
+https://www.matomo.org/wp-admin/admin-ajax.php
+https://www.matomo.org
+https://www.matomo.org/category-sitemap.xml/
+https://www.matomo.org/e-landing-page-sitemap.xml/
+https://www.matomo.org/author-sitemap.xml/
+https://www.matomo.org/post_tag-sitemap.xml/
+https://matomo.org/wp-login.php?redirect_to=https%3A%2F%2Fwww.matomo.org%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://matomo.org/wp-content/plugins/wordfence/modules/login-security/js/login.1794335325.js?ver=9.1.1
+[url] - [code-200] - https://matomo.org/wp-content/plugins/miniorange-saml-20-single-sign-on/includes/js/sso_button.js?ver=6.2.2
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/wp-tooltip.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://matomo.org/wp-content/plugins/wordfence/modules/login-security/js/wflsi18n.1794335325.js?ver=9.1.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://matomo.org/wp-includes/js/wp-util.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-content/plugins/miniorange-saml-20-single-sign-on/includes/js/sso_button.min.js?ver=6.2.2
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://matomo.org/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://matomo.org/wp-admin/js/user-profile.min.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://matomo.org/wp-admin/js/user-profile.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://matomo.org/wp-admin/js/password-strength-meter.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://matomo.org/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://matomo.org/wp-admin/js/password-strength-meter.min.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://matomo.org/wp-includes/js/wp-util.min.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://web.cmp.usercentrics.eu/ui/loader.js
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/faq_filter.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/gp-premium/general/js/smooth-scroll.min.js?ver=2.5.6
+[url] - [code-200] - https://privacy-proxy.usercentrics.eu/latest/uc-block.bundle.js
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/generatepress/assets/js/menu.js?ver=3.6.1
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.6.1
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/video.js?ver=4
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.10
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/faq.js?ver=50e590a3a393070714dfde4b08303d80
+https://www.matomo.org/
+[url] - [code-200] - https://matomo.org/wp-content/themes/website-child/assets/js/usercentrics.js
+[url] - [code-200] - https://www.matomo.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/vendor/url_builder.js
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/megamenu/js/maxmegamenu.min.js?ver=3.10.10
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/vendor/jquery.sticky.js
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/markdown/highlight/highlight.pack.js?ver=1.0.0
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/shortpixel-adaptive-images/assets/js/ai-2.0.js
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/validator.min.js?ver=1
+[url] - [code-200] - https://www.matomo.org/wp-includes/js/hoverIntent.min.js?ver=1.10.2
+[url] - [code-200] - https://www.matomo.org/wp-includes/js/hoverIntent.js?ver=1.10.2
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/shortpixel-adaptive-images/assets/js/ai-2.0.min.js
+[url] - [code-200] - https://www.matomo.org/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.5
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/markdown/markdown.js?ver=1.0.0
+[url] - [code-200] - https://www.matomo.org/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/responsive-table.min.js?ver=1
+[url] - [code-200] - https://www.matomo.org/wp-content/plugins/gp-premium/general/js/smooth-scroll.js?ver=2.5.6
+https://www.matomo.org/resource-hub
+https://www.matomo.org/login
+[url] - [code-200] - https://www.matomo.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+https://www.matomo.org/help/
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/js/_main.js?ver=pricing-on-premise-currency
+
+https://www.matomo.org/wp-json/
+[url] - [code-200] - https://www.matomo.org/wp-content/themes/website-child/assets/plyr/plyr.polyfilled.min.js
+https://www.matomo.org/wp-content/themes/website-child/assets/js/video/mp4

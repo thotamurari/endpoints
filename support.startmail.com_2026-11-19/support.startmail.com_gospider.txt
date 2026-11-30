@@ -1,0 +1,84 @@
+https://support.startmail.com/children
+https://support.startmail.com/groups
+https://support.startmail.com/organizations
+https://support.startmail.com/requests
+https://support.startmail.com/registration
+https://support.startmail.com/plans
+https://support.startmail.com/accounts
+https://support.startmail.com/account
+https://support.startmail.com/proxy
+https://support.startmail.com/rules
+https://support.startmail.com/tags
+https://support.startmail.com/ticket_fields
+https://support.startmail.com/reports
+https://support.startmail.com/search
+https://support.startmail.com/slas
+https://support.startmail.com/integrations
+https://support.startmail.com/users
+https://support.startmail.com/suspended_tickets
+https://support.startmail.com/events
+https://support.startmail.com/console
+https://support.startmail.com/requests/*/satisfaction/
+https://support.startmail.com/hc/activity
+https://support.startmail.com/hc/change_language/
+https://support.startmail.com/hc/communities/public/topics/*?*filter=
+https://support.startmail.com/hc/communities/public/questions$
+https://support.startmail.com/hc/communities/public/questions?*filter=
+https://support.startmail.com/hc/communities/public/questions/unanswered
+https://support.startmail.com/hc/*/signin
+https://support.startmail.com/hc/requests/
+https://support.startmail.com/hc/*/requests/
+https://support.startmail.com/hc/*/requests/new
+https://support.startmail.com/hc/*/search
+https://support.startmail.com/api/v2/help_center/*/articles/*/stats/view
+https://support.startmail.com/api/v2/help_center/community/posts/*/stats/view
+https://support.startmail.com/access/normal
+https://support.startmail.com/access/sso_bypass
+https://support.startmail.com/access/unauthenticated
+https://support.startmail.com/theming
+https://support.startmail.com/knowledge
+https://support.startmail.com/access/
+https://support.startmail.com/auth/
+https://support.startmail.com/cdn-cgi/
+https://support.startmail.com/tickets
+https://support.startmail.com
+https://support.startmail.com/auth/v3/signin?role=end_user
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Frules&role=end_user
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Fsuspended_tickets&role=end_user
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Forganizations&role=end_user
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Ftags&role=end_user
+https://support.startmail.com/agent/admin/ticket_fields
+https://support.startmail.com/hc
+https://support.startmail.com/hc/favicon
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Ftickets&role=agent
+https://support.startmail.com/auth/v3/signin?brand_id=360000754538&return_to=https%3A%2F%2Fsupport.startmail.com%2Ftheming&role=end_user
+https://support.startmail.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.startmail.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+https://support.startmail.com/auth/v3/register?brand_id=360000754538&return_to=null&locale=en-us
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+
+[url] - [code-200] - https://support.startmail.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://support.startmail.com/auth/v3/_next/
+https://support.startmail.com/auth/v3/password/forgot?brand_id=360000754538&return_to=https%253A%252F%252Fsupport.startmail.com%252Ftickets%253Fbrand_id%253D360000754538&locale=en-us
+https://support.startmail.com/auth/v3/password/forgot?brand_id=360000754538&return_to=https%253A%252F%252Fsupport.startmail.com%252Freports%253Fbrand_id%253D360000754538&locale=en-us
+https://support.startmail.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.startmail.com/mobile/redirect
+https://support.startmail.com/auth/v3/_next/image
+https://support.startmail.com/auth/v3/password/forgot
+[url] - [code-200] - https://support.startmail.com/api/v2/users/me.json
+https://support.startmail.com/auth/v3/signin
+https://support.startmail.com/access/login
+https://support.startmail.com/auth/v3/api/v1/login/magic

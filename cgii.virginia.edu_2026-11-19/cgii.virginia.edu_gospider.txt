@@ -1,0 +1,63 @@
+https://cgii.virginia.edu/core/*.css$
+https://cgii.virginia.edu/core/*.css?
+https://cgii.virginia.edu/core/*.js$
+https://cgii.virginia.edu/core/*.js?
+https://cgii.virginia.edu/core/*.gif
+https://cgii.virginia.edu/core/*.jpg
+https://cgii.virginia.edu/core/*.jpeg
+https://cgii.virginia.edu/core/*.png
+https://cgii.virginia.edu/core/*.svg
+https://cgii.virginia.edu/profiles/*.css$
+https://cgii.virginia.edu/profiles/*.css?
+https://cgii.virginia.edu/profiles/*.js$
+https://cgii.virginia.edu/profiles/*.js?
+https://cgii.virginia.edu/profiles/*.gif
+https://cgii.virginia.edu/profiles/*.jpg
+https://cgii.virginia.edu/profiles/*.jpeg
+https://cgii.virginia.edu/profiles/*.png
+https://cgii.virginia.edu/profiles/*.svg
+https://cgii.virginia.edu/core/
+https://cgii.virginia.edu/profiles/
+https://cgii.virginia.edu/README.md
+https://cgii.virginia.edu/composer/Metapackage/README.txt
+https://cgii.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://cgii.virginia.edu/composer/Plugin/Scaffold/README.md
+https://cgii.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://cgii.virginia.edu/composer/Template/README.txt
+https://cgii.virginia.edu/modules/README.txt
+https://cgii.virginia.edu/sites/README.txt
+https://cgii.virginia.edu/themes/README.txt
+https://cgii.virginia.edu/web.config
+https://cgii.virginia.edu/admin/
+https://cgii.virginia.edu/comment/reply/
+https://cgii.virginia.edu/filter/tips
+https://cgii.virginia.edu/node/add/
+https://cgii.virginia.edu/search/
+https://cgii.virginia.edu/user/register
+https://cgii.virginia.edu/user/password
+https://cgii.virginia.edu/user/login
+https://cgii.virginia.edu/user/logout
+https://cgii.virginia.edu/media/oembed
+https://cgii.virginia.edu/*/media/oembed
+https://cgii.virginia.edu/index.php/admin/
+https://cgii.virginia.edu/index.php/comment/reply/
+https://cgii.virginia.edu/index.php/filter/tips
+https://cgii.virginia.edu/index.php/node/add/
+https://cgii.virginia.edu/index.php/search/
+https://cgii.virginia.edu/index.php/user/password
+https://cgii.virginia.edu/index.php/user/register
+https://cgii.virginia.edu/index.php/user/login
+https://cgii.virginia.edu/index.php/user/logout
+https://cgii.virginia.edu/index.php/media/oembed
+https://cgii.virginia.edu/index.php/*/media/oembed
+https://cgii.virginia.edu
+https://cgii.virginia.edu/
+https://cgii.virginia.edu/search
+[url] - [code-200] - https://cgii.virginia.edu/themes/contrib/gin/dist/js/init.js?tmwzig
+[url] - [code-200] - https://cgii.virginia.edu/sites/default/files/js/js_lAEDUyyKHvvaHxjKlqgmXwrz3ik7MYzhRvV3hhglGzY.js?scope=header&delta=1&language=en&theme=gin&include=eJxVjEEKgDAMBD-k7ZOkJLGGaiJNKvh7K0LBw8LMHBYKIbvWJQFoRVaJg8JaVZwEpx4oYm1n2sNBZinTr7k22OgicZudzKfMEvve1x6HsvAn5gzlfgAJDTCS
+
+[url] - [code-200] - https://cgii.virginia.edu/sites/default/files/js/js_F1tUsZAu-K5HSBXGz-3-F47PThDE1i6fphlxUjzhSu4.js?scope=footer&delta=0&language=en&theme=gin&include=eJxVjEEKgDAMBD-k7ZOkJLGGaiJNKvh7K0LBw8LMHBYKIbvWJQFoRVaJg8JaVZwEpx4oYm1n2sNBZinTr7k22OgicZudzKfMEvve1x6HsvAn5gzlfgAJDTCS
+[url] - [code-200] - https://cgii.virginia.edu/sites/default/files/js/js_Ks3FlJmeLk1LigO6I4Cfs3d4Cg1VsVdsQpxD36Bi2U0.js?scope=footer&delta=2&language=en&theme=gin&include=eJxVjEEKgDAMBD-k7ZOkJLGGaiJNKvh7K0LBw8LMHBYKIbvWJQFoRVaJg8JaVZwEpx4oYm1n2sNBZinTr7k22OgicZudzKfMEvve1x6HsvAn5gzlfgAJDTCS
+[url] - [code-200] - https://cgii.virginia.edu/modules/contrib/ckeditor_accordion/js/accordion.frontend.js?tmwzig
+[url] - [code-200] - https://cgii.virginia.edu/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tmwzig
+[aws-s3] - //s3.amazonaws.com/downloads.mailchimp.com

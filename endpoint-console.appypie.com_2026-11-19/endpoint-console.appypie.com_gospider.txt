@@ -1,0 +1,21 @@
+https://endpoint-console.appypie.com
+https://endpoint-console.appypie.com/
+https://endpoint-console.appypie.com/manifest.json
+[url] - [code-200] - https://endpoint-console.appypie.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.js
+
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js
+https://endpoint-console.appypie.com/application/x-ecmascript
+[url] - [code-200] - https://endpoint-console.appypie.com/static/js/main.a4083291.js
+https://endpoint-console.appypie.com/text/livescript
+https://endpoint-console.appypie.com/text/x-ecmascript
+https://endpoint-console.appypie.com/text/javascript
+https://endpoint-console.appypie.com/text/ecmascript
+https://endpoint-console.appypie.com/application/x-javascript
+https://endpoint-console.appypie.com/application/ecmascript
+https://endpoint-console.appypie.com/text/html
+https://endpoint-console.appypie.com/text/jscript
+https://endpoint-console.appypie.com/text/x-javascript
+https://endpoint-console.appypie.com/application/javascript

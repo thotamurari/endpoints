@@ -1,0 +1,5 @@
+https://apiconsole.audit.wallarm.com
+[url] - [code-200] - https://apiconsole.audit.wallarm.com/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://apiconsole.audit.wallarm.com/config.js
+
+[url] - [code-200] - https://apiconsole.audit.wallarm.com/swagger-ui-bundle.js

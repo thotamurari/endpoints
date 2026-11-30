@@ -1,0 +1,75 @@
+https://ixigo.com/search/result/
+https://ixigo.com/flights/search
+https://ixigo.com/flights/review
+https://ixigo.com/*.pdf$
+https://ixigo.com/add-a-place/
+https://ixigo.com/ask/
+https://ixigo.com/action/content*
+https://ixigo.com/api/
+https://ixigo.com/cdn-cgi/
+https://ixigo.com/checkbox/
+https://ixigo.com/crossselldeal
+https://ixigo.com/hotels/search/result
+https://ixigo.com/html/help/enabling-javascript.ixi
+https://ixigo.com/html/home.ixi
+https://ixigo.com/important-security-update/FAQ.html
+https://ixigo.com/ixi-api/tracker/track
+https://ixigo.com/ixigoer/
+https://ixigo.com/m/
+https://ixigo.com/mytrips/
+https://ixigo.com/q/
+https://ixigo.com/redirect.ixi
+https://ixigo.com/review-edit/
+https://ixigo.com/tp/
+https://ixigo.com/track/
+https://ixigo.com/trains/v1/search/
+https://ixigo.com/*-lp-*
+https://ixigo.com/*-ne-*
+https://ixigo.com/*-fq-*
+https://ixigo.com/from-by-road/*
+https://ixigo.com/by-air-flight/
+https://ixigo.com/airports/
+https://ixigo.com/plan/itinerary
+https://ixigo.com/hotels/*/details
+https://ixigo.com/hotels/*/room-selection
+https://ixigo.com/trains/booking/
+https://ixigo.com/trains/search-pwa/*
+https://ixigo.com/pwa/initialpage*
+https://ixigo.com/logs/ui
+https://ixigo.com/seo-pages/_next/data/
+https://ixigo.com/seo-pages/_next/data/*
+https://ixigo.com/
+https://ixigo.com/ixi-api/img/
+https://www.ixigo.com/
+https://www.ixigo.com/hotels/search/result
+https://www.ixigo.com/trains/search-pwa/*
+https://www.ixigo.com/ixigoer/
+https://www.ixigo.com/hotels
+https://www.ixigo.com/flights
+[url] - [code-200] - https://code.jquery.com/jquery-migrate-1.2.1.min.js
+https://www.ixigo.com/trains/search-pwa/assets/vendor-redux-CmwsEujW.js
+[url] - [code-200] - https://edge.ixigo.com/js/dd8c855b8d79def2c1640cba7239ae20/common-resources/login/statusHandler.js
+[url] - [code-200] - https://www.ixigo.com/trains/search-pwa/assets/index-X-hbocS1.js
+[url] - [code-200] - https://cdn.ravenjs.com/3.1.1/raven.min.js
+[url] - [code-200] - https://www.ixigo.com/ltc-resource/is.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js
+[url] - [code-200] - https://edge.ixigo.com/js/19d4a083957b901d81812a73501584a0/libs/jquery.util.js
+https://www.ixigo.com/trains/search-pwa/assets/vendor-firebase-m16ocMTH.js
+[url] - [code-200] - https://code.jquery.com/jquery-migrate-1.2.1.js
+https://www.ixigo.com/trains
+https://www.ixigo.com/trains/search-pwa/assets/vendor-react-BwDRRskX.js
+[url] - [code-200] - https://edge.ixigo.com/js/b96fb3ab126d2d70b9593450e64f86b0/common-resources/login/statusViewHandler.js
+[url] - [code-200] - https://edge.ixigo.com/js/b957addf649f9152553693f8866dc1f9/zeus/common.js
+[url] - [code-200] - https://cdn.ravenjs.com/3.1.1/raven.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js
+https://www.ixigo.com/trains/search-pwa/assets/vendor-iui-WJb6eOPT.js
+
+https://edge.ixigo.com/js/dd8c855b8d79def2c1640cba7239ae20/common-resources/login/text/javascript
+https://edge.ixigo.com
+https://www.ixigo.com/trains/search-pwa/assets/vendor-BPtUcQKU.js
+[url] - [code-200] - https://apis.google.com/js/client:platform.js
+https://www.ixigo.com
+https://edge.ixigo.com/api/v2/oauth/logout
+[url] - [code-200] - https://connect.facebook.net/en_US/sdk.js
+https://edge.ixigo.com/api/v2/oauth/userinfo
+https://edge.ixigo.com/js/dd8c855b8d79def2c1640cba7239ae20/common-resources/login/application/x-www-form-urlencoded

@@ -1,0 +1,10 @@
+https://attestation.ata.network
+[url] - [code-200] - https://attestation.ata.network/assets/index-Be5D4l2w.js
+
+https://attestation.ata.network/collaterals
+https://attestation.ata.network/application/wasm
+https://attestation.ata.network/application/x-www-form-urlencoded
+https://attestation.ata.network/assets/application/x-www-form-urlencoded
+https://attestation.ata.network/collaterals/:txHash
+https://attestation.ata.network/text/plain
+https://attestation.ata.network/text/css

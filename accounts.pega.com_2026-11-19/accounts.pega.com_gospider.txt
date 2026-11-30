@@ -1,0 +1,58 @@
+https://accounts.pega.com/core/*.css$
+https://accounts.pega.com/core/*.css?
+https://accounts.pega.com/core/*.js$
+https://accounts.pega.com/core/*.js?
+https://accounts.pega.com/core/*.gif
+https://accounts.pega.com/core/*.jpg
+https://accounts.pega.com/core/*.jpeg
+https://accounts.pega.com/core/*.png
+https://accounts.pega.com/core/*.svg
+https://accounts.pega.com/profiles/*.css$
+https://accounts.pega.com/profiles/*.css?
+https://accounts.pega.com/profiles/*.js$
+https://accounts.pega.com/profiles/*.js?
+https://accounts.pega.com/profiles/*.gif
+https://accounts.pega.com/profiles/*.jpg
+https://accounts.pega.com/profiles/*.jpeg
+https://accounts.pega.com/profiles/*.png
+https://accounts.pega.com/profiles/*.svg
+https://accounts.pega.com/core/
+https://accounts.pega.com/profiles/
+https://accounts.pega.com/README.txt
+https://accounts.pega.com/web.config
+https://accounts.pega.com/.ht.router.php
+https://accounts.pega.com/admin/
+https://accounts.pega.com/comment/reply/
+https://accounts.pega.com/filter/tips
+https://accounts.pega.com/node/add/
+https://accounts.pega.com/search/
+https://accounts.pega.com/user/register
+https://accounts.pega.com/user/password
+https://accounts.pega.com/user/login
+https://accounts.pega.com/user/logout
+https://accounts.pega.com/user/reset
+https://accounts.pega.com/index.php
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=jFQm-chePCuvilb7sBUE2GKOORBaz_sgN7d-vJmHrT4
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=rO0KX5lAV3iAGnle2sCwU-11tftalDpei-vpF0oLPeo
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=GmYYOd9nJ9oy28V4MBsv_ybwP_JGDI-wLlnnqLow_kw
+https://login.pega.com/login/signout?fromURI=https://accounts.pega.com/
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=PE0KjBrk2b5w1ajuULfB6LLwkelFDw8Iu6qmtbwM65I
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/app/slo/local-storage-tokens.68900f5c1e748504972d83ec4cb3bae3.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/jquery-1.12.4.2ef93d9aedc4198ec425a799a371292d.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+https://accounts.pega.com/themes/custom/pega_bolt_theme/images/favicons/manifest.json
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+[url] - [code-200] - https://accounts.pega.com/modules/contrib/google_tag/js/gtm.js?tnkdqf
+
+https://accounts.pega.com/register?destination=accounts.pega.com/filter/tips
+[url] - [code-200] - https://accounts.pega.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://accounts.pega.com/sites/default/files/js/js_ii8pKMZAdPlEOGD5CDJkLDO-W6L1xi7FTJimOvYYwSI.js?scope=header&delta=0&language=en&theme=accounts_theme&include=eJx9klFuwyAMhi9UgirtZadBDriEDnBkO8na04-1VZulU15sbH-A-Q2IoLpUz-iV2J6lW5bFHT-PH46x0IxuTqwTZHdiKm7SlJNeXIX5EGHSMtq7O0SimNEpRBub2cYdnOH7b7IcRozgoEK-aPJiAxaooQdBowz-a1N3J-Ii9hl3t7ibIacAmqje-Z6y2l9jYqYe8ivrdMCC1lMZqWJVMRBKqkaJcg_cfGzd7fG3Y4fWmuxSTIsgm4Ajo9-09o6fiLTRksq4f_v9PUYQ2A974IAQkN-ItR6PSbzERbX_5Fz7AcwpPPrKpQ3guepWUxKhVmChtjldMZhMsUmbU10BQhN7bALWkJF_ALii-OU
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=dL5RlMlpGjgs_Zs99dkjPqGww6Qb99TFXoj8tKBCxrE
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=Fxd8plnL9ZsApsTwrdhkQYa6vPhntECX6F8APLXy77I
+https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fintent%2Ftweet%3Furl%3Dhttps%253A%252F%252Faccounts.pega.com%252Ffilter%252Ftips%26text%3D%26via%3Dpega&mode=login
+https://www.linkedin.com/shareArticle?url=https://accounts.pega.com/filter/tips&title=
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fshare_channel%2F%3Ftype%3Dreshare%26link%3Dhttps%253A%252F%252Faccounts.pega.com%252Ffilter%252Ftips%26app_id%3D966242223397117%26source_surface%3Dexternal_reshare%26display%26hashtag
+https://login.pega.com/oauth2/aus4fhgup2quAIrp8357/v1/authorize?client_id=0oa4eywcfay7oFO2C357&response_type=code&scope=openid%20email%20profile%20pegauser%20pegaroles&redirect_uri=https%3A//accounts.pega.com/openid-connect/generic&state=8-3tAl9SZ9YgkqrvYoPiSThgsAIBN46OxUZCgYPK75o
+[url] - [code-200] - https://accounts.pega.com/modules/contrib/google_tag/js/gtag.js?tnkdqf
+[url] - [code-200] - https://accounts.pega.com/sites/default/files/js/js_c-e-OSCcTFsLJckb2ic3vsTPTomOVtfJhWaky0DTIfU.js?scope=footer&delta=0&language=en&theme=accounts_theme&include=eJx9klFuwyAMhi9UgirtZadBDriEDnBkO8na04-1VZulU15sbH-A-Q2IoLpUz-iV2J6lW5bFHT-PH46x0IxuTqwTZHdiKm7SlJNeXIX5EGHSMtq7O0SimNEpRBub2cYdnOH7b7IcRozgoEK-aPJiAxaooQdBowz-a1N3J-Ii9hl3t7ibIacAmqje-Z6y2l9jYqYe8ivrdMCC1lMZqWJVMRBKqkaJcg_cfGzd7fG3Y4fWmuxSTIsgm4Ajo9-09o6fiLTRksq4f_v9PUYQ2A974IAQkN-ItR6PSbzERbX_5Fz7AcwpPPrKpQ3guepWUxKhVmChtjldMZhMsUmbU10BQhN7bALWkJF_ALii-OU
+[url] - [code-200] - https://accounts.pega.com/modules/contrib/google_tag/js/gtm.js

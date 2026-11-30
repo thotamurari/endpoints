@@ -1,0 +1,10 @@
+https://001323.yourepo.com/
+https://001323.yourepo.com/.well-known/
+https://001323.yourepo.com/Release
+https://001323.yourepo.com/cgi-bin
+https://001323.yourepo.com/payment_endpoint
+https://001323.yourepo.com/*.inc$
+https://001323.yourepo.com/*.cgi
+https://001323.yourepo.com/*.bz2$
+https://001323.yourepo.com/*.deb$
+https://001323.yourepo.com

@@ -1,0 +1,5 @@
+https://api.datadoghq.com/sb/
+https://api.datadoghq.com/s/
+https://api.datadoghq.com/$
+https://api.datadoghq.com/
+https://api.datadoghq.com/account/login?next=%2F

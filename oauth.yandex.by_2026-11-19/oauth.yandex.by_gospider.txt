@@ -1,0 +1,11 @@
+https://oauth.yandex.by/authorize%20
+https://oauth.yandex.by/token%20
+https://oauth.yandex.by/client
+https://oauth.yandex.by/verification_code%20
+https://passport.yandex.by/auth?retpath=https%3A%2F%2Foauth.yandex.by%2F&noreturn=1&origin=oauth
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom-and-polyfills.min.js
+[url] - [code-200] - https://yastatic.net/s3/frontend/jslibs/jquery/3.7.1/jquery-3.7.1.min.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/oauth/v1.81.0/js/error.client.ru.js
+https://passport.yandex.by/auth?retpath=https%3A%2F%2Foauth.yandex.by%2Fclient%2Fnew%2Fid&noreturn=1&origin=oauth
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom-and-polyfills.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/oauth/v1.81.0/js/error.client.react.ru.js

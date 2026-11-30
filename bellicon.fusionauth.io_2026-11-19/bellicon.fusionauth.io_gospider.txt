@@ -1,0 +1,9 @@
+https://bellicon.fusionauth.io
+https://bellicon.fusionauth.io/admin/
+[url] - [code-200] - https://bellicon.fusionauth.io/js/prime-min-1.7.0.js?version=1.69.4
+https://bellicon.fusionauth.io/admin/theme
+[url] - [code-200] - https://bellicon.fusionauth.io/js/oauth2/LocaleSelect.js?version=1.69.4
+https://bellicon.fusionauth.io/admin
+[url] - [code-200] - https://bellicon.fusionauth.io/js/Util.js?version=1.69.4
+https://bellicon.fusionauth.io/images/manifest.json
+

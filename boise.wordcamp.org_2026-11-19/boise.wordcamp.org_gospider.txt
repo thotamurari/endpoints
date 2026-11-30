@@ -1,0 +1,43 @@
+https://boise.wordcamp.org/2020/
+https://boise.wordcamp.org/2019/wp-admin/
+https://boise.wordcamp.org/2019/wp-admin/admin-ajax.php
+https://login.wordpress.org/?from=boise.wordcamp.org&redirect_to=https%3A%2F%2Fboise.wordcamp.org%2F2019%2Fwp-admin%2F&locale=en_US
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/deprecated/index.min.js?ver=fe587bac92b7d0ef760e
+https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/modules/interactivity/index.min.js?ver=6cd6345c25ad7329ab4f
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/hooks/index.min.js?ver=f0f188028580e8dc1255
+https://boise.wordcamp.org/2020/xmlrpc.php?rsd
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/i18n/index.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/hooks/index.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://stats.wp.com/e-202647.js
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/mu-plugins-private/wporg-mu-plugins/pub-sync/blocks/time/build/view.js?ver=385bfe9134bf98c52dda
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/i18n/index.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/themes/twentytwenty/assets/js/index.js?ver=3.3
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/vendors/react-19.min.js?ver=19.3.0
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/escape-html/index.min.js?ver=87ebe53e97bba59805a5
+
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/element/index.min.js?ver=5a4b1aa0e42aad8ef7db
+[url] - [code-200] - https://c0.wp.com/p/jetpack/16.4/_inc/build/widgets/eu-cookie-law/eu-cookie-law.min.js
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/vendors/react-dom-19.min.js?ver=19.3.0
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/element/index.js?ver=5a4b1aa0e42aad8ef7db
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/deprecated/index.js?ver=fe587bac92b7d0ef760e
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/dist/modules/form/view.js?ver=16.4-20240308
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/date/index.js?ver=af0f72250d99230696c5
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/date/index.min.js?ver=af0f72250d99230696c5
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/dist/vendor/moment.js?ver=2.30.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/dist/vendor/lodash.min.js?ver=4.18.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/escape-html/index.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/tagregator/build/index.js?ver=0027871d9eb2aa6e7d0625f341b75521
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/dist/vendor/moment.min.js?ver=2.30.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/vendors/react-19.js?ver=19.3.0
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/dist/blocks/view.js?minify=false&ver=807945612566f31ac62b
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-includes/js/dist/vendor/lodash.js?ver=4.18.1
+[url] - [code-200] - https://boise.wordcamp.org/2020/wp-content/plugins/gutenberg/build/scripts/vendors/react-dom-19.js?ver=19.3.0
+https://login.wordpress.org/?from=boise.wordcamp.org&redirect_to=https%3A%2F%2Fboise.wordcamp.org%2F2019%2Fwp-admin%2F&locale=en_US&output_format=md
+[url] - [code-200] - https://login.wordpress.org/wp-content/mu-plugins/pub-sync/blocks/time/build/view.js?ver=385bfe9134bf98c52dda
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=reCaptcha_v3_init&render=6LckXrgUAAAAANrzcMN7iy_WxvmMcseaaRW-YFts&ver=3

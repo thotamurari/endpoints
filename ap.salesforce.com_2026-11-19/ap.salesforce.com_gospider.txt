@@ -1,0 +1,19 @@
+https://ap.salesforce.com/
+https://ap.salesforce.com/?*un=*&pw=*
+https://ap.salesforce.com/?*pw=*&un=*
+https://ap.salesforce.com/secur/frontdoor.jsp?*sid=*
+https://ap.salesforce.com/secur/contentDoor?*sid=*
+https://ap.salesforce.com/secur/myDomainDoor?*sid=*
+https://ap.salesforce.com/secur/LoginInterstitial.apexp
+https://ap.salesforce.com/secur/login_portal.jsp?*pw=*
+https://ap.salesforce.com/sserv/login.jsp?*pw=*
+https://ap.salesforce.com/login.jsp?*pw=*
+https://ap.salesforce.com/login/login.jsp?*pw=*
+https://ap.salesforce.com/secur/login_page.jsp?*pw=*
+https://ap.salesforce.com/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://ap.salesforce.com
+https://ap.salesforce.com/index.jsp?*un=*
+[url] - [code-200] - https://na247.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js
+[url] - [code-200] - https://na242.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js
+[url] - [code-200] - https://na241.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js
+[url] - [code-200] - https://na252.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js

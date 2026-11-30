@@ -1,0 +1,7 @@
+https://accounts.jenkins-ci.org
+[url] - [code-200] - https://www.jenkins.io/assets/bower/anchor-js/anchor.min.js
+[url] - [code-200] - https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js
+[url] - [code-200] - https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js
+[url] - [code-200] - https://www.jenkins.io/assets/bower/anchor-js/anchor.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/lit@2.6.1/polyfill-support.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.7.0/webcomponents-loader.js

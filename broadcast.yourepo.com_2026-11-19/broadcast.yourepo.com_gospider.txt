@@ -1,0 +1,10 @@
+https://broadcast.yourepo.com/
+https://broadcast.yourepo.com/.well-known/
+https://broadcast.yourepo.com/Release
+https://broadcast.yourepo.com/cgi-bin
+https://broadcast.yourepo.com/payment_endpoint
+https://broadcast.yourepo.com/*.inc$
+https://broadcast.yourepo.com/*.cgi
+https://broadcast.yourepo.com/*.bz2$
+https://broadcast.yourepo.com/*.deb$
+https://broadcast.yourepo.com

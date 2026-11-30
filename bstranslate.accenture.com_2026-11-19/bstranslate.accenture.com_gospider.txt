@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=36f80ea6-c838-43b8-8aa6-d262af9caa97&response_type=code&redirect_uri=https%3A%2F%2Fbstranslate.accenture.com%2Flogin&scope=User.ReadBasic.All+openid+profile&state=FvAlasSWYNVXhutd&code_challenge=rKwkfBL7zBCjzjceCRVZOj4kmjm0DqKtcBodNtZDSCU&code_challenge_method=S256&nonce=d44db4f358a65e6815838740429eb755466ff5c9b38fb9b667be932ee2db4fa2&client_info=1
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

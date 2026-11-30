@@ -1,0 +1,8 @@
+https://admin.cloudamqp.com/login?return_url=/
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.min.js
+[url] - [code-200] - https://admin.cloudamqp.com/assets/js/site.js?512503
+https://admin.cloudamqp.com/login/saml?return_url=%2F
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@hotwired/turbo@8.0.20/dist/turbo.es2017-esm.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.js

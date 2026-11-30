@@ -1,0 +1,10 @@
+https://forms.yourepo.com/
+https://forms.yourepo.com/.well-known/
+https://forms.yourepo.com/Release
+https://forms.yourepo.com/cgi-bin
+https://forms.yourepo.com/payment_endpoint
+https://forms.yourepo.com/*.inc$
+https://forms.yourepo.com/*.cgi
+https://forms.yourepo.com/*.bz2$
+https://forms.yourepo.com/*.deb$
+https://forms.yourepo.com

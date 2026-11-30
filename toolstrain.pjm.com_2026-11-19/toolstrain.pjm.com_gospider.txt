@@ -1,0 +1,2 @@
+https://ssotrain.pjm.com:443/openam/XUI/?realm=/&authIndexType=service&authIndexValue=MFAChain&goto=https://ssotrain.pjm.com:443/openam/oauth2/authorize?acr_values%3DMFAChain2%26response_type%3Dcode%26client_id%3Dtoolsclient%26redirect_uri%3Dhttps://toolstrain.pjm.com/tools/login/oauth2/code/forgerock?client_name%253DPJM%26scope%3Dprofile%26acr%3DMFAChain2%26acr_sig%3DvsgyXqdTmwMOWP1tKAkPtZYZOl7y4IxGgWWSbasVMc8#login/
+[url] - [code-200] - https://ssotrain.pjm.com:443/openam/XUI/main.0740c7d7c4.js

@@ -1,0 +1,79 @@
+https://icon.zendesk.com/children
+https://icon.zendesk.com/groups
+https://icon.zendesk.com/organizations
+https://icon.zendesk.com/requests
+https://icon.zendesk.com/registration
+https://icon.zendesk.com/plans
+https://icon.zendesk.com/accounts
+https://icon.zendesk.com/account
+https://icon.zendesk.com/proxy
+https://icon.zendesk.com/rules
+https://icon.zendesk.com/tags
+https://icon.zendesk.com/ticket_fields
+https://icon.zendesk.com/reports
+https://icon.zendesk.com/search
+https://icon.zendesk.com/slas
+https://icon.zendesk.com/integrations
+https://icon.zendesk.com/users
+https://icon.zendesk.com/suspended_tickets
+https://icon.zendesk.com/events
+https://icon.zendesk.com/console
+https://icon.zendesk.com/requests/*/satisfaction/
+https://icon.zendesk.com/hc/activity
+https://icon.zendesk.com/hc/change_language/
+https://icon.zendesk.com/hc/communities/public/topics/*?*filter=
+https://icon.zendesk.com/hc/communities/public/questions$
+https://icon.zendesk.com/hc/communities/public/questions?*filter=
+https://icon.zendesk.com/hc/communities/public/questions/unanswered
+https://icon.zendesk.com/hc/*/signin
+https://icon.zendesk.com/hc/requests/
+https://icon.zendesk.com/hc/*/requests/
+https://icon.zendesk.com/hc/*/requests/new
+https://icon.zendesk.com/hc/*/search
+https://icon.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://icon.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://icon.zendesk.com/access/normal
+https://icon.zendesk.com/access/sso_bypass
+https://icon.zendesk.com/access/unauthenticated
+https://icon.zendesk.com/theming
+https://icon.zendesk.com/knowledge
+https://icon.zendesk.com/access/
+https://icon.zendesk.com/auth/
+https://icon.zendesk.com/cdn-cgi/
+https://icon.zendesk.com/tickets
+https://icon.zendesk.com
+https://icon.zendesk.com/agent/admin/ticket_fields
+https://icon.zendesk.com/hc
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com%252Ftags
+https://support.iconproaudio.com/auth/v3/signin?return_to=https%3A%2F%2Ficon.zendesk.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[aws-s3] - //s3.amazonaws.com/assets.icon-global.com
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com%252Fsuspended_tickets
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com%252Fusers
+https://support.iconproaudio.com/auth/v3/signin?return_to=https%3A%2F%2Ficon.zendesk.com%2Ftickets&role=agent
+https://icon.zendesk.com/hc/favicon
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com%252Ftheming
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com%252Forganizations
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com%252Frules
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095148%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com
+[url] - [code-200] - https://my.iconproaudio.com/wp-content/plugins/miniorange-login-openid/includes/js/jquery.cookie.min.js
+[url] - [code-200] - https://unpkg.com/jquery@1.12.4/dist/jquery.js
+[url] - [code-200] - https://unpkg.com/jquery@1.12.4/dist/jquery.min.js
+https://support.iconproaudio.com/auth/v3/password/forgot?brand_id=535107&return_to=https%253A%252F%252Ficon.zendesk.com%252Freports%253Fbrand_id%253D535107&locale=en-us
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://support.iconproaudio.com/auth/v3/password/forgot?brand_id=535107&return_to=https%253A%252F%252Ficon.zendesk.com%252Ftickets%253Fbrand_id%253D535107&locale=en-us
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://my.iconproaudio.com/wp-login.php?redirect_to=https%3A%2F%2Fmy.iconproaudio.com%2Fwp-login.php%3Faction%3Dzendesk-remote-login%26timestamp%3D1795095155%26return_to%3Dhttps%253A%252F%252Ficon.zendesk.com
+[url] - [code-200] - https://support.iconproaudio.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js

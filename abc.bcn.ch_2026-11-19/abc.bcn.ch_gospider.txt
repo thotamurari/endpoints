@@ -1,0 +1,17 @@
+https://abc.bcn.ch
+[url] - [code-200] - https://abc.bcn.ch/assets/index.js
+
+[url] - [code-200] - https://abc.bcn.ch/data_scope/index.json
+https://abc.bcn.ch/account/
+[url] - [code-200] - https://abc.bcn.ch/data/index.json
+https://abc.bcn.ch/abastart
+[url] - [code-200] - https://abc.bcn.ch/data/version.json
+https://abc.bcn.ch/index.html
+https://abc.bcn.ch/portal/myabacus
+https://abc.bcn.ch/abastart?program=df.1510
+[url] - [code-200] - https://abc.bcn.ch/account/runtime.3affce98a3a376a9.js
+https://abc.bcn.ch/oauth/oauth2/v1/auth?response_type=code&client_id=abacus-portal&redirect_uri=%2Fportal%2Fabacus%2Foauthcb&scope=abacus+abacus.entity+openid+lic.app.any.opt.abaconnect&state=1NRKKK7NF2P6YXP5&response_mode=form_post
+https://abc.bcn.ch/oauth/oauth2/v1/auth?response_type=code&client_id=abacus-portal&redirect_uri=%2Fportal%2Fabacus%2Foauthcb&scope=abacus+abacus.entity+openid+lic.app.any.opt.abaconnect&state=6YRD9A11BU9WDLWF&response_mode=form_post
+[url] - [code-200] - https://abc.bcn.ch/account/polyfills.bec2362882cab56f.js
+[url] - [code-200] - https://abc.bcn.ch/oauth/js/oauth-3.2.9.js
+[url] - [code-200] - https://abc.bcn.ch/oauth/js/scripts-1.0.1.js

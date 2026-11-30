@@ -1,0 +1,3 @@
+https://w3jbcom-nonprod.auth.eu-west-1.amazoncognito.com/login?client_id=21a5jqbbo1adkqnml5fii5rk76&response_type=code&scope=openid%20email&redirect_uri=https%3A%2F%2Finternal.vision.jetbrains.dev%2F_callback&nonce=f8e8b04607b425a9eb2aa1e431f53f9f41331aaec1f96704a68362ec83984bc6&state=%2F
+[url] - [code-200] - https://d2uqej7bo24sqa.cloudfront.net/20240614193835/js/amazon-cognito-advanced-security-data.min.js
+https://w3jbcom-nonprod.auth.eu-west-1.amazoncognito.com/forgotPassword?client_id=21a5jqbbo1adkqnml5fii5rk76&response_type=code&scope=openid%20email&redirect_uri=https%3A%2F%2Finternal.vision.jetbrains.dev%2F_callback&nonce=f8e8b04607b425a9eb2aa1e431f53f9f41331aaec1f96704a68362ec83984bc6&state=%2F

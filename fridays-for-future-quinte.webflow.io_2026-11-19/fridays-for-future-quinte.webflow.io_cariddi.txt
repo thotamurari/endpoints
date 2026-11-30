@@ -1,0 +1,7 @@
+https://fridays-for-future-quinte.webflow.io/robots.txt
+https://fridays-for-future-quinte.webflow.io/sitemap.xml
+https://fridays-for-future-quinte.webflow.io/
+https://fridays-for-future-quinte.webflow.io/contact
+[ txt ] https://fridays-for-future-quinte.webflow.io/robots.txt matched!
+[ xml ] https://fridays-for-future-quinte.webflow.io/sitemap.xml matched!
+[ HTML comment ] <!-- This site was created in Webflow. http://www.webflow.com --> in https://fridays-for-future-quinte.webflow.io/

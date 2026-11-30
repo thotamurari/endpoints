@@ -1,0 +1,15 @@
+https://dataverse.byteprophecy.accenture.com/platform/
+[url] - [code-200] - https://dataverse.byteprophecy.accenture.com/platform/config.js
+
+https://dataverse.byteprophecy.accenture.com/platform/manifest.json
+https://dataverse.byteprophecy.accenture.com/platform/manifest.webmanifest
+[url] - [code-200] - https://dataverse.byteprophecy.accenture.com/platform/assets/index-94a8a828.js
+https://dataverse.byteprophecy.accenture.com/keycloak/realms/dataverse/protocol/openid-connect/auth?client_id=dataverse&scope=openid%20email%20profile&response_type=code&redirect_uri=https%3A%2F%2Fdataverse.byteprophecy.accenture.com%2Fplatform%2Fapi%2Fauth%2Fcallback
+https://dataverse.byteprophecy.accenture.com/gen-ai/
+https://dataverse.byteprophecy.accenture.com/platform/api/auth/sign-out?redirect_uri=https://dataverse.byteprophecy.accenture.com/platform
+[url] - [code-200] - https://dataverse.byteprophecy.accenture.com/keycloak/resources/9aqkv/login/keycloak.v2/js/passwordVisibility.js
+https://dataverse.byteprophecy.accenture.com/gen-ai/manifest.json
+[url] - [code-200] - https://dataverse.byteprophecy.accenture.com/gen-ai/assets/index-ff7219d6.js
+[url] - [code-200] - https://dataverse.byteprophecy.accenture.com/gen-ai/config.js
+https://dataverse.byteprophecy.accenture.com/platform/api/auth/sign-out?redirect_uri=https://dataverse.byteprophecy.accenture.com/gen-ai
+https://dataverse.byteprophecy.accenture.com/platform/api/auth/sign-in?redirectUri=https://dataverse.byteprophecy.accenture.com/gen-ai

@@ -1,0 +1,11 @@
+https://deliveryportal.accenture.com
+[url] - [code-200] - https://cdn.botframework.com/botframework-webchat/4.12.0/webchat.js
+https://deliveryportal.accenture.com/
+[url] - [code-200] - https://deliveryportal.accenture.com/polyfills.0d525f2bb198aba41a1e.js
+[url] - [code-200] - https://deliveryportal.accenture.com/runtime.3bc358f94441cab15a5d.js
+[url] - [code-200] - https://deliveryportal.accenture.com/scripts.0ba5e01b3cda200e1fd4.js
+
+https://deliveryportal.accenture.com/application/x-www-form-urlencoded
+https://deliveryportal.accenture.com/text/plain
+https://deliveryportal.accenture.com/text/xml
+https://deliveryportal.accenture.com/text/html

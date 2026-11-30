@@ -1,0 +1,21 @@
+https://community.bovada.lv/
+https://community.bovada.lv/admin/
+https://community.bovada.lv/auth/
+https://community.bovada.lv/assets/js/browser-update*.js
+https://community.bovada.lv/email/
+https://community.bovada.lv/session
+https://community.bovada.lv/user-api-key
+https://community.bovada.lv/*?api_key*
+https://community.bovada.lv/*?*api_key*
+https://community.bovada.lv/badges
+https://community.bovada.lv/my
+https://community.bovada.lv/search
+https://community.bovada.lv/tag/*/l
+https://community.bovada.lv/g
+https://community.bovada.lv/t/*/*.rss
+https://community.bovada.lv/c/*.rss
+https://community.bovada.lv
+[url] - [code-200] - https://community.bovada.lv/assets/js/vendor-gvfzcitk.digested.js
+https://community.bovada.lv/assets/js/plugins/checklist_main.Dnck2r-82sxtd83.digested.js
+https://community.bovada.lv/assets/js/plugins/PM-Scanner_main.7pOT01-12nkmh0q.digested.js
+https://community.bovada.lv/opensearch.xml

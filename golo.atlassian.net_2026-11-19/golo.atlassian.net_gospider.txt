@@ -1,0 +1,16 @@
+https://golo.atlassian.net/
+https://golo.atlassian.net/wiki/
+https://golo.atlassian.net/sr/
+https://golo.atlassian.net/si/
+https://golo.atlassian.net/charts
+https://golo.atlassian.net/secure/ConfigureReport.jspa
+https://golo.atlassian.net/secure/ConfigureReport!default.jspa
+https://golo.atlassian.net/secure/admin/
+https://golo.atlassian.net/l/cx/
+https://golo.atlassian.net/login
+https://golo.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F8c42de65-f156-437f-840d-fd37f2064d48%26continue%3Dhttps%253A%252F%252Fgolo.atlassian.net%252F&application=jira&orgId=6a14bc98-d389-105d-612b-db05d4291b16
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fgolo.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F8c42de65-f156-437f-840d-fd37f2064d48%26continue%3Dhttps%253A%252F%252Fgolo.atlassian.net&application=jira&orgId=6a14bc98-d389-105d-612b-db05d4291b16
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F8c42de65-f156-437f-840d-fd37f2064d48%26continue%3Dhttps%253A%252F%252Fgolo.atlassian.net%252Fwiki%252F&application=confluence&orgId=6a14bc98-d389-105d-612b-db05d4291b16
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F8c42de65-f156-437f-840d-fd37f2064d48%26continue%3Dhttps%253A%252F%252Fgolo.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=6a14bc98-d389-105d-612b-db05d4291b16

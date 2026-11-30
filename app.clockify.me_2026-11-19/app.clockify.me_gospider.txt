@@ -1,0 +1,13 @@
+https://app.clockify.me/login$
+https://app.clockify.me/*/login$
+https://app.clockify.me/signup$
+https://app.clockify.me/*/signup$
+https://app.clockify.me/
+https://app.clockify.me/signup/
+https://app.clockify.me
+[url] - [code-200] - https://app.clockify.me/scripts-UZJ63OCQ.js
+[url] - [code-200] - https://app.clockify.me/polyfills-5CFQRCPP.js
+https://app.clockify.me/assets/favicons/site.webmanifest
+
+[url] - [code-200] - https://app.clockify.me/main-QUUIUXSQ.js
+https://app.clockify.me/text/html

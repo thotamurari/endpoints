@@ -1,0 +1,48 @@
+https://filesender.surf.nl
+https://filesender.surf.nl?s=help
+https://filesender.surf.nl/
+[url] - [code-200] - https://filesender.surf.nl/js/pbkdf2dialog.js
+[url] - [code-200] - https://filesender.surf.nl/lib/web-streams-polyfill/dist/ponyfill.js
+[url] - [code-200] - https://filesender.surf.nl/js/logger.js
+[url] - [code-200] - https://filesender.surf.nl/js/lang.js
+[url] - [code-200] - https://filesender.surf.nl/js/zip64handler.js
+[url] - [code-200] - https://filesender.surf.nl/lib/webcrypto-shim/webcrypto-shim.min.js
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/crypto_blob_reader.js
+[url] - [code-200] - https://filesender.surf.nl/lib/streamsaver/StreamSaver.js
+[url] - [code-200] - https://filesender.surf.nl/lib/promise-polyfill/polyfill.min.js
+https://filesender.surf.nl?s=privacy
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/crypto_common.js
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/filesystemwritablefilestream_sink.js
+[url] - [code-200] - https://filesender.surf.nl/lib/bootstrap/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://filesender.surf.nl/js/ui.js
+[url] - [code-200] - https://filesender.surf.nl//js/csrfprotector.js
+[url] - [code-200] - https://filesender.surf.nl/js/transfer.js
+[url] - [code-200] - https://filesender.surf.nl/js/notification.js
+[url] - [code-200] - https://filesender.surf.nl/js/client.js
+[url] - [code-200] - https://filesender.surf.nl/js/crc32handler.js
+[url] - [code-200] - https://filesender.surf.nl/lib/xregexp/xregexp-all.js
+[url] - [code-200] - https://filesender.surf.nl/js/logon_page.js
+[url] - [code-200] - https://filesender.surf.nl/lib/jquery-ui/jquery-ui.min.js
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/crypto_app.js
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/archive_sink.js
+[url] - [code-200] - https://filesender.surf.nl/js/theme.js
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/streamsaver_sink.js
+[url] - [code-200] - https://filesender.surf.nl/js/FileSaver.js
+https://filesender.surf.nl?s=about
+[url] - [code-200] - https://filesender.surf.nl/js/filesender.js
+[url] - [code-200] - https://filesender.surf.nl/lib/bootbox/dist/bootbox.all.min.js
+[url] - [code-200] - https://filesender.surf.nl/lib/select2/select2.min.js
+[url] - [code-200] - https://filesender.surf.nl/lib/jquery/jquery.min.js
+[url] - [code-200] - https://filesender.surf.nl/js/terasender/terasender.js
+
+https://engine.surfconext.nl/authentication/idp/single-sign-on/key:20230503?SAMLRequest=nVLBTsJAEP2VZu%2Bl3RaqbIAE5SAJRgLowYsZulPY2E7rztbg37sUjeiBg6fNvJk3783LjhiqslHT1u1phW8tsgsOVUmsusZYtJZUDWxYEVTIyuVqPb1fqKQXq8bWrs7rUpxRLjOAGa0zNYlgPhuLF0yyOB9CVkCR675Ohv10cJUhyELLLfah0HAtszhOYxE8oWXPHAu%2FyNOZW5wTOyDnoTjJQilDOdxIqdKBGshnEcz8NYbAday9cw2rKELaGcIet7bIa8KD61EZgb8fyZm8G46MbiI2tCsxZLOj0EOv%2BKG8ShoP4lQE0%2B87bmvitkK7RvtucnxcLX6UClMiI2m0ndpRh03VeNDnFFW1bkvsNXsvdaz59CYh5NyhGgtoSxdyI4LlV9I3hrT3dTnk7WmI1d1mswyXD%2BuNmIyOu1UXmp3822CFDjQ4%2BONvFJ1vP1W%2F%2F9TkEw%3D%3D&RelayState=https%3A%2F%2Ffilesender.surf.nl%2F%3Fs%3Dupload%26showsplash%3D1
+[url] - [code-200] - https://filesender.surf.nl/js/crypter/crypto_test.js
+https://filesender.surf.nl/?s=privacy
+https://filesender.surf.nl/?s=about
+https://filesender.surf.nl/?s=help
+https://filesender.surf.nl/download.php?
+https://filesender.surf.nl/rest.php
+https://filesender.surf.nl/?s=exception&
+https://engine.surfconext.nl/authentication/idp/single-sign-on/key:20230503?SAMLRequest=nVLBTsJAEP2VZu%2Bl3RaqbIAE5SAJRgLowYsZulPY2E7rztbg37sUjeiBg6fNvJk3783LjhiqslHT1u1phW8tsgsOVUmsusZYtJZUDWxYEVTIyuVqPb1fqKQXq8bWrs7rUpxRLjOAGa0zNYlgPhuLF0yyOB9CVkCR675Ohv10cJUhyELLLfah0HAtszhOYxE8oWXPHAu%2FyNOZW5wTOyDnoTjJQilDOdxIqdKBGshnEcz8NYbAday9cw2rKELaGcIet7bIa8KD61EZgb8fyZm8G46MbiI2tCsxZLOj0EOv%2BKG8ShoP4lQE0%2B87bmvitkK7RvtucnxcLX6UClMiI2m0ndpRh03VeNDnFFW1bkvsNXsvdaz59CYh5NyhGgtoSxdyI4LlV9I3hrT3dTnk7WmI1d1mswyXD%2BuNmIyOu1UXmp3822CFDjQ4%2BONvFJ1vP1W%2F%2F9TkEw%3D%3D&RelayState=https%3A%2F%2Ffilesender.surf.nl%2F%3Fs%3Dupload%26showsplash%3D1&lang=nl
+https://engine.surfconext.nl/authentication/idp/single-sign-on/key:20230503?SAMLRequest=nVLBTsJAEP2VZu%2Bl3RaqbIAE5SAJRgLowYsZulPY2E7rztbg37sUjeiBg6fNvJk3783LjhiqslHT1u1phW8tsgsOVUmsusZYtJZUDWxYEVTIyuVqPb1fqKQXq8bWrs7rUpxRLjOAGa0zNYlgPhuLF0yyOB9CVkCR675Ohv10cJUhyELLLfah0HAtszhOYxE8oWXPHAu%2FyNOZW5wTOyDnoTjJQilDOdxIqdKBGshnEcz8NYbAday9cw2rKELaGcIet7bIa8KD61EZgb8fyZm8G46MbiI2tCsxZLOj0EOv%2BKG8ShoP4lQE0%2B87bmvitkK7RvtucnxcLX6UClMiI2m0ndpRh03VeNDnFFW1bkvsNXsvdaz59CYh5NyhGgtoSxdyI4LlV9I3hrT3dTnk7WmI1d1mswyXD%2BuNmIyOu1UXmp3822CFDjQ4%2BONvFJ1vP1W%2F%2F9TkEw%3D%3D&RelayState=https%3A%2F%2Ffilesender.surf.nl%2F%3Fs%3Dupload%26showsplash%3D1&lang=en
+[url] - [code-200] - https://engine.surfconext.nl/javascripts/application.min.js?v=e9637196017d6b36e83afb8ac3db24a8bcd975c2

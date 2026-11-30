@@ -1,0 +1,5 @@
+https://red.api.accredible.com/v1/credentials/*
+https://red.api.accredible.com/v1/issuer/credentials/*
+https://red.api.accredible.com/v1/issuer/groups/*
+https://red.api.accredible.com/
+https://red.api.accredible.com

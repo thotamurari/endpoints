@@ -1,0 +1,56 @@
+https://cn.unionpay.com/upowhtml/cn/templates/index/index.html
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/jquery.min.js
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/plugins/ScrollMagic.min.js
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/plugins/slider/slider.js?v=$!staticVersion
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/plugins/jquery.easing.min.js
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/plugins/jquery/jquery.tmpl.min.js?v=$!staticVersion
+
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/bootstrap.min.js
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/templates/index/index.js
+https://cn.unionpay.com/upowhtml/cn/templates/mobilePOS/mobilePOS.html
+https://cn.unionpay.com/upowhtml/cn/templates/securityPay/securityPay.html
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/upow-tools.js
+https://cn.unionpay.com/upowhtml/cn/templates/fintech/fintech.html
+https://cn.unionpay.com/upowhtml/cn/templates/institutionalPortal/institutionalPortal.html
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/upow.js
+https://cn.unionpay.com/upowhtml/cn/templates/sceneOpening/sceneOpening.html
+https://cn.unionpay.com/upowhtml/cn/templates/offlineCashier/offlineCashier.html
+https://cn.unionpay.com/upowhtml/cn/templates/cardList/cardList.html
+https://cn.unionpay.com/upowhtml/cn/templates/hubble/hubble.html
+https://cn.unionpay.com/upowhtml/cn/templates/upOverview/upOverview.html
+https://cn.unionpay.com/upowhtml/cn/templates/newsList-01021/newsList-01021.html?menuId=01021
+https://cn.unionpay.com/upowhtml/cn/templates/responsibility/responsibility.html
+https://cn.unionpay.com/upowhtml/cn/templates/riskControl/riskControl.html
+https://cn.unionpay.com/upowhtml/cn/templates/marketingPromotions/marketingPromotions.html
+https://cn.unionpay.com/upowhtml/cn/templates/upQrCode/upQrCode.html
+https://cn.unionpay.com/upowhtml/cn/templates/search/search.html
+https://cn.unionpay.com/upowhtml/cn/templates/intelligentDecision/intelligentDecision.html
+https://cn.unionpay.com/upowhtml/cn/templates/quickPass/quickPass.html
+https://cn.unionpay.com/upowhtml/cn/templates/newsList-01017/newsList-01017.html?menuId=01017
+https://cn.unionpay.com/upowhtml/cn/templates/practiceSharing/practiceSharing.html
+https://cn.unionpay.com/upowhtml/cn/templates/businessServiceCenter/businessServiceCenter.html
+https://cn.unionpay.com/upowhtml/cn/templates/marketing/marketing.html
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-lowCarbon/card-style-lowCarbon.html
+https://cn.unionpay.com/upowhtml/cn/templates/brandActivities/brandActivities.html
+https://cn.unionpay.com/upowhtml/cn/templates/lifestyleServices/lifestyleServices.html
+https://cn.unionpay.com/upowhtml/cn/templates/specialColumn/specialColumn.html?menuId=01021&cmenuId=02071
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/templates/cardList/cardList.js
+https://cn.unionpay.com/upowhtml/cn/templates/specialColumn/specialColumn.html?menuId=01021&cmenuId=02073
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-diamond/card-style-diamond.html
+https://cn.unionpay.com/upowhtml/cn/templates/specialColumn/specialColumn.html?menuId=01021&cmenuId=02070
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-smallBusiness/card-style-smallBusiness.html
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-village/card-style-village.html
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-crossBorder/card-style-crossBorder.html
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-unbounded/card-style-unbounded.html
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/resources/js/openApp.js
+https://cn.unionpay.com/upowhtml/cn/templates/specialColumn/specialColumn.html?menuId=01021&cmenuId=02072
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-officialBusiness/card-style-officialBusiness.html
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-settlement/card-style-settlement.html
+https://cn.unionpay.com/upowhtml/cn/templates/hairpin/hairpin.html
+https://cn.unionpay.com/upowhtml/cn/templates/activation/activation.html
+https://cn.unionpay.com/upowhtml/cn/templates/card-style-commerce/card-style-commerce.html
+https://cn.unionpay.com/upowhtml/cn/templates/crossDrainage/crossDrainage.html
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/templates/riskControl/riskControl.js
+https://cn.unionpay.com/upowhtml/cn/templates/riskControl-goldDetector/riskControl-goldDetector.html
+[url] - [code-200] - https://hm.baidu.com/hm.js?3be6c5b80c46daeec4561c12bc54d990
+[url] - [code-200] - https://cn.unionpay.com/upowhtml/cn/templates/riskControl-goldDetector/riskControl-goldDetector.js

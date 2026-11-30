@@ -1,0 +1,138 @@
+https://edu.baliprov.dev/
+https://edu.baliprov.dev/privacy
+https://edu.baliprov.dev/terms
+https://edu.baliprov.dev/api/
+https://edu.baliprov.dev/auth/
+https://edu.baliprov.dev/dashboard/
+https://edu.baliprov.dev/exam/
+https://edu.baliprov.dev/institution/
+https://edu.baliprov.dev/login/
+https://edu.baliprov.dev/logout/
+https://edu.baliprov.dev/register/
+https://edu.baliprov.dev/role/
+https://edu.baliprov.dev/workspace/
+https://edu.baliprov.dev
+https://edu.baliprov.dev/manifest.json
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/terms-bb9f71162566a8c5.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/ff1NahRvjv6d9tuKCheGC/_ssgManifest.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/5675-34dec35de85b2a2f.js
+
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/4794-af8a4bd4339e1bfc.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/ff1NahRvjv6d9tuKCheGC/_buildManifest.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/privacy-20d4c8faa1ab297b.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/framework-945b357d4a851f4b.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/webpack-1af7ca3ba9bb371e.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/main-cab9e89f1cd12560.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/index-2f178f7c134915b4.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/3533-4c298c12495cd501.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/2284-9047b0991f3cbd1c.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/3495-36a3520f61b1a0a8.js
+https://edu.baliprov.dev/_next/image
+https://edu.baliprov.dev/_next/static/chunks/static/chunks/
+https://edu.baliprov.dev/_next/
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/_app-9ce3f828a6be35b0.js
+https://edu.baliprov.dev/static/chunks/
+[url] - [code-200] - https://edu.baliprov.dev/.well-known/assetlinks.json
+https://edu.baliprov.dev/workspace/class/[class_uuid]/meeting
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation
+https://edu.baliprov.dev/workspace/class/[class_uuid]/attendance
+[url] - [code-200] - https://edu.baliprov.dev/sitemap.xml
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/[evaluation_uuid]/analysis
+https://edu.baliprov.dev/workspace/class/[class_uuid]/content
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/assign
+https://edu.baliprov.dev/workspace/class/[class_uuid]/score
+https://edu.baliprov.dev/workspace/class/[class_uuid]/meeting/join/[meeting_uuid]
+https://edu.baliprov.dev/workspace/class/[class_uuid]/attendance/[attendance_uuid]
+https://edu.baliprov.dev/institution
+https://edu.baliprov.dev/workspace/class/[class_uuid]/quiz
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/[evaluation_uuid]/do-evaluation/[evaluation_id]
+https://edu.baliprov.dev/workspace/class
+https://edu.baliprov.dev/workspace/class/[class_uuid]/progress
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/[evaluation_uuid]/score
+https://edu.baliprov.dev/workspace/class/[class_uuid]/timeline
+https://edu.baliprov.dev/register
+https://edu.baliprov.dev/workspace/class/[class_uuid]/attendance/assign
+https://edu.baliprov.dev/workspace/class/[class_uuid]/meeting/[meeting_uuid]
+https://edu.baliprov.dev/robots.txt
+https://edu.baliprov.dev/workspace/class/[class_uuid]/member
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/[evaluation_uuid]
+https://edu.baliprov.dev/workspace/class/[class_uuid]/content/assign
+https://edu.baliprov.dev/workspace/class/[class_uuid]/manage
+https://edu.baliprov.dev/workspace/class/[class_uuid]/meeting/assign
+https://edu.baliprov.dev/logout
+https://edu.baliprov.dev/workspace/class/[class_uuid]/content/[content_id]
+https://edu.baliprov.dev/workspace/contents
+https://edu.baliprov.dev/login
+https://edu.baliprov.dev/dashboard/institution_subject_class_levels/[uuid]/member
+https://edu.baliprov.dev/role
+https://edu.baliprov.dev/workspace/class/[class_uuid]/chat
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/[evaluation_uuid]/preview
+https://edu.baliprov.dev/workspace/class/[class_uuid]/evaluation/[evaluation_uuid]/score/[evaluation_summary_uuid]
+https://edu.baliprov.dev/workspace/contents/assign
+https://edu.baliprov.dev/workspace/evaluation-bank/assign
+https://edu.baliprov.dev/workspace/contents/[content_uuid]
+https://edu.baliprov.dev/workspace/evaluation-bank
+https://edu.baliprov.dev/workspace/evaluation-bank/[evaluation_uuid]
+https://edu.baliprov.dev/workspace/join/[code]
+https://edu.baliprov.dev/auth/forgot-password
+https://edu.baliprov.dev/dashboard/contents
+https://edu.baliprov.dev/dashboard/class_groups
+https://edu.baliprov.dev/dashboard
+https://edu.baliprov.dev/dashboard/curriculums
+https://edu.baliprov.dev/auth/[slug]
+https://edu.baliprov.dev/dashboard/contents/[uuid]
+https://edu.baliprov.dev/dashboard/class_levels
+https://edu.baliprov.dev/access-denied
+https://edu.baliprov.dev/dashboard/class_groups/[uuid]/member
+https://edu.baliprov.dev/dashboard/contents/assign
+https://edu.baliprov.dev/dashboard/curriculum_subject_class_levels
+https://edu.baliprov.dev/dashboard/institution_subject_class_levels
+https://edu.baliprov.dev/dashboard/evaluations/[uuid]
+https://edu.baliprov.dev/dashboard/school_years
+https://edu.baliprov.dev/dashboard/permissions
+https://edu.baliprov.dev/dashboard/institutions
+https://edu.baliprov.dev/dashboard/evaluations/assign
+https://edu.baliprov.dev/dashboard/evaluations
+https://edu.baliprov.dev/dashboard/students
+https://edu.baliprov.dev/dashboard/faq
+https://edu.baliprov.dev/exam/[classUUID]/[evaluationUUID]/[summaryUUID]/finish
+https://edu.baliprov.dev/dashboard/teachers
+https://edu.baliprov.dev/dashboard/topics
+https://edu.baliprov.dev/dashboard/profile
+https://edu.baliprov.dev/dashboard/subjects
+https://edu.baliprov.dev/dashboard/users
+https://edu.baliprov.dev/workspace/profile
+https://edu.baliprov.dev/dashboard/[slug]
+https://edu.baliprov.dev/workspace/public-class
+https://edu.baliprov.dev/dashboard/profile/password
+https://edu.baliprov.dev/dashboard/roles
+https://edu.baliprov.dev/exam/[classUUID]/[evaluationUUID]/[summaryUUID]
+https://edu.baliprov.dev/workspace/profile/password
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/logout-5476a6330dd97577.js
+https://edu.baliprov.dev/workspace/contents/
+https://edu.baliprov.dev/assets/images/
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/institution-a5256458123308ff.js
+https://edu.baliprov.dev/_next/static/chunks/pages/workspace/contents/
+https://edu.baliprov.dev/workspace/join/
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/login-9640a81d30701772.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/register-e95304249a437530.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/auth/forgot-password-63d005e0dd204198.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/access-denied-442ac6bec6d913cb.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/exam/%5BclassUUID%5D/%5BevaluationUUID%5D/%5BsummaryUUID%5D/finish-b4f2f8e1faeb5506.js
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/auth/%5Bslug%5D-23e9b2ce81459bf2.js
+https://edu.baliprov.dev/_next/static/chunks/pages/v1/institutions/
+https://edu.baliprov.dev/v1/roles/
+https://edu.baliprov.dev/v1/institutions/
+[url] - [code-200] - https://edu.baliprov.dev/_next/static/chunks/pages/exam/%5BclassUUID%5D/%5BevaluationUUID%5D/%5BsummaryUUID%5D-a33524fdd6fa2963.js
+https://edu.baliprov.dev/_next/static/chunks/pages/v1/roles/
+https://edu.baliprov.dev/dashboard/:path*
+https://edu.baliprov.dev/role/:path*
+https://edu.baliprov.dev/workspace/:path*
+https://edu.baliprov.dev/#?
+https://edu.baliprov.dev/index/
+https://edu.baliprov.dev/do-evaluation/
+https://edu.baliprov.dev/auth/:path*
+https://edu.baliprov.dev/evaluation/
+https://edu.baliprov.dev/_next/data/
+https://edu.baliprov.dev/workspace/class/

@@ -1,0 +1,45 @@
+https://sparrow.cs.uni-magdeburg.de
+https://sparrow.cs.uni-magdeburg.de/
+https://sparrow.cs.uni-magdeburg.de/media_proxy/
+https://sparrow.cs.uni-magdeburg.de/interact/
+[url] - [code-200] - https://sparrow.cs.uni-magdeburg.de/packs/js/application-de50c0d962d466c06dca.chunk.js
+https://sparrow.cs.uni-magdeburg.de/manifest
+https://sparrow.cs.uni-magdeburg.de/packs/js/locale/en-json-f5510c22fd7d55be6ad5.chunk.js
+[url] - [code-200] - https://sparrow.cs.uni-magdeburg.de/packs/js/common-b94cebf75788414c0723.js
+
+https://sparrow.cs.uni-magdeburg.de/deck
+https://sparrow.cs.uni-magdeburg.de/publish
+https://sparrow.cs.uni-magdeburg.de/search
+https://sparrow.cs.uni-magdeburg.de/auth/sign_in
+https://sparrow.cs.uni-magdeburg.de/statuses/:statusId/reblogs
+https://sparrow.cs.uni-magdeburg.de/domain_blocks
+https://sparrow.cs.uni-magdeburg.de/about
+https://sparrow.cs.uni-magdeburg.de/bookmarks
+https://sparrow.cs.uni-magdeburg.de/@:acct/:statusId/favourites
+https://sparrow.cs.uni-magdeburg.de/deck/
+https://sparrow.cs.uni-magdeburg.de/follow_requests
+https://sparrow.cs.uni-magdeburg.de/notifications
+https://sparrow.cs.uni-magdeburg.de/statuses/new
+https://sparrow.cs.uni-magdeburg.de/statuses/:statusId
+https://sparrow.cs.uni-magdeburg.de/getting-started
+https://sparrow.cs.uni-magdeburg.de/explore
+https://sparrow.cs.uni-magdeburg.de/keyboard-shortcuts
+https://sparrow.cs.uni-magdeburg.de/start
+https://sparrow.cs.uni-magdeburg.de/public/local
+https://sparrow.cs.uni-magdeburg.de/@:acct/:statusId/reblogs
+https://sparrow.cs.uni-magdeburg.de/statuses/:statusId/favourites
+https://sparrow.cs.uni-magdeburg.de/lists/:id
+https://sparrow.cs.uni-magdeburg.de/public
+https://sparrow.cs.uni-magdeburg.de/followed_tags
+https://sparrow.cs.uni-magdeburg.de/favourites
+https://sparrow.cs.uni-magdeburg.de/conversations
+https://sparrow.cs.uni-magdeburg.de/lists
+https://sparrow.cs.uni-magdeburg.de/public/remote
+https://sparrow.cs.uni-magdeburg.de/privacy-policy
+[url] - [code-200] - https://sparrow.cs.uni-magdeburg.de/sw.js
+https://sparrow.cs.uni-magdeburg.de/directory
+https://sparrow.cs.uni-magdeburg.de/home
+https://sparrow.cs.uni-magdeburg.de/mutes
+https://sparrow.cs.uni-magdeburg.de/tags/:id
+https://sparrow.cs.uni-magdeburg.de/pinned
+https://sparrow.cs.uni-magdeburg.de/blocks

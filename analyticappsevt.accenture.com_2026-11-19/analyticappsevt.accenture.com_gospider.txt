@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/authorize?client_id=37460815-2e2a-4389-acca-48f571686e67&redirect_uri=https%3A%2F%2Fanalyticappsevt.accenture.com%2Flogin%2Fmicrosoft%2Fcallback&scope=User.Read&response_type=code&state=TRtz6cJMkHJIv6hyjhEZAab2y2Jz2grH4i6TSHor
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

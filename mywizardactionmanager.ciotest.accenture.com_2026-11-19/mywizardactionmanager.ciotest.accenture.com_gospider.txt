@@ -1,0 +1,10 @@
+https://mywizardactionmanager.ciotest.accenture.com
+[url] - [code-200] - https://mywizardactionmanager.ciotest.accenture.com/runtime.js
+https://mywizardactionmanager.ciotest.accenture.com/
+[url] - [code-200] - https://mywizardactionmanager.ciotest.accenture.com/polyfills.js
+[url] - [code-200] - https://mywizardactionmanager.ciotest.accenture.com/assets/js/adal.min.js
+[url] - [code-200] - https://mywizardactionmanager.ciotest.accenture.com/scripts.js
+[url] - [code-200] - https://mywizardactionmanager.ciotest.accenture.com/assets/js/adal.js
+[url] - [code-200] - https://mywizardactionmanager.ciotest.accenture.com/main.js
+[url] - [code-200] - https://datadogrum-sdk.ciostage.accenture.com/datadog_rum_sdk.js
+

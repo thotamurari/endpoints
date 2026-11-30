@@ -1,0 +1,7 @@
+https://ebay.getbynder.com/robots.txt
+https://ebay.getbynder.com/
+https://ebay.getbynder.com/sitemap.xml
+[ txt ] https://assets.ebay.com/robots.txt matched!
+[ HTML comment ] <!-- require modules setup // begin --> in https://assets.ebay.com/login/
+[ HTML comment ] <!-- require modules setup // end --> in https://assets.ebay.com/login/
+[ Email address ] 2b555212b26f48dc98591a61c5ba0e5a@sentry10.bynder.cloud in https://assets.ebay.com/login/

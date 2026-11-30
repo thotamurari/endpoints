@@ -1,0 +1,17 @@
+https://www.parool.nl
+https://www.parool.nl/
+https://www.parool.nl/zoeken/$
+https://www.parool.nl/*?otag*
+https://www.parool.nl/*?abo_type*
+https://www.parool.nl/*?URL_referrer*
+https://www.parool.nl/auth/
+https://www.parool.nl/temptation/
+https://www.parool.nl/*utm_campaign=shared_earned*
+https://www.parool.nl/*redirectUri=*
+https://www.parool.nl/api/_next-api*
+https://www.parool.nl/_next/data/*
+https://www.parool.nl/zoeken/
+https://www.parool.nl/search
+https://www.parool.nl/tag/*?page=
+https://www.parool.nl/*?parentSlug=*
+https://www.parool.nl/web/urlpatterns

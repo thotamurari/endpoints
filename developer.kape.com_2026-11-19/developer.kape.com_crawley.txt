@@ -1,0 +1,19 @@
+https://docs.kape.com/
+\n<div id="__docusaurus-base-url-issue-banner" style="border: thick solid red; background-color: rgb(255, 230, 179); margin: 20px; padding: 20px; font-size: 20px;">\n   <p style="font-weight: bold; font-size: 30px;">Your Docusaurus site did not load properly.</p>\n   <p>A very common reason is a wrong site <a href="https://docusaurus.io/docs/docusaurus.config.js/#baseUrl" style="font-weight: bold;">baseUrl configuration</a>.</p>\n   <p>Current configured baseUrl = <span style="font-weight: bold; color: red;">/</span>  (default value)</p>\n   <p>We suggest trying baseUrl = <span id="__docusaurus-base-url-issue-banner-suggestion-container" style="font-weight: bold; color: green;"></span></p>\n</div>\n
+https://developer.kape.com/
+https://schema.org
+https://developer.kape.com/assets/css/styles.b42ab7f8.css
+https://developer.kape.com/assets/js/runtime~main.bbc99473.js
+https://developer.kape.com/assets/js/main.d1c5396a.js
+https://developer.kape.com/img/kape-logo.png
+https://developer.kape.com/api/kape-client-sdk-api-interfaces
+https://developer.kape.com/platform-sdks
+https://developer.kape.com/kape-client-api-sdk/setting-up-the-sdk
+https://developer.kape.com/white-label-integration
+https://developer.kape.com/rest-api/overview
+https://developer.kape.com/internal-documentation/authentication
+https://developer.kape.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+https://developer.kape.com/internal-documentation
+https://developer.kape.com/internal-documentation/identity-protection-sdk
+https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092
+http://www.w3.org/2000/svg

@@ -1,0 +1,40 @@
+https://js.bugfender.com
+[url] - [code-200] - https://js.bugfender.com/assets/search.js
+[url] - [code-200] - https://js.bugfender.com/assets/icons.js
+https://js.bugfender.com/index.html
+[url] - [code-200] - https://js.bugfender.com/assets/main.js
+https://js.bugfender.com/modules.html
+https://js.bugfender.com/interfaces/isdkoptions.html
+[url] - [code-200] - https://js.bugfender.com/assets/navigation.js
+
+https://js.bugfender.com/enums/loglevel.html
+https://js.bugfender.com/globals.html
+https://js.bugfender.com/interfaces/userfeedbackoptions.html
+https://js.bugfender.com/classes/bugfender.html
+https://js.bugfender.com/interfaces/userfeedbackresult.html
+https://js.bugfender.com/interfaces/ilogentry.html
+https://js.bugfender.com/interfaces/UserFeedbackResultSuccess.html
+https://js.bugfender.com/interfaces/LogEntry.html
+https://js.bugfender.com/interfaces/JsEventUi.html
+https://js.bugfender.com/classes/DebounceByElement.html
+https://js.bugfender.com/interfaces/UserFeedbackOptions.html
+https://js.bugfender.com/enums/LogLevel.html
+https://js.bugfender.com/types/ExceptionFilter.html
+https://js.bugfender.com/types/JsEvent.html
+https://js.bugfender.com/classes/BugfenderClass.html
+https://js.bugfender.com/classes/RegisterUIEventsHandler.html
+https://js.bugfender.com/interfaces/ExceptionInfo.html
+https://js.bugfender.com/types/UserFeedbackResult.html
+https://js.bugfender.com/classes/RegisterEventsHandlerBase.html
+https://js.bugfender.com/classes/UnreachableCaseError.html
+https://js.bugfender.com/classes/RegisterBrowserEventsHandler.html
+https://js.bugfender.com/types/JsEventUiType.html
+https://js.bugfender.com/functions/getXPath.html
+[url] - [code-200] - https://js.bugfender.com/assets/js/main.js
+https://js.bugfender.com/types/ExceptionPattern.html
+https://js.bugfender.com/interfaces/SDKOptions.html
+https://js.bugfender.com/interfaces/UserFeedbackResultCancel.html
+https://js.bugfender.com/functions/getElByXPath.html
+https://js.bugfender.com/interfaces/JsEventLogEntry.html
+https://js.bugfender.com/types/ExceptionFilterFunction.html
+https://js.bugfender.com/hierarchy.html

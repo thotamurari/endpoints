@@ -1,0 +1,67 @@
+https://gaia.co.tz/wp-admin/
+https://gaia.co.tz/wp-admin/admin-ajax.php
+https://gaia.co.tz
+https://gaia.co.tz/wp-login.php?redirect_to=https%3A%2F%2Fgaia.co.tz%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6Lch7wAkAAAAAD17l2el5VT8SdSSoFyA33VzJuFh&ver=3.0
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/vendor/wp-polyfill-inert.js?ver=3.1.2
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/jquery.js?ver=3.6.4
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/zxcvbn-async.js?ver=1.0
+
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://gaia.co.tz/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=5.8.6
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.11
+[url] - [code-200] - https://gaia.co.tz/wp-admin/js/password-strength-meter.js?ver=6.2.16
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2
+https://gaia.co.tz/wp-login.php?action=lostpassword
+https://gaia.co.tz/comments/feed/
+https://gaia.co.tz/xmlrpc.php?rsd
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/hooks.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/hooks.min.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/jquery.min.js?ver=3.6.4
+[url] - [code-200] - https://gaia.co.tz/wp-admin/js/password-strength-meter.min.js?ver=6.2.16
+https://gaia.co.tz/feed/
+[url] - [code-200] - https://gaia.co.tz/wp-admin/js/user-profile.min.js?ver=6.2.16
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/wp-util.min.js?ver=6.2.16
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/i18n.min.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.0
+https://gaia.co.tz/wp-includes/wlwmanifest.xml
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/underscore.js?ver=1.13.4
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.11
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/underscore.min.js?ver=1.13.4
+https://gaia.co.tz/wp-json/wp/v2/pages/884
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/dist/i18n.js?ver=9e794f35a71bb98672ae
+https://gaia.co.tz/
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/wp-util.js?ver=6.2.16
+[url] - [code-200] - https://gaia.co.tz/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.8.6
+https://gaia.co.tz/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgaia.co.tz%2F&format=xml
+[url] - [code-200] - https://gaia.co.tz/wp-admin/js/user-profile.js?ver=6.2.16
+https://gaia.co.tz/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgaia.co.tz%2F
+https://gaia.co.tz/contact/
+[url] - [code-200] - https://gaia.co.tz/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.8.6
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/ui/tabs.min.js?ver=1.13.2
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/plugins/debouncedresize.min.js?ver=27.4.5
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/plugins/magnificpopup.min.js?ver=27.4.5
+https://gaia.co.tz/gallery/
+https://gaia.co.tz/stretched-savannahs/
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/ui/tabs.js?ver=1.13.2
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/assets/animations/animations.min.js?ver=27.4.5
+[url] - [code-200] - https://gaia.co.tz/wp-includes/js/jquery/ui/core.js?ver=1.13.2
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/menu.js?ver=27.4.5
+https://gaia.co.tz/about/
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/plugins/visible.min.js?ver=27.4.5
+https://gaia.co.tz/dusty-tracks/
+https://gaia.co.tz/wp-json/
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/plugins/enllax.min.js?ver=27.4.5
+[url] - [code-200] - https://gaia.co.tz/wp-content/plugins/revslider/sr6/assets/js/rbtools.min.js?ver=6.7.41
+[url] - [code-200] - https://gaia.co.tz/wp-content/plugins/revslider/sr6/assets/js/rs6.min.js?ver=6.7.41
+https://gaia.co.tz/wp-login.php
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/parallax/translate3d.js?ver=27.4.5
+https://gaia.co.tz/lost-horizons/
+https://gaia.co.tz/jua-kali/
+https://gaia.co.tz/ngare-sero/
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/assets/jplayer/jplayer.min.js?ver=27.4.5
+[url] - [code-200] - https://gaia.co.tz/wp-content/themes/betheme/js/scripts.js?ver=27.4.5

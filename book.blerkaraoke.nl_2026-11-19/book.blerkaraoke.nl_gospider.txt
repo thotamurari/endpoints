@@ -1,0 +1,24 @@
+https://book.blerkaraoke.nl
+https://book.blerkaraoke.nl/
+https://book.blerkaraoke.nl/bookings
+https://book.blerkaraoke.nl/planboard
+https://book.blerkaraoke.nl/planboard/*
+https://book.blerkaraoke.nl/admin/
+https://book.blerkaraoke.nl/admin/*
+https://book.blerkaraoke.nl/bookings/view/*
+https://book.blerkaraoke.nl/content/reserveringsvoorwaarden
+https://book.blerkaraoke.nl/index/privacypolicy
+https://book.blerkaraoke.nl/index/algemenevoorwaardenbetaling
+https://book.blerkaraoke.nl/content/algemenevoorwaarden
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://book.blerkaraoke.nl/content/responsible_disclosure
+https://book.blerkaraoke.nl/content/cookie_policy
+https://book.blerkaraoke.nl/auth/register
+[url] - [code-200] - https://book.blerkaraoke.nl/js/user_layout_js_inline.js?id=5f0eab816bbdf3b223c9
+https://book.blerkaraoke.nl/admin
+https://book.blerkaraoke.nl/auth
+https://book.blerkaraoke.nl/content/contact
+https://book.blerkaraoke.nl/content/privacypolicy
+[url] - [code-200] - https://book.blerkaraoke.nl/js/user_layout_js_head.js?id=c7a27b9d5359ecc17a0f
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6Le0kakaAAAAAJOWw8N36vb8i3A6_GI4uPEM4Whz
+https://book.blerkaraoke.nl/auth/forgotpassword

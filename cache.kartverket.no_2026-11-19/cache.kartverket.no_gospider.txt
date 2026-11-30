@@ -1,0 +1,3 @@
+https://cache.kartverket.no
+https://cache.kartverket.no/v1/wmts/1.0.0/WMTSCapabilities.xml
+https://cache.kartverket.no/v1/service?service=WMTS&request=GetCapabilities

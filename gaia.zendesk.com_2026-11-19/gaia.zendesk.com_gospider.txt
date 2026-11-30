@@ -1,0 +1,113 @@
+https://gaia.zendesk.com/children
+https://gaia.zendesk.com/groups
+https://gaia.zendesk.com/organizations
+https://gaia.zendesk.com/requests
+https://gaia.zendesk.com/registration
+https://gaia.zendesk.com/plans
+https://gaia.zendesk.com/accounts
+https://gaia.zendesk.com/account
+https://gaia.zendesk.com/proxy
+https://gaia.zendesk.com/rules
+https://gaia.zendesk.com/tags
+https://gaia.zendesk.com/ticket_fields
+https://gaia.zendesk.com/reports
+https://gaia.zendesk.com/search
+https://gaia.zendesk.com/slas
+https://gaia.zendesk.com/integrations
+https://gaia.zendesk.com/users
+https://gaia.zendesk.com/suspended_tickets
+https://gaia.zendesk.com/events
+https://gaia.zendesk.com/console
+https://gaia.zendesk.com/requests/*/satisfaction/
+https://gaia.zendesk.com/hc/activity
+https://gaia.zendesk.com/hc/change_language/
+https://gaia.zendesk.com/hc/communities/public/topics/*?*filter=
+https://gaia.zendesk.com/hc/communities/public/questions$
+https://gaia.zendesk.com/hc/communities/public/questions?*filter=
+https://gaia.zendesk.com/hc/communities/public/questions/unanswered
+https://gaia.zendesk.com/hc/*/signin
+https://gaia.zendesk.com/hc/requests/
+https://gaia.zendesk.com/hc/*/requests/
+https://gaia.zendesk.com/hc/*/requests/new
+https://gaia.zendesk.com/hc/*/search
+https://gaia.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://gaia.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://gaia.zendesk.com/access/normal
+https://gaia.zendesk.com/access/sso_bypass
+https://gaia.zendesk.com/access/unauthenticated
+https://gaia.zendesk.com/theming
+https://gaia.zendesk.com/knowledge
+https://gaia.zendesk.com/access/
+https://gaia.zendesk.com/auth/
+https://gaia.zendesk.com/cdn-cgi/
+https://gaia.zendesk.com/tickets
+https://gaia.zendesk.com
+https://gaia.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgaia.zendesk.com&auth_origin=1637147%2Cfalse%2Ctrue&brand_id=1637147&locale=1&return_to=https%3A%2F%2Fgaia.zendesk.com%2F&theme=hc
+https://gaia.zendesk.com/agent/admin/ticket_fields
+https://gaia.zendesk.com/hc/favicon
+https://gaia.zendesk.com/hc
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://gaia.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://gaia.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://gaia.zendesk.com/static/chunks/
+https://gaia.zendesk.com/auth/v3/_next/
+https://gaia.zendesk.com/_error
+https://gaia.zendesk.com/password/set
+https://gaia.zendesk.com/mfa
+https://gaia.zendesk.com/mfa/required
+https://gaia.zendesk.com/mfa/setup
+https://gaia.zendesk.com/tsv
+https://gaia.zendesk.com/application/json
+https://gaia.zendesk.com/register
+https://gaia.zendesk.com/access/token
+https://gaia.zendesk.com/error
+https://gaia.zendesk.com/_app
+https://gaia.zendesk.com/signin
+https://gaia.zendesk.com/password/forgot
+https://gaia.zendesk.com/mfa/manage
+https://gaia.zendesk.com/password/reset
+https://gaia.zendesk.com/sso_bypass
+https://gaia.zendesk.com/a/i
+https://gaia.zendesk.com/
+https://gaia.zendesk.com/YYYY/MM/DD
+https://gaia.zendesk.com/YY/MM/DD
+https://gaia.zendesk.com/a/b
+https://gaia.zendesk.com/text/plain
+https://gaia.zendesk.com/:path*
+https://gaia.zendesk.com/index/
+https://gaia.zendesk.com/_document
+https://gaia.zendesk.com/api
+https://gaia.zendesk.com/_not-found
+https://gaia.zendesk.com/index
+https://gaia.zendesk.com/404
+https://gaia.zendesk.com/500
+https://gaia.zendesk.com/image/webp
+https://gaia.zendesk.com/next/router
+https://gaia.zendesk.com/text/partytown
+https://gaia.zendesk.com/auth/v3/_next/image
+https://gaia.zendesk.com/text/css
+https://gaia.zendesk.com/_next/development/request-insights
+https://gaia.zendesk.com/_next/image
+https://gaia.zendesk.com/_next/
+https://gaia.zendesk.com/_global-error
+https://gaia.zendesk.com/api/
+https://gaia.zendesk.com/#?
+https://gaia.zendesk.com/_next/data/
+https://gaia.zendesk.com/_next
+https://gaia.zendesk.com/fantasy-land/filter
+https://gaia.zendesk.com/fantasy-land/map
+https://gaia.zendesk.com/fantasy-land/equals
+https://gaia.zendesk.com/i18next/PATH_KEY
+https://gaia.zendesk.com/fantasy-land/reduce
+https://gaia.zendesk.com/public/locales

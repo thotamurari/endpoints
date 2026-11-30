@@ -1,0 +1,96 @@
+https://bdc.zendesk.com/children
+https://bdc.zendesk.com/groups
+https://bdc.zendesk.com/organizations
+https://bdc.zendesk.com/requests
+https://bdc.zendesk.com/registration
+https://bdc.zendesk.com/plans
+https://bdc.zendesk.com/accounts
+https://bdc.zendesk.com/account
+https://bdc.zendesk.com/proxy
+https://bdc.zendesk.com/rules
+https://bdc.zendesk.com/tags
+https://bdc.zendesk.com/ticket_fields
+https://bdc.zendesk.com/reports
+https://bdc.zendesk.com/search
+https://bdc.zendesk.com/slas
+https://bdc.zendesk.com/integrations
+https://bdc.zendesk.com/users
+https://bdc.zendesk.com/suspended_tickets
+https://bdc.zendesk.com/events
+https://bdc.zendesk.com/console
+https://bdc.zendesk.com/requests/*/satisfaction/
+https://bdc.zendesk.com/hc/activity
+https://bdc.zendesk.com/hc/change_language/
+https://bdc.zendesk.com/hc/communities/public/topics/*?*filter=
+https://bdc.zendesk.com/hc/communities/public/questions$
+https://bdc.zendesk.com/hc/communities/public/questions?*filter=
+https://bdc.zendesk.com/hc/communities/public/questions/unanswered
+https://bdc.zendesk.com/hc/*/signin
+https://bdc.zendesk.com/hc/requests/
+https://bdc.zendesk.com/hc/*/requests/
+https://bdc.zendesk.com/hc/*/requests/new
+https://bdc.zendesk.com/hc/*/search
+https://bdc.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://bdc.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://bdc.zendesk.com/access/normal
+https://bdc.zendesk.com/access/sso_bypass
+https://bdc.zendesk.com/access/unauthenticated
+https://bdc.zendesk.com/theming
+https://bdc.zendesk.com/knowledge
+https://bdc.zendesk.com/access/
+https://bdc.zendesk.com/auth/
+https://bdc.zendesk.com/cdn-cgi/
+https://bdc.zendesk.com/tickets
+https://bdc.zendesk.com
+https://bdc.zendesk.com/agent/admin/ticket_fields
+https://app.bill.com?brand_id=298319&locale_id=1&return_to=https%3A%2F%2Fbdc.zendesk.com%2Ftheming&timestamp=1795063694
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Ftags&timestamp=1795063693
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Fusers&timestamp=1795063694
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Ftickets&timestamp=1795063694
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Fsuspended_tickets&timestamp=1795063693
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Forganizations&timestamp=1795063693
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Freports&timestamp=1795063694
+https://bdc.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbdc.zendesk.com&auth_origin=298319%2Cfalse%2Ctrue&brand_id=298319&locale=1&return_to=https%3A%2F%2Fbdc.zendesk.com%2F&theme=hc
+https://app.bill.com?brand_id=298319&return_to=https%3A%2F%2Fbdc.zendesk.com%2Frules&timestamp=1795063693
+https://app.bill.com?brand_id=298319&locale_id=1&return_to=https%3A%2F%2Fbdc.zendesk.com&timestamp=1795063693
+[url] - [code-200] - https://prod-app.bdc-cdn.com/js/analytics/ga_unauth.js?ver=f004ed75
+[url] - [code-200] - https://prod-app.bdc-cdn.com/js/analytics/globals-prod.js?ver=f004ed75
+[url] - [code-200] - https://prod-app.bdc-cdn.com/vendor/jquery/jquery-migrate-3.4.1.js?ver=f004ed75
+[url] - [code-200] - https://prod-app.bdc-cdn.com/js/analytics/mixpanel/mixpanelutils.js?ver=f004ed75
+[url] - [code-200] - https://prod-app.bdc-cdn.com/js/analytics/mixpanel/mixpanel.js?ver=f004ed75
+[url] - [code-200] - https://prod-app.bdc-cdn.com/vendor/jquery/jquery-3.5.1.min.js?ver=f004ed75
+[url] - [code-200] - https://prod-app.bdc-cdn.com/js/scripts.js?ver=f004ed75
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://bdc.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://bdc.zendesk.com/auth/v3/_next/
+https://bdc.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://bdc.zendesk.com/static/chunks/
+https://bdc.zendesk.com/application/json
+https://bdc.zendesk.com/sso_bypass
+https://bdc.zendesk.com/mfa/manage
+https://bdc.zendesk.com/access/token
+https://bdc.zendesk.com/mfa
+https://bdc.zendesk.com/mfa/required
+https://bdc.zendesk.com/_error
+https://bdc.zendesk.com/mfa/setup
+https://bdc.zendesk.com/error
+https://bdc.zendesk.com/password/set
+https://bdc.zendesk.com/password/forgot
+https://bdc.zendesk.com/register
+https://bdc.zendesk.com/tsv
+https://bdc.zendesk.com/signin
+https://bdc.zendesk.com/password/reset
+https://bdc.zendesk.com/_app
+https://bdc.zendesk.com/a/i
+https://bdc.zendesk.com/
+https://bdc.zendesk.com/a/b
+https://bdc.zendesk.com/YY/MM/DD
+https://bdc.zendesk.com/YYYY/MM/DD

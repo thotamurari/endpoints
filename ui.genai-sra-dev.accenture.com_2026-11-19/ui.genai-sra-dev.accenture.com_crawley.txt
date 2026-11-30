@@ -1,0 +1,8 @@
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/login/keycloak.v2/img/favicon.ico
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/common/keycloak/vendor/patternfly-v5/patternfly.min.css
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/common/keycloak/vendor/patternfly-v5/patternfly-addons.css
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/login/keycloak.v2/css/styles.css
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/common/keycloak/vendor/rfc4648/rfc4648.js
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/login/keycloak.v2/js/passwordVisibility.js
+https://ui.genai-sra-dev.accenture.com/resources/9bcu1/login/keycloak.v2/js/authChecker.js
+https://ui.genai-sra-dev.accenture.com/realms/SRADev/login-actions/restart?client_id=sradev-oauth-server-ui&skip_logout=true

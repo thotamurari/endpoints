@@ -1,0 +1,67 @@
+https://configurateur.bmw-motorrad.be/robots.txt
+https://configurateur.bmw-motorrad.be/sitemap.xml
+https://configurateur.bmw-motorrad.be/
+[ HTML comment ] <!-- INTEGRATING TRON LIBRARY INTO CON --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- See https://goo.gl/qRE0vM --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- No bots allowed in the configurator --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Keep in parity with apps/conx/src/helpers/isIndexableDeployment.ts --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Add to homescreen for Chrome on Android. Fallback for manifest.json --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Add to homescreen for Safari on iOS --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Start of the head-fragment to be included in other pages, e.g. via ESI --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- See https://goo.gl/OOhYW5 --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Homescreen icons --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Theme overrides --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Print variants --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Print variants: orientation CSS for the print page --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Zoom overrides --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- End of the head-fragment to be included in other pages, e.g. via ESI --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Preloading scripts --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- FaaS - Forms as a Service --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Preload & set up font families --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Consent controller API - no dynamic base path needed consent url always absolute --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Activate preloading scripts --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- DNS-Prefetching is used to resolve the IP adresses of backends prior to their first --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- use. This allows for faster requests to those backends later, as the resolution of --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- the IP address already took place. Preconnect is used to perform the initial --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- SSL-negotiation with a backend prior to the first request to the backend. --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- https://www.w3.org/TR/resource-hints/ --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- ES6 support check --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Load settings and locale from separate cacheable JSON files --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Suppress error caused by defining a custom element multiple times, to a mere warning --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Register service worker --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- TODO get service worker working - will be done with separate US: check CONX-42719 --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--  if ('serviceWorker' in navigator) {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--    window.addEventListener('load', function() {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--      'use strict';--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--      .then(function (registration) {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        // Track updates to the Service Worker.--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        if (!navigator.serviceWorker.controller) {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          // The window client isn't currently controlled so it's a new service--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          // worker that will activate immediately--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          return;--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        }--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        /*--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--         * When the new version of the service worker skips waiting to take control, the page is refreshed so that the entire page is updated--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--         * to the latest version (code inconsistencies due to mixed versions are fixed).--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--         */--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        let preventDevToolsReloadLoop;--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        navigator.serviceWorker.addEventListener('controllerchange', function(event) {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          // Ensure refresh is only called once.--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          // This works around a bug in "force update on reload".--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          if (preventDevToolsReloadLoop) return;--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          deleteObsoleteCache();--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          // redirect to original url if service worker update is within 5000ms--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--            window.location.replace(originalLocation);--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          } else {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--            window.location.reload();--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--          }--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        });--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--      });--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--    });--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--    function deleteObsoleteCache() {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--      try {--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--        caches.delete(precacheName);--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--      } catch(err) {}--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--    }--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!--  }--> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges
+[ HTML comment ] <!-- Tracking related TODO: SEE if it is still required --> in https://configurateur.bmw-motorrad.be/fr_BE/model-ranges

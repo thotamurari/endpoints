@@ -1,0 +1,91 @@
+https://mofa.go.ug/
+https://mofa.go.ug/core/*.css$
+https://mofa.go.ug/core/*.css?
+https://mofa.go.ug/core/*.js$
+https://mofa.go.ug/core/*.js?
+https://mofa.go.ug/core/*.gif
+https://mofa.go.ug/core/*.jpg
+https://mofa.go.ug/core/*.jpeg
+https://mofa.go.ug/core/*.png
+https://mofa.go.ug/core/*.svg
+https://mofa.go.ug/profiles/*.css$
+https://mofa.go.ug/profiles/*.css?
+https://mofa.go.ug/profiles/*.js$
+https://mofa.go.ug/profiles/*.js?
+https://mofa.go.ug/profiles/*.gif
+https://mofa.go.ug/profiles/*.jpg
+https://mofa.go.ug/profiles/*.jpeg
+https://mofa.go.ug/profiles/*.png
+https://mofa.go.ug/profiles/*.svg
+https://mofa.go.ug/core/
+https://mofa.go.ug/profiles/
+https://mofa.go.ug/README.md
+https://mofa.go.ug/composer/Metapackage/README.txt
+https://mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://mofa.go.ug/composer/Template/README.txt
+https://mofa.go.ug/modules/README.txt
+https://mofa.go.ug/sites/README.txt
+https://mofa.go.ug/themes/README.txt
+https://mofa.go.ug/web.config
+https://mofa.go.ug/admin/
+https://mofa.go.ug/comment/reply/
+https://mofa.go.ug/filter/tips
+https://mofa.go.ug/node/add/
+https://mofa.go.ug/search/
+https://mofa.go.ug/user/register
+https://mofa.go.ug/user/password
+https://mofa.go.ug/user/login
+https://mofa.go.ug/user/logout
+https://mofa.go.ug/media/oembed
+https://mofa.go.ug/*/media/oembed
+https://mofa.go.ug/index.php/admin/
+https://mofa.go.ug/index.php/comment/reply/
+https://mofa.go.ug/index.php/filter/tips
+https://mofa.go.ug/index.php/node/add/
+https://mofa.go.ug/index.php/search/
+https://mofa.go.ug/index.php/user/password
+https://mofa.go.ug/index.php/user/register
+https://mofa.go.ug/index.php/user/login
+https://mofa.go.ug/index.php/user/logout
+https://mofa.go.ug/index.php/media/oembed
+https://mofa.go.ug/index.php/*/media/oembed
+https://mofa.go.ug
+https://mofa.go.ug/index.php/
+https://mofa.go.ug/index.php/search/node
+https://mofa.go.ug/search/node
+[url] - [code-200] - https://mofa.go.ug/core/misc/ajax.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/misc/drupal.init.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/misc/dialog/dialog.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/assets/vendor/jquery/jquery.js?v=3.7.1
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/core/misc/dialog/dialog.jquery-ui.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/misc/dialog/dialog.position.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/misc/displace.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+[url] - [code-200] - https://mofa.go.ug/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://mofa.go.ug/core/misc/drupal.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/modules/webform/js/webform.drupal.dialog.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/misc/dialog/dialog-deprecation.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=10.6.3
+[url] - [code-200] - https://mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.6.3

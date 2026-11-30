@@ -1,0 +1,74 @@
+https://help.bringme.com/children
+https://help.bringme.com/groups
+https://help.bringme.com/organizations
+https://help.bringme.com/requests
+https://help.bringme.com/registration
+https://help.bringme.com/plans
+https://help.bringme.com/accounts
+https://help.bringme.com/account
+https://help.bringme.com/proxy
+https://help.bringme.com/rules
+https://help.bringme.com/tags
+https://help.bringme.com/ticket_fields
+https://help.bringme.com/reports
+https://help.bringme.com/search
+https://help.bringme.com/slas
+https://help.bringme.com/integrations
+https://help.bringme.com/users
+https://help.bringme.com/suspended_tickets
+https://help.bringme.com/events
+https://help.bringme.com/console
+https://help.bringme.com/requests/*/satisfaction/
+https://help.bringme.com/hc/activity
+https://help.bringme.com/hc/change_language/
+https://help.bringme.com/hc/communities/public/topics/*?*filter=
+https://help.bringme.com/hc/communities/public/questions$
+https://help.bringme.com/hc/communities/public/questions?*filter=
+https://help.bringme.com/hc/communities/public/questions/unanswered
+https://help.bringme.com/hc/*/signin
+https://help.bringme.com/hc/requests/
+https://help.bringme.com/hc/*/requests/
+https://help.bringme.com/hc/*/requests/new
+https://help.bringme.com/hc/*/search
+https://help.bringme.com/api/v2/help_center/*/articles/*/stats/view
+https://help.bringme.com/api/v2/help_center/community/posts/*/stats/view
+https://help.bringme.com/access/normal
+https://help.bringme.com/access/sso_bypass
+https://help.bringme.com/access/unauthenticated
+https://help.bringme.com/theming
+https://help.bringme.com/knowledge
+https://help.bringme.com/access/
+https://help.bringme.com/auth/
+https://help.bringme.com/cdn-cgi/
+https://help.bringme.com/tickets
+https://help.bringme.com
+https://help.bringme.com/agent/admin/ticket_fields
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Fusers&role=end_user
+https://help.bringme.com/auth/v3/signin?role=end_user
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Freports&role=agent
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Ftickets&role=agent
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Ftags&role=end_user
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Fsuspended_tickets&role=end_user
+https://help.bringme.com/hc
+https://help.bringme.com/auth/v3/signin?brand_id=211482&return_to=https%3A%2F%2Fhelp.bringme.com%2Ftheming&role=end_user
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://help.bringme.com/hc/favicon
+https://help.bringme.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.bringme.com%2Forganizations&role=end_user
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://help.bringme.com/auth/v3/register?brand_id=211482&return_to=null&locale=nl
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://help.bringme.com/auth/v3/password/forgot?brand_id=211482&return_to=null&locale=nl
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.bringme.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

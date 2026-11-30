@@ -1,0 +1,10 @@
+https://a60b3041.yourepo.com/
+https://a60b3041.yourepo.com/.well-known/
+https://a60b3041.yourepo.com/Release
+https://a60b3041.yourepo.com/cgi-bin
+https://a60b3041.yourepo.com/payment_endpoint
+https://a60b3041.yourepo.com/*.inc$
+https://a60b3041.yourepo.com/*.cgi
+https://a60b3041.yourepo.com/*.bz2$
+https://a60b3041.yourepo.com/*.deb$
+https://a60b3041.yourepo.com

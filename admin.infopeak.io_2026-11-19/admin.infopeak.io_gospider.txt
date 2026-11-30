@@ -1,0 +1,35 @@
+https://admin.infopeak.io/
+https://admin.infopeak.io/private/
+https://admin.infopeak.io/config/
+https://admin.infopeak.io/views/
+https://admin.infopeak.io/api/
+https://admin.infopeak.io/cron/
+https://admin.infopeak.io/uploads/
+https://admin.infopeak.io/invite.php
+https://admin.infopeak.io/team_invite.php
+https://admin.infopeak.io/waitlist_signup.php
+https://admin.infopeak.io/secure_message_portal.php
+https://admin.infopeak.io/logout-bridge.html
+https://admin.infopeak.io/manifest.php
+https://admin.infopeak.io/offline.html
+https://admin.infopeak.io/sw.js
+https://admin.infopeak.io/*?view=*
+https://admin.infopeak.io/dav/
+https://admin.infopeak.io/caldav/
+https://admin.infopeak.io/carddav/
+https://admin.infopeak.io/.well-known/caldav
+https://admin.infopeak.io/.well-known/carddav
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2F
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2F.well-known%2Fcarddav
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2Fprivate%2F
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2Finvite.php
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2F.well-known%2Fcaldav
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2Fconfig%2F
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2Foffline.html
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2Fmanifest.php
+https://accounts.infopeak.io/login?redirect=admin&next=https%3A%2F%2Fadmin.infopeak.io%2Fwaitlist_signup.php
+[url] - [code-200] - https://admin.infopeak.io/assets/js/common/ipk-tip.js
+[url] - [code-200] - https://accounts.infopeak.io/assets/js/ipk_kek_handoff.js?v=4
+[url] - [code-200] - https://accounts.infopeak.io/assets/js/ipk_account_recovery.js?v=1
+[url] - [code-200] - https://accounts.infopeak.io/assets/js/ipk_email_domain_hint.js?v=1
+[url] - [code-200] - https://captcha.infopeak.io/infopeak-captcha.js

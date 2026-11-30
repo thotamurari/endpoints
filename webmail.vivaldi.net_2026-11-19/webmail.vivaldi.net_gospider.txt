@@ -1,0 +1,4 @@
+https://login.vivaldi.net/authenticationendpoint/login.do?redirect_uri=https%3A%2F%2Fwebmail.vivaldi.net%2Findex.php%2Flogin%2Foauth&tenantDomain=carbon.super&sessionDataKey=53153706-c969-4da8-a556-7a882dae7558&sp=Vivaldi.net+Mail&authenticators=BasicAuthenticator%3ALOCAL
+[url] - [code-200] - https://login.vivaldi.net/authenticationendpoint/libs/jquery_3.6.0/jquery-3.6.0.min.js
+[url] - [code-200] - https://login.vivaldi.net/authenticationendpoint/libs/themes/default/semantic.min.js
+[url] - [code-200] - https://login.vivaldi.net/authenticationendpoint/libs/themes/default/semantic.js

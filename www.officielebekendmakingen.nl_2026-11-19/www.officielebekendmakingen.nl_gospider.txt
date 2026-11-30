@@ -1,0 +1,21 @@
+https://www.officielebekendmakingen.nl
+https://www.officielebekendmakingen.nl/noindex/*
+https://www.officielebekendmakingen.nl/*/noindex/*
+https://www.officielebekendmakingen.nl/zoeken/resultaat*
+https://www.officielebekendmakingen.nl/*/zoeken/resultaat*
+https://www.officielebekendmakingen.nl/*/resultaten*
+https://www.officielebekendmakingen.nl/resultaten*
+https://www.officielebekendmakingen.nl/
+https://www.officielebekendmakingen.nl/spoed
+[url] - [code-200] - https://www.officielebekendmakingen.nl/js/rps_cb.js
+https://www.officielebekendmakingen.nl/staatscourant
+https://www.officielebekendmakingen.nl/provinciaalblad
+https://www.officielebekendmakingen.nl/bladgemeenschappelijkeregeling
+https://www.officielebekendmakingen.nl/tractatenblad
+
+[url] - [code-200] - https://www.officielebekendmakingen.nl/static/scripts/jquery-3.6.0.js
+https://www.officielebekendmakingen.nl/staatsblad
+[url] - [code-200] - https://www.officielebekendmakingen.nl/static/scripts/jquery-3.6.0.min.js
+https://www.officielebekendmakingen.nl/gemeenteblad
+https://www.officielebekendmakingen.nl/waterschapsblad
+https://www.officielebekendmakingen.nl/vandaag

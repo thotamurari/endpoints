@@ -1,0 +1,87 @@
+https://filter.zendesk.com/children
+https://filter.zendesk.com/groups
+https://filter.zendesk.com/organizations
+https://filter.zendesk.com/requests
+https://filter.zendesk.com/registration
+https://filter.zendesk.com/plans
+https://filter.zendesk.com/accounts
+https://filter.zendesk.com/account
+https://filter.zendesk.com/proxy
+https://filter.zendesk.com/rules
+https://filter.zendesk.com/tags
+https://filter.zendesk.com/ticket_fields
+https://filter.zendesk.com/reports
+https://filter.zendesk.com/search
+https://filter.zendesk.com/slas
+https://filter.zendesk.com/integrations
+https://filter.zendesk.com/users
+https://filter.zendesk.com/suspended_tickets
+https://filter.zendesk.com/events
+https://filter.zendesk.com/console
+https://filter.zendesk.com/requests/*/satisfaction/
+https://filter.zendesk.com/hc/activity
+https://filter.zendesk.com/hc/change_language/
+https://filter.zendesk.com/hc/communities/public/topics/*?*filter=
+https://filter.zendesk.com/hc/communities/public/questions$
+https://filter.zendesk.com/hc/communities/public/questions?*filter=
+https://filter.zendesk.com/hc/communities/public/questions/unanswered
+https://filter.zendesk.com/hc/*/signin
+https://filter.zendesk.com/hc/requests/
+https://filter.zendesk.com/hc/*/requests/
+https://filter.zendesk.com/hc/*/requests/new
+https://filter.zendesk.com/hc/*/search
+https://filter.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://filter.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://filter.zendesk.com/access/normal
+https://filter.zendesk.com/access/sso_bypass
+https://filter.zendesk.com/access/unauthenticated
+https://filter.zendesk.com/theming
+https://filter.zendesk.com/knowledge
+https://filter.zendesk.com/access/
+https://filter.zendesk.com/auth/
+https://filter.zendesk.com/cdn-cgi/
+https://filter.zendesk.com/tickets
+https://filter.zendesk.com
+https://filter.zendesk.com/auth/v3/signin?role=end_user
+https://filter.zendesk.com/agent/admin/ticket_fields
+https://clivecoffee.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffilter.zendesk.com%2Forganizations&role=end_user
+https://filter.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fclivecoffee.zendesk.com&auth_origin=360000090714%2Cfalse%2Ctrue&brand_id=360000090714&locale=1&return_to=https%3A%2F%2Ffilter.zendesk.com%2F&theme=hc
+https://clivecoffee.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffilter.zendesk.com%2Fsuspended_tickets&role=end_user
+https://filter.zendesk.com/auth/v3/signin?brand_id=360000090714&return_to=https%3A%2F%2Ffilter.zendesk.com%2Ftheming&role=end_user
+https://clivecoffee.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffilter.zendesk.com%2Frules&role=end_user
+https://clivecoffee.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffilter.zendesk.com%2Ftags&role=end_user
+https://clivecoffee.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffilter.zendesk.com%2Fusers&role=end_user
+https://filter.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://filter.zendesk.com/auth/v3/_next/
+https://filter.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://filter.zendesk.com/auth/v3/password/forgot?brand_id=360000090714&return_to=null&locale=en-us
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://filter.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://clivecoffee.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://filter.zendesk.com/access/login

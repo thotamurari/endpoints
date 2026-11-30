@@ -1,0 +1,16 @@
+https://gomspace.atlassian.net/
+https://gomspace.atlassian.net/wiki/
+https://gomspace.atlassian.net/sr/
+https://gomspace.atlassian.net/si/
+https://gomspace.atlassian.net/charts
+https://gomspace.atlassian.net/secure/ConfigureReport.jspa
+https://gomspace.atlassian.net/secure/ConfigureReport!default.jspa
+https://gomspace.atlassian.net/secure/admin/
+https://gomspace.atlassian.net/l/cx/
+https://gomspace.atlassian.net/login
+https://gomspace.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F4aa59128-58ef-43a4-b989-b527c269af6d%26continue%3Dhttps%253A%252F%252Fgomspace.atlassian.net%252F&application=jira&orgId=34890551-30b8-404e-b7e0-cdc31ce98b89
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fgomspace.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F4aa59128-58ef-43a4-b989-b527c269af6d%26continue%3Dhttps%253A%252F%252Fgomspace.atlassian.net%252Fwiki%252F&application=confluence&orgId=34890551-30b8-404e-b7e0-cdc31ce98b89
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F4aa59128-58ef-43a4-b989-b527c269af6d%26continue%3Dhttps%253A%252F%252Fgomspace.atlassian.net&application=jira&orgId=34890551-30b8-404e-b7e0-cdc31ce98b89
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F4aa59128-58ef-43a4-b989-b527c269af6d%26continue%3Dhttps%253A%252F%252Fgomspace.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=34890551-30b8-404e-b7e0-cdc31ce98b89

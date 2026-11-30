@@ -1,0 +1,17 @@
+https://builder.prismanote.com/
+https://builder.prismanote.com/login?next=/home
+[url] - [code-200] - https://builder.prismanote.com/editor/login/login.js
+https://builder.prismanote.com/oauth2/redirect/google?remember-me=true
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?render=6Ld3f6EnAAAAAHl9YzkhxOwfq6NzuuEfXpyazpf5
+[url] - [code-200] - https://builder.prismanote.com/editor/nee/utils/placeholder/placeholder.js
+[url] - [code-200] - https://builder.prismanote.com/editor/nee/utils/common/modules/module.storage.js
+[url] - [code-200] - https://builder.prismanote.com/editor/services/modulesManager.js?v=7
+
+[url] - [code-200] - https://builder.prismanote.com/editor/nee/utils/nee.b64.js
+[url] - [code-200] - https://builder.prismanote.com/editor/scripts/dm.fbconnect.js
+[url] - [code-200] - https://static.cdn-website.com/mnlt/production/6945/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js
+[url] - [code-200] - https://builder.prismanote.com/editor/nee/utils/common/modules/module.cookies.js
+[url] - [code-200] - https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js
+[url] - [code-200] - https://static.cdn-website.com/libs/jqueryui/1.13.2/jquery-ui.min.js
+[url] - [code-200] - https://static.cdn-website.com/war/editor/ed/bower_components/requirejs/require.js
+https://builder.prismanote.com/login?next=/editor/apps/modules

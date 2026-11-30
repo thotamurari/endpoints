@@ -1,0 +1,29 @@
+https://help.boomfi.xyz/not-authorized
+https://help.boomfi.xyz/not-found
+https://help.boomfi.xyz/[helpCenterIdentifier]/
+https://help.boomfi.xyz/en/
+https://help.boomfi.xyz/assets/favicon
+https://help.boomfi.xyz/manifest.webmanifest
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/pages/%5BhelpCenterIdentifier%5D/%5Blocale%5D/landing-a7ebb3d08d953357.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/3ey2_ncxdRZb7cNbZGrr7/_buildManifest.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/3ey2_ncxdRZb7cNbZGrr7/_ssgManifest.js
+[url] - [code-200] - https://help.boomfi.xyz/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/framework-d245c28d873e5003.js
+https://help.boomfi.xyz/en/collections/3939617-faq
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/8680.210074e07928af0c.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/webpack-0f078028329005ef.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/4737-d297b6dbeebe562f.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/2720-116d2d9e28c76d07.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://help.boomfi.xyz/en/collections/4025834-security
+https://help.boomfi.xyz/en/collections/3939619-getting-started
+https://help.boomfi.xyz/en/collections/19627379-payment-issues
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/main-d01ad35dd0da0dc9.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/a4205ab7-0814620ee1eb39cf.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/3086-ade9e3241383850c.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/1790-f466e38760ec96fe.js
+https://help.boomfi.xyz/en/collections/19627352-payments
+https://help.boomfi.xyz/en/collections/19627429-for-merchants
+https://help.boomfi.xyz/en/collections/19627490-subscriptions
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/pages/_app-41605724d50043f1.js

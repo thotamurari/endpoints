@@ -1,0 +1,46 @@
+https://docebo.atlassian.net/
+https://docebo.atlassian.net/wiki/
+https://docebo.atlassian.net/sr/
+https://docebo.atlassian.net/si/
+https://docebo.atlassian.net/charts
+https://docebo.atlassian.net/secure/ConfigureReport.jspa
+https://docebo.atlassian.net/secure/ConfigureReport!default.jspa
+https://docebo.atlassian.net/secure/admin/
+https://docebo.atlassian.net/l/cx/
+https://docebo.atlassian.net/login
+https://docebo.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fd2e70600-318e-4ecd-9e70-110aa65c41bd%26continue%3Dhttps%253A%252F%252Fdocebo.atlassian.net%252F&application=jira&orgId=9ff0e591-c966-4db0-b355-002c77919a11
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fd2e70600-318e-4ecd-9e70-110aa65c41bd%26continue%3Dhttps%253A%252F%252Fdocebo.atlassian.net&application=jira&orgId=9ff0e591-c966-4db0-b355-002c77919a11
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdocebo.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fd2e70600-318e-4ecd-9e70-110aa65c41bd%26continue%3Dhttps%253A%252F%252Fdocebo.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=9ff0e591-c966-4db0-b355-002c77919a11
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/main.a9e75ad7.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/stable_vendors.425c2d51.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/component-lazy.runtime.e41cd5b3.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/CommentEditor.bbe610c0.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/CreateFromTemplate.264ea1d0.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/dashboard-spa-container-jquery3.runtime.f8afc8fb.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.3f777c57.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/PageLayout.runtime.82a371ed.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/forge-unito-wrike-prod.ec04e056.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/object-preview-panel.runtime.177f230c.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/component-lazy.f6e335fc.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/forge-unito-servicenow-prod.7490a91d.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/RelatedLinksModal.runtime.9e13ef66.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/ConversationAssistantUI.74cd3e41.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/NativeCollabComponent.d0e2339f.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors~editor_icon.dc4ac234.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/blockSubscription.runtime.3182adf7.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors.6247cd83.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/forge-unito-basecamp-prod.53840975.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.901ddf6d.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.a5213dc8.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/PostOfficeRovoNudgePlacement.901d0f2d.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/CommentsPanelWrapper.993207c8.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/default-schema.7e022505.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.runtime.bf6546aa.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.runtime.6e1b4241.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/UpdateComposer.c104b13f.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/SpaceTargetSelect.f73f9c02.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.3ae39583.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/simpleHasher.runtime.2fe19099.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/SelectionComponent.c728adbd.js

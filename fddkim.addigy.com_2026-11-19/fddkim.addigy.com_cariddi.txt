@@ -1,0 +1,7 @@
+https://fddkim.addigy.com/
+https://fddkim.addigy.com/sitemap.xml
+https://fddkim.addigy.com/robots.txt
+https://app.addigy.com/js/macmanage.977437a3e0f23af2cbc5.js
+https://app.addigy.com/favicon-32x32.png
+[ continue - OpenRedir SSRF ]  in https://app.addigy.com/signin?continue=
+[ js ] https://app.addigy.com/js/macmanage.977437a3e0f23af2cbc5.js matched!

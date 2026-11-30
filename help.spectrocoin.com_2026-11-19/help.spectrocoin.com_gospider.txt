@@ -1,0 +1,17 @@
+https://help.spectrocoin.com/sitemap_en-US.xml
+https://help.spectrocoin.com/sitemap_ar.xml
+https://help.spectrocoin.com/sitemap_en-GB.xml
+https://help.spectrocoin.com/sitemap_et-EE.xml
+https://help.spectrocoin.com/sitemap_pt-BR.xml
+https://help.spectrocoin.com/sitemap_tr.xml
+https://help.spectrocoin.com/sitemap_uk.xml
+https://help.spectrocoin.com/id/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%2520profile%2520customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fhelp.spectrocoin.com%252Fcallback%26state%3DCfDJ8Okdn0QFg9NKvO46qnJz7w23NtVICiE1H1oo4w7nTeeUxR_Z9O5_PAouzYtNTSy3ROkODx9wNBCGzxH2t_RZEhdt_dfMoA3FH4lWQIzaa89Yda10WOw76tUtreW0AukAYqaNIPh-BZjo7GlFJpUlfJBVNQa5rcFJ9A7ErzIhbqmovqX2gzcd2OWxOT1lnfyScg1iP4ydVm0zpq5dpVKnfvN29y3E_aArspvqsyGgEDDa237q2knaHBB7QZ3e5TEjfg
+https://help.spectrocoin.com/id/login
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/login.min.js
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/layout.min.js
+https://help.spectrocoin.com/id/forgotpassword?locale=en-US&ReturnUrl=%2f
+https://help.spectrocoin.com/id/challenge?locale=en-US&provider=Google&returnUrl=%2F
+https://help.spectrocoin.com/id/challenge?locale=en-US&provider=SpectroCoin202504031522201&returnUrl=%2F
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/common.min.js
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/account/forgotpassword.min.js
+https://help.spectrocoin.com/id/forgotpassword

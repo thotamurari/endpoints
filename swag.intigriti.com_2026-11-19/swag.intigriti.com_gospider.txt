@@ -1,0 +1,94 @@
+https://swag.intigriti.com
+https://swag.intigriti.com/
+https://swag.intigriti.com/products/account
+https://swag.intigriti.com/products/orders
+https://swag.intigriti.com/products/checkout
+https://swag.intigriti.com/*/products/account
+https://swag.intigriti.com/*/products/orders
+https://swag.intigriti.com/*/products/checkout
+https://swag.intigriti.com/collections/account
+https://swag.intigriti.com/collections/orders
+https://swag.intigriti.com/collections/checkout
+https://swag.intigriti.com/*/collections/account
+https://swag.intigriti.com/*/collections/orders
+https://swag.intigriti.com/*/collections/checkout
+https://swag.intigriti.com/pages/checkout
+https://swag.intigriti.com/*/pages/checkout
+https://swag.intigriti.com/blogs/*account
+https://swag.intigriti.com/blogs/*orders
+https://swag.intigriti.com/blogs/*checkout
+https://swag.intigriti.com/*/blogs/*account
+https://swag.intigriti.com/*/blogs/*orders
+https://swag.intigriti.com/*/blogs/*checkout
+https://swag.intigriti.com/admin
+https://swag.intigriti.com/cart/
+https://swag.intigriti.com/*/cart/
+https://swag.intigriti.com/checkout
+https://swag.intigriti.com/*/checkout
+https://swag.intigriti.com/checkouts/
+https://swag.intigriti.com/*/checkouts/
+https://swag.intigriti.com/orders
+https://swag.intigriti.com/*/orders
+https://swag.intigriti.com/account/login
+https://swag.intigriti.com/*/account/login
+https://swag.intigriti.com/account
+https://swag.intigriti.com/*/account
+https://swag.intigriti.com/43125932198
+https://swag.intigriti.com/cdn/wpm/*.js
+https://swag.intigriti.com/services
+https://swag.intigriti.com/sf_*
+https://swag.intigriti.com/.well-known/shopify/monorail
+https://swag.intigriti.com/cart.js
+https://swag.intigriti.com/*/cart.js
+https://swag.intigriti.com/recommendations/products
+https://swag.intigriti.com/*/recommendations/products
+https://swag.intigriti.com/collections/*sort_by*
+https://swag.intigriti.com/*/collections/*sort_by*
+https://swag.intigriti.com/collections/*+*
+https://swag.intigriti.com/collections/*%2B*
+https://swag.intigriti.com/collections/*%2b*
+https://swag.intigriti.com/*/collections/*+*
+https://swag.intigriti.com/*/collections/*%2B*
+https://swag.intigriti.com/*/collections/*%2b*
+https://swag.intigriti.com/collections/*filter*&*filter*
+https://swag.intigriti.com/*/collections/*filter*&*filter*
+https://swag.intigriti.com/blogs/*+*
+https://swag.intigriti.com/blogs/*%2B*
+https://swag.intigriti.com/blogs/*%2b*
+https://swag.intigriti.com/*/blogs/*+*
+https://swag.intigriti.com/*/blogs/*%2B*
+https://swag.intigriti.com/*/blogs/*%2b*
+https://swag.intigriti.com/*?*ls=*&ls=*
+https://swag.intigriti.com/*?*ls%3*ls%3*
+https://swag.intigriti.com/*?*oseid=*
+https://swag.intigriti.com/*?*preview_theme_id=*
+https://swag.intigriti.com/*?*preview_script_id=*
+https://swag.intigriti.com/products/
+https://swag.intigriti.com/*/products/
+https://swag.intigriti.com/collections/
+https://swag.intigriti.com/*/collections/
+https://swag.intigriti.com/pages/
+https://swag.intigriti.com/*/pages/
+https://swag.intigriti.com/blogs/
+https://swag.intigriti.com/*/blogs/
+[url] - [code-200] - https://swag.intigriti.com/cdn/shop/t/2/assets/vendor.js?v=106177282645720727331594793971
+https://swag.intigriti.com/.well-known/ucp
+https://swag.intigriti.com/customer_authentication/redirect?locale=en&region_country=BE
+https://swag.intigriti.com/cart
+https://swag.intigriti.com/collections/intigriti-essentials/products/mug
+https://swag.intigriti.com/collections/intigriti-essentials/products/hoodie-unisex
+[url] - [code-200] - https://swag.intigriti.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://swag.intigriti.com/cdn/shop/t/2/assets/lazysizes.min.js?v=8147953233334221341594793969
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+https://swag.intigriti.com/collections/intigriti-essentials/products/icon-sticker
+[url] - [code-200] - https://swag.intigriti.com/cdn/shop/t/2/assets/theme.js?v=88090588602936917221594793981
+[url] - [code-200] - https://swag.intigriti.com/checkouts/internal/preloads.js?locale=en-BE
+[url] - [code-200] - https://swag.intigriti.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://swag.intigriti.com/cdn/shop/t/2/assets/jquery-2.2.3.min.js?v=58211863146907186831594793968
+https://swag.intigriti.com/collections/intigriti-essentials
+https://swag.intigriti.com/collections/intigriti-essentials/products/t-shirt
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://swag.intigriti.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://swag.intigriti.com/collections/all
+

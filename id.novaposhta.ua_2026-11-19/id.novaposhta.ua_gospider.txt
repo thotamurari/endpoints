@@ -1,0 +1,46 @@
+https://id.novaposhta.ua/login?login_challenge=8431dc9f70e945d3930e79de6a45921b
+[url] - [code-200] - https://id.novaposhta.ua/v2static/index.fea5b5d3.js
+
+[url] - [code-200] - https://id.novaposhta.ua/ChooseRecoveryPage.7486be08.js
+https://id.novaposhta.ua/recovery/enterOtp
+https://id.novaposhta.ua/registration/createRecovery
+https://id.novaposhta.ua/registration/createPassword
+[url] - [code-200] - https://id.novaposhta.ua/v2static/EnterOtpPage.df364dab.js
+https://id.novaposhta.ua/enterOtp
+https://id.novaposhta.ua/createPassword
+https://id.novaposhta.ua/registration/fullName
+[url] - [code-200] - https://id.novaposhta.ua/v2static/EnterPasswordPage.47118095.js
+[url] - [code-200] - https://id.novaposhta.ua/RegistrationPage.61bf1215.js
+[url] - [code-200] - https://id.novaposhta.ua/HomePage.3cf58b56.js
+https://id.novaposhta.ua/re-registration/createPassword
+[url] - [code-200] - https://id.novaposhta.ua/FullNamePage.f9e2ba14.js
+[url] - [code-200] - https://id.novaposhta.ua/EnterOtpPage.df364dab.js
+https://id.novaposhta.ua/application/json
+https://id.novaposhta.ua/multipart/form-data
+[url] - [code-200] - https://id.novaposhta.ua/EnterPasswordPage.47118095.js
+[url] - [code-200] - https://id.novaposhta.ua/v2static/CreateRecoveryPage.46497cb2.js
+[url] - [code-200] - https://id.novaposhta.ua/v2static/FullNamePage.f9e2ba14.js
+https://id.novaposhta.ua/login/createPassword
+https://id.novaposhta.ua/login/enterPassword
+https://id.novaposhta.ua/recovery/chooseRecovery
+https://id.novaposhta.ua/fullName
+https://id.novaposhta.ua/v2
+[url] - [code-200] - https://id.novaposhta.ua/CreateRecoveryPage.46497cb2.js
+[url] - [code-200] - https://id.novaposhta.ua/CreatePasswordPage.87101bc8.js
+https://id.novaposhta.ua/login/createRecovery
+https://id.novaposhta.ua/application/x-www-form-urlencoded
+[url] - [code-200] - https://id.novaposhta.ua/v2static/CreatePasswordPage.87101bc8.js
+[url] - [code-200] - https://id.novaposhta.ua/StartPage.81a9aa67.js
+https://id.novaposhta.ua/enterPassword
+[url] - [code-200] - https://id.novaposhta.ua/v2static/StartPage.81a9aa67.js
+https://id.novaposhta.ua/createRecovery
+https://id.novaposhta.ua/registration/enterOtp
+https://id.novaposhta.ua/re-registration/fullName
+https://id.novaposhta.ua/recovery/createPassword
+https://id.novaposhta.ua/login
+[url] - [code-200] - https://id.novaposhta.ua/v2static/RegistrationPage.61bf1215.js
+[url] - [code-200] - https://id.novaposhta.ua/v2static/HomePage.3cf58b56.js
+https://id.novaposhta.ua/re-registration/enterOtp
+https://id.novaposhta.ua/re-registration/createRecovery
+[url] - [code-200] - https://id.novaposhta.ua/v2static/ChooseRecoveryPage.7486be08.js
+https://id.novaposhta.ua/chooseRecovery

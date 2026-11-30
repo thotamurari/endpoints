@@ -1,0 +1,13 @@
+https://livingdna-kb-05222019.groovehq.com/
+https://livingdna-kb-05222019.groovehq.com/$
+https://livingdna-kb-05222019.groovehq.com/assets
+https://livingdna-kb-05222019.groovehq.com/help_center
+https://livingdna-kb-05222019.groovehq.com/help
+https://livingdna-kb-05222019.groovehq.com/knowledge_base/
+https://livingdna-kb-05222019.groovehq.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js?features=default,Object.values,Object.assign,Array.prototype.includes,Array.prototype.find,Array.prototype.findIndex,Array.from,Promise,Number.isInteger,String.prototype.padStart,ResizeObserver
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=default,Object.values,Object.assign,Array.prototype.includes,Array.prototype.find,Array.prototype.findIndex,Array.from,Promise,Number.isInteger,String.prototype.padStart,ResizeObserver
+[url] - [code-200] - https://cdn.helply.com/_widget/widget.js
+[url] - [code-200] - https://app.groovehq.com/app-release/code/874.18029a4892dec87a6255.js
+[url] - [code-200] - https://app.groovehq.com/app-release/code/609.f281c4c5246783f221c0.js
+[url] - [code-200] - https://app.groovehq.com/app-release/code/main-43dd7041.49f5fdf5bd1dab6a62ab.js

@@ -1,0 +1,26 @@
+https://ftp2.nykredit.dk
+[url] - [code-200] - https://ftp2.nykredit.dk/WebClientNew/runtime.3d1d3ffbe950fcd7.js
+[url] - [code-200] - https://ftp2.nykredit.dk/WebClientNew/polyfills.0f112c60950c4b71.js
+[url] - [code-200] - https://ftp2.nykredit.dk/WebClientNew/main.4de6cf865d832e75.js
+
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/FileShareList.json
+https://ftp2.nykredit.dk/Web%20Client/Mobile/MLogin.htm
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/CreateFileShare.json
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/UserInfo.json
+https://ftp2.nykredit.dk/?user=demoadmin&password=demoadmin
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/DemoMode.json
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/Share/FileShareDetails.json
+https://ftp2.nykredit.dk/WebClientNew/Login
+https://ftp2.nykredit.dk/Web%20Client/ListDir.htm
+https://ftp2.nykredit.dk/Common/FVJVLoggedIn.htm
+https://ftp2.nykredit.dk/?user=demo-FS&password=demo-FS
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/Result.json
+https://ftp2.nykredit.dk/Web%20Client/Share/Console.htm
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/FileShareSettings.json
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/ListError.json?Dir=
+https://ftp2.nykredit.dk/?user=demo-WC&password=demo-WC
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/FooterInfo.json
+https://ftp2.nykredit.dk/
+[url] - [code-200] - https://ftp2.nykredit.dk/Web%20Client/Mobile/Scripts/Mobile.js
+[url] - [code-200] - https://ftp2.nykredit.dk/Common/Scripts/functions.js
+https://ftp2.nykredit.dk/Admin/Server.htm?Page=7

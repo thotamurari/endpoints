@@ -1,0 +1,15 @@
+https://demistodev.atlassian.net/
+https://demistodev.atlassian.net/wiki/
+https://demistodev.atlassian.net/sr/
+https://demistodev.atlassian.net/si/
+https://demistodev.atlassian.net/charts
+https://demistodev.atlassian.net/secure/ConfigureReport.jspa
+https://demistodev.atlassian.net/secure/ConfigureReport!default.jspa
+https://demistodev.atlassian.net/secure/admin/
+https://demistodev.atlassian.net/l/cx/
+https://demistodev.atlassian.net/login
+https://demistodev.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F15d0e445-bd38-483c-b3fd-d15f562f369b%26continue%3Dhttps%253A%252F%252Fdemistodev.atlassian.net%252F&application=jira&orgId=e2b7558b-8f4b-46f7-85bd-88d52fbadcbf
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdemistodev.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F15d0e445-bd38-483c-b3fd-d15f562f369b%26continue%3Dhttps%253A%252F%252Fdemistodev.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=e2b7558b-8f4b-46f7-85bd-88d52fbadcbf
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F15d0e445-bd38-483c-b3fd-d15f562f369b%26continue%3Dhttps%253A%252F%252Fdemistodev.atlassian.net&application=jira&orgId=e2b7558b-8f4b-46f7-85bd-88d52fbadcbf

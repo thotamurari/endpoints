@@ -1,0 +1,99 @@
+https://ars.com.ar
+https://ars.com.ar/
+https://ars.com.ar/cgi-bin/
+https://ars.com.ar/admin/
+https://ars.com.ar/*.sql$
+https://ars.com.ar/*?
+https://ars.com.ar/?s=
+https://ars.com.ar/search
+https://ars.com.ar/trackback
+https://ars.com.ar/*trackback
+https://ars.com.ar/*trackback*
+https://ars.com.ar/*/trackback
+https://ars.com.ar/*.js$
+https://ars.com.ar/*.css$
+https://ars.com.ar/xmlrpc.php
+https://ars.com.ar/wp-admin/
+https://ars.com.ar/wp-includes/
+https://ars.com.ar/wp-content/plugins/
+https://ars.com.ar/wp-content/cache/
+https://ars.com.ar/wp-content/themes/
+https://ars.com.ar/*/xmlrpc.php
+https://ars.com.ar/*/wp-admin/
+https://ars.com.ar/*/wp-includes/
+https://ars.com.ar/*/wp-content/plugins/
+https://ars.com.ar/*/wp-content/cache/
+https://ars.com.ar/*/wp-content/themes/
+https://ars.com.ar/administrator/
+https://ars.com.ar/bin/
+https://ars.com.ar/cache/
+https://ars.com.ar/cli/
+https://ars.com.ar/components/
+https://ars.com.ar/images/
+https://ars.com.ar/includes/
+https://ars.com.ar/installation/
+https://ars.com.ar/language/
+https://ars.com.ar/layouts/
+https://ars.com.ar/libraries/
+https://ars.com.ar/logs/
+https://ars.com.ar/media/
+https://ars.com.ar/modules/
+https://ars.com.ar/plugins/
+https://ars.com.ar/templates/
+https://ars.com.ar/tmp/
+https://ars.com.ar/*/administrator/
+https://ars.com.ar/*/bin/
+https://ars.com.ar/*/cache/
+https://ars.com.ar/*/cli/
+https://ars.com.ar/*/components/
+https://ars.com.ar/*/images/
+https://ars.com.ar/*/includes/
+https://ars.com.ar/*/installation/
+https://ars.com.ar/*/language/
+https://ars.com.ar/*/layouts/
+https://ars.com.ar/*/libraries/
+https://ars.com.ar/*/logs/
+https://ars.com.ar/*/media/
+https://ars.com.ar/*/modules/
+https://ars.com.ar/*/plugins/
+https://ars.com.ar/*/templates/
+https://ars.com.ar/*/tmp/
+https://ars.com.ar/blog/2013/11/06/hola-mundo/
+https://ars.com.ar/gestor-de-tienda/
+https://ars.com.ar/tienda/
+https://ars.com.ar/carrito/
+https://ars.com.ar/finalizar-compra/
+https://ars.com.ar/mi-cuenta/
+https://ars.com.ar/pagina-ejemplo/
+https://ars.com.ar/blog/category/sin-categoria/
+https://ars.com.ar/comments/feed/
+https://ars.com.ar/superpwa-manifest-1.json
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+https://ars.com.ar/feed/
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+https://ars.com.ar/imunify-bot-check
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/wc-frontend-manager/includes/libs/jquery-blockui/jquery.blockUI.min.js?ver=6.8.2
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/wc-frontend-manager/includes/libs/jquery-blockui/jquery.blockUI.js?ver=6.8.2
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/super-progressive-web-apps/public/js/register-sw.js?ver=2.2.49
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/wc-frontend-manager/assets/js/min/wcfm-script-core.js?ver=6.8.2
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/ui/datepicker.js?ver=1.14.2
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/simple-banner/simple-banner.js?ver=3.3.3
+[url] - [code-200] - https://ars.com.ar/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.14.3
+[url] - [code-200] - https://ars.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://ars.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+

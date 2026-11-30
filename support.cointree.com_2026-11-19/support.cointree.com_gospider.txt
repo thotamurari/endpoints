@@ -1,0 +1,71 @@
+https://support.cointree.com/children
+https://support.cointree.com/groups
+https://support.cointree.com/organizations
+https://support.cointree.com/requests
+https://support.cointree.com/registration
+https://support.cointree.com/plans
+https://support.cointree.com/accounts
+https://support.cointree.com/account
+https://support.cointree.com/proxy
+https://support.cointree.com/rules
+https://support.cointree.com/tags
+https://support.cointree.com/ticket_fields
+https://support.cointree.com/reports
+https://support.cointree.com/search
+https://support.cointree.com/slas
+https://support.cointree.com/integrations
+https://support.cointree.com/users
+https://support.cointree.com/suspended_tickets
+https://support.cointree.com/events
+https://support.cointree.com/console
+https://support.cointree.com/requests/*/satisfaction/
+https://support.cointree.com/hc/activity
+https://support.cointree.com/hc/change_language/
+https://support.cointree.com/hc/communities/public/topics/*?*filter=
+https://support.cointree.com/hc/communities/public/questions$
+https://support.cointree.com/hc/communities/public/questions?*filter=
+https://support.cointree.com/hc/communities/public/questions/unanswered
+https://support.cointree.com/hc/*/signin
+https://support.cointree.com/hc/requests/
+https://support.cointree.com/hc/*/requests/
+https://support.cointree.com/hc/*/requests/new
+https://support.cointree.com/hc/*/search
+https://support.cointree.com/api/v2/help_center/*/articles/*/stats/view
+https://support.cointree.com/api/v2/help_center/community/posts/*/stats/view
+https://support.cointree.com/access/normal
+https://support.cointree.com/access/sso_bypass
+https://support.cointree.com/access/unauthenticated
+https://support.cointree.com/theming
+https://support.cointree.com/knowledge
+https://support.cointree.com/access/
+https://support.cointree.com/auth/
+https://support.cointree.com/cdn-cgi/
+https://support.cointree.com/tickets
+https://support.cointree.com
+https://support.cointree.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcointreehelp.zendesk.com&auth_origin=7596408%2Ctrue%2Ctrue&brand_id=7596408&locale=1176&return_to=https%3A%2F%2Fsupport.cointree.com%2F&theme=hc
+https://support.cointree.com/agent/admin/ticket_fields
+https://support.cointree.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.cointree.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Frules%26timestamp%3D1795116645
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Freports%26timestamp%3D1795116645
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26locale_id%3D1176%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Ftheming%26timestamp%3D1795116646
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Ftickets%26timestamp%3D1795116644
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Forganizations%26timestamp%3D1795116645
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Fsuspended_tickets%26timestamp%3D1795116645
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Fusers%26timestamp%3D1795116646
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26locale_id%3D1176%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%26timestamp%3D1795116646
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%252Ftags%26timestamp%3D1795116645
+https://auth.cointree.com/Account/Login?ReturnUrl=%2Faccount%2Fzendesklogin%3Fbrand_id%3D7596408%26locale_id%3D1176%26return_to%3Dhttps%253A%252F%252Fsupport.cointree.com%26timestamp%3D1795116644
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.cointree.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

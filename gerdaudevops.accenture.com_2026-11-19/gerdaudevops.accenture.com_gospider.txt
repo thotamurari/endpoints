@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/authorize?client_id=f4243e93-5bd8-431c-83bb-3713876cfafc&code_challenge=4nKnsLuixuYROi6bz7dJ26Tg9bFwetLGGx6ASvK9Dl0&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fgerdaudevops.accenture.com%2Fvouch%2Fauth&response_type=code&scope=openid+email+profile&state=wiBZOWgs0ljxA5P1ATLtA8muypz5Z4y7
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

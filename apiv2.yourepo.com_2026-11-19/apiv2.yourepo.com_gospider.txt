@@ -1,0 +1,10 @@
+https://apiv2.yourepo.com/
+https://apiv2.yourepo.com/.well-known/
+https://apiv2.yourepo.com/Release
+https://apiv2.yourepo.com/cgi-bin
+https://apiv2.yourepo.com/payment_endpoint
+https://apiv2.yourepo.com/*.inc$
+https://apiv2.yourepo.com/*.cgi
+https://apiv2.yourepo.com/*.bz2$
+https://apiv2.yourepo.com/*.deb$
+https://apiv2.yourepo.com

@@ -1,0 +1,26 @@
+https://community.dremio.com/
+https://community.dremio.com/admin/
+https://community.dremio.com/auth/
+https://community.dremio.com/assets/js/browser-update*.js
+https://community.dremio.com/email/
+https://community.dremio.com/session
+https://community.dremio.com/user-api-key
+https://community.dremio.com/*?api_key*
+https://community.dremio.com/*?*api_key*
+https://community.dremio.com/badges
+https://community.dremio.com/my
+https://community.dremio.com/search
+https://community.dremio.com/tag/*/l
+https://community.dremio.com/g
+https://community.dremio.com/t/*/*.rss
+https://community.dremio.com/c/*.rss
+https://community.dremio.com
+[url] - [code-200] - https://community.dremio.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://community.dremio.com/opensearch.xml
+https://community.dremio.com/manifest.webmanifest
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/flex020/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.dremio.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/flex020/extra-locales/da56fcf9713bbd6ee4693212c7a340882ec0adbd/en/main.js
+

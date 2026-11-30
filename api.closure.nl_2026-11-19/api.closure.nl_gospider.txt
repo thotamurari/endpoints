@@ -1,0 +1,17 @@
+https://api.closure.nl/beheer/
+https://api.closure.nl
+https://api.closure.nl/portal/login
+https://api.closure.nl/portal/forgot-password
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.js
+[url] - [code-200] - https://api.closure.nl/assets/js/jquery/jquery-3.1.1.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js
+
+https://api.closure.nl/application/x-www-form-urlencoded
+https://api.closure.nl/text/xml
+https://api.closure.nl/assets/js/jquery/text/plain
+https://api.closure.nl/assets/js/jquery/application/x-www-form-urlencoded
+https://api.closure.nl/assets/js/jquery/text/xml
+[url] - [code-200] - https://api.closure.nl/js/customerportal.js?v=2.2.0
+https://api.closure.nl/text/plain
+https://api.closure.nl/assets/js/jquery/text/html
+https://api.closure.nl/text/html

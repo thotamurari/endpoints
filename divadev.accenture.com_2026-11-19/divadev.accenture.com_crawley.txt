@@ -1,0 +1,59 @@
+https://aadcdn.msftauth.net/shared/1.0/
+https://aadcdn.msftauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico
+https://divadev.accenture.com/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?client_id=d3d188f1-1f3c-4de2-bb9d-d5ed15e03464\u0026scope=user.read+openid+profile+offline_access\u0026redirect_uri=https%3a%2f%2fdivadev.accenture.com%2freply\u0026client-request-id=6d0660f2-8b0d-4725-b61a-99607f826f1b\u0026response_mode=query\u0026client_info=1\u0026x-client-SKU=msal.js.node\u0026x-client-VER=3.6.3\u0026x-client-OS=linux\u0026x-client-CPU=x64\u0026response_type=code\u0026sso_reload=True
+https://login.microsoftonline.com/common/debugmode
+https://autologon.microsoftazuread-sso.com/{0}/winauth/sso?client-request-id=6d0660f2-8b0d-4725-b61a-99607f826f1b
+https://autologon.microsoftazuread-sso.com/{0}/winauth/ssoprobe?client-request-id=6d0660f2-8b0d-4725-b61a-99607f826f1b
+https://autologon.microsoftazuread-sso.com/{0}/winauth/iframe?client-request-id=6d0660f2-8b0d-4725-b61a-99607f826f1b\u0026isAdalRequest=False
+https://autologon.microsoftazuread-sso.com/common/winauth/sso/edgeredirect?client-request-id=6d0660f2-8b0d-4725-b61a-99607f826f1b\u0026origin=login.microsoftonline.com\u0026is_redirected=1
+https://login.microsoftonline.com
+https://divadev.accenture.com/Aa7QjR4uF3R4ln8F/dsa18PLT7qk8klcY8l1I0eKoE=4:1:CANARY:DLHJk6XVadjPI9NgsxGTwTbtS38UicZlPqMdG6Da6sI=
+https://login.microsoftonline.com/common/instrumentation/reportpageload
+https://login.microsoftonline.com/common/instrumentation/dssostatus
+https://divadev.accenture.com/common/handlers/watson
+https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/watson.min_82o5oyf7tvyeotpacdeksw2.js
+https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/watsonsupportwithjquery.3.5.min_dc940oomzau4rsu8qesnvg2.js
+https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/frameworksupport.min_w_45wzfqh6itn8s9ru_amw2.js
+https://aadcdn.msauth.net/
+https://aadcdn.msftauth.net/
+https://divadev.accenture.com/common/handlers/enverror
+https://login.microsoftonline.com/cookiesdisabled
+https://
+https://divadev.accenture.com/error.aspx?err=504
+https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://divadev.accenture.com/favicon.ico
+https://divadev.accenture.com/env-config.js
+https://divadev.accenture.com/static/js/main.7761fd9e.js
+https://divadev.accenture.com/static/css/main.6b9d847f.css
+https://divadevfalcon.azurewebsites.net
+https://stg-atcidelivery.accenture.com/Central/project-closure/landing
+https://stg-atcidelivery.accenture.com/Central/impetus/impetusPage/DIVA
+https://stg-atcidelivery.accenture.com/Central/impetus/impetusDashboardPage
+https://stg-atcidelivery.accenture.com/Central/caseStudiesPage
+https://mywizardprocessreview.accenture.com/SGR/Dashboard
+https://stg-atcidelivery.accenture.com/Central/secure-delivery/cir/cirDashboard
+https://stg-atcidelivery.accenture.com/Central/secure-delivery/pact/pactDashboard
+https://divadev.accenture.com/static/media/graphik-medium-web.23647a581a5560d08de3.woff2
+https://divadev.accenture.com/static/media/graphik-regular-web.68b10986c991668611d5.woff2
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23dee2e6' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='2' fill='%23fff'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='rgba(0, 0, 0, 0.25)'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%2386b7fe'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%23fff'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='rgba(255, 255, 255, 0.25)'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23198754' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23dc3545'%3E%3Ccircle cx='6' cy='6' r='4.5'/%3E%3Cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3E%3Ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(33, 37, 41, 0.75)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 0.55)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23212529' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 5 6 6 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23052c65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 5 6 6 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%236ea8fe'%3E%3Cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3E%3Cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3E%3Cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E
+https://divadev.accenture.com/static/media/bootstrap-icons.b7bcc075b395c14ce8c2.woff2
+https://divadev.accenture.com/static/media/bootstrap-icons.39795c0b4513de014cf8.woff
+https://react.dev/errors/

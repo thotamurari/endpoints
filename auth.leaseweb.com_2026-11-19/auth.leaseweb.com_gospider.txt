@@ -1,0 +1,60 @@
+https://auth.leaseweb.com
+[url] - [code-200] - https://kit.fontawesome.com/edc32e3d06.js
+[url] - [code-200] - https://auth.leaseweb.com/build/692.f9a5edf6.js
+[url] - [code-200] - https://auth.leaseweb.com/build/265.2abec29b.js
+[url] - [code-200] - https://auth.leaseweb.com/build/runtime.6e45dd8f.js
+
+[url] - [code-200] - https://auth.leaseweb.com/build/app.12bb8fa7.js
+https://auth.leaseweb.com/loginCustomer
+https://auth.leaseweb.com/loginProfile
+https://auth.leaseweb.com/redirectAuthCheck
+https://auth.leaseweb.com/profile/twoStepVerification/sendSmsCode
+https://auth.leaseweb.com/ssoLogout
+https://auth.leaseweb.com/passwordReset/request
+https://auth.leaseweb.com/employee/twoStepVerification/retrySendSmsCode
+https://auth.leaseweb.com/dashboard/twoStepVerification/generateBackupCodes
+https://auth.leaseweb.com/customer/switchAccountsList
+https://auth.leaseweb.com/loginEmployee
+https://auth.leaseweb.com/logout
+https://auth.leaseweb.com/employee/checkTwoStepVerification
+https://auth.leaseweb.com/customer/checkSuspension
+https://auth.leaseweb.com/employee/selectAccount
+https://auth.leaseweb.com/customer/twoStepVerification/chooseMethod
+https://auth.leaseweb.com/profile/checkTwoStepVerification
+https://auth.leaseweb.com/customer/twoStepVerification/sendSmsCode
+https://auth.leaseweb.com/customer/cancelLogin
+https://auth.leaseweb.com/profile/updatePassword/update
+https://auth.leaseweb.com/profile/twoStepVerification/generateBackupCodes
+https://auth.leaseweb.com/customer/twoStepFallbackOptions/backupCode
+https://auth.leaseweb.com/customer/updatePassword/success
+https://auth.leaseweb.com/customer/twoStepVerification/setupApplicationMethod
+https://auth.leaseweb.com/employee/twoStepVerification/chooseMethod
+https://auth.leaseweb.com/employee/updatePassword/success
+https://auth.leaseweb.com/customer/selectAccount
+https://auth.leaseweb.com/employee/twoStepVerification/sendSmsCode
+https://auth.leaseweb.com/dashboard/twoStepVerification/backupCodes
+https://auth.leaseweb.com/profile/twoStepVerification/backupCodes
+https://auth.leaseweb.com/customer/updatePassword/update
+https://auth.leaseweb.com/employee/cancelLogin
+https://auth.leaseweb.com/customer/twoStepVerification/setupSmsMethod
+https://auth.leaseweb.com/customer/twoStepVerification/retrySendSmsCode
+https://auth.leaseweb.com/profile/twoStepVerification/setupApplicationMethod
+https://auth.leaseweb.com/customer/twoStepVerification/sendToRecoveryNumber
+https://auth.leaseweb.com/employee/twoStepVerification/setupApplicationMethod
+https://auth.leaseweb.com/employee/twoStepVerification/setupSmsMethod
+https://auth.leaseweb.com/employee/twoStepVerification/sendToRecoveryNumber
+https://auth.leaseweb.com/employee/twoStepFallbackOptions/backupCode
+https://auth.leaseweb.com/profile/updatePassword/success
+https://auth.leaseweb.com/profile/twoStepVerification/sendToRecoveryNumber
+https://auth.leaseweb.com/profile/cancelLogin
+https://auth.leaseweb.com/profile/twoStepVerification/chooseMethod
+https://auth.leaseweb.com/employee/updatePassword/update
+https://auth.leaseweb.com/profile/twoStepVerification/setupRecoveryPhone
+https://auth.leaseweb.com/profile/twoStepVerification/retrySendSmsCode
+https://auth.leaseweb.com/employee/twoStepVerification/confirm
+https://auth.leaseweb.com/employee/requireTwoStepVerification
+https://auth.leaseweb.com/profile/twoStepFallbackOptions/backupCode
+https://auth.leaseweb.com/profile/requireTwoStepVerification
+https://auth.leaseweb.com/customer/checkTwoStepVerification
+https://auth.leaseweb.com/customer/twoStepVerification/confirm
+https://auth.leaseweb.com/profile/twoStepVerification/setupSmsMethod

@@ -1,0 +1,10 @@
+https://uh.lecturio.com/$
+https://uh.lecturio.com/*/login
+https://uh.lecturio.com/
+https://uh.lecturio.com
+https://uh.lecturio.com/en/auth/password/forgotten/university-of-houston
+[url] - [code-200] - https://uh.lecturio.com/js/jquery/jquery-migrate-3.5.2.min.js
+https://uh.lecturio.com/en/organization/university-of-houston/information
+
+[url] - [code-200] - https://uh.lecturio.com/app/core.js
+[url] - [code-200] - https://uh.lecturio.com/js/jquery/jquery-3.7.1.min.js

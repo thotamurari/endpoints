@@ -1,0 +1,94 @@
+https://kwania.go.ug/misc/*.css$
+https://kwania.go.ug/misc/*.css?
+https://kwania.go.ug/misc/*.js$
+https://kwania.go.ug/misc/*.js?
+https://kwania.go.ug/misc/*.gif
+https://kwania.go.ug/misc/*.jpg
+https://kwania.go.ug/misc/*.jpeg
+https://kwania.go.ug/misc/*.png
+https://kwania.go.ug/modules/*.css$
+https://kwania.go.ug/modules/*.css?
+https://kwania.go.ug/modules/*.js$
+https://kwania.go.ug/modules/*.js?
+https://kwania.go.ug/modules/*.gif
+https://kwania.go.ug/modules/*.jpg
+https://kwania.go.ug/modules/*.jpeg
+https://kwania.go.ug/modules/*.png
+https://kwania.go.ug/profiles/*.css$
+https://kwania.go.ug/profiles/*.css?
+https://kwania.go.ug/profiles/*.js$
+https://kwania.go.ug/profiles/*.js?
+https://kwania.go.ug/profiles/*.gif
+https://kwania.go.ug/profiles/*.jpg
+https://kwania.go.ug/profiles/*.jpeg
+https://kwania.go.ug/profiles/*.png
+https://kwania.go.ug/themes/*.css$
+https://kwania.go.ug/themes/*.css?
+https://kwania.go.ug/themes/*.js$
+https://kwania.go.ug/themes/*.js?
+https://kwania.go.ug/themes/*.gif
+https://kwania.go.ug/themes/*.jpg
+https://kwania.go.ug/themes/*.jpeg
+https://kwania.go.ug/themes/*.png
+https://kwania.go.ug/includes/
+https://kwania.go.ug/misc/
+https://kwania.go.ug/modules/
+https://kwania.go.ug/profiles/
+https://kwania.go.ug/scripts/
+https://kwania.go.ug/themes/
+https://kwania.go.ug/CHANGELOG.txt
+https://kwania.go.ug/cron.php
+https://kwania.go.ug/INSTALL.mysql.txt
+https://kwania.go.ug/INSTALL.pgsql.txt
+https://kwania.go.ug/INSTALL.sqlite.txt
+https://kwania.go.ug/install.php
+https://kwania.go.ug/INSTALL.txt
+https://kwania.go.ug/LICENSE.txt
+https://kwania.go.ug/MAINTAINERS.txt
+https://kwania.go.ug/update.php
+https://kwania.go.ug/UPGRADE.txt
+https://kwania.go.ug/xmlrpc.php
+https://kwania.go.ug/admin/
+https://kwania.go.ug/comment/reply/
+https://kwania.go.ug/filter/tips/
+https://kwania.go.ug/node/add/
+https://kwania.go.ug/search/
+https://kwania.go.ug/user/register/
+https://kwania.go.ug/user/password/
+https://kwania.go.ug/user/login/
+https://kwania.go.ug/user/logout/
+https://kwania.go.ug/?q=admin/
+https://kwania.go.ug/?q=comment/reply/
+https://kwania.go.ug/?q=filter/tips/
+https://kwania.go.ug/?q=node/add/
+https://kwania.go.ug/?q=search/
+https://kwania.go.ug/?q=user/password/
+https://kwania.go.ug/?q=user/register/
+https://kwania.go.ug/?q=user/login/
+https://kwania.go.ug/?q=user/logout/
+https://kwania.go.ug
+[url] - [code-200] - https://kwania.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://kwania.go.ug/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://kwania.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.12.4
+[url] - [code-200] - https://kwania.go.ug/sites/all/modules/admin_menu/admin_devel/admin_devel.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/misc/jquery-extend-3.4.0.js?v=1.12.4
+[url] - [code-200] - https://kwania.go.ug/sites/all/modules/jquery_update/js/jquery_browser.js?v=0.0.1
+[url] - [code-200] - https://kwania.go.ug/misc/drupal.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/sites/all/modules/google_analytics/googleanalytics.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/sites/all/modules/jquery_update/replace/jquery/1.12/jquery.min.js?v=1.12.4
+[url] - [code-200] - https://kwania.go.ug/sites/all/modules/nivo_slider/js/nivo_slider.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/sites/all/themes/lgs/js/custom.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/sites/all/modules/jquery_update/replace/jquery/1.12/jquery.js?v=1.12.4
+[url] - [code-200] - https://kwania.go.ug/misc/jquery-extend-3.4.0.js?v=1.4.4
+[url] - [code-200] - https://kwania.go.ug/sites/all/libraries/nivo-slider/jquery.nivo.slider.pack.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/misc/tableheader.js?rvtlkg
+[url] - [code-200] - https://kwania.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.4.4
+https://kwania.go.ug/rss.xml
+[url] - [code-200] - https://kwania.go.ug/misc/jquery.js?v=1.4.4
+[url] - [code-200] - https://kwania.go.ug/misc/drupal.js?0
+https://kwania.go.ug/about-us
+https://kwania.go.ug/departments
+https://kwania.go.ug/
+https://kwania.go.ug/lg/vision-mission
+https://kwania.go.ug/publications

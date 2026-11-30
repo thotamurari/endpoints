@@ -1,0 +1,6 @@
+https://auth.auvik.com/
+https://auth.auvik.com/$
+https://auth.auvik.com/login/login.htm
+https://auth.auvik.com
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.50.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.50.0/js/okta-sign-in.js

@@ -1,0 +1,26 @@
+https://alpha.crossmarx.nl
+https://alpha.crossmarx.nl/velocity_test_scripts/Velocity_relevance/Velocity_relevance_class.vm
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/js/jquery/jquery-3.6.0.min.js
+https://alpha.crossmarx.nl/velocity_test_scripts/Velocity_relevance/Velocity_relevance_fields.vm
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/bootstrap/bootstrap-4.6.1/dist/js/bootstrap.bundle.min.js
+https://alpha.crossmarx.nl/personalized_links.vm
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/bootstrap/bootstrap-4.6.1/dist/js/bootstrap.bundle.js
+https://alpha.crossmarx.nl/engine?service=session&cmd=asklogin
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/4.2/js/cx.js?v=BCC91BBEB035D48B1BD37AB94F649A3A
+https://alpha.crossmarx.nl/building_form/building-form-existing-class-with-layout.vm
+https://alpha.crossmarx.nl/methods/test.vm
+https://alpha.crossmarx.nl/velocity_test_scripts/Velocity_test_script.vm
+https://alpha.crossmarx.nl/engine?service=session&cmd=resetpassword&source-document=1
+https://alpha.crossmarx.nl/engine?service=session&cmd=login&backstage=false
+https://alpha.crossmarx.nl/engine?service=velocity:/building_form/building-form-existing-class-with-layout.vm&cmd=submit&execute=true
+https://alpha.crossmarx.nl/engine?service=session&cmd=sendresetpasswordmail&execute=true
+
+https://alpha.crossmarx.nl/engine?service=session&cmd=stayalive
+https://alpha.crossmarx.nl/engine/expired
+https://alpha.crossmarx.nl/engine
+https://alpha.crossmarx.nl/webresources/
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/5.2/js/admin.js?v=BCC91BBEB035D48B1BD37AB94F649A3A
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/5.2/js/cx.js?v=BCC91BBEB035D48B1BD37AB94F649A3A
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/bootstrap/bootstrap-5.3.3/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://alpha.crossmarx.nl/webresources/bootstrap/bootstrap-5.3.3/dist/js/bootstrap.bundle.min.js
+https://alpha.crossmarx.nl/engine?service=session&cmd=asklogin&studio=true

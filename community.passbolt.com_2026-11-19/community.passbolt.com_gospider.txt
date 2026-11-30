@@ -1,0 +1,37 @@
+https://community.passbolt.com/
+https://community.passbolt.com/admin/
+https://community.passbolt.com/auth/
+https://community.passbolt.com/assets/js/browser-update*.js
+https://community.passbolt.com/email/
+https://community.passbolt.com/session
+https://community.passbolt.com/user-api-key
+https://community.passbolt.com/*?api_key*
+https://community.passbolt.com/*?*api_key*
+https://community.passbolt.com/badges
+https://community.passbolt.com/my
+https://community.passbolt.com/search
+https://community.passbolt.com/tag/*/l
+https://community.passbolt.com/g
+https://community.passbolt.com/t/*/*.rss
+https://community.passbolt.com/c/*.rss
+https://community.passbolt.com
+https://community.passbolt.com/opensearch.xml
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex031/assets/js/browser-detect-47cf9e6d.js
+https://yyz1.discourse-cdn.com/flex031/theme-javascripts/5fba9e25c569a057ec06b4d00503426f00254a98.js?__ws=community.passbolt.com
+https://community.passbolt.com/manifest.webmanifest
+[url] - [code-200] - https://community.passbolt.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://yyz1.discourse-cdn.com/flex031/theme-javascripts/60243288c125fc7dea99b4b7ead19b5671c32975.js?__ws=community.passbolt.com
+https://yyz1.discourse-cdn.com/flex031/theme-javascripts/d89f8abac32e0e0fbf18161871c6e337438818d1.js?__ws=community.passbolt.com
+[url] - [code-200] - https://yyz1.discourse-cdn.com/flex031/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.passbolt.com
+[url] - [code-200] - https://yyz1.discourse-cdn.com/flex031/theme-javascripts/c8d57ce804b2e561d7e7d377a71ffc5594838d40.js?__ws=community.passbolt.com
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex031/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://yyz1.discourse-cdn.com/flex031/theme-javascripts/60e2dd5fb48a146df0080b3aee9a2cf34d9bec73.js?__ws=community.passbolt.com
+[url] - [code-200] - https://consent.cookiebot.com/uc.js
+https://yyz1.discourse-cdn.com/flex031/theme-javascripts/2d50f0626b26446c16f56e15347af0f825850e01.js?__ws=community.passbolt.com
+https://yyz1.discourse-cdn.com/flex031/theme-javascripts/125c881aa081063d43ab15c89c73ee7a6e2d9cf0.js?__ws=community.passbolt.com
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex031/assets/js/browser-update-91688f13.js
+https://community.passbolt.com/latest.md
+[url] - [code-200] - https://yyz1.discourse-cdn.com/flex031/extra-locales/94ce2b780f3d91456643d1c09946552227eb939b/en/main.js
+
+https://community.passbolt.com/u/
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex031/assets/js/discourse-obyiexgk.digested.js

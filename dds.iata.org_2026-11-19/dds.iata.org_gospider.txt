@@ -1,0 +1,12 @@
+https://dds.iata.org
+https://dds.iata.org/
+[url] - [code-200] - https://dds.iata.org/runtime.js
+[url] - [code-200] - https://dds.iata.org/polyfills.js
+https://dds.iata.org/manifest.webmanifest
+[url] - [code-200] - https://dds.iata.org/scripts.js
+[url] - [code-200] - https://dds.iata.org/main.js
+
+https://dds.iata.org/text/html
+[url] - [code-200] - https://dds.iata.org/popper.js
+https://dds.iata.org/image/x-icon
+[url] - [code-200] - https://web-component.dds.iata.org/iataWebComponents.js

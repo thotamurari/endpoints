@@ -1,0 +1,12 @@
+https://cw.polleverywhere.com/
+https://cw.polleverywhere.com/$
+https://cw.polleverywhere.com/home$
+https://cw.polleverywhere.com/signup$
+https://cw.polleverywhere.com/login$
+https://cw.polleverywhere.com/.well-known/apple-app-site-association$
+https://cw.polleverywhere.com
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/vendors~activity-renderer~agave~embed~participant~presenter~slideware~storage-access~webex.81ca536d38ed36f2d45f.js
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/vendors~browser-check~participant~start-app~storage-error-message~webex.c9629c7285a37f76a4a0.js
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/webex.1ec8ec42661043ce6be6.js
+https://cw.polleverywhere.com/.well-known/
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/webex-embedded-app-sdk.js

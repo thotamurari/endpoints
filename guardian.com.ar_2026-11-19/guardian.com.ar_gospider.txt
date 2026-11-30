@@ -1,0 +1,65 @@
+https://www.guardian.com.ar/
+https://www.guardian.com.ar/_next/static/chunks/webpack-9f8d312e6ebd80aa.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/688-4c0e8d1e6fc08ae3.js
+https://www.guardian.com.ar/manifest.json
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/255-4f212684648fcab9.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/main-app-f9b5d20365cb8be2.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/layout-88016380518c765f.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/error-259343217e20a26f.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/619-ba102abea3e3d0e4.js
+
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/970-37b24e4735533754.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/720-38baa46ae2375e68.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/page-77031f244bd0720f.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/549-621b99edcf8cc129.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/4bd1b696-c023c6e3521b1417.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/417-2c8b872d7946ed33.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/4e6af11a-0d0967c1a6baee15.js
+https://guardian.com.ar/api/shifts/create
+https://www.guardian.com.ar/api/shifts/create
+https://www.guardian.com.ar/_next/image
+https://guardian.com.ar/_next/static/media/
+https://www.guardian.com.ar/calendario-medico?shiftId=
+[url] - [code-200] - https://www.guardian.com.ar/sw.js
+https://www.guardian.com.ar/panel-clinica?shiftId=
+https://www.guardian.com.ar/_next/static/media/
+https://guardian.com.ar/_next/image
+https://www.guardian.com.ar/panel-clinica
+https://www.guardian.com.ar/login
+https://www.guardian.com.ar/registro
+https://www.guardian.com.ar/super-admin-guardian
+https://www.guardian.com.ar/auth/
+https://www.guardian.com.ar/dashboard-medico
+https://www.guardian.com.ar/restablecer-contrasena
+https://www.guardian.com.ar/mis-guardias
+https://www.guardian.com.ar/dashboard-clinica
+https://guardian.com.ar/auth/
+https://www.guardian.com.ar/calendario-medico
+https://www.guardian.com.ar/verificar-email
+https://www.guardian.com.ar/perfil
+https://www.guardian.com.ar/offline
+https://www.guardian.com.ar/api/
+https://www.guardian.com.ar/_next/static/
+https://guardian.com.ar/_next/static/
+[url] - [code-200] - https://www.guardian.com.ar/manifest.json
+https://guardian.com.ar/api/
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/calendario-medico/page-a387a490006336b7.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/super-admin-guardian/page-d8c1b0451ef034e8.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/588-b1de898cb9b34cc4.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/893-10abd2c876a32d37.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/162-adbe00aa033c8c15.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/panel-clinica/page-e2b0fe0dae113207.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/21-5ae7ad058890a8b6.js
+https://www.guardian.com.ar/?source=pwa
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/dashboard-clinica/page-3828a54c3c0f386c.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/verificar-email/page-2be54709caef5a7d.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/restablecer-contrasena/page-2d983e6c2151b8c0.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/dashboard-medico/page-9ec617a134d61fba.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/offline/page-36ba055e832a5c85.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/mis-guardias/page-c088c172453bef6f.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/perfil/page-b6e74e6ff7ab9b93.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/login/page-cad213e26f2b7fd3.js
+[url] - [code-200] - https://www.guardian.com.ar/_next/static/chunks/app/registro/page-6e2b40575fc1128a.js
+https://www.guardian.com.ar/auth/callback
+https://www.guardian.com.ar/login?error=invalid_link

@@ -1,0 +1,13 @@
+https://www.atomicwallet.io
+https://www.atomicwallet.io/*.css
+https://www.atomicwallet.io/*.jpg
+https://www.atomicwallet.io/*.png
+https://www.atomicwallet.io/*.js
+https://www.atomicwallet.io/*?*
+https://www.atomicwallet.io/feed
+https://www.atomicwallet.io/amp$
+https://www.atomicwallet.io/amp/
+https://www.atomicwallet.io/terms-of-service
+https://www.atomicwallet.io/cdn-cgi/l/email-protection
+https://www.atomicwallet.io/cdn-cgi/scripts/*email-decode.min.js
+https://www.atomicwallet.io/

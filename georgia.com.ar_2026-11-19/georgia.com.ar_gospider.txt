@@ -1,0 +1,91 @@
+https://georgia.com.ar/wp-admin/
+https://georgia.com.ar/wp-admin/admin-ajax.php
+https://www.georgia.com.ar/wp-login.php?redirect_to=https%3A%2F%2Fgeorgia.com.ar%2Fwp-admin%2F&reauth=1
+https://www.georgia.com.ar/
+https://www.georgia.com.ar/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/hooks.js?ver=2810c76e705dd1a53b18
+[url] - [code-200] - https://www.georgia.com.ar/wp-admin/js/password-strength-meter.min.js?ver=6.5.15
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/wp-util.min.js?ver=6.5.15
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/underscore.js?ver=1.13.4
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-admin/js/password-strength-meter.js?ver=6.5.15
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/underscore.min.js?ver=1.13.4
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.14.0
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/i18n.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/hooks.min.js?ver=2810c76e705dd1a53b18
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/vendor/wp-polyfill-inert.js?ver=3.1.2
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/wp-util.js?ver=6.5.15
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.14.0
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-admin/js/user-profile.js?ver=6.5.15
+[url] - [code-200] - https://www.georgia.com.ar/wp-admin/js/user-profile.min.js?ver=6.5.15
+https://www.georgia.com.ar/xmlrpc.php
+https://www.georgia.com.ar/venta-minorista/
+https://www.georgia.com.ar/venta-a-empresas/
+https://www.georgia.com.ar/feed/
+https://www.georgia.com.ar/comments/feed/
+https://www.georgia.com.ar/wp-login.php
+https://www.georgia.com.ar/venta-mayorista/
+https://www.georgia.com.ar/wp-json/wp/v2/pages/27
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/comment-reply.js?ver=6.5.15
+https://www.georgia.com.ar/productos/
+https://www.georgia.com.ar/certificaciones/
+https://www.georgia.com.ar/servicios/
+https://www.georgia.com.ar/iso-90012008/
+https://www.georgia.com.ar/iso-140012004/
+https://www.georgia.com.ar/tienda/
+https://www.georgia.com.ar/gracias/
+https://www.georgia.com.ar/certificaciones/politica-de-gestion/
+https://www.georgia.com.ar/instalaciones-contra-incendios/
+https://www.georgia.com.ar/instalaciones-contra-incendios-2/
+https://www.georgia.com.ar/servicios/vtv-verificacion-tecnica-vehicular-caba/
+https://www.georgia.com.ar/xmlrpc.php?rsd
+https://www.georgia.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.georgia.com.ar%2F
+https://www.georgia.com.ar/servicios/disposicion-415-639-redes-de-incendio/
+https://www.georgia.com.ar/georgia/
+https://www.georgia.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.georgia.com.ar%2F&format=xml
+https://www.georgia.com.ar/prodcat/rociadores-sprinklers/
+https://www.georgia.com.ar/prodcat/agentes-extintores/
+https://www.georgia.com.ar/servicios/mantenimiento-de-sistemas/
+https://www.georgia.com.ar/servicios/mantenimiento-y-recarga-de-matafuegos/
+https://www.georgia.com.ar/prodcat/sillas-de-evacuacion/
+https://www.georgia.com.ar
+https://www.georgia.com.ar/prodcat/gabinetes-y-soportes/
+https://www.georgia.com.ar/certificaciones/normas/
+https://www.georgia.com.ar/servicios/cursos-y-capacitaciones/
+https://www.georgia.com.ar/contacto/
+https://www.georgia.com.ar/enviadochat/
+https://www.georgia.com.ar/enviadowap/
+[url] - [code-200] - https://connect.facebook.net/en_US/fbds.js
+https://join.chat/es/powered/?site=GRUPO%20GEORGIA%20-%20Prevenci%C3%B3n%20y%20Extinci%C3%B3n%20de%20Incendios.&url=https%3A%2F%2Fwww.georgia.com.ar
+https://www.georgia.com.ar/wp-json/
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/jquery.anchor.js?ver=1
+https://www.georgia.com.ar/prodcat/senalizacion/
+https://www.georgia.com.ar/instacat/instalaciones-contra-incendios/
+https://www.georgia.com.ar/prodcat/mangueras/
+https://www.georgia.com.ar/prodcat/01-linea-automotor/
+https://www.georgia.com.ar/prodcat/matafuegos/
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=5.1.8
+https://www.georgia.com.ar/prodcat/bronceria/
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/jquery.fitvids.js?ver=1.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/flexslider/jquery.flexslider-min.js?ver=2
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/modernizr.min.js?ver=1
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.8.7
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/jquery-ui/jquery-ui.min.js?ver=1.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/jquery-ui/jquery-ui.js?ver=1.1
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.8.7
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/themes/georgia/js/fancybox/jquery.fancybox.pack.js?ver=1
+[url] - [code-200] - https://www.georgia.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.js?ver=5.1.8
+https://www.georgia.com.ar/prodcat/maquinarias/
+https://www.georgia.com.ar/instacat/protecccion-de-cocinas-industriales/
+[url] - [code-200] - https://www.googleadservices.com/pagead/conversion.js
+[url] - [code-200] - https://www.georgia.com.ar/wp-includes/js/comment-reply.min.js?ver=6.5.15

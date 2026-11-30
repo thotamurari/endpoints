@@ -1,0 +1,6 @@
+https://accounts.appypie.com/
+https://accounts.appypie.com/login?client_id=75ch0e5coft50u7pjepnec1if1&response_type=code&scope=aws.cognito.signin.user.admin+email+openid+phone+profile&redirect_uri=https%3A%2F%2Fsnappy.appypie.com%2Findex%2Fsession-commonlogin&frompage=https%3A%2F%2Fsnappy.appypie.com%2Findex%2Fcommon-session&website=https%3A%2F%2Fsnappy.appypie.com
+https://accounts.appypie.com/oauth2/authorize?identity_provider=Google&client_id=75ch0e5coft50u7pjepnec1if1&response_type=code&redirect_uri=https://snappy.appypie.com/index/session-commonlogin&scope=aws.cognito.signin.user.admin email openid phone profile
+https://accounts.appypie.com/oauth2/authorize?identity_provider=SignInWithApple&client_id=75ch0e5coft50u7pjepnec1if1&response_type=code&redirect_uri=https://snappy.appypie.com/index/session-commonlogin&scope=aws.cognito.signin.user.admin email openid phone profile
+https://accounts.appypie.com/signup?client_id=75ch0e5coft50u7pjepnec1if1&redirect_uri=https%3A%2F%2Fsnappy.appypie.com%2Findex%2Fsession-commonlogin&response_type=code&scope=aws.cognito.signin.user.admin+email+openid+phone+profile
+https://accounts.appypie.com/login?client_id=75ch0e5coft50u7pjepnec1if1&redirect_uri=https%3A%2F%2Fsnappy.appypie.com%2Findex%2Fsession-commonlogin&response_type=code&scope=aws.cognito.signin.user.admin+email+openid+phone+profile

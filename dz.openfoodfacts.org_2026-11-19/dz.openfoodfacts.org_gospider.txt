@@ -1,0 +1,26 @@
+https://dz.openfoodfacts.org
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+https://dz.openfoodfacts.org/cgi/search.pl?graph=1
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+https://dz.openfoodfacts.org/who-we-are
+https://dz.openfoodfacts.org/open-food-facts-mobile-app
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+https://dz.openfoodfacts.org/2
+https://dz.openfoodfacts.org/follow-open-food-facts
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/search.js?v=1794823997
+https://dz.openfoodfacts.org/2?sort_by=popularity
+https://dz.openfoodfacts.org/2?sort_by=environmental_score_score
+https://dz.openfoodfacts.org/2?sort_by=nutriscore_score

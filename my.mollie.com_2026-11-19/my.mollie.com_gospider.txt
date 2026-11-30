@@ -1,0 +1,16 @@
+https://my.mollie.com/hostedonboarding/
+https://my.mollie.com/dashboard/login?lang=en
+[url] - [code-200] - https://my.mollie.com/dist/recaptcha.1ccf9b6e8c04a38ebb23.js
+[url] - [code-200] - https://my.mollie.com/dist/auth-analytics.d8e93e8a6d7c1e443d32.js
+[url] - [code-200] - https://browser.sentry-cdn.com/7.32.0/bundle.es5.js
+[url] - [code-200] - https://my.mollie.com/dist/smart-banner.5f5caefbf86f641156f0.js
+[url] - [code-200] - https://my.mollie.com/dist/sso.f69774f0badebeb5ce40.js
+https://my.mollie.com/dashboard/passwordrecovery?lang=en
+[url] - [code-200] - https://browser.sentry-cdn.com/7.32.0/bundle.es5.min.js
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?render=6LeCPyEiAAAAAM4DOJabT2OUCaWqMCRAUW5dy0S1
+
+https://my.mollie.com/dashboard/signup?lang=en
+[url] - [code-200] - https://my.mollie.com/dist/auth.44cc68719dd092045774.js
+https://my.mollie.com/dashboard/login?sso=1
+https://my.mollie.com/api-internal/users/me/verification-request/
+[url] - [code-200] - https://my.mollie.com/dist/signup-password.53d2e93981d78f306f3c.js

@@ -1,0 +1,119 @@
+https://cpanel.zendesk.com/children
+https://cpanel.zendesk.com/groups
+https://cpanel.zendesk.com/organizations
+https://cpanel.zendesk.com/requests
+https://cpanel.zendesk.com/registration
+https://cpanel.zendesk.com/plans
+https://cpanel.zendesk.com/accounts
+https://cpanel.zendesk.com/account
+https://cpanel.zendesk.com/proxy
+https://cpanel.zendesk.com/rules
+https://cpanel.zendesk.com/tags
+https://cpanel.zendesk.com/ticket_fields
+https://cpanel.zendesk.com/reports
+https://cpanel.zendesk.com/search
+https://cpanel.zendesk.com/slas
+https://cpanel.zendesk.com/integrations
+https://cpanel.zendesk.com/users
+https://cpanel.zendesk.com/suspended_tickets
+https://cpanel.zendesk.com/events
+https://cpanel.zendesk.com/console
+https://cpanel.zendesk.com/requests/*/satisfaction/
+https://cpanel.zendesk.com/hc/activity
+https://cpanel.zendesk.com/hc/change_language/
+https://cpanel.zendesk.com/hc/communities/public/topics/*?*filter=
+https://cpanel.zendesk.com/hc/communities/public/questions$
+https://cpanel.zendesk.com/hc/communities/public/questions?*filter=
+https://cpanel.zendesk.com/hc/communities/public/questions/unanswered
+https://cpanel.zendesk.com/hc/*/signin
+https://cpanel.zendesk.com/hc/requests/
+https://cpanel.zendesk.com/hc/*/requests/
+https://cpanel.zendesk.com/hc/*/requests/new
+https://cpanel.zendesk.com/hc/*/search
+https://cpanel.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://cpanel.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://cpanel.zendesk.com/access/normal
+https://cpanel.zendesk.com/access/sso_bypass
+https://cpanel.zendesk.com/access/unauthenticated
+https://cpanel.zendesk.com/theming
+https://cpanel.zendesk.com/knowledge
+https://cpanel.zendesk.com/access/
+https://cpanel.zendesk.com/auth/
+https://cpanel.zendesk.com/cdn-cgi/
+https://cpanel.zendesk.com
+https://cpanel.zendesk.com/tickets
+https://cpanel.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcpanel.zendesk.com&auth_origin=360002489294%2Cfalse%2Ctrue&brand_id=360002489294&locale=1&return_to=https%3A%2F%2Fcpanel.zendesk.com%2F&theme=hc
+https://cpanel.zendesk.com/agent/admin/ticket_fields
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&return_to=https%3A%2F%2Fcpanel.zendesk.com%2Ftags&timestamp=1795072210
+https://login.microsoftonline.com/f8497356-a834-4060-86b6-d4b1d8059ee0/saml2?RelayState=https%3A%2F%2Fcpanel.zendesk.com%2Ftickets&brand_id=360002489294&SAMLRequest=fZFPT8JAEMXvfIpm7213W2hlQ0saiEkTNAbUg7ftdgyN%2B6fubBH99IYqCR7w%0AOvN%2BeTPvLZZHrYIDOOysKQiLKFmWkwUKrXpeDX5vtvA%2BAPrgqJVBPi4KMjjD%0ArcAOuREakHvJd9XdhicR5b2z3kqryAXyPyEQwfnOGhLU64KcABeKNKdJ2szC%0AjLZ5OE1bGTbN9CZM82ZGZTvPIMtIUCMOUBv0wviCJDTJQsZCNn%2BkOWeUM%2FZC%0Agufzd0lESVCdzVbW4KDB7cAdOglP201B9t73yONY9sKAir7AtIBvkbQ6FlIC%0AYnw6jpRjQHw0d%2BV1aBFf6n5TvRca6vWDVZ38DCql7MfKgfBQEO8GIMGtdVr4%0A64mxiI2Trg1fRykHLTpVta0DRBKXP65%2F6ysn3w%3D%3D%0A
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&return_to=https%3A%2F%2Fcpanel.zendesk.com%2Fsuspended_tickets&timestamp=1795072210
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&locale_id=1&return_to=https%3A%2F%2Fcpanel.zendesk.com&timestamp=1795072211
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&return_to=https%3A%2F%2Fcpanel.zendesk.com%2Forganizations&timestamp=1795072210
+https://login.microsoftonline.com/f8497356-a834-4060-86b6-d4b1d8059ee0/saml2?RelayState=https%3A%2F%2Fcpanel.zendesk.com%2Freports&brand_id=360002489294&SAMLRequest=fZHNTsMwEITvfQrLdyd2GhWwmlRRK6RIBaEWOHBznK0a4Z%2FgdUrh6VEDleBQ%0ArrvzaXZn5oujNeQAATvvCioSThflZI7Kml5WQ9y7DbwNgJEcrXEox0VBh%2BCk%0AV9ihdMoCyqjltrpbyyzhsg8%2Beu0N%2FYX8TyhECLHzjpJ6VdATENj1LpsBz3ds%0AOms5y5WesqZpM9Y2s2mu8ibLtaCkRhygdhiViwXNeDZjQjBx88ivpOBS8BdK%0Ans%2FfZQmnpDqbLb3DwULYQjh0Gp4264LuY%2BxRpqnulQOTfIJrAV8T7W2qtAbE%0A9HQcLceA5GgeysvQPP2t%2B0n1XlmoVw%2FedPqDVMb492UAFaGgMQxAya0PVsXL%0AiYlEjJOuZbtRKsGqzlRtGwCRpuW369%2F6yskX%0A
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&return_to=https%3A%2F%2Fcpanel.zendesk.com%2Fusers&timestamp=1795072210
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&return_to=https%3A%2F%2Fcpanel.zendesk.com%2Frules&timestamp=1795072210
+https://account.webpros.com/auth/zendesk/login?brand_id=360002489294&locale_id=1&return_to=https%3A%2F%2Fcpanel.zendesk.com%2Ftheming&timestamp=1795072211
+https://cpanel.zendesk.com/hc/favicon
+https://cpanel.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://account.webpros.com/assets/main-DfHxAb5Y.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://app.usercentrics.eu/browser-ui/latest/loader.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://cpanel.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://cpanel.zendesk.com/sso_bypass
+https://cpanel.zendesk.com/access/token
+https://cpanel.zendesk.com/_error
+https://cpanel.zendesk.com/application/json
+https://cpanel.zendesk.com/mfa/required
+https://cpanel.zendesk.com/static/chunks/
+https://cpanel.zendesk.com/mfa
+https://cpanel.zendesk.com/error
+https://cpanel.zendesk.com/password/reset
+https://cpanel.zendesk.com/mfa/manage
+https://cpanel.zendesk.com/signin
+https://cpanel.zendesk.com/_app
+https://cpanel.zendesk.com/tsv
+https://cpanel.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://cpanel.zendesk.com/password/forgot
+https://cpanel.zendesk.com/mfa/setup
+https://cpanel.zendesk.com/password/set
+https://cpanel.zendesk.com/register
+https://cpanel.zendesk.com/auth/v3/_next/
+https://cpanel.zendesk.com/a/b
+https://cpanel.zendesk.com/a/i
+https://cpanel.zendesk.com/YYYY/MM/DD
+https://cpanel.zendesk.com/
+https://cpanel.zendesk.com/YY/MM/DD
+https://cpanel.zendesk.com/:path*
+https://cpanel.zendesk.com/api
+https://cpanel.zendesk.com/api/
+https://cpanel.zendesk.com/image/webp
+https://cpanel.zendesk.com/_not-found
+https://cpanel.zendesk.com/_next/image
+https://cpanel.zendesk.com/_next/
+https://cpanel.zendesk.com/_document
+https://cpanel.zendesk.com/index/
+https://cpanel.zendesk.com/_next/data/
+https://cpanel.zendesk.com/auth/v3/_next/image
+https://cpanel.zendesk.com/_global-error
+https://cpanel.zendesk.com/404
+https://cpanel.zendesk.com/_next/development/request-insights
+https://cpanel.zendesk.com/_next
+https://cpanel.zendesk.com/#?
+https://cpanel.zendesk.com/500
+https://cpanel.zendesk.com/text/plain
+https://cpanel.zendesk.com/text/css
+https://cpanel.zendesk.com/text/partytown
+https://cpanel.zendesk.com/next/router
+https://cpanel.zendesk.com/index

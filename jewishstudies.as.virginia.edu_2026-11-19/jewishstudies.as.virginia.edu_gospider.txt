@@ -1,0 +1,78 @@
+https://jewishstudies.as.virginia.edu/core/*.css$
+https://jewishstudies.as.virginia.edu/core/*.css?
+https://jewishstudies.as.virginia.edu/core/*.js$
+https://jewishstudies.as.virginia.edu/core/*.js?
+https://jewishstudies.as.virginia.edu/core/*.avif
+https://jewishstudies.as.virginia.edu/core/*.gif
+https://jewishstudies.as.virginia.edu/core/*.jpg
+https://jewishstudies.as.virginia.edu/core/*.jpeg
+https://jewishstudies.as.virginia.edu/core/*.png
+https://jewishstudies.as.virginia.edu/core/*.svg
+https://jewishstudies.as.virginia.edu/core/*.webp
+https://jewishstudies.as.virginia.edu/profiles/*.css$
+https://jewishstudies.as.virginia.edu/profiles/*.css?
+https://jewishstudies.as.virginia.edu/profiles/*.js$
+https://jewishstudies.as.virginia.edu/profiles/*.js?
+https://jewishstudies.as.virginia.edu/profiles/*.avif
+https://jewishstudies.as.virginia.edu/profiles/*.gif
+https://jewishstudies.as.virginia.edu/profiles/*.jpg
+https://jewishstudies.as.virginia.edu/profiles/*.jpeg
+https://jewishstudies.as.virginia.edu/profiles/*.png
+https://jewishstudies.as.virginia.edu/profiles/*.svg
+https://jewishstudies.as.virginia.edu/profiles/*.webp
+https://jewishstudies.as.virginia.edu/core/
+https://jewishstudies.as.virginia.edu/profiles/
+https://jewishstudies.as.virginia.edu/README.md
+https://jewishstudies.as.virginia.edu/composer/Metapackage/README.txt
+https://jewishstudies.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://jewishstudies.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://jewishstudies.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://jewishstudies.as.virginia.edu/composer/Template/README.txt
+https://jewishstudies.as.virginia.edu/modules/README.txt
+https://jewishstudies.as.virginia.edu/sites/README.txt
+https://jewishstudies.as.virginia.edu/themes/README.txt
+https://jewishstudies.as.virginia.edu/admin/
+https://jewishstudies.as.virginia.edu/comment/reply/
+https://jewishstudies.as.virginia.edu/filter/tips
+https://jewishstudies.as.virginia.edu/node/add/
+https://jewishstudies.as.virginia.edu/search/
+https://jewishstudies.as.virginia.edu/search?
+https://jewishstudies.as.virginia.edu/user/register
+https://jewishstudies.as.virginia.edu/user/password
+https://jewishstudies.as.virginia.edu/user/login
+https://jewishstudies.as.virginia.edu/user/logout
+https://jewishstudies.as.virginia.edu/media/oembed
+https://jewishstudies.as.virginia.edu/*/media/oembed
+https://jewishstudies.as.virginia.edu/index.php/admin/
+https://jewishstudies.as.virginia.edu/index.php/comment/reply/
+https://jewishstudies.as.virginia.edu/index.php/filter/tips
+https://jewishstudies.as.virginia.edu/index.php/node/add/
+https://jewishstudies.as.virginia.edu/index.php/search/
+https://jewishstudies.as.virginia.edu/index.php/search?
+https://jewishstudies.as.virginia.edu/index.php/user/password
+https://jewishstudies.as.virginia.edu/index.php/user/register
+https://jewishstudies.as.virginia.edu/index.php/user/login
+https://jewishstudies.as.virginia.edu/index.php/user/logout
+https://jewishstudies.as.virginia.edu/index.php/media/oembed
+https://jewishstudies.as.virginia.edu/index.php/*/media/oembed
+https://jewishstudies.as.virginia.edu
+https://jewishstudies.as.virginia.edu/
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/libraries/drupal-superfish/sfsmallscreen.js?tonib1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/libraries/drupal-superfish/jquery.hoverIntent.minified.js?tonib1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/libraries/drupal-superfish/superfish.js?tonib1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/libraries/drupal-superfish/supposition.js?tonib1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/libraries/drupal-superfish/supersubs.js?tonib1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?tonib1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/misc/position.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://jewishstudies.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11

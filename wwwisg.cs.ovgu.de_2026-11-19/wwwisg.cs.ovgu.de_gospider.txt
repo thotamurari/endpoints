@@ -1,0 +1,76 @@
+https://wwwisg.cs.ovgu.de
+https://wwwisg.cs.ovgu.de/attention_new/index.html
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/breakpoints.min.js
+https://wwwisg.cs.ovgu.de/legal_notice.html
+https://wwwisg.cs.ovgu.de/wip.html
+https://wwwisg.cs.ovgu.de/code.html
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/util.js
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/main.js
+https://wwwisg.cs.ovgu.de/attention/attention.html
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/jquery.min.js
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/browser.min.js
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/jquery.scrolly.min.js
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/jquery.dropotron.min.js
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/assets/js/jquery.scrollex.min.js
+https://wwwisg.cs.ovgu.de/index.html
+https://wwwisg.cs.ovgu.de/runs/index.html
+https://wwwisg.cs.ovgu.de/code/plot_forecast.py
+https://wwwisg.cs.ovgu.de/code/create_zarr_new.py
+[url] - [code-200] - https://wwwisg.cs.ovgu.de/attention_new/table.js
+https://wwwisg.cs.ovgu.de/code/visualize_atts.py
+https://wwwisg.cs.ovgu.de/code/cds_era5_download_surface.py
+https://wwwisg.cs.ovgu.de/code/mars_era5_download.py
+
+https://wwwisg.cs.ovgu.de/runs//SEASONAL_PLOTS_2018/index.html
+https://wwwisg.cs.ovgu.de/runs//BIAS_CORRECTIONS/index.html
+https://wwwisg.cs.ovgu.de/runs//BIAS_CORRECTIONS/tvsc82cn/index.html
+https://wwwisg.cs.ovgu.de/runs//BIAS_CORRECTIONS/188j1rvk/index.html
+https://wwwisg.cs.ovgu.de/runs//TEMPORAL_INTERPOL/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/abs_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/abs_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/rel_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/velocity_z/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/velocity_z/index.html
+https://wwwisg.cs.ovgu.de/runs//FORECAST_FINAL_2018_all_year_2_6_overlap/HIGH_RESOL/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/abs_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/rel_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_May17/total_precip_2mo2nfw3/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/index.html
+https://wwwisg.cs.ovgu.de/runs//FORECAST_NON_FINE_TUNED_2018_all_year_2_6_overlap/csv/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/specific_humidity/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/rndm/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/abs_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/velocity_v/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_May17/velocity_v_rhjvrim2/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/rndm/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/velocity_z/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/temperature/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/vorticity/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/rel_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/abs_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/abs_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/velocity_u/index.html
+https://wwwisg.cs.ovgu.de/runs//DOWNSCALING_FINAL/metric_files/index.html
+https://wwwisg.cs.ovgu.de/runs//FORECAST_FINAL_2018_all_year_2_6_overlap/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/rel_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/abs_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//FORECAST_NON_FINE_TUNED_2018_all_year_2_6_overlap/plots/index.html
+https://wwwisg.cs.ovgu.de/runs//FORECAST_NON_FINE_TUNED_2018_all_year_2_6_overlap/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/specific_humidity/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_May17/divergence_1o2nzjcp/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/specific_humidity/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/rel_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/velocity_u/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/abs_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/rel_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/rel_err_max/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_May17/velocity_v_rhjvrim2/abs_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_May17/specific_humidity_1rgt1ppg/abs_err_min/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/index.html
+https://wwwisg.cs.ovgu.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/temperature/index.html

@@ -1,0 +1,10 @@
+https://a01dp08op.yourepo.com/
+https://a01dp08op.yourepo.com/.well-known/
+https://a01dp08op.yourepo.com/Release
+https://a01dp08op.yourepo.com/cgi-bin
+https://a01dp08op.yourepo.com/payment_endpoint
+https://a01dp08op.yourepo.com/*.inc$
+https://a01dp08op.yourepo.com/*.cgi
+https://a01dp08op.yourepo.com/*.bz2$
+https://a01dp08op.yourepo.com/*.deb$
+https://a01dp08op.yourepo.com

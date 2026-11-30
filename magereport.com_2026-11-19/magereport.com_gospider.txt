@@ -1,0 +1,23 @@
+https://www.magereport.com/
+[url] - [code-200] - https://www.magereport.com/static/js/cookieconsent-init.min.js?v=ea51039d27697f67713763ff237ac8055e84deeb46f2632a4de40ded36510cc682b37daca30e0213ec2a39a185f602e8c8377e0c99211f84cba60dbb2fc50d41
+
+https://www.magereport.com/page/faq
+[url] - [code-200] - https://www.magereport.com/static/js/cookieconsent.min.js?v=ca2394300e866315736eb9a16966da4c6ca174911653ed8ff87dd397d3deb269f43dbc05389ebf5da2c19f4762506fafaa2a05c1d9bf0b8e9b5b04f63856cb17
+https://www.magereport.com/page/contact
+https://www.linkedin.com/oauth/v2/authorization?client_id=772a5fc6d5og2j&redirect_uri=https://www.magereport.com/complete/linkedin-oauth2/&state=cDEWwgmteg7RUA5pttO1pOEJySkAK8WD&response_type=code&scope=r_emailaddress+r_liteprofile
+https://github.com/login?client_id=82cae36f0e78da3f925b&return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3D82cae36f0e78da3f925b%26redirect_uri%3Dhttps%253A%252F%252Fwww.magereport.com%252Fcomplete%252Fgithub%252F%26response_type%3Dcode%26scope%3Duser%253Aemail%26state%3DV57zYm4g7N3QJ0HJEywwL1Tu2FNzY6iw
+https://auth.hypernode.com/login/?next=/openid/authorize%3Fclient_id%3D917237%26redirect_uri%3Dhttps%3A//www.magereport.com/complete/hnauth/%26state%3DvlXFzscFlP3OHGYYoRxAJGyNpcmtIpJH%26response_type%3Dcode%26nonce%3DcOshAnMKpRocOQLcWJY5v7O4HCtDivOJ4kABt35BBb2tbTdPOL3al6B1jkGLwNZa%26scope%3Dopenid%2Bemail%2Bprofile%2Bis_staff
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-838659034%3A1795101595772494&client_id=140850423170-8go57ddsp0dm86gm1mb68fbnc29ei099.apps.googleusercontent.com&nonce=dBeLI6WUrR3NLBXXU42DNGiCR2wv5VxRoBmfJ9AVFmmlQH97oRnlIlsbHDPAmYze&o2v=1&redirect_uri=https%3A%2F%2Fwww.magereport.com%2Fcomplete%2Fgoogle-openidconnect%2F&response_type=code&scope=openid+email+profile&service=lso&state=3SkNOGZDAftMWZbxXaRYGV2vBJW0600a&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMhT7WLCI0HwVwRcm_Vkbtq-dUUV3fzMf8fni_8g-7Y0BvjhM8pQQ2w_R8SAcDSN32y8Qwpx1zroy4pamvpXMIAdkkm6iuG9KEXQ1HDA14aW7eUkTntmOqCvi4wpn6jBk7bJpmp7-ARzYST5LMJXWZ9u67tkPA5zumeVXbbt7VQM3u8gMhd4wyt8bcT79dl3NUaFfK7cFqtlHGyNa7T0o11RHDY-OPqxTb8-F_nxfDgJwqGLMAbG0HJqdEmkZm45Wj9gQV46HgcDeJ03q91289SIr7Xl4CL4hvORe9-0A4EH85_zcgqVouq4Ar6JnfSHSEGdDkFrFgJ0TpfJF95gibrr0E2cbRLYC__-LIr1d88OSZYfqt2qk42jhreWUzRVCutLHpJzwEF_ls2Aco57rk-SvezVTopClx7w_bGTOn5WanCJrAp7WMmD_igcmgbix-2YUhv4Ptf-7uN1OBVayDowa89Ow%26flowName%3DGeneralOAuthFlow%26as%3DS-838659034%253A1795101595772494%26client_id%3D140850423170-8go57ddsp0dm86gm1mb68fbnc29ei099.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fwww.magereport.com&rart=ANgoxcf9R6JYr7cGTKsUYrjMgOaY7gMReLSSKYDnVHHFaiGYokpR3O-QvfZNWNVByZ0hZOEbrhROCCnqD4kv56tFDLK5bWElTlxCePD3OWwcKp-nggAJ62I
+https://www.magereport.com/redirect/hypernode
+https://www.magereport.com/static/ips.json
+https://www.magereport.com/static/ips.txt
+[aws-s3] - github-cloud.s3.amazonaws.com
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://static.hypernode.com/js/floatLabel.js
+[url] - [code-200] - https://static.hypernode.com/js/selectStyling.js
+https://github.com/join?return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3D82cae36f0e78da3f925b%26redirect_uri%3Dhttps%253A%252F%252Fwww.magereport.com%252Fcomplete%252Fgithub%252F%26response_type%3Dcode%26scope%3Duser%253Aemail%26state%3DV57zYm4g7N3QJ0HJEywwL1Tu2FNzY6iw&source=oauth
+[url] - [code-200] - https://github.githubassets.com/assets/high-contrast-cookie-74ae35aa09cc7c63.js
+[url] - [code-200] - https://github.githubassets.com/assets/settings-4200123b22153f3e.js
+[url] - [code-200] - https://github.githubassets.com/assets/sessions-effedf5b1d413e1c.js
+[url] - [code-200] - https://github.githubassets.com/assets/signup-80a4815341fd4091.js
+[url] - [code-200] - https://github.githubassets.com/assets/core-3be61a5fa7839e73.js

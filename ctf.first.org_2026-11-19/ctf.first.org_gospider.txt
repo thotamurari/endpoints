@@ -1,0 +1,16 @@
+https://ctf.first.org/admin
+https://ctf.first.org
+https://ctf.first.org/login?fallback=1
+https://ctf.first.org/login
+https://ctf.first.org/contributors
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://ctf.first.org/
+https://ctf.first.org/register
+[url] - [code-200] - https://cdn.cloud.ctfd.io/first/static/recaptcha.js?t=161a9448
+[url] - [code-200] - https://cdn.cloud.ctfd.io/first/themes/learning-theme/static/assets/page.1b85bc2f.js
+[url] - [code-200] - https://cdn.cloud.ctfd.io/first/themes/learning-theme/static/assets/color_mode_switcher.52334129.js
+https://ctf.first.org/login?next=%2Fchallenges%3F
+[url] - [code-200] - https://cdn.cloud.ctfd.io/first/themes/learning-theme/static/assets/index.b6be5691.js
+[url] - [code-200] - https://cdn.cloud.ctfd.io/first/static/recaptcha.js?t=4dc99f62
+https://ctf.first.org/reset_password
+https://ctf.first.org/tos

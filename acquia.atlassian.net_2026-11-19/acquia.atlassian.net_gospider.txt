@@ -1,0 +1,16 @@
+https://acquia.atlassian.net/
+https://acquia.atlassian.net/wiki/
+https://acquia.atlassian.net/sr/
+https://acquia.atlassian.net/si/
+https://acquia.atlassian.net/charts
+https://acquia.atlassian.net/secure/ConfigureReport.jspa
+https://acquia.atlassian.net/secure/ConfigureReport!default.jspa
+https://acquia.atlassian.net/secure/admin/
+https://acquia.atlassian.net/l/cx/
+https://acquia.atlassian.net/login
+https://acquia.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe064d7a1-07ac-4eb9-ace5-67fc64ac5826%26continue%3Dhttps%253A%252F%252Facquia.atlassian.net%252F&application=jira&orgId=c291b5j3-25ja-1ck7-jac8-95da91ja8649
+https://id.atlassian.com/logout?continue=https%3A%2F%2Facquia.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe064d7a1-07ac-4eb9-ace5-67fc64ac5826%26continue%3Dhttps%253A%252F%252Facquia.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=c291b5j3-25ja-1ck7-jac8-95da91ja8649
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe064d7a1-07ac-4eb9-ace5-67fc64ac5826%26continue%3Dhttps%253A%252F%252Facquia.atlassian.net&application=jira&orgId=c291b5j3-25ja-1ck7-jac8-95da91ja8649
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fe064d7a1-07ac-4eb9-ace5-67fc64ac5826%26continue%3Dhttps%253A%252F%252Facquia.atlassian.net%252Fwiki%252F&application=confluence&orgId=c291b5j3-25ja-1ck7-jac8-95da91ja8649

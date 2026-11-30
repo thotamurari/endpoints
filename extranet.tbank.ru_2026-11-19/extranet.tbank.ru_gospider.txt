@@ -1,0 +1,49 @@
+https://extranet.tbank.ru/Login?ReturnUrl=%2F
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/login.js?v=OIwMkR1U6uT0X3R1R4NF_wOpST3zHct4zXsI18J_sXM
+
+[url] - [code-200] - https://extranet.tbank.ru/js/statist/events/loginUserEvents.js
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/button-desktop.js
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/utils.js
+https://extranet.tbank.ru/ForgotPassword
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/messages.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Fuikit%2Flink
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/fieldErrors.js
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Futils.js
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2FLoginInput.js
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2FfieldErrors.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Fnotification
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fuikit%2Flink
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Fbutton-desktop.js
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Fmessages.js
+[url] - [code-200] - https://extranet.tbank.ru/js/statist/utils/sendAnalytics.js
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/LoginInput.js
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Fauth.js
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Futils%2FsendAnalytics.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Fnotification
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Fuikit%2Fclickable
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/auth.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Fbutton
+[url] - [code-200] - https://extranet.tbank.ru/js/statist/index.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fuikit%2Fclickable
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/forgotPassword.js?v=r3KljLSQT-4qSGThppVJLV78JTmnDXm-ZbsdVGV_D4k
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fimage%2Fx-icon
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Findex.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Fspinner
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Fspinner
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Fbutton
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftext%2Fcss
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Ftypography
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Ftransition
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Finput
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Finput-box
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Finput-box
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Ftypography
+https://extranet.tbank.ru/Login?ReturnUrl=%2Ftui%2Ftransition
+https://extranet.tbank.ru/Login
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Ftui%2Finput
+[url] - [code-200] - https://extranet.tbank.ru/Login?ReturnUrl=%2Fstatist-browser-client.js
+[url] - [code-200] - https://extranet.tbank.ru/js/statist/statist-browser-client.js
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fgateway%2Fv1%2Fevents
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fdist%2Fassets%2Fuikit%2Ficon
+https://extranet.tbank.ru/Login?ReturnUrl=%2Fuikit%2Ficon
+[url] - [code-200] - https://extranet.tbank.ru/dist/assets/index.js

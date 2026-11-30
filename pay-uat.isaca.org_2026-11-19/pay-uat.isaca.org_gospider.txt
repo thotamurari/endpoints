@@ -1,0 +1,12 @@
+https://pay-uat.isaca.org
+[url] - [code-200] - https://pay-uat.isaca.org/util/NLUtil.js?NS_VER=2026.2&minver=15&buildver=30046
+[url] - [code-200] - https://pay-uat.isaca.org/ui/jquery/jquery_isolation.js?NS_VER=2026.2&minver=15
+[url] - [code-200] - https://pay-uat.isaca.org/ui/jquery/jquery-3.5.1.min.js?NS_VER=2026.2&minver=15
+[url] - [code-200] - https://pay-uat.isaca.org/assets/help_service/3663278969.js?NS_VER=2026.2&minver=15
+
+https://pay-uat.isaca.org/core/help/fieldhelp.nl?
+https://pay-uat.isaca.org/core/help/admin/helpfieldeditform.nl?
+https://pay-uat.isaca.org/core/styles/pagestyles.nl?ct=-2&bglt=F2F4F6&bgmd=EDF1F7&bgdk=737A82&bgon=5C7499&bgoff=AFB5BF&bgbar=5C7499&tasktitletext=E4EAF4&crumbtext=C4C8CF&headertext=B5C1D5&ontab=FFFFFF&offtab=000000&text=000000&link=000000&bgbody=FFFFFF&bghead=FFFFFF&portlet=C0CAD9&portletlabel=000000&bgbutton=FFE599&bgrequiredfld=FFFFE5&font=Verdana%2CHelvetica%2Csans-serif&size_site_content=9pt&size_site_title=9pt&size=1.0&nlinputstyles=T&accessibility=F&appOnly=F&NS_VER=2026.2&minver=15
+https://pay-uat.isaca.org/core/media/previewmedia.nl?id=
+https://pay-uat.isaca.org/app/site/media/sitemedia.nl?id=
+https://pay-uat.isaca.org/app/crm/common/merge/previewtemplate.nl?id=

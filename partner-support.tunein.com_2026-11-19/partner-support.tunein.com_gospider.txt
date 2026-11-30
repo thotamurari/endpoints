@@ -1,0 +1,21 @@
+https://partner-support.tunein.com/
+https://partner-support.tunein.com/support/search
+https://partner-support.tunein.com/support/tickets/
+https://partner-support.tunein.com/support/login
+https://partner-support.tunein.com/support/login-verification
+https://partner-support.tunein.com/login/normal/
+https://partner-support.tunein.com/helpdesk/attachments
+https://partner-support.tunein.com/helpdesk/
+https://partner-support.tunein.com/public/tickets/
+https://partner-support.tunein.com/*/hit$
+https://partner-support.tunein.com/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+[url] - [code-200] - https://partner-support.tunein.com/assets/cdn/portal/scripts/locales/en.js
+https://partner-support.tunein.com/support/search/solutions
+[url] - [code-200] - https://partner-support.tunein.com/assets/cdn/portal/scripts/nonce.js
+https://partner-support.tunein.com/support/solutions
+[url] - [code-200] - https://partner-support.tunein.com/assets/cdn/portal/scripts/marketplace.js
+https://partner-support.tunein.com/support/solutions/151000218059
+https://partner-support.tunein.com/support/tickets/new
+[url] - [code-200] - https://partner-support.tunein.com/assets/cdn/portal/scripts/integrations.js
+https://partner-support.tunein.com/support/solutions/151000218720

@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=fc1e56de-8930-4da0-8da6-147249732eec&response_type=code&redirect_uri=https%3A%2F%2Fio.accenture.com%2Fapi%2Fauth%2FgetAToken&response_mode=query&state=UBJISG5K925T&scope=fc1e56de-8930-4da0-8da6-147249732eec%2Fuser_impersonation
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,100 @@
+https://crux.zendesk.com/children
+https://crux.zendesk.com/groups
+https://crux.zendesk.com/organizations
+https://crux.zendesk.com/requests
+https://crux.zendesk.com/registration
+https://crux.zendesk.com/plans
+https://crux.zendesk.com/accounts
+https://crux.zendesk.com/account
+https://crux.zendesk.com/proxy
+https://crux.zendesk.com/rules
+https://crux.zendesk.com/tags
+https://crux.zendesk.com/ticket_fields
+https://crux.zendesk.com/reports
+https://crux.zendesk.com/search
+https://crux.zendesk.com/slas
+https://crux.zendesk.com/integrations
+https://crux.zendesk.com/users
+https://crux.zendesk.com/suspended_tickets
+https://crux.zendesk.com/events
+https://crux.zendesk.com/console
+https://crux.zendesk.com/requests/*/satisfaction/
+https://crux.zendesk.com/hc/activity
+https://crux.zendesk.com/hc/change_language/
+https://crux.zendesk.com/hc/communities/public/topics/*?*filter=
+https://crux.zendesk.com/hc/communities/public/questions$
+https://crux.zendesk.com/hc/communities/public/questions?*filter=
+https://crux.zendesk.com/hc/communities/public/questions/unanswered
+https://crux.zendesk.com/hc/*/signin
+https://crux.zendesk.com/hc/requests/
+https://crux.zendesk.com/hc/*/requests/
+https://crux.zendesk.com/hc/*/requests/new
+https://crux.zendesk.com/hc/*/search
+https://crux.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://crux.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://crux.zendesk.com/access/normal
+https://crux.zendesk.com/access/sso_bypass
+https://crux.zendesk.com/access/unauthenticated
+https://crux.zendesk.com/theming
+https://crux.zendesk.com/knowledge
+https://crux.zendesk.com/access/
+https://crux.zendesk.com/auth/
+https://crux.zendesk.com/cdn-cgi/
+https://crux.zendesk.com/tickets
+https://crux.zendesk.com
+https://crux.zendesk.com/agent/admin/ticket_fields
+https://crux.zendesk.com/auth/v3/signin?role=end_user
+https://crux.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrux.zendesk.com%2Forganizations&role=end_user
+https://crux.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcrux.zendesk.com&auth_origin=360001276992%2Cfalse%2Ctrue&brand_id=360001276992&locale=1&return_to=https%3A%2F%2Fcrux.zendesk.com%2F&theme=hc
+https://crux.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrux.zendesk.com%2Ftags&role=end_user
+https://sso.cruxinformatics.com/app/zendesk/exkknnv20bcOX9x6q5d6/sso/saml?RelayState=https%3A%2F%2Fcrux.zendesk.com%2Freports&brand_id=360001276992&SAMLRequest=fZHNTsMwEITvfQrLdydxUqXBalJFrZAiFYRa4MDNOBs1wj%2FF65TC06MGKpVD%0Aue7Op9mdmS%2BORpMDeOydLSmPErqoJnOURu9FPYSd3cD7ABjI0WiLYlyUdPBW%0AOIk9CisNoAhKbOu7tUijROy9C045TS%2BQ%2FwmJCD70zlLSrEp6AjwrOsVzmL6y%0ATCYpm2bpjBVdW7BCcdnmKuVdpihpEAdoLAZpQ0nTJM0Z54zfPCYzwXOR5S%2BU%0APJ%2B%2FS6OEkvpstnQWBwN%2BC%2F7QK3jarEu6C2GPIo6VH47RF9gW8C1SzsRSKUCM%0AT6fRaoxHjNa%2BuobM40vVb6L30kCzenC6V5%2Bk1tp9LD3IACUNfgBKbp03MlxP%0Ai0d8nPQt60apACN7XbetB0QaVz%2Buf6urJt8%3D%0A
+https://sso.cruxinformatics.com/app/zendesk/exkknnv20bcOX9x6q5d6/sso/saml?RelayState=https%3A%2F%2Fcrux.zendesk.com%2Ftickets&brand_id=360001276992&SAMLRequest=fZFLT8MwEITv%2FRWW707itCTEalJFrZAiFYTK48DNcRY1wo%2FidUrh16MGKpVD%0Aue7Op9mdmS8ORpM9eOydLSmPErqoJnOURu9EPYSt3cD7ABjIwWiLYlyUdPBW%0AOIk9CisNoAhKPNS3a5FGidh5F5xymp4h%2FxMSEXzonaWkWZX0CHjGISuygl%2Bx%0ArpXAZnzWsXZ63bEkzzJoVZG3bU5JgzhAYzFIG0qaJmnGOGe8eExywTMxzV4o%0AeT59l0YJJfXJbOksDgb8A%2Fh9r%2BBpsy7pNoQdijhWfjhEX2A7wLdIORNLpQAx%0APp5GqzEeMVr76hIyj89Vv4neSQPN6t7pXn2SWmv3sfQgA5Q0%2BAEouXHeyHA5%0ALR7xcdJ37HWUCjCy13XXeUCkcfXj%2Bre6avIN%0A
+https://crux.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrux.zendesk.com%2Fsuspended_tickets&role=end_user
+https://crux.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrux.zendesk.com%2Fusers&role=end_user
+https://crux.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrux.zendesk.com%2Frules&role=end_user
+https://crux.zendesk.com/hc/favicon
+https://crux.zendesk.com/auth/v3/signin?brand_id=360001276992&return_to=https%3A%2F%2Fcrux.zendesk.com%2Ftheming&role=end_user
+https://crux.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://crux.zendesk.com/auth/v3/register?brand_id=360001276992&return_to=null&locale=en-us
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+https://sso.cruxinformatics.com/app/zendesk/exkknnv20bcOX9x6q5d6/sso/saml?RelayState=https%3A%2F%2Fcrux.zendesk.com&brand_id=360001276992&SAMLRequest=fZFLT8MwEITv%2FRWW707ipI%2FEalJFrZAiFYRa4MDNcrZqhB%2FF65TCr0cNVCqH%0Act2dT7M7M1%2BcjCZH8Ng5W1IeJXRRjeYojT6Iug97u4H3HjCQk9EWxbAoae%2Bt%0AcBI7FFYaQBGU2Nb3a5FGiTh4F5xyml4h%2FxMSEXzonKWkWZX0DHg2TtICdu2E%0AzWYpsHE2TVheTHYs57kaz4pskuUpJQ1iD43FIG0oaZqkU8Y548VTMhN8KrLi%0AlZKXy3dplFBSX8yWzmJvwG%2FBHzsFz5t1SfchHFDEsfL9KfoC2wK%2BRcqZWCoF%0AiPH5NFoN8YjB2le3kHl8rfpN9EEaaFaPTnfqk9Rau4%2BlBxmgpMH3QMmd80aG%0A22nxiA%2BTrmW7QSrAyE7XbesBkcbVj%2Bvf6qrRNw%3D%3D%0A
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://crux.zendesk.com/auth/v3/password/forgot?brand_id=360001276992&return_to=null&locale=en-us
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://crux.zendesk.com/api/v2/users/me.json
+https://crux.zendesk.com/access/login
+https://crux.zendesk.com/auth/v3/password/forgot
+https://crux.zendesk.com/mobile/redirect
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+https://crux.zendesk.com/auth/v3/api/v1/login/magic
+https://crux.zendesk.com/auth/v3/_next/
+https://crux.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://crux.zendesk.com/auth/v3/signin
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://crux.zendesk.com/auth/v3/_next/image
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://crux.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://crux.zendesk.com/mobile/switcher?is_mobile=false
+https://crux.zendesk.com/
+https://crux.zendesk.com/auth/v3/api/v1/password/forgot
+https://crux.zendesk.com/auth/v3/register
+https://crux.zendesk.com/password/validate_password
+https://crux.zendesk.com/404
+https://crux.zendesk.com/_next/image
+https://crux.zendesk.com/#?
+https://crux.zendesk.com/500

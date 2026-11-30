@@ -1,0 +1,35 @@
+https://ch.tudelft.nl/wp-admin/
+https://ch.tudelft.nl/wp-admin/admin-ajax.php
+https://ch.tudelft.nl
+https://login.ch.tudelft.nl/realms/wisvch/protocol/openid-connect/auth?response_type=code&scope=email%20profile%20openid&client_id=ch-tudelft-nl&state=91f6e628b563b9526e5b5d0a91c60ed4&redirect_uri=https%3A%2F%2Fch.tudelft.nl%2Fwp-admin%2Fadmin-ajax.php%3Faction%3Dopenid-connect-authorize&nonce=66bbf0a7d749a474f02b28a1c654e81c
+https://login.ch.tudelft.nl/realms/wisvch/protocol/openid-connect/auth?response_type=code&scope=email%20profile%20openid&client_id=ch-tudelft-nl&state=1b9e0ba6888de4e8ac9904b94f4f3e62&redirect_uri=https%3A%2F%2Fch.tudelft.nl%2Fwp-admin%2Fadmin-ajax.php%3Faction%3Dopenid-connect-authorize&nonce=87140c68c22198013f21317ecc65ecb3
+[url] - [code-200] - https://ch.tudelft.nl/wp-content/themes/rechallenge/assets/js/scripts.min.js
+[url] - [code-200] - https://ch.tudelft.nl/wp-content/plugins/photo-gallery/js/jquery.lazy.min.js
+[url] - [code-200] - https://ch.tudelft.nl/wp-content/plugins/photo-gallery/js/jquery.lazy.js
+https://ch.tudelft.nl/wp-json/
+[url] - [code-200] - https://ch.tudelft.nl/wp-content/themes/rechallenge/assets/js/scripts.js
+[url] - [code-200] - https://ch.tudelft.nl/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.min.js
+https://login.ch.tudelft.nl/realms/wisvch/broker/surfconext/login?client_id=ch-tudelft-nl&tab_id=5nyx_pYP8wE&client_data=eyJydSI6Imh0dHBzOi8vY2gudHVkZWxmdC5ubC93cC1hZG1pbi9hZG1pbi1hamF4LnBocD9hY3Rpb249b3BlbmlkLWNvbm5lY3QtYXV0aG9yaXplIiwicnQiOiJjb2RlIiwic3QiOiI5MWY2ZTYyOGI1NjNiOTUyNmU1YjVkMGE5MWM2MGVkNCJ9&session_code=pJ4IhYJSA17juMyLHOGSZp9_c3SAXL5dtA0aD70Htq0
+[url] - [code-200] - https://login.ch.tudelft.nl/resources/5ewx8/login/chtheme/js/passwordVisibility.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.js
+https://ch.tudelft.nl/wp-json/wp/v2/pages/21
+https://login.ch.tudelft.nl/realms/wisvch/broker/google/login?client_id=ch-tudelft-nl&tab_id=5nyx_pYP8wE&client_data=eyJydSI6Imh0dHBzOi8vY2gudHVkZWxmdC5ubC93cC1hZG1pbi9hZG1pbi1hamF4LnBocD9hY3Rpb249b3BlbmlkLWNvbm5lY3QtYXV0aG9yaXplIiwicnQiOiJjb2RlIiwic3QiOiI5MWY2ZTYyOGI1NjNiOTUyNmU1YjVkMGE5MWM2MGVkNCJ9&session_code=pJ4IhYJSA17juMyLHOGSZp9_c3SAXL5dtA0aD70Htq0
+
+https://login.ch.tudelft.nl/realms/wisvch/broker/surfconext/login?client_id=ch-tudelft-nl&tab_id=BDu22fPL3-4&client_data=eyJydSI6Imh0dHBzOi8vY2gudHVkZWxmdC5ubC93cC1hZG1pbi9hZG1pbi1hamF4LnBocD9hY3Rpb249b3BlbmlkLWNvbm5lY3QtYXV0aG9yaXplIiwicnQiOiJjb2RlIiwic3QiOiIxYjllMGJhNjg4OGRlNGU4YWM5OTA0Yjk0ZjRmM2U2MiJ9&session_code=iuxi0w9tNkJmP8zUw6wW3z77olIIKDJAVvLkp6gUqS0
+https://ch.tudelft.nl/activities/event/2026/in-house-day-nebius-2/
+https://login.ch.tudelft.nl/realms/wisvch/broker/google/login?client_id=ch-tudelft-nl&tab_id=BDu22fPL3-4&client_data=eyJydSI6Imh0dHBzOi8vY2gudHVkZWxmdC5ubC93cC1hZG1pbi9hZG1pbi1hamF4LnBocD9hY3Rpb249b3BlbmlkLWNvbm5lY3QtYXV0aG9yaXplIiwicnQiOiJjb2RlIiwic3QiOiIxYjllMGJhNjg4OGRlNGU4YWM5OTA0Yjk0ZjRmM2U2MiJ9&session_code=iuxi0w9tNkJmP8zUw6wW3z77olIIKDJAVvLkp6gUqS0
+https://ch.tudelft.nl/activities/event/2026/lustrum-beer-tasting/
+https://ch.tudelft.nl/association/news/lustrum-14-highlight-week-1%f0%9f%9f%a9%f0%9f%9f%aa/
+https://ch.tudelft.nl/privacy-statement/
+https://ch.tudelft.nl/association/news/
+[url] - [code-200] - https://ch.tudelft.nl/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.js
+https://ch.tudelft.nl/media/machazine/
+https://ch.tudelft.nl/association/news/signups-are-open-for-dapc-2026/
+https://ch.tudelft.nl/association/about/
+https://ch.tudelft.nl/activities/event/2026/lunch-lecture-mathematics-20/
+https://ch.tudelft.nl/education/general-information/
+https://ch.tudelft.nl/association/news/70th-board-installed/
+https://ch.tudelft.nl/association/news/new-tutoring-system-by-students-for-students/
+https://ch.tudelft.nl/media/photos/
+https://ch.tudelft.nl/career/companies/technolution/

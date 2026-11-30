@@ -1,0 +1,83 @@
+https://mongodb.com/community/forums/
+https://mongodb.com/community/forums/auth/
+https://mongodb.com/community/forums/assets/browser-update*.js
+https://mongodb.com/community/forums/email/
+https://mongodb.com/community/forums/session
+https://mongodb.com/community/forums/session/
+https://mongodb.com/community/forums/admin
+https://mongodb.com/community/forums/admin/
+https://mongodb.com/community/forums/user-api-key
+https://mongodb.com/community/forums/user-api-key/
+https://mongodb.com/community/forums/*?api_key*
+https://mongodb.com/community/forums/*?*api_key*
+https://mongodb.com/company/blog/search
+https://mongodb.com/misc/
+https://mongodb.com/profiles/
+https://mongodb.com/u/
+https://mongodb.com/community/forums/g/
+https://mongodb.com/community/forums/u/
+https://mongodb.com/community/forums/user_avatar/
+https://mongodb.com/admin/*
+https://mongodb.com/data/*
+https://mongodb.com/comment/reply/
+https://mongodb.com/filter/tips/
+https://mongodb.com/node/add/
+https://mongodb.com/search/
+https://mongodb.com/search
+https://mongodb.com/user/register/
+https://mongodb.com/user/password/
+https://mongodb.com/user/login/
+https://mongodb.com/user/logout/
+https://mongodb.com/lp/p/*
+https://mongodb.com/lp/s/*
+https://mongodb.com/lp/d/*
+https://mongodb.com/thank-you/*
+https://mongodb.com/link/*
+https://mongodb.com/docs/*.epub
+https://mongodb.com/docs/*.pdf
+https://mongodb.com/docs/atlas/app-services/
+https://mongodb.com/*?quicktabs_*
+https://mongodb.com/*&quicktabs_*
+https://mongodb.com/*?qt-view_*
+https://mongodb.com/*&qt-view_*
+https://mongodb.com/field-collection/*
+https://mongodb.com/tags/*
+https://mongodb.com/taxonomy/term/*
+https://mongodb.com/?q=admin/
+https://mongodb.com/?q=comment/reply/
+https://mongodb.com/?q=filter/tips/
+https://mongodb.com/?q=node/add/
+https://mongodb.com/?q=search/
+https://mongodb.com/?q=user/password/
+https://mongodb.com/?q=user/register/
+https://mongodb.com/?q=user/login/
+https://mongodb.com/?q=user/logout/
+https://mongodb.com/commercialsupport/
+https://mongodb.com/partners/referral-federal
+https://mongodb.com/customer-evaluation-downloads-development-versions
+https://mongodb.com/docs/meta/
+https://mongodb.com/docs/site-search/
+https://mongodb.com/docs/openapi/
+https://mongodb.com/docs-qa*
+https://mongodb.com/devcenter-uat*
+https://mongodb.com/lp/internal/cheq-ppc-invalid-users*
+https://mongodb.com/.well-known/security.txt
+https://www.mongodb.com/search
+https://www.mongodb.com/docs/atlas/app-services/
+https://www.mongodb.com/
+https://www.mongodb.com/company/blog/search
+https://www.mongodb.com/docs/meta/
+[aws-s3] - //s3.amazonaws.com/info-mongodb-com
+https://www.mongodb.com/docs/site-search/
+[url] - [code-200] - https://static.mongodb.com/com/import-run.CNvsBh4-.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/smoothscroll-polyfill@0.4.4/dist/smoothscroll.js
+https://webimages.mongodb.com
+[url] - [code-200] - https://static.mongodb.com/com/mdb-components.h62CufgH.js
+https://static.mongodb.com
+https://webassets.mongodb.com
+https://static.mongodb.com/com/bootstrap-site.DvLlOZsL.js
+[url] - [code-200] - https://assets.contentstack.io/v3/assets/bltc03a8f2cab1a9ccd/blt02ad98b21e41896e/at.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js
+
+https://static.mongodb.com/com/dynamic/node.YkF8fQDX.js
+[url] - [code-200] - https://static.mongodb.com/com/report-error.DH_ArOHb.js

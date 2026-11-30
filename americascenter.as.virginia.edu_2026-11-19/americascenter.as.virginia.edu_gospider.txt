@@ -1,0 +1,200 @@
+https://americascenter.as.virginia.edu/core/*.css$
+https://americascenter.as.virginia.edu/core/*.css?
+https://americascenter.as.virginia.edu/core/*.js$
+https://americascenter.as.virginia.edu/core/*.js?
+https://americascenter.as.virginia.edu/core/*.avif
+https://americascenter.as.virginia.edu/core/*.gif
+https://americascenter.as.virginia.edu/core/*.jpg
+https://americascenter.as.virginia.edu/core/*.jpeg
+https://americascenter.as.virginia.edu/core/*.png
+https://americascenter.as.virginia.edu/core/*.svg
+https://americascenter.as.virginia.edu/core/*.webp
+https://americascenter.as.virginia.edu/profiles/*.css$
+https://americascenter.as.virginia.edu/profiles/*.css?
+https://americascenter.as.virginia.edu/profiles/*.js$
+https://americascenter.as.virginia.edu/profiles/*.js?
+https://americascenter.as.virginia.edu/profiles/*.avif
+https://americascenter.as.virginia.edu/profiles/*.gif
+https://americascenter.as.virginia.edu/profiles/*.jpg
+https://americascenter.as.virginia.edu/profiles/*.jpeg
+https://americascenter.as.virginia.edu/profiles/*.png
+https://americascenter.as.virginia.edu/profiles/*.svg
+https://americascenter.as.virginia.edu/profiles/*.webp
+https://americascenter.as.virginia.edu/core/
+https://americascenter.as.virginia.edu/profiles/
+https://americascenter.as.virginia.edu/README.md
+https://americascenter.as.virginia.edu/composer/Metapackage/README.txt
+https://americascenter.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://americascenter.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://americascenter.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://americascenter.as.virginia.edu/composer/Template/README.txt
+https://americascenter.as.virginia.edu/modules/README.txt
+https://americascenter.as.virginia.edu/sites/README.txt
+https://americascenter.as.virginia.edu/themes/README.txt
+https://americascenter.as.virginia.edu/admin/
+https://americascenter.as.virginia.edu/comment/reply/
+https://americascenter.as.virginia.edu/filter/tips
+https://americascenter.as.virginia.edu/node/add/
+https://americascenter.as.virginia.edu/search/
+https://americascenter.as.virginia.edu/search?
+https://americascenter.as.virginia.edu/user/register
+https://americascenter.as.virginia.edu/user/password
+https://americascenter.as.virginia.edu/user/login
+https://americascenter.as.virginia.edu/user/logout
+https://americascenter.as.virginia.edu/media/oembed
+https://americascenter.as.virginia.edu/*/media/oembed
+https://americascenter.as.virginia.edu/index.php/admin/
+https://americascenter.as.virginia.edu/index.php/comment/reply/
+https://americascenter.as.virginia.edu/index.php/filter/tips
+https://americascenter.as.virginia.edu/index.php/node/add/
+https://americascenter.as.virginia.edu/index.php/search/
+https://americascenter.as.virginia.edu/index.php/search?
+https://americascenter.as.virginia.edu/index.php/user/password
+https://americascenter.as.virginia.edu/index.php/user/register
+https://americascenter.as.virginia.edu/index.php/user/login
+https://americascenter.as.virginia.edu/index.php/user/logout
+https://americascenter.as.virginia.edu/index.php/media/oembed
+https://americascenter.as.virginia.edu/index.php/*/media/oembed
+https://americascenter.as.virginia.edu
+https://americascenter.as.virginia.edu/
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?tolxxp
+https://americascenter.as.virginia.edu/people
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/position.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+https://americascenter.as.virginia.edu/associated-faculty-region
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/custom/global_theme/lib/js/superfish-megamenu.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/drupal-superfish/superfish.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/custom/global_theme/lib/js/superfish.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/custom/global_theme/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/custom/global_theme/lib/js/accordion-submenu.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/custom/global_theme/lib/js/eyebrow-search.js?v=11.4.11
+https://americascenter.as.virginia.edu/graduate-fellowships
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/drupal-superfish/supersubs.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/drupal-superfish/supposition.js?tolxxp
+https://americascenter.as.virginia.edu/events
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/superfish/js/superfish.js?v=2.0
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/drupal-superfish/jquery.hoverIntent.minified.js?tolxxp
+https://americascenter.as.virginia.edu/programs
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/libraries/drupal-superfish/sfsmallscreen.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+https://americascenter.as.virginia.edu/news
+https://americascenter.as.virginia.edu/workshops
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/dist/js/accent.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/themes/claro/js/messages.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/dist/js/init.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.core.umd.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/themes/claro/js/ajax.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.dom.umd.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/gin_login/dist/js/wallpaper.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/dist/js/sticky.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/dist/js/tooltip.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/themes/contrib/gin/dist/js/messages.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/google_tag/js/gtm.js
+https://americascenter.as.virginia.edu/people/ricardo-padron
+https://americascenter.as.virginia.edu/people/matthew-hedstrom
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/base/io/bio.min.js?tolxxp
+https://americascenter.as.virginia.edu/people/jorge-secada
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.once.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/modules/views/js/ajax_view.js?v=11.4.11
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/modules/views/js/base.js?v=11.4.11
+https://americascenter.as.virginia.edu/people/brian-p-owensby
+https://americascenter.as.virginia.edu/people/tamara-walker
+https://americascenter.as.virginia.edu/people/lisa-goff
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.sanitizer.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/base/blazy.drupal.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.viewport.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.dom.min.js?tolxxp
+https://americascenter.as.virginia.edu/people/sandhya-shukla
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/blazy.compat.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.observer.min.js?tolxxp
+https://americascenter.as.virginia.edu/people/fernando-opere
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.xlazy.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/jquery.form.js?v=4.3.0
+https://americascenter.as.virginia.edu/people/george-mentore
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/base/io/bio.ajax.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/base/io/bio.media.min.js?tolxxp
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/dblazy.min.js?tolxxp
+https://americascenter.as.virginia.edu/people/jennifer-bair
+https://americascenter.as.virginia.edu/people/herbert-braun
+https://americascenter.as.virginia.edu/people/carmen-lamas
+https://americascenter.as.virginia.edu/people/marlene-daut
+https://americascenter.as.virginia.edu/people/jalane-schmidt
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.dataset.min.js?tolxxp
+https://americascenter.as.virginia.edu/people/anna-brickhouse
+https://americascenter.as.virginia.edu/people/carmenita-higginbotham
+https://americascenter.as.virginia.edu/people/jennifer-greeson
+https://americascenter.as.virginia.edu/people/sylvia-chong
+https://americascenter.as.virginia.edu/people/lawrie-balfour
+https://americascenter.as.virginia.edu/people/jack-hamilton
+https://americascenter.as.virginia.edu/people/maria-ines-lagos
+https://americascenter.as.virginia.edu/people/mark-sicoli
+[url] - [code-200] - https://americascenter.as.virginia.edu/modules/contrib/blazy/js/base/blazy.base.min.js?tolxxp
+https://americascenter.as.virginia.edu/people/milton-vickerman
+https://americascenter.as.virginia.edu/people/david-singerman
+https://americascenter.as.virginia.edu/people/jessica-sewell
+https://americascenter.as.virginia.edu/people/charlotte-rogers
+[url] - [code-200] - https://americascenter.as.virginia.edu/core/misc/tableresponsive.js?v=11.4.11
+https://americascenter.as.virginia.edu/people/gustavo-pellon
+https://americascenter.as.virginia.edu/people/ashley-m-williams
+https://americascenter.as.virginia.edu/people/nichole-m-flores
+https://americascenter.as.virginia.edu/events?calendar_timestamp=1790827200&previous=1790827200&current=1794891600&next=1796101200&date_format=custom&date_pattern=F&use_previous_next=0&display_reset=0&pager_type=calendar_month
+https://americascenter.as.virginia.edu/people/allison-bigelow
+https://americascenter.as.virginia.edu/people/eli-carter
+https://americascenter.as.virginia.edu/people/anne-garland-mahler
+https://americascenter.as.virginia.edu/events?calendar_timestamp=1796101200&previous=1790827200&current=1794891600&next=1796101200&date_format=custom&date_pattern=F&use_previous_next=0&display_reset=0&pager_type=calendar_month
+https://americascenter.as.virginia.edu/people/thomas-klubock
+https://americascenter.as.virginia.edu/people/camilla-fojas
+https://americascenter.as.virginia.edu/people/daniel-gingerich
+https://americascenter.as.virginia.edu/people/grace-hale
+https://americascenter.as.virginia.edu/people/herman-schwartz
+https://americascenter.as.virginia.edu/people/vivian-thomson
+https://americascenter.as.virginia.edu/events?calendar_timestamp=1793505600&previous=1788235200&current=1790827200&next=1793505600&date_format=custom&date_pattern=F&use_previous_next=0&display_reset=0&pager_type=calendar_month
+https://americascenter.as.virginia.edu/events?calendar_timestamp=1798779600&previous=1793505600&current=1796101200&next=1798779600&date_format=custom&date_pattern=F&use_previous_next=0&display_reset=0&pager_type=calendar_month
+https://americascenter.as.virginia.edu/events?calendar_timestamp=1788235200&previous=1788235200&current=1790827200&next=1793505600&date_format=custom&date_pattern=F&use_previous_next=0&display_reset=0&pager_type=calendar_month
+https://americascenter.as.virginia.edu/events?calendar_timestamp=1793505600&previous=1793505600&current=1796101200&next=1798779600&date_format=custom&date_pattern=F&use_previous_next=0&display_reset=0&pager_type=calendar_month

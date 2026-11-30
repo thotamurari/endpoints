@@ -1,0 +1,10 @@
+https://security.cake.com
+https://security.cake.com/content/site.webmanifest
+[url] - [code-200] - https://security.cake.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://code.jquery.com/jquery-2.1.1.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-2.1.1.js
+https://security.cake.com/
+[url] - [code-200] - https://security.cake.com/js/vendor/select2.min.js
+https://security.cake.com/js/bundle.min.170b4f39c1e1d2a29e5697a84d3bf95c94d78aa1f7fe9c120ba220f6309d7c22251e2bc4f2136bade4a881930aa752bfc425ccf6733d8a0de41f54461e03c105.js
+[url] - [code-200] - https://security.cake.com/js/vendor/dropzone.js

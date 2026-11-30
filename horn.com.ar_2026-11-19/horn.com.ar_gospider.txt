@@ -1,0 +1,109 @@
+https://horn.com.ar/cgi-bin/
+https://horn.com.ar/admin/
+https://horn.com.ar/*.sql$
+https://horn.com.ar/*?
+https://horn.com.ar/?s=
+https://horn.com.ar/search
+https://horn.com.ar/trackback
+https://horn.com.ar/*trackback
+https://horn.com.ar/*trackback*
+https://horn.com.ar/*/trackback
+https://horn.com.ar/*.js$
+https://horn.com.ar/*.css$
+https://horn.com.ar/xmlrpc.php
+https://horn.com.ar/wp-admin/
+https://horn.com.ar/wp-includes/
+https://horn.com.ar/wp-content/plugins/
+https://horn.com.ar/wp-content/cache/
+https://horn.com.ar/wp-content/themes/
+https://horn.com.ar/*/xmlrpc.php
+https://horn.com.ar/*/wp-admin/
+https://horn.com.ar/*/wp-includes/
+https://horn.com.ar/*/wp-content/plugins/
+https://horn.com.ar/*/wp-content/cache/
+https://horn.com.ar/*/wp-content/themes/
+https://horn.com.ar/administrator/
+https://horn.com.ar/bin/
+https://horn.com.ar/cache/
+https://horn.com.ar/cli/
+https://horn.com.ar/components/
+https://horn.com.ar/images/
+https://horn.com.ar/includes/
+https://horn.com.ar/installation/
+https://horn.com.ar/language/
+https://horn.com.ar/layouts/
+https://horn.com.ar/libraries/
+https://horn.com.ar/logs/
+https://horn.com.ar/media/
+https://horn.com.ar/modules/
+https://horn.com.ar/plugins/
+https://horn.com.ar/templates/
+https://horn.com.ar/tmp/
+https://horn.com.ar/*/administrator/
+https://horn.com.ar/*/bin/
+https://horn.com.ar/*/cache/
+https://horn.com.ar/*/cli/
+https://horn.com.ar/*/components/
+https://horn.com.ar/*/images/
+https://horn.com.ar/*/includes/
+https://horn.com.ar/*/installation/
+https://horn.com.ar/*/language/
+https://horn.com.ar/*/layouts/
+https://horn.com.ar/*/libraries/
+https://horn.com.ar/*/logs/
+https://horn.com.ar/*/media/
+https://horn.com.ar/*/modules/
+https://horn.com.ar/*/plugins/
+https://horn.com.ar/*/templates/
+https://horn.com.ar/*/tmp/
+https://horn.com.ar
+[url] - [code-200] - https://horn.com.ar/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+https://join.chat/es/powered/?utm_medium=widget&utm_source=horn.com.ar
+[url] - [code-200] - https://horn.com.ar/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.5
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/bootstrap/js/popper.min.js
+[url] - [code-200] - https://horn.com.ar/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/bootstrap/js/bootstrap.min.js
+[url] - [code-200] - https://horn.com.ar/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://horn.com.ar/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/bootstrap/js/bootstrap.js
+[url] - [code-200] - https://horn.com.ar/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.5
+[url] - [code-200] - https://horn.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=6.4.4
+[url] - [code-200] - https://horn.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.js?ver=6.4.4
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/owl-carousel/owl.carousel.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/magnific-popup/magnific-popup.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/bootstrap-select/bootstrap-select.min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/bootstrap-touchspin/jquery.bootstrap-touchspin.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/counter/counterup.min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/imagesloaded/imagesloaded.js
+https://www.horn.com.ar/clientes/
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/counter/waypoints-min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/jquery.min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/dz.carousel.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/masonry/masonry.filter.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/dz.ajax.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/masonry/masonry-3.1.4.js
+https://horn.com.ar/politica-de-privacidad/
+https://horn.com.ar/feed/
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/custom.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/jquery.themepunch.tools.min.js
+https://horn.com.ar/ficha-tecnica/
+
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/extensions/revolution.extension.parallax.min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/extensions/revolution.extension.carousel.min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/dz.carousel.min.js
+https://horn.com.ar/tipos/nova/
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/extensions/revolution.extension.video.min.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/coming-soon.js
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/custom.min.js
+https://horn.com.ar/iso-9001/
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/extensions/revolution.extension.navigation.min.js
+https://horn.com.ar/comments/feed/
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/extensions/revolution.extension.actions.min.js
+https://horn.com.ar/wp-json/wp/v2/pages/1871
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/js/map-script.js
+https://horn.com.ar/xmlrpc.php?rsd
+https://horn.com.ar/producto/duna/
+https://horn.com.ar/producto/cosmos/
+https://horn.com.ar/
+[url] - [code-200] - https://horn.com.ar/wp-content/themes/horn/plugins/revolution/revolution/js/extensions/revolution.extension.kenburn.min.js
+https://horn.com.ar/politica-de-calidad/

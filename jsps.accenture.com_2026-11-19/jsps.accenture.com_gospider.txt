@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/authorize?client_id=b12e0716-7ca8-4836-acf9-744b4f9e9d1d&response_type=id_token+code&redirect_uri=https://jsps.accenture.com/staffing/secure/landingPage&response_mode=form_post&scope=openid&state=58aaafa7-212c-4f70-ab16-4135760a3667&nonce=431855e1-c52a-47b8-a435-6be7a8e0516f
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

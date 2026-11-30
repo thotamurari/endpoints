@@ -1,0 +1,98 @@
+https://bc.com.tw/wp-login.php
+https://bc.com.tw/wp-signup.php
+https://bc.com.tw/press-this.php
+https://bc.com.tw/remote-login.php
+https://bc.com.tw/activate/
+https://bc.com.tw/cgi-bin/
+https://bc.com.tw/mshots/v1/
+https://bc.com.tw/next/
+https://bc.com.tw/old/
+https://bc.com.tw/public.api/
+https://bc.com.tw/z/j/
+https://bc.com.tw/z/c/
+https://bc.com.tw/stats/
+https://bc.com.tw/dh_
+https://bc.com.tw/wp-admin/
+https://bc.com.tw/wp-includes/
+https://bc.com.tw/tag/
+https://bc.com.tw/wp-content/b
+https://bc.com.tw/wp-content/p
+https://bc.com.tw/trackback/
+https://bc.com.tw/*?*
+https://bc.com.tw/*/trackback
+https://bc.com.tw/search
+https://bc.com.tw/?s=
+https://bc.com.tw/wp-admin/admin-ajax.php
+https://bc.com.tw/*.php$
+https://bc.com.tw/*.js$
+https://bc.com.tw/*.inc$
+https://bc.com.tw/*.css$
+https://bc.com.tw/*.gz$
+https://bc.com.tw/*.cgi$
+https://bc.com.tw/*.wmv$
+https://bc.com.tw/*.png$
+https://bc.com.tw/*.gif$
+https://bc.com.tw/*.jpg$
+https://bc.com.tw/*.xhtml$
+https://bc.com.tw/*.php*
+https://bc.com.tw/*/trackback*
+https://bc.com.tw/z/
+https://bc.com.tw/wp-*
+https://bc.com.tw/wp-content/uploads/
+https://bc.com.tw/uploads/
+https://bc.com.tw/*
+https://bc.com.tw/about/
+https://bc.com.tw/contact/
+https://bc.com.tw/wp-content/
+https://bc.com.tw/manual/*
+https://bc.com.tw/docs/*
+https://bc.com.tw/
+https://www.bc.com.tw/
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LfG1sMUAAAAAOfQXv1EPYFI8oEP5Ly_g5FJjT5t&hl=en&ver=7.6.2
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://bc.com.tw/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/wp-util.min.js?ver=7.1.5
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.bc.com.tw/wp-content/plugins/google-analyticator/external-tracking.min.js?ver=6.5.7
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.bc.com.tw/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://www.bc.com.tw/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://www.bc.com.tw/wp-admin/js/password-strength-meter.js?ver=7.1.5
+[url] - [code-200] - https://www.bc.com.tw/wp-content/plugins/advanced-nocaptcha-recaptcha/includes/methods/js/c4wp-v3.js?ver=7.6.2
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://www.bc.com.tw/wp-admin/js/user-profile.min.js?ver=7.1.5
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.bc.com.tw/wp-content/plugins/google-analyticator/external-tracking.js?ver=6.5.7
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/underscore.min.js?ver=1.13.8
+https://www.bc.com.tw/wp-login.php?action=register
+[url] - [code-200] - https://www.bc.com.tw/wp-includes/js/wp-tooltip.js?ver=7.1.5
+https://www.bc.com.tw/baker%e8%84%ab%e9%89%a4%e5%99%a8/
+https://www.bc.com.tw/jackall-anchovymetal-type-lll-%e9%95%b7%e6%9d%bfsj-%e6%85%a2%e9%80%9f%e9%90%b5%e6%9d%bf/
+https://www.bc.com.tw/palms-sea-rapture-%e9%90%b5%e6%9d%bf%e7%ab%bf/
+https://www.bc.com.tw/wp-login.php?action=lostpassword
+https://www.bc.com.tw
+https://www.bc.com.tw/feed/
+https://www.bc.com.tw/comments/feed/
+https://www.bc.com.tw/category/%e8%b7%af%e4%ba%9e%e5%b0%88%e8%b3%a3%e5%8d%80/%e6%b5%b7%e6%b0%b4%e8%b7%af%e4%ba%9e%e5%8d%80%e2%85%a1/
+https://www.bc.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.bc.com.tw%2F
+[url] - [code-200] - https://www.bc.com.tw/wp-content/plugins/lightbox-plus/js/jquery.colorbox.1.5.9-min.js?ver=1.5.9
+https://www.bc.com.tw/xmlrpc.php?rsd
+https://www.bc.com.tw/contact-us/
+[url] - [code-200] - https://www.bc.com.tw/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+https://www.bc.com.tw/forum/
+https://www.bc.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.bc.com.tw%2F&format=xml
+[url] - [code-200] - https://stats.wp.com/e-202647.js

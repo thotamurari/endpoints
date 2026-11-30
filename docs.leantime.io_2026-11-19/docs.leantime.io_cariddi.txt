@@ -1,0 +1,8 @@
+https://docs.leantime.io/robots.txt
+https://docs.leantime.io/sitemap.xml
+https://docs.leantime.io/
+https://docs.leantime.io/apple-touch-icon.png
+https://docs.leantime.io/favicon.ico
+[ txt ] https://docs.leantime.io/robots.txt matched!
+[ xml ] https://docs.leantime.io/sitemap.xml matched!
+[ HTML comment ] <!-- Google tag (gtag.js) --> in https://docs.leantime.io/robots.txt

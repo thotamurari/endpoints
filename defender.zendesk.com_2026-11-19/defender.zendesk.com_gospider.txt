@@ -1,0 +1,130 @@
+https://defender.zendesk.com/children
+https://defender.zendesk.com/groups
+https://defender.zendesk.com/organizations
+https://defender.zendesk.com/requests
+https://defender.zendesk.com/registration
+https://defender.zendesk.com/plans
+https://defender.zendesk.com/accounts
+https://defender.zendesk.com/account
+https://defender.zendesk.com/proxy
+https://defender.zendesk.com/rules
+https://defender.zendesk.com/tags
+https://defender.zendesk.com/ticket_fields
+https://defender.zendesk.com/reports
+https://defender.zendesk.com/search
+https://defender.zendesk.com/slas
+https://defender.zendesk.com/integrations
+https://defender.zendesk.com/users
+https://defender.zendesk.com/suspended_tickets
+https://defender.zendesk.com/events
+https://defender.zendesk.com/console
+https://defender.zendesk.com/requests/*/satisfaction/
+https://defender.zendesk.com/hc/activity
+https://defender.zendesk.com/hc/change_language/
+https://defender.zendesk.com/hc/communities/public/topics/*?*filter=
+https://defender.zendesk.com/hc/communities/public/questions$
+https://defender.zendesk.com/hc/communities/public/questions?*filter=
+https://defender.zendesk.com/hc/communities/public/questions/unanswered
+https://defender.zendesk.com/hc/*/signin
+https://defender.zendesk.com/hc/requests/
+https://defender.zendesk.com/hc/*/requests/
+https://defender.zendesk.com/hc/*/requests/new
+https://defender.zendesk.com/hc/*/search
+https://defender.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://defender.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://defender.zendesk.com/access/normal
+https://defender.zendesk.com/access/sso_bypass
+https://defender.zendesk.com/access/unauthenticated
+https://defender.zendesk.com/theming
+https://defender.zendesk.com/knowledge
+https://defender.zendesk.com/access/
+https://defender.zendesk.com/auth/
+https://defender.zendesk.com/cdn-cgi/
+https://defender.zendesk.com/tickets
+https://defender.zendesk.com
+https://defender.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdefender.zendesk.com&auth_origin=493294%2Cfalse%2Ctrue&brand_id=493294&locale=1&return_to=https%3A%2F%2Fdefender.zendesk.com%2F&theme=hc
+https://helpdesk.philadefender.org/auth/v3/signin?return_to=https%3A%2F%2Fdefender.zendesk.com%2Ftags&role=end_user
+https://login.microsoftonline.com/cff66893-d0ce-4010-8b43-1e9f586c5f78/saml2?RelayState=https%3A%2F%2Fdefender.zendesk.com%2Ftickets&brand_id=493294&SAMLRequest=fZFbS8NAEIXf%2ByvCvm%2Bym15sliYltAiFKtKqD75tdyc0uJe6s6nVXy%2BNChXU%0Ap4GZ73BmzszmJ2uSIwRsvSsJTxmZV4MZSmsOou7i3m3gpQOMyckah6IflKQL%0ATniJLQonLaCISmzrm7XIUyYOwUevvCEXkv8VEhFCbL0jyWpZkrMgUM0b3UyG%0AivKxVHR0lWs6HbMR1UO2a%2FQuz4thQZIVYgcrh1G6WJKc5RPKOeXFPZsKVgjG%0Ankjy%2BH1dnjKS1N9mC%2B%2BwsxC2EI6tgofNuiT7GA8oskxDA05DSN%2FPBZ9T5W0m%0AlQLE7LweqfqIRG8fqt%2FwWXZJfCV6Ky2slnfetOotqY3xr4sAMkJJYuiAJNc%2B%0AWBn%2FTounvO%2B0mjY9KsDK1tRaB0AkWfXp%2BvN11eAD%0A
+https://defender.zendesk.com/agent/admin/ticket_fields
+https://helpdesk.philadefender.org/auth/v3/signin?return_to=https%3A%2F%2Fdefender.zendesk.com%2Forganizations&role=end_user
+https://helpdesk.philadefender.org/auth/v3/signin?return_to=https%3A%2F%2Fdefender.zendesk.com%2Fusers&role=end_user
+https://login.microsoftonline.com/cff66893-d0ce-4010-8b43-1e9f586c5f78/saml2?RelayState=https%3A%2F%2Fdefender.zendesk.com%2Freports&brand_id=493294&SAMLRequest=fZFPS8NAEMXv%2FRTL3jfZjU1rliYltAiBKtKqB2%2BbZEqD%2B6fubGr100ujhQrq%0AaWDm93gzb2bzo9HkAB47Z3MqIk7nxWiGyui9LPuws2t47QEDORptUQ6DnPbe%0ASqewQ2mVAZShkZvydiWTiMu9d8E1TtMLyf8KhQg%2BdM5SUi1zehJ4Nk6TtL1K%0AapZOBWdjnk1ZVnPBsrSpRdbCeFIrSirEHiqLQdmQ04QnEyYEE9kDv5Y8k1w8%0AU%2FJ0vi6JOCXl2WzhLPYG%2FAb8oWvgcb3K6S6EPco4bmELtgUffZwKvkSNM7Fq%0AGkCMT%2BvRYohIDva%2B%2BA2fxZfEd6J3ykC1vHe6a95JqbV7W3hQAXIafA%2BU3Dhv%0AVPg7LRGJodO1bDugEozqdNm2HhBpXHy5%2FnxdMfoE%0A
+https://helpdesk.philadefender.org/auth/v3/signin?brand_id=493294&return_to=https%3A%2F%2Fdefender.zendesk.com%2Ftheming&role=end_user
+https://helpdesk.philadefender.org/auth/v3/signin?return_to=https%3A%2F%2Fdefender.zendesk.com%2Fsuspended_tickets&role=end_user
+https://helpdesk.philadefender.org/auth/v3/signin?return_to=https%3A%2F%2Fdefender.zendesk.com%2Frules&role=end_user
+https://defender.zendesk.com/hc/favicon
+https://defender.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://defender.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://defender.zendesk.com/auth/v3/_next/
+https://defender.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://login.microsoftonline.com/cff66893-d0ce-4010-8b43-1e9f586c5f78/saml2?RelayState=https%3A%2F%2Fdefender.zendesk.com&brand_id=493294&SAMLRequest=fZFPS8NAEMXv%2FRTL3jfZjdo0S5MSWoRCFWnVg7ftZkKD%2B6fubGr100ujQgX1%0ANDDze7yZN9PZ0RpygICddyUVCaezajRFZc1e1n3cuTW89ICRHK1xKIdBSfvg%0ApFfYoXTKAsqo5aa%2BWcks4XIffPTaG3om%2BV%2BhECHEzjtKlouSngSBNYXi0IJm%0AgudjdpmJjG1zpRm%2FUsVFzludT7aULBF7WDqMysWSZjwbMyGYKO75RPJCCvFE%0AyeP3dVnCKam%2FzebeYW8hbCAcOg0P61VJdzHuUaZpAy24BkLyfir4nGhvU6U1%0AIKan9Wg1RCQH%2B1D9hk%2FTc%2BIr0VtlYbm486bTb6Q2xr%2FOA6gIJY2hB0qufbAq%0A%2Fp2WSMTQ6RrWDqgEqzpTN00ARJpWn64%2FX1eNPgA%3D%0A
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://defender.zendesk.com/static/chunks/
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://defender.zendesk.com/sso_bypass
+https://defender.zendesk.com/_error
+https://defender.zendesk.com/application/json
+https://defender.zendesk.com/access/token
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://defender.zendesk.com/error
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://helpdesk.philadefender.org/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://defender.zendesk.com/password/reset
+https://defender.zendesk.com/_app
+https://defender.zendesk.com/tsv
+https://defender.zendesk.com/mfa
+https://defender.zendesk.com/mfa/required
+https://defender.zendesk.com/password/forgot
+https://defender.zendesk.com/signin
+https://defender.zendesk.com/password/set
+https://defender.zendesk.com/mfa/setup
+https://defender.zendesk.com/register
+https://defender.zendesk.com/mfa/manage
+https://defender.zendesk.com/a/i
+https://defender.zendesk.com/
+https://defender.zendesk.com/a/b
+https://defender.zendesk.com/YY/MM/DD
+https://defender.zendesk.com/YYYY/MM/DD
+https://defender.zendesk.com/:path*
+https://defender.zendesk.com/api
+https://defender.zendesk.com/api/
+https://defender.zendesk.com/#?
+https://defender.zendesk.com/_next
+https://defender.zendesk.com/text/plain
+https://defender.zendesk.com/index/
+https://defender.zendesk.com/next/router
+https://defender.zendesk.com/_next/image
+https://defender.zendesk.com/_global-error
+https://defender.zendesk.com/auth/v3/_next/image
+https://defender.zendesk.com/text/partytown
+https://defender.zendesk.com/500
+https://defender.zendesk.com/_not-found
+https://defender.zendesk.com/_next/development/request-insights
+https://defender.zendesk.com/_document
+https://defender.zendesk.com/image/webp
+https://defender.zendesk.com/404
+https://defender.zendesk.com/_next/data/
+https://defender.zendesk.com/text/css
+https://defender.zendesk.com/_next/
+https://defender.zendesk.com/index

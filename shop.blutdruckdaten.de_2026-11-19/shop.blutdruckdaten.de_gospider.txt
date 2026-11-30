@@ -1,0 +1,105 @@
+https://shop.blutdruckdaten.de/
+https://shop.blutdruckdaten.de/products/account
+https://shop.blutdruckdaten.de/products/orders
+https://shop.blutdruckdaten.de/products/checkout
+https://shop.blutdruckdaten.de/*/products/account
+https://shop.blutdruckdaten.de/*/products/orders
+https://shop.blutdruckdaten.de/*/products/checkout
+https://shop.blutdruckdaten.de/collections/account
+https://shop.blutdruckdaten.de/collections/orders
+https://shop.blutdruckdaten.de/collections/checkout
+https://shop.blutdruckdaten.de/*/collections/account
+https://shop.blutdruckdaten.de/*/collections/orders
+https://shop.blutdruckdaten.de/*/collections/checkout
+https://shop.blutdruckdaten.de/pages/checkout
+https://shop.blutdruckdaten.de/*/pages/checkout
+https://shop.blutdruckdaten.de/blogs/*account
+https://shop.blutdruckdaten.de/blogs/*orders
+https://shop.blutdruckdaten.de/blogs/*checkout
+https://shop.blutdruckdaten.de/*/blogs/*account
+https://shop.blutdruckdaten.de/*/blogs/*orders
+https://shop.blutdruckdaten.de/*/blogs/*checkout
+https://shop.blutdruckdaten.de/admin
+https://shop.blutdruckdaten.de/cart/
+https://shop.blutdruckdaten.de/*/cart/
+https://shop.blutdruckdaten.de/checkout
+https://shop.blutdruckdaten.de/*/checkout
+https://shop.blutdruckdaten.de/checkouts/
+https://shop.blutdruckdaten.de/*/checkouts/
+https://shop.blutdruckdaten.de/orders
+https://shop.blutdruckdaten.de/*/orders
+https://shop.blutdruckdaten.de/account/login
+https://shop.blutdruckdaten.de/*/account/login
+https://shop.blutdruckdaten.de/account
+https://shop.blutdruckdaten.de/*/account
+https://shop.blutdruckdaten.de/93384540505
+https://shop.blutdruckdaten.de/cdn/wpm/*.js
+https://shop.blutdruckdaten.de/services
+https://shop.blutdruckdaten.de/sf_*
+https://shop.blutdruckdaten.de/.well-known/shopify/monorail
+https://shop.blutdruckdaten.de/cart.js
+https://shop.blutdruckdaten.de/*/cart.js
+https://shop.blutdruckdaten.de/recommendations/products
+https://shop.blutdruckdaten.de/*/recommendations/products
+https://shop.blutdruckdaten.de/collections/*sort_by*
+https://shop.blutdruckdaten.de/*/collections/*sort_by*
+https://shop.blutdruckdaten.de/collections/*+*
+https://shop.blutdruckdaten.de/collections/*%2B*
+https://shop.blutdruckdaten.de/collections/*%2b*
+https://shop.blutdruckdaten.de/*/collections/*+*
+https://shop.blutdruckdaten.de/*/collections/*%2B*
+https://shop.blutdruckdaten.de/*/collections/*%2b*
+https://shop.blutdruckdaten.de/collections/*filter*&*filter*
+https://shop.blutdruckdaten.de/*/collections/*filter*&*filter*
+https://shop.blutdruckdaten.de/blogs/*+*
+https://shop.blutdruckdaten.de/blogs/*%2B*
+https://shop.blutdruckdaten.de/blogs/*%2b*
+https://shop.blutdruckdaten.de/*/blogs/*+*
+https://shop.blutdruckdaten.de/*/blogs/*%2B*
+https://shop.blutdruckdaten.de/*/blogs/*%2b*
+https://shop.blutdruckdaten.de/*?*ls=*&ls=*
+https://shop.blutdruckdaten.de/*?*ls%3*ls%3*
+https://shop.blutdruckdaten.de/*?*oseid=*
+https://shop.blutdruckdaten.de/*?*preview_theme_id=*
+https://shop.blutdruckdaten.de/*?*preview_script_id=*
+https://shop.blutdruckdaten.de/products/
+https://shop.blutdruckdaten.de/*/products/
+https://shop.blutdruckdaten.de/collections/
+https://shop.blutdruckdaten.de/*/collections/
+https://shop.blutdruckdaten.de/pages/
+https://shop.blutdruckdaten.de/*/pages/
+https://shop.blutdruckdaten.de/blogs/
+https://shop.blutdruckdaten.de/*/blogs/
+https://shop.blutdruckdaten.de
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=de-DE&shop_id=93384540505
+https://shop.blutdruckdaten.de/.well-known/ucp
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/checkouts/internal/preloads.js?locale=de-DE
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/compiled_assets/scripts.js?v=90487813905515327061764189648
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/details-disclosure.js?v=13653116266235556501764189631
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/constants.js?v=132983761750457495441764189631
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/animations.js?v=88693664871331136111764189630
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/quantity-popover.js?v=987015268078116491764189632
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1ecce-9bb7-7581-afd9-11ad827aec56/pdf-invoice-customizer-1-164/assets/invoice_download_embed.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/cart.js?v=25986244538023964561764189630
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1ecce-9bb7-7581-afd9-11ad827aec56/pdf-invoice-customizer-1-164/assets/refund_download_embed.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.de.esm.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/predictive-search.js?v=57209189334897115771764189632
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/global.js?v=7301445359237545521764189631
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/pubsub.js?v=25310214064522200911764189632
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/localization-form.js?v=144176611646395275351764189632
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f1de-5c81-760d-860e-144496db77de/fordeer-product-labels-960/assets/app.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eeba-3998-7619-89a2-2aef2249cf21/getsitecontrol-countdown-timer-103/assets/gsc-countdown-widget.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f3f1-cf4e-7650-a7a3-0154fe9d143e/judgeme-868/assets/loader.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shopifycloud/portable-wallets/latest/portable-wallets.de.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f37b-5953-716f-8ac1-e31b4b8ebe34/profit-pumper-bundles-1447/assets/pmpr-hide-props.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/cart-notification.js?v=133508293167896966491764189630
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/details-modal.js?v=25581673532751508451764189631
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://shop.blutdruckdaten.de/cdn/shop/t/4/assets/search-form.js?v=133129549252120666541764189632
+
+https://shop.blutdruckdaten.de/cart

@@ -1,0 +1,7 @@
+https://kraususa.goquiq.com/
+https://kraususa.goquiq.com/idp/quiq/login
+[url] - [code-200] - https://kraususa.goquiq.com/server/assets/quiq-idp-ui/script/login.js
+[url] - [code-200] - https://kraususa.goquiq.com/server/assets/quiq-idp-ui/script/core.js
+https://kraususa.goquiq.com/idp/quiq/request-reset
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://kraususa.goquiq.com/server/assets/quiq-idp-ui/script/password-reset-request.js

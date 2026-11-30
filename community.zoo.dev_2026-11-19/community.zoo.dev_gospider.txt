@@ -1,0 +1,33 @@
+https://community.zoo.dev/
+https://community.zoo.dev/admin/
+https://community.zoo.dev/auth/
+https://community.zoo.dev/assets/js/browser-update*.js
+https://community.zoo.dev/email/
+https://community.zoo.dev/session
+https://community.zoo.dev/user-api-key
+https://community.zoo.dev/*?api_key*
+https://community.zoo.dev/*?*api_key*
+https://community.zoo.dev/badges
+https://community.zoo.dev/my
+https://community.zoo.dev/search
+https://community.zoo.dev/tag/*/l
+https://community.zoo.dev/g
+https://community.zoo.dev/t/*/*.rss
+https://community.zoo.dev/c/*.rss
+https://community.zoo.dev
+[url] - [code-200] - https://discourse-cdn.zoo.dev/theme-javascripts/71a77034457b35162d8f3b11ff72f33c6ef1c519.js?__ws=community.zoo.dev
+https://community.zoo.dev/manifest.webmanifest
+https://community.zoo.dev/opensearch.xml
+[url] - [code-200] - https://discourse-cdn.zoo.dev/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://discourse-cdn.zoo.dev/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.zoo.dev
+[url] - [code-200] - https://discourse-cdn.zoo.dev/assets/plugins/footnote_extra-95ffab71.js
+https://discourse-cdn.zoo.dev/theme-javascripts/786b28121ea53c42bd6ecbcb78cab03e842e3692.js?__ws=community.zoo.dev
+[url] - [code-200] - https://discourse-cdn.zoo.dev/assets/js/vendor-gvfzcitk.digested.js
+[url] - [code-200] - https://discourse-cdn.zoo.dev/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://discourse-cdn.zoo.dev/extra-locales/8202d26fc8f2cc4113230f4fbf4d186d724fb1f5/en/main.js
+
+https://community.zoo.dev/u/
+https://community.zoo.dev/latest.rss
+https://community.zoo.dev/posts.rss
+[url] - [code-200] - https://discourse-cdn.zoo.dev/assets/js/discourse-c0k48dkj.digested.js
+https://community.zoo.dev/latest?no_definitions=true&page=1

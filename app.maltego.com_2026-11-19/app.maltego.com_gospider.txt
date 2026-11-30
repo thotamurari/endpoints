@@ -1,0 +1,39 @@
+https://app.maltego.com
+[url] - [code-200] - https://app.maltego.com/registerSW.js
+
+https://app.maltego.com/manifest.webmanifest
+[url] - [code-200] - https://app.maltego.com/assets/initial-Dy7A_4Pm.js
+https://app.maltego.com/assets/hooks-y4Rxs7UM.js
+[url] - [code-200] - https://app.maltego.com/sw.js
+[url] - [code-200] - https://app.maltego.com/assets/plus-CJuppLmZ.js
+[url] - [code-200] - https://app.maltego.com/assets/use-graph-layout-switcher-B8tF4mnP.js
+[url] - [code-200] - https://app.maltego.com/assets/use-view-toggle-CF0tyQXe.js
+[url] - [code-200] - https://app.maltego.com/assets/V2-ujazL6dr.js
+[url] - [code-200] - https://app.maltego.com/assets/LocalFolderStatus-CUTdaPj6.js
+[url] - [code-200] - https://app.maltego.com/assets/use-remote-graph-on-unload-BnCHVS31.js
+[url] - [code-200] - https://app.maltego.com/assets/use-product-assignment-D3qbqPPD.js
+[url] - [code-200] - https://app.maltego.com/assets/use-subsequence-search-utils-YI1MW5h0.js
+[url] - [code-200] - https://app.maltego.com/assets/on-graph-created-C5Pspikz.js
+[url] - [code-200] - https://app.maltego.com/assets/Faq-CC7YeKmD.js
+[url] - [code-200] - https://app.maltego.com/assets/setFavicon-DGH_td-d.js
+[url] - [code-200] - https://app.maltego.com/assets/use-default-favicon-3VhiPTIN.js
+[url] - [code-200] - https://app.maltego.com/assets/sidebar-utm-parameters-BIo-mpP4.js
+[url] - [code-200] - https://app.maltego.com/assets/use-update-recent-items-MRUdt26s.js
+[url] - [code-200] - https://app.maltego.com/assets/Search-CM2pHeXz.js
+[url] - [code-200] - https://app.maltego.com/assets/isMapAvailable-Bbk1uyIV.js
+[url] - [code-200] - https://app.maltego.com/assets/useAddEntity-D-o-SKIq.js
+[url] - [code-200] - https://app.maltego.com/assets/de-BqJeoet5.js
+[url] - [code-200] - https://app.maltego.com/assets/WithCommonComponents-rOyJ74sJ.js
+[url] - [code-200] - https://app.maltego.com/assets/en-o20n7Cfj.js
+[url] - [code-200] - https://app.maltego.com/assets/use-graph-file-DiteCxNb.js
+[url] - [code-200] - https://app.maltego.com/assets/DataPass-BTegtKUk.js
+[url] - [code-200] - https://app.maltego.com/assets/Main-CLuKZHUU.js
+[url] - [code-200] - https://app.maltego.com/assets/PageNotFound-JY5QTaSc.js
+[url] - [code-200] - https://app.maltego.com/assets/Map-D9gcwjj7.js
+[url] - [code-200] - https://app.maltego.com/assets/es-C8mQe6uu.js
+[url] - [code-200] - https://app.maltego.com/assets/get-pricing-color-code-BD2HSv93.js
+https://app.maltego.com/workbox-70fe285e
+[url] - [code-200] - https://app.maltego.com/assets/FileSystem-DUk3gB_u.js
+[url] - [code-200] - https://app.maltego.com/assets/HomePageRouter-7Phc8gvH.js
+[url] - [code-200] - https://app.maltego.com/assets/use-get-filtered-entities-D9CbBhnP.js
+[url] - [code-200] - https://app.maltego.com/assets/V1-DZ3ZEgFD.js

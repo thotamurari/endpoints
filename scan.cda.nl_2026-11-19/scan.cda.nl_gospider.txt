@@ -1,0 +1,8 @@
+https://scan.cda.nl
+[url] - [code-200] - https://unpkg.com/vue@2.2.6/dist/vue.js
+[url] - [code-200] - https://unpkg.com/zepto@1.2.0/dist/zepto.min.js
+[url] - [code-200] - https://unpkg.com/vue@2.2.6/dist/vue.min.js
+[url] - [code-200] - https://unpkg.com/zepto@1.2.0/dist/zepto.js
+[url] - [code-200] - https://scan.cda.nl/application.js
+
+[url] - [code-200] - https://scan.cda.nl/data.json

@@ -1,0 +1,15 @@
+https://brokenbuild.atlassian.net/
+https://brokenbuild.atlassian.net/wiki/
+https://brokenbuild.atlassian.net/sr/
+https://brokenbuild.atlassian.net/si/
+https://brokenbuild.atlassian.net/charts
+https://brokenbuild.atlassian.net/secure/ConfigureReport.jspa
+https://brokenbuild.atlassian.net/secure/ConfigureReport!default.jspa
+https://brokenbuild.atlassian.net/secure/admin/
+https://brokenbuild.atlassian.net/l/cx/
+https://brokenbuild.atlassian.net/login
+https://brokenbuild.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fbrokenbuild.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa4565f65-9474-492b-a06d-d313572457a9%26continue%3Dhttps%253A%252F%252Fbrokenbuild.atlassian.net&application=jira&orgId=d015e847-e239-4330-a24a-049a4b208ba3
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa4565f65-9474-492b-a06d-d313572457a9%26continue%3Dhttps%253A%252F%252Fbrokenbuild.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=d015e847-e239-4330-a24a-049a4b208ba3
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa4565f65-9474-492b-a06d-d313572457a9%26continue%3Dhttps%253A%252F%252Fbrokenbuild.atlassian.net%252F&application=jira&orgId=d015e847-e239-4330-a24a-049a4b208ba3

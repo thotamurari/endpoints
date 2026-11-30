@@ -1,0 +1,12 @@
+https://viper.med.ovgu.de
+[url] - [code-200] - https://viper.med.ovgu.de/lib/javascript.php/1792656507/lib/requirejs/require.min.js
+https://viper.med.ovgu.de/
+[url] - [code-200] - https://viper.med.ovgu.de/lib/javascript.php/1792656507/lib/javascript-static.js
+[url] - [code-200] - https://viper.med.ovgu.de/lib/javascript.php/1792656507/lib/polyfills/polyfill.js
+https://viper.med.ovgu.de/login/index.php
+[url] - [code-200] - https://viper.med.ovgu.de/lib/javascript.php/1792656507/lib/requirejs/require.js
+[url] - [code-200] - https://viper.med.ovgu.de/theme/jquery.php/core/jquery-3.7.1.js
+
+https://viper.med.ovgu.de/theme/styles.php/snap/1792656549_1792656620/all
+https://viper.med.ovgu.de/auth/shibboleth/index.php
+https://viper.med.ovgu.de/login/forgot_password.php

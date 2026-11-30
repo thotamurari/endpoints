@@ -1,0 +1,5 @@
+https://dev-365.altium.com/files/
+https://dev-365.altium.com/oauth/
+https://auth.dev1.altium.com/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallback%3fauthzId%3dD81EB5B0E5E55DEAE847DAB07B69D31086536DF97062985162ACD072E37E68B8_1795076384%26client_id%3d04189187-35DF-4C54-8941-A6FAB52CEE9B%26redirect_uri%3dhttps%253a%252f%252fdev-365.altium.com%252faltiumidentity%252foauthcallback
+https://auth.dev1.altium.com/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallback%3fauthzId%3dF6B77701B1A5AB52A3D2B83E19523F836E10611A26B3104DAA88E06A8B598769_1795076385%26client_id%3d04189187-35DF-4C54-8941-A6FAB52CEE9B%26redirect_uri%3dhttps%253a%252f%252fdev-365.altium.com%252faltiumidentity%252foauthcallback
+[url] - [code-200] - https://auth.dev1.altium.com/auth-module.js?ver=20261112101119

@@ -1,0 +1,13 @@
+https://oda.com/*/?*filter_*
+https://oda.com/*/cart/partial/
+https://oda.com/*/cart/products/
+https://oda.com/*/cart/toggle/
+https://oda.com/*/delivery/ajax/delivery-availability/
+https://oda.com/*/recipes/*/print/
+https://oda.com/*/shopping-lists/ajax/0/products/
+https://oda.com/*/shopping-lists/ajax/new/
+https://oda.com/*/support/product-suggestion/
+https://oda.com/*/user/login/?
+https://oda.com/*/user/verify/?
+https://oda.com/
+https://oda.com/no/

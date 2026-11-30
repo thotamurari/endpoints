@@ -1,0 +1,16 @@
+https://peaksmedia.24sessions.com/
+https://peaksmedia.24sessions.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-saas-config
+https://peaksmedia.24sessions.com/app/login?state=init
+[url] - [code-200] - https://peaksmedia.24sessions.com/bundles/bazingajstranslation/js/translator.min.js?v=v1.109.1
+[url] - [code-200] - https://peaksmedia.24sessions.com/compiled/js/booking_widget_meeting_types.js?v=v1.109.1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://peaksmedia.24sessions.com/compiled/js/browsers-supported.js?v=v1.109.1
+
+https://peaksmedia.24sessions.com/longvideochat
+https://peaksmedia.24sessions.com/videochat
+[url] - [code-200] - https://peaksmedia.24sessions.com/compiled/js/auth-login.js?v=v1.109.1
+[url] - [code-200] - https://peaksmedia.24sessions.com/compiled/js/main.js?v=v1.109.1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeiOM4UAAAAAJVEqg-GmAa-58zT5mcxAsxA-Ivk
+https://peaksmedia.24sessions.com/unsupported
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-public

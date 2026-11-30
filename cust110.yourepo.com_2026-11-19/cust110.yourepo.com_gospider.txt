@@ -1,0 +1,10 @@
+https://cust110.yourepo.com/
+https://cust110.yourepo.com/.well-known/
+https://cust110.yourepo.com/Release
+https://cust110.yourepo.com/cgi-bin
+https://cust110.yourepo.com/payment_endpoint
+https://cust110.yourepo.com/*.inc$
+https://cust110.yourepo.com/*.cgi
+https://cust110.yourepo.com/*.bz2$
+https://cust110.yourepo.com/*.deb$
+https://cust110.yourepo.com

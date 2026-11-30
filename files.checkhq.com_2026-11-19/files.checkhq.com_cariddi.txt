@@ -1,0 +1,19 @@
+https://files.checkhq.com/sitemap.xml
+https://files.checkhq.com/
+https://files.checkhq.com/robots.txt
+[ txt ] https://files.checkhq.com/robots.txt?rb.routing.mode=proxy&rb.routing.signature=827860 matched!
+[ HTML comment ] <!---CONTENT AREA ENDS------> in https://files.checkhq.com/?rb.routing.mode=proxy&rb.routing.signature=539142
+[ HTML comment ] <!--
+      manifest.json provides metadata used when your web app is added to the
+      homescreen on Android. See https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/
+    --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- script to get querystring parameters, used to check the dnt param (do not track) --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- Stripe client lib --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- End Stripe client lib --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- Share a Sale script --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- End Share a Sale script --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- Vertical gradient --> in https://app.rebrandly.com/broken-links
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+[ HTML comment ] <!-- Statuspage client lib --> in https://app.rebrandly.com/broken-links
+[ HTML comment ] <!-- End Statuspage client lib --> in https://app.rebrandly.com/broken-links

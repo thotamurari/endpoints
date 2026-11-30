@@ -1,0 +1,16 @@
+https://drdoxx.medatixx.de/
+https://drdoxx.medatixx.de/t3lib/
+https://drdoxx.medatixx.de/typo3/
+https://drdoxx.medatixx.de/typo3conf/
+https://drdoxx.medatixx.de/typo3conf/ext/
+https://drdoxx.medatixx.de/typo3temp/
+https://drdoxx.medatixx.de/*?id=*               #%20non-realurl%20URLs
+https://drdoxx.medatixx.de/%2AcHash%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20no%20cHash
+https://drdoxx.medatixx.de/%2Atx_powermail_pi1%20%20%20%20#%20no%20powermail%20thanks%20pages
+https://drdoxx.medatixx.de/%2Atx_form_formframework%20%20%20%20#%20no%20forms
+https://drdoxx.medatixx.de
+[url] - [code-200] - https://drdoxx.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/java-script-item-handler.js?1776163892
+[url] - [code-200] - https://drdoxx.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/es-module-shims.js
+https://drdoxx.medatixx.de/typo3/login/password-reset/forget?loginProvider=1433416747
+
+https://drdoxx.medatixx.de/typo3/login?loginProvider=1433416747

@@ -1,0 +1,137 @@
+https://testnet.zora.co/
+/
+//about
+//app
+//campaign/q4-creator
+//connect
+//conversations
+//conversations/agent
+//conversations/requests
+//debug-ath-bar
+//debug-autosell-og-image-receipt
+//debug-autosell-receipt
+//debug-chart
+//debug-deferred-doppler-solana-create
+//debug-deploy-trendcoin
+//debug-ipfs-uploader
+//debug-new-coin-subscriber
+//debug-pnl-og-image
+//debug-relay-coin
+//debug-robinhood-smart-wallet
+//design-system
+//dev-creator-coin
+//dev-creator-coin-upgrade
+//doppler-playground
+//doppler-solana-playground
+//download
+//home-feed
+//notifications
+//onboarding
+//settings
+//settings/account
+//settings/cli-auth
+//settings/developer
+//testnet
+//uniswap-v4-scratchpad
+//wsegue
+https://testnet.zora.co
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/framework-73b8d4d31c69c661.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/main-d1cc57e9abbf8b16.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/osD3gSvVt75UK0wPag7Dp/_buildManifest.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/testnet-f60878d3966e70ba.js
+
+[url] - [code-200] - https://testnet.zora.co/_next/static/osD3gSvVt75UK0wPag7Dp/_ssgManifest.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/webpack-4cae2c2259e0fbb3.js
+https://testnet.zora.co/testnet
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/_app-934b0fc26990b295.js
+https://testnet.zora.co/editions/:address/:path*
+https://testnet.zora.co/blog
+https://testnet.zora.co/conversations/requests
+https://testnet.zora.co/debug-relay-coin
+https://testnet.zora.co/debug-ipfs-uploader
+https://testnet.zora.co/about
+https://testnet.zora.co/debug-deploy-trendcoin
+https://testnet.zora.co/app
+https://testnet.zora.co/debug-deferred-doppler-solana-create
+https://testnet.zora.co/campaign/q4-creator
+https://testnet.zora.co/connect
+https://testnet.zora.co/debug-chart
+https://testnet.zora.co/debug-pnl-og-image
+https://testnet.zora.co/debug-autosell-og-image-receipt
+https://testnet.zora.co/conversations/agent
+https://testnet.zora.co/conversations/[id]
+https://testnet.zora.co/debug-new-coin-subscriber
+https://testnet.zora.co/debug-robinhood-smart-wallet
+https://testnet.zora.co/debug-autosell-receipt
+https://testnet.zora.co/conversations
+https://testnet.zora.co/doppler-solana-playground
+https://testnet.zora.co/dev-creator-coin
+https://testnet.zora.co/download
+https://testnet.zora.co/debug-ath-bar
+https://testnet.zora.co/notifications
+https://testnet.zora.co/settings
+https://testnet.zora.co/onboarding
+https://testnet.zora.co/design-system
+https://testnet.zora.co/creators
+https://testnet.zora.co/settings/account
+https://testnet.zora.co/doppler-playground
+https://testnet.zora.co/settings/developer
+https://testnet.zora.co/dev-creator-coin-upgrade
+https://testnet.zora.co/uniswap-v4-scratchpad
+https://testnet.zora.co/zora-stars/[[...slug]]
+https://testnet.zora.co/settings/cli-auth
+https://testnet.zora.co/top/[[...slug]]
+https://testnet.zora.co/trending/[[...slug]]
+https://testnet.zora.co/videos/[[...slug]]
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-pnl-og-image-acd8b3ce2cdc91ac.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/dev-creator-coin-4199a021cfdfdf35.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-autosell-og-image-receipt-1e70a36b10e4427c.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-chart-afd93e147a059591.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/conversations/requests-0d1a9df088da3945.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-ipfs-uploader-2fe7d7a67113061a.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-robinhood-smart-wallet-cb13cd48ad8e4c06.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/design-system-a7ca3eb25810fa16.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-new-coin-subscriber-86cc421e5ab6cab3.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-relay-coin-d21427787b4187bd.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/9957825e-8744e45f2ded52fb.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/b82016f4-a34e93bbbd31d107.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/97f5a561-49e376604a17a3dc.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-deploy-trendcoin-ce8c75717a242f96.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-ath-bar-d41a27ff72a723b7.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/connect-41fd141b68fe89cd.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/conversations/agent-6ba71df4b0dff2bb.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/conversations/%5Bid%5D-efacea48342abce4.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/app-15edb54eea0a8c79.js
+[url] - [code-200] - https://vercel.live/_next-live/feedback/feedback.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/4385f058-2561a6c5efe8982e.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/c8940057-c66451b86dd966be.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/4610-545820a8eaaad9dc.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/settings/developer-923344c25c638140.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/uniswap-v4-scratchpad-7464428ce9e4a9e2.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/9906-984dcabd75bf1fd7.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/8649-6e22e8d179ec50d2.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/aa77fcc8-23d33173bca1b8ee.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/notifications-690011a219217e8e.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/234-9c74a73301cb8e91.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/8569-b42dfd27a717fbaa.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/7dae1ac5-13669125424a8124.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/settings/cli-auth-0393ef88523ae42f.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/2670-964b4d019033a5bc.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/debug-autosell-receipt-b6a56542ed109d9f.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/3383-1b65928c8f7114b3.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/657-8aca368b18f3e3b0.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/dev-creator-coin-upgrade-8394498dcb2d5a88.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/conversations-e98ed3c2c4835853.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/2609-47f2f086fdc91022.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/top/%5B%5B...slug%5D%5D-0659b7b01fc84dcd.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/5204-ec6fecdea2f71804.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/9956-a18197d654b5a09f.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/doppler-solana-playground-2e1d3f5a603c2e0d.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/onboarding-eb15f4f51f1b05a1.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/settings-f6c49c146f7cbc94.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/zora-stars/%5B%5B...slug%5D%5D-788766f79d803a20.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/6719-e497dc80c58d2d8e.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/3135-d3e6dd735c00f373.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/campaign/q4-creator-9a97bb163e4a401e.js
+[url] - [code-200] - https://testnet.zora.co/_next/static/chunks/pages/trending/%5B%5B...slug%5D%5D-19e3246b8759a894.js

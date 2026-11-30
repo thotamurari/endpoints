@@ -1,0 +1,35 @@
+https://apple.unbabel.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/system.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/named-register.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/amd.js
+[url] - [code-200] - https://apple.unbabel.com/importmaps/import-map.json
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/named-register.min.js
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/amd.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/named-exports.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/system.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/use-default.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/systemjs/6.14.2/extras/use-default.min.js
+[url] - [code-200] - https://d.bablic.com/snippet/64748fc4fbddb90001677a60.js?version=5.0
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/single-spa/6.0.3/es2015/system/single-spa.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vue-router/3.0.7/vue-router.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vuex/3.5.1/vuex.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/node-snackbar/0.1.16/snackbar.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/nprogress/0.2.0/nprogress.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pubsub-js/1.7.0/pubsub.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vue/2.7.16/vue.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/v-tooltip@2.0.3/dist/v-tooltip.umd.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/node-snackbar/0.1.16/snackbar.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pubsub-js/1.7.0/pubsub.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/nprogress/0.2.0/nprogress.min.js
+[url] - [code-200] - https://browser.sentry-cdn.com/5.15.5/vue.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vuex/3.5.1/vuex.js
+[url] - [code-200] - https://browser.sentry-cdn.com/5.15.5/vue.min.js
+[url] - [code-200] - https://unpkg.com/@sentry/browser@5.15.5/build/bundle.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vue-router/3.0.7/vue-router.js
+[url] - [code-200] - https://apple.unbabel.com/microapps/customers/2.3.15/app.js
+[url] - [code-200] - https://apple.unbabel.com/microapps/major/2.10.1/main.js
+[url] - [code-200] - https://unpkg.com/@sentry/browser@5.15.5/build/bundle.js
+[url] - [code-200] - https://apple.unbabel.com/microapps/profile/2.3.15/app.js
+[url] - [code-200] - https://apple.unbabel.com/microapps/topnav/2.5.8/app.js
+[url] - [code-200] - https://apple.unbabel.com/microapps/web-order/4.26.17/app.js

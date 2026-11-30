@@ -1,0 +1,25 @@
+https://admin.choco.com
+https://admin.choco.com/manifest.json
+[url] - [code-200] - https://admin.choco.com/bootstrap.js
+[url] - [code-200] - https://unpkg.com/systemjs@6.1.7/dist/extras/use-default.js
+[url] - [code-200] - https://unpkg.com/systemjs@6.1.7/dist/extras/amd.js
+[url] - [code-200] - https://browser.sentry-cdn.com/5.11.2/bundle.js
+[url] - [code-200] - https://browser.sentry-cdn.com/5.11.2/bundle.min.js
+[url] - [code-200] - https://unpkg.com/systemjs@6.1.7/dist/extras/named-exports.js
+[url] - [code-200] - https://unpkg.com/systemjs@6.1.7/dist/system.js
+[url] - [code-200] - https://admin.choco.com/commonDeps.js
+
+https://admin.choco.com/login
+https://admin.choco.com/text/css
+https://admin.choco.com/marketplace
+https://admin.choco.com/orders
+[url] - [code-200] - https://choco-admin-navigation.choco.com/navigation.js
+[url] - [code-200] - https://choco-admin-auth.choco.com/build.js
+[url] - [code-200] - https://choco-admin-supplier.choco.com/supplier.js
+[url] - [code-200] - https://choco-admin-buyers.choco.com/buyers.js
+[url] - [code-200] - https://choco-admin-users.choco.com/users.js
+[url] - [code-200] - https://choco-admin-orders.choco.com/orders.js
+[url] - [code-200] - https://choco-admin-chats.choco.com/chats.js
+https://admin.choco.com/text/manifest.json
+[url] - [code-200] - https://admin.choco.com/main.js
+[url] - [code-200] - https://choco-admin-marketplace.choco.com/marketplace.js

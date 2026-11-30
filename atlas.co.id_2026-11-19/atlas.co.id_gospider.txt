@@ -1,0 +1,58 @@
+https://atlas.co.id/wp-content/uploads/wc-logs/
+https://atlas.co.id/wp-content/uploads/woocommerce_transient_files/
+https://atlas.co.id/wp-content/uploads/woocommerce_uploads/
+https://atlas.co.id/*?add-to-cart=
+https://atlas.co.id/*?*add-to-cart=
+https://atlas.co.id/wp-admin/
+https://atlas.co.id/wp-admin/admin-ajax.php
+https://atlas.co.id
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=c4wp_onloadCallback&render=explicit&hl=en&ver=7.6.2
+https://atlas.co.id/produk-2/hydraulic-oils/
+https://atlas.co.id/xmlrpc.php
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js?ver=8.6.1
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/js_composer/assets/lib/vc/vc_waypoints/vc-waypoints.min.js?ver=8.6.1
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/js_composer/assets/js/vendors/woocommerce-add-to-cart.js?ver=8.6.1
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/advanced-nocaptcha-recaptcha/includes/methods/js/c4wp-v2_checkbox.js?ver=7.6.2
+[url] - [code-200] - https://atlas.co.id/wp-content/themes/university/js/cactus-themes.js?ver=2.1
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/honeypot/includes/js/wpa.js?ver=2.4.02
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.5
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/u-shortcodes//shortcodes/calendar-js/format-datetime-master/jquery.formatDateTime.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/themes/university/js/bootstrap.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/themes/university/js/bootstrap.min.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/revslider/sr6/assets/js/rbtools.min.js?ver=6.7.38
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/comment-reply.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/themes/university/js/owl-carousel/owl.carousel.min.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/u-shortcodes//shortcodes/calendar-js/format-datetime-master/jquery.formatDateTime.min.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/comment-reply.min.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/themes/university/js/SmoothScroll.js?ver=7.1.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+https://atlas.co.id/feed/
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.5
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/revslider/sr6/assets/js/rs6.min.js?ver=6.7.38
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/u-shortcodes//shortcodes/calendar-js/underscore/underscore-min.js?ver=7.1.5
+
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://atlas.co.id/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://atlas.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fatlas.co.id%2F&format=xml
+[url] - [code-200] - https://atlas.co.id/wp-content/plugins/js_composer/assets/lib/vc/vc_waypoints/vc-waypoints.js?ver=8.6.1
+https://atlas.co.id/compound/pds-blucoat-sm-series/
+https://atlas.co.id/home/feed/
+https://atlas.co.id/produk-2/grease/balmerol-grease-sc-ht/
+https://atlas.co.id/comments/feed/

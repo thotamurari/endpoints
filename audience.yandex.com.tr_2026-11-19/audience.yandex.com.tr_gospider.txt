@@ -1,0 +1,12 @@
+https://audience.yandex.com.tr/*?*
+https://audience.yandex.com.tr/*/
+https://audience.yandex.com.tr/$
+https://audience.yandex.com.tr
+[url] - [code-200] - https://yastatic.net/jquery/1.8.3/jquery.min.js
+https://audience.yandex.com.tr/
+[url] - [code-200] - https://yastatic.net/s3/audience/_/ICMeIDQLBiL2S1CL3Q83WM1qnVA.js
+[url] - [code-200] - https://yastatic.net/jquery/1.8.3/jquery.js
+https://passport.yandex.com.tr/auth?origin=audience&retpath=https%3A%2F%2Faudience.yandex.com.tr%2F
+https://passport.yandex.com.tr/pwl-yandex/reg/portal?retpath=https%3A%2F%2Faudience.yandex.com.tr%2F
+https://audience.yandex.com.tr/#error:no_yandexuid_cookie
+[url] - [code-200] - https://yastatic.net/s3/audience/2.18.0/pages-desktop/audience/audience/_audience_tr.js

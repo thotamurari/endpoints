@@ -1,0 +1,35 @@
+https://forum.nachi.org/
+https://forum.nachi.org/admin/
+https://forum.nachi.org/auth/
+https://forum.nachi.org/assets/js/browser-update*.js
+https://forum.nachi.org/email/
+https://forum.nachi.org/session
+https://forum.nachi.org/user-api-key
+https://forum.nachi.org/*?api_key*
+https://forum.nachi.org/*?*api_key*
+https://forum.nachi.org/badges
+https://forum.nachi.org/my
+https://forum.nachi.org/search
+https://forum.nachi.org/tag/*/l
+https://forum.nachi.org/g
+https://forum.nachi.org/t/*/*.rss
+https://forum.nachi.org/c/*.rss
+https://forum.nachi.org
+https://forum.nachi.org/manifest.webmanifest
+https://sea2.discourse-cdn.com/internachi/theme-javascripts/ddea288895bad56408ec55f19ceb27d4891cd29e.js?__ws=forum.nachi.org
+[url] - [code-200] - https://forum.nachi.org/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://sea2.discourse-cdn.com/internachi/theme-javascripts/689f014e139c7170c8efc3e0914a3f4007db8877.js?__ws=forum.nachi.org
+https://forum.nachi.org/latest.md
+https://forum.nachi.org/opensearch.xml
+[url] - [code-200] - https://sea2.discourse-cdn.com/internachi/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=forum.nachi.org
+[url] - [code-200] - https://sea2.discourse-cdn.com/internachi/extra-locales/2ec0cd18ff83d093a9a8abae0baee24128326645/en/overrides.js?__ws=forum.nachi.org
+[url] - [code-200] - https://global.discourse-cdn.com/internachi/assets/br/browser-update-91688f13.js
+
+[url] - [code-200] - https://sea2.discourse-cdn.com/internachi/theme-javascripts/c8d57ce804b2e561d7e7d377a71ffc5594838d40.js?__ws=forum.nachi.org
+[url] - [code-200] - https://global.discourse-cdn.com/internachi/assets/plugins/footnote_extra-95ffab71.js
+https://sea2.discourse-cdn.com/internachi/theme-javascripts/daaefdf035b031662553a054f8312448829aa41d.js?__ws=forum.nachi.org
+[url] - [code-200] - https://global.discourse-cdn.com/internachi/assets/br/discourse-b5l4rtm2.digested.js
+[url] - [code-200] - https://global.discourse-cdn.com/internachi/assets/br/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/internachi/extra-locales/592434fc99b12afed95fb5aef740be539f39f201/en/main.js
+https://forum.nachi.org/u/
+https://forum.nachi.org/u

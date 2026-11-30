@@ -1,0 +1,11 @@
+https://resources.instructure.com/page_views/
+https://resources.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+https://resources.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/95993d62dfbe9b9e95e513b7504fbd2b/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+https://resources.instructure.com/privacy_policy
+[url] - [code-200] - https://instructure-uploads.s3.amazonaws.com/account_40260000000000001/attachments/20739/canvabadges6.js?AWSAccessKeyId=AKIAJFNFXH2V2O7RPCAA&Expires=1917561318&Signature=P118SR6S3JQme6jzBcwuNa5j7vo%3D&response-cache-control=Cache-Control%3Amax-age%3D473364000%2C%20public&response-expires=473364000
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Denver-5a1a1e2c02.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

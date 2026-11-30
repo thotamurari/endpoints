@@ -1,0 +1,101 @@
+https://au.formswim.com/
+https://au.formswim.com/products/account
+https://au.formswim.com/products/orders
+https://au.formswim.com/products/checkout
+https://au.formswim.com/*/products/account
+https://au.formswim.com/*/products/orders
+https://au.formswim.com/*/products/checkout
+https://au.formswim.com/collections/account
+https://au.formswim.com/collections/orders
+https://au.formswim.com/collections/checkout
+https://au.formswim.com/*/collections/account
+https://au.formswim.com/*/collections/orders
+https://au.formswim.com/*/collections/checkout
+https://au.formswim.com/pages/checkout
+https://au.formswim.com/*/pages/checkout
+https://au.formswim.com/blogs/*account
+https://au.formswim.com/blogs/*orders
+https://au.formswim.com/blogs/*checkout
+https://au.formswim.com/*/blogs/*account
+https://au.formswim.com/*/blogs/*orders
+https://au.formswim.com/*/blogs/*checkout
+https://au.formswim.com/admin
+https://au.formswim.com/cart/
+https://au.formswim.com/*/cart/
+https://au.formswim.com/checkout
+https://au.formswim.com/*/checkout
+https://au.formswim.com/checkouts/
+https://au.formswim.com/*/checkouts/
+https://au.formswim.com/orders
+https://au.formswim.com/*/orders
+https://au.formswim.com/account/login
+https://au.formswim.com/*/account/login
+https://au.formswim.com/account
+https://au.formswim.com/*/account
+https://au.formswim.com/57702252741
+https://au.formswim.com/cdn/wpm/*.js
+https://au.formswim.com/services
+https://au.formswim.com/sf_*
+https://au.formswim.com/.well-known/shopify/monorail
+https://au.formswim.com/cart.js
+https://au.formswim.com/*/cart.js
+https://au.formswim.com/recommendations/products
+https://au.formswim.com/*/recommendations/products
+https://au.formswim.com/collections/*sort_by*
+https://au.formswim.com/*/collections/*sort_by*
+https://au.formswim.com/collections/*+*
+https://au.formswim.com/collections/*%2B*
+https://au.formswim.com/collections/*%2b*
+https://au.formswim.com/*/collections/*+*
+https://au.formswim.com/*/collections/*%2B*
+https://au.formswim.com/*/collections/*%2b*
+https://au.formswim.com/collections/*filter*&*filter*
+https://au.formswim.com/*/collections/*filter*&*filter*
+https://au.formswim.com/blogs/*+*
+https://au.formswim.com/blogs/*%2B*
+https://au.formswim.com/blogs/*%2b*
+https://au.formswim.com/*/blogs/*+*
+https://au.formswim.com/*/blogs/*%2B*
+https://au.formswim.com/*/blogs/*%2b*
+https://au.formswim.com/*?*ls=*&ls=*
+https://au.formswim.com/*?*ls%3*ls%3*
+https://au.formswim.com/*?*oseid=*
+https://au.formswim.com/*?*preview_theme_id=*
+https://au.formswim.com/*?*preview_script_id=*
+https://au.formswim.com/products/
+https://au.formswim.com/*/products/
+https://au.formswim.com/collections/
+https://au.formswim.com/*/collections/
+https://au.formswim.com/pages/
+https://au.formswim.com/*/pages/
+https://au.formswim.com/blogs/
+https://au.formswim.com/*/blogs/
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-AU&default_configuration_id=2076541125&shop_id=57702252741
+https://au.formswim.com/.well-known/ucp
+[url] - [code-200] - https://au.formswim.com/cdn/shop/files/pandectes-rules.js?v=14462054988409978076
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/section.header.js?v=131436772188899295861794514639
+[url] - [code-200] - https://au.formswim.com/checkouts/internal/preloads.js?locale=en-AU&default_configuration_id=2076541125
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/section.country-modal.js?v=110650708051084933701794514631
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1ef7b-c47f-7590-a206-c3509fe64104/judgeme-866/assets/loader.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/vendor@section.collection-list@section.content-cards@section.featured-collection@section.header@section.product-overview@section.tabs@section.tracking-overview@section.workout-cards@snippet.cart-confirmation@snippet.mini-cart@template.blog.js?v=110789672124364926331794514697
+[url] - [code-200] - https://au.formswim.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/vendor@template.cart.js?v=166537360071744615111794514710
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/section.footer.js?v=182912877093708716941794514638
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/vendor@layout.theme@section.country-modal.js?v=6169938207870617951794514694
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/vendor@section.header@snippet.cart-confirmation@snippet.mini-cart@template.cart@template.collection@template.product.js?v=15405826716236009371794514701
+[url] - [code-200] - https://geoip-js.com/js/apis/geoip2/v2.1/geoip2.js
+[url] - [code-200] - https://au.formswim.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://au.formswim.com/cart
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/template.cart.js?v=119040463456444273961794514690
+[url] - [code-200] - https://au.formswim.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/layout.theme.js?v=138969920312794894371794514619
+[url] - [code-200] - https://au.formswim.com/cdn/shop/t/202/assets/vendor@section.footer@section.leadgen@section.newsletter@snippet.leadgen-form@snippet.newsletter-form.js?v=114894023473937974381794514700
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/TT3Xe9/klaviyo.js?company_id=TT3Xe9
+
+[url] - [code-200] - https://au.formswim.com/cart.js?view=max-qty
+[url] - [code-200] - https://au.formswim.com/cart/update.js
+[url] - [code-200] - https://au.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.Df9Y92uL.js
+[url] - [code-200] - https://au.formswim.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.B-mkzOSS.js

@@ -1,0 +1,38 @@
+https://accounts.olacabs.com
+[aws-s3] - //s3-ap-southeast-1.amazonaws.com/ola-prod-website
+https://accounts.olacabs.com/en-in/
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/ow.0.0.4b.js
+https://accounts.olacabs.com/en-in/manifest.json
+[url] - [code-200] - https://olawebcdn.com/assets/fingerprint2-min.js
+[url] - [code-200] - https://accounts.olacabs.com/en-in/app.f7521792.js
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/fingerprint1.js
+
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/vue-router.2.7.0a.min.js
+[url] - [code-200] - https://accounts.olacabs.com/en-in/router.95ad81a3.js
+https://accounts.olacabs.com/
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/vue.runtime.2.4.2a.min.js
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/vue.runtime.2.4.2a.js
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/vue-router.2.7.0a.js
+https://accounts.olacabs.com/verify-email/hashvalue
+https://accounts.olacabs.com/verify-email/
+https://accounts.olacabs.com/partner
+https://accounts.olacabs.com/refresh
+https://accounts.olacabs.com/logout
+https://accounts.olacabs.com/manage-your-data/:screen
+https://accounts.olacabs.com/kyc
+https://accounts.olacabs.com/reset-password/:userId/:token
+https://accounts.olacabs.com/nop
+[url] - [code-200] - https://accounts.olacabs.com/manifest.json
+https://accounts.olacabs.com/verify-email/:token
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/manifest.json
+https://accounts.olacabs.com/kyc-full
+https://accounts.olacabs.com/data-privacy/:screen
+[url] - [code-200] - https://accounts.olacabs.com/lib/fingerprint1.js
+[url] - [code-200] - https://accounts.olacabs.com/en-in/lib/lib/fingerprint1.js
+https://accounts.olacabs.com/2fa/:screen
+https://accounts.olacabs.com/kyc-submitted
+https://accounts.olacabs.com/en-in/lib/text/javascript
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://accounts.olacabs.com/text/javascript
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=
+https://accounts.olacabs.com/alchemist-api/event/publish

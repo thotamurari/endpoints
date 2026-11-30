@@ -1,0 +1,63 @@
+https://www.golinks.com/
+https://www.golinks.com/blog/
+https://www.golinks.com/help/
+https://www.golinks.com/blog/wp-admin/
+https://www.golinks.com/help/wp-admin/
+https://www.golinks.com/help/xmlrpc.php
+https://www.golinks.com/blog/xmlrpc.php
+https://www.golinks.com
+https://www.golinks.com/help/wp-login.php?redirect_to=https%3A%2F%2Fwww.golinks.com%2Fhelp%2Fwp-admin%2F&reauth=1
+https://www.golinks.com/blog/wp-login.php?redirect_to=https%3A%2F%2Fwww.golinks.com%2Fblog%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.golinks.com/help/wp-admin/js/user-profile.min.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/vendor/wp-polyfill-inert.js?ver=3.1.2
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2
+https://www.golinks.com/help/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/jquery/jquery.min.js?ver=3.6.4
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.11
+[url] - [code-200] - https://www.golinks.com/help/wp-admin/js/password-strength-meter.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/wp-util.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.11
+https://www.golinks.com/blog/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/vendor/wp-polyfill-inert.js?ver=3.1.2
+[url] - [code-200] - https://www.golinks.com/help/wp-admin/js/user-profile.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/wp-util.min.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/zxcvbn-async.js?ver=1.0
+
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/underscore.min.js?ver=1.13.4
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/i18n.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.11
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.0
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/underscore.js?ver=1.13.4
+[url] - [code-200] - https://www.golinks.com/blog/wp-admin/js/user-profile.min.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/hooks.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/jquery/jquery.js?ver=3.6.4
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/i18n.min.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/hooks.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/jquery/jquery.min.js?ver=3.6.4
+[url] - [code-200] - https://www.golinks.com/help/wp-admin/js/password-strength-meter.min.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/i18n.min.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/wp-util.min.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.11
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/wp-util.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/underscore.js?ver=1.13.4
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/i18n.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/dist/hooks.min.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://www.golinks.com/blog/wp-admin/js/user-profile.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/blog/wp-admin/js/password-strength-meter.min.js?ver=01dd715cbf38c0f7261539405c3dbb77
+https://www.golinks.com/blog/privacy-policy/
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/underscore.min.js?ver=1.13.4
+[url] - [code-200] - https://www.golinks.com/help/wp-includes/js/dist/hooks.min.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://www.golinks.com/blog/wp-admin/js/password-strength-meter.js?ver=01dd715cbf38c0f7261539405c3dbb77
+[url] - [code-200] - https://www.golinks.com/blog/wp-includes/js/jquery/jquery.js?ver=3.6.4
+https://www.golinks.com/text/javascript

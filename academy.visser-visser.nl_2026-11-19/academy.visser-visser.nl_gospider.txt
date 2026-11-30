@@ -1,0 +1,15 @@
+https://academy.visser-visser.nl/do;jsessionid=7E2B9A22743262104B739BA216A5F107?action=home
+[url] - [code-200] - https://academy.visser-visser.nl/js/revokedCertificateComment.js
+
+https://academy.visser-visser.nl/do?action=viewCatalog
+[url] - [code-200] - https://academy.visser-visser.nl/js/skipToMainContent.js
+https://academy.visser-visser.nl/do?action=home
+https://academy.visser-visser.nl/style/vue/style
+[url] - [code-200] - https://academy.visser-visser.nl/js/header.js
+[url] - [code-200] - https://academy.visser-visser.nl/js/dojo/mt/content.js
+[url] - [code-200] - https://academy.visser-visser.nl/js/dojo/dojo/dojo.js
+[url] - [code-200] - https://academy.visser-visser.nl/js/dojo/ans/widgets.js
+[url] - [code-200] - https://academy.visser-visser.nl/js/front-end/home.js
+[url] - [code-200] - https://academy.visser-visser.nl/js/courseTile.js
+https://academy.visser-visser.nl/js/smd/viewNotifications.smd
+https://academy.visser-visser.nl/style/front-end/style

@@ -1,0 +1,6 @@
+https://apt.datadoghq.com
+[aws-s3] - //s3.amazonaws.com/apt.datadoghq.com
+[url] - [code-200] - https://apt.datadoghq.com/list.js
+
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.js

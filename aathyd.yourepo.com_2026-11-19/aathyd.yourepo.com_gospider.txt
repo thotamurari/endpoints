@@ -1,0 +1,10 @@
+https://aathyd.yourepo.com/
+https://aathyd.yourepo.com/.well-known/
+https://aathyd.yourepo.com/Release
+https://aathyd.yourepo.com/cgi-bin
+https://aathyd.yourepo.com/payment_endpoint
+https://aathyd.yourepo.com/*.inc$
+https://aathyd.yourepo.com/*.cgi
+https://aathyd.yourepo.com/*.bz2$
+https://aathyd.yourepo.com/*.deb$
+https://aathyd.yourepo.com

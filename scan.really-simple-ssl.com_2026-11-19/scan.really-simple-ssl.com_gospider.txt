@@ -1,0 +1,7 @@
+https://scan.really-simple-ssl.com
+https://scan.really-simple-ssl.com/test
+[url] - [code-200] - https://scan.really-simple-ssl.com/assets/index.e96252a4.js
+https://scan.really-simple-ssl.com/test/
+[url] - [code-200] - https://scan.really-simple-ssl.com/test/assets/index.bc2ae292.js
+
+https://scan.really-simple-ssl.com/php/curl.php

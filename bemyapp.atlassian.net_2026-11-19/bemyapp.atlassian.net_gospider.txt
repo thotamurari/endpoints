@@ -1,0 +1,15 @@
+https://bemyapp.atlassian.net/
+https://bemyapp.atlassian.net/wiki/
+https://bemyapp.atlassian.net/sr/
+https://bemyapp.atlassian.net/si/
+https://bemyapp.atlassian.net/charts
+https://bemyapp.atlassian.net/secure/ConfigureReport.jspa
+https://bemyapp.atlassian.net/secure/ConfigureReport!default.jspa
+https://bemyapp.atlassian.net/secure/admin/
+https://bemyapp.atlassian.net/l/cx/
+https://bemyapp.atlassian.net/login
+https://bemyapp.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F249b7d9e-ecc9-4b61-84ae-20090e73661e%26continue%3Dhttps%253A%252F%252Fbemyapp.atlassian.net%252F&application=jira&orgId=c9c42e4a-5cfe-426e-ba04-2609960249a4
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fbemyapp.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F249b7d9e-ecc9-4b61-84ae-20090e73661e%26continue%3Dhttps%253A%252F%252Fbemyapp.atlassian.net&application=jira&orgId=c9c42e4a-5cfe-426e-ba04-2609960249a4
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F249b7d9e-ecc9-4b61-84ae-20090e73661e%26continue%3Dhttps%253A%252F%252Fbemyapp.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=c9c42e4a-5cfe-426e-ba04-2609960249a4

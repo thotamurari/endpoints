@@ -1,0 +1,17 @@
+https://m.prismanote.com/assist$
+https://m.prismanote.com/login.do
+https://m.prismanote.com/login/join.jsp$
+https://m.prismanote.com/join$
+https://m.prismanote.com/
+https://m.prismanote.com/client/prismanote
+https://accounts.zoho.eu/signin?servicename=ZohoAssist&serviceurl=https%3A%2F%2Fm.prismanote.com%3A443%2Fapp
+[url] - [code-200] - https://static.zohocdn.com/assist/web_static/antd-core-f589c556473996165460.js
+[url] - [code-200] - https://static.zohocdn.com/assist/web_static/vendor-core-ae47776cef008be3114e.js
+[url] - [code-200] - https://static.zohocdn.com/assist/web_static/client-portal-c90fb935cb9dc0a631b3.js
+[url] - [code-200] - https://static.zohocdn.com/assist/web_static/vendor-c6838e71d853ecf574b3.js
+[url] - [code-200] - https://static.zohocdn.com/ichat/js/Oct_30_2026_14976116_wmsbar.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/js/security.a7a04230db3595a11a1c4472532fc02d.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.min.17207ceac5ac7416f9ceaf6f3d1c1d18.js
+[url] - [code-200] - https://static.zohocdn.com/ichat/js/Oct_30_2026_14976116_wmsliteapi.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js

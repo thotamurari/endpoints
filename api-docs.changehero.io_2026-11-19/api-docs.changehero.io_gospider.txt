@@ -1,0 +1,22 @@
+https://api-docs.changehero.io
+[url] - [code-200] - https://api-docs.changehero.io/assets/main.bundle.js?v=1792672269179
+
+https://api-docs.changehero.io/controllers/v2/createTransaction.ts
+https://api-docs.changehero.io/application/x-www-form-urlencoded
+https://api-docs.changehero.io/application/javascript
+https://api-docs.changehero.io/controllers/v2/minAmount.ts
+https://api-docs.changehero.io/application/json
+https://api-docs.changehero.io/controllers/v2/getStatus.ts
+https://api-docs.changehero.io/controllers/v2/affiliates.ts
+https://api-docs.changehero.io/text/html
+https://api-docs.changehero.io/application/xml
+https://api-docs.changehero.io/controllers/v2/transactionsList.ts
+https://api-docs.changehero.io/controllers/v2/currenciesFull.ts
+https://api-docs.changehero.io/controllers/v2/generateAddress.ts
+https://api-docs.changehero.io/text/css
+https://api-docs.changehero.io/text/xml
+https://api-docs.changehero.io/controllers/v2/createFixTransaction.ts
+https://api-docs.changehero.io/controllers/v2/currencies.ts
+https://api-docs.changehero.io/controllers/v2/getFixRate.ts
+https://api-docs.changehero.io/text/plain
+https://api-docs.changehero.io/controllers/v2/exchangeAmount.ts

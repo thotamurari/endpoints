@@ -1,0 +1,67 @@
+https://ai-partner.360.cn
+[url] - [code-200] - https://ai-partner.360.cn/js/app.js
+https://ai-partner.360.cn/admin.html
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js
+[url] - [code-200] - https://ai-partner.360.cn/js/admin.js?v=1.3.3
+https://ai-partner.360.cn/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.js
+https://ai-partner.360.cn/api/user/current
+https://ai-partner.360.cn/api/products-list
+https://ai-partner.360.cn/login.html
+https://ai-partner.360.cn/api/notifications
+https://ai-partner.360.cn/api/notifications/unread-count
+https://ai-partner.360.cn/api/channel-cooperations/
+https://ai-partner.360.cn/api/partner-rights/query?company_name=
+https://ai-partner.360.cn/api/channel-cooperations
+https://ai-partner.360.cn/api/channel-cooperations?pageSize=999
+https://ai-partner.360.cn/api/channel-cooperations/export
+https://ai-partner.360.cn/api/channel-cooperations?
+https://ai-partner.360.cn/api/channel-opportunities
+https://ai-partner.360.cn/admin.html#qualification
+https://ai-partner.360.cn/api/admin/users?pageSize=999
+https://ai-partner.360.cn/api/notifications/
+https://ai-partner.360.cn/api/channel-opportunities?
+https://ai-partner.360.cn/api/channel-opportunities/export
+https://ai-partner.360.cn/api/channel-opportunities/
+https://ai-partner.360.cn/admin.html#partners
+https://ai-partner.360.cn/api/channel-opportunities?pageSize=999
+https://ai-partner.360.cn/admin.html#rights
+https://ai-partner.360.cn/?partner=
+https://ai-partner.360.cn/api/admin/privacy-config
+https://ai-partner.360.cn/api/admin/users/
+https://ai-partner.360.cn/api/admin/organizations?pageSize=200
+https://ai-partner.360.cn/api/admin/audit-logs/export
+https://ai-partner.360.cn/api/admin/users?
+https://ai-partner.360.cn/api/admin/organizations
+https://ai-partner.360.cn/api/admin/organizations/
+https://ai-partner.360.cn/api/admin/partners/approved
+https://ai-partner.360.cn/api/admin/domains/
+https://ai-partner.360.cn/api/admin/domains
+https://ai-partner.360.cn/api/admin/certificates
+https://ai-partner.360.cn/api/admin/modules
+https://ai-partner.360.cn/api/admin/my-domains
+https://ai-partner.360.cn/api/admin/organizations?
+https://ai-partner.360.cn/api/admin/partners/
+https://ai-partner.360.cn/api/admin/backup/schedule
+https://ai-partner.360.cn/api/admin/certificates/
+https://ai-partner.360.cn/cert-view.html?token=${c.token}
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.js
+https://ai-partner.360.cn/api/admin/partners/approved?all=1
+https://ai-partner.360.cn/api/admin/partner-products/all
+https://ai-partner.360.cn/api/admin/backup/list
+https://ai-partner.360.cn/api/admin/products
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js
+https://ai-partner.360.cn/api/admin/roles?
+https://ai-partner.360.cn/api/admin/roles/
+https://ai-partner.360.cn/api/admin/users
+https://ai-partner.360.cn/api/system/version
+https://ai-partner.360.cn/api/admin/roles
+https://ai-partner.360.cn/api/admin/audit-logs?
+https://ai-partner.360.cn/api/admin/certificates?
+https://ai-partner.360.cn/api/admin/organizations?pageSize=999
+https://ai-partner.360.cn/api/admin/partners?
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js

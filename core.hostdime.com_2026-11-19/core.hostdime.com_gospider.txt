@@ -1,0 +1,16 @@
+https://core.hostdime.com/img/
+https://core.hostdime.com/css/
+https://core.hostdime.com/java/
+https://core.hostdime.com/js/
+https://core.hostdime.com/less/
+https://core.hostdime.com/font/
+https://core.hostdime.com/auth/login
+https://core.hostdime.com/auth/create
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://core.hostdime.com/auth/subaccount
+[url] - [code-200] - https://core.hostdime.com/js/jquery-3.5.1.min.js
+https://core.hostdime.com/auth/forgot
+https://core.hostdime.com/auth/subaccountforgot
+[url] - [code-200] - https://core.hostdime.com/js/controllers/auth/create.js?1793208646
+[url] - [code-200] - https://core.hostdime.com/js/telInput.js?1793208646
+

@@ -1,0 +1,11 @@
+https://app.webcrm.com
+https://login.webcrm.com/?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fresponse_type%3Dcode%26scope%3Dopenid%26client_id%3Dweb.mainsys.ro.client%26redirect_uri%3Dhttps%253A%252F%252Fapp.webcrm.com%252FStart.aspx%26state%3Djbfvr6m7neuLFMJC3wSlvkOH7lldgHdOOJBgOtudZSPFVrrP2WtLxRihTYwj1DkY
+https://login.webcrm.com/sso/microsoft?returnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fresponse_type%3Dcode%26scope%3Dopenid%26client_id%3Dweb.mainsys.ro.client%26redirect_uri%3Dhttps%253A%252F%252Fapp.webcrm.com%252FStart.aspx%26state%3Djbfvr6m7neuLFMJC3wSlvkOH7lldgHdOOJBgOtudZSPFVrrP2WtLxRihTYwj1DkY
+[url] - [code-200] - https://login.webcrm.com/lib/bootstrap/dist/js/bootstrap.min.js
+[url] - [code-200] - https://login.webcrm.com/lib/jquery-validation/dist/jquery.validate.min.js
+[url] - [code-200] - https://login.webcrm.com/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+[url] - [code-200] - https://login.webcrm.com/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+[url] - [code-200] - https://login.webcrm.com/lib/jquery/dist/jquery.min.js
+[url] - [code-200] - https://login.webcrm.com/lib/jquery-validation/dist/jquery.validate.js
+[url] - [code-200] - https://login.webcrm.com/lib/jquery/dist/jquery.js
+[url] - [code-200] - https://login.webcrm.com/lib/bootstrap/dist/js/bootstrap.js

@@ -1,0 +1,141 @@
+https://food.zendesk.com/children
+https://food.zendesk.com/groups
+https://food.zendesk.com/organizations
+https://food.zendesk.com/requests
+https://food.zendesk.com/registration
+https://food.zendesk.com/plans
+https://food.zendesk.com/accounts
+https://food.zendesk.com/account
+https://food.zendesk.com/proxy
+https://food.zendesk.com/rules
+https://food.zendesk.com/tags
+https://food.zendesk.com/ticket_fields
+https://food.zendesk.com/reports
+https://food.zendesk.com/search
+https://food.zendesk.com/slas
+https://food.zendesk.com/integrations
+https://food.zendesk.com/users
+https://food.zendesk.com/suspended_tickets
+https://food.zendesk.com/events
+https://food.zendesk.com/console
+https://food.zendesk.com/requests/*/satisfaction/
+https://food.zendesk.com/hc/activity
+https://food.zendesk.com/hc/change_language/
+https://food.zendesk.com/hc/communities/public/topics/*?*filter=
+https://food.zendesk.com/hc/communities/public/questions$
+https://food.zendesk.com/hc/communities/public/questions?*filter=
+https://food.zendesk.com/hc/communities/public/questions/unanswered
+https://food.zendesk.com/hc/*/signin
+https://food.zendesk.com/hc/requests/
+https://food.zendesk.com/hc/*/requests/
+https://food.zendesk.com/hc/*/requests/new
+https://food.zendesk.com/hc/*/search
+https://food.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://food.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://food.zendesk.com/access/normal
+https://food.zendesk.com/access/sso_bypass
+https://food.zendesk.com/access/unauthenticated
+https://food.zendesk.com/theming
+https://food.zendesk.com/knowledge
+https://food.zendesk.com/access/
+https://food.zendesk.com/auth/
+https://food.zendesk.com/cdn-cgi/
+https://food.zendesk.com/tickets
+https://food.zendesk.com
+https://food.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdiscoverygoapps.zendesk.com&auth_origin=360004381834%2Cfalse%2Ctrue&brand_id=360004381834&locale=1&return_to=https%3A%2F%2Ffood.zendesk.com%2F&theme=hc
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Ffood.zendesk.com%2Forganizations&role=end_user
+https://food.zendesk.com/agent/admin/ticket_fields
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Ffood.zendesk.com%2Frules&role=end_user
+https://sso.wbd.com/app/zendesk/exkymfvkeo1Kljngu0x7/sso/saml?RelayState=https%3A%2F%2Ffood.zendesk.com%2Ftickets&brand_id=360004381834&SAMLRequest=jZHNT8JAEMXv%2FhXN3vuxZQt0Q0saiEkTNAbUg7d1O0jjftSdLYJ%2FvaFKggeN%0A15n55b15bzY%2FaBXswWFrTUFolJB5eTVDoVXHq97vzBreekAfHLQyyIdFQXpn%0AuBXYIjdCA3Iv%2Baa6WfE0SnjnrLfSKnKB%2FE0IRHC%2BtYYE9bIgJ8CFeT4W6YRN%0AwiR7HoWM5SKc5oyFdDtiyYTlyXSbkaBG7KE26IXxBUmTdBxSGtL8nlLOGM%2By%0AJxI8nr9Lo4QE1VlsYQ32GtwG3L6V8LBeFWTnfYc8jpsWpd2DO75Y0XUYfYBp%0AAF8jaXUspATE%2BOSSlENSfHDhyn%2FQs%2FgS%2BM75Vmiol3dWtfIYVErZ94UD4aEg%0A3vVAgmvrtPC%2FZ0gjOkzaJtwOpxy0aFXVNA4QSVx%2Bqf4stLz6BA%3D%3D%0A
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Ffood.zendesk.com%2Fsuspended_tickets&role=end_user
+https://sso.wbd.com/app/zendesk/exkymfvkeo1Kljngu0x7/sso/saml?RelayState=https%3A%2F%2Ffood.zendesk.com%2Freports&brand_id=360004381834&SAMLRequest=jZHNT8JAEMXv%2FBXN3rftlpaPDS1pICZN0BhQD96W7iCN%2B1F3tgj%2B9YYqCR40%0AXmfml%2Ffmvdn8qFVwAIeNNTlhYUzmxWCGQquWl53fmzW8dYA%2BOGplkPeLnHTO%0AcCuwQW6EBuS%2B5pvydsWTMOats97WVpEr5G9CIILzjTUkqJY5OQOODkdyBJkE%0AyuJkS1OWxHQSpzu6G4%2B3cjgZTjMJJKgQO6gMemF8TpI4GVHGKJs%2BMMbTlGfZ%0AMwmeLt8lYUyC8iK2sAY7DW4D7tDU8Lhe5WTvfYs8imSDtT2AO71Y0bYYfoCR%0AgK9hbXUk6hoQo7NLUvRJ8d6FK%2F5Bz6Jr4DvnO6GhWt5b1dSnoFTKvi8cCA85%0A8a4DEtxYp4X%2FPUMWsn7SSLrrTzlo0ahSSgeIJCq%2BVH8WWgw%2BAQ%3D%3D%0A
+https://help.food.com/auth/v3/signin?brand_id=360004381834&return_to=https%3A%2F%2Ffood.zendesk.com%2Ftheming&role=end_user
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Ffood.zendesk.com%2Fusers&role=end_user
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Ffood.zendesk.com%2Ftags&role=end_user
+https://food.zendesk.com/hc/favicon
+https://food.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://food.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://food.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://food.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://food.zendesk.com/mfa/setup
+https://food.zendesk.com/password/set
+https://food.zendesk.com/signin
+https://food.zendesk.com/_error
+https://food.zendesk.com/static/chunks/
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://food.zendesk.com/password/forgot
+https://food.zendesk.com/application/json
+https://food.zendesk.com/error
+https://food.zendesk.com/access/token
+https://food.zendesk.com/mfa/required
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://food.zendesk.com/mfa
+https://food.zendesk.com/password/reset
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://food.zendesk.com/register
+https://food.zendesk.com/mfa/manage
+https://food.zendesk.com/_app
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://food.zendesk.com/tsv
+https://food.zendesk.com/sso_bypass
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.food.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://food.zendesk.com/
+https://food.zendesk.com/a/b
+https://food.zendesk.com/YY/MM/DD
+https://food.zendesk.com/a/i
+https://food.zendesk.com/YYYY/MM/DD
+https://food.zendesk.com/_next/image
+https://food.zendesk.com/api
+https://food.zendesk.com/#?
+https://food.zendesk.com/:path*
+https://food.zendesk.com/_next/development/request-insights
+https://food.zendesk.com/_next/
+https://food.zendesk.com/api/
+https://food.zendesk.com/404
+https://food.zendesk.com/next/router
+https://food.zendesk.com/_document
+https://food.zendesk.com/index
+https://food.zendesk.com/_next
+https://food.zendesk.com/image/webp
+https://food.zendesk.com/text/partytown
+https://food.zendesk.com/_next/data/
+https://food.zendesk.com/index/
+https://food.zendesk.com/auth/v3/_next/image
+https://food.zendesk.com/_global-error
+https://food.zendesk.com/500
+https://food.zendesk.com/text/plain
+https://food.zendesk.com/_not-found
+https://food.zendesk.com/text/css

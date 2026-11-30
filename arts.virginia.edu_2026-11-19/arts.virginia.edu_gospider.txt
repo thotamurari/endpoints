@@ -1,0 +1,82 @@
+https://arts.virginia.edu/core/*.css$
+https://arts.virginia.edu/core/*.css?
+https://arts.virginia.edu/core/*.js$
+https://arts.virginia.edu/core/*.js?
+https://arts.virginia.edu/core/*.gif
+https://arts.virginia.edu/core/*.jpg
+https://arts.virginia.edu/core/*.jpeg
+https://arts.virginia.edu/core/*.png
+https://arts.virginia.edu/core/*.svg
+https://arts.virginia.edu/profiles/*.css$
+https://arts.virginia.edu/profiles/*.css?
+https://arts.virginia.edu/profiles/*.js$
+https://arts.virginia.edu/profiles/*.js?
+https://arts.virginia.edu/profiles/*.gif
+https://arts.virginia.edu/profiles/*.jpg
+https://arts.virginia.edu/profiles/*.jpeg
+https://arts.virginia.edu/profiles/*.png
+https://arts.virginia.edu/profiles/*.svg
+https://arts.virginia.edu/core/
+https://arts.virginia.edu/profiles/
+https://arts.virginia.edu/README.md
+https://arts.virginia.edu/composer/Metapackage/README.txt
+https://arts.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://arts.virginia.edu/composer/Plugin/Scaffold/README.md
+https://arts.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://arts.virginia.edu/composer/Template/README.txt
+https://arts.virginia.edu/modules/README.txt
+https://arts.virginia.edu/sites/README.txt
+https://arts.virginia.edu/themes/README.txt
+https://arts.virginia.edu/web.config
+https://arts.virginia.edu/admin/
+https://arts.virginia.edu/comment/reply/
+https://arts.virginia.edu/filter/tips
+https://arts.virginia.edu/node/add/
+https://arts.virginia.edu/search/
+https://arts.virginia.edu/user/register
+https://arts.virginia.edu/user/password
+https://arts.virginia.edu/user/login
+https://arts.virginia.edu/user/logout
+https://arts.virginia.edu/media/oembed
+https://arts.virginia.edu/*/media/oembed
+https://arts.virginia.edu/index.php/admin/
+https://arts.virginia.edu/index.php/comment/reply/
+https://arts.virginia.edu/index.php/filter/tips
+https://arts.virginia.edu/index.php/node/add/
+https://arts.virginia.edu/index.php/search/
+https://arts.virginia.edu/index.php/user/password
+https://arts.virginia.edu/index.php/user/register
+https://arts.virginia.edu/index.php/user/login
+https://arts.virginia.edu/index.php/user/logout
+https://arts.virginia.edu/index.php/media/oembed
+https://arts.virginia.edu/index.php/*/media/oembed
+https://arts.virginia.edu
+https://arts.virginia.edu/
+https://arts.virginia.edu/search/node
+[url] - [code-200] - https://arts.virginia.edu/themes/arts/js/data.js?v=1.x
+
+[url] - [code-200] - https://arts.virginia.edu/themes/arts/js/main.js?v=1.x
+[url] - [code-200] - https://arts.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js
+https://arts.virginia.edu/calendar
+[url] - [code-200] - https://arts.virginia.edu/themes/arts/js/observer.js?v=1.x
+https://arts.virginia.edu/calendar/event?id=${e._id}
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.34/moment-timezone.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.34/moment-timezone.min.js
+https://arts.virginia.edu/students
+https://arts.virginia.edu/leadership
+https://arts.virginia.edu/stories
+https://arts.virginia.edu/resources
+https://arts.virginia.edu/get-involved
+https://arts.virginia.edu/guide
+[url] - [code-200] - https://cdn.usefathom.com/script.js
+https://arts.virginia.edu/artists
+https://arts.virginia.edu/explore-uva-arts-grounds
+https://arts.virginia.edu/affiliates
+https://arts.virginia.edu/centerforthearts
+https://arts.virginia.edu/alumni
+https://magazine.arts.virginia.edu
+https://arts.virginia.edu/give-now
+https://arts.virginia.edu/about
+[url] - [code-200] - https://arts.virginia.edu/core/assets/vendor/jquery/jquery.js?v=3.7.1

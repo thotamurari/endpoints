@@ -1,0 +1,2 @@
+https://keycloak.genaiconfigurator-dev.accenture.com/realms/RagDev3/protocol/openid-connect/auth?response_type=code&scope=openid%20profile%20email&client_id=rag-dev3-ui-oauth-server&state=J0PZPF8BVa_VYoLl09XQPcinYFg&redirect_uri=https%3A%2F%2Fui.genaiconfigurator-dev3.accenture.com%2Fredirect_uri&nonce=DZbnlsTPGttIRvkWfNU0Ult_SkzMP-qf-ibH1hUB-jw&code_challenge=rOvV_UGEsSAGD9zXkiC_VLYL8JdLWVI1KsA8FudCg18&code_challenge_method=S256
+[url] - [code-200] - https://keycloak.genaiconfigurator-dev.accenture.com/resources/4t6wv/login/keycloak.v2/js/passwordVisibility.js

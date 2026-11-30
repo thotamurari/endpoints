@@ -1,0 +1,77 @@
+https://je.zendesk.com/children
+https://je.zendesk.com/groups
+https://je.zendesk.com/organizations
+https://je.zendesk.com/requests
+https://je.zendesk.com/registration
+https://je.zendesk.com/plans
+https://je.zendesk.com/accounts
+https://je.zendesk.com/account
+https://je.zendesk.com/proxy
+https://je.zendesk.com/rules
+https://je.zendesk.com/tags
+https://je.zendesk.com/ticket_fields
+https://je.zendesk.com/reports
+https://je.zendesk.com/search
+https://je.zendesk.com/slas
+https://je.zendesk.com/integrations
+https://je.zendesk.com/users
+https://je.zendesk.com/suspended_tickets
+https://je.zendesk.com/events
+https://je.zendesk.com/console
+https://je.zendesk.com/requests/*/satisfaction/
+https://je.zendesk.com/hc/activity
+https://je.zendesk.com/hc/change_language/
+https://je.zendesk.com/hc/communities/public/topics/*?*filter=
+https://je.zendesk.com/hc/communities/public/questions$
+https://je.zendesk.com/hc/communities/public/questions?*filter=
+https://je.zendesk.com/hc/communities/public/questions/unanswered
+https://je.zendesk.com/hc/*/signin
+https://je.zendesk.com/hc/requests/
+https://je.zendesk.com/hc/*/requests/
+https://je.zendesk.com/hc/*/requests/new
+https://je.zendesk.com/hc/*/search
+https://je.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://je.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://je.zendesk.com/access/normal
+https://je.zendesk.com/access/sso_bypass
+https://je.zendesk.com/access/unauthenticated
+https://je.zendesk.com/theming
+https://je.zendesk.com/knowledge
+https://je.zendesk.com/access/
+https://je.zendesk.com/auth/
+https://je.zendesk.com/cdn-cgi/
+https://je.zendesk.com/tickets
+https://je.zendesk.com
+https://je.zendesk.com/agent/admin/ticket_fields
+https://je.zendesk.com/auth/v3/signin?role=end_user
+https://je.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fje.zendesk.com%2Ftags&role=end_user
+https://je.zendesk.com/auth/v3/signin?brand_id=47333&return_to=https%3A%2F%2Fje.zendesk.com%2Ftheming&role=end_user
+https://login.microsoftonline.com/612f5aff-57cb-4214-9fcb-d6e4665d890c/saml2?RelayState=https%3A%2F%2Fje.zendesk.com%2Ftickets&brand_id=47333&SAMLRequest=fZFPT8JAEMXvfIrN3rfttlBkQ0saiEkTNAbUg7dlO4Tq%2FsGdLaKf3lAlgYNe%0A572XN%2FOb6exoNDmAx9bZgvIoobNyMEVp9F5UXdjZFbx3gIEcjbYoeqGgnbfC%0ASWxRWGkARVBiXd0tRRolYu9dcMppehH5PyERwYfWWUrqRUFPAc%2FG6bZJJB%2By%0AHMYbNsyHGduMpGJqopSc5NmmSTJKasQOaotB2lDQNElzxjnjk0c%2BEvxGJNkL%0AJc%2Fn69IooaQ6l82dxc6AX4M%2FtAqeVsuC7kLYo4jjV4i%2BwDaAb5FyJpZKAWJ8%0AWoyWPRzRF%2Fvy2jiNL7VfivfSQL14cLpVn6TS2n3MPcgABQ2%2BA0punTcy%2FE2I%0AR7yftA3b9lYBRra6ahoPiDQuf1qv31UOvgE%3D%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://je.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fje.zendesk.com%2Frules&role=end_user
+https://login.microsoftonline.com/612f5aff-57cb-4214-9fcb-d6e4665d890c/saml2?RelayState=https%3A%2F%2Fje.zendesk.com%2Freports&brand_id=47333&SAMLRequest=fZFPT8JAEMXvfIrN3rftFoF2Q0saiEkTNAbUg7elO4Tq%2FsGdLaKf3lAlgYNe%0A572XN%2FOb6exoNDmAx9bZgvIoobNyMEVp9F5UXdjZFbx3gIEcjbYoeqGgnbfC%0ASWxRWGkARWjEurpbijRKxN674Bqn6UXk%2F4REBB9aZympFwU9BTwDGGc5jCaM%0A52rDbiYqY5LnG5aNUlAqTSeb4ZaSGrGD2mKQNhQ0TdIx45zx%2FJGPBM9EMnyh%0A5Pl8XRollFTnsrmz2Bnwa%2FCHtoGn1bKguxD2KOL4FaIvsArwLWqciWXTAGJ8%0AWoyWPRzRF%2Fvy2jiNL7VfivfSQL14cLptPkmltfuYe5ABChp8B5TcOm9k%2BJsQ%0Aj3g%2FaRXb9lYBRra6UsoDIo3Ln9brd5WDbw%3D%3D%0A
+https://je.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fje.zendesk.com%2Fusers&role=end_user
+https://je.zendesk.com/hc/favicon
+https://je.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fje.zendesk.com%2Forganizations&role=end_user
+https://je.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://je.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fje.zendesk.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://je.zendesk.com/auth/v3/password/forgot?brand_id=47333&return_to=null&locale=en-us
+
+https://login.microsoftonline.com/612f5aff-57cb-4214-9fcb-d6e4665d890c/saml2?RelayState=https%3A%2F%2Fje.zendesk.com&brand_id=47333&SAMLRequest=fZFPT8JAEMXvfIrN3rftFiiwaUsaiEkTNAbUg7dlO4bq%2FsGdLaKf3lAlgYNe%0A572XN%2FObfH40mhzAY%2BtsQXmU0Hk5yFEavRdVF3Z2De8dYCBHoy2KXiho561w%0AElsUVhpAEZTYVLcrkUaJ2HsXnHKaXkT%2BT0hE8KF1lpJ6WdBTwDMFTcpHUrJs%0AkkzZaLIdM6kmGdvCaCiHwxSy2ZiSGrGD2mKQNhQ0TdKMcc747IGPBZ8Knj1T%0A8nS%2BLo0SSqpz2cJZ7Az4DfhDq%2BBxvSroLoQ9ijh%2BhegLbAP4FilnYqkUIMan%0AxWjZwxF9sS%2BvjXl8qf1SvJMG6uW90636JJXW7mPhQQYoaPAdUHLjvJHhb0I8%0A4v2kbdhLbxVgZKurpvGASOPyp%2FX6XeXgGw%3D%3D%0A
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://je.zendesk.com/auth/v3/register?brand_id=47333&return_to=null&locale=en-us
+[url] - [code-200] - https://je.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://je.zendesk.com/auth/v3/_next/

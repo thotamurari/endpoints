@@ -1,0 +1,23 @@
+https://whoswho.accenture.com
+[url] - [code-200] - https://whoswho.accenture.com/flutter_bootstrap.js
+https://whoswho.accenture.com/
+
+https://whoswho.accenture.com/manifest.json
+[url] - [code-200] - https://whoswho.accenture.com/assets/vendor/cropper.min.js
+[url] - [code-200] - https://whoswho.accenture.com/assets/vendor/firebase/firebase_bundle.js
+https://whoswho.accenture.com/application/javascript
+[url] - [code-200] - https://whoswho.accenture.com/canvaskit.js
+https://whoswho.accenture.com/image/jpeg
+https://whoswho.accenture.com/image/png
+[url] - [code-200] - https://whoswho.accenture.com/font-cache-sw.js
+https://whoswho.accenture.com/auth/admin-restricted-operation
+https://whoswho.accenture.com/auth/unverified-email
+https://whoswho.accenture.com/auth/invalid-app-id
+https://whoswho.accenture.com/auth/invalid-message-payload
+https://whoswho.accenture.com/auth/code-expired
+https://whoswho.accenture.com/auth/credential-already-in-use
+https://whoswho.accenture.com/auth/dynamic-link-not-activated
+https://whoswho.accenture.com/auth/invalid-user-token
+https://whoswho.accenture.com/auth/expired-action-code
+https://whoswho.accenture.com/auth/invalid-app-credential
+https://whoswho.accenture.com/auth/custom-token-mismatch

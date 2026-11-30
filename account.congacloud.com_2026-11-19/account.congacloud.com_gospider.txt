@@ -1,0 +1,7 @@
+https://account.congacloud.com
+[url] - [code-200] - https://account.congacloud.com/main.f5384a517955ef2677b8.js
+
+[url] - [code-200] - https://account.congacloud.com/80.5e8aa8ed40a1ab1c2235.js
+https://account.congacloud.com/application/json
+https://account.congacloud.com/Account/LoginConfigByEmailDomain?returnUrl=
+[url] - [code-200] - https://account.congacloud.com/locales/en_US/translation.json

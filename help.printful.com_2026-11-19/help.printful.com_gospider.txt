@@ -1,0 +1,72 @@
+https://help.printful.com/children
+https://help.printful.com/groups
+https://help.printful.com/organizations
+https://help.printful.com/requests
+https://help.printful.com/registration
+https://help.printful.com/plans
+https://help.printful.com/accounts
+https://help.printful.com/account
+https://help.printful.com/proxy
+https://help.printful.com/rules
+https://help.printful.com/tags
+https://help.printful.com/ticket_fields
+https://help.printful.com/reports
+https://help.printful.com/search
+https://help.printful.com/slas
+https://help.printful.com/integrations
+https://help.printful.com/users
+https://help.printful.com/suspended_tickets
+https://help.printful.com/events
+https://help.printful.com/console
+https://help.printful.com/requests/*/satisfaction/
+https://help.printful.com/hc/activity
+https://help.printful.com/hc/change_language/
+https://help.printful.com/hc/communities/public/topics/*?*filter=
+https://help.printful.com/hc/communities/public/questions$
+https://help.printful.com/hc/communities/public/questions?*filter=
+https://help.printful.com/hc/communities/public/questions/unanswered
+https://help.printful.com/hc/*/signin
+https://help.printful.com/hc/requests/
+https://help.printful.com/hc/*/requests/
+https://help.printful.com/hc/*/requests/new
+https://help.printful.com/hc/*/search
+https://help.printful.com/api/v2/help_center/*/articles/*/stats/view
+https://help.printful.com/api/v2/help_center/community/posts/*/stats/view
+https://help.printful.com/access/normal
+https://help.printful.com/access/sso_bypass
+https://help.printful.com/access/unauthenticated
+https://help.printful.com/theming
+https://help.printful.com/knowledge
+https://help.printful.com/access/
+https://help.printful.com/auth/
+https://help.printful.com/cdn-cgi/
+https://help.printful.com/tickets
+https://help.printful.com
+https://help.printful.com/agent/admin/ticket_fields
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Fsuspended_tickets&timestamp=1795094370
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Ftickets&timestamp=1795094369
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Freports&timestamp=1795094369
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Forganizations&timestamp=1795094369
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Ftags&timestamp=1795094369
+https://help.printful.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fprintifysupport.zendesk.com&auth_origin=38850197920657%2Ctrue%2Ctrue&brand_id=38850197920657&locale=1&return_to=https%3A%2F%2Fhelp.printful.com%2F&theme=hc
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&locale_id=1&return_to=https%3A%2F%2Fhelp.printful.com&timestamp=1795094370
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Frules&timestamp=1795094369
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&locale_id=1&return_to=https%3A%2F%2Fhelp.printful.com%2Ftheming&timestamp=1795094371
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&locale_id=1&return_to=https%3A%2F%2Fhelp.printful.com&timestamp=1795094368
+https://printify.com/app/zendesk/sso?brand_id=38850197920657&return_to=https%3A%2F%2Fhelp.printful.com%2Fusers&timestamp=1795094370
+[url] - [code-200] - https://printify.com/pfh/assets/utm-parsing.v1.1.js
+[url] - [code-200] - https://printify.com/app/polyfills-Z36YC37W.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.printful.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://help.printful.com/auth/v3/_next/
+https://help.printful.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://printify.com/app/main-W5RYQJ43.js
+https://help.printful.com/

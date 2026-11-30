@@ -1,0 +1,11 @@
+https://clpccd.instructure.com/page_views/
+https://clpccd.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+https://clpccd.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/fadf3625e9017374780a5c592a0f77a0/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Los_Angeles-9613891e1c.js
+https://clpccd.instructure.com/privacy_policy
+[url] - [code-200] - https://instructure-uploads.s3.amazonaws.com/account_84150000000000001/attachments/7161644/EK.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

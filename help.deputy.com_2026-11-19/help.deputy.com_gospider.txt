@@ -1,0 +1,74 @@
+https://help.deputy.com/children
+https://help.deputy.com/groups
+https://help.deputy.com/organizations
+https://help.deputy.com/requests
+https://help.deputy.com/registration
+https://help.deputy.com/plans
+https://help.deputy.com/accounts
+https://help.deputy.com/account
+https://help.deputy.com/proxy
+https://help.deputy.com/rules
+https://help.deputy.com/tags
+https://help.deputy.com/ticket_fields
+https://help.deputy.com/reports
+https://help.deputy.com/search
+https://help.deputy.com/slas
+https://help.deputy.com/integrations
+https://help.deputy.com/users
+https://help.deputy.com/suspended_tickets
+https://help.deputy.com/events
+https://help.deputy.com/console
+https://help.deputy.com/requests/*/satisfaction/
+https://help.deputy.com/hc/activity
+https://help.deputy.com/hc/change_language/
+https://help.deputy.com/hc/communities/public/topics/*?*filter=
+https://help.deputy.com/hc/communities/public/questions$
+https://help.deputy.com/hc/communities/public/questions?*filter=
+https://help.deputy.com/hc/communities/public/questions/unanswered
+https://help.deputy.com/hc/*/signin
+https://help.deputy.com/hc/requests/
+https://help.deputy.com/hc/*/requests/
+https://help.deputy.com/hc/*/requests/new
+https://help.deputy.com/hc/*/search
+https://help.deputy.com/api/v2/help_center/*/articles/*/stats/view
+https://help.deputy.com/api/v2/help_center/community/posts/*/stats/view
+https://help.deputy.com/access/normal
+https://help.deputy.com/access/sso_bypass
+https://help.deputy.com/access/unauthenticated
+https://help.deputy.com/theming
+https://help.deputy.com/knowledge
+https://help.deputy.com/access/
+https://help.deputy.com/auth/
+https://help.deputy.com/cdn-cgi/
+https://help.deputy.com/tickets
+https://help.deputy.com
+https://help.deputy.com/agent/admin/ticket_fields
+https://deputyapp.okta.com/app/zendesk/exk407pbvs2XDUOcD357/sso/saml?RelayState=https%3A%2F%2Fhelp.deputy.com%2Ftickets&brand_id=360004560894&SAMLRequest=fZHNTwIxEMXv%2FBVN792vCq4Nu2QDMSFBY0A9eGvaIWzsx9rpIvjXG1ZJ8IDX%0AmffLm3lvOjtYQ%2FYQsPWuonmS0Vk9mqK0phNNH3duDR89YCQHaxyKYVHRPjjh%0AJbYonLSAIiqxaR5Wokgy0QUfvfKGXiD%2FExIRQmy9o2S5qOgJCIxvx1zdjjMG%0AwEt2M9ElK7XOGHAoNC8mnJclJUvEHpYOo3SxokVWTFies%2FzuOeciL0XG3yh5%0APX9XJBklzdls7h32FsIGwr5V8LJeVXQXY4ciTTV0fTwmX%2BA04HuivE2lUoCY%0Ano6j9RCQGMxDfR2appe631QfpYXl4smbVh1JY4z%2FnAeQESoaQw%2BU3PtgZbye%0AWJ7kw6TVbDtIBVjZmkbrAIg0rX9c%2F9ZXj74B%0A
+https://deputyapp.okta.com/app/zendesk/exk407pbvs2XDUOcD357/sso/saml?RelayState=https%3A%2F%2Fhelp.deputy.com%2Freports&brand_id=360004560894&SAMLRequest=fZFPT8JAEMXvfIpm72132yJlQ0saiEkTNAbUg7dlO4TG%2FVN3tgh%2BekOVBA94%0AnXm%2FvJn3ZvOjVsEBHLbWFIRFlMzL0QyFVh2ver83a%2FjoAX1w1MogHxYF6Z3h%0AVmCL3AgNyL3km%2BphxZOI8s5Zb6VV5Ar5nxCI4HxrDQnqZUHOgAvplm2zVGQh%0A3UETZlNJQzFp8nCSp2M2TfPxJJUkqBF7qA16YXxBEprchYyFbPrMUs5yTrM3%0AErxevksiSoLqYrawBnsNbgPu0Ep4Wa8Ksve%2BQx7HDXS9P0VfYBrA90haHQsp%0AATE%2BH0fKISA%2BmLvyNjSLr3W%2FqT4KDfXyyapWnoJKKfu5cCA8FMS7Hkhwb50W%0A%2FnZiLGLDpG3C3SDloEWrqqZxgEji8sf1b33l6Bs%3D%0A
+https://help.deputy.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdeputy.zendesk.com&auth_origin=360004560894%2Ctrue%2Ctrue&brand_id=360004560894&locale=1277&return_to=https%3A%2F%2Fhelp.deputy.com%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://help.deputy.com/hc/favicon
+https://help.deputy.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.deputy.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://help.deputy.com/auth/v3/_next/
+https://help.deputy.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+https://help.deputy.com/
+https://help.deputy.com/500
+https://help.deputy.com/_next/image
+https://help.deputy.com/404
+https://help.deputy.com/auth/v3/_next/image
+https://help.deputy.com/#?

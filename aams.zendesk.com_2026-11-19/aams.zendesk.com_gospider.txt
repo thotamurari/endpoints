@@ -1,0 +1,71 @@
+https://aams.zendesk.com/children
+https://aams.zendesk.com/groups
+https://aams.zendesk.com/organizations
+https://aams.zendesk.com/requests
+https://aams.zendesk.com/registration
+https://aams.zendesk.com/plans
+https://aams.zendesk.com/accounts
+https://aams.zendesk.com/account
+https://aams.zendesk.com/proxy
+https://aams.zendesk.com/rules
+https://aams.zendesk.com/tags
+https://aams.zendesk.com/ticket_fields
+https://aams.zendesk.com/reports
+https://aams.zendesk.com/search
+https://aams.zendesk.com/slas
+https://aams.zendesk.com/integrations
+https://aams.zendesk.com/users
+https://aams.zendesk.com/suspended_tickets
+https://aams.zendesk.com/events
+https://aams.zendesk.com/console
+https://aams.zendesk.com/requests/*/satisfaction/
+https://aams.zendesk.com/hc
+https://aams.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://aams.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://aams.zendesk.com/access/normal
+https://aams.zendesk.com/access/sso_bypass
+https://aams.zendesk.com/access/unauthenticated
+https://aams.zendesk.com/theming
+https://aams.zendesk.com/knowledge
+https://aams.zendesk.com/access/
+https://aams.zendesk.com/auth/
+https://aams.zendesk.com/cdn-cgi/
+https://aams.zendesk.com/tickets
+https://aams.zendesk.com/auth/v3/signin?brand_id=58680216360475&role=end_user
+https://aams.zendesk.com/agent/admin/ticket_fields
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Frules&role=end_user
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Forganizations&role=end_user
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Fsuspended_tickets&role=end_user
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Freports&role=agent
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Fusers&role=end_user
+https://aams.zendesk.com/auth/v3/signin?role=end_user
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Ftags&role=end_user
+https://aams.zendesk.com/auth/v3/signin?brand_id=58680216360475&return_to=https%3A%2F%2Faams.zendesk.com%2Ftheming&role=end_user
+https://aams.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faams.zendesk.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+https://aams.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://aams.zendesk.com/auth/v3/password/forgot?brand_id=58680216360475&return_to=null&locale=en-us
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://aams.zendesk.com/auth/v3/register?brand_id=58680216360475&return_to=null&locale=en-us
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://aams.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+
+https://aams.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://aams.zendesk.com/auth/v3/_next/
+https://aams.zendesk.com/static/chunks/
+https://aams.zendesk.com/signin
+https://aams.zendesk.com/mfa
+https://aams.zendesk.com/_error
+https://aams.zendesk.com/error
+https://aams.zendesk.com/register

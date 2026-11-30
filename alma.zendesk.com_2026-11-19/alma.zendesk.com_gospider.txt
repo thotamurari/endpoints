@@ -1,0 +1,68 @@
+https://alma.zendesk.com
+https://alma.zendesk.com/children
+https://alma.zendesk.com/groups
+https://alma.zendesk.com/organizations
+https://alma.zendesk.com/requests
+https://alma.zendesk.com/registration
+https://alma.zendesk.com/plans
+https://alma.zendesk.com/accounts
+https://alma.zendesk.com/account
+https://alma.zendesk.com/proxy
+https://alma.zendesk.com/rules
+https://alma.zendesk.com/tags
+https://alma.zendesk.com/ticket_fields
+https://alma.zendesk.com/reports
+https://alma.zendesk.com/search
+https://alma.zendesk.com/slas
+https://alma.zendesk.com/integrations
+https://alma.zendesk.com/users
+https://alma.zendesk.com/suspended_tickets
+https://alma.zendesk.com/events
+https://alma.zendesk.com/console
+https://alma.zendesk.com/requests/*/satisfaction/
+https://alma.zendesk.com/hc/activity
+https://alma.zendesk.com/hc/change_language/
+https://alma.zendesk.com/hc/communities/public/topics/*?*filter=
+https://alma.zendesk.com/hc/communities/public/questions$
+https://alma.zendesk.com/hc/communities/public/questions?*filter=
+https://alma.zendesk.com/hc/communities/public/questions/unanswered
+https://alma.zendesk.com/hc/*/signin
+https://alma.zendesk.com/hc/requests/
+https://alma.zendesk.com/hc/*/requests/
+https://alma.zendesk.com/hc/*/requests/new
+https://alma.zendesk.com/hc/*/search
+https://alma.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://alma.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://alma.zendesk.com/access/normal
+https://alma.zendesk.com/access/sso_bypass
+https://alma.zendesk.com/access/unauthenticated
+https://alma.zendesk.com/theming
+https://alma.zendesk.com/knowledge
+https://alma.zendesk.com/access/
+https://alma.zendesk.com/auth/
+https://alma.zendesk.com/cdn-cgi/
+https://alma.zendesk.com/tickets
+https://alma.zendesk.com/agent/admin/ticket_fields
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Frules&role=end_user
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Ftickets&role=agent
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Fsuspended_tickets&role=end_user
+https://help.almapay.com/auth/v3/signin?brand_id=360000444360&return_to=https%3A%2F%2Falma.zendesk.com%2Ftheming&role=end_user
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Forganizations&role=end_user
+https://alma.zendesk.com/hc
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Ftags&role=end_user
+https://alma.zendesk.com/hc/favicon
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Fusers&role=end_user
+https://help.almapay.com/auth/v3/signin?return_to=https%3A%2F%2Falma.zendesk.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.almapay.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

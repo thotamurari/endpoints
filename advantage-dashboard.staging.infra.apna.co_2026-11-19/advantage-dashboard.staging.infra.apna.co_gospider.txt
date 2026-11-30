@@ -1,0 +1,17 @@
+https://advantage-dashboard.staging.infra.apna.co
+[url] - [code-200] - https://advantage-dashboard.staging.infra.apna.co/assets/index-CntNTZFY.js
+
+https://advantage-dashboard.staging.infra.apna.co/apna-learn/candidate-dashboard/semesters/:semesterId/subjects/:subjectId/chapters
+https://advantage-dashboard.staging.infra.apna.co/apna-learn/candidate-dashboard/chapter/:chapterId/quiz
+https://advantage-dashboard.staging.infra.apna.co/ai-tutor/semester/:semesterId
+https://advantage-dashboard.staging.infra.apna.co/assets/application/json
+https://advantage-dashboard.staging.infra.apna.co/interview
+https://advantage-dashboard.staging.infra.apna.co/apna-learn/candidate-dashboard/semesters/:semesterId/subjects
+https://advantage-dashboard.staging.infra.apna.co/login/verify
+https://advantage-dashboard.staging.infra.apna.co/apna-learn/candidate-dashboard/chapter/:chapterId/content
+https://advantage-dashboard.staging.infra.apna.co/ai-tutor/semester/:semesterId/subjects/:subjectId/chapter/:chapterId/topic/:topicId/content
+https://advantage-dashboard.staging.infra.apna.co/application/json
+https://advantage-dashboard.staging.infra.apna.co/login
+https://advantage-dashboard.staging.infra.apna.co/ai-tutor/*
+https://advantage-dashboard.staging.infra.apna.co/ai-tutor
+https://advantage-dashboard.staging.infra.apna.co/multipart/form-data

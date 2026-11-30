@@ -1,0 +1,10 @@
+https://a03su03.yourepo.com/
+https://a03su03.yourepo.com/.well-known/
+https://a03su03.yourepo.com/Release
+https://a03su03.yourepo.com/cgi-bin
+https://a03su03.yourepo.com/payment_endpoint
+https://a03su03.yourepo.com/*.inc$
+https://a03su03.yourepo.com/*.cgi
+https://a03su03.yourepo.com/*.bz2$
+https://a03su03.yourepo.com/*.deb$
+https://a03su03.yourepo.com

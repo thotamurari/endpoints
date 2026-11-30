@@ -1,0 +1,19 @@
+https://emea.salesforce.com/
+https://emea.salesforce.com/?*un=*&pw=*
+https://emea.salesforce.com/?*pw=*&un=*
+https://emea.salesforce.com/secur/frontdoor.jsp?*sid=*
+https://emea.salesforce.com/secur/contentDoor?*sid=*
+https://emea.salesforce.com/secur/myDomainDoor?*sid=*
+https://emea.salesforce.com/secur/LoginInterstitial.apexp
+https://emea.salesforce.com/secur/login_portal.jsp?*pw=*
+https://emea.salesforce.com/sserv/login.jsp?*pw=*
+https://emea.salesforce.com/login.jsp?*pw=*
+https://emea.salesforce.com/login/login.jsp?*pw=*
+https://emea.salesforce.com/secur/login_page.jsp?*pw=*
+https://emea.salesforce.com/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://emea.salesforce.com
+https://emea.salesforce.com/index.jsp?*un=*
+[url] - [code-200] - https://na233.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js
+[url] - [code-200] - https://na246.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js
+[url] - [code-200] - https://na225.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js
+[url] - [code-200] - https://na237.salesforce.com/content/lwr/5740f9c36f2abddbe033e9a51bd97975/lwr-loader-shim.js

@@ -1,0 +1,18 @@
+https://mcat.lecturio.com/$
+https://mcat.lecturio.com/*/login
+https://mcat.lecturio.com/
+https://mcat.lecturio.com
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js
+https://mcat.lecturio.com/en/auth/password/forgotten
+https://mcat.lecturio.com/es/login
+[url] - [code-200] - https://mcat.lecturio.com/js/jquery/jquery-migrate-3.5.2.min.js
+[url] - [code-200] - https://mcat.lecturio.com/js/jquery/jquery-3.7.1.min.js
+https://mcat.lecturio.com/change/language/en
+https://mcat.lecturio.com/en/auth/registration-flow/form
+[url] - [code-200] - https://mcat.lecturio.com/app/core.js
+
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://mcat.lecturio.com/es/auth/password/forgotten
+https://mcat.lecturio.com/en/login
+https://mcat.lecturio.com/change/language/en?ut=&t=&rp=auth_registration_flow
+https://mcat.lecturio.com/es/auth/registration-flow/form

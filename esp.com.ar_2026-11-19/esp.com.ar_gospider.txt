@@ -1,0 +1,98 @@
+https://esp.com.ar/wp-content/uploads/wc-logs/
+https://esp.com.ar/wp-content/uploads/woocommerce_transient_files/
+https://esp.com.ar/wp-content/uploads/woocommerce_uploads/
+https://esp.com.ar/*?add-to-cart=
+https://esp.com.ar/*?*add-to-cart=
+https://esp.com.ar/wp-admin/
+https://esp.com.ar/wp-admin/admin-ajax.php
+https://esp.com.ar
+https://espadas.ar/wp-login.php?redirect_to=https%3A%2F%2Fesp.com.ar%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://espadas.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://espadas.ar/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://espadas.ar/wp-includes/js/wp-tooltip.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://espadas.ar/wp-admin/js/user-profile.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://espadas.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://espadas.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://espadas.ar/wp-admin/js/user-profile.min.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://espadas.ar/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://espadas.ar/wp-admin/js/password-strength-meter.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://espadas.ar/wp-includes/js/wp-util.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-includes/js/wp-util.min.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-admin/js/password-strength-meter.min.js?ver=7.1.4
+[url] - [code-200] - https://espadas.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://espadas.ar/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://espadas.ar/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/jquery-3.4.1.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/compartir/scripts.js
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/bootstrap5.2/js/bootstrap.bundle.js?v
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/owlcarousel2/owl.carousel.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/countUp.min.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/footer/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/aos/aos.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/swiperjs/swiper-bundle.min.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/themes/js/scripts.js?20261017
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/parallax/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/clientes/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.2
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.js
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/owlcarousel2/owl.carousel.min.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/woo-categorias/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/descripcion-empresa-tres-columnas/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/woo-productos-destacados-con-filtro/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.2
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/fancybox/fancybox.umd.js
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/woo-como-hacer/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/hero-slider/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/vendors/bootstrap5.2/js/bootstrap.bundle.min.js?v
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/mapa/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.js?ver=11.2.1
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.2.1
+https://esp.com.ar/categoria-producto/indumentaria/
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/botones-flotantes/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/header/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/contador/scripts.js?ver=6.9.6
+https://esp.com.ar/categoria-producto/premium/
+[url] - [code-200] - https://espadas.ar/wp-content/themes/burger-theme/blocks/footer-contenido/scripts.js?ver=6.9.6
+[url] - [code-200] - https://espadas.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.2.1
+https://esp.com.ar/categoria-producto/marroquineria/
+https://esp.com.ar/categoria-producto/banderas/
+https://esp.com.ar/categoria-producto/merchandising/
+https://esp.com.ar/presupuestos-a-medida/
+https://espadas.ar/por-que-regalar-merchandising-corporativo/
+https://espadas.ar/
+https://espadas.ar/presupuestos-a-medida/
+https://espadas.ar/contacto/
+https://espadas.ar/nosotros/
+https://espadas.ar/trabajar-en-espadas/
+https://espadas.ar/carrito-de-compra/
+https://espadas.ar/gracias/
+https://espadas.ar/gracias-rrhh/
+https://espadas.ar/novedades/
+https://espadas.ar/finalizar-compra/
+https://espadas.ar/gracias-pedido/
+https://espadas.ar/tienda/
+https://espadas.ar/mi-cuenta/

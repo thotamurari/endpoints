@@ -1,0 +1,18 @@
+https://invoice.gdata.de/index.php*
+https://invoice.gdata.de/*l=*
+https://invoice.gdata.de/*lv=*
+https://invoice.gdata.de/*uc=*
+https://invoice.gdata.de/*/l/*
+https://invoice.gdata.de/*/lv/*
+https://invoice.gdata.de/*/uc/*
+https://invoice.gdata.de/*/upgradecenter/*
+https://invoice.gdata.de/*eID=*
+https://invoice.gdata.de/*belboon=*
+https://invoice.gdata.de/typo3/
+https://invoice.gdata.de/typo3_src/
+https://invoice.gdata.de/typo3conf/
+https://invoice.gdata.de/stw-d8aaaec9c4
+https://invoice.gdata.de/typo3conf/ext/gd_sites/Resources/Public/*
+https://invoice.gdata.de/
+https://invoice.gdata.de/de
+[url] - [code-200] - https://invoice.gdata.de/typo3temp/assets/compressed/merged-8a9fbda0097c9b40f820dd8d1553862e.js?1794927006

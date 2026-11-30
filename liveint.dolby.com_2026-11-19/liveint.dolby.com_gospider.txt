@@ -1,0 +1,8 @@
+https://liveint.dolby.com
+https://liveint.dolby.com/
+https://liveint.dolby.com/site.webmanifest
+[url] - [code-200] - https://xhub-scripts.dolby.com/int/live/1.5.0-pre.241/runtime-main.js
+[url] - [code-200] - https://xhub-scripts.dolby.com/int/live/1.5.0-pre.241/main.chunk.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js
+[url] - [code-200] - https://cdn.dashjs.org/v3.2.0/dash.all.min.js
+[url] - [code-200] - https://xhub-scripts.dolby.com/int/live/1.5.0-pre.241/2.chunk.js

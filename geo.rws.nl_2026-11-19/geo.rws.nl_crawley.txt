@@ -1,0 +1,12 @@
+https://geo.rws.nl/services/ogc/%2A%3F%2AREQUEST=GetFeature
+https://geo.rws.nl/services/ogc/%2A%3F%2AREQUEST=GetCoverage
+https://geo.rws.nl/dataregister/%2A/catalog.signin
+https://geo.rws.nl/dataregister/srv/%2A/formatters/xsl-view%3F%2Aoutput=pdf
+https://geo.rws.nl/dataregister/srv/%2A/formatters/xml_view
+https://geo.rws.nl/
+https://geo.rws.nl/services/ogc/%2A/web/wicket/bookmarkable/org.geoserver.web.GeoServerLoginPage
+https://geo.rws.nl/%2A/ogc/%2A/collections/%2A/items
+https://geo.rws.nl/services/ogc/%2A/rest
+https://geo.rws.nl/dataregister/srv/%2A/formatters/zip%3F
+https://geo.rws.nl/dataregister-publicatie
+https://geo.rws.nl/services/ogc/%2A/j_spring_security_check

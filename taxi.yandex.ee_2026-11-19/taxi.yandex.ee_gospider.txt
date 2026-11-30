@@ -1,0 +1,52 @@
+https://taxi.yandex.ee/ping
+https://taxi.yandex.ee/webview
+https://taxi.yandex.ee/zone-tariff
+https://taxi.yandex.ee/park-tariff
+https://taxi.yandex.ee/mystery-shopper
+https://taxi.yandex.ee/help
+https://taxi.yandex.ee/email
+https://taxi.yandex.ee/taximeter-info
+https://taxi.yandex.ee/promo/thankyou-courier
+https://taxi.yandex.ee/promo/thankyou-driver
+https://taxi.yandex.ee/news*?
+https://taxi.yandex.ee/news/search
+https://taxi.yandex.ee/*ref=
+https://taxi.yandex.ee/*token=
+https://taxi.yandex.ee/*id=
+https://taxi.yandex.ee/*from=
+https://taxi.yandex.ee/*fh=
+https://taxi.yandex.ee/forms/partnership-full
+https://taxi.yandex.ee/news*tag=
+https://taxi.yandex.ee
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/7913.c3c65190.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/6424.1bd2c457.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/8014.aea6aac6.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/2465.5560dd1d.js
+https://taxi.yandex.ee/manifest.json?entry=desktop&lang=et&mobcf=
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/7416.cc626726.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/1792.e4a76052.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/lego.37882fec.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/7232.7d826b8f.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/4426.4cbd36d7.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/static/js/core-js.9bf37c18.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/5341.eb2b12b8.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/static/js/gwc.9770d79a.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/desktop.accea3f6.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/static/js/userId.6967f4fa.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/4436.b8be3af6.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/5496.9b9bf430.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/3529.7db896e8.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/8766.e8a1df5b.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/static/js/commonVendors.441b664d.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/8220.9f1034af.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/4890.9ff7c6de.js
+[url] - [code-200] - https://yastatic.net/react/18.2.0/react-with-dom.min.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/6115.9a1e920d.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/506.23abaeb8.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/9461.92952993.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/1919.d22118d1.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/2665.f5508f57.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/6003.3d26f029.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/6679.3138edd5.js
+[url] - [code-200] - https://yastatic.net/s3/taxi-front/txf-turboapp-taxi/4.150.0/static/js/1781.56be3836.js
+[url] - [code-200] - https://yastatic.net/react/18.2.0/react-with-dom.js

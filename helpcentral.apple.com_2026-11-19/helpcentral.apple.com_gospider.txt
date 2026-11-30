@@ -1,0 +1,1 @@
+https://idmsac.apple.com/IDMSWebAuth/appleauth/auth/oauth2/v2/authorize?scope=email%2Cphone%2Cprofile%2Cdsid%2Capi%2Copenid%2Cextended_profile%2Coffline_access&state=798d3ebf97f769998fdf423307e0d670&nonce=4b9f2988074a3627a90dfe85ebaefb6d&redirect_uri=https%3A%2F%2Fhelpcentral.apple.com%2Fhcl_oidc.do&client_id=swxynuj6ltgktvllfckxoc9hylzaud&response_type=code

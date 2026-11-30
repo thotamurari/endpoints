@@ -1,0 +1,7 @@
+https://amethyst.accenture.com/sitemap.xml
+https://amethyst.accenture.com/
+https://amethyst.accenture.com/robots.txt
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://amethyst.accenture.com/robots.txt matched!
+[ xml ] https://amethyst.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://amethyst.accenture.com/sitemap.xml

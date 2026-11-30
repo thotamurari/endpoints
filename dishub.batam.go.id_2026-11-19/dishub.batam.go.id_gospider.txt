@@ -1,0 +1,41 @@
+https://dishub.batam.go.id/calendar/action~posterboard/
+https://dishub.batam.go.id/calendar/action~agenda/
+https://dishub.batam.go.id/calendar/action~oneday/
+https://dishub.batam.go.id/calendar/action~month/
+https://dishub.batam.go.id/calendar/action~week/
+https://dishub.batam.go.id/calendar/action~stream/
+https://dishub.batam.go.id/calendar/action~undefined/
+https://dishub.batam.go.id/calendar/action~http:/
+https://dishub.batam.go.id/calendar/action~default/
+https://dishub.batam.go.id/calendar/action~poster/
+https://dishub.batam.go.id/calendar/action~*/
+https://dishub.batam.go.id/*controller=ai1ec_exporter_controller*
+https://dishub.batam.go.id/*/action~*/
+https://dishub.batam.go.id/agenda/action~posterboard/
+https://dishub.batam.go.id/agenda/action~agenda/
+https://dishub.batam.go.id/agenda/action~oneday/
+https://dishub.batam.go.id/agenda/action~month/
+https://dishub.batam.go.id/agenda/action~week/
+https://dishub.batam.go.id/agenda/action~stream/
+https://dishub.batam.go.id/agenda/action~undefined/
+https://dishub.batam.go.id/agenda/action~http:/
+https://dishub.batam.go.id/agenda/action~default/
+https://dishub.batam.go.id/agenda/action~poster/
+https://dishub.batam.go.id
+[url] - [code-200] - https://dishub.batam.go.id/.schutzwall/res/js/menu-002.js
+
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://dishub.batam.go.id/wp-content/themes/llorix-one-lite/js/custom.home.js?ver=1.0.0
+[url] - [code-200] - https://dishub.batam.go.id/wp-content/themes/llorix-one-lite/js/vendor/bootstrap.js?ver=3.3.7
+[url] - [code-200] - https://dishub.batam.go.id/wp-content/themes/llorix-one-lite/js/custom.all.js?ver=2.0.2
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/dist/hooks.js?ver=4d63a3d491d11ffd8ac6
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6
+[url] - [code-200] - https://dishub.batam.go.id/wp-content/themes/llorix-one-lite/js/vendor/bootstrap.min.js?ver=3.3.7
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/jquery/ui/core.js?ver=1.13.3
+[url] - [code-200] - https://dishub.batam.go.id/wp-content/themes/llorix-one-lite/js/skip-link-focus-fix.js?ver=1.0.0
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://dishub.batam.go.id/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://dishub.batam.go.id/usermenu.otenclientspc
+https://dishub.batam.go.id/cllogout.otenclientspc

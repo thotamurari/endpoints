@@ -1,0 +1,5 @@
+https://vpaward.abb.wazoku.com/authentication/login?redirect_to=https%3A%2F%2Fvpaward.abb.wazoku.com%2F
+[aws-s3] - wazoku-static.s3.amazonaws.com
+[url] - [code-200] - https://abb.wazoku.com/c24a45197ea44e1058f4e29cedba6218/static/js/csp/load-constants.js?v=c24a45197ea44e1058f4e29cedba6218
+[url] - [code-200] - https://abb.wazoku.com/c24a45197ea44e1058f4e29cedba6218/static/js/analytics/angular_route_analytics.js?v=c24a45197ea44e1058f4e29cedba6218
+[url] - [code-200] - https://abb.wazoku.com/c24a45197ea44e1058f4e29cedba6218/static/js/csp/gtm-init.js?v=c24a45197ea44e1058f4e29cedba6218

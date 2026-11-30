@@ -1,0 +1,28 @@
+https://devbeta.momentum.accenture.com/
+https://devbeta.momentum.accenture.com/images/favicon.ico
+https://devbeta.momentum.accenture.com/envconf.js
+https://devbeta.momentum.accenture.com/js/version-loader.js
+https://devbeta.momentum.accenture.com/build-version
+https://devbeta.momentum.accenture.com/uive/build-version
+https://devbeta.momentum.accenture.com/uivd/build-version
+https://devbeta.momentum.accenture.com/uiins/build-version
+https://devbeta.momentum.accenture.com/js/react.development.min.js
+https://devbeta.momentum.accenture.com/js/react-dom.development.min.js
+https://devbeta.momentum.accenture.com/js/single-spa.min.js
+https://devbeta.momentum.accenture.com/app-root-config.js?v=
+https://devbeta.momentum.accenture.com/app-tofv25.js?v=
+https://devbeta.momentum.accenture.com/uive/app-tove25.js?v=
+https://devbeta.momentum.accenture.com/uivd/app-tovd25.js?v=
+https://devbeta.momentum.accenture.com/uiins/app-moins25.js?v=
+https://devbeta.momentum.accenture.com/js/import-map-overrides.js
+https://devbeta.momentum.accenture.com/js/system.min.js
+https://devbeta.momentum.accenture.com/js/amd.min.js
+https://devbeta.momentum.accenture.com/app-bootstrap.js
+ (SystemJS https://git.io/JvFET#
+https//
+See https://single-spa.js.org/error/?code=
+ https://git.io/JvFET#
+%s: `key` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://react.dev/link/special-props)
+Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:\n1. You might have mismatching versions of React and the renderer (such as React DOM)\n2. You might be breaking the Rules of Hooks\n3. You might have more than one copy of React in the same app\nSee https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+This browser does not have a MessageChannel implementation, so enqueuing tasks via await act(async () => ...) will fail. Please file an issue at https://github.com/facebook/react/issues if you encounter this warning.
+Refactor your code to use setState instead (see https://github.com/facebook/react/issues/3236).

@@ -1,0 +1,65 @@
+http://localhost:3000
+http://localhost:3000/search
+http://localhost:3000/search/all
+http://localhost:3000/search/best-sellers
+http://localhost:3000/product/vego-kitchen-compost-caddy
+http://localhost:3000/product/modular-garden-sifter
+http://localhost:3000/contact
+http://localhost:3000/installation
+http://localhost:3000/user-manual
+http://localhost:3000/app-guide
+http://localhost:3000/explore-app
+http://localhost:3000/faq
+http://localhost:3000/troubleshooting
+http://localhost:3000/install-device
+http://localhost:3000/our-story
+http://localhost:3000/what-goes-in-vego
+http://localhost:3000/news-room
+http://localhost:3000/affiliate-program
+http://localhost:3000/vego-meal
+http://localhost:3000/loyalty-program
+http://localhost:3000/vego-composter-tv
+http://localhost:3000/instagram-product-reviews
+http://localhost:3000/youtube-product-reviews
+http://localhost:3000/vego-meal-moments-reviews
+http://localhost:3000/return-policy
+http://localhost:3000/warranty-policy
+http://localhost:3000/accessibility
+http://localhost:3000/responsible-disclosure-program
+http://localhost:3000/science-backed-composting-tested-proven-by-lsu
+https://returns-app.vego.com
+https://returns-app.vego.com/
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/255-07ec93b7fdf9c4eb.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/619-1108b4c084a63a2d.js
+https://returns-app.vego.com/_next/static/chunks/webpack-0ebab9bcb4ecb869.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/page-6eeed2517dc06037.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/error-dfc679927638bff6.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/main-app-1de832d5defb5d21.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/4bd1b696-409494caf8c83275.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/356-9db5a1e5abff8a8e.js
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/layout-5cbde00a5b332e8f.js
+https://returns-app.vego.com/return/address
+https://returns-app.vego.com/_next/image
+https://returns-app.vego.com/_next/static/media/
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/return/address/page-59ad22afc015b062.js
+https://returns-app.vego.com/return/choose
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/return/choose/page-9b409b148be8d8f3.js
+https://returns-app.vego.com/return/review
+https://returns-app.vego.com/product/
+https://returns-app.vego.com/search
+https://returns-app.vego.com/12000
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/return/review/page-f21483f63f71f476.js
+https://returns-app.vego.com/return/result/
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/search/page-7684da0d80b711bc.js
+https://returns-app.vego.com/product/modular-garden-sifter
+https://returns-app.vego.com/search?sort=latest-desc
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/app/search/layout-05c123f6368a3713.js
+https://returns-app.vego.com/search?sort=trending-desc
+[url] - [code-200] - https://returns-app.vego.com/_next/static/chunks/573-ba75d53ecdc7970d.js
+https://returns-app.vego.com/search?sort=price-asc
+https://returns-app.vego.com/search?sort=price-desc
+https://returns-app.vego.com/product/vego-kitchen-compost-caddy
+https://returns-app.vego.com/search/all
+https://returns-app.vego.com/search/best-sellers

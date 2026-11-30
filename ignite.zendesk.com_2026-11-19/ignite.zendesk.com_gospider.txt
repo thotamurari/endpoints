@@ -1,0 +1,64 @@
+https://ignite.zendesk.com/children
+https://ignite.zendesk.com/groups
+https://ignite.zendesk.com/organizations
+https://ignite.zendesk.com/requests
+https://ignite.zendesk.com/registration
+https://ignite.zendesk.com/plans
+https://ignite.zendesk.com/accounts
+https://ignite.zendesk.com/account
+https://ignite.zendesk.com/proxy
+https://ignite.zendesk.com/rules
+https://ignite.zendesk.com/tags
+https://ignite.zendesk.com/ticket_fields
+https://ignite.zendesk.com/reports
+https://ignite.zendesk.com/search
+https://ignite.zendesk.com/slas
+https://ignite.zendesk.com/integrations
+https://ignite.zendesk.com/users
+https://ignite.zendesk.com/suspended_tickets
+https://ignite.zendesk.com/events
+https://ignite.zendesk.com/console
+https://ignite.zendesk.com/requests/*/satisfaction/
+https://ignite.zendesk.com/hc/activity
+https://ignite.zendesk.com/hc/change_language/
+https://ignite.zendesk.com/hc/communities/public/topics/*?*filter=
+https://ignite.zendesk.com/hc/communities/public/questions$
+https://ignite.zendesk.com/hc/communities/public/questions?*filter=
+https://ignite.zendesk.com/hc/communities/public/questions/unanswered
+https://ignite.zendesk.com/hc/*/signin
+https://ignite.zendesk.com/hc/requests/
+https://ignite.zendesk.com/hc/*/requests/
+https://ignite.zendesk.com/hc/*/requests/new
+https://ignite.zendesk.com/hc/*/search
+https://ignite.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://ignite.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://ignite.zendesk.com/access/normal
+https://ignite.zendesk.com/access/sso_bypass
+https://ignite.zendesk.com/access/unauthenticated
+https://ignite.zendesk.com/theming
+https://ignite.zendesk.com/knowledge
+https://ignite.zendesk.com/access/
+https://ignite.zendesk.com/auth/
+https://ignite.zendesk.com/cdn-cgi/
+https://ignite.zendesk.com/tickets
+https://ignite.zendesk.com/auth/v3/signin?brand_id=360003197512&role=end_user
+https://ignite.zendesk.com/auth/v3/signin?brand_id=360003197512&return_to=https%3A%2F%2Fignite.zendesk.com%2Ftheming&role=end_user
+https://ignite.zendesk.com/agent/admin/ticket_fields
+https://ignite.zendesk.com/auth/v3/signin?role=end_user
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Fsuspended_tickets&role=end_user
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Fusers&role=end_user
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Forganizations&role=end_user
+https://ignite.zendesk.com/hc/favicon
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Ftickets&role=agent
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Frules&role=end_user
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Freports&role=agent
+https://ignite.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fignite.zendesk.com%2Ftags&role=end_user
+https://ignite.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://ignite.zendesk.com/auth/v3/password/forgot?brand_id=360003197512&return_to=null&locale=en-us
+https://ignite.zendesk.com/auth/v3/register?brand_id=360003197512&return_to=null&locale=en-us
+[url] - [code-200] - https://ignite.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://ignite.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://ignite.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js

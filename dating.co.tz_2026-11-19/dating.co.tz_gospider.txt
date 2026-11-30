@@ -1,0 +1,27 @@
+https://dating.co.tz/wp-admin/admin-ajax.php
+https://www.dating.co.tz/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/js/bootstrap.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.2.1.slim.min.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.13.2/firebase-messaging-compat.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/js/bootstrap.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js
+https://www.dating.co.tz/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.dating.co.tz%2F&format=xml
+https://www.dating.co.tz/manifest.json
+[url] - [code-200] - https://code.jquery.com/jquery-3.2.1.slim.js
+[url] - [code-200] - https://www.dating.co.tz/wp-content/themes/dating/js/mailgun_validator.js
+
+[url] - [code-200] - https://www.dating.co.tz/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.dating.co.tz/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.dating.co.tz/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://www.dating.co.tz/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.dating.co.tz%2F
+https://www.dating.co.tz/wp-json/
+[url] - [code-200] - https://www.dating.co.tz/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://www.dating.co.tz/xmlrpc.php?rsd
+https://www.dating.co.tz/matakwa-na-masharti/
+https://www.dating.co.tz/wp-json/wp/v2/pages/33
+https://appleid.apple.com/auth/authorize?client_id=tz.co.dating.nslclient&redirect_uri=https%3A%2F%2Fwww.dating.co.tz%2Fwp-login.php%3FloginSocial%3Dapple&response_type=code&response_mode=form_post&state=c04a4f348a1be290843fcfba9cde56b3&scope=name%20email
+https://login.yahoo.com?src=oauth&client_id=dj0yJmk9bVk5TVlKZURKYXp6JnM9Y29uc3VtZXJzZWNyZXQmc3Y9MCZ4PWM5&crumb=g3wES1CB1G1&done=https%3A%2F%2Fapi.login.yahoo.com%2Foauth2%2Fauthorize%3Fclient_id%3Ddj0yJmk9bVk5TVlKZURKYXp6JnM9Y29uc3VtZXJzZWNyZXQmc3Y9MCZ4PWM5%26redirect_uri%3Dhttps%253A%252F%252Fwww.dating.co.tz%252Fwp-login.php%253FloginSocial%253Dyahoo%26response_type%3Dcode%26scope%3Dprofile%2Bemail%26state%3D907917b484785fdd0913b70a40173b6f&redirect_uri=https%3A%2F%2Fwww.dating.co.tz%2Fwp-login.php%3FloginSocial%3Dyahoo
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-838659034%3A1795075588669865&access_type=offline&client_id=720446620368-lahrdqo48nmf3iemdumnkouirqm6mnna.apps.googleusercontent.com&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fwww.dating.co.tz%2Fwp-login.php%3FloginSocial%3Dgoogle&response_type=code&scope=email+profile&service=lso&state=0a7bc380903554012653814fab5637b1&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPoY5hfUN_y4143XiiQiEVHwCo9nLP2DGAFWCPXL_JtTT99mwxCy7dVx_exB3K9zTe3-EPFvr9dH7MN8dLbS7fYeNSybk5wVSMJTGNTEgwsCEpGyo_zndLDvkrcVM_MI9SD9kCy1oEEf3no0BJfmTOn9AOha2fox4-xwp8WM0P0SrmsCFFXT1vfSC78VKwNhRyTjyiOHqe-4c3RQKFeeesF7xzOUgH-O8aoJSVmjB_UQKcj-qzIFomdW1USQAomT0UEVc8R3Iusbt0XGv0VMwNrwuiSUgOlAzBgFUDHuko0ndRDgcJmo4q_WlS2vKnyRI0trruI_x_3C6pQv-RNr093PtTjiZ1wFKbPLqnC2-mdt9Miyxs3EDTmImeuB7n1zKdkuGl1IWP0sQ39-ifY1IIT6zIbZeESaJgUb372IH_7JKfeUU1MjAX2B-lvwpvC6RVeDg4wcHjesmQm0tPi_cn9RfDFcg%26flowName%3DGeneralOAuthFlow%26as%3DS-838659034%253A1795075588669865%26client_id%3D720446620368-lahrdqo48nmf3iemdumnkouirqm6mnna.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fwww.dating.co.tz&rart=ANgoxcfup21IB3ftqTVMWp62LZJGutO7-8AygUz4xeQvMpduQOlsfZs4XM7OUPtOmfrWCpgxZdNdIGSRV9URuOZrPu-ruEsXVcroqQMfKAkq2O-Z0du16w8

@@ -1,0 +1,36 @@
+https://dev.discourse.org/
+https://dev.discourse.org/uploads/*
+https://dev.discourse.org
+https://dev.discourse.org/manifest.webmanifest
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/fd9a2c0df09371a0cf0505eb9fbde1bd8fbec3c7.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/d8ab825fc8b0bb1e2dbc5ffa0867fc00cd16d530.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d2yiocohlqn27b.cloudfront.net/assets/js/browser-detect-47cf9e6d.js
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/91f16ed7f9b673a66fe1239911bd559161e27270.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/cb4289d8fa6f270edd2e6957f0fcacd094c63ca3.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/87396b6a4a6cd04069b8ec9487f4bb3fd35cf199.js?__ws=dev.discourse.org
+https://dev.discourse.org/opensearch.xml
+[url] - [code-200] - https://dev.discourse.org/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/908b6b320b5837e3c09931b074ff97c4cf3b8ed9.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/a765e97d789e946150e786cbd301c69b378674e4.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d2yiocohlqn27b.cloudfront.net/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/66d684bdf7fc7eb0079572a7b633893b254a4eb7.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/d6d5faaae5617efa645f7142ddcbf76a1af43fcc.js?__ws=dev.discourse.org
+https://dev.discourse.org/login
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/ad2f064ae7d5c4e550df8723c051b0c4e99702aa.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/c25330b7e4bd8a30a401c83ddf6d6a1809e608aa.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/5f7ea291bd7a34bc754eacf2f2e3c7423d261662.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/1d3d6622b768ccdba44f0994c354aac543b5295b.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d2yiocohlqn27b.cloudfront.net/assets/js/browser-update-91688f13.js
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/93ce7092f8ebd40c36594ac253ca60f0e02f0f8b.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/f3704e75bbc8af11139ce8e214dcc4ceb05f9bda.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/a976e15c03d3f2dd1b7b3ddca2935084c616ff75.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/d6b8b801ac1b38dd37d48ea77041cf8104a7facc.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/b89163e829a9d12ace8145715489ec99f4505003.js?__ws=dev.discourse.org
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/c5482960b868c415b9e32b862d35cb9b63e02e09.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/143b28b08286b43176e684eab483f5fa11b8fc34.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/eb5234b70ed16d0dc7f8704a38e37cb0b12c6d11.js?__ws=dev.discourse.org
+[url] - [code-200] - https://d16dgqc6k8eqes.cloudfront.net/extra-locales/190fd16f64b2f9ed7f0947ba3b87390def7ebf98/en/main.js
+https://d16dgqc6k8eqes.cloudfront.net/theme-javascripts/103be296cb0197bb30a99b1717a13c5deaa3a3a7.js?__ws=dev.discourse.org
+
+[url] - [code-200] - https://d2yiocohlqn27b.cloudfront.net/assets/js/discourse-b5l4rtm2.digested.js

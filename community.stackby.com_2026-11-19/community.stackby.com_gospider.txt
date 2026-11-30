@@ -1,0 +1,17 @@
+https://community.stackby.com/
+https://community.stackby.com/admin/
+https://community.stackby.com/auth/
+https://community.stackby.com/assets/browser-update*.js
+https://community.stackby.com/email/
+https://community.stackby.com/session
+https://community.stackby.com/user-api-key
+https://community.stackby.com/*?api_key*
+https://community.stackby.com/*?*api_key*
+https://community.stackby.com/badges
+https://community.stackby.com/my
+https://community.stackby.com/search
+https://community.stackby.com/tag/*/l
+https://community.stackby.com/g
+https://community.stackby.com/t/*/*.rss
+https://community.stackby.com/c/*.rss
+https://community.stackby.com

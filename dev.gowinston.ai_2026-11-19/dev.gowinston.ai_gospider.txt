@@ -1,0 +1,19 @@
+https://dev.gowinston.ai/login
+[aws-s3] - winston-app-production-public.s3.amazonaws.com
+https://dev.gowinston.ai/register
+[url] - [code-200] - https://d4zqtdpemaa9a.cloudfront.net/78992ef6-fe69-457f-9518-babd3ab11aad/build/assets/app-C5RXW2Oh.js
+[url] - [code-200] - https://dev.gowinston.ai/livewire/livewire.min.js?id=d73b2798
+https://dev.gowinston.ai/forgot-password
+[url] - [code-200] - https://messenger.getfernand.com/client.js
+[url] - [code-200] - https://dev.gowinston.ai/flux/flux.js?id=fc69b0c5
+https://github.com/login?client_id=779aff6f81c42e4984a2&return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3D779aff6f81c42e4984a2%26redirect_uri%3Dhttps%253A%252F%252Fdev.gowinston.ai%252Foauth%252Fgithub%252Fcallback%26response_type%3Dcode%26scope%3Duser%253Aemail%26state%3DE64UDdJhfH8DznnQA2Lcji62dvpqXANfhXob3syv
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S53769099%3A1795075666397333&client_id=914663974789-bp1u6kqe6l4m8l1ko1mbgaubldve0lbv.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdev.gowinston.ai%2Foauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=EBTusivE21v8gW3RtgmS8KZoENzNRTZDj8ITD7Yr&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANtK-sAh16Ww_zmi4iMds7EjEb0-JwifVVWh2gZnDgewesTP0AGf-IU0SBzS_28agv9A8iR28bKsQZKzu4zz1LEyZEPQtFKTR2vhOaqP-Kr2AaO_eO0G51LQipBzSTjgnjEX6vw8XDyrBbjiQwPtoRl_Fddd4kNo-2y__R7nj3JhId2tq-PtX510q-RwGUhpYUxt5to3EOEyRmNHjZOvTNhJZzi-Hhg8irieaeU15AfM4N04jgliAv9yXLcD2HTWDy4dtnBOhh0dcXhY2xUeh4310vxTCiX1xb75Nk6PyfIHCAgT2Y_5YLlizLm5Rx-4IWIU44klY3kyi0mLTPTOEDlIOKm4395qDlQaF8yGHbjdBn0iuosWz0yqxks99ONJy3__CLWvie2qoheOEWsS2vOSCQEvUDyiL5eBk6Xo7ButpDzY3BelYeBtC970mejy__IFrQwnEm4vi5YWwhU6EE3zPh_VQ%26flowName%3DGeneralOAuthFlow%26as%3DS53769099%253A1795075666397333%26client_id%3D914663974789-bp1u6kqe6l4m8l1ko1mbgaubldve0lbv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fdev.gowinston.ai&rart=ANgoxcfqSyyjFDAWQbXXjVyPLezqRM3umBKdbiy7NsY9LCCsCc83qBHNxqFYqE9ti5OZfKZXCsmdP5mWQq230XFs3jbCiPgfOBCDnI-B4PsDyfnF6MCKSNA
+[url] - [code-200] - https://dev.gowinston.ai/flux/flux.min.js?id=fc69b0c5
+[aws-s3] - github-cloud.s3.amazonaws.com
+[url] - [code-200] - https://github.githubassets.com/assets/high-contrast-cookie-74ae35aa09cc7c63.js
+[url] - [code-200] - https://github.githubassets.com/assets/settings-98e59242696f7eea.js
+[url] - [code-200] - https://github.githubassets.com/assets/signup-206254bbdbeb769e.js
+https://github.com/join?return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3D779aff6f81c42e4984a2%26redirect_uri%3Dhttps%253A%252F%252Fdev.gowinston.ai%252Foauth%252Fgithub%252Fcallback%26response_type%3Dcode%26scope%3Duser%253Aemail%26state%3DE64UDdJhfH8DznnQA2Lcji62dvpqXANfhXob3syv&source=oauth
+[url] - [code-200] - https://github.githubassets.com/assets/sessions-f3eac001dfcd407a.js
+[url] - [code-200] - https://github.githubassets.com/assets/core-7233c604cc671436.js
+

@@ -1,0 +1,141 @@
+https://discovery.zendesk.com
+https://discovery.zendesk.com/children
+https://discovery.zendesk.com/groups
+https://discovery.zendesk.com/organizations
+https://discovery.zendesk.com/requests
+https://discovery.zendesk.com/registration
+https://discovery.zendesk.com/plans
+https://discovery.zendesk.com/accounts
+https://discovery.zendesk.com/account
+https://discovery.zendesk.com/proxy
+https://discovery.zendesk.com/rules
+https://discovery.zendesk.com/tags
+https://discovery.zendesk.com/ticket_fields
+https://discovery.zendesk.com/reports
+https://discovery.zendesk.com/search
+https://discovery.zendesk.com/slas
+https://discovery.zendesk.com/integrations
+https://discovery.zendesk.com/users
+https://discovery.zendesk.com/suspended_tickets
+https://discovery.zendesk.com/events
+https://discovery.zendesk.com/console
+https://discovery.zendesk.com/requests/*/satisfaction/
+https://discovery.zendesk.com/hc/activity
+https://discovery.zendesk.com/hc/change_language/
+https://discovery.zendesk.com/hc/communities/public/topics/*?*filter=
+https://discovery.zendesk.com/hc/communities/public/questions$
+https://discovery.zendesk.com/hc/communities/public/questions?*filter=
+https://discovery.zendesk.com/hc/communities/public/questions/unanswered
+https://discovery.zendesk.com/hc/*/signin
+https://discovery.zendesk.com/hc/requests/
+https://discovery.zendesk.com/hc/*/requests/
+https://discovery.zendesk.com/hc/*/requests/new
+https://discovery.zendesk.com/hc/*/search
+https://discovery.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://discovery.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://discovery.zendesk.com/access/normal
+https://discovery.zendesk.com/access/sso_bypass
+https://discovery.zendesk.com/access/unauthenticated
+https://discovery.zendesk.com/theming
+https://discovery.zendesk.com/knowledge
+https://discovery.zendesk.com/access/
+https://discovery.zendesk.com/auth/
+https://discovery.zendesk.com/cdn-cgi/
+https://discovery.zendesk.com/tickets
+https://discovery.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdiscoverygoapps.zendesk.com&auth_origin=360004473874%2Cfalse%2Ctrue&brand_id=360004473874&locale=1&return_to=https%3A%2F%2Fdiscovery.zendesk.com%2F&theme=hc
+https://help.discovery.com/auth/v3/signin?brand_id=360004473874&return_to=https%3A%2F%2Fdiscovery.zendesk.com%2Ftheming&role=end_user
+https://discovery.zendesk.com/agent/admin/ticket_fields
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Fdiscovery.zendesk.com%2Fsuspended_tickets&role=end_user
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Fdiscovery.zendesk.com%2Frules&role=end_user
+https://sso.wbd.com/app/zendesk/exkymfvkeo1Kljngu0x7/sso/saml?RelayState=https%3A%2F%2Fdiscovery.zendesk.com%2Ftickets&brand_id=360004473874&SAMLRequest=jZHBTsMwEETv%2FQrLdyd2SNvUalJFrZAiFYRa4MDNcrY0IraD1yktX48aqAQH%0AENfdfZrZmfniaFpyAI%2BNszkVEaeLYjRHZdpOln3Y2w289oCBHE1rUQ6LnPbe%0ASqewQWmVAZRBy215s5ZJxGXnXXDatfQb8jehEMGHxllKqlVOz4BnWXaViF06%0AZlprzlIFO6YgmbLJGDLNuUrENKWkQuyhshiUDTlNeDJhQjAxu%2BeZTGdSjJ8o%0Aebx8l0SckvIitnQWewN%2BC%2F7QaHjYrHO6D6FDGcd1g9odwJ%2Beneo6jN7B1oAv%0AkXYmVloDYnx2SYshKTm48MU%2F6Hn8HfjK%2BVYZqFZ3rm30iZRt696WHlSAnAbf%0AAyXXzhsVfs9QRGKYNDXbDacSjGrasq49INK4%2BFT9WWgx%2BgA%3D%0A
+https://sso.wbd.com/app/zendesk/exkymfvkeo1Kljngu0x7/sso/saml?RelayState=https%3A%2F%2Fdiscovery.zendesk.com%2Freports&brand_id=360004473874&SAMLRequest=jZHNT8JAEMXv%2FBXN3vuxtWDZ0JIGYtIEjQH14G3cDtK4H3Vni%2BBfb6iS6EHj%0AdWZ%2BeW%2Fem80PWgV7dNRaUzAeJWxejmYEWnWi6v3OrPG1R%2FLBQStDYlgUrHdG%0AWKCWhAGNJLwUm%2Bp6JdIoEZ2z3kqr2DfkbwKI0PnWGhbUy4KdABfCRGYyhyTk%0A4ycIMw4Q5lvIQz5O4WIrL8dNk7OgJuqxNuTB%2BIKlSToJOQ%2F59C7JRTYVPHtk%0AwcP5uzRKWFCdxRbWUK%2FRbdDtW4n361XBdt53JOK4aUnaPbrjs4Wuo%2BgdTYP0%0AEkmrY5ASieKTS1YOSYnBhSv%2FQc%2Fi78BXzjegsV7eWtXKY1ApZd8WDsFjwbzr%0AkQVX1mnwv2fIIz5M2ibcDqcCNbSqahqHRCwuP1V%2FFlqOPgA%3D%0A
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Fdiscovery.zendesk.com%2Ftags&role=end_user
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Fdiscovery.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://gohelp.discovery.com/auth/v3/signin?return_to=https%3A%2F%2Fdiscovery.zendesk.com%2Forganizations&role=end_user
+https://discovery.zendesk.com/hc/favicon
+https://discovery.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://discovery.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://discovery.zendesk.com/auth/v3/_next/
+https://discovery.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://discovery.zendesk.com/sso_bypass
+https://discovery.zendesk.com/access/token
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://discovery.zendesk.com/application/json
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://discovery.zendesk.com/_error
+https://discovery.zendesk.com/error
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://discovery.zendesk.com/mfa/manage
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://discovery.zendesk.com/mfa/required
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://discovery.zendesk.com/password/reset
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://discovery.zendesk.com/password/forgot
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://discovery.zendesk.com/mfa/setup
+https://discovery.zendesk.com/mfa
+https://discovery.zendesk.com/tsv
+https://discovery.zendesk.com/static/chunks/
+https://discovery.zendesk.com/password/set
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://discovery.zendesk.com/signin
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://gohelp.discovery.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://discovery.zendesk.com/register
+https://discovery.zendesk.com/_app
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.discovery.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://discovery.zendesk.com/
+https://discovery.zendesk.com/a/i
+https://discovery.zendesk.com/YYYY/MM/DD
+https://discovery.zendesk.com/YY/MM/DD
+https://discovery.zendesk.com/a/b
+https://discovery.zendesk.com/_next/
+https://discovery.zendesk.com/:path*
+https://discovery.zendesk.com/auth/v3/_next/image
+https://discovery.zendesk.com/_next
+https://discovery.zendesk.com/_next/development/request-insights
+https://discovery.zendesk.com/next/router
+https://discovery.zendesk.com/image/webp
+https://discovery.zendesk.com/_global-error
+https://discovery.zendesk.com/index/
+https://discovery.zendesk.com/_next/data/
+https://discovery.zendesk.com/api
+https://discovery.zendesk.com/api/
+https://discovery.zendesk.com/text/css
+https://discovery.zendesk.com/text/plain
+https://discovery.zendesk.com/index
+https://discovery.zendesk.com/#?
+https://discovery.zendesk.com/_document
+https://discovery.zendesk.com/404
+https://discovery.zendesk.com/text/partytown
+https://discovery.zendesk.com/500
+https://discovery.zendesk.com/_next/image
+https://discovery.zendesk.com/_not-found

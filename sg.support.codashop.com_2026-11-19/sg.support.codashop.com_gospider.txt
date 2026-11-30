@@ -1,0 +1,69 @@
+https://sg.support.codashop.com/children
+https://sg.support.codashop.com/groups
+https://sg.support.codashop.com/organizations
+https://sg.support.codashop.com/requests
+https://sg.support.codashop.com/registration
+https://sg.support.codashop.com/plans
+https://sg.support.codashop.com/accounts
+https://sg.support.codashop.com/account
+https://sg.support.codashop.com/proxy
+https://sg.support.codashop.com/rules
+https://sg.support.codashop.com/tags
+https://sg.support.codashop.com/ticket_fields
+https://sg.support.codashop.com/reports
+https://sg.support.codashop.com/search
+https://sg.support.codashop.com/slas
+https://sg.support.codashop.com/integrations
+https://sg.support.codashop.com/users
+https://sg.support.codashop.com/suspended_tickets
+https://sg.support.codashop.com/events
+https://sg.support.codashop.com/console
+https://sg.support.codashop.com/requests/*/satisfaction/
+https://sg.support.codashop.com/hc/activity
+https://sg.support.codashop.com/hc/change_language/
+https://sg.support.codashop.com/hc/communities/public/topics/*?*filter=
+https://sg.support.codashop.com/hc/communities/public/questions$
+https://sg.support.codashop.com/hc/communities/public/questions?*filter=
+https://sg.support.codashop.com/hc/communities/public/questions/unanswered
+https://sg.support.codashop.com/hc/*/signin
+https://sg.support.codashop.com/hc/requests/
+https://sg.support.codashop.com/hc/*/requests/
+https://sg.support.codashop.com/hc/*/requests/new
+https://sg.support.codashop.com/hc/*/search
+https://sg.support.codashop.com/api/v2/help_center/*/articles/*/stats/view
+https://sg.support.codashop.com/api/v2/help_center/community/posts/*/stats/view
+https://sg.support.codashop.com/access/normal
+https://sg.support.codashop.com/access/sso_bypass
+https://sg.support.codashop.com/access/unauthenticated
+https://sg.support.codashop.com/theming
+https://sg.support.codashop.com/knowledge
+https://sg.support.codashop.com/access/
+https://sg.support.codashop.com/auth/
+https://sg.support.codashop.com/cdn-cgi/
+https://sg.support.codashop.com/tickets
+https://sg.support.codashop.com/hc/en-us
+https://sg.support.codashop.com/auth/v3/signin?role=end_user
+https://sg.support.codashop.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcodapayment.zendesk.com&auth_origin=360000310276%2Ctrue%2Ctrue&brand_id=360000310276&locale=1&return_to=https%3A%2F%2Fsg.support.codashop.com%2F&theme=hc
+https://sg.support.codashop.com/agent/admin/ticket_fields
+https://sg.support.codashop.com/hc/theming_assets/01KVJ4T9SPEQ17HPDEY2YY586W
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Fsuspended_tickets&role=end_user
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Forganizations&role=end_user
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Fusers&role=end_user
+https://sg.support.codashop.com/auth/v3/signin?brand_id=360000310276&locale=en-us&return_to=https%3A%2F%2Fsg.support.codashop.com%2Fhc%2Fen-us%2Frequests&role=end_user
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Frules&role=end_user
+https://sg.support.codashop.com/hc/en-us/categories/14443641474191-Issues-with-Purchase-and-Voucher
+https://sg.support.codashop.com/auth/v3/signin?brand_id=360000310276&return_to=https%3A%2F%2Fsg.support.codashop.com%2Ftheming&role=end_user
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Freports&role=agent
+[url] - [code-200] - https://sg.support.codashop.com/hc/theming_assets/10201709/360000310276/script.js?digest=16676808252431
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Ftags&role=end_user
+https://global.support.codashop.com/auth/v3/signin?return_to=https%3A%2F%2Fsg.support.codashop.com%2Ftickets&role=agent
+https://sg.support.codashop.com/hc/en-us/categories/17564874016143-Product-Specific-FAQs
+[url] - [code-200] - https://static.zdassets.com/hc/assets/en-us.5357a97777d7f77bdf0a.js
+https://sg.support.codashop.com/hc/en-us/requests/new
+https://sg.support.codashop.com/hc/en-us/categories/360000174876-General
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.min.js
+https://sg.support.codashop.com/hc/en-us/categories/17564844793487-Announcements
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.js

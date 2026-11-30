@@ -1,0 +1,18 @@
+https://share.claypaky.it:443/login_up.php
+[url] - [code-200] - https://share.claypaky.it:443/modules/letsencrypt/global.js?1793684346
+https://share.claypaky.it:443/manifest.webmanifest?1794404136
+[url] - [code-200] - https://share.claypaky.it:443/modules/notifier/global.js?1782793916
+[url] - [code-200] - https://share.claypaky.it:443/cp/javascript/externals/require.js?1794404136
+[url] - [code-200] - https://share.claypaky.it:443/cp/javascript/externals/prototype.js?1794404136
+[url] - [code-200] - https://share.claypaky.it:443/cp/javascript/main.js?1794404136
+[url] - [code-200] - https://share.claypaky.it:443/ui-library/plesk-ui-library.min.js?1794404136
+
+https://share.claypaky.it:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Ftext%2Fjavascript
+[url] - [code-200] - https://share.claypaky.it:443/ui-library/plesk-ui-library.js?1794404136
+https://share.claypaky.it:443/modules/notifier/js/
+https://share.claypaky.it:443/modules/notifier/styles/
+https://share.claypaky.it/modules/notifier/js/
+https://share.claypaky.it/modules/notifier/styles/
+https://share.claypaky.it:443/login_up.php?success_redirect_url=%2Fmodules%2Fnotifier%2Findex.php%2Fnotifications
+https://share.claypaky.it:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Foverview%2Fid%2F
+https://share.claypaky.it:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Fview

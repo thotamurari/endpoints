@@ -1,0 +1,108 @@
+https://devbeta.momentum.accenture.com/
+https://devbeta.momentum.accenture.com
+[url] - [code-200] - https://devbeta.momentum.accenture.com/envconf.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/version-loader.js
+
+https://devbeta.momentum.accenture.com/uive/build-version
+https://devbeta.momentum.accenture.com/uivd/build-version
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/single-spa.min.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/system.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/app-bootstrap.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/import-map-overrides.js
+https://devbeta.momentum.accenture.com/js/application/javascript
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/system.min.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/react.development.min.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/react.development.js
+https://devbeta.momentum.accenture.com/application/javascript
+[url] - [code-200] - https://devbeta.momentum.accenture.com/app-root-config.js?v=
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/react-dom.development.min.js
+https://devbeta.momentum.accenture.com/uiins/build-version
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/single-spa.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/amd.min.js
+https://devbeta.momentum.accenture.com/build-version
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/react-dom.development.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/amd.js
+https://devbeta.momentum.accenture.com/image/x-icon
+https://devbeta.momentum.accenture.com/text/css
+https://devbeta.momentum.accenture.com/js/text/css
+https://devbeta.momentum.accenture.com/js/image/x-icon
+https://devbeta.momentum.accenture.com/text/javascript
+https://devbeta.momentum.accenture.com/js/text/javascript
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react/index.js
+https://devbeta.momentum.accenture.com/js/MyComponent
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react/cjs/react.development.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react/index.js
+https://devbeta.momentum.accenture.com/MyComponent
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react/cjs/react.development.js
+https://devbeta.momentum.accenture.com/node_modules/react/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/cjs/image/x-icon
+https://devbeta.momentum.accenture.com/js/node_modules/react/cjs/application/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/text/css
+https://devbeta.momentum.accenture.com/node_modules/react/image/x-icon
+https://devbeta.momentum.accenture.com/node_modules/react/application/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/cjs/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/application/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/image/x-icon
+https://devbeta.momentum.accenture.com/node_modules/react/text/css
+https://devbeta.momentum.accenture.com/node_modules/react/cjs/text/css
+https://devbeta.momentum.accenture.com/node_modules/react/cjs/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react/cjs/text/css
+https://devbeta.momentum.accenture.com/node_modules/react/cjs/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react/cjs/image/x-icon
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react-dom/client.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/scripts/_react-dom-umd-entry.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/cjs/scheduler.development.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react-dom/cjs/react-dom.development.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react-dom/client.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react-dom/index.js
+https://devbeta.momentum.accenture.com/js/react/jsx-runtime
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react-dom/cjs/react-dom-client.development.js
+https://devbeta.momentum.accenture.com/react/jsx-runtime
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react-dom/index.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react-dom/cjs/react-dom-client.development.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react-dom/cjs/react-dom.development.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/scripts/_react-dom-umd-entry.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/index.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/index.js
+[url] - [code-200] - https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/cjs/scheduler.development.js
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/image/x-icon
+https://devbeta.momentum.accenture.com/js/scripts/image/x-icon
+https://devbeta.momentum.accenture.com/js/scripts/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/cjs/text/css
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/cjs/text/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/application/javascript
+https://devbeta.momentum.accenture.com/js/scripts/text/css
+https://devbeta.momentum.accenture.com/node_modules/react-dom/cjs/text/css
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/cjs/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/cjs/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/text/css
+https://devbeta.momentum.accenture.com/node_modules/react-dom/cjs/image/x-icon
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/cjs/image/x-icon
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/image/x-icon
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/cjs/image/x-icon
+https://devbeta.momentum.accenture.com/js/scripts/text/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/text/css
+https://devbeta.momentum.accenture.com/node_modules/react-dom/text/css
+https://devbeta.momentum.accenture.com/scripts/text/javascript
+https://devbeta.momentum.accenture.com/scripts/text/css
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/cjs/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/image/x-icon
+https://devbeta.momentum.accenture.com/node_modules/react-dom/cjs/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/text/javascript
+https://devbeta.momentum.accenture.com/scripts/application/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/cjs/text/css
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/cjs/text/javascript
+https://devbeta.momentum.accenture.com/scripts/image/x-icon
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/cjs/image/x-icon
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/application/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/cjs/application/javascript
+https://devbeta.momentum.accenture.com/node_modules/react-dom/node_modules/scheduler/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/text/css
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/cjs/text/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/application/javascript
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/cjs/text/css
+https://devbeta.momentum.accenture.com/js/node_modules/react-dom/node_modules/scheduler/image/x-icon

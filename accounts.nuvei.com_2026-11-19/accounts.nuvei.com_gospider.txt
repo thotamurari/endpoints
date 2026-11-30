@@ -1,0 +1,51 @@
+https://accounts.nuvei.com
+[url] - [code-200] - https://accounts.nuvei.com/assets/index-BORNbIYU.js
+https://accounts.nuvei.com/assets/corporate-api-CdwE4-uR.js
+
+https://accounts.nuvei.com/assets/operation-details-JsO__7Sn.js
+https://accounts.nuvei.com/assets/parties-BJYgO51f.js
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+https://accounts.nuvei.com/assets/add-funds-Dk0lI44l.js
+https://accounts.nuvei.com/assets/home-BjnRQKWP.js
+https://accounts.nuvei.com/assets/payment-C2VcZIs3.js
+https://accounts.nuvei.com/assets/payments-batches-C1o2kN5G.js
+https://accounts.nuvei.com/assets/dashboard-D6mNG7Py.js
+[url] - [code-200] - https://accounts.nuvei.com/home-BjnRQKWP.js
+https://accounts.nuvei.com/ui-api/v1/google-captcha
+[url] - [code-200] - https://accounts.nuvei.com/dashboard-D6mNG7Py.js
+[url] - [code-200] - https://accounts.nuvei.com/payments-batches-C1o2kN5G.js
+[url] - [code-200] - https://accounts.nuvei.com/parties-BJYgO51f.js
+https://accounts.nuvei.com/assets/text/xml
+https://accounts.nuvei.com/ui-api/v1/corresponding-bank-ibans
+https://accounts.nuvei.com/ui-api/v1/currency-exchange/currencies
+https://accounts.nuvei.com/ui-api/v1/corporate-api/certificates
+https://accounts.nuvei.com/ui-api/v1/auth/login
+[url] - [code-200] - https://accounts.nuvei.com/add-funds-Dk0lI44l.js
+https://accounts.nuvei.com/ui-api/v1/stablecoin/conversions/quote
+https://accounts.nuvei.com/assets/user/isLoggedIn
+https://accounts.nuvei.com/ui-api/v1/corporate-api/webhooks/statuses
+https://accounts.nuvei.com/text/xml
+[url] - [code-200] - https://accounts.nuvei.com/payment-C2VcZIs3.js
+https://accounts.nuvei.com/ui-api/v1/currency-exchange/rate
+[url] - [code-200] - https://accounts.nuvei.com/corporate-api-CdwE4-uR.js
+[url] - [code-200] - https://accounts.nuvei.com/operation-details-JsO__7Sn.js
+https://accounts.nuvei.com/user/isLoggedIn
+https://accounts.nuvei.com/ui-api/v1/operations/delete
+https://accounts.nuvei.com/ui-api/v1/statement-delivery/email-configurations
+https://accounts.nuvei.com/assets/text/csv
+https://accounts.nuvei.com/ui-api/v1/corporate-api/certificate-signing-requests
+https://accounts.nuvei.com/ui-api/v1/corporate-api/payment-notifications
+https://accounts.nuvei.com/text/csv
+https://accounts.nuvei.com/ui-api/v1/corporate-api/allowed-ips
+https://accounts.nuvei.com/ui-api/v1/corporate-api/public-keys
+https://accounts.nuvei.com/ui-api/v1/self/residence-address
+https://accounts.nuvei.com/ui-api/v1/operations/confirm
+https://accounts.nuvei.com/ui-api/v1/corporate-api/webhooks
+https://accounts.nuvei.com/ui-api/v1/operations/confirmation
+https://accounts.nuvei.com/ui-api/v1/stablecoin/merchant
+https://accounts.nuvei.com/ui-api/v1/corporate-api/document-exchange
+https://accounts.nuvei.com/ui-api/v1/payment-initiations/profiles
+https://accounts.nuvei.com/text/javascript
+https://accounts.nuvei.com/called
+https://accounts.nuvei.com/Ajax/DataUrl/Excluded
+https://accounts.nuvei.com/API/noticeError/called

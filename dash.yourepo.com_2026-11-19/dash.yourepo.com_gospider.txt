@@ -1,0 +1,10 @@
+https://dash.yourepo.com/
+https://dash.yourepo.com/.well-known/
+https://dash.yourepo.com/Release
+https://dash.yourepo.com/cgi-bin
+https://dash.yourepo.com/payment_endpoint
+https://dash.yourepo.com/*.inc$
+https://dash.yourepo.com/*.cgi
+https://dash.yourepo.com/*.bz2$
+https://dash.yourepo.com/*.deb$
+https://dash.yourepo.com

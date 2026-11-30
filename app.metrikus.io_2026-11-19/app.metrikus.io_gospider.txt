@@ -1,0 +1,39 @@
+https://app.metrikus.io
+[url] - [code-200] - https://unpkg.com/tippy.js@6.3.7/dist/tippy-bundle.umd.js
+[url] - [code-200] - https://app.metrikus.io/public/js/index.js?v=3-80-64
+
+[url] - [code-200] - https://unpkg.com/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js
+[url] - [code-200] - https://unpkg.com/@popperjs/core@2.11.8/dist/umd/popper.js
+[url] - [code-200] - https://app.metrikus.io/public/js/datadog.js?v=3-80-64
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/highcharts@11.4.8/highcharts-more.js
+[url] - [code-200] - https://js.sentry-cdn.com/85d6619e3d8543338c01c54e3b1a61c7.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/axios/dist/axios.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://app.metrikus.io/public/js/app-new.bundle.js?v=3-80-64
+[url] - [code-200] - https://app.metrikus.io/public/js/utilities.js?v=3-80-64
+[url] - [code-200] - https://unpkg.com/@popperjs/core@2.11.8/dist/umd/popper.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/highcharts@11.4.8/highcharts.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/highcharts@11.4.8/modules/accessibility.js
+[url] - [code-200] - https://js.sentry-cdn.com/85d6619e3d8543338c01c54e3b1a61c7.min.js
+[url] - [code-200] - https://app.metrikus.io/public/js/sentry.js?v=3-80-64
+[url] - [code-200] - https://app.metrikus.io/public/js/cookiebot.js?v=3-80-64
+[url] - [code-200] - https://app.metrikus.io/public/js/auth.js
+[url] - [code-200] - https://app.metrikus.io/public/js/authenticated.js
+[url] - [code-200] - https://app.metrikus.io/public/js/terms.js
+[url] - [code-200] - https://app.metrikus.io/public/js/messenger.js
+[url] - [code-200] - https://app.metrikus.io/public/js/growthbook.js
+https://app.metrikus.io/app_config
+[url] - [code-200] - https://app.metrikus.io/public/js/google.js
+[url] - [code-200] - https://app.metrikus.io/public/js/settings.js
+[url] - [code-200] - https://www.datadoghq-browser-agent.com/datadog-rum.js
+[url] - [code-200] - https://app.metrikus.io/public/js/commons.bundle.js?v=3-80-64
+[url] - [code-200] - https://consent.cookiebot.com/uc.js?cbid=
+[url] - [code-200] - https://app.metrikus.io/public/js/lib/autotrack.js
+https://app.metrikus.io/public/css/
+https://app.metrikus.io/public/js/
+[url] - [code-200] - https://www.google-analytics.com/analytics.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@growthbook/growthbook/dist/bundles/index.js
+https://app.metrikus.io/health
+[url] - [code-200] - https://cdn.auth0.com/js/auth0-spa-js/1.22.5/auth0-spa-js.production.js

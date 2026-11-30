@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?approval_prompt=force&client_id=d6f5f247-a0bc-45e9-9ee2-0b36ef7f235a&code_challenge=1pqZrzIsTu2XNcFiJqs-cMdHMlWx1xIkAG-ObB8vpuY&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fobserwiz.accenture.com%2Flogin%2Foauth2%2Fcode%2F&response_type=code&scope=openid+email+profile+offline_access&state=RqIrP2jm58vWnek91cbcI8RfFoWLAczZmsGcesSh3_k%3A%2F
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

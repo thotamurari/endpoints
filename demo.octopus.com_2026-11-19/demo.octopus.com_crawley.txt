@@ -1,0 +1,10 @@
+https://demo.octopus.com/favicon.DkH79Wny.hashedasset.png
+https://demo.octopus.com/octopus.CMQF4pyV.hashedasset.js
+https://demo.octopus.com/rolldown-runtime.DxJyJmSW.hashedasset.js
+https://demo.octopus.com/vite-preload-helper.DHnRkmHw.hashedasset.js
+https://demo.octopus.com/vendor-initial.QP9xokPv.hashedasset.js
+https://demo.octopus.com/vendor-react.DnkqPIV3.hashedasset.js
+https://demo.octopus.com/octopus-design-system-tokens.B_1HFbU5.hashedasset.js
+https://demo.octopus.com/browserCheck.3f9dd9bb.hashedasset.js
+https://demo.octopus.com/startup.d57978a0.hashedasset.js
+\" in an environment that doesn't expose the `require` function. See https://rolldown.rs/in-depth/bundling-cjs#require-external-modules for more details.

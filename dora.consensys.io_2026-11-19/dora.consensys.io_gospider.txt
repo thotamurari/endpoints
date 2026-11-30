@@ -1,0 +1,5 @@
+https://consensys.okta.com/oauth2/v1/authorize?response_type=code&scope=openid%20email%20profile&client_id=0oa1tg8i4ncJOxq6j358&state=MOnWulU719KDTdSs_DTuqWuKvew&redirect_uri=https%3A%2F%2Fdora.consensys.io%2Fauthorization-code%2Fcallback&nonce=D_Ljstnz6AozD41bNVewUOftn6OSTUkZIPj3EkFcUIM
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

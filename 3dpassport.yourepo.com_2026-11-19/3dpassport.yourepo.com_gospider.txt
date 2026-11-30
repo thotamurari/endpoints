@@ -1,0 +1,10 @@
+https://3dpassport.yourepo.com/
+https://3dpassport.yourepo.com/.well-known/
+https://3dpassport.yourepo.com/Release
+https://3dpassport.yourepo.com/cgi-bin
+https://3dpassport.yourepo.com/payment_endpoint
+https://3dpassport.yourepo.com/*.inc$
+https://3dpassport.yourepo.com/*.cgi
+https://3dpassport.yourepo.com/*.bz2$
+https://3dpassport.yourepo.com/*.deb$
+https://3dpassport.yourepo.com

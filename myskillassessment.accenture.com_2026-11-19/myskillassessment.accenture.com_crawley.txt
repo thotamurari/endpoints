@@ -1,0 +1,5 @@
+https://portal.accenture.com/images/favicon.ico
+https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.3.0/lib/msal-browser.min.js
+https://myskillassessment.accenture.com/
+https://b2cprejoinerprod.b2clogin.com/b2cprejoinerprod.onmicrosoft.com/B2C_1A_SIGNIN_MYCOMPETENCY_OIDC
+https// there *is not*  a valid session -- redirect to the login flow

@@ -1,0 +1,15 @@
+https://app.wire.com
+https://app.wire.com/
+https://app.wire.com/auth/
+[url] - [code-200] - https://app.wire.com/min/loader.js?v=1.2.1-b87e158
+[url] - [code-200] - https://app.wire.com/min/checkBrowser.js?v=1.2.1-b87e158
+[url] - [code-200] - https://app.wire.com/min/basicBrowserFeatureCheck.js?v=1.2.1-b87e158
+
+[url] - [code-200] - https://app.wire.com/min/runtime.js?v=1.2.1-b87e158
+[url] - [code-200] - https://app.wire.com/config.js
+[url] - [code-200] - https://app.wire.com/libs/wire/telemetry/embed.js
+https://app.wire.com/unsupported/
+[url] - [code-200] - https://app.wire.com/min/dexie.js?v=1.2.1-b87e158
+[url] - [code-200] - https://app.wire.com/min/vendor.js?v=1.2.1-b87e158
+[url] - [code-200] - https://app.wire.com/min/app.js?v=1.2.1-b87e158
+https://app.wire.com/min/core-crypto-ffi_bg.wasm

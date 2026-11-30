@@ -1,0 +1,109 @@
+https://gitlab.sezzle.com/users/sign_in
+https://gitlab.sezzle.com/
+https://gitlab.sezzle.com/autocomplete/users
+https://gitlab.sezzle.com/autocomplete/projects
+https://gitlab.sezzle.com/search
+https://gitlab.sezzle.com/admin
+https://gitlab.sezzle.com/profile
+https://gitlab.sezzle.com/dashboard
+https://gitlab.sezzle.com/users
+https://gitlab.sezzle.com/api/v*
+https://gitlab.sezzle.com/help
+https://gitlab.sezzle.com/s/
+https://gitlab.sezzle.com/-/profile
+https://gitlab.sezzle.com/-/profile/
+https://gitlab.sezzle.com/-/user_settings/
+https://gitlab.sezzle.com/-/ide/
+https://gitlab.sezzle.com/-/experiment
+https://gitlab.sezzle.com/users/sign_up
+https://gitlab.sezzle.com/users/*/snippets
+https://gitlab.sezzle.com/*/new
+https://gitlab.sezzle.com/*/edit
+https://gitlab.sezzle.com/*/raw
+https://gitlab.sezzle.com/*/realtime_changes
+https://gitlab.sezzle.com/groups/*/-/analytics
+https://gitlab.sezzle.com/groups/*/-/analytics/
+https://gitlab.sezzle.com/groups/*/-/insights/
+https://gitlab.sezzle.com/groups/*/-/issues_analytics
+https://gitlab.sezzle.com/groups/*/-/contribution_analytics
+https://gitlab.sezzle.com/groups/*/-/group_members
+https://gitlab.sezzle.com/groups/*/-/saml/
+https://gitlab.sezzle.com/groups/*/-/saml_group_links
+https://gitlab.sezzle.com/groups/*/-/settings/
+https://gitlab.sezzle.com/groups/*/-/billings
+https://gitlab.sezzle.com/groups/*/-/hooks
+https://gitlab.sezzle.com/groups/*/-/projects
+https://gitlab.sezzle.com/*/*.git$
+https://gitlab.sezzle.com/*/*.git/*
+https://gitlab.sezzle.com/*/archive/
+https://gitlab.sezzle.com/*/repository/archive*
+https://gitlab.sezzle.com/*/activity
+https://gitlab.sezzle.com/*/-/project_members
+https://gitlab.sezzle.com/*/-/blame/
+https://gitlab.sezzle.com/*/-/branches
+https://gitlab.sezzle.com/*/-/commits/
+https://gitlab.sezzle.com/*/-/commit
+https://gitlab.sezzle.com/*/commit/*.patch
+https://gitlab.sezzle.com/*/commit/*.diff
+https://gitlab.sezzle.com/*/-/compare/
+https://gitlab.sezzle.com/*/-/network/
+https://gitlab.sezzle.com/*/path_locks
+https://gitlab.sezzle.com/*/merge_requests/*.patch
+https://gitlab.sezzle.com/*/merge_requests/*.diff
+https://gitlab.sezzle.com/*/merge_requests/*/diffs
+https://gitlab.sezzle.com/*/services
+https://gitlab.sezzle.com/*/uploads/
+https://gitlab.sezzle.com/*/-/import
+https://gitlab.sezzle.com/*/-/requirements_management/
+https://gitlab.sezzle.com/*/-/pipelines
+https://gitlab.sezzle.com/*/-/pipeline_schedules
+https://gitlab.sezzle.com/*/-/jobs
+https://gitlab.sezzle.com/*/-/ci/
+https://gitlab.sezzle.com/*/-/quality/
+https://gitlab.sezzle.com/*/-/licenses
+https://gitlab.sezzle.com/*/-/security/
+https://gitlab.sezzle.com/*/-/dependencies
+https://gitlab.sezzle.com/*/-/audit_events
+https://gitlab.sezzle.com/*/-/on_demand_scans
+https://gitlab.sezzle.com/*/-/feature_flags
+https://gitlab.sezzle.com/*/-/ml/
+https://gitlab.sezzle.com/*/-/environments
+https://gitlab.sezzle.com/*/-/clusters
+https://gitlab.sezzle.com/*/-/terraform
+https://gitlab.sezzle.com/*/-/terraform_module_registry
+https://gitlab.sezzle.com/*/-/*/configuration
+https://gitlab.sezzle.com/*/-/error_tracking
+https://gitlab.sezzle.com/*/-/metrics
+https://gitlab.sezzle.com/*/-/alert_management
+https://gitlab.sezzle.com/*/-/incidents
+https://gitlab.sezzle.com/*/-/oncall_schedules
+https://gitlab.sezzle.com/*/-/escalation_policies
+https://gitlab.sezzle.com/*/-/*/service_desk
+https://gitlab.sezzle.com/*/-/analytics
+https://gitlab.sezzle.com/*/-/analytics/
+https://gitlab.sezzle.com/*/-/value_stream_analytics
+https://gitlab.sezzle.com/*/-/graphs/
+https://gitlab.sezzle.com/*/insights/
+https://gitlab.sezzle.com/*/-/pipelines/
+https://gitlab.sezzle.com/*/-/settings/
+https://gitlab.sezzle.com/*/-/hooks
+https://gitlab.sezzle.com/*/-/usage_quotas
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.ai_catalog-pages.explore.ana-dd0b1cb0.abc48cc4.chunk.js
+https://gitlab.sezzle.com/-/manifest.json
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-2a5e5aa7.07c857b3.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/pages.sessions.new.ace076f0.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-duo_panel-duo_panel.vue3-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.-808e6e09.466080f8.chunk.js
+https://gitlab.sezzle.com/search/opensearch.xml
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/runtime.99bd454a.bundle.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-super_sidebar-super_sidebar.vue3.af160680.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.general-pages.admin.application_settings.s-758764d0.4e03df81.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-0292a3cb.b360417c.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-cdd82189.51b0f93b.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-e0bb97e5.0fbb5a91.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.groups.sso-pages.registrations.new-pages.sessions.new-pages.trial_registrations.new.14457897.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.search.show-super_sidebar.e9a2615d.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-duo_panel-super_sidebar.7b4ae165.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://gitlab.sezzle.com/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js

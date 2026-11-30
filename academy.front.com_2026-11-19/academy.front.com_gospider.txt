@@ -1,0 +1,36 @@
+https://academy.front.com/learners/sign_in
+https://academy.front.com/auth/*
+https://academy.front.com/app
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3Dcecb461e2966debbc92db697ba69c908%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3Dbcb1750bf564a6c0fd43f0bee37ee6cd6a0c7f65d43b9b2807f6a3b31a19249b
+https://academy.front.com/app/learning_paths/be442dd4-82b5-4c26-a428-2cdbc5b2285d
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.js
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+https://academy.front.com/app/learning_paths/7f7ace11-1a15-4847-98f4-a3e0e97a1776
+https://academy.front.com/app/learning_paths
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3D2ca1f70612699e7671d619cfa0a770f4%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3Dd72871ef769bd4f6b4e0443382a5fac3f42aa9172dc47c0aab139b10e62fa345
+[url] - [code-200] - https://app.frontapp.com/build/ui/assets/signin.Dr86-al1.js
+https://academy.front.com/app/catalog
+[url] - [code-200] - https://academy.front.com/assets/i18n-67ac5b212d3a13f3778bd5e995918c13512cf5db958ae4100bd4fbd29b5af2a1.js
+https://academy.front.com/app/learning_paths/e035ae0f-ab02-4dc4-b9b5-f88104191556
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.js
+https://academy.front.com/learners/sign_out
+[url] - [code-200] - https://cdn.northpass.com/assets/service-teaching-host-ui/locales-learning.2c5da744ac6c6b15ffda.js
+https://academy.front.com/app/learning_paths/b03d94c3-bd7d-4598-bbfa-b3b01ebb2bf6
+https://academy.front.com/app/learning_paths/645eae12-64d8-47d9-9106-f59f35cb7c3e
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3De6ccb325fab1b00c872baab24cb578f6%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3D737b2792afd83103531ca8a73408b79aef970e9693357cf7d3de91948267f362
+[url] - [code-200] - https://cdn.northpass.com/assets/service-teaching-host-ui/banners.8898269053ca256bdf38.js
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3Dba3c8937c203921aacb4e44a262746e2%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3D44daf6341635f35a6a3bdc7c0dd80d73a6e18614961879db3cd4d612d6902600
+[url] - [code-200] - https://cdn.northpass.com/assets/service-teaching-host-ui/theme-default-v1.00b4f1b0896e4f29bd5d.js
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3D3933621f22b6ac1018935295e936fcbc%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3D464a0280fbea507dbabfd35befceec1a3eac0ffdf97708ab09a2c3bc13eba215
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3D73567f62a7c517f0a0b6c7266a6f0dba%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3De60bc840d21005c12f1ca20d7849e8d69afd8a1d6b9c14892cdd715efb7b9747
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3Dc2810b11d3fd7128dd8f297140f435e5%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3Dacd2319bff9526c784ed02c62ef89c2687e3aba13d563f97f68163e0618376b1
+https://app.frontapp.com/signin?redirect_url=%2Foauth%2Fauthorize%3Fclient_id%3Dff09452434d6eadcfdd5%26nonce%3D57bc869333761358609927779966e6e6%26redirect_uri%3Dhttps%253A%252F%252Facademy.front.com%252Fauth%252Fopenid_connect_two_phase%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%26state%3D948960b6bfec976b36300ec6fc716ccc7146456457e4cc890986daaa64404707
+https://academy.front.com/app/learning_paths/1443e808-42eb-4311-ab87-fc2984534698
+https://academy.front.com/app/learning_paths/32d888d8-c216-4d67-b059-605e77d902b4
+https://academy.front.com/app/learning_paths/c6cde6a3-db4d-4204-9a46-efecd4ad871a
+https://academy.front.com/app/learning_paths/e7338f69-a6b3-4a25-8b4c-76d7d297f549
+https://academy.front.com/app/learning_paths/8417dfbb-55a9-4450-a263-3c88096ad3c3
+https://academy.front.com/app/learning_paths/ad8eaf6e-877a-4ff5-a727-f13e0c6cde4b

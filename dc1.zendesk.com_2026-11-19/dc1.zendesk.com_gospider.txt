@@ -1,0 +1,103 @@
+https://dc1.zendesk.com/children
+https://dc1.zendesk.com/groups
+https://dc1.zendesk.com/organizations
+https://dc1.zendesk.com/requests
+https://dc1.zendesk.com/registration
+https://dc1.zendesk.com/plans
+https://dc1.zendesk.com/accounts
+https://dc1.zendesk.com/account
+https://dc1.zendesk.com/proxy
+https://dc1.zendesk.com/rules
+https://dc1.zendesk.com/tags
+https://dc1.zendesk.com/ticket_fields
+https://dc1.zendesk.com/reports
+https://dc1.zendesk.com/search
+https://dc1.zendesk.com/slas
+https://dc1.zendesk.com/integrations
+https://dc1.zendesk.com/users
+https://dc1.zendesk.com/suspended_tickets
+https://dc1.zendesk.com/events
+https://dc1.zendesk.com/console
+https://dc1.zendesk.com/requests/*/satisfaction/
+https://dc1.zendesk.com/hc/activity
+https://dc1.zendesk.com/hc/change_language/
+https://dc1.zendesk.com/hc/communities/public/topics/*?*filter=
+https://dc1.zendesk.com/hc/communities/public/questions$
+https://dc1.zendesk.com/hc/communities/public/questions?*filter=
+https://dc1.zendesk.com/hc/communities/public/questions/unanswered
+https://dc1.zendesk.com/hc/*/signin
+https://dc1.zendesk.com/hc/requests/
+https://dc1.zendesk.com/hc/*/requests/
+https://dc1.zendesk.com/hc/*/requests/new
+https://dc1.zendesk.com/hc/*/search
+https://dc1.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://dc1.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://dc1.zendesk.com/access/normal
+https://dc1.zendesk.com/access/sso_bypass
+https://dc1.zendesk.com/access/unauthenticated
+https://dc1.zendesk.com/theming
+https://dc1.zendesk.com/knowledge
+https://dc1.zendesk.com/access/
+https://dc1.zendesk.com/auth/
+https://dc1.zendesk.com/cdn-cgi/
+https://dc1.zendesk.com/tickets
+https://dc1.zendesk.com
+https://dc1.zendesk.com/auth/v3/signin?role=end_user
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Forganizations&role=end_user
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Fsuspended_tickets&role=end_user
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Fusers&role=end_user
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Ftags&role=end_user
+https://dc1.zendesk.com/agent/admin/ticket_fields
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Frules&role=end_user
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Freports&role=agent
+https://dc1.zendesk.com/auth/v3/signin?brand_id=7126317593231&return_to=https%3A%2F%2Fdc1.zendesk.com%2Ftheming&role=end_user
+https://dc1.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdc1.zendesk.com%2Ftickets&role=agent
+https://dc1.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://dc1.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://dc1.zendesk.com/auth/v3/password/forgot?brand_id=7126317593231&return_to=null&locale=ja
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://dc1.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://dc1.zendesk.com/auth/v3/password/forgot?brand_id=7126317593231&return_to=https%253A%252F%252Fdc1.zendesk.com%252Freports%253Fbrand_id%253D7126317593231&locale=ja
+https://dc1.zendesk.com/auth/v3/_next/
+https://dc1.zendesk.com/mfa/required
+https://dc1.zendesk.com/mfa
+https://dc1.zendesk.com/error
+https://dc1.zendesk.com/_error
+https://dc1.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://dc1.zendesk.com/sso_bypass
+https://dc1.zendesk.com/_app
+https://dc1.zendesk.com/tsv
+https://dc1.zendesk.com/signin
+https://dc1.zendesk.com/static/chunks/
+https://dc1.zendesk.com/password/set
+https://dc1.zendesk.com/password/forgot
+https://dc1.zendesk.com/password/reset
+https://dc1.zendesk.com/mfa/setup
+https://dc1.zendesk.com/auth/v3/password/forgot?brand_id=7126317593231&return_to=https%253A%252F%252Fdc1.zendesk.com%252Ftickets%253Fbrand_id%253D7126317593231&locale=ja
+https://dc1.zendesk.com/mfa/manage
+https://dc1.zendesk.com/register
+[url] - [code-200] - https://dc1.zendesk.com/api/v2/users/me.json
+https://dc1.zendesk.com/auth/v3/_next/image
+https://dc1.zendesk.com/mobile/redirect
+https://dc1.zendesk.com/_next/static/immutable
+https://dc1.zendesk.com/auth/v3/api/v1/login/magic
+https://dc1.zendesk.com/application/json
+https://dc1.zendesk.com/access/login
+https://dc1.zendesk.com/auth/v3/signin
+https://dc1.zendesk.com/auth/v3/password/forgot
+https://dc1.zendesk.com/Asia/Tokyo
+https://dc1.zendesk.com/mobile/switcher?is_mobile=false

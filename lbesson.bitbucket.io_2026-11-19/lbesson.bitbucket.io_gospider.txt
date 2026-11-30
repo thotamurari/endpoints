@@ -1,0 +1,21 @@
+https://lbesson.bitbucket.io/*.html
+https://lbesson.bitbucket.io/*.txt
+https://lbesson.bitbucket.io/.htaccess
+https://lbesson.bitbucket.io/.htpasswd
+https://lbesson.bitbucket.io
+[url] - [code-200] - https://lbesson.bitbucket.io/nprogress.js
+[url] - [code-200] - https://lbesson.bitbucket.io/meny.min.js
+[url] - [code-200] - https://lbesson.bitbucket.io/jquery.js
+[url] - [code-200] - https://lbesson.bitbucket.io/forkit.js
+https://lbesson.bitbucket.io/README.html
+[url] - [code-200] - https://lbesson.bitbucket.io/md/strapdown.js
+
+[url] - [code-200] - https://lbesson.bitbucket.io/md/strapdown.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS_HTML&amp;locale=fr
+https://lbesson.bitbucket.io/md/index.html?src=strapdown.js
+https://lbesson.bitbucket.io/squirt/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS_HTML&amp;locale=fr\
+https://lbesson.bitbucket.io/squirt/README.html
+[url] - [code-200] - https://lbesson.bitbucket.io/md/strapdown.js?beacon=y
+[url] - [code-200] - https://lbesson.bitbucket.io/squirt/js/io.js
+[url] - [code-200] - https://lbesson.bitbucket.io/md/strapdown.min.js?beacon=y

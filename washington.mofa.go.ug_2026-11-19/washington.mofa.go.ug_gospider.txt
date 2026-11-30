@@ -1,0 +1,152 @@
+https://washington.mofa.go.ug/
+https://washington.mofa.go.ug/core/*.css$
+https://washington.mofa.go.ug/core/*.css?
+https://washington.mofa.go.ug/core/*.js$
+https://washington.mofa.go.ug/core/*.js?
+https://washington.mofa.go.ug/core/*.gif
+https://washington.mofa.go.ug/core/*.jpg
+https://washington.mofa.go.ug/core/*.jpeg
+https://washington.mofa.go.ug/core/*.png
+https://washington.mofa.go.ug/core/*.svg
+https://washington.mofa.go.ug/profiles/*.css$
+https://washington.mofa.go.ug/profiles/*.css?
+https://washington.mofa.go.ug/profiles/*.js$
+https://washington.mofa.go.ug/profiles/*.js?
+https://washington.mofa.go.ug/profiles/*.gif
+https://washington.mofa.go.ug/profiles/*.jpg
+https://washington.mofa.go.ug/profiles/*.jpeg
+https://washington.mofa.go.ug/profiles/*.png
+https://washington.mofa.go.ug/profiles/*.svg
+https://washington.mofa.go.ug/core/
+https://washington.mofa.go.ug/profiles/
+https://washington.mofa.go.ug/README.md
+https://washington.mofa.go.ug/composer/Metapackage/README.txt
+https://washington.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://washington.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://washington.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://washington.mofa.go.ug/composer/Template/README.txt
+https://washington.mofa.go.ug/modules/README.txt
+https://washington.mofa.go.ug/sites/README.txt
+https://washington.mofa.go.ug/themes/README.txt
+https://washington.mofa.go.ug/web.config
+https://washington.mofa.go.ug/admin/
+https://washington.mofa.go.ug/comment/reply/
+https://washington.mofa.go.ug/filter/tips
+https://washington.mofa.go.ug/node/add/
+https://washington.mofa.go.ug/search/
+https://washington.mofa.go.ug/user/register
+https://washington.mofa.go.ug/user/password
+https://washington.mofa.go.ug/user/login
+https://washington.mofa.go.ug/user/logout
+https://washington.mofa.go.ug/media/oembed
+https://washington.mofa.go.ug/*/media/oembed
+https://washington.mofa.go.ug/index.php/admin/
+https://washington.mofa.go.ug/index.php/comment/reply/
+https://washington.mofa.go.ug/index.php/filter/tips
+https://washington.mofa.go.ug/index.php/node/add/
+https://washington.mofa.go.ug/index.php/search/
+https://washington.mofa.go.ug/index.php/user/password
+https://washington.mofa.go.ug/index.php/user/register
+https://washington.mofa.go.ug/index.php/user/login
+https://washington.mofa.go.ug/index.php/user/logout
+https://washington.mofa.go.ug/index.php/media/oembed
+https://washington.mofa.go.ug/index.php/*/media/oembed
+https://washington.mofa.go.ug
+https://washington.mofa.go.ug/consular/accreditation-members-foreign-press
+https://washington.mofa.go.ug/mofa
+https://washington.mofa.go.ug/consular/citizenship-dual-citizenship
+https://washington.mofa.go.ug/article/uganda-us-diaspora-it-professionals-ambassadors-roundtable-breakfast-meeting
+https://washington.mofa.go.ug/embassy/public-holidays
+https://washington.mofa.go.ug/index.php/
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/drupal.js?v=10.2.9
+https://washington.mofa.go.ug/article/uganda-tourism-stands-out-world-travel-expo-miami-2026
+https://washington.mofa.go.ug/publications/diaspora-investment-opportunities
+https://washington.mofa.go.ug/consular/official-documents
+https://washington.mofa.go.ug/node/244
+https://washington.mofa.go.ug/about/geography-uganda
+https://washington.mofa.go.ug/node/1
+https://washington.mofa.go.ug/opportunitiesnotice-board/list-national-id-cards-updated-may-05-2026
+https://washington.mofa.go.ug/taxonomy/term/28
+https://washington.mofa.go.ug/taxonomy/term/3
+https://washington.mofa.go.ug/article/uganda-embassy-washington-dc-partners-award-winning-ugandan-film-maker-screen-memories-love
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/drupal.init.js?v=10.2.9
+https://washington.mofa.go.ug/opportunitiesnotice-board/national-id-registration-and-renewal-drive-atlanta-ga-and-neighboring
+https://washington.mofa.go.ug/consular/adoption-children-uganda
+https://washington.mofa.go.ug/basic-page/national-symbols
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.2.9
+https://washington.mofa.go.ug/team
+https://washington.mofa.go.ug/index.php/search/node
+https://washington.mofa.go.ug/basic-page/about-embassy
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.2.9
+https://washington.mofa.go.ug/opportunitiesnotice-board/passport-national-id-registration-and-renewal-drive-boston-ma
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.2.9
+
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.2.9
+https://washington.mofa.go.ug/about/pearl-africa
+https://washington.mofa.go.ug/publications/national-ids-pending-pick-updated-march-26-2025
+https://washington.mofa.go.ug/basic-page/passports
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.2.9
+https://washington.mofa.go.ug/opportunitiesnotice-board/important-consular-notice-our-diaspora-community
+https://washington.mofa.go.ug/publications/children-act
+[url] - [code-200] - https://washington.mofa.go.ug/modules/extlink/js/extlink.js?taabca
+https://washington.mofa.go.ug/article/he-amb-robie-kakonge-attends-regional-ministerial-forum-migration-rmfm-east-and-horn-africa
+https://washington.mofa.go.ug/consular/national-id
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/modules/views/js/ajax_view.js?v=10.2.9
+https://washington.mofa.go.ug/contact-us
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/jquery/jquery.js?v=3.7.1
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.2.9
+https://washington.mofa.go.ug/basic-page/location
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.2.9
+https://washington.mofa.go.ug/blogs-grid
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+https://washington.mofa.go.ug/article/we-are-hiring-jobs-uganda-embassy-washington
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.2.9
+https://washington.mofa.go.ug/Publice%20Notice
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/tabbable/index.umd.min.js?v=6.2.0
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.2.9
+https://washington.mofa.go.ug/consular/visas
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+https://washington.mofa.go.ug/publications/passport-renewal-checklist
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/modules/views/js/base.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/message.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://washington.mofa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://washington.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/loadjs/loadjs.min.js?v=4.2.0
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/ajax.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/progress.js?v=10.2.9
+https://washington.mofa.go.ug/consular/emergency-travel-documents
+[url] - [code-200] - https://washington.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/announce.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://washington.mofa.go.ug/core/misc/debounce.js?v=10.2.9
+[url] - [code-200] - https://washington.mofa.go.ug/core/assets/vendor/jquery-form/jquery.form.min.js?v=4.3.0

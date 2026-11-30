@@ -1,0 +1,5 @@
+https://api.flipsnack.com/robots.txt
+https://api.flipsnack.com/sitemap.xml
+https://api.flipsnack.com/
+[ txt ] https://api.flipsnack.com/robots.txt matched!
+[ xml ] https://api.flipsnack.com/sitemap.xml matched!

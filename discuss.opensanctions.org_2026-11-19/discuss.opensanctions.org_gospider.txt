@@ -1,0 +1,30 @@
+https://discuss.opensanctions.org/
+https://discuss.opensanctions.org/admin/
+https://discuss.opensanctions.org/auth/
+https://discuss.opensanctions.org/assets/js/browser-update*.js
+https://discuss.opensanctions.org/email/
+https://discuss.opensanctions.org/session
+https://discuss.opensanctions.org/user-api-key
+https://discuss.opensanctions.org/*?api_key*
+https://discuss.opensanctions.org/*?*api_key*
+https://discuss.opensanctions.org/badges
+https://discuss.opensanctions.org/my
+https://discuss.opensanctions.org/search
+https://discuss.opensanctions.org/tag/*/l
+https://discuss.opensanctions.org/g
+https://discuss.opensanctions.org/t/*/*.rss
+https://discuss.opensanctions.org/c/*.rss
+https://discuss.opensanctions.org
+https://discuss.opensanctions.org/opensearch.xml
+[url] - [code-200] - https://discuss.opensanctions.org/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://discuss.opensanctions.org/manifest.webmanifest
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex014/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex014/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=discuss.opensanctions.org
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex014/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex014/assets/js/browser-update-91688f13.js
+
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex014/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+https://discuss.opensanctions.org/latest.md
+https://discuss.opensanctions.org/u/
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex014/assets/js/discourse-b5l4rtm2.digested.js
+https://discuss.opensanctions.org/u

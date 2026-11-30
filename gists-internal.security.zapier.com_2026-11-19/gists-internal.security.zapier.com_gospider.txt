@@ -1,0 +1,6 @@
+https://zapier.okta.com/oauth2/v1/authorize?client_id=0oa5podf6nrLhqm7v5d7&nonce=9f4589bd4da4e7b04fc1c37b9dac4fb0f5944c00d533d6b6a5adf0f70f89fae3&redirect_uri=https://gists-internal.security.zapier.com/login&response_type=code&response_mode=query&scope=openid&state=none
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://zapier.okta.com/oauth2/v1/authorize?client_id=0oa5podf6nrLhqm7v5d7&nonce=64990ab181e77910159f2ae23c8ac46277d2977d3ef6a08a357f4735af847e2f&redirect_uri=https://gists-internal.security.zapier.com/login&response_type=code&response_mode=query&scope=openid&state=none

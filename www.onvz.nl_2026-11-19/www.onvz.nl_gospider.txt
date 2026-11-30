@@ -1,0 +1,17 @@
+https://www.onvz.nl/episerver/
+https://www.onvz.nl/utils/
+https://www.onvz.nl/App_Browsers/
+https://www.onvz.nl/App_config/
+https://www.onvz.nl/App_Data/
+https://www.onvz.nl/-/media/
+https://www.onvz.nl/siteassets/
+https://www.onvz.nl/globalassets/
+https://www.onvz.nl
+https://login.microsoftonline.com/abd12dae-7801-4f6c-b6d5-b6b8ca8ada81/oauth2/v2.0/authorize?client_id=f431f643-3cb5-4db8-b894-99bf6f284666&redirect_uri=https%3A%2F%2Fwww.onvz.nl%2Fsignin-oidc&response_type=id_token&scope=openid%20profile%20email&response_mode=form_post&nonce=639307238462612306.Mjg2NjBjMjgtMThjZS00YTlhLWI0MzUtODM1ZDA4NGMxMDNjZWZlNjZmODYtM2Y4YS00OTY2LTg4NjctNTJhMzVmMWQyMjUy&state=CfDJ8OocOXB5belLjJYyqtHnl2lqKiYQfWDGQIzzMei1VQWi9njTThZU4xYp3UDYXqgkC2ICHFFbGfQ-f8Mr5nOvaTzmRzkCe5XaGAo1mEumzWh3vtqPY0pnZ-bwLk2gqP1IgSBrvBcEnzfwUVEMy5AMtbiAJl_lg0LREVULKq-uf8HFizOJeGu9hLPixDFVqLc68wdd9S5ucbBz5OSI35fe6xBpq7rMt_P3m77TU35X28YlipQ899pvCx95-BjmFhlyfOjypp8VBmLrAW3qFkqfBVCCqQqPYmXycmKitYwQtC4o&x-client-SKU=ID_NET8_0&x-client-ver=7.1.2.0
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://www.onvz.nl/zoeken?query=eigen risico
+https://www.onvz.nl/assets/favicons/manifest.json
+[url] - [code-200] - https://www.onvz.nl/assets/js/main.js
+[url] - [code-200] - https://www.onvz.nl/Util/Find/epi-util/find.js
+
+https://www.onvz.nl/zorgverzekering/tandverzekering

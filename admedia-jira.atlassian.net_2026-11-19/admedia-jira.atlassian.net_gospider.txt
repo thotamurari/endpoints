@@ -1,0 +1,95 @@
+https://admedia-jira.atlassian.net/
+https://admedia-jira.atlassian.net/wiki/
+https://admedia-jira.atlassian.net/sr/
+https://admedia-jira.atlassian.net/si/
+https://admedia-jira.atlassian.net/charts
+https://admedia-jira.atlassian.net/secure/ConfigureReport.jspa
+https://admedia-jira.atlassian.net/secure/ConfigureReport!default.jspa
+https://admedia-jira.atlassian.net/secure/admin/
+https://admedia-jira.atlassian.net/l/cx/
+https://admedia-jira.atlassian.net/login
+https://admedia-jira.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9209b767-6934-420f-8146-04ed1aa2889f%26continue%3Dhttps%253A%252F%252Fadmedia-jira.atlassian.net&application=jira&orgId=7427k595-9701-142d-6319-21cb3jj4667d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F9209b767-6934-420f-8146-04ed1aa2889f%26continue%3Dhttps%253A%252F%252Fadmedia-jira.atlassian.net%252Fwiki%252F&application=confluence&orgId=7427k595-9701-142d-6319-21cb3jj4667d
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fadmedia-jira.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9209b767-6934-420f-8146-04ed1aa2889f%26continue%3Dhttps%253A%252F%252Fadmedia-jira.atlassian.net%252F&application=jira&orgId=7427k595-9701-142d-6319-21cb3jj4667d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9209b767-6934-420f-8146-04ed1aa2889f%26continue%3Dhttps%253A%252F%252Fadmedia-jira.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=7427k595-9701-142d-6319-21cb3jj4667d
+https://admedia-jira.atlassian.net/osd.jsp
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~stable~ar.d2bd2dd4.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.7a11b389.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.runtime.bea6052b.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.runtime.d484119f.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.48292ae7.js
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/87c487a95a577892841d6dc5e5e75ce0/_/download/contextbatch/js/atl.global,jira.global,-_super/batch.js?locale=en-US
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-fragment-navigation-skeleton-empty.1acfa802.js
+
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.03b58ab3.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.runtime.f122a8c2.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.runtime.dd331a47.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.runtime.91066d5e.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.runtime.507fa213.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.675d5e25.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.runtime.dac255d9.js
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.019672ba.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.2bfb4b99.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~ar.9b154bd3.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.9fe0cacb.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~stable~ar.05fd2121.js
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init.js
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/d92cffc45baffc167edf089db7a8d24d/_/download/contextbatch/js/_super/batch.js?locale=en-US
+https://admedia-jira.atlassian.net/admin/billing/addapplication
+https://admedia-jira.atlassian.net/jira/skate
+https://admedia-jira.atlassian.net/rest/menu/latest/userdata/
+https://admedia-jira.atlassian.net/admin/billing/addapplication?product=confluence.ondemand
+https://admedia-jira.atlassian.net/jira/analytics
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9209b767-6934-420f-8146-04ed1aa2889f%26continue%3Dhttps%253A%252F%252Fadmedia-jira.atlassian.net%252Fplugins%252Fservlet%252Fcustomize-application-navigator&application=jira&orgId=7427k595-9701-142d-6319-21cb3jj4667d
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+https://admedia-jira.atlassian.net/jira/util/logger
+https://admedia-jira.atlassian.net/jira/ajs/ajax/smart-ajax
+https://admedia-jira.atlassian.net/rest/menu/latest/appswitcher
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/atlassian-plugins-webresource-plugin/js/bigpipe/bigpipe.js
+https://admedia-jira.atlassian.net/jira/flag
+https://admedia-jira.atlassian.net/jira/util/data/meta
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+[url] - [code-200] - https://d3j455j4bb4ltt.cloudfront.net/admedia-jira.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/bigpipe.js
+https://admedia-jira.atlassian.net/jira/message
+https://admedia-jira.atlassian.net/rest/issueNav/latest/preferredSearchLayout
+https://admedia-jira.atlassian.net/jira/focus/set-focus
+https://admedia-jira.atlassian.net/jira/dialog/dialog-util
+https://admedia-jira.atlassian.net/jira/ajs/select/fetchers/mixed-descriptor-fetcher
+https://admedia-jira.atlassian.net/jira/jquery/plugins/isdirty
+https://admedia-jira.atlassian.net/jira/issues/search/legacyissuenavigatorshortcuts
+https://admedia-jira.atlassian.net/jira/ajs/select/fetchers/ajax-descriptor-fetcher
+https://admedia-jira.atlassian.net/jira/dialog/dialog-factory
+https://admedia-jira.atlassian.net/jira/issue
+https://admedia-jira.atlassian.net/jira/issues/layout-preference-manager
+https://admedia-jira.atlassian.net/jira/components/analytics-tracker/tracker
+https://admedia-jira.atlassian.net/jira/dialog/dialog-register
+https://admedia-jira.atlassian.net/jira/issues/search/legacyissuenavigator
+https://admedia-jira.atlassian.net/jira/issues/api
+https://admedia-jira.atlassian.net/secure/ViewSubtasks.jspa?id=
+https://admedia-jira.atlassian.net/jira/ajs/select/select-helper
+https://admedia-jira.atlassian.net/jira/issuenavigator/issue-navigator/shortcuts
+https://admedia-jira.atlassian.net/jira/issues/search/legacyissue
+https://admedia-jira.atlassian.net/jira/issuenavigator/issue-navigator
+https://admedia-jira.atlassian.net/jira/ajs/select/fetchers/func-descriptor-fetcher
+https://admedia-jira.atlassian.net/jira/ajs/select/fetchers/static-descriptor-fetcher
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/suggest-helper
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/default-suggest-handler
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/assignee-suggest-handler
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/checkbox-multi-select-suggest-handler
+https://admedia-jira.atlassian.net/jira/ajs/select/single-select
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/invite-capable-suggest-handler
+https://admedia-jira.atlassian.net/jira/ajs/select/multi-select
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/user-list-suggest-handler
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/only-new-items-suggest-handler
+https://admedia-jira.atlassian.net/jira/ajs/select/queryable-dropdown-select
+https://admedia-jira.atlassian.net/jira/ajs/select/scrollable-single-select
+https://admedia-jira.atlassian.net/jira/ajs/select/multi-select/lozenge-group
+https://admedia-jira.atlassian.net/jira/ajs/select/suggestions/select-suggest-handler
+https://admedia-jira.atlassian.net/jira/field/label-picker
+https://admedia-jira.atlassian.net/jira/ajs/select/multi-select/lozenge
+https://admedia-jira.atlassian.net/jira/field/issue-picker
+https://admedia-jira.atlassian.net/jira/ajs/select/checkbox-multi-select
+https://admedia-jira.atlassian.net/rest/webResources/1.0/resources

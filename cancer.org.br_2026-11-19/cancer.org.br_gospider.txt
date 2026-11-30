@@ -1,0 +1,59 @@
+https://cancer.org.br/wp-admin/
+https://cancer.org.br/wp-admin/admin-ajax.php
+https://cancer.org.br/wp-content/uploads/wpforms/
+https://www.cancer.org.br/
+https://www.cancer.org.br/wp-login.php?redirect_to=https%3A%2F%2Fcancer.org.br%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/wp-tooltip.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-admin/js/user-profile.min.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/wp-util.min.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.cancer.org.br/wp-admin/js/password-strength-meter.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://www.cancer.org.br/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/zxcvbn-async.js?ver=1.0
+https://www.cancer.org.br/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.cancer.org.br/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.cancer.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://www.cancer.org.br/politica-de-privacidade/
+https://www.cancer.org.br/wp-login.php
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/js/frontend/wpforms-modern.min.js?ver=1.9.0
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/gtranslate/js/float.js?ver=5.0.2
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/js/share/utils.min.js?ver=1.9.0
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/popups-for-divi/scripts/front.min.js?ver=3.2.9
+https://www.cancer.org.br/wp-content/uploads/2024/10/FDC20240104_cod_etica_conduta_final.pdf
+[url] - [code-200] - https://www.cancer.org.br/wp-content/themes/Divi/core/admin/js/common.js?ver=4.27.9
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=wpformsRecaptchaLoad&render=explicit
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/popups-for-divi/scripts/ie-compat.min.js?ver=3.2.9
+[url] - [code-200] - https://cdn-cookieyes.com/client_data/08fa16be17e60707f50b8355/script.js
+[url] - [code-200] - https://www.cancer.org.br/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js?ver=4.27.9
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/lib/punycode.min.js?ver=1.0.0
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/js/frontend/wpforms.min.js?ver=1.9.0
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/js/frontend/wpforms-modern.js?ver=1.9.0
+https://www.cancer.org.br/xmlrpc.php
+https://www.cancer.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cancer.org.br%2Fpolitica-de-privacidade%2F&format=xml
+https://www.cancer.org.br/wp-json/wp/v2/pages/1648
+[url] - [code-200] - https://www.cancer.org.br/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.mobile.js?ver=4.27.9
+[url] - [code-200] - https://cdn.gtranslate.net/widgets/latest/lib.min.js
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/instagram-feed/js/sbi-scripts.min.js?ver=6.15.1
+https://www.cancer.org.br/wp-json/
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/js/frontend/wpforms.js?ver=1.9.0
+[url] - [code-200] - https://www.cancer.org.br/wp-content/plugins/wpforms/assets/lib/jquery.validate.min.js?ver=1.20.1
+https://www.cancer.org.br/wp-content/uploads/sb-instagram-feed-images/
+https://cancer.org.br/wp-content/uploads/sb-instagram-feed-images/
+https://www.cancer.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cancer.org.br%2F

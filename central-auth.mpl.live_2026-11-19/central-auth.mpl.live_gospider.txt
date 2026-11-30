@@ -1,0 +1,44 @@
+https://central-auth.mpl.live/
+https://central-auth.mpl.live
+https://central-auth.mpl.live/auth/
+https://central-auth.mpl.live/auth/admin/master/console/
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-sanitize/angular-sanitize.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/authz/authz-controller.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-ui-select2/src/select2.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-translate/dist/angular-translate.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/select2/select2.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-resource/angular-resource.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/authz/authz-app.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/controllers/clients.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-cookies/angular-cookies.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/ui-ace/min/ace.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-translate/dist/angular-translate.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/filesaver/FileSaver.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/autofill-event/autofill-event.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/authz/authz-services.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-translate-loader-url/angular-translate-loader-url.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-sanitize/angular-sanitize.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-resource/angular-resource.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/ui-ace/ui-ace.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/controllers/users.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/js/keycloak.js?version=rc17s
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/services.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-route/angular-route.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-cookies/angular-cookies.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-translate-loader-url/angular-translate-loader-url.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/fileupload/angular-file-upload.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular-route/angular-route.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/jquery/dist/jquery.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/controllers/realm.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/angular/ui-bootstrap-tpls-0.11.0.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/loaders.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/fileupload/angular-file-upload.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/ui-ace/ui-ace.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/lib/angular/treeview/angular.treeview.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/app.js
+
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular/angular.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/controllers/roles.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/admin/keycloak/js/controllers/groups.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/jquery/dist/jquery.min.js
+[url] - [code-200] - https://central-auth.mpl.live/auth/resources/rc17s/common/keycloak/node_modules/angular/angular.js

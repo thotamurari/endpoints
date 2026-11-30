@@ -1,0 +1,64 @@
+https://help.whitebit-tr.com/children
+https://help.whitebit-tr.com/groups
+https://help.whitebit-tr.com/organizations
+https://help.whitebit-tr.com/requests
+https://help.whitebit-tr.com/registration
+https://help.whitebit-tr.com/plans
+https://help.whitebit-tr.com/accounts
+https://help.whitebit-tr.com/account
+https://help.whitebit-tr.com/proxy
+https://help.whitebit-tr.com/rules
+https://help.whitebit-tr.com/tags
+https://help.whitebit-tr.com/ticket_fields
+https://help.whitebit-tr.com/reports
+https://help.whitebit-tr.com/search
+https://help.whitebit-tr.com/slas
+https://help.whitebit-tr.com/integrations
+https://help.whitebit-tr.com/users
+https://help.whitebit-tr.com/suspended_tickets
+https://help.whitebit-tr.com/events
+https://help.whitebit-tr.com/console
+https://help.whitebit-tr.com/requests/*/satisfaction/
+https://help.whitebit-tr.com/hc/activity
+https://help.whitebit-tr.com/hc/change_language/
+https://help.whitebit-tr.com/hc/communities/public/topics/*?*filter=
+https://help.whitebit-tr.com/hc/communities/public/questions$
+https://help.whitebit-tr.com/hc/communities/public/questions?*filter=
+https://help.whitebit-tr.com/hc/communities/public/questions/unanswered
+https://help.whitebit-tr.com/hc/*/signin
+https://help.whitebit-tr.com/hc/requests/
+https://help.whitebit-tr.com/hc/*/requests/
+https://help.whitebit-tr.com/hc/*/requests/new
+https://help.whitebit-tr.com/hc/*/search
+https://help.whitebit-tr.com/api/v2/help_center/*/articles/*/stats/view
+https://help.whitebit-tr.com/api/v2/help_center/community/posts/*/stats/view
+https://help.whitebit-tr.com/access/normal
+https://help.whitebit-tr.com/access/sso_bypass
+https://help.whitebit-tr.com/access/unauthenticated
+https://help.whitebit-tr.com/theming
+https://help.whitebit-tr.com/knowledge
+https://help.whitebit-tr.com/access/
+https://help.whitebit-tr.com/auth/
+https://help.whitebit-tr.com/cdn-cgi/
+https://help.whitebit-tr.com/tickets
+https://help.whitebit-tr.com
+https://help.whitebit-tr.com/hc/favicon
+https://help.whitebit-tr.com/agent/admin/ticket_fields
+https://help.whitebit.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.whitebit-tr.com%2Freports&role=agent
+https://help.whitebit.com/auth/v3/signin?return_to=https%3A%2F%2Fhelp.whitebit-tr.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://help.whitebit-tr.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.whitebit.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js

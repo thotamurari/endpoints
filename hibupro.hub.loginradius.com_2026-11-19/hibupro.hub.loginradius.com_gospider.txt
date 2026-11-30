@@ -1,0 +1,7 @@
+https://hibupro.hub.loginradius.com/
+https://hibupro.hub.loginradius.com/auth.aspx
+[url] - [code-200] - https://cdn.lrcontent.com/hub/prod/v1/js/auth-common.js
+[url] - [code-200] - https://auth.lrcontent.com/v2/LoginRadiusV2.js
+[url] - [code-200] - https://auth.lrcontent.com/v2/lib/jquery-1.11.0.min.js
+[url] - [code-200] - https://auth.lrcontent.com/v2/lib/jquery-1.11.0.js
+[url] - [code-200] - https://cdn.lrcontent.com/hub/prod/v1/js/default-auth-before-script.js

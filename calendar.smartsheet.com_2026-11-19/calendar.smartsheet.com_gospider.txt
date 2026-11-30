@@ -1,0 +1,29 @@
+https://calendar.smartsheet.com/
+https://calendar.smartsheet.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/spectrum/1.8.0/spectrum.js
+[url] - [code-200] - https://calendar.smartsheet.com/jstree/jstree.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.10/js/select2.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/spectrum/1.8.0/spectrum.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.4.1/html2canvas.min.js
+[url] - [code-200] - https://calendar.smartsheet.com/assets/reactApp-b13eddb8e058035bf8152b8c86ee7101d727d67cb813170e7a2510916945bc0f.js
+https://app.smartsheet.com/b/authorize?client_id=1qj0ukwfxnki8keecu9&redirect_uri=https%3A%2F%2Fcalendar.smartsheet.com%2Fauth%2Fsmartsheet%2Fcallback&response_type=code&scope=READ_SHEETS%2CWRITE_SHEETS%2CREAD_USERS%2CREAD_CONTACTS&state=e02581b234c6ded05bd513ab2795bdb7a7f9de4bdccb582a
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.10/js/select2.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.4.1/html2canvas.js
+[url] - [code-200] - https://calendar.smartsheet.com/assets/vendors-c99c6c14f21964dc5750b25a2f2b8d8cda5336821a8a14a0807784353c9a408e.js
+[url] - [code-200] - https://calendar.smartsheet.com/assets/application-e812581add69b4b336152e5e9d2177fa590317aafec81afe121717dc512dceff.js
+https://app.smartsheet.com/b/applelogin?formName=fn_applelogin&formAction=fa_loginApple&client_id=1qj0ukwfxnki8keecu9&redirect_uri=https%3A%2F%2Fcalendar.smartsheet.com%2Fauth%2Fsmartsheet%2Fcallback&response_type=code&scope=READ_SHEETS%2CWRITE_SHEETS%2CREAD_USERS%2CREAD_CONTACTS&state=e02581b234c6ded05bd513ab2795bdb7a7f9de4bdccb582a&sua=authorize
+https://app.smartsheet.com/b/signup?client_id=1qj0ukwfxnki8keecu9&redirect_uri=https%3A%2F%2Fcalendar.smartsheet.com%2Fauth%2Fsmartsheet%2Fcallback&response_type=code&scope=READ_SHEETS%2CWRITE_SHEETS%2CREAD_USERS%2CREAD_CONTACTS&state=e02581b234c6ded05bd513ab2795bdb7a7f9de4bdccb582a&lgt=tpa&lrt=s
+[url] - [code-200] - https://app.smartsheet.com/b/login/javascript/core_393.0.0.js
+https://app.smartsheet.com/b/oauth2login?formName=fn_oauth2login&formAction=fa_loginGoogle&client_id=1qj0ukwfxnki8keecu9&redirect_uri=https%3A%2F%2Fcalendar.smartsheet.com%2Fauth%2Fsmartsheet%2Fcallback&response_type=code&scope=READ_SHEETS%2CWRITE_SHEETS%2CREAD_USERS%2CREAD_CONTACTS&state=e02581b234c6ded05bd513ab2795bdb7a7f9de4bdccb582a&sua=authorize
+https://app.smartsheet.com/b/azurelogin?client_id=1qj0ukwfxnki8keecu9&redirect_uri=https%3A%2F%2Fcalendar.smartsheet.com%2Fauth%2Fsmartsheet%2Fcallback&response_type=code&scope=READ_SHEETS%2CWRITE_SHEETS%2CREAD_USERS%2CREAD_CONTACTS&state=e02581b234c6ded05bd513ab2795bdb7a7f9de4bdccb582a&sua=authorize
+[url] - [code-200] - https://app.smartsheet.com/b/login/javascript/login_393.0.0.js
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js
+
+https://calendar.smartsheet.com/calendars
+https://calendar.smartsheet.com/themes
+https://calendar.smartsheet.com/sheets_folder
+https://calendar.smartsheet.com/folder/
+https://calendar.smartsheet.com/workspace/
+https://calendar.smartsheet.com/search?
+https://calendar.smartsheet.com/hierarchy
+https://calendar.smartsheet.com/workspaces

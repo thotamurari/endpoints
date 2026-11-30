@@ -1,0 +1,57 @@
+https://career.virginia.edu/admin/
+https://career.virginia.edu/admin/admin-ajax.php
+https://career.virginia.edu/search/
+https://career.virginia.edu/*.csv$
+https://career.virginia.edu/*.CSV$
+https://career.virginia.edu/*.doc$
+https://career.virginia.edu/*.DOC$
+https://career.virginia.edu/*.docx$
+https://career.virginia.edu/*.DOCX$
+https://career.virginia.edu/*.m4a$
+https://career.virginia.edu/*.M4A$
+https://career.virginia.edu/*.mp3$
+https://career.virginia.edu/*.MP3$
+https://career.virginia.edu/*.odt$
+https://career.virginia.edu/*.ODT$
+https://career.virginia.edu/*.ogg$
+https://career.virginia.edu/*.OGG$
+https://career.virginia.edu/*.pdf$
+https://career.virginia.edu/*.PDF$
+https://career.virginia.edu/*.ppt$
+https://career.virginia.edu/*.PPT$
+https://career.virginia.edu/*.pptx$
+https://career.virginia.edu/*.PPTX$
+https://career.virginia.edu/*.woff$
+https://career.virginia.edu/*.WOFF$
+https://career.virginia.edu/*.woff2$
+https://career.virginia.edu/*.WOFF2$
+https://career.virginia.edu/*.xls$
+https://career.virginia.edu/*.XLS$
+https://career.virginia.edu/*.xlsx$
+https://career.virginia.edu/*.XLSX$
+https://career.virginia.edu/*.zip$
+https://career.virginia.edu/*.ZIP$
+https://career.virginia.edu
+https://career.virginia.edu/
+https://career.virginia.edu/account/login/?redirect_to=https%3A%2F%2Fcareer.virginia.edu%2Fadmin%2F
+https://career.virginia.edu/feed/
+https://career.virginia.edu/events/2027/01/22/spring-internship-panel/
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/escape-html.js?ver=3f093e5cca67aa0f8b561
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec1
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-content/mu-plugins/uconnect/modules/analytics/dist/js/analytics-tracking.min.js?ver=17949975761
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/vendor/react-jsx-runtime.min.js?ver=18.3.11
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/vendor/react.js?ver=18.3.1.11
+https://career.virginia.edu/api/wp/v2/pages/6
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d1
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/element.min.js?ver=15ba804677f72a8db97b1
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/escape-html.min.js?ver=3f093e5cca67aa0f8b561
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/i18n.js?ver=781d11515ad3d91786ec1
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/api-fetch.js?ver=d7efe4dc1468d36c39b81
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-includes/js/dist/element.js?ver=15ba804677f72a8db97b1
+https://career.virginia.edu/location-hours/
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-content/themes/uConnect/js/uconnect-head.js?ver=17870648831
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-content/lib/js/jquery.cookie.js?ver=16346624651
+https://career.virginia.edu/channels/on-grounds-jobs/
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-content/lib/js/jquery.infieldlabel.min.js?ver=16346624651
+[url] - [code-200] - https://cdn.uconnectlabs.com/wp-content/themes/uConnect/js/uconnect.js?ver=17893838221
+https://career.virginia.edu/affiliate-offices/

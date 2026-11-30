@@ -1,0 +1,37 @@
+https://geo-cache.sec.univie.ac.at
+[url] - [code-200] - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/cdn-map.js?v=15150993
+
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/manifest_names.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/manifest.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-weather/stanford-3dp/stanford_apple_3dp.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/uk/scotland/scotland_nav_all_z14.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-maps/ubc_sfu_redirect_hkg_layered.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/overnight/sudan_darfur_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/racknerd/gmaps/gmaps_z14_northeast_us_1791817937.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/california/scan_z14_california_mobilemaps.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/us/norcal/norcal_z14_20261009_0654.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/california/california_z14_timelapse_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/timelapse/nevada/nevada_timelapse_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/overnight/sudan_portsud_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/vienna_xcache_hits_20261031_2216.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-maps/us/seattle/scan_seattle_apple-fastly-SJC_real_z17.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/myawaddy_aggcommon_timelapse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/overnight/sudan_khartoum_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-maps/canada/vancouver/scan_vancouver_apple-fastly-HKG_post-nav_z17.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-weather/myanmar/myanmar_iphone_3dp.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/sf-bay/sf_bayarea_weatherkit.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/overnight/suez_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-maps/yosemite_nav_capture_layered.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/misc/2gis/2gis_moscow_scan_z16.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-maps/racknerd/apple_pine-gap_multipop_z17_merged.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/regions/us-seattle/seattle_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/timelapse/myawaddy_longrun_pulse.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/amap/racknerd/amap-webrd_pearl-river-delta_scan_z15.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/abrp/europe/abrp_europe_north_z14.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/apple-maps/racknerd/apple_nevada-lax_sweep_z17_BFI_20260824-0600.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/naver/racknerd/naver-navi_korea_scan_z14.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/racknerd/gmaps/gmaps_z14_socal_nv_az_1791819725.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/google-maps/canada/vancouver/vancouver_google_z17.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/regions/korea/korea_all.json
+[url] - [code-200] - https://geo-cache.sec.univie.ac.at/scan_results/samsung-weather/regions/myanmar/myanmar_all.json

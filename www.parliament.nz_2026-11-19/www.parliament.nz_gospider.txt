@@ -1,0 +1,26 @@
+https://www.parliament.nz
+[url] - [code-200] - https://staticcdn.co.nz/embed/embed.js
+[url] - [code-200] - https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.js
+https://www.parliament.nz/site.webmanifest
+[url] - [code-200] - https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js
+https://www.parliament.nz/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.min.js
+[url] - [code-200] - https://www.parliament.nz/_content/ChartJs.Blazor.Fork/ChartJsBlazorInterop.js
+[url] - [code-200] - https://www.parliament.nz/Scripts/scroll.js
+
+[url] - [code-200] - https://www.parliament.nz/Scripts/slider.js
+[url] - [code-200] - https://www.parliament.nz/_framework/blazor.web.js
+[url] - [code-200] - https://www.parliament.nz/_content/WebsiteCommonComponents.Client/scripts.js
+https://www.parliament.nz/bl-root
+[url] - [code-200] - https://www.parliament.nz/dotnet.js
+https://www.parliament.nz/negotiate
+[url] - [code-200] - https://www.parliament.nz/_framework/dotnet.js
+https://www.parliament.nz/negotiate?
+[url] - [code-200] - https://www.parliament.nz/gtm.js
+[url] - [code-200] - https://prod-win-client-home.azurewebsites.net/dotnet.js
+[url] - [code-200] - https://www.parliament.nz/appsettings.json
+[url] - [code-200] - https://prod-win-client-home.azurewebsites.net/gtm.js
+[url] - [code-200] - https://prod-win-client-home.azurewebsites.net/appsettings.json

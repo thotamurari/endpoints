@@ -1,0 +1,10 @@
+https://illinois.yourepo.com/
+https://illinois.yourepo.com/.well-known/
+https://illinois.yourepo.com/Release
+https://illinois.yourepo.com/cgi-bin
+https://illinois.yourepo.com/payment_endpoint
+https://illinois.yourepo.com/*.inc$
+https://illinois.yourepo.com/*.cgi
+https://illinois.yourepo.com/*.bz2$
+https://illinois.yourepo.com/*.deb$
+https://illinois.yourepo.com

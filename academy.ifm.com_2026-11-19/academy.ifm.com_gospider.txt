@@ -1,0 +1,14 @@
+https://academy.ifm.com/login/index.php
+[url] - [code-200] - https://academy.ifm.com/lib/javascript.php/1779375446/lib/polyfills/polyfill.js
+[url] - [code-200] - https://academy.ifm.com/lib/javascript.php/1779375446/lib/requirejs/require.min.js
+
+https://academy.ifm.com/login/index.php?lang=de_wp
+https://academy.ifm.com/login/index.php?lang=es_wp
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?delayStartupUntil=configured
+[url] - [code-200] - https://academy.ifm.com/lib/javascript.php/1779375446/lib/javascript-static.js
+https://academy.ifm.com/login/forgot_password.php
+https://academy.ifm.com/admin/tool/policy/view.php?versionid=6&returnurl=https%3A%2F%2Facademy.ifm.com%2Flogin%2Findex.php
+[url] - [code-200] - https://academy.ifm.com/lib/javascript.php/1779375446/lib/requirejs/require.js
+https://academy.ifm.com/admin/tool/policy/viewall.php?returnurl=https%3A%2F%2Facademy.ifm.com%2Flogin%2Findex.php
+https://academy.ifm.com/admin/tool/policy/view.php?versionid=8&returnurl=https%3A%2F%2Facademy.ifm.com%2Flogin%2Findex.php
+https://academy.ifm.com/theme/workplace/wpcss.php/synergycustom/1779375446_1776251058/all-1-1772718561

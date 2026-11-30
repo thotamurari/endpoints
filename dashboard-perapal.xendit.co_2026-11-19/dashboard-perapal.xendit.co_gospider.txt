@@ -1,0 +1,53 @@
+https://dashboard-perapal.xendit.co
+https://dashboard-perapal.xendit.co/manifest.json
+[url] - [code-200] - https://dashboard-perapal.xendit.co/serviceWorker.js
+[url] - [code-200] - https://dashboard-perapal.xendit.co/static/js/8119.56ef5d7c.js
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+[url] - [code-200] - https://dashboard-perapal.xendit.co/static/js/index.d6fbe90d.js
+[url] - [code-200] - https://dashboard-perapal.xendit.co/remoteEntry.js
+
+https://dashboard-perapal.xendit.co/jotai/utils
+https://dashboard-perapal.xendit.co/text/javascript
+[url] - [code-200] - https://dashboard-perapal.xendit.co/logger.js
+[url] - [code-200] - https://dashboard-apps.xendit.co/xentreasury/remoteEntry.js
+https://dashboard-perapal.xendit.co/text/css
+[url] - [code-200] - https://dashboard-perapal.xendit.co/__mf_require_base__.js
+[url] - [code-200] - https://dashboard-apps.xendit.co/checkout/remoteEntry.js
+[url] - [code-200] - https://dashboard-perapal.xendit.co/gtm.js
+https://dashboard-perapal.xendit.co/RecurringDetails
+https://dashboard-perapal.xendit.co/PaymentLinksCreate
+https://dashboard-perapal.xendit.co/OnDemandDetails
+https://dashboard-perapal.xendit.co/
+https://dashboard-perapal.xendit.co/i18n
+https://dashboard-perapal.xendit.co/InvoiceDetailsV2
+https://dashboard-perapal.xendit.co/Settings
+https://dashboard-perapal.xendit.co/i18nResources
+https://dashboard-perapal.xendit.co/Error
+https://dashboard-perapal.xendit.co/ServiceAgreement
+https://dashboard-perapal.xendit.co/BatchPaymentLinkDetails
+https://dashboard-perapal.xendit.co/AccountOpened
+https://dashboard-perapal.xendit.co/PaymentLinks
+https://dashboard-perapal.xendit.co/react-syntax-highlighter/refractor-import
+https://dashboard-perapal.xendit.co/BusinessBankings
+https://dashboard-perapal.xendit.co/BatchPaymentLinks
+https://dashboard-perapal.xendit.co/NexBusinessAccountOpened
+https://dashboard-perapal.xendit.co/MultiplePaymentLinkDetails
+https://dashboard-perapal.xendit.co/Recurring
+https://dashboard-perapal.xendit.co/Home
+https://dashboard-perapal.xendit.co/ConsentPage
+https://dashboard-perapal.xendit.co/Invoice
+[url] - [code-200] - https://www.googletagmanager.com/gtm.js?id=GTM-T75L6CR
+https://dashboard-perapal.xendit.co/api/auth/email
+https://dashboard-perapal.xendit.co/application/json
+https://dashboard-perapal.xendit.co/api/authorize_authenticator_login!
+https://dashboard-perapal.xendit.co/api/auth/token/refresh
+https://dashboard-perapal.xendit.co/api/businesses
+https://dashboard-perapal.xendit.co/api/v2/user/mfa-app
+https://dashboard-perapal.xendit.co/api/v2/auth/authorize-otp-login
+https://dashboard-perapal.xendit.co/api/v2/users/2fa
+https://dashboard-perapal.xendit.co/api/v2/accounts-platform/dashboard/users/registration
+https://dashboard-perapal.xendit.co/api/auth/token
+https://dashboard-perapal.xendit.co/flash/compiled/FontList.swf
+https://dashboard-perapal.xendit.co/api/v2/auth/otp-login
+https://dashboard-perapal.xendit.co/api/setup_mfa
+https://dashboard-perapal.xendit.co/api/mfa_backup_code

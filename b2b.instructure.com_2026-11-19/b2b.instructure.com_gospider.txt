@@ -1,0 +1,10 @@
+https://b2b.instructure.com/page_views/
+https://b2b.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/dc04d58983a931f0ab7c751b8f432903/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Bogota-6f573d3c1b.js
+https://b2b.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/moment/locale/es-chunk-f5df3ce66eb6b693.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/es_ES-ee416d91b2.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

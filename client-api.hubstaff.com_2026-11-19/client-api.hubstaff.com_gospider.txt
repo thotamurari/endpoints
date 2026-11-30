@@ -1,0 +1,31 @@
+https://client-api.hubstaff.com/
+https://client-api.hubstaff.com/checkout
+https://client-api.hubstaff.com/signup
+https://client-api.hubstaff.com/login
+https://client-api.hubstaff.com/download
+https://client-api.hubstaff.com/v2/docs
+https://client-api.hubstaff.com/download/beta
+https://client-api.hubstaff.com/download/alpha
+https://client-api.hubstaff.com/download/linux
+https://client-api.hubstaff.com/download/windows
+https://client-api.hubstaff.com/download/mac
+https://client-api.hubstaff.com/download/chrome
+https://client-api.hubstaff.com/download/chromeapp
+https://client-api.hubstaff.com/download/firefox
+https://client-api.hubstaff.com
+https://client-api.hubstaff.com/download/beta/android
+https://client-api.hubstaff.com/dashboard
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/bs3_compat-CAN--1Ll.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/statsig-CNhBh2R0.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/analytics_tracking-BfrmAPDm.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/merge_members_banner-BV-Q23bA.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/popover_avatar-D0Lp6MD8.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/promotion_banners-B-zaw_rY.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/application_inertia-CRLNT_IU.js
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/vite/error_reporting-B6exdRSJ.js
+https://client-api.hubstaff.com/download/12422-standard-mac-os-x-1-9-8-release/dmg?architecture=arm64
+https://client-api.hubstaff.com/download/12422-standard-mac-os-x-1-9-8-release/dmg?architecture=x86_64
+[url] - [code-200] - https://server-assets.hubstaff.com/8d721aaf5d/application-57d31f5675814c8a2dae1b5c6fe7226060055474558fcf600543d7275f6892ff.js
+https://client-api.hubstaff.com/download/12424-standard-windows-1-9-8-release/exe?architecture=x86_64
+https://client-api.hubstaff.com/download/ios
+https://client-api.hubstaff.com/download/12420-standard-linux-1-9-8-release/sh?architecture=x86_64

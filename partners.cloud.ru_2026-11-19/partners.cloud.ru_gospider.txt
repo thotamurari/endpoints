@@ -1,0 +1,26 @@
+https://partners.cloud.ru
+[url] - [code-200] - https://partners.cloud.ru/build/importmap.json
+
+https://partners.cloud.ru/manifest.json
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/dynamic-import-maps.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/amd.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/named-exports.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/bootstrap-init.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/amd.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/named-register.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/dynamic-import-maps.min.js
+https://partners.cloud.ru/build/react-dom/client
+[url] - [code-200] - https://partners.cloud.ru/build/libs/react/react.production.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/system.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/theme-init.js
+https://partners.cloud.ru/react-dom/client
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/system.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/single-spa/single-spa.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/named-register.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/systemjs/extras/named-exports.js
+[url] - [code-200] - https://partners.cloud.ru/build/libs/react-dom/react-dom.production.min.js
+[url] - [code-200] - https://partners.cloud.ru/build/root-config.js?hash=29928632
+[url] - [code-200] - https://partners.cloud.ru/build/store/cloudplatform-spa-store.js?hash=29928632
+https://partners.cloud.ru/build/libs/systemjs/application/javascript
+[url] - [code-200] - https://partners.cloud.ru/sources/redirect/cloudplatform-redirect.js
+[url] - [code-200] - https://partners.cloud.ru/sources/runtime-components/cloudplatform-spa-runtime-components.js

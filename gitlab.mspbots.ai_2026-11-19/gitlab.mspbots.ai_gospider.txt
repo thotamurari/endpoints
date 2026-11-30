@@ -1,0 +1,101 @@
+https://gitlab.mspbots.ai/
+https://gitlab.mspbots.ai/autocomplete/users
+https://gitlab.mspbots.ai/autocomplete/projects
+https://gitlab.mspbots.ai/search
+https://gitlab.mspbots.ai/admin
+https://gitlab.mspbots.ai/profile
+https://gitlab.mspbots.ai/dashboard
+https://gitlab.mspbots.ai/users
+https://gitlab.mspbots.ai/api/v*
+https://gitlab.mspbots.ai/help
+https://gitlab.mspbots.ai/s/
+https://gitlab.mspbots.ai/-/profile
+https://gitlab.mspbots.ai/-/profile/
+https://gitlab.mspbots.ai/-/user_settings/
+https://gitlab.mspbots.ai/-/ide/
+https://gitlab.mspbots.ai/-/experiment
+https://gitlab.mspbots.ai/users/sign_in
+https://gitlab.mspbots.ai/users/sign_up
+https://gitlab.mspbots.ai/users/*/snippets
+https://gitlab.mspbots.ai/*/new
+https://gitlab.mspbots.ai/*/edit
+https://gitlab.mspbots.ai/*/raw
+https://gitlab.mspbots.ai/*/realtime_changes
+https://gitlab.mspbots.ai/groups/*/-/analytics
+https://gitlab.mspbots.ai/groups/*/-/analytics/
+https://gitlab.mspbots.ai/groups/*/-/insights/
+https://gitlab.mspbots.ai/groups/*/-/issues_analytics
+https://gitlab.mspbots.ai/groups/*/-/contribution_analytics
+https://gitlab.mspbots.ai/groups/*/-/group_members
+https://gitlab.mspbots.ai/groups/*/-/saml/
+https://gitlab.mspbots.ai/groups/*/-/saml_group_links
+https://gitlab.mspbots.ai/groups/*/-/settings/
+https://gitlab.mspbots.ai/groups/*/-/billings
+https://gitlab.mspbots.ai/groups/*/-/hooks
+https://gitlab.mspbots.ai/groups/*/-/projects
+https://gitlab.mspbots.ai/*/*.git$
+https://gitlab.mspbots.ai/*/*.git/*
+https://gitlab.mspbots.ai/*/archive/
+https://gitlab.mspbots.ai/*/repository/archive*
+https://gitlab.mspbots.ai/*/activity
+https://gitlab.mspbots.ai/*/-/project_members
+https://gitlab.mspbots.ai/*/-/blame/
+https://gitlab.mspbots.ai/*/-/branches
+https://gitlab.mspbots.ai/*/-/commits/
+https://gitlab.mspbots.ai/*/-/commit
+https://gitlab.mspbots.ai/*/commit/*.patch
+https://gitlab.mspbots.ai/*/commit/*.diff
+https://gitlab.mspbots.ai/*/-/compare/
+https://gitlab.mspbots.ai/*/-/network/
+https://gitlab.mspbots.ai/*/path_locks
+https://gitlab.mspbots.ai/*/merge_requests/*.patch
+https://gitlab.mspbots.ai/*/merge_requests/*.diff
+https://gitlab.mspbots.ai/*/merge_requests/*/diffs
+https://gitlab.mspbots.ai/*/services
+https://gitlab.mspbots.ai/*/uploads/
+https://gitlab.mspbots.ai/*/-/import
+https://gitlab.mspbots.ai/*/-/requirements_management/
+https://gitlab.mspbots.ai/*/-/pipelines
+https://gitlab.mspbots.ai/*/-/pipeline_schedules
+https://gitlab.mspbots.ai/*/-/jobs
+https://gitlab.mspbots.ai/*/-/ci/
+https://gitlab.mspbots.ai/*/-/quality/
+https://gitlab.mspbots.ai/*/-/licenses
+https://gitlab.mspbots.ai/*/-/security/
+https://gitlab.mspbots.ai/*/-/dependencies
+https://gitlab.mspbots.ai/*/-/audit_events
+https://gitlab.mspbots.ai/*/-/on_demand_scans
+https://gitlab.mspbots.ai/*/-/feature_flags
+https://gitlab.mspbots.ai/*/-/ml/
+https://gitlab.mspbots.ai/*/-/environments
+https://gitlab.mspbots.ai/*/-/clusters
+https://gitlab.mspbots.ai/*/-/terraform
+https://gitlab.mspbots.ai/*/-/terraform_module_registry
+https://gitlab.mspbots.ai/*/-/*/configuration
+https://gitlab.mspbots.ai/*/-/error_tracking
+https://gitlab.mspbots.ai/*/-/metrics
+https://gitlab.mspbots.ai/*/-/alert_management
+https://gitlab.mspbots.ai/*/-/incidents
+https://gitlab.mspbots.ai/*/-/oncall_schedules
+https://gitlab.mspbots.ai/*/-/escalation_policies
+https://gitlab.mspbots.ai/*/-/*/service_desk
+https://gitlab.mspbots.ai/*/-/analytics
+https://gitlab.mspbots.ai/*/-/analytics/
+https://gitlab.mspbots.ai/*/-/value_stream_analytics
+https://gitlab.mspbots.ai/*/-/graphs/
+https://gitlab.mspbots.ai/*/insights/
+https://gitlab.mspbots.ai/*/-/pipelines/
+https://gitlab.mspbots.ai/*/-/settings/
+https://gitlab.mspbots.ai/*/-/hooks
+https://gitlab.mspbots.ai/*/-/usage_quotas
+https://gitlab.mspbots.ai/-/manifest.json
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/pages.sessions.new.ace076f0.chunk.js
+https://gitlab.mspbots.ai/search/opensearch.xml
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/runtime.99bd454a.bundle.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.ai_catalog-pages.explore.ana-dd0b1cb0.abc48cc4.chunk.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.general-pages.admin.application_settings.s-758764d0.4e03df81.chunk.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-2a5e5aa7.07c857b3.chunk.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-pages.admin.sessions-pages.groups.omniauth_callbacks-pages.ldap.omniauth_callbacks-pages.omn-aac29e51.3d225c44.chunk.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-duo_panel-super_sidebar.7b4ae165.chunk.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-pages.groups.sso-pages.registrations.new-pages.sessions.new-pages.trial_registrations.new.14457897.chunk.js
+[url] - [code-200] - https://gitlab.mspbots.ai/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-0292a3cb.b360417c.chunk.js

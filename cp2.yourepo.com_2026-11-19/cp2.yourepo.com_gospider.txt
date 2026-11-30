@@ -1,0 +1,10 @@
+https://cp2.yourepo.com/
+https://cp2.yourepo.com/.well-known/
+https://cp2.yourepo.com/Release
+https://cp2.yourepo.com/cgi-bin
+https://cp2.yourepo.com/payment_endpoint
+https://cp2.yourepo.com/*.inc$
+https://cp2.yourepo.com/*.cgi
+https://cp2.yourepo.com/*.bz2$
+https://cp2.yourepo.com/*.deb$
+https://cp2.yourepo.com

@@ -1,0 +1,19 @@
+https://dev1.altium.com
+[url] - [code-200] - https://cdn-shared.altium.com/production/dams/dams.min.js
+[url] - [code-200] - https://dev1.altium.com/assets/index-JOPxyd_m.js
+
+https://dev1.altium.com/application/json
+https://dev1.altium.com/ISLoginEx
+https://dev1.altium.com/assets/application/json
+https://dev1.altium.com/assets/text/javascript
+https://dev1.altium.com/text/javascript
+https://dev1.altium.com/activate/:guid/:evaluationObjectId
+https://dev1.altium.com/api
+https://dev1.altium.com/ActivateEvalLicense
+https://dev1.altium.com/GetActivationState
+https://dev1.altium.com/activate
+https://dev1.altium.com/ext-auth/:provider
+https://dev1.altium.com/ISLinkExternalUserAccount
+https://dev1.altium.com/home/resources
+https://dev1.altium.com/activate/:guid
+https://dev1.altium.com/ActivateUser

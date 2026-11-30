@@ -1,0 +1,110 @@
+https://apps.org.in
+https://apps.org.in/webhooks.txt
+https://apps.org.in?C=N;O=D
+https://apps.org.in?C=D;O=A
+https://apps.org.in?C=M;O=A
+https://apps.org.in/weather/
+https://apps.org.in/cgi-bin/
+https://apps.org.in/adminer/
+https://apps.org.in/test.html
+https://apps.org.in/hooks/
+https://apps.org.in/text.txt
+https://apps.org.in/podcast.xml
+https://apps.org.in?C=S;O=A
+https://apps.org.in/images/
+https://apps.org.in/docs/
+https://apps.org.in/webhook.php
+https://apps.org.in?C=D;O=D
+https://apps.org.in/hooks/?C=N;O=D
+https://apps.org.in/leigh/authentication/login
+https://apps.org.in/hooks/test.php
+https://apps.org.in/hooks/?C=M;O=A
+https://apps.org.in/weather/?C=S;O=A
+https://apps.org.in/hooks/?C=S;O=A
+https://apps.org.in?C=M;O=D
+https://apps.org.in/
+https://apps.org.in/hooks/?C=D;O=A
+https://apps.org.in/hhs/authentication/login
+https://apps.org.in/weather/?C=M;O=A
+https://apps.org.in?C=N;O=A
+https://apps.org.in/weather/forecast/
+https://apps.org.in?C=S;O=D
+https://apps.org.in/weather/history/
+https://apps.org.in/images/?C=D;O=A
+https://apps.org.in/hooks/hook.txt
+https://apps.org.in/weather/?C=D;O=A
+https://apps.org.in/weather/live/
+https://apps.org.in/images/images/
+https://apps.org.in/images/?C=N;O=D
+https://apps.org.in/weather/?C=N;O=D
+https://apps.org.in/images/?C=S;O=A
+https://apps.org.in/images/?C=M;O=A
+https://apps.org.in/hooks/?C=M;O=D
+https://apps.org.in/weather/?C=S;O=D
+https://apps.org.in/hooks/?C=N;O=A
+https://apps.org.in/hooks/?C=S;O=D
+https://apps.org.in/weather/?C=N;O=A
+https://apps.org.in/?C=D;O=A
+https://apps.org.in/images/?C=D;O=D
+https://apps.org.in/images/images/?C=N;O=D
+https://apps.org.in/?C=M;O=A
+https://apps.org.in/images/images/?C=D;O=A
+https://apps.org.in/weather/?C=M;O=D
+https://apps.org.in/?C=S;O=A
+https://apps.org.in/weather/?C=D;O=D
+https://apps.org.in/images/?C=S;O=D
+https://apps.org.in/images/images/?C=S;O=A
+https://apps.org.in/?C=N;O=D
+https://apps.org.in/images/images/?C=M;O=A
+https://apps.org.in/hooks/?C=D;O=D
+https://apps.org.in/images/?C=N;O=A
+https://apps.org.in/leigh/knowledge-base
+https://apps.org.in/images/?C=M;O=D
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/jquery-validation/jquery.validate.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/bootstrap/js/bootstrap.min.js?v=3.0.0
+https://apps.org.in/leigh/authentication/forgot_password
+[url] - [code-200] - https://apps.org.in/leigh/assets/themes/perfex/js/global.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/jquery/jquery.min.js
+https://apps.org.in/leigh/onboarding/client
+https://apps.org.in/images/images/?C=N;O=A
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/datetimepicker/jquery.datetimepicker.full.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/lightbox/js/lightbox.js?v=3.0.0
+
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/jquery-validation/jquery.validate.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/themes/perfex/js/global.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/bootstrap/js/bootstrap.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/datetimepicker/jquery.datetimepicker.full.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.js?v=3.0.0
+https://apps.org.in/images/images/?C=D;O=D
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/jquery/jquery.js
+[url] - [code-200] - https://apps.org.in/leigh/assets/builds/bootstrap-select.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/hhs/assets/themes/perfex/js/global.min.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/lightbox/js/lightbox.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/Chart.js/Chart.js?v=3.0.0
+https://apps.org.in/images/images%20(1).zip
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/jquery/jquery.min.js
+https://apps.org.in/hhs/authentication/forgot_password
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/jquery-validation/jquery.validate.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/lightbox/js/lightbox.min.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/builds/common.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/bootstrap/js/bootstrap.min.js?v=3.0.6
+https://apps.org.in/?C=D;O=D
+https://apps.org.in/images/images/?C=M;O=D
+[url] - [code-200] - https://apps.org.in/leigh/assets/builds/common.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/datetimepicker/jquery.datetimepicker.full.min.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/lightbox/js/lightbox.js?v=3.0.6
+https://apps.org.in/?C=M;O=D
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/bootstrap/js/bootstrap.js?v=3.0.6
+https://apps.org.in/?C=N;O=A
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.min.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/themes/perfex/js/global.js?v=3.0.6
+https://apps.org.in/images/images/?C=S;O=D
+[url] - [code-200] - https://apps.org.in/leigh/assets/plugins/Chart.js/Chart.min.js?v=3.0.0
+[url] - [code-200] - https://apps.org.in/hhs/assets/builds/bootstrap-select.min.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/Chart.js/Chart.min.js?v=3.0.6
+https://apps.org.in/?C=S;O=D
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/jquery-validation/jquery.validate.min.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/Chart.js/Chart.js?v=3.0.6
+[url] - [code-200] - https://apps.org.in/hhs/assets/plugins/datetimepicker/jquery.datetimepicker.full.js?v=3.0.6

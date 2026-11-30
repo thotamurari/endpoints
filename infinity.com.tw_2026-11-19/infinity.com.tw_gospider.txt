@@ -1,0 +1,12 @@
+https://infinity.com.tw/login_up.php
+https://infinity.com.tw/manifest.webmanifest?1794510935
+[url] - [code-200] - https://infinity.com.tw/modules/notifier/global.js?1782449058
+[url] - [code-200] - https://infinity.com.tw/ui-library/plesk-ui-library.min.js?1793698242
+[url] - [code-200] - https://infinity.com.tw/cp/javascript/externals/prototype.js?1794511019
+[url] - [code-200] - https://infinity.com.tw/cp/javascript/externals/require.js?1794511019
+
+[url] - [code-200] - https://infinity.com.tw/cp/javascript/vendors.js?1794511019
+[url] - [code-200] - https://infinity.com.tw/cp/javascript/main.js?1794511019
+https://infinity.com.tw/modules/notifier/js/
+[url] - [code-200] - https://infinity.com.tw/ui-library/plesk-ui-library.js?1793698242
+https://infinity.com.tw/modules/notifier/styles/

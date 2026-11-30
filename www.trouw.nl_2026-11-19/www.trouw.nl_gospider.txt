@@ -1,0 +1,17 @@
+https://www.trouw.nl
+https://www.trouw.nl/
+https://www.trouw.nl/zoeken/$
+https://www.trouw.nl/*?otag*
+https://www.trouw.nl/*?abo_type*
+https://www.trouw.nl/*?URL_referrer*
+https://www.trouw.nl/auth/
+https://www.trouw.nl/temptation/
+https://www.trouw.nl/*utm_campaign=shared_earned*
+https://www.trouw.nl/*redirectUri=*
+https://www.trouw.nl/api/_next-api*
+https://www.trouw.nl/_next/data/*
+https://www.trouw.nl/zoeken/
+https://www.trouw.nl/search
+https://www.trouw.nl/tag/*?page=
+https://www.trouw.nl/*?parentSlug=*
+https://www.trouw.nl/web/urlpatterns

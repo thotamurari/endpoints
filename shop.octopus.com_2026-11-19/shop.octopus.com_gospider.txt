@@ -1,0 +1,99 @@
+https://shop.octopus.com/
+https://shop.octopus.com/products/account
+https://shop.octopus.com/products/orders
+https://shop.octopus.com/products/checkout
+https://shop.octopus.com/*/products/account
+https://shop.octopus.com/*/products/orders
+https://shop.octopus.com/*/products/checkout
+https://shop.octopus.com/collections/account
+https://shop.octopus.com/collections/orders
+https://shop.octopus.com/collections/checkout
+https://shop.octopus.com/*/collections/account
+https://shop.octopus.com/*/collections/orders
+https://shop.octopus.com/*/collections/checkout
+https://shop.octopus.com/pages/checkout
+https://shop.octopus.com/*/pages/checkout
+https://shop.octopus.com/blogs/*account
+https://shop.octopus.com/blogs/*orders
+https://shop.octopus.com/blogs/*checkout
+https://shop.octopus.com/*/blogs/*account
+https://shop.octopus.com/*/blogs/*orders
+https://shop.octopus.com/*/blogs/*checkout
+https://shop.octopus.com/admin
+https://shop.octopus.com/cart/
+https://shop.octopus.com/*/cart/
+https://shop.octopus.com/checkout
+https://shop.octopus.com/*/checkout
+https://shop.octopus.com/checkouts/
+https://shop.octopus.com/*/checkouts/
+https://shop.octopus.com/orders
+https://shop.octopus.com/*/orders
+https://shop.octopus.com/account/login
+https://shop.octopus.com/*/account/login
+https://shop.octopus.com/account
+https://shop.octopus.com/*/account
+https://shop.octopus.com/20703901
+https://shop.octopus.com/cdn/wpm/*.js
+https://shop.octopus.com/services
+https://shop.octopus.com/sf_*
+https://shop.octopus.com/.well-known/shopify/monorail
+https://shop.octopus.com/cart.js
+https://shop.octopus.com/*/cart.js
+https://shop.octopus.com/recommendations/products
+https://shop.octopus.com/*/recommendations/products
+https://shop.octopus.com/collections/*sort_by*
+https://shop.octopus.com/*/collections/*sort_by*
+https://shop.octopus.com/collections/*+*
+https://shop.octopus.com/collections/*%2B*
+https://shop.octopus.com/collections/*%2b*
+https://shop.octopus.com/*/collections/*+*
+https://shop.octopus.com/*/collections/*%2B*
+https://shop.octopus.com/*/collections/*%2b*
+https://shop.octopus.com/collections/*filter*&*filter*
+https://shop.octopus.com/*/collections/*filter*&*filter*
+https://shop.octopus.com/blogs/*+*
+https://shop.octopus.com/blogs/*%2B*
+https://shop.octopus.com/blogs/*%2b*
+https://shop.octopus.com/*/blogs/*+*
+https://shop.octopus.com/*/blogs/*%2B*
+https://shop.octopus.com/*/blogs/*%2b*
+https://shop.octopus.com/*?*ls=*&ls=*
+https://shop.octopus.com/*?*ls%3*ls%3*
+https://shop.octopus.com/*?*oseid=*
+https://shop.octopus.com/*?*preview_theme_id=*
+https://shop.octopus.com/*?*preview_script_id=*
+https://shop.octopus.com/products/
+https://shop.octopus.com/*/products/
+https://shop.octopus.com/collections/
+https://shop.octopus.com/*/collections/
+https://shop.octopus.com/pages/
+https://shop.octopus.com/*/pages/
+https://shop.octopus.com/blogs/
+https://shop.octopus.com/*/blogs/
+https://shop.octopus.com/.well-known/ucp
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/constants.js?v=132983761750457495441752160845
+https://shop.octopus.com/cart
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/global.js?v=1942545902055418081781783576
+[url] - [code-200] - https://shop.octopus.com/checkouts/internal/preloads.js?locale=en-US
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/details-disclosure.js?v=13653116266235556501752160845
+[url] - [code-200] - https://shop.octopus.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/search-form.js?v=133129549252120666541752160847
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/pubsub.js?v=25310214064522200911752160847
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/compiled_assets/scripts.js?v=90487813905515327061781793345
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/localization-form.js?v=144176611646395275351752160847
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/standard-actions-override.js?v=179748164002689766821781783576
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/animations.js?v=88693664871331136111752160845
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/cart-notification.js?v=15724493798342716601781783575
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/predictive-search.js?v=35771933781168458101781783576
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/details-modal.js?v=25581673532751508451752160845
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/cart-disclosure-tooltip.js?v=71764992101190568491781783575
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/cart.js?v=55895714950147091831781783575
+
+[url] - [code-200] - https://shop.octopus.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/quantity-popover.js?v=987015268078116491752160847
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://shop.octopus.com/cdn/shop/t/3/assets/cart-disclosure-modal.js?v=154804774285276548271781783575
+[url] - [code-200] - https://shop.octopus.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f345-305f-7407-b671-14cb03ea369c/region-restrictions-429/assets/ip-blocker-embed.min.js

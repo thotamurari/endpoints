@@ -1,0 +1,37 @@
+https://academy.magnolia-cms.com/%20/.%2A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20special%20URLs%20like%20.magnolia,%20.rest
+https://academy.magnolia-cms.com/%20%20%20%20/.resources/%2A/webresources/%2A%20%20%20%20%20#%20%E2%80%A6%20but%20allow%20webresources
+https://academy.magnolia-cms.com/%20%20%20%20/.imaging/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20%E2%80%A6%20but%20allow%20.imaging%20URLs
+https://academy.magnolia-cms.com/%20%20%20%20/llms.txt
+https://academy.magnolia-cms.com/%20%20%20%20/llms-small.txt
+https://academy.magnolia-cms.com/%20%20%20%20/headless-cms-brief.txt
+https://academy.magnolia-cms.com/%2A~%2A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20block%20urls%20with%20tilda%20(/event~name-of-the-event~.html)
+https://academy.magnolia-cms.com/es_ES/blog
+https://academy.magnolia-cms.com/zh_CN/blog
+https://academy.magnolia-cms.com/es_ES/marketplace
+https://academy.magnolia-cms.com/de_DE/marketplace
+https://academy.magnolia-cms.com/zh_CN/marketplace
+https://academy.magnolia-cms.com
+https://academy.magnolia-cms.com/courses/next-2026-all-sessions-with-videos-and-slides.html
+https://academy.magnolia-cms.com/courses/m6.4-magnolia-author-and-content-editor-course.html
+https://academy.magnolia-cms.com/
+https://academy.magnolia-cms.com/courses.html
+https://academy.magnolia-cms.com/faq.html
+https://academy.magnolia-cms.com/paths/m64-frontend-path.html
+https://academy.magnolia-cms.com/courses.html?tagsFilter=Headless
+https://academy.magnolia-cms.com/paths/m64-author-path.html
+https://academy.magnolia-cms.com/contact-us.html
+https://academy.magnolia-cms.com/paths.html
+https://academy.magnolia-cms.com/courses/m6.4-content-types-and-content-apps.html
+https://academy.magnolia-cms.com/courses.html?tagsFilter=Content management
+https://academy.magnolia-cms.com/profile.html
+https://academy.magnolia-cms.com/courses?tagsFilter=6.4
+[url] - [code-200] - https://academy.magnolia-cms.com/.resources/magnoliaacademy-lm/webresources/js/index.eda264f2.js
+https://academy.magnolia-cms.com/courses/m6.4-templating-1-freemarker-and-templating-fundementals.html
+https://academy.magnolia-cms.com/courses.html?tagsFilter=6.4
+https://academy.magnolia-cms.com/courses/m6.4-templating-3-headless-and-spa-development.html
+https://academy.magnolia-cms.com/courses/m6.4-templating-2-website-control-and-multisite.html
+https://academy.magnolia-cms.com/courses/m6.4-templating-4-headless-personalization.html
+https://academy.magnolia-cms.com/courses.html?tagsFilter=Front-end
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js
+https://academy.magnolia-cms.com/courses/next-2026-all-sessions-with-videos-and-slides/next-2026-day-2-dev-day-lightning-talk_started-with-a-wew-learning-ecosystem-led-to-an-ai-driven-magnolia-Development.pdf.html
+https://academy.magnolia-cms.com/courses.html?tagsFilter=Free

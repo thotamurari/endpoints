@@ -1,0 +1,124 @@
+https://eu.verify.accredible.com
+[url] - [code-200] - https://eu.verify.accredible.com/main-S5STEFN6.js
+https://eu.verify.accredible.com/
+
+[url] - [code-200] - https://eu.verify.accredible.com/polyfills-PBIBZ6FR.js
+https://eu.verify.accredible.com/chunk-KRQMPXSB.js
+https://eu.verify.accredible.com/chunk-EAZNNQTT.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-SITKJBF5.js
+https://eu.verify.accredible.com/error/404
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-CZSORFM4.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-DQHBGPFS.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-C37D4SHQ.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-XLN6JIEZ.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-QNG5S5TN.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-6PLI3PHI.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-2LPUINKC.js
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-XAZLOLJU.js
+https://eu.verify.accredible.com/assets/mock-json
+https://eu.verify.accredible.com/result
+https://eu.verify.accredible.com/private
+https://eu.verify.accredible.com/text/xml
+https://eu.verify.accredible.com/v1/verify/verify_credential
+[url] - [code-200] - https://eu.verify.accredible.com/chunk-3S6FAR5N.js
+https://eu.verify.accredible.com/credential-net/s3_policy/credential_builder
+https://eu.verify.accredible.com/image/gif
+https://eu.verify.accredible.com/application/pdf
+https://eu.verify.accredible.com/image/jpeg
+https://eu.verify.accredible.com/issuer/s3_policies/spotlight
+https://eu.verify.accredible.com/issuer/s3_policies/templates
+https://eu.verify.accredible.com/application/octet-stream
+https://eu.verify.accredible.com/text/plain
+https://eu.verify.accredible.com/text/csv
+https://eu.verify.accredible.com/application/json
+https://eu.verify.accredible.com/credential-net/s3_policy/credential_builder?credential_type=badge
+https://eu.verify.accredible.com/image/png
+https://eu.verify.accredible.com/assets/images/
+https://eu.verify.accredible.com/issuer/s3_policies/organizations/
+https://eu.verify.accredible.com/credential-net/s3_policy/evidence_item/
+https://eu.verify.accredible.com/text/css
+https://eu.verify.accredible.com/group_skill_associations
+https://eu.verify.accredible.com/yyyy/MM/dd
+https://eu.verify.accredible.com/skill_framework_organizations
+https://eu.verify.accredible.com/skill_framework_corporations
+https://eu.verify.accredible.com/skill_framework_configuration_organizations
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://eu.verify.accredible.com/skill_framework_configuration_corporations
+https://eu.verify.accredible.com/issuer/dashboard
+https://eu.verify.accredible.com/directories/:id
+https://eu.verify.accredible.com/user/sign-in
+https://eu.verify.accredible.com/department/skills-configuration/add-external-framework/success
+https://eu.verify.accredible.com/verification
+https://eu.verify.accredible.com/department/general-settings
+https://eu.verify.accredible.com/department/skills-configuration/migrate
+https://eu.verify.accredible.com/user/mfa-setup
+https://eu.verify.accredible.com/department/branding-settings
+https://eu.verify.accredible.com/user/verify-email-error
+https://eu.verify.accredible.com/user/mfa-lost-device
+https://eu.verify.accredible.com/collections
+https://eu.verify.accredible.com/user/locked-account
+https://eu.verify.accredible.com/credentials/update/single-group/upload
+https://eu.verify.accredible.com/department/recipient-support
+https://eu.verify.accredible.com/department/api-settings/:id
+https://eu.verify.accredible.com/user/sign-up
+https://eu.verify.accredible.com/department/security
+https://eu.verify.accredible.com/department/recipient-directory/:edit
+https://eu.verify.accredible.com/department/skills-configuration/apply-update/impact
+https://eu.verify.accredible.com/department/api-settings
+https://eu.verify.accredible.com/global-settings
+https://eu.verify.accredible.com/credentials/update/single-group/assign
+https://eu.verify.accredible.com/global-settings/skills-configuration/add-external-framework/preview
+https://eu.verify.accredible.com/user/mfa-configure
+https://eu.verify.accredible.com/department/recipients-experience
+https://eu.verify.accredible.com/department/skills-configuration/migrate/select-groups
+https://eu.verify.accredible.com/team-members/:id
+https://eu.verify.accredible.com/user/mfa-sign-in
+https://eu.verify.accredible.com/department/skills-configuration/add-external-framework/preview
+https://eu.verify.accredible.com/email-template/:templateIdOrKind
+https://eu.verify.accredible.com/email-settings/email-appearance
+https://eu.verify.accredible.com/global-settings/skills-configuration/framework/:id
+https://eu.verify.accredible.com/credentials/update/multiple-groups/validate
+https://eu.verify.accredible.com/credentials/create-via-form/summary
+https://eu.verify.accredible.com/designs/badge/:id
+https://eu.verify.accredible.com/insights/marketing/referral-calculator
+https://eu.verify.accredible.com/credentials/update/multiple-groups/assign
+https://eu.verify.accredible.com/global-settings/skills-configuration/framework/:id/update-custom
+https://eu.verify.accredible.com/credentials/update/multiple-groups/upload
+https://eu.verify.accredible.com/claim
+https://eu.verify.accredible.com/insights/recommendations
+https://eu.verify.accredible.com/global-settings/skills-configuration
+https://eu.verify.accredible.com/insights/spotlight-directories
+https://eu.verify.accredible.com/group/:id/:edit
+https://eu.verify.accredible.com/insights/recipient-activity/print
+https://eu.verify.accredible.com/department/skills-configuration/apply-update
+https://eu.verify.accredible.com/credentials/create/single-group/create
+https://eu.verify.accredible.com/credentials/update/single-group/validate
+https://eu.verify.accredible.com/integrations
+https://eu.verify.accredible.com/credentials/create/multiple-groups/create
+https://eu.verify.accredible.com/department/skills-configuration/apply-update/updated-framework
+https://eu.verify.accredible.com/credentials/create/multiple-groups/upload
+https://eu.verify.accredible.com/department/market-my-courses
+https://eu.verify.accredible.com/global-settings/skills-configuration/add-external-framework/confirm
+https://eu.verify.accredible.com/insights/email-campaigns
+https://eu.verify.accredible.com/attributes
+https://eu.verify.accredible.com/department/skills-configuration/add-external-framework
+https://eu.verify.accredible.com/credentials/create-via-form/fill
+https://eu.verify.accredible.com/insights/recipient-activity
+https://eu.verify.accredible.com/department/skills-configuration/migrate/select-framework
+https://eu.verify.accredible.com/global-settings/skills-configuration/add-external-framework/selection
+https://eu.verify.accredible.com/user/forgot-password
+https://eu.verify.accredible.com/department/skills-configuration/framework/:id
+https://eu.verify.accredible.com/credentials/create/single-group/upload
+https://eu.verify.accredible.com/directories
+https://eu.verify.accredible.com/credentials/create/single-group/validate
+https://eu.verify.accredible.com/credentials/create/single-group/assign
+https://eu.verify.accredible.com/insights/overview
+https://eu.verify.accredible.com/credentials
+https://eu.verify.accredible.com/department/skills-configuration/migrate/assign-skills
+https://eu.verify.accredible.com/insights/audit-logs
+https://eu.verify.accredible.com/insights/logs
+https://eu.verify.accredible.com/credentials/:id
+https://eu.verify.accredible.com/department/skills-configuration/add-external-framework/selection
+https://eu.verify.accredible.com/department/skills-configuration/framework/:id/update-custom
+https://eu.verify.accredible.com/team-members/add
+https://eu.verify.accredible.com/credentials/create/multiple-groups/summary

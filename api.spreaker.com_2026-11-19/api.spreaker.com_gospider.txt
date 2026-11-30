@@ -1,0 +1,4 @@
+https://api.spreaker.com/download/episode/
+https://api.spreaker.com/v2/episodes/*/download
+https://api.spreaker.com/
+https://api.spreaker.com

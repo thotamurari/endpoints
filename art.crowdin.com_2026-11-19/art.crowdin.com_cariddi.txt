@@ -1,0 +1,9 @@
+https://art.crowdin.com/robots.txt
+https://art.crowdin.com/sitemap.xml
+https://art.crowdin.com/
+https://art.crowdin.com/#about-organization
+https://art.crowdin.com/manifest.json
+https://art.crowdin.com/#open-projects
+[ txt ] https://art.crowdin.com/robots.txt matched!
+[ xml ] https://art.crowdin.com/sitemap.xml matched!
+[ json ] https://art.crowdin.com/manifest.json matched!

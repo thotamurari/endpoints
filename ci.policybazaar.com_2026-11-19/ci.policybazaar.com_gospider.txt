@@ -1,0 +1,39 @@
+https://ci.policybazaar.com
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/352-a01d36b316b79e47.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/112-85f21bf06294fa2d.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/938-3d7ab6dcfc8b1fde.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/fd9d1056-591901c689aa3597.js
+https://ci.policybazaar.com/_next/static/chunks/webpack-14d1339d095fe4ca.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/app/page-44ba762de1e5e734.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/app/not-found-c347505ddf54e7d4.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/app/layout-90f2e2a6c826f163.js
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/main-app-31a8a4cdca27f2a9.js
+
+https://ci.policybazaar.com/image/webp
+https://ci.policybazaar.com/_next/static/chunks/image/webp
+https://ci.policybazaar.com/_next/image
+https://ci.policybazaar.com/carQuestions
+https://ci.policybazaar.com/
+https://ci.policybazaar.com/a/b
+https://ci.policybazaar.com/a/i
+https://ci.policybazaar.com/text/x-component
+https://ci.policybazaar.com/_next/static/chunks/text/x-component
+https://ci.policybazaar.com/returningUser
+https://ci.policybazaar.com/PreQuote/CreateUserJourney
+https://ci.policybazaar.com/Proposal/VerifyOTP
+https://ci.policybazaar.com/application/json
+https://ci.policybazaar.com/PreQuote/GetUserProfile?requestId=
+https://ci.policybazaar.com/Proposal/SendOTP
+https://ci.policybazaar.com/_next/static/chunks/application/json
+https://ci.policybazaar.com/PreQuote/ReturningUser
+https://ci.policybazaar.com/carapi/
+https://ci.policybazaar.com/_next/static/chunks/Proposal/VerifyOTP
+https://ci.policybazaar.com/_next/static/chunks/PreQuote/GetRevisitJourney
+https://ci.policybazaar.com/PreQuote/GetRevisitJourney
+https://ci.policybazaar.com/carapi/PreQuote/
+https://ci.policybazaar.com/_next/static/chunks/Proposal/SendOTP
+https://ci.policybazaar.com/_next/static/chunks/PreQuote/ReturningUser
+https://ci.policybazaar.com/_next/static/chunks/PreQuote/CreateUserJourney
+https://ci.policybazaar.com/_next/static/chunks/PreQuote/GetUserProfile?requestId=
+[url] - [code-200] - https://ci.policybazaar.com/_next/static/chunks/app/returningUser/page-1c0d4df90a0f0258.js

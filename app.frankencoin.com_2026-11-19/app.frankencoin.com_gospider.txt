@@ -1,0 +1,40 @@
+https://app.frankencoin.com
+[url] - [code-200] - https://app.frankencoin.com/_next/static/5yzPm6SrOVSGKGxzsmiyP/_buildManifest.js
+[url] - [code-200] - https://app.frankencoin.com/_next/static/chunks/main-f93e175e53f1bf75.js
+[url] - [code-200] - https://app.frankencoin.com/_next/static/chunks/pages/index-d7f69c7ae3a35a17.js
+
+[url] - [code-200] - https://app.frankencoin.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://app.frankencoin.com/_next/static/5yzPm6SrOVSGKGxzsmiyP/_ssgManifest.js
+[url] - [code-200] - https://app.frankencoin.com/_next/static/chunks/webpack-37975c9ea217f278.js
+[url] - [code-200] - https://app.frankencoin.com/_next/static/chunks/framework-945b357d4a851f4b.js
+https://app.frankencoin.com/mint
+https://app.frankencoin.com/governance/fps
+[url] - [code-200] - https://app.frankencoin.com/_next/static/chunks/pages/_app-f530db2dbcaac538.js
+https://app.frankencoin.com/monitoring/challenges
+https://app.frankencoin.com/monitoring/telegram
+https://app.frankencoin.com/amplifier
+https://app.frankencoin.com/governance/bridges/[source]/[destination]
+https://app.frankencoin.com/governance/modules
+https://app.frankencoin.com/governance/wfps
+https://app.frankencoin.com/components
+https://app.frankencoin.com/governance/fcs
+https://app.frankencoin.com/mint/create
+https://app.frankencoin.com/monitoring/[address]/auction/[index]
+https://app.frankencoin.com/savings
+https://app.frankencoin.com/mypositions/[address]
+https://app.frankencoin.com/monitoring/[address]/forceSell
+https://app.frankencoin.com/report
+https://app.frankencoin.com/savings/referrer
+https://app.frankencoin.com/equity
+https://app.frankencoin.com/monitoring/[address]/challenge
+https://app.frankencoin.com/monitoring/logs
+https://app.frankencoin.com/monitoring/[address]
+https://app.frankencoin.com/savings/vault
+https://app.frankencoin.com/governance
+https://app.frankencoin.com/monitoring
+https://app.frankencoin.com/mint/[address]
+https://app.frankencoin.com/transfer
+https://app.frankencoin.com/mypositions
+https://app.frankencoin.com/swap
+https://app.frankencoin.com/transfer/migration
+https://app.frankencoin.com/restricted

@@ -1,0 +1,81 @@
+https://kite.zerodha.com/connect
+https://kite.zerodha.com
+[url] - [code-200] - https://kite.zerodha.com/static/js/index.6a6b6c9b.js
+[url] - [code-200] - https://kite.zerodha.com/static/js/lib-router.ea48bf99.js
+[url] - [code-200] - https://kite.zerodha.com/static/js/lib-polyfill.3061ceb1.js
+[url] - [code-200] - https://kite.zerodha.com/static/js/lib-axios.30ec4765.js
+https://kite.zerodha.com/
+[url] - [code-200] - https://kite.zerodha.com/static/js/lib-vue.932e8f2b.js
+[url] - [code-200] - https://kite.zerodha.com/static/js/965.27c540c7.js
+
+https://kite.zerodha.com/api/portfolio/holdings/%7BappName%7D
+https://kite.zerodha.com/oms/bulletins
+[url] - [code-200] - https://kite.zerodha.com/static/js/popover-polyfill.js
+https://kite.zerodha.com/api/portfolio/authorise/holdings/%7BapiKey%7D/%7BreqID%7D/pin
+https://kite.zerodha.com/oms/orders
+https://kite.zerodha.com/api/validate_twofa
+https://kite.zerodha.com/api/login_reset
+https://kite.zerodha.com/oms/orders/%7BorderId%7D/trades
+https://kite.zerodha.com/api/omnisearch
+https://kite.zerodha.com/api/banner
+https://kite.zerodha.com/multiplechart/ext/ciq
+https://kite.zerodha.com/api/login
+https://kite.zerodha.com/oms/portfolio/holdings/authorise
+https://kite.zerodha.com/api/captcha
+https://kite.zerodha.com/api/twofa
+https://kite.zerodha.com/api/marketwatch/%7BwatchId%7D
+https://kite.zerodha.com/api/login_reset/validate
+https://kite.zerodha.com/api/user/avatar
+https://kite.zerodha.com/oms/portfolio/holdings/mf
+https://kite.zerodha.com/oms/trades
+https://kite.zerodha.com/oms/gtt/triggers
+https://kite.zerodha.com/api/connect/basket/orders/%7Bvariety%7D
+https://kite.zerodha.com/api/mandates
+https://kite.zerodha.com/oms/user/profile/vpa
+https://kite.zerodha.com/api/user/app_sessions
+https://kite.zerodha.com/api/portfolio/authorise/holdings/%7BapiKey%7D/%7BreqID%7D
+https://kite.zerodha.com/api/baskets/%7BbasketID%7D
+https://kite.zerodha.com/oms/user/margins/%7Bsegment%7D
+https://kite.zerodha.com/oms/trusted/kitefront/user/%7BuserId%7D/twofa/generate_otp
+https://kite.zerodha.com/api/baskets/%7BbasketID%7D/items
+https://kite.zerodha.com/api/connect/session
+https://kite.zerodha.com/api/marketwatch/%7BwatchId%7D/items
+https://kite.zerodha.com/api/totp
+https://kite.zerodha.com/oms/gtt/triggers/%7BorderId%7D
+https://kite.zerodha.com/oms/alerts
+https://kite.zerodha.com/api/otp/%7BreqID%7D
+https://kite.zerodha.com/api/sip/%7BsipID%7D/skip
+https://kite.zerodha.com/api/otp
+https://kite.zerodha.com/oms/user/profile/full
+https://kite.zerodha.com/api/baskets
+https://kite.zerodha.com/markets/ext/technicals/:segment/:tradingsymbol/:token
+https://kite.zerodha.com/api/apps/connected_apps/%7BapiKey%7D
+https://kite.zerodha.com/oms/portfolio/holdings/all
+https://kite.zerodha.com/oms/alerts/%7Buuid%7D/history
+https://kite.zerodha.com/api/sip/%7BsipID%7D
+https://kite.zerodha.com/oms/user/profile/vpa/validate
+https://kite.zerodha.com/oms/instruments/trigger_range/%7BtransactionType%7D
+https://kite.zerodha.com/oms/alerts/%7Buuid%7D
+https://kite.zerodha.com/api/twofa_reset
+https://kite.zerodha.com/oms/portfolio/positions
+https://kite.zerodha.com/api/preferences
+https://kite.zerodha.com/oms/portfolio/holdings/auctions
+https://kite.zerodha.com/oms/nudge/orders
+https://kite.zerodha.com/?next=%2Fdashboard
+https://kite.zerodha.com/api/baskets/%7BbasketID%7D/items/%7BitemID%7D
+https://kite.zerodha.com/api/sip
+https://kite.zerodha.com/?next=%2Fmargins
+https://kite.zerodha.com/oms/bids/orders/%7Btype%7D/%7BorderID%7D
+https://kite.zerodha.com/?next=%2Fterminal%2Fshare%2F%3Aid
+https://kite.zerodha.com/oms/bids/orders
+https://kite.zerodha.com/api/marketwatch
+https://kite.zerodha.com/oms/user/margins
+https://kite.zerodha.com/oms/orders/%7BorderId%7D
+https://kite.zerodha.com/?next=%2Fholdings
+https://kite.zerodha.com/api/sip/%7BsipID%7D/status
+https://kite.zerodha.com/oms/alerts/%7Buuid%7D/status
+https://kite.zerodha.com/oms/margins/orders
+https://kite.zerodha.com/oms/portfolio/holdings
+https://kite.zerodha.com/oms/bids/instruments
+https://kite.zerodha.com/api/preferences/chart
+https://kite.zerodha.com/oms/orders/%7Bvariety%7D

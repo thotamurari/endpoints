@@ -1,0 +1,31 @@
+https://help.mindtickle.com/
+https://help.mindtickle.com/support/search
+https://help.mindtickle.com/support/tickets/
+https://help.mindtickle.com/support/login
+https://help.mindtickle.com/support/login-verification
+https://help.mindtickle.com/en/support/search
+https://help.mindtickle.com/en/support/tickets/
+https://help.mindtickle.com/en/support/login
+https://help.mindtickle.com/en/support/login-verification
+https://help.mindtickle.com/login/normal/
+https://help.mindtickle.com/helpdesk/attachments
+https://help.mindtickle.com/helpdesk/
+https://help.mindtickle.com/public/tickets/
+https://help.mindtickle.com/*/hit$
+https://admin.mindtickle.com/helpdesk/login?host_url=help.mindtickle.com
+[aws-s3] - //s3-ap-southeast-1.amazonaws.com/mtapps-cdn.mindtickle.com
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+https://mindtickle-team.freshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fmindtickle.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fhelp.mindtickle.com
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/frameworks-c88a824bbb2bde9ff8a5cdeb9805a21b3b81f0389c8cab84f8ad7b0ae1c087c9.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1496555909%3A1795095346743468&access_type=online&client_id=367378856688.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Flogin.freshdesk.com%2Fauth%2Fgoogle_login%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=portal_domain%253Dhelp.mindtickle.com%2526identifier%253DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkb21haW4iOiJoZWxwLm1pbmR0aWNrbGUuY29tIiwiaWF0IjoxNzk1MDk1MzQ1OTMyfQ.AFjL3UBFg_Kb7j_jMOptkPVpJVxW1qnXwTj6Q6OhLJc%2526at%253DcE0xWE1wbVVVMFRCUjdtamQvd2RSM3RFWjdJeHA4aVdsYmhlL3E2UlFFcz0%3D%0A%2526referer_path%253D%2Flogin%2Fnormal%2F&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPD5OD-apUGODF2tkDzm34-mYDBFQ3pzKOxeC5XXCfd2w5hg62kNAPmKNOGLQOrvULGBuSerKSX2DChvhhqPdiidtCbd6SD-IHxMLtXL4J2kNJBfKbjLG_2QtZwDz8zPTqgE9PMl7WUbr-JzEDbcqHeyIm-FjNYHNWFjBdKeukpgpZ26ADGOmnNPjMppHeWgN2hNt8cDqBTTXLuvZ5pArgp2YqqH8w9fipqmzICMroYFnZZ--4NH6LsZvQP2oRw4BxymM4nz3N-IWAVy8UxFT1g9c635okMNxiQNMTy1eqZySVTVecl_n20dzXS8SFbaWV5Iu45v6iFBh95OFDudZyB-9vVlfJq_KocFG3YB8P7HCF1Az4AGVGS_ejRaEQ-HuxlZgXHrwGipWJB75caq2nKti-hEXCRR3WeE7odSra2bdJGfeQ%26flowName%3DGeneralOAuthFlow%26as%3DS1496555909%253A1795095346743468%26client_id%3D367378856688.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Flogin.freshdesk.com&rart=ANgoxcdv_AEYfaG1994OUCN5FTjYn5Yppnr8dDYQVKs_J8SPMoxH99W4ePfUbIpL2Y5nMmWf3PQXtL4lv5Z34tzDnGDHnQgl9QX9pX3bYpfGyNFANlSWGVc
+[url] - [code-200] - https://dash.freshworks.com/us-login/static/js/main.34291b1f.js

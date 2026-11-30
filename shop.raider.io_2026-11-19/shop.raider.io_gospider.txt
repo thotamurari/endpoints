@@ -1,0 +1,98 @@
+https://shop.raider.io/
+https://shop.raider.io/products/account
+https://shop.raider.io/products/orders
+https://shop.raider.io/products/checkout
+https://shop.raider.io/*/products/account
+https://shop.raider.io/*/products/orders
+https://shop.raider.io/*/products/checkout
+https://shop.raider.io/collections/account
+https://shop.raider.io/collections/orders
+https://shop.raider.io/collections/checkout
+https://shop.raider.io/*/collections/account
+https://shop.raider.io/*/collections/orders
+https://shop.raider.io/*/collections/checkout
+https://shop.raider.io/pages/checkout
+https://shop.raider.io/*/pages/checkout
+https://shop.raider.io/blogs/*account
+https://shop.raider.io/blogs/*orders
+https://shop.raider.io/blogs/*checkout
+https://shop.raider.io/*/blogs/*account
+https://shop.raider.io/*/blogs/*orders
+https://shop.raider.io/*/blogs/*checkout
+https://shop.raider.io/admin
+https://shop.raider.io/cart/
+https://shop.raider.io/*/cart/
+https://shop.raider.io/checkout
+https://shop.raider.io/*/checkout
+https://shop.raider.io/checkouts/
+https://shop.raider.io/*/checkouts/
+https://shop.raider.io/orders
+https://shop.raider.io/*/orders
+https://shop.raider.io/account/login
+https://shop.raider.io/*/account/login
+https://shop.raider.io/account
+https://shop.raider.io/*/account
+https://shop.raider.io/59659747430
+https://shop.raider.io/cdn/wpm/*.js
+https://shop.raider.io/services
+https://shop.raider.io/sf_*
+https://shop.raider.io/.well-known/shopify/monorail
+https://shop.raider.io/cart.js
+https://shop.raider.io/*/cart.js
+https://shop.raider.io/recommendations/products
+https://shop.raider.io/*/recommendations/products
+https://shop.raider.io/collections/*sort_by*
+https://shop.raider.io/*/collections/*sort_by*
+https://shop.raider.io/collections/*+*
+https://shop.raider.io/collections/*%2B*
+https://shop.raider.io/collections/*%2b*
+https://shop.raider.io/*/collections/*+*
+https://shop.raider.io/*/collections/*%2B*
+https://shop.raider.io/*/collections/*%2b*
+https://shop.raider.io/collections/*filter*&*filter*
+https://shop.raider.io/*/collections/*filter*&*filter*
+https://shop.raider.io/blogs/*+*
+https://shop.raider.io/blogs/*%2B*
+https://shop.raider.io/blogs/*%2b*
+https://shop.raider.io/*/blogs/*+*
+https://shop.raider.io/*/blogs/*%2B*
+https://shop.raider.io/*/blogs/*%2b*
+https://shop.raider.io/*?*ls=*&ls=*
+https://shop.raider.io/*?*ls%3*ls%3*
+https://shop.raider.io/*?*oseid=*
+https://shop.raider.io/*?*preview_theme_id=*
+https://shop.raider.io/*?*preview_script_id=*
+https://shop.raider.io/products/
+https://shop.raider.io/*/products/
+https://shop.raider.io/collections/
+https://shop.raider.io/*/collections/
+https://shop.raider.io/pages/
+https://shop.raider.io/*/pages/
+https://shop.raider.io/blogs/
+https://shop.raider.io/*/blogs/
+https://shop.raider.io/.well-known/ucp
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&shop_id=59659747430
+[url] - [code-200] - https://shop.raider.io/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/cart-notification.js?v=133508293167896966491793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/constants.js?v=132983761750457495441793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/predictive-search.js?v=162273246065392412141793053322
+
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/localization-form.js?v=144176611646395275351793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/compiled_assets/scripts.js?v=184325197989695213571793053322
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://shop.raider.io/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/details-modal.js?v=25581673532751508451793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/global.js?v=88558128918567037191793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/animations.js?v=88693664871331136111793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/search-form.js?v=133129549252120666541793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/pubsub.js?v=158357773527763999511793053322
+[url] - [code-200] - https://shop.raider.io/checkouts/internal/preloads.js?locale=en-US
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/details-disclosure.js?v=13653116266235556501793053322
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.shop-follow-button.en.esm.js
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/cart.js?v=107864062532657556931793053322
+https://shop.raider.io/cart
+[url] - [code-200] - https://shop.raider.io/cdn/shop/t/3/assets/quantity-popover.js?v=987015268078116491793053322
+[url] - [code-200] - https://shop.raider.io/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812

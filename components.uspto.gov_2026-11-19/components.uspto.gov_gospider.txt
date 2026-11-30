@@ -1,0 +1,7 @@
+https://components.uspto.gov
+[url] - [code-200] - https://components.uspto.gov/universalheader/uhf/scripts/header-footer.min.js
+[url] - [code-200] - https://components.uspto.gov/json/dynamic-trans-menu.js
+
+[url] - [code-200] - https://components.uspto.gov/js/ais/8-components.js
+[url] - [code-200] - https://components.uspto.gov/universalheader/uhf/scripts/vendor.js
+[url] - [code-200] - https://components.uspto.gov/js/jquery/3.7.0/jquery-3.7.0.min.js

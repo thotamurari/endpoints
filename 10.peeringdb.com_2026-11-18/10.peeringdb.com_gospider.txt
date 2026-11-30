@@ -1,0 +1,70 @@
+https://10.peeringdb.com/register
+https://10.peeringdb.com/account/login
+https://10.peeringdb.com/username-retrieve
+https://10.peeringdb.com/reset-password
+https://10.peeringdb.com
+https://10.peeringdb.com/
+https://10.peeringdb.com/apidocs
+https://10.peeringdb.com/fac/16040
+https://10.peeringdb.com/carrier/342
+https://10.peeringdb.com/carrier/61
+https://10.peeringdb.com/carrier/1124
+https://10.peeringdb.com/ix/4857
+https://10.peeringdb.com/advanced_search
+https://10.peeringdb.com/fac/14600
+https://10.peeringdb.com/carrier/321
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/20c/twentyc.filter-field.js
+https://10.peeringdb.com/ix/4339
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/20c/twentyc.core.js
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/showdown/showdown.min.js
+https://10.peeringdb.com/ix/4884
+https://10.peeringdb.com/fac/15080
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/jquery/jquery.js
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/autocomplete/jquery.autocomplete-light.min.js
+https://10.peeringdb.com/account/login/?next=/
+https://10.peeringdb.com/net/8896
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/20c/twentyc.edit.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://10.peeringdb.com/net/1133
+https://10.peeringdb.com/account/login/?next=/username-retrieve
+https://10.peeringdb.com/fac/7052
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/js-cookie/js.cookie.js
+https://10.peeringdb.com/docs
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/facility-location.js
+https://10.peeringdb.com/aup
+https://10.peeringdb.com/net/35038
+https://10.peeringdb.com/sponsors
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/peeringdb.js
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/base64/base64url-arraybuffer.js
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/django-security-keys/django-security-keys.js
+https://10.peeringdb.com/ix/4340
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/bootstrap/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/dom-purify/purify.min.js
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/20c/twentyc.sortable.js
+https://10.peeringdb.com/fac/16052
+https://10.peeringdb.com/ix/4839
+
+https://10.peeringdb.com/net/33362
+[url] - [code-200] - https://10.peeringdb.com/s/2.85.0/bootstrap/js/bootstrap.bundle.js
+https://10.peeringdb.com/carrier/1125
+https://10.peeringdb.com/account/login/?next=/reset-password
+https://10.peeringdb.com/account/login/?next=/account/login/
+https://10.peeringdb.com/account/login/?next=/register
+[aws-s3] - peeringdb-media-prod.s3.amazonaws.com
+https://10.peeringdb.com/account/login/?next=/aup
+https://10.peeringdb.com/net/1282
+https://10.peeringdb.com/data/location/save
+https://10.peeringdb.com/fac/126
+https://10.peeringdb.com/account/login/?next=/carrier/321
+https://10.peeringdb.com/account/login/?next=/fac/16040
+https://10.peeringdb.com/account/login/?next=/carrier/1124
+https://10.peeringdb.com/fac/18
+https://10.peeringdb.com/account/login/?next=/sponsors
+https://10.peeringdb.com/account/login/?next=/carrier/1125
+https://10.peeringdb.com/account/login/?next=/carrier/61
+https://10.peeringdb.com/account/login/?next=/fac/14600
+https://10.peeringdb.com/account/login/?next=/fac/7052
+https://10.peeringdb.com/account/login/?next=/fac/15080
+https://10.peeringdb.com/account/login/?next=/fac/16052
+https://10.peeringdb.com/account/login/?next=/carrier/342
+https://10.peeringdb.com/account/login/?next=/ix/4339

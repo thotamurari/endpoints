@@ -1,0 +1,30 @@
+https://ats.admin.ch
+[url] - [code-200] - https://ats.admin.ch/js/dist/smart-app-banner.js?v=13
+[url] - [code-200] - https://ats.admin.ch/js/dist/shared.rbundle.js?v=13
+[url] - [code-200] - https://ats.admin.ch/js/dist/polyfills.rbundle.js?v=13
+[url] - [code-200] - https://ats.admin.ch/templates/de/bootstrapmodal.js?v=13
+https://ats.admin.ch/human.aspx?r=5504778196&arg12=passchangerequest
+
+[url] - [code-200] - https://ats.admin.ch/js/dist/keyboard.rbundle.js?v=13
+[url] - [code-200] - https://ats.admin.ch/js/dist/runtime.rbundle.js?v=13
+[url] - [code-200] - https://ats.admin.ch/templates/en/pendoSnippet.js?v=13
+[url] - [code-200] - https://ats.admin.ch/js/dist/bootstrap.bundle.min.js?v=13
+https://ats.admin.ch/human.aspx?r=5504778196&arg12=infotech
+[url] - [code-200] - https://ats.admin.ch/js/dist/vendors.rbundle.js?v=13
+https://ats.admin.ch/human.aspx?r=7610776852&arg12=signon
+https://ats.admin.ch/human.aspx?r=2030005273&arg12=signon
+https://ats.admin.ch/human.aspx?r=6053130506&arg12=infotech
+https://ats.admin.ch/human.aspx?r=6053130506&arg12=passchangerequest
+https://ats.admin.ch/human.aspx?r=6760599916&arg12=passchangerequest
+https://ats.admin.ch/human.aspx?r=6760599916&arg12=infotech
+https://ats.admin.ch/human.aspx?r=1688431108&arg12=signon
+https://ats.admin.ch/human.aspx?r=8486794520&arg12=signon
+https://ats.admin.ch/api/v1
+https://ats.admin.ch/human.aspx?r=3926519339&arg12=signon
+https://ats.admin.ch/human.aspx?r=2582111112&arg12=signon
+https://ats.admin.ch/js/dist/token/revoke
+https://ats.admin.ch/api
+https://ats.admin.ch/token/revoke
+https://ats.admin.ch/human.aspx
+https://ats.admin.ch/human.aspx?r=3626468636&arg12=passchangerequest
+https://ats.admin.ch/human.aspx?r=3626468636&arg12=infotech

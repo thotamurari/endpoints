@@ -1,0 +1,84 @@
+https://nationaalarchief.nl/core/*.css$
+https://nationaalarchief.nl/core/*.css?
+https://nationaalarchief.nl/core/*.js$
+https://nationaalarchief.nl/core/*.js?
+https://nationaalarchief.nl/core/*.gif
+https://nationaalarchief.nl/core/*.jpg
+https://nationaalarchief.nl/core/*.jpeg
+https://nationaalarchief.nl/core/*.png
+https://nationaalarchief.nl/core/*.svg
+https://nationaalarchief.nl/profiles/*.css$
+https://nationaalarchief.nl/profiles/*.css?
+https://nationaalarchief.nl/profiles/*.js$
+https://nationaalarchief.nl/profiles/*.js?
+https://nationaalarchief.nl/profiles/*.gif
+https://nationaalarchief.nl/profiles/*.jpg
+https://nationaalarchief.nl/profiles/*.jpeg
+https://nationaalarchief.nl/profiles/*.png
+https://nationaalarchief.nl/profiles/*.svg
+https://nationaalarchief.nl/core/
+https://nationaalarchief.nl/profiles/
+https://nationaalarchief.nl/README.txt
+https://nationaalarchief.nl/web.config
+https://nationaalarchief.nl/admin/
+https://nationaalarchief.nl/comment/reply/
+https://nationaalarchief.nl/filter/tips
+https://nationaalarchief.nl/node/add/
+https://nationaalarchief.nl/search/
+https://nationaalarchief.nl/user/register
+https://nationaalarchief.nl/user/password
+https://nationaalarchief.nl/user/login
+https://nationaalarchief.nl/user/logout
+https://nationaalarchief.nl/media/oembed
+https://nationaalarchief.nl/*/media/oembed
+https://nationaalarchief.nl/index.php/admin/
+https://nationaalarchief.nl/index.php/comment/reply/
+https://nationaalarchief.nl/index.php/filter/tips
+https://nationaalarchief.nl/index.php/node/add/
+https://nationaalarchief.nl/index.php/search/
+https://nationaalarchief.nl/index.php/user/password
+https://nationaalarchief.nl/index.php/user/register
+https://nationaalarchief.nl/index.php/user/login
+https://nationaalarchief.nl/index.php/user/logout
+https://nationaalarchief.nl/index.php/media/oembed
+https://nationaalarchief.nl/index.php/*/media/oembed
+https://nationaalarchief.nl/archievenoverzicht-suriname/*
+https://nationaalarchief.nl
+https://nationaalarchief.nl/
+https://nationaalarchief.nl/manifest.json
+https://nationaalarchief.nl/beleven/contactformulier-nationaal-archief
+https://nationaalarchief.nl/beleven/winkelwagen
+https://nationaalarchief.nl/over-het-na/zoeken?searchTerm=&sortResults=_score%20desc&resultsPerPage=10&page=&activeTab=news_items
+[url] - [code-200] - https://nationaalarchief.nl/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/once/once.min.js?v=1.0.1
+https://nationaalarchief.nl/archiveren/overbrengen
+https://nationaalarchief.nl/onderzoeken/contact-publiek
+https://nationaalarchief.nl/onderzoeken/zoekhulpen
+https://nationaalarchief.nl/onderzoeken/fotos
+https://nationaalarchief.nl/over-het-na
+https://nationaalarchief.nl/nieuws.xml
+https://nationaalarchief.nl/over-het-na/wat-vind-je-van-deze-pagina
+[url] - [code-200] - https://nationaalarchief.nl/themes/custom/natarch/js/src/natarch-init.js?v=10.6.22
+https://nationaalarchief.nl/archiveren/kennisbank
+[url] - [code-200] - https://nationaalarchief.nl/modules/contrib/commerce/modules/cart/js/commerce_cart.js?toqug4
+https://nationaalarchief.nl/beleven/nieuwsbrief-onderzoeken-en-beleven
+[url] - [code-200] - https://nationaalarchief.nl/core/misc/dialog/dialog.jquery-ui.js?v=10.6.22
+[url] - [code-200] - https://www.nationaalarchief.nl/sites/default/files/languages/nl_ziWu0y6Ks5lsO-PvTD-jQydKLGGYPrpkxIQcFb78OII.js?toqug4
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/misc/debounce.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/misc/dialog/dialog.position.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/misc/tableresponsive.js?v=10.6.22
+https://nationaalarchief.nl/over-het-na/toegankelijkheidsverklaring
+[url] - [code-200] - https://nationaalarchief.nl/core/misc/drupal.js?v=10.6.22
+https://nationaalarchief.nl/beleven/tentoonstelling
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.22
+
+https://nationaalarchief.nl/archiveren
+https://nationaalarchief.nl/beleven/onderwijs
+https://nationaalarchief.nl/archiveren/expertisecentrum
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.22
+[url] - [code-200] - https://nationaalarchief.nl/core/assets/vendor/once/once.js?v=1.0.1

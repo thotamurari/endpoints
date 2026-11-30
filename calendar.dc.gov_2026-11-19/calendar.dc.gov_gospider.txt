@@ -1,0 +1,66 @@
+https://calendar.dc.gov/core/*.css$
+https://calendar.dc.gov/core/*.css?
+https://calendar.dc.gov/core/*.js$
+https://calendar.dc.gov/core/*.js?
+https://calendar.dc.gov/core/*.gif
+https://calendar.dc.gov/core/*.jpg
+https://calendar.dc.gov/core/*.jpeg
+https://calendar.dc.gov/core/*.png
+https://calendar.dc.gov/core/*.svg
+https://calendar.dc.gov/profiles/*.css$
+https://calendar.dc.gov/profiles/*.css?
+https://calendar.dc.gov/profiles/*.js$
+https://calendar.dc.gov/profiles/*.js?
+https://calendar.dc.gov/profiles/*.gif
+https://calendar.dc.gov/profiles/*.jpg
+https://calendar.dc.gov/profiles/*.jpeg
+https://calendar.dc.gov/profiles/*.png
+https://calendar.dc.gov/profiles/*.svg
+https://calendar.dc.gov/core/
+https://calendar.dc.gov/profiles/
+https://calendar.dc.gov/README.md
+https://calendar.dc.gov/composer/Metapackage/README.txt
+https://calendar.dc.gov/composer/Plugin/ProjectMessage/README.md
+https://calendar.dc.gov/composer/Plugin/Scaffold/README.md
+https://calendar.dc.gov/composer/Plugin/VendorHardening/README.txt
+https://calendar.dc.gov/composer/Template/README.txt
+https://calendar.dc.gov/modules/README.txt
+https://calendar.dc.gov/sites/README.txt
+https://calendar.dc.gov/themes/README.txt
+https://calendar.dc.gov/web.config
+https://calendar.dc.gov/admin/
+https://calendar.dc.gov/comment/reply/
+https://calendar.dc.gov/filter/tips
+https://calendar.dc.gov/node/add/
+https://calendar.dc.gov/search/
+https://calendar.dc.gov/user/register
+https://calendar.dc.gov/user/password
+https://calendar.dc.gov/user/login
+https://calendar.dc.gov/user/logout
+https://calendar.dc.gov/media/oembed
+https://calendar.dc.gov/*/media/oembed
+https://calendar.dc.gov/index.php/admin/
+https://calendar.dc.gov/index.php/comment/reply/
+https://calendar.dc.gov/index.php/filter/tips
+https://calendar.dc.gov/index.php/node/add/
+https://calendar.dc.gov/index.php/search/
+https://calendar.dc.gov/index.php/user/password
+https://calendar.dc.gov/index.php/user/register
+https://calendar.dc.gov/index.php/user/login
+https://calendar.dc.gov/index.php/user/logout
+https://calendar.dc.gov/index.php/media/oembed
+https://calendar.dc.gov/index.php/*/media/oembed
+https://calendar.dc.gov
+https://calendar.dc.gov/
+[url] - [code-200] - https://calendar.dc.gov/sites/default/files/js/js_CCZZDejXpCfARI5gx50nXjxwNQtrQ5j3PxvgvHk8j5Y.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10-qKM7JTEkt0klBEU7PyU9KzNEtTi7KLCgpBgAI8xQa
+[url] - [code-200] - https://calendar.dc.gov/modules/contrib/seckit/js/seckit.document_write.js
+[url] - [code-200] - https://calendar.dc.gov/core/assets/vendor/jquery/jquery.js
+[url] - [code-200] - https://cdn1.readspeaker.com/script/6295/webReader/webReader.js?pids=wr
+[url] - [code-200] - https://siteimproveanalytics.com/js/siteanalyze_6002505.js
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcalendar.dc.gov%2Fhomepage
+[url] - [code-200] - https://calendar.dc.gov/sites/default/files/js/js_Cn4bPGBQ1vo4ak2VFMeaaxlpmeDtIkXLUjRNj01sNDs.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10_PyU9KzNEtTi7KLCgpBgCfkwsc
+[url] - [code-200] - https://calendar.dc.gov/core/assets/vendor/jquery/jquery.min.js
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcalendar.dc.gov%2Fuser%2Flogin
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcalendar.dc.gov%2Ffilter%2Ftips
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcalendar.dc.gov%2Fuser%2Fpassword
+

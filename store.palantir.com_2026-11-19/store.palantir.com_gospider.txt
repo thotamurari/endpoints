@@ -1,0 +1,91 @@
+https://store.palantir.com/
+https://store.palantir.com/products/account
+https://store.palantir.com/products/orders
+https://store.palantir.com/products/checkout
+https://store.palantir.com/*/products/account
+https://store.palantir.com/*/products/orders
+https://store.palantir.com/*/products/checkout
+https://store.palantir.com/collections/account
+https://store.palantir.com/collections/orders
+https://store.palantir.com/collections/checkout
+https://store.palantir.com/*/collections/account
+https://store.palantir.com/*/collections/orders
+https://store.palantir.com/*/collections/checkout
+https://store.palantir.com/pages/checkout
+https://store.palantir.com/*/pages/checkout
+https://store.palantir.com/blogs/*account
+https://store.palantir.com/blogs/*orders
+https://store.palantir.com/blogs/*checkout
+https://store.palantir.com/*/blogs/*account
+https://store.palantir.com/*/blogs/*orders
+https://store.palantir.com/*/blogs/*checkout
+https://store.palantir.com/admin
+https://store.palantir.com/cart/
+https://store.palantir.com/*/cart/
+https://store.palantir.com/checkout
+https://store.palantir.com/*/checkout
+https://store.palantir.com/checkouts/
+https://store.palantir.com/*/checkouts/
+https://store.palantir.com/orders
+https://store.palantir.com/*/orders
+https://store.palantir.com/account/login
+https://store.palantir.com/*/account/login
+https://store.palantir.com/account
+https://store.palantir.com/*/account
+https://store.palantir.com/69612667035
+https://store.palantir.com/cdn/wpm/*.js
+https://store.palantir.com/services
+https://store.palantir.com/sf_*
+https://store.palantir.com/.well-known/shopify/monorail
+https://store.palantir.com/cart.js
+https://store.palantir.com/*/cart.js
+https://store.palantir.com/recommendations/products
+https://store.palantir.com/*/recommendations/products
+https://store.palantir.com/collections/*sort_by*
+https://store.palantir.com/*/collections/*sort_by*
+https://store.palantir.com/collections/*+*
+https://store.palantir.com/collections/*%2B*
+https://store.palantir.com/collections/*%2b*
+https://store.palantir.com/*/collections/*+*
+https://store.palantir.com/*/collections/*%2B*
+https://store.palantir.com/*/collections/*%2b*
+https://store.palantir.com/collections/*filter*&*filter*
+https://store.palantir.com/*/collections/*filter*&*filter*
+https://store.palantir.com/blogs/*+*
+https://store.palantir.com/blogs/*%2B*
+https://store.palantir.com/blogs/*%2b*
+https://store.palantir.com/*/blogs/*+*
+https://store.palantir.com/*/blogs/*%2B*
+https://store.palantir.com/*/blogs/*%2b*
+https://store.palantir.com/*?*ls=*&ls=*
+https://store.palantir.com/*?*ls%3*ls%3*
+https://store.palantir.com/*?*oseid=*
+https://store.palantir.com/*?*preview_theme_id=*
+https://store.palantir.com/*?*preview_script_id=*
+https://store.palantir.com/products/
+https://store.palantir.com/*/products/
+https://store.palantir.com/collections/
+https://store.palantir.com/*/collections/
+https://store.palantir.com/pages/
+https://store.palantir.com/*/pages/
+https://store.palantir.com/blogs/
+https://store.palantir.com/*/blogs/
+https://store.palantir.com
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3914367131&shop_id=69612667035
+https://store.palantir.com/cart
+[url] - [code-200] - https://store.palantir.com/cdn/shopifycloud/storefront/assets/themes_support/shopify_common-5f594365.js
+https://store.palantir.com/.well-known/ucp
+[url] - [code-200] - https://store.palantir.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://store.palantir.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://store.palantir.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://store.palantir.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3914367131
+[url] - [code-200] - https://store.palantir.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://store.palantir.com/collections/core-capsule
+https://store.palantir.com/pages/faq
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+https://store.palantir.com/policies/privacy-policy
+[url] - [code-200] - https://store.palantir.com/cdn/shop/t/2/assets/app.bundle.js?v=79811835112152659951794427737
+https://store.palantir.com/pages/data-sharing-opt-out
+https://store.palantir.com/collections/archive

@@ -1,0 +1,47 @@
+https://mastodon.firo.org/
+https://mastodon.firo.org/media_proxy/
+https://mastodon.firo.org/interact/
+https://mastodon.firo.org
+https://mastodon.firo.org/manifest
+[url] - [code-200] - https://mastodon.firo.org/packs/js/application-d5548a219d11243a3e5f.chunk.js
+https://mastodon.firo.org/packs/js/locale/en-json-d86fa18a7a034b51fc1e.chunk.js
+[url] - [code-200] - https://mastodon.firo.org/packs/js/common-ccbd9cf5cb1996b3d09f.js
+
+https://mastodon.firo.org/followed_tags
+https://mastodon.firo.org/publish
+https://mastodon.firo.org/getting-started
+https://mastodon.firo.org/notifications
+https://mastodon.firo.org/statuses/:statusId/reblogs
+https://mastodon.firo.org/auth/sign_in
+https://mastodon.firo.org/statuses/new
+https://mastodon.firo.org/public
+https://mastodon.firo.org/lists/:id
+https://mastodon.firo.org/directory
+https://mastodon.firo.org/statuses/:statusId
+https://mastodon.firo.org/bookmarks
+https://mastodon.firo.org/domain_blocks
+https://mastodon.firo.org/keyboard-shortcuts
+https://mastodon.firo.org/public/local
+https://mastodon.firo.org/@:acct/:statusId/favourites
+[url] - [code-200] - https://mastodon.firo.org/sw.js
+https://mastodon.firo.org/statuses/:statusId/favourites
+https://mastodon.firo.org/about
+https://mastodon.firo.org/public/remote
+https://mastodon.firo.org/pinned
+https://mastodon.firo.org/search
+https://mastodon.firo.org/favourites
+https://mastodon.firo.org/follow_requests
+https://mastodon.firo.org/deck
+https://mastodon.firo.org/deck/
+https://mastodon.firo.org/@:acct/:statusId/reblogs
+https://mastodon.firo.org/conversations
+https://mastodon.firo.org/mutes
+https://mastodon.firo.org/privacy-policy
+https://mastodon.firo.org/lists
+https://mastodon.firo.org/start
+https://mastodon.firo.org/explore
+https://mastodon.firo.org/blocks
+https://mastodon.firo.org/home
+[url] - [code-200] - https://mastodon.firo.org/packs/js/public-6649d058975daed1f05f.chunk.js
+https://mastodon.firo.org/auth/password/new
+https://mastodon.firo.org/auth/confirmation/new

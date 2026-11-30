@@ -1,0 +1,10 @@
+https://drone.yourepo.com/
+https://drone.yourepo.com/.well-known/
+https://drone.yourepo.com/Release
+https://drone.yourepo.com/cgi-bin
+https://drone.yourepo.com/payment_endpoint
+https://drone.yourepo.com/*.inc$
+https://drone.yourepo.com/*.cgi
+https://drone.yourepo.com/*.bz2$
+https://drone.yourepo.com/*.deb$
+https://drone.yourepo.com

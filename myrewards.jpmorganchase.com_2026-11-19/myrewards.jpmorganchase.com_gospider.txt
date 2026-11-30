@@ -1,0 +1,2 @@
+https://authe-ent.jpmorgan.com/as/authorization.oauth2?response_type=code&scope=openid%20naw&client_id=A_JPMC_CT_MYREWARDS_PROD_63984&state=P07DAjlK6sgp2-Tc_l6pMxn104E&redirect_uri=https%3A%2F%2Fmyrewards.jpmorganchase.com%3A443%2Foidc&nonce=lFyY1YPZB56VreZ2cZqt8Ar2qcIVg7dBe0y98Gpus1c&code_challenge=qFTaqs3uGeYADS480Bi3Mqnydpkz0QLwTRLEIKfGy-c&code_challenge_method=S256&aud=JPMC%3AURI%3ARS-24503-UserArea-PROD&X-JPM-SEAL-ID=80463&lob=ct
+[url] - [code-200] - https://authe-ent.jpmorgan.com/assets/naw/js/asts-naw-html.username-smartlogon.template.js

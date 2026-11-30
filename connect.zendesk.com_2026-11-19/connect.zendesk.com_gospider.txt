@@ -1,0 +1,70 @@
+https://connect.zendesk.com/children
+https://connect.zendesk.com/groups
+https://connect.zendesk.com/organizations
+https://connect.zendesk.com/requests
+https://connect.zendesk.com/registration
+https://connect.zendesk.com/plans
+https://connect.zendesk.com/accounts
+https://connect.zendesk.com/account
+https://connect.zendesk.com/proxy
+https://connect.zendesk.com/rules
+https://connect.zendesk.com/tags
+https://connect.zendesk.com/ticket_fields
+https://connect.zendesk.com/reports
+https://connect.zendesk.com/search
+https://connect.zendesk.com/slas
+https://connect.zendesk.com/integrations
+https://connect.zendesk.com/users
+https://connect.zendesk.com/suspended_tickets
+https://connect.zendesk.com/events
+https://connect.zendesk.com/console
+https://connect.zendesk.com/requests/*/satisfaction/
+https://connect.zendesk.com/hc/activity
+https://connect.zendesk.com/hc/change_language/
+https://connect.zendesk.com/hc/communities/public/topics/*?*filter=
+https://connect.zendesk.com/hc/communities/public/questions$
+https://connect.zendesk.com/hc/communities/public/questions?*filter=
+https://connect.zendesk.com/hc/communities/public/questions/unanswered
+https://connect.zendesk.com/hc/*/signin
+https://connect.zendesk.com/hc/requests/
+https://connect.zendesk.com/hc/*/requests/
+https://connect.zendesk.com/hc/*/requests/new
+https://connect.zendesk.com/hc/*/search
+https://connect.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://connect.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://connect.zendesk.com/access/normal
+https://connect.zendesk.com/access/sso_bypass
+https://connect.zendesk.com/access/unauthenticated
+https://connect.zendesk.com/theming
+https://connect.zendesk.com/knowledge
+https://connect.zendesk.com/access/
+https://connect.zendesk.com/auth/
+https://connect.zendesk.com/cdn-cgi/
+https://connect.zendesk.com/tickets
+https://connect.zendesk.com
+https://connect.zendesk.com/agent/admin/ticket_fields
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fconnect.zendesk.com%2Forganizations&role=end_user
+https://zendesk.okta.com/app/zendesk/exkpn0sfnDlibXnoa2p6/sso/saml?RelayState=https%3A%2F%2Fconnect.zendesk.com%2Ftickets&brand_id=7685107&SAMLRequest=fZFbT8JAEIXf%2BRWbfe9lm1LohpY0EJMmaAyoD76t26k07gV3tgj8ekOVBBP1%0AdeacnJnvzOYHrcgeHHbWFJSFMZ2XoxkKrXa86v3WrOG9B%2FTkoJVBPiwK2jvD%0ArcAOuREakHvJN9XtiidhzHfOeiutoleW%2Fx0CEZzvrKGkXhb0bHABm7Qia1gS%0ApPF0HKTNyySY5qkIZNLmWd6M21xklNSIPdQGvTC%2BoEmcZAFjAcsf4oyPYx6n%0Az5Q8Xb5LwpiS6hK2sAZ7DW4Dbt9JeFyvCrr1foc8ik5MwauQx%2FAEpgF8C6XV%0AkZASEKPzebQcEPEh3pW%2FyWfRteKb6J3QUC%2FvrerkkVRK2Y%2BFA%2BGhoN71QMmN%0AdVr4v2mxkA2TrgnaQcpBi05VTeMAkUblV%2BrP6srRJw%3D%3D%0A
+https://zendesk.okta.com/app/zendesk/exkpn0sfnDlibXnoa2p6/sso/saml?RelayState=https%3A%2F%2Fconnect.zendesk.com%2Freports&brand_id=7685107&SAMLRequest=fZFPT8JAEMXvfIrN3tvuVop2Q0saiEkTNAbUg7dlO0jj%2FsGdLQKf3lAlwUS9%0AzryXN%2FN748neaLIDj62zBeUxo5NyMEZp9FZUXdjYBbx3gIHsjbYo%2BkVBO2%2BF%0Ak9iisNIAiqDEsrqbizRmYutdcMppemH53yERwYfWWUrqWUFPBh9drVjK0hWL%0AmnydRsOcsSjn11mUsVV2kw%2BzjK9vKKkRO6gtBmlDQVOWjiLOI54%2FspHImGDZ%0ACyXP5%2B%2FSmFFSncOmzmJnwC%2FB71oFT4t5QTchbFEkyZFreJXqEB%2FBNoBvsXIm%0AkUoBYnI6j5Y9ItHH%2B%2FI3%2BTi5VHwTvZcG6tmD0606kEpr9zH1IAMUNPgOKLl1%0A3sjwNy0e837SNtG6lwowstVV03hApEn5lfqzunLwCQ%3D%3D%0A
+https://connect.zendesk.com/auth/v3/signin?role=end_user
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fconnect.zendesk.com%2Ftags&role=end_user
+https://connect.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fz1legacy.zendesk.com&auth_origin=7685107%2Cfalse%2Ctrue&brand_id=7685107&locale=1&return_to=https%3A%2F%2Fconnect.zendesk.com%2F&theme=hc
+https://connect.zendesk.com/auth/v3/signin?brand_id=7685107&return_to=https%3A%2F%2Fconnect.zendesk.com%2Ftheming&role=end_user
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fconnect.zendesk.com%2Fsuspended_tickets&role=end_user
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fconnect.zendesk.com%2Frules&role=end_user
+https://connect.zendesk.com/hc/favicon
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fconnect.zendesk.com%2Fusers&role=end_user
+https://connect.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://connect.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js

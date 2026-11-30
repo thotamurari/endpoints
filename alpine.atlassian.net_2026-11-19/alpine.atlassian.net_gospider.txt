@@ -1,0 +1,15 @@
+https://alpine.atlassian.net/
+https://alpine.atlassian.net/wiki/
+https://alpine.atlassian.net/sr/
+https://alpine.atlassian.net/si/
+https://alpine.atlassian.net/charts
+https://alpine.atlassian.net/secure/ConfigureReport.jspa
+https://alpine.atlassian.net/secure/ConfigureReport!default.jspa
+https://alpine.atlassian.net/secure/admin/
+https://alpine.atlassian.net/l/cx/
+https://alpine.atlassian.net/login
+https://alpine.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe905a4d3-c8e3-4fdb-ae80-5824cf89a17c%26continue%3Dhttps%253A%252F%252Falpine.atlassian.net&application=jira&orgId=caffec35-2ed2-4068-886d-83ab600d4517
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe905a4d3-c8e3-4fdb-ae80-5824cf89a17c%26continue%3Dhttps%253A%252F%252Falpine.atlassian.net%252F&application=jira&orgId=caffec35-2ed2-4068-886d-83ab600d4517
+https://id.atlassian.com/logout?continue=https%3A%2F%2Falpine.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe905a4d3-c8e3-4fdb-ae80-5824cf89a17c%26continue%3Dhttps%253A%252F%252Falpine.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=caffec35-2ed2-4068-886d-83ab600d4517

@@ -1,0 +1,15 @@
+https://checkmarx.atlassian.net/
+https://checkmarx.atlassian.net/wiki/
+https://checkmarx.atlassian.net/sr/
+https://checkmarx.atlassian.net/si/
+https://checkmarx.atlassian.net/charts
+https://checkmarx.atlassian.net/secure/ConfigureReport.jspa
+https://checkmarx.atlassian.net/secure/ConfigureReport!default.jspa
+https://checkmarx.atlassian.net/secure/admin/
+https://checkmarx.atlassian.net/l/cx/
+https://checkmarx.atlassian.net/login
+https://checkmarx.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F107a4af5-d8c9-4e10-a1d5-ece2aed843a3%26continue%3Dhttps%253A%252F%252Fcheckmarx.atlassian.net%252Fwiki%252F&application=confluence&orgId=9b2bc07c-0ec1-4c53-be8f-2ee01021ea5f
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcheckmarx.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F107a4af5-d8c9-4e10-a1d5-ece2aed843a3%26continue%3Dhttps%253A%252F%252Fcheckmarx.atlassian.net&application=jira&orgId=9b2bc07c-0ec1-4c53-be8f-2ee01021ea5f
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F107a4af5-d8c9-4e10-a1d5-ece2aed843a3%26continue%3Dhttps%253A%252F%252Fcheckmarx.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=9b2bc07c-0ec1-4c53-be8f-2ee01021ea5f

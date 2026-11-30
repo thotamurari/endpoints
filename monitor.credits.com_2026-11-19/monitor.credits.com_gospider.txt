@@ -1,0 +1,34 @@
+https://monitor.credits.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.15.0/umd/popper.min.js
+https://monitor.credits.com/CreditsNetwork/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js
+https://monitor.credits.com/CreditsNetwork/tools/dictionary
+https://monitor.credits.com/CreditsNetwork/tools/dapps
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js
+https://monitor.credits.com/CreditsNetwork/tools/csrequest
+https://monitor.credits.com/CreditsNetwork/transactions
+https://monitor.credits.com/CreditsNetwork/tools/tps
+[url] - [code-200] - https://monitor.credits.com/components.js?v=htUY1TzJpb1kLm08UmO7KkN6EHL0kLgtv4E7Fdi8S4U
+https://monitor.credits.com/CreditsNetwork/tools/bps
+https://monitor.credits.com/testnet/
+https://monitor.credits.com/CreditsNetwork/accounts
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.8.0/Chart.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.js
+https://monitor.credits.com/CreditsNetwork/contracts
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.8.0/Chart.min.js
+https://monitor.credits.com/CreditsNetwork/blocks
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.min.js
+https://monitor.credits.com/testnet_archive/
+https://monitor.credits.com/CreditsNetwork
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/latest/TweenMax.min.js
+https://monitor.credits.com/CreditsNetwork/transfers
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/moment.js
+https://monitor.credits.com/CreditsNetwork/tokens
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.15.0/umd/popper.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/moment.min.js
+https://monitor.credits.com/CreditsNetwork/tools/nodes
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.js
+[aws-s3] - //s3.amazonaws.com/dappradar-dapp-assets

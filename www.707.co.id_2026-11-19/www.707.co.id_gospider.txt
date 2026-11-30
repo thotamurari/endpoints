@@ -1,0 +1,127 @@
+https://www.707.co.id/
+https://www.707.co.id/products/account
+https://www.707.co.id/products/orders
+https://www.707.co.id/products/checkout
+https://www.707.co.id/*/products/account
+https://www.707.co.id/*/products/orders
+https://www.707.co.id/*/products/checkout
+https://www.707.co.id/collections/account
+https://www.707.co.id/collections/orders
+https://www.707.co.id/collections/checkout
+https://www.707.co.id/*/collections/account
+https://www.707.co.id/*/collections/orders
+https://www.707.co.id/*/collections/checkout
+https://www.707.co.id/pages/checkout
+https://www.707.co.id/*/pages/checkout
+https://www.707.co.id/blogs/*account
+https://www.707.co.id/blogs/*orders
+https://www.707.co.id/blogs/*checkout
+https://www.707.co.id/*/blogs/*account
+https://www.707.co.id/*/blogs/*orders
+https://www.707.co.id/*/blogs/*checkout
+https://www.707.co.id/admin
+https://www.707.co.id/cart/
+https://www.707.co.id/*/cart/
+https://www.707.co.id/checkout
+https://www.707.co.id/*/checkout
+https://www.707.co.id/checkouts/
+https://www.707.co.id/*/checkouts/
+https://www.707.co.id/orders
+https://www.707.co.id/*/orders
+https://www.707.co.id/account/login
+https://www.707.co.id/*/account/login
+https://www.707.co.id/account
+https://www.707.co.id/*/account
+https://www.707.co.id/11339738
+https://www.707.co.id/cdn/wpm/*.js
+https://www.707.co.id/services
+https://www.707.co.id/sf_*
+https://www.707.co.id/.well-known/shopify/monorail
+https://www.707.co.id/cart.js
+https://www.707.co.id/*/cart.js
+https://www.707.co.id/recommendations/products
+https://www.707.co.id/*/recommendations/products
+https://www.707.co.id/collections/*sort_by*
+https://www.707.co.id/*/collections/*sort_by*
+https://www.707.co.id/collections/*+*
+https://www.707.co.id/collections/*%2B*
+https://www.707.co.id/collections/*%2b*
+https://www.707.co.id/*/collections/*+*
+https://www.707.co.id/*/collections/*%2B*
+https://www.707.co.id/*/collections/*%2b*
+https://www.707.co.id/collections/*filter*&*filter*
+https://www.707.co.id/*/collections/*filter*&*filter*
+https://www.707.co.id/blogs/*+*
+https://www.707.co.id/blogs/*%2B*
+https://www.707.co.id/blogs/*%2b*
+https://www.707.co.id/*/blogs/*+*
+https://www.707.co.id/*/blogs/*%2B*
+https://www.707.co.id/*/blogs/*%2b*
+https://www.707.co.id/*?*ls=*&ls=*
+https://www.707.co.id/*?*ls%3*ls%3*
+https://www.707.co.id/*?*oseid=*
+https://www.707.co.id/*?*preview_theme_id=*
+https://www.707.co.id/*?*preview_script_id=*
+https://www.707.co.id/products/
+https://www.707.co.id/*/products/
+https://www.707.co.id/collections/
+https://www.707.co.id/*/collections/
+https://www.707.co.id/pages/
+https://www.707.co.id/*/pages/
+https://www.707.co.id/blogs/
+https://www.707.co.id/*/blogs/
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://ajax.aspnetcdn.com/ajax/jquery.templates/beta1/jquery.tmpl.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.0.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.0.min.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://www.707.co.id/checkouts/internal/preloads.js?locale=en-ID
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.1/owl.carousel.js
+https://www.707.co.id/.well-known/ucp
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/filter-sidebar.js?v=148973162230937777951764815526
+https://www.707.co.id/cart
+https://www.707.co.id/collections/ksubi
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/jquery.products.min.js?v=89345027446573772961764815525
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/custom.js?v=63984749637658184261789702050
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.1/owl.carousel.min.js
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/fastclick.min.js?v=29723458539410922371764815525
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/app.min.js?v=58034733046431908491764815525
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/app.js?v=58034733046431908491764815525
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1ecf7-2875-717c-84a5-2affb36a67cf/smart-product-filters-1167/assets/globo.filter.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1b1ee-3a84-748f-ba81-87a5e51b0206/32-afc9985366bf0e656d0047b124a22205a110b9cb/assets/BrazeBannerScript.js
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/custom-function.js?v=69251535447287845361789702049
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/jquery-ui.min.js?v=48107316984471110881764815525
+[url] - [code-200] - https://ajax.aspnetcdn.com/ajax/jquery.templates/beta1/jquery.tmpl.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1b1ee-3a84-748f-ba81-87a5e51b0206/32-afc9985366bf0e656d0047b124a22205a110b9cb/assets/BrazeUtilities.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a05599-508e-795b-afd8-8484555e737f/social-chat-share-6/assets/whatsapp.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1b1ee-3a84-748f-ba81-87a5e51b0206/32-afc9985366bf0e656d0047b124a22205a110b9cb/assets/BrazeWebSdkScript.js
+[url] - [code-200] - https://www.707.co.id/cdn/shop/t/80/assets/app2.js?v=180813415128352234721764815526
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.BzAcFwjC.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.IkW-SfM7.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.BV_lN6fH.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.C3ORHIAZ.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.C8ITdnkx.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.C7-vlgVx.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.DELhLIHb.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.Crheg1dd.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zevE7M74.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DqipJ0WZ.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.BhykigSm.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.Cb_ODdS4.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/842452fd-legacy.6V8MQ55t.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/9a493f3d-legacy.DY_98lBh.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.CqM-ZedD.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.8Rtt0IP-.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DXxsUTn7.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.CuO3syVH.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.Bkrj19ZN.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/53e8828a-legacy.BpnEHF-R.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://www.707.co.id/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.Cf_GuiIw.js

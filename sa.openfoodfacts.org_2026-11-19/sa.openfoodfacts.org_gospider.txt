@@ -1,0 +1,32 @@
+https://sa.openfoodfacts.org/api
+https://sa.openfoodfacts.org/cgi
+https://sa.openfoodfacts.org/facets
+https://sa.openfoodfacts.org/cgi/product_image.pl
+https://sa.openfoodfacts.org/cgi/opensearch.pl
+https://sa.openfoodfacts.org/
+https://sa.openfoodfacts.org
+https://sa.openfoodfacts.org/cgi/manifest.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+https://sa.openfoodfacts.org/discover
+https://sa.openfoodfacts.org?sort_by=created_t
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+https://sa.openfoodfacts.org/who-we-are
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+https://sa.openfoodfacts.org/cgi/search.pl?graph=1
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+https://sa.openfoodfacts.org/follow-open-food-facts
+https://sa.openfoodfacts.org/science
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/search.js?v=1795027301
+https://sa.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Fsa.openfoodfacts.org%2Ffollow-open-food-facts

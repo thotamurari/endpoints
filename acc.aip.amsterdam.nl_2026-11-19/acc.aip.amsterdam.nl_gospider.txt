@@ -1,0 +1,13 @@
+https://acc.aip.amsterdam.nl
+[url] - [code-200] - https://acc.aip.amsterdam.nl/runtime.js
+
+https://acc.aip.amsterdam.nl/
+[url] - [code-200] - https://acc.aip.amsterdam.nl/api/env.js?v=2026.4.2.2
+https://acc.aip.amsterdam.nl/text/css
+[url] - [code-200] - https://acc.aip.amsterdam.nl/main.js
+https://acc.aip.amsterdam.nl/graphql
+https://acc.aip.amsterdam.nl/rest
+[url] - [code-200] - https://acc.aip.amsterdam.nl/rest/swagger-ui-init.js
+[url] - [code-200] - https://acc.aip.amsterdam.nl/rest/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://acc.aip.amsterdam.nl/rest/swagger-ui-bundle.js
+https://acc.aip.amsterdam.nl/health

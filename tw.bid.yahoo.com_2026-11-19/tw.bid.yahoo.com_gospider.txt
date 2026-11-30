@@ -1,0 +1,14 @@
+https://tw.bid.yahoo.com/sitemap/
+https://tw.bid.yahoo.com/partner/
+https://tw.bid.yahoo.com/myauc/
+https://tw.bid.yahoo.com/checkout/
+https://tw.bid.yahoo.com/compareshopping
+https://tw.bid.yahoo.com/compareshopping/
+https://tw.bid.yahoo.com
+[aws-s3] - static-daikoku.s3.amazonaws.com
+[url] - [code-200] - https://img.yec.tw/zq/ecimg/wc-msc-dialogs-yec@1.0.4.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js
+[url] - [code-200] - https://img.yec.tw/zq/auc/frontend/core.05db1413bbe3a8c08894.js
+[url] - [code-200] - https://img.yec.tw/zq/auc/frontend/homepage.36b3fd153a7a49c5ae39.js
+https://tw.bid.yahoo.com/
+[url] - [code-200] - https://img.yec.tw/zq/auc/frontend/vendor.dc5a14c01ec8b77b1206.js

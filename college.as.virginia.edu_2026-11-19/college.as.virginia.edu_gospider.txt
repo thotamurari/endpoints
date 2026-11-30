@@ -1,0 +1,71 @@
+https://college.as.virginia.edu/core/*.css$
+https://college.as.virginia.edu/core/*.css?
+https://college.as.virginia.edu/core/*.js$
+https://college.as.virginia.edu/core/*.js?
+https://college.as.virginia.edu/core/*.avif
+https://college.as.virginia.edu/core/*.gif
+https://college.as.virginia.edu/core/*.jpg
+https://college.as.virginia.edu/core/*.jpeg
+https://college.as.virginia.edu/core/*.png
+https://college.as.virginia.edu/core/*.svg
+https://college.as.virginia.edu/core/*.webp
+https://college.as.virginia.edu/profiles/*.css$
+https://college.as.virginia.edu/profiles/*.css?
+https://college.as.virginia.edu/profiles/*.js$
+https://college.as.virginia.edu/profiles/*.js?
+https://college.as.virginia.edu/profiles/*.avif
+https://college.as.virginia.edu/profiles/*.gif
+https://college.as.virginia.edu/profiles/*.jpg
+https://college.as.virginia.edu/profiles/*.jpeg
+https://college.as.virginia.edu/profiles/*.png
+https://college.as.virginia.edu/profiles/*.svg
+https://college.as.virginia.edu/profiles/*.webp
+https://college.as.virginia.edu/core/
+https://college.as.virginia.edu/profiles/
+https://college.as.virginia.edu/README.md
+https://college.as.virginia.edu/composer/Metapackage/README.txt
+https://college.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://college.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://college.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://college.as.virginia.edu/composer/Template/README.txt
+https://college.as.virginia.edu/modules/README.txt
+https://college.as.virginia.edu/sites/README.txt
+https://college.as.virginia.edu/themes/README.txt
+https://college.as.virginia.edu/admin/
+https://college.as.virginia.edu/comment/reply/
+https://college.as.virginia.edu/filter/tips
+https://college.as.virginia.edu/node/add/
+https://college.as.virginia.edu/search/
+https://college.as.virginia.edu/search?
+https://college.as.virginia.edu/user/register
+https://college.as.virginia.edu/user/password
+https://college.as.virginia.edu/user/login
+https://college.as.virginia.edu/user/logout
+https://college.as.virginia.edu/media/oembed
+https://college.as.virginia.edu/*/media/oembed
+https://college.as.virginia.edu/index.php/admin/
+https://college.as.virginia.edu/index.php/comment/reply/
+https://college.as.virginia.edu/index.php/filter/tips
+https://college.as.virginia.edu/index.php/node/add/
+https://college.as.virginia.edu/index.php/search/
+https://college.as.virginia.edu/index.php/search?
+https://college.as.virginia.edu/index.php/user/password
+https://college.as.virginia.edu/index.php/user/register
+https://college.as.virginia.edu/index.php/user/login
+https://college.as.virginia.edu/index.php/user/logout
+https://college.as.virginia.edu/index.php/media/oembed
+https://college.as.virginia.edu/index.php/*/media/oembed
+https://college.as.virginia.edu/
+https://college.as.virginia.edu
+https://college.as.virginia.edu/search
+[url] - [code-200] - https://college.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?tolxzb
+[url] - [code-200] - https://college.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?tolxzb
+
+[url] - [code-200] - https://college.as.virginia.edu/sites/uva-as-college/files/js/js_G32e4LmOfFs_uGmgo0cYcERPsAChnLkGGgNHsAyZiQY.js?scope=footer&delta=3&language=en&theme=claro&include=eJxtyF0OwiAQBOALIRyJbJYRsXSnoYvx-PJkounL_Hy6oTTnyKLKURotfVe8D5rDSliAVMY8pEfn1AdeMD9vjtMDZlZya1i1H72JKdIVhkrWjuxSU13x_6M85f2L-wfeIz6j
+[url] - [code-200] - https://college.as.virginia.edu/sites/uva-as-college/files/js/js_o8IgmHn7nPiO2JtEIc6tFtyGdCaJa1owgQe6_tK30dM.js?scope=header&delta=0&language=en&theme=claro&include=eJxtyF0OwiAQBOALIRyJbJYRsXSnoYvx-PJkounL_Hy6oTTnyKLKURotfVe8D5rDSliAVMY8pEfn1AdeMD9vjtMDZlZya1i1H72JKdIVhkrWjuxSU13x_6M85f2L-wfeIz6j
+[url] - [code-200] - https://college.as.virginia.edu/modules/contrib/ckeditor_accordion/js/accordion.frontend.js?tolxzb
+[url] - [code-200] - https://college.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://college.as.virginia.edu/sites/uva-as-college/files/js/js_XXmUz7zIU9vY3-GZycelmWeKxTT43_QfVn8MM9vWrCs.js?scope=footer&delta=1&language=en&theme=claro&include=eJxtyF0OwiAQBOALIRyJbJYRsXSnoYvx-PJkounL_Hy6oTTnyKLKURotfVe8D5rDSliAVMY8pEfn1AdeMD9vjtMDZlZya1i1H72JKdIVhkrWjuxSU13x_6M85f2L-wfeIz6j
+[url] - [code-200] - https://college.as.virginia.edu/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?tolxzb
+[url] - [code-200] - https://college.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://college.as.virginia.edu/modules/contrib/google_tag/js/gtm.js

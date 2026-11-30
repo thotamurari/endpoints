@@ -1,0 +1,10 @@
+https://app.somi.nl
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.js
+https://app.somi.nl/manifest.json
+https://app.somi.nl/
+[url] - [code-200] - https://app.somi.nl/flutter_bootstrap.js
+
+https://app.somi.nl/application/javascript
+[url] - [code-200] - https://app.somi.nl/canvaskit.js
+https://app.somi.nl/image/png

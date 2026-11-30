@@ -1,0 +1,119 @@
+https://broker.zendesk.com/children
+https://broker.zendesk.com/groups
+https://broker.zendesk.com/organizations
+https://broker.zendesk.com/requests
+https://broker.zendesk.com/registration
+https://broker.zendesk.com/plans
+https://broker.zendesk.com/accounts
+https://broker.zendesk.com/account
+https://broker.zendesk.com/proxy
+https://broker.zendesk.com/rules
+https://broker.zendesk.com/tags
+https://broker.zendesk.com/ticket_fields
+https://broker.zendesk.com/reports
+https://broker.zendesk.com/search
+https://broker.zendesk.com/slas
+https://broker.zendesk.com/integrations
+https://broker.zendesk.com/users
+https://broker.zendesk.com/suspended_tickets
+https://broker.zendesk.com/events
+https://broker.zendesk.com/console
+https://broker.zendesk.com/requests/*/satisfaction/
+https://broker.zendesk.com/hc/activity
+https://broker.zendesk.com/hc/change_language/
+https://broker.zendesk.com/hc/communities/public/topics/*?*filter=
+https://broker.zendesk.com/hc/communities/public/questions$
+https://broker.zendesk.com/hc/communities/public/questions?*filter=
+https://broker.zendesk.com/hc/communities/public/questions/unanswered
+https://broker.zendesk.com/hc/*/signin
+https://broker.zendesk.com/hc/requests/
+https://broker.zendesk.com/hc/*/requests/
+https://broker.zendesk.com/hc/*/requests/new
+https://broker.zendesk.com/hc/*/search
+https://broker.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://broker.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://broker.zendesk.com/access/normal
+https://broker.zendesk.com/access/sso_bypass
+https://broker.zendesk.com/access/unauthenticated
+https://broker.zendesk.com/theming
+https://broker.zendesk.com/knowledge
+https://broker.zendesk.com/access/
+https://broker.zendesk.com/auth/
+https://broker.zendesk.com/cdn-cgi/
+https://broker.zendesk.com/tickets
+https://broker.zendesk.com
+https://broker.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fseatgeek.zendesk.com&auth_origin=83070%2Cfalse%2Ctrue&brand_id=83070&locale=1&return_to=https%3A%2F%2Fbroker.zendesk.com%2F&theme=hc
+https://broker.zendesk.com/agent/admin/ticket_fields
+https://seatgeek.okta.com/app/zendesk/exk3fzswrrHUsak2A4x7/sso/saml?RelayState=https%3A%2F%2Fbroker.zendesk.com%2Freports&brand_id=83070&SAMLRequest=fZFLT8MwEITv%2FRWW707i9JHUalJFrZAiFYRa4MDNdRYa1Y%2FidUrh16MGKoEE%0AXHdnNLvfzOYno8kRPLbOFpRHCZ2XgxlKow%2Bi6sLOruGlAwzkZLRF0S8K2nkr%0AnMQWhZUGUAQlNtX1SqRRIg7eBaecpt8s%2FzskIvjQOktJvSzo2eCZ3E5llqY5%0Ay9LJkI0AtiyX6ZCNFc%2FyadZkPBlSUiN2UFsM0oaCpkk6YZwzPr1LxoLnYpQ9%0AUvJw%2BS6NEkqqS9jCWewM%2BA34Y6vgfr0q6C6EA4o4RpDhGWAfvYNtAPeRciaW%0ASgFifD6Plj0i0cf78jf5LP6u%2BCJ6Iw3Uy1unW%2FVGKq3d68KDDFDQ4Dug5Mp5%0AI8PftHjE%2B0nbsKdeKsDIVldN4wGRxuVn6s%2FqysEH%0A
+https://seatgeek.okta.com/app/zendesk/exk3fzswrrHUsak2A4x7/sso/saml?RelayState=https%3A%2F%2Fbroker.zendesk.com%2Ftickets&brand_id=83070&SAMLRequest=fZFLT8MwEITv%2FRWW707i9BmrSRW1QopUEGqBAzfHWWhUP4rXKYVfjxqoBBJw%0A3Z3R7H4zX5yMJkfw2DqbUx4ldFEM5iiNPoiyCzu7gZcOMJCT0RZFv8hp561w%0AElsUVhpAEZTYltdrkUaJOHgXnHKafrP875CI4EPrLCXVKqdng2fTbFbXjUzY%0AZJjN2EiNh2zGZcoyNU6aKUzqmqeUVIgdVBaDtCGnaZJOGOeMZ3fJWPCZGE0f%0AKXm4fJdGCSXlJWzpLHYG%2FBb8sVVwv1nndBfCAUUcI8jwDLCP3sE2gPtIORNL%0ApQAxPp9Hix6R6ON98Zt8Hn9XfBG9kQaq1a3TrXojpdbudelBBshp8B1QcuW8%0AkeFvWjzi%2FaRt2FMvFWBkq8um8YBI4%2BIz9Wd1xeAD%0A
+[url] - [code-200] - https://static.zdassets.com/auth/f851c3868cdfb74d1732ef5f467575e81e5ab119/v2/host-without-iframe.js
+https://broker.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://broker.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://ok11static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://broker.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://broker.zendesk.com/auth/v3/_next/
+https://broker.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://broker.zendesk.com/static/chunks/
+[url] - [code-200] - https://ok11static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok11static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+https://broker.zendesk.com/_error
+https://broker.zendesk.com/error
+https://broker.zendesk.com/mfa
+https://broker.zendesk.com/password/forgot
+https://broker.zendesk.com/register
+https://broker.zendesk.com/signin
+https://broker.zendesk.com/mfa/manage
+https://broker.zendesk.com/_app
+https://broker.zendesk.com/password/reset
+https://broker.zendesk.com/mfa/setup
+https://broker.zendesk.com/password/set
+https://broker.zendesk.com/sso_bypass
+[url] - [code-200] - https://ok11static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://broker.zendesk.com/mfa/required
+https://broker.zendesk.com/tsv
+https://broker.zendesk.com/access/token
+https://broker.zendesk.com/application/json
+https://broker.zendesk.com/a/b
+https://broker.zendesk.com/a/i
+https://broker.zendesk.com/
+https://broker.zendesk.com/YY/MM/DD
+https://broker.zendesk.com/YYYY/MM/DD
+https://broker.zendesk.com/404
+https://broker.zendesk.com/:path*
+https://broker.zendesk.com/auth/v3/_next/image
+https://broker.zendesk.com/_global-error
+https://broker.zendesk.com/_next/development/request-insights
+https://broker.zendesk.com/_next/
+https://broker.zendesk.com/index
+https://broker.zendesk.com/#?
+https://broker.zendesk.com/_next/image
+https://broker.zendesk.com/index/
+https://broker.zendesk.com/api/
+https://broker.zendesk.com/_not-found
+https://broker.zendesk.com/_document
+https://broker.zendesk.com/api
+https://broker.zendesk.com/_next
+https://broker.zendesk.com/500
+https://broker.zendesk.com/text/css
+https://broker.zendesk.com/text/partytown
+https://broker.zendesk.com/image/webp
+https://broker.zendesk.com/_next/data/
+https://broker.zendesk.com/text/plain
+https://broker.zendesk.com/next/router
+https://broker.zendesk.com/i18next/PATH_KEY
+https://broker.zendesk.com/fantasy-land/equals
+https://broker.zendesk.com/fantasy-land/filter
+https://broker.zendesk.com/public/locales
+https://broker.zendesk.com/fantasy-land/reduce
+https://broker.zendesk.com/fantasy-land/map

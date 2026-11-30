@@ -1,0 +1,4 @@
+https://udel.instructure.com/page_views/
+https://cas.nss.udel.edu/cas/login?service=https%3A%2F%2Fudel.instructure.com%2Flogin%2Fcas
+[url] - [code-200] - https://cas.nss.udel.edu/cas/js/cas.min.js
+[url] - [code-200] - https://cas.nss.udel.edu/cas/js/cas.js

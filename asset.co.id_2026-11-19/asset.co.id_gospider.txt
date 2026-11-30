@@ -1,0 +1,76 @@
+https://asset.co.id/joomla/administrator/
+https://asset.co.id/administrator/
+https://asset.co.id/api/
+https://asset.co.id/bin/
+https://asset.co.id/cache/
+https://asset.co.id/cli/
+https://asset.co.id/components/
+https://asset.co.id/includes/
+https://asset.co.id/installation/
+https://asset.co.id/language/
+https://asset.co.id/layouts/
+https://asset.co.id/libraries/
+https://asset.co.id/logs/
+https://asset.co.id/modules/
+https://asset.co.id/plugins/
+https://asset.co.id/tmp/
+https://asset.co.id
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/collapse.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/offcanvas.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/system/js/core.min.js?bea7b244e267b04087cedcf531f6fe827a8e101f
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/scrollspy.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/offcanvas.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/legacy/js/jquery-noconflict.min.js?04499b98c0305b16b373dff09fe79d1290976288
+[url] - [code-200] - https://asset.co.id/plugins/system/t3/base-bs3/bootstrap/js/bootstrap.js
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/alert.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/tab.js?5.1.3
+[url] - [code-200] - https://asset.co.id/templates/ja_company/js/owl-carousel/owl.carousel.js
+[url] - [code-200] - https://asset.co.id/templates/ja_company/js/script.js
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/modal.js?5.1.3
+[url] - [code-200] - https://asset.co.id/plugins/system/t3/base-bs3/js/script.js
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/collapse.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/alert.min.js?5.1.3
+
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/carousel.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/plugins/system/t3/base-bs3/js/jquery.tap.min.js
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/toast.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/scrollspy.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/popover.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/jquery/js/jquery.min.js?3.6.0
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/dropdown.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/dropdown.js?5.1.3
+[url] - [code-200] - https://asset.co.id/templates/ja_company/acm/slideshow/js/script.js
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/tab.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/button.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/carousel.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/modal.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/popover.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/system/js/core.js?bea7b244e267b04087cedcf531f6fe827a8e101f
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/bootstrap-es5.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/toast.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/legacy/js/jquery-noconflict.js?04499b98c0305b16b373dff09fe79d1290976288
+[url] - [code-200] - https://asset.co.id/plugins/system/t3/base-bs3/js/menu.js
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/button.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/system/js/keepalive-es5.js?95286f75736560d5dc4acd7d28fe156d95a15a9c
+[url] - [code-200] - https://asset.co.id/media/vendor/jquery/js/jquery.js?3.6.0
+[url] - [code-200] - https://asset.co.id/templates/ja_company/js/swiper/swiper.min.js
+[url] - [code-200] - https://asset.co.id/media/system/js/keepalive-es5.min.js?95286f75736560d5dc4acd7d28fe156d95a15a9c
+[url] - [code-200] - https://asset.co.id/media/plg_system_webauthn/js/login.min.js?0d0f601166dc7d436adda2b9ade2c680
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/bootstrap-es5.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/system/js/fields/validate.min.js?c2ee475c523b5f35d6904e791a2188057b01c368
+https://asset.co.id/index.php?format=feed&type=atom
+[url] - [code-200] - https://asset.co.id/media/templates/administrator/atum/js/template-es5.js?0d0f601166dc7d436adda2b9ade2c680
+[url] - [code-200] - https://asset.co.id/media/system/js/fields/validate.js?c2ee475c523b5f35d6904e791a2188057b01c368
+https://asset.co.id/index.php?format=feed&type=rss
+[url] - [code-200] - https://asset.co.id/media/system/js/fields/passwordview.js?bae2911b22f836c780af199d956a1b22c8604694
+[url] - [code-200] - https://asset.co.id/media/plg_system_webauthn/js/login.js?0d0f601166dc7d436adda2b9ade2c680
+[url] - [code-200] - https://asset.co.id/media/system/js/messages-es5.js?70b6651d6deab46dc8a25f03338f66f540cc62e2
+[url] - [code-200] - https://asset.co.id/media/system/js/keepalive.min.js?20ace83a13886af1b0b5f58386fd8adf33f586a3
+[url] - [code-200] - https://asset.co.id/media/templates/administrator/atum/js/template-es5.min.js?0d0f601166dc7d436adda2b9ade2c680
+[url] - [code-200] - https://asset.co.id/media/vendor/bootstrap/js/dom.min.js?5.1.3
+[url] - [code-200] - https://asset.co.id/media/mod_login/js/admin-login.min.js?0d0f601166dc7d436adda2b9ade2c680
+[url] - [code-200] - https://asset.co.id/media/mod_login/js/admin-login.js?0d0f601166dc7d436adda2b9ade2c680
+[url] - [code-200] - https://asset.co.id/media/system/js/messages.js?7425e8d1cb9e4f061d5e30271d6d99b085344117
+[url] - [code-200] - https://asset.co.id/media/system/js/fields/passwordview.min.js?bae2911b22f836c780af199d956a1b22c8604694
+[url] - [code-200] - https://asset.co.id/media/system/js/messages-es5.min.js?70b6651d6deab46dc8a25f03338f66f540cc62e2
+https://asset.co.id/index.php/kebijakan-privasi-pt-grg

@@ -1,0 +1,76 @@
+https://support.rapidfiretools.com/children
+https://support.rapidfiretools.com/groups
+https://support.rapidfiretools.com/organizations
+https://support.rapidfiretools.com/requests
+https://support.rapidfiretools.com/registration
+https://support.rapidfiretools.com/plans
+https://support.rapidfiretools.com/accounts
+https://support.rapidfiretools.com/account
+https://support.rapidfiretools.com/proxy
+https://support.rapidfiretools.com/rules
+https://support.rapidfiretools.com/tags
+https://support.rapidfiretools.com/ticket_fields
+https://support.rapidfiretools.com/reports
+https://support.rapidfiretools.com/search
+https://support.rapidfiretools.com/slas
+https://support.rapidfiretools.com/integrations
+https://support.rapidfiretools.com/users
+https://support.rapidfiretools.com/suspended_tickets
+https://support.rapidfiretools.com/events
+https://support.rapidfiretools.com/console
+https://support.rapidfiretools.com/requests/*/satisfaction/
+https://support.rapidfiretools.com/hc/activity
+https://support.rapidfiretools.com/hc/change_language/
+https://support.rapidfiretools.com/hc/communities/public/topics/*?*filter=
+https://support.rapidfiretools.com/hc/communities/public/questions$
+https://support.rapidfiretools.com/hc/communities/public/questions?*filter=
+https://support.rapidfiretools.com/hc/communities/public/questions/unanswered
+https://support.rapidfiretools.com/hc/*/signin
+https://support.rapidfiretools.com/hc/requests/
+https://support.rapidfiretools.com/hc/*/requests/
+https://support.rapidfiretools.com/hc/*/requests/new
+https://support.rapidfiretools.com/hc/*/search
+https://support.rapidfiretools.com/api/v2/help_center/*/articles/*/stats/view
+https://support.rapidfiretools.com/api/v2/help_center/community/posts/*/stats/view
+https://support.rapidfiretools.com/access/normal
+https://support.rapidfiretools.com/access/sso_bypass
+https://support.rapidfiretools.com/access/unauthenticated
+https://support.rapidfiretools.com/theming
+https://support.rapidfiretools.com/knowledge
+https://support.rapidfiretools.com/access/
+https://support.rapidfiretools.com/auth/
+https://support.rapidfiretools.com/cdn-cgi/
+https://support.rapidfiretools.com/tickets
+https://support.rapidfiretools.com
+https://support.rapidfiretools.com/agent/admin/ticket_fields
+https://one.kaseya.com/helpdesk?brand_id=360002704172&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2Ftags&timestamp=1795118329
+https://support.rapidfiretools.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fkaseya.zendesk.com&auth_origin=360002704172%2Ctrue%2Ctrue&brand_id=360002704172&locale=1&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2F&theme=hc
+https://one.kaseya.com/helpdesk?brand_id=360002704172&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2Fusers&timestamp=1795118330
+https://one.kaseya.com/helpdesk?brand_id=360002704172&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2Forganizations&timestamp=1795118328
+https://one.kaseya.com/helpdesk?brand_id=360002704172&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2Frules&timestamp=1795118328
+https://one.kaseya.com/helpdesk?brand_id=360002704172&locale_id=1&return_to=https%3A%2F%2Fsupport.rapidfiretools.com&timestamp=1795118330
+https://one.kaseya.com/helpdesk?brand_id=360002704172&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2Fsuspended_tickets&timestamp=1795118330
+https://one.kaseya.com/helpdesk?brand_id=360002704172&locale_id=1&return_to=https%3A%2F%2Fsupport.rapidfiretools.com%2Ftheming&timestamp=1795118330
+[url] - [code-200] - https://one.kaseya.com/polyfills-TKX23P4F.js
+[url] - [code-200] - https://one.kaseya.com/main-X6DOVCLO.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.rapidfiretools.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://support.rapidfiretools.com/tsv
+https://support.rapidfiretools.com/auth/v3/_next/
+https://support.rapidfiretools.com/error
+https://support.rapidfiretools.com/signin
+https://support.rapidfiretools.com/_error
+https://support.rapidfiretools.com/mfa/manage
+https://support.rapidfiretools.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.rapidfiretools.com/mfa
+https://support.rapidfiretools.com/static/chunks/
+https://support.rapidfiretools.com/access/token
+https://support.rapidfiretools.com/mfa/required

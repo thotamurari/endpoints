@@ -1,0 +1,21 @@
+https://pad.documentfoundation.org/
+https://pad.documentfoundation.org/manifest.json
+https://pad.documentfoundation.org/favicon.ico
+https://pad.documentfoundation.org/locales.json
+https://pad.documentfoundation.org/static/skins/colibris/index.css?v=a10266fe
+https://www.documentfoundation.org/imprint
+https://www.documentfoundation.org/privacy
+https://pad.documentfoundation.org/indexBootstrap-kdsd82LluMs.min.js
+https://pad.documentfoundation.org/static/skins/colibris/index.js?v=a10266fe
+https://pad.documentfoundation.org/javascript
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4 text-gray-400"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock w-3 h-3"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users w-3 h-3"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+https://pad.documentfoundation.org/static/js/vendors/jquery-3.0.0.min.js
+http://www.jclark.com/xml/copying.txt
+https://pad.documentfoundation.org/static/js/vendors/jquery.js
+https://pad.documentfoundation.org/static/js/vendors/html10n.js
+https://pad.documentfoundation.org/static/js/vendors/l10n.js
+http://www.apache.org/licenses/LICENSE-2.0
+https://pad.documentfoundation.org/static/js/vendors/socket.io.js
+https://pad.documentfoundation.org/static/js/require-kernel.js

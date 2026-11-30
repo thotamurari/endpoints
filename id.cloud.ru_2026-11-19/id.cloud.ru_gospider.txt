@@ -1,0 +1,14 @@
+https://id.cloud.ru
+https://id.cloud.ru/manifest.json
+[url] - [code-200] - https://id.cloud.ru/js/main.c310194a0c31a86ca458.js
+
+[url] - [code-200] - https://id.cloud.ru/js/preload.a4344f6d94eb227d219b.js
+https://id.cloud.ru/js/text/css
+[url] - [code-200] - https://id.cloud.ru/config/config.json
+https://id.cloud.ru/api/v1/theme
+https://id.cloud.ru/login-methods
+https://id.cloud.ru/configure-email
+https://id.cloud.ru/api/v1/login/preferences
+https://id.cloud.ru/api/v1/login/state
+https://id.cloud.ru/api/v1/login/methods
+https://id.cloud.ru/js/image/webp

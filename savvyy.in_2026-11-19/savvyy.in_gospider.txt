@@ -1,0 +1,142 @@
+https://savvyy.in/
+https://savvyy.in/products/account
+https://savvyy.in/products/orders
+https://savvyy.in/products/checkout
+https://savvyy.in/*/products/account
+https://savvyy.in/*/products/orders
+https://savvyy.in/*/products/checkout
+https://savvyy.in/collections/account
+https://savvyy.in/collections/orders
+https://savvyy.in/collections/checkout
+https://savvyy.in/*/collections/account
+https://savvyy.in/*/collections/orders
+https://savvyy.in/*/collections/checkout
+https://savvyy.in/pages/checkout
+https://savvyy.in/*/pages/checkout
+https://savvyy.in/blogs/*account
+https://savvyy.in/blogs/*orders
+https://savvyy.in/blogs/*checkout
+https://savvyy.in/*/blogs/*account
+https://savvyy.in/*/blogs/*orders
+https://savvyy.in/*/blogs/*checkout
+https://savvyy.in/admin
+https://savvyy.in/cart/
+https://savvyy.in/*/cart/
+https://savvyy.in/checkout
+https://savvyy.in/*/checkout
+https://savvyy.in/checkouts/
+https://savvyy.in/*/checkouts/
+https://savvyy.in/orders
+https://savvyy.in/*/orders
+https://savvyy.in/account/login
+https://savvyy.in/*/account/login
+https://savvyy.in/account
+https://savvyy.in/*/account
+https://savvyy.in/53771927717
+https://savvyy.in/cdn/wpm/*.js
+https://savvyy.in/services
+https://savvyy.in/sf_*
+https://savvyy.in/.well-known/shopify/monorail
+https://savvyy.in/cart.js
+https://savvyy.in/*/cart.js
+https://savvyy.in/recommendations/products
+https://savvyy.in/*/recommendations/products
+https://savvyy.in/collections/*sort_by*
+https://savvyy.in/*/collections/*sort_by*
+https://savvyy.in/collections/*+*
+https://savvyy.in/collections/*%2B*
+https://savvyy.in/collections/*%2b*
+https://savvyy.in/*/collections/*+*
+https://savvyy.in/*/collections/*%2B*
+https://savvyy.in/*/collections/*%2b*
+https://savvyy.in/collections/*filter*&*filter*
+https://savvyy.in/*/collections/*filter*&*filter*
+https://savvyy.in/blogs/*+*
+https://savvyy.in/blogs/*%2B*
+https://savvyy.in/blogs/*%2b*
+https://savvyy.in/*/blogs/*+*
+https://savvyy.in/*/blogs/*%2B*
+https://savvyy.in/*/blogs/*%2b*
+https://savvyy.in/*?*ls=*&ls=*
+https://savvyy.in/*?*ls%3*ls%3*
+https://savvyy.in/*?*oseid=*
+https://savvyy.in/*?*preview_theme_id=*
+https://savvyy.in/*?*preview_script_id=*
+https://savvyy.in/products/
+https://savvyy.in/*/products/
+https://savvyy.in/collections/
+https://savvyy.in/*/collections/
+https://savvyy.in/pages/
+https://savvyy.in/*/pages/
+https://savvyy.in/blogs/
+https://savvyy.in/*/blogs/
+https://savvyy.in/cdn/shop/t/213/assets/focus.js?v=60436577539430446401780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/quick-add.js?v=114575661933533593881780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/overflow-list.js?v=46858356770684902511780462308
+https://savvyy.in/cdn/shop/t/213/assets/section-renderer.js?v=123311117485513785771780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/view-transitions.js?v=7106414069516106341780462308
+https://savvyy.in/cdn/shop/t/213/assets/scrolling.js?v=162288454571026455011780462309
+https://savvyy.in/cdn/shop/t/213/assets/morph.js?v=104045809772310330131780462308
+https://savvyy.in/.well-known/ucp
+https://savvyy.in/cdn/shop/t/213/assets/section-hydration.js?v=108434990705342316311780462308
+https://savvyy.in/cdn/shop/t/213/assets/events.js?v=1118589085892804011780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/variant-picker.js?v=24924540959574313291780462308
+https://savvyy.in/cdn/shop/t/213/assets/utilities.js?v=28506172887375975941780462308
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/popover-polyfill.js?v=119029313658895111201780462308
+https://savvyy.in/cdn/shop/t/213/assets/component.js?v=184240237101443119871780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/dialog.js?v=150888536568694194021780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/product-form.js?v=142170751179338062901780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/product-inventory.js?v=81520546963552472391780462308
+https://savvyy.in/cdn/shop/t/213/assets/recently-viewed-products.js?v=94729125001750262651780462309
+
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/cart-discount.js?v=107077853990124422021780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/product-card.js?v=28695665944407642501780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/swatch-navigate.js?v=156955076593453984191781608141
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/video-background.js?v=25237992823806706551780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/floating-panel.js?v=151277338116891310371780462308
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/fly-to-cart.js?v=48483246440248933081780462308
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/auto-close-details.js?v=58350291535404441581780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/accordion-custom.js?v=97588419883090888471780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/volume-pricing.js?v=15442793518842484731780462308
+https://savvyy.in/cart
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/volume-pricing-info.js?v=94479640769665442661780462308
+[url] - [code-200] - https://savvyy.in/checkouts/internal/preloads.js?locale=en-IN
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/anchored-popover.js?v=95953304814728754461780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/price-per-item.js?v=144512917617120124431780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/product-sku.js?v=121804655373531320511780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/show-more.js?v=94563802205717136101780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/rte-formatter.js?v=40306132146590816021780462309
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/component-quantity-selector.js?v=67906657287482036641780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/component-cart-items.js?v=165440327125931659001780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/slideshow.js?v=168726587398279102001780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/predictive-search.js?v=149240552485540508541780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/savvyy-search-drawer.js?v=142259913171496469461781594443
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/wishlist.js?v=129492961590635436811780566156
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/component-cart-quantity-selector.js?v=105130809908858639751780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/product-title-truncation.js?v=81744426891537421781780462309
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/media.js?v=37825095869491791421780462308
+[url] - [code-200] - https://savvyy.in/cdn/shop/t/213/assets/product-price.js?v=83480980452100801711780462308
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+https://youtube.com/@savvyy_in?si=NDtpwESOiuXE4f5u
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f3f1-cf4e-7650-a7a3-0154fe9d143e/judgeme-868/assets/loader.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1cf0d-a602-707f-b687-51871cfd3a1f/form-builder-by-hulkapps-85/assets/form-builder-script.js
+[url] - [code-200] - https://pdp.gokwik.co/merchant-integration/build/merchant.integration.js?v4
+https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsavvyy.in%2F&is_from_rle
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fsavvyy.in
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.BV_lN6fH.js
+https://www.snapchat.com/@savvyy.in?sh
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.hK5_HL50.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.t3ZLRUVn.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.Co-g2_m6.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.DCLcgI9-.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.BP0P6gRk.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.B_HnVFTo.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://savvyy.in/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.CkD8jKU1.js

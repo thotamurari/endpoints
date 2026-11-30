@@ -1,0 +1,5 @@
+https://auditboardsarboxtool.accenture.com/sitemap.xml
+https://auditboardsarboxtool.accenture.com/
+https://auditboardsarboxtool.accenture.com/robots.txt
+[ HTML comment ] <!-- include logo image base64 in index.html so it's always loaded --> in https://accenture1.auditboardapp.com/
+[ HTML comment ] <!-- Must stay after the boot script: setupWebMcp reads globalConfig for the mode. --> in https://accenture1.auditboardapp.com/

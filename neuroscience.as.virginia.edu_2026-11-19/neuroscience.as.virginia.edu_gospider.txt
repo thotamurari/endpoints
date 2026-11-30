@@ -1,0 +1,166 @@
+https://neuroscience.as.virginia.edu/core/*.css$
+https://neuroscience.as.virginia.edu/core/*.css?
+https://neuroscience.as.virginia.edu/core/*.js$
+https://neuroscience.as.virginia.edu/core/*.js?
+https://neuroscience.as.virginia.edu/core/*.avif
+https://neuroscience.as.virginia.edu/core/*.gif
+https://neuroscience.as.virginia.edu/core/*.jpg
+https://neuroscience.as.virginia.edu/core/*.jpeg
+https://neuroscience.as.virginia.edu/core/*.png
+https://neuroscience.as.virginia.edu/core/*.svg
+https://neuroscience.as.virginia.edu/core/*.webp
+https://neuroscience.as.virginia.edu/profiles/*.css$
+https://neuroscience.as.virginia.edu/profiles/*.css?
+https://neuroscience.as.virginia.edu/profiles/*.js$
+https://neuroscience.as.virginia.edu/profiles/*.js?
+https://neuroscience.as.virginia.edu/profiles/*.avif
+https://neuroscience.as.virginia.edu/profiles/*.gif
+https://neuroscience.as.virginia.edu/profiles/*.jpg
+https://neuroscience.as.virginia.edu/profiles/*.jpeg
+https://neuroscience.as.virginia.edu/profiles/*.png
+https://neuroscience.as.virginia.edu/profiles/*.svg
+https://neuroscience.as.virginia.edu/profiles/*.webp
+https://neuroscience.as.virginia.edu/core/
+https://neuroscience.as.virginia.edu/profiles/
+https://neuroscience.as.virginia.edu/README.md
+https://neuroscience.as.virginia.edu/composer/Metapackage/README.txt
+https://neuroscience.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://neuroscience.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://neuroscience.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://neuroscience.as.virginia.edu/composer/Template/README.txt
+https://neuroscience.as.virginia.edu/modules/README.txt
+https://neuroscience.as.virginia.edu/sites/README.txt
+https://neuroscience.as.virginia.edu/themes/README.txt
+https://neuroscience.as.virginia.edu/admin/
+https://neuroscience.as.virginia.edu/comment/reply/
+https://neuroscience.as.virginia.edu/filter/tips
+https://neuroscience.as.virginia.edu/node/add/
+https://neuroscience.as.virginia.edu/search/
+https://neuroscience.as.virginia.edu/search?
+https://neuroscience.as.virginia.edu/user/register
+https://neuroscience.as.virginia.edu/user/password
+https://neuroscience.as.virginia.edu/user/login
+https://neuroscience.as.virginia.edu/user/logout
+https://neuroscience.as.virginia.edu/media/oembed
+https://neuroscience.as.virginia.edu/*/media/oembed
+https://neuroscience.as.virginia.edu/index.php/admin/
+https://neuroscience.as.virginia.edu/index.php/comment/reply/
+https://neuroscience.as.virginia.edu/index.php/filter/tips
+https://neuroscience.as.virginia.edu/index.php/node/add/
+https://neuroscience.as.virginia.edu/index.php/search/
+https://neuroscience.as.virginia.edu/index.php/search?
+https://neuroscience.as.virginia.edu/index.php/user/password
+https://neuroscience.as.virginia.edu/index.php/user/register
+https://neuroscience.as.virginia.edu/index.php/user/login
+https://neuroscience.as.virginia.edu/index.php/user/logout
+https://neuroscience.as.virginia.edu/index.php/media/oembed
+https://neuroscience.as.virginia.edu/index.php/*/media/oembed
+https://neuroscience.as.virginia.edu
+https://neuroscience.as.virginia.edu/
+https://neuroscience.as.virginia.edu/search/node
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.dom.umd.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/dist/js/init.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/dist/js/sticky.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/dist/js/messages.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/themes/claro/js/ajax.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/gin_login/dist/js/wallpaper.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/dist/js/accent.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/themes/claro/js/messages.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/dist/js/tooltip.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.core.umd.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/google_tag/js/gtm.js
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/drupal-superfish/supposition.js?toly79
+https://neuroscience.as.virginia.edu/leadership
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/sites/uva-as-neuroscience/files/asset_injector/js/quick_js-f26b05afc7f7093d1fcd32b498ff25fb.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/drupal-superfish/supersubs.js?toly79
+https://neuroscience.as.virginia.edu/about
+https://neuroscience.as.virginia.edu/people
+https://neuroscience.as.virginia.edu/about-the-major
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/undergraduate-research-advisors
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/symposiums
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/drupal-superfish/superfish.js?toly79
+https://neuroscience.as.virginia.edu/computational-neuroscience
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/graduate-track
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/cellular-neuroscience
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/drupal-superfish/jquery.hoverIntent.minified.js?toly79
+https://neuroscience.as.virginia.edu/declare
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/custom/neuroscience_theme/lib/js/app.js?v=1.x
+[url] - [code-200] - https://neuroscience.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/superfish/js/superfish.js?v=2.0
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/neuro-technology-therapeutics
+https://neuroscience.as.virginia.edu/development-plasticity
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/position.js?v=11.4.11
+https://neuroscience.as.virginia.edu/first-year-curriculum
+https://neuroscience.as.virginia.edu/about-pfn-graduate-track
+https://neuroscience.as.virginia.edu/course-offerings
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/drupal-superfish/sfsmallscreen.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?toly79
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/uva-parents-program-awards-nu-rho-psi-2026-27-grant
+https://neuroscience.as.virginia.edu/accolades
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+https://neuroscience.as.virginia.edu/research
+[url] - [code-200] - https://neuroscience.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+https://neuroscience.as.virginia.edu/financial-assistance
+https://neuroscience.as.virginia.edu/vision-2026-brings-leading-vision-neuroscientists-charlottesville
+https://neuroscience.as.virginia.edu/human-neuroscience
+https://neuroscience.as.virginia.edu/undergraduate-research
+[url] - [code-200] - https://neuroscience.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+https://neuroscience.as.virginia.edu/publications-majors
+https://neuroscience.as.virginia.edu/learn-more-about-neuroscience-distinguished-majors-program-upcoming-town-hall
+https://neuroscience.as.virginia.edu/fozdar
+https://neuroscience.as.virginia.edu/requirements
+https://neuroscience.as.virginia.edu/systems-neuroscience
+https://neuroscience.as.virginia.edu/neurodegeneration-aging
+https://neuroscience.as.virginia.edu/graduation-information
+https://neuroscience.as.virginia.edu/undergraduate-major
+https://neuroscience.as.virginia.edu/news
+https://neuroscience.as.virginia.edu/search/node/help
+https://neuroscience.as.virginia.edu/application-instructions
+https://neuroscience.as.virginia.edu/graduate-program-timeline
+https://neuroscience.as.virginia.edu/vision
+https://neuroscience.as.virginia.edu/nu-rho-psi-uva-brings-brain-science-charlottesville-community
+https://neuroscience.as.virginia.edu/neurogenomics

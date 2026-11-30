@@ -1,0 +1,111 @@
+https://identitysupport.dfinity.org/children
+https://identitysupport.dfinity.org/groups
+https://identitysupport.dfinity.org/organizations
+https://identitysupport.dfinity.org/requests
+https://identitysupport.dfinity.org/registration
+https://identitysupport.dfinity.org/plans
+https://identitysupport.dfinity.org/accounts
+https://identitysupport.dfinity.org/account
+https://identitysupport.dfinity.org/proxy
+https://identitysupport.dfinity.org/rules
+https://identitysupport.dfinity.org/tags
+https://identitysupport.dfinity.org/ticket_fields
+https://identitysupport.dfinity.org/reports
+https://identitysupport.dfinity.org/search
+https://identitysupport.dfinity.org/slas
+https://identitysupport.dfinity.org/integrations
+https://identitysupport.dfinity.org/users
+https://identitysupport.dfinity.org/suspended_tickets
+https://identitysupport.dfinity.org/events
+https://identitysupport.dfinity.org/console
+https://identitysupport.dfinity.org/requests/*/satisfaction/
+https://identitysupport.dfinity.org/hc/activity
+https://identitysupport.dfinity.org/hc/change_language/
+https://identitysupport.dfinity.org/hc/communities/public/topics/*?*filter=
+https://identitysupport.dfinity.org/hc/communities/public/questions$
+https://identitysupport.dfinity.org/hc/communities/public/questions?*filter=
+https://identitysupport.dfinity.org/hc/communities/public/questions/unanswered
+https://identitysupport.dfinity.org/hc/*/signin
+https://identitysupport.dfinity.org/hc/requests/
+https://identitysupport.dfinity.org/hc/*/requests/
+https://identitysupport.dfinity.org/hc/*/requests/new
+https://identitysupport.dfinity.org/hc/*/search
+https://identitysupport.dfinity.org/api/v2/help_center/*/articles/*/stats/view
+https://identitysupport.dfinity.org/api/v2/help_center/community/posts/*/stats/view
+https://identitysupport.dfinity.org/access/normal
+https://identitysupport.dfinity.org/access/sso_bypass
+https://identitysupport.dfinity.org/access/unauthenticated
+https://identitysupport.dfinity.org/theming
+https://identitysupport.dfinity.org/knowledge
+https://identitysupport.dfinity.org/access/
+https://identitysupport.dfinity.org/auth/
+https://identitysupport.dfinity.org/cdn-cgi/
+https://identitysupport.dfinity.org/tickets
+https://identitysupport.dfinity.org
+https://identitysupport.dfinity.org/auth/v3/signin?role=end_user
+https://identitysupport.dfinity.org/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdfinity.zendesk.com&auth_origin=15391226444692%2Ctrue%2Ctrue&brand_id=15391226444692&locale=1&return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2F&theme=hc
+https://dfinity.okta.com/app/zendesk/exk1fmy7iy7t5RBpi357/sso/saml?RelayState=https%3A%2F%2Fidentitysupport.dfinity.org%2Ftickets&brand_id=15391226444692&SAMLRequest=fZFPT8JAEMXvfIrN3rftloKwoSUNxKQJGgPqwdu6HcLG%2FYM7WwQ%2FvaFqgge5%0Azrxf3sx7s%2FnRGnKAgNq7kvIko%2FNqMENpzV7UXdy5Nbx3gJEcrXEo%2BkVJu%2BCE%0Al6hROGkBRVRiU9%2BtRJ5kYh989MobeoFcJyQihKi9o6RZlvQMBDbhMgO4GbPt%0A8HXCCjWdMDmaSDYcFRIKUNl01FLSIHbQOIzSxZLmWT5mnDM%2BfeSF4LnIxy%2BU%0APP9%2BlycZJfWv2cI77CyEDYSDVvC0XpV0F%2BMeRZq2W%2B10PCWf4FrAt0R5m0ql%0AADE9X0erPiHRu4fqCjVLL4U%2Fud5LC83ywRutTqQ2xn8sAsgIJY2hA0pufbAy%0A%2Fp8ZT3g%2F0S3b9lIBVmpTt20ARJpW365%2FC6wGXw%3D%3D%0A
+https://identitysupport.dfinity.org/agent/admin/ticket_fields
+https://identitysupport.dfinity.org/auth/v3/signin?brand_id=15391226444692&return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2Ftheming&role=end_user
+https://support.dfinity.org/auth/v3/signin?return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2Ftags&role=end_user
+https://support.dfinity.org/auth/v3/signin?return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2Frules&role=end_user
+https://identitysupport.dfinity.org/hc/favicon
+https://dfinity.okta.com/app/zendesk/exk1fmy7iy7t5RBpi357/sso/saml?RelayState=https%3A%2F%2Fidentitysupport.dfinity.org%2Freports&brand_id=15391226444692&SAMLRequest=fZFPT8JAEMXvfIrN3rftViR0Q0saiEkTNAbUg7dlOw0b9w%2FubBH89IaqCR7k%0AOvN%2BeTPvzeZHa8gBAmrvSsqTjM6r0QylNXtR93Hn1vDeA0ZytMahGBYl7YMT%0AXqJG4aQFFFGJTX2%2FEnmSiX3w0Stv6AVynZCIEKL2jpJmWdIzEJiE7aQbF8Cm%0AXTZl4wncMpllU1bccKW2WyiKVlHSIPbQOIzSxZLmWT5hnDNePPGx4LnIJ6%2BU%0AvPx%2BlycZJfWv2cI77C2EDYSDVvC8XpV0F%2BMeRZq2nXY6npJPcC3gW6K8TaVS%0AgJier6PVkJAY3EN1hZqll8KfXB%2BkhWb56I1WJ1Ib4z8WAWSEksbQAyV3PlgZ%0A%2F8%2BMJ3yY6JZ1g1SAldrUbRsAkabVt%2BvfAqvRFw%3D%3D%0A
+https://support.dfinity.org/auth/v3/signin?return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2Fsuspended_tickets&role=end_user
+https://support.dfinity.org/auth/v3/signin?return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2Forganizations&role=end_user
+https://support.dfinity.org/auth/v3/signin?return_to=https%3A%2F%2Fidentitysupport.dfinity.org%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://identitysupport.dfinity.org/hc
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://identitysupport.dfinity.org/auth/v3/password/forgot?brand_id=15391226444692&return_to=null&locale=en-us
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://identitysupport.dfinity.org/auth/v3/register?brand_id=15391226444692&return_to=null&locale=en-us
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://identitysupport.dfinity.org/auth/v3/_next/
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.dfinity.org/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://identitysupport.dfinity.org/auth/v3/_next/image
+https://identitysupport.dfinity.org/auth/v3/signin
+https://identitysupport.dfinity.org/mobile/redirect
+https://identitysupport.dfinity.org/auth/v3/api/v1/login/magic
+https://identitysupport.dfinity.org/access/login
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+https://identitysupport.dfinity.org/auth/v3/password/forgot
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://identitysupport.dfinity.org/api/v2/users/me.json
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://identitysupport.dfinity.org/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://identitysupport.dfinity.org/mobile/switcher?is_mobile=false
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://identitysupport.dfinity.org/
+https://identitysupport.dfinity.org/auth/v3/register
+https://identitysupport.dfinity.org/auth/v3/api/v1/password/forgot
+https://identitysupport.dfinity.org/password/validate_password
+https://identitysupport.dfinity.org/500
+https://identitysupport.dfinity.org/404
+https://identitysupport.dfinity.org/#?
+https://identitysupport.dfinity.org/_next/image

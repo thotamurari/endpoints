@@ -1,0 +1,41 @@
+https://civil.com.ar/wp-login
+https://civil.com.ar/wp-admin
+https://wp-includes/
+https://civil.com.ar/*/feed/
+https://civil.com.ar/*/trackback/
+https://civil.com.ar/*/attachment/
+https://civil.com.ar/author/
+https://civil.com.ar/*/page/
+https://civil.com.ar/tag/*/page/
+https://civil.com.ar/tag/*/feed/
+https://civil.com.ar/page/
+https://civil.com.ar/comments/
+https://civil.com.ar/xmlrpc.php
+https://civil.com.ar/*?s=
+https://civil.com.ar/*/*/*/feed.xml
+https://civil.com.ar/?attachment_id*
+https://civil.com.ar/
+https://civil.com.ar
+https://www.piana.com.ar/wp-login.php?redirect_to=https%3A%2F%2Fcivil.com.ar%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.piana.com.ar/wp-admin/js/user-profile.min.js?ver=6.1.17
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.9
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.6.1
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2
+[url] - [code-200] - https://www.piana.com.ar/wp-admin/js/password-strength-meter.min.js?ver=6.1.17
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/jquery/jquery.js?ver=3.6.1
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.piana.com.ar/wp-admin/js/user-profile.js?ver=6.1.17
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.9
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.3.2
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/hooks.min.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/i18n.min.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/wp-util.js?ver=6.1.17
+[url] - [code-200] - https://www.piana.com.ar/wp-admin/js/password-strength-meter.js?ver=6.1.17
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/i18n.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/underscore.js?ver=1.13.4
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/underscore.min.js?ver=1.13.4
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/hooks.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/wp-util.min.js?ver=6.1.17
+[url] - [code-200] - https://www.piana.com.ar/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0

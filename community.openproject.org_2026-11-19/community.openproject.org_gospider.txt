@@ -1,0 +1,12 @@
+https://community.openproject.org/projects/*/repository
+https://community.openproject.org/projects/*/work_packages
+https://community.openproject.org/projects/*/activity
+https://community.openproject.org/projects/*/search
+https://community.openproject.org/activities
+https://community.openproject.org/activity
+https://community.openproject.org/search
+https://community.openproject.org/project_queries/configure_view_modal
+https://community.openproject.org/projects?*columns=
+https://community.openproject.org/projects?*sortBy=
+https://community.openproject.org/projects?*per_page=
+https://community.openproject.org

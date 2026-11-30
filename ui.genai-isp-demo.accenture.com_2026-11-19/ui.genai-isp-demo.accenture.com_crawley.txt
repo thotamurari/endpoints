@@ -1,0 +1,8 @@
+https://ui.genai-isp-demo.accenture.com/resources/yvick/login/keycloak.v2/img/favicon.ico
+https://ui.genai-isp-demo.accenture.com/resources/yvick/common/keycloak/vendor/patternfly-v5/patternfly.min.css
+https://ui.genai-isp-demo.accenture.com/resources/yvick/common/keycloak/vendor/patternfly-v5/patternfly-addons.css
+https://ui.genai-isp-demo.accenture.com/resources/yvick/login/keycloak.v2/css/styles.css
+https://ui.genai-isp-demo.accenture.com/resources/yvick/common/keycloak/vendor/rfc4648/rfc4648.js
+https://ui.genai-isp-demo.accenture.com/resources/yvick/login/keycloak.v2/js/passwordVisibility.js
+https://ui.genai-isp-demo.accenture.com/resources/yvick/login/keycloak.v2/js/authChecker.js
+https://ui.genai-isp-demo.accenture.com/realms/RFPDemo/login-actions/restart?client_id=rfpsynthesisdemo-oauth-server-ui&skip_logout=true

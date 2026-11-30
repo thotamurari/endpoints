@@ -1,0 +1,78 @@
+https://shoppers.help.route.com/children
+https://shoppers.help.route.com/groups
+https://shoppers.help.route.com/organizations
+https://shoppers.help.route.com/requests
+https://shoppers.help.route.com/registration
+https://shoppers.help.route.com/plans
+https://shoppers.help.route.com/accounts
+https://shoppers.help.route.com/account
+https://shoppers.help.route.com/proxy
+https://shoppers.help.route.com/rules
+https://shoppers.help.route.com/tags
+https://shoppers.help.route.com/ticket_fields
+https://shoppers.help.route.com/reports
+https://shoppers.help.route.com/search
+https://shoppers.help.route.com/slas
+https://shoppers.help.route.com/integrations
+https://shoppers.help.route.com/users
+https://shoppers.help.route.com/suspended_tickets
+https://shoppers.help.route.com/events
+https://shoppers.help.route.com/console
+https://shoppers.help.route.com/requests/*/satisfaction/
+https://shoppers.help.route.com/hc/activity
+https://shoppers.help.route.com/hc/change_language/
+https://shoppers.help.route.com/hc/communities/public/topics/*?*filter=
+https://shoppers.help.route.com/hc/communities/public/questions$
+https://shoppers.help.route.com/hc/communities/public/questions?*filter=
+https://shoppers.help.route.com/hc/communities/public/questions/unanswered
+https://shoppers.help.route.com/hc/*/signin
+https://shoppers.help.route.com/hc/requests/
+https://shoppers.help.route.com/hc/*/requests/
+https://shoppers.help.route.com/hc/*/requests/new
+https://shoppers.help.route.com/hc/*/search
+https://shoppers.help.route.com/api/v2/help_center/*/articles/*/stats/view
+https://shoppers.help.route.com/api/v2/help_center/community/posts/*/stats/view
+https://shoppers.help.route.com/access/normal
+https://shoppers.help.route.com/access/sso_bypass
+https://shoppers.help.route.com/access/unauthenticated
+https://shoppers.help.route.com/theming
+https://shoppers.help.route.com/knowledge
+https://shoppers.help.route.com/access/
+https://shoppers.help.route.com/auth/
+https://shoppers.help.route.com/cdn-cgi/
+https://shoppers.help.route.com/tickets
+https://shoppers.help.route.com/hc/en-us
+https://shoppers.help.route.com/agent/admin/ticket_fields
+https://shoppers.help.route.com/auth/v3/signin?role=end_user
+https://shoppers.help.route.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Frouteapphelp.zendesk.com&auth_origin=5847318620695%2Ctrue%2Ctrue&brand_id=5847318620695&locale=1&return_to=https%3A%2F%2Fshoppers.help.route.com%2F&theme=hc
+https://merchants.help.route.com/auth/v3/signin?return_to=https%3A%2F%2Fshoppers.help.route.com%2Fusers&role=end_user
+https://shoppers.help.route.com/auth/v3/signin?brand_id=5847318620695&return_to=https%3A%2F%2Fshoppers.help.route.com%2Ftheming&role=end_user
+https://shoppers.help.route.com/auth/v3/signin?brand_id=5847318620695&locale=en-us&return_to=https%3A%2F%2Fshoppers.help.route.com%2Fhc%2Fen-us%2Frequests&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://merchants.help.route.com/auth/v3/signin?return_to=https%3A%2F%2Fshoppers.help.route.com%2Frules&role=end_user
+https://merchants.help.route.com/auth/v3/signin?return_to=https%3A%2F%2Fshoppers.help.route.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://merchants.help.route.com/auth/v3/signin?return_to=https%3A%2F%2Fshoppers.help.route.com%2Fsuspended_tickets&role=end_user
+https://merchants.help.route.com/auth/v3/signin?return_to=https%3A%2F%2Fshoppers.help.route.com%2Forganizations&role=end_user
+https://shoppers.help.route.com/hc/theming_assets/01HZPKCG1F4BQKSSA8AGR10WBZ
+https://route.okta.com/app/zendesk/exk3i0oekm6Z9M3tC697/sso/saml?RelayState=https%3A%2F%2Fshoppers.help.route.com%2Ftickets&brand_id=5847318620695&SAMLRequest=hZFLT8MwEITv%2FRWW707iNPRhNamiVkiRCkItcODmOFs1wo%2FgdUrh16MGkMoB%0AuO7Op5mdXSxPRpMjeGydzSmPErosRguURnei7MPBbuGlBwzkZLRFMSxy2nsr%0AnMQWhZUGUAQlduXNRqRRIjrvglNO0wvkb0Iigg%2Bts5RU65yeAc9gKqcwgYyN%0AUzlhWXpVs5pPFZtDktXJLEn3s5qSCrGHymKQNuQ0TdIJ45zx%2BT2fiSwTY%2F5E%0AyeP3dWmUUFJ%2Bm62cxd6A34E%2FtgoetpucHkLoUMSxd30A2XUH0F30DrYBfI6U%0AM7FUChDjc0RaDDWJIYIv%2FkMX8aX6q%2BFbaaBa3zndqjdSau1eVx5kgJwG3wMl%0A184bGX5vj0d8mLQN2w9SAUa2umwaD4g0Lj5df76yGH0A%0A
+https://route.okta.com/app/zendesk/exk3i0oekm6Z9M3tC697/sso/saml?RelayState=https%3A%2F%2Fshoppers.help.route.com%2Freports&brand_id=5847318620695&SAMLRequest=hZHNTsMwEITvPIXlu5M4CbSxmlRRK6RIBaEWOHBznUWN8E%2FwOqXw9KiBSuUA%0AXHfn08zOzuYHo8kePHbOlpRHCZ1XFzOURveiHsLOruF1AAzkYLRFMS5KOngr%0AnMQOhZUGUAQlNvXNSqRRInrvglNO0zPkb0Iigg%2Bds5Q0y5IeAc%2B2xbTYqoyz%0AXF0qlrfZlBXtJGGTdJvnWaIKKSUlDeIAjcUgbShpmqRXjHPGi3s%2BFXkusuSJ%0AksfTdWmUUFKfzBbO4mDAb8DvOwUP61VJdyH0KOLYuyGA7Psd6D76ANsCvkTK%0AmVgqBYjxMSKtxprEGMFX%2F6Gz%2BFz93fCtNNAs75zu1DuptXZvCw8yQEmDH4CS%0Aa%2BeNDL%2B3xyM%2BTrqWPY9SAUZ2um5bD4g0rr5cf76yuvgE%0A
+https://shoppers.help.route.com/hc/theming_assets/01HZPKCFMAMPPKWPWCB1DX2YQJ
+https://shoppers.help.route.com/hc/en-us/articles/6027133429143-Where-is-my-order
+https://shoppers.help.route.com/hc/theming_assets/01HZPKCADP4B292W4V39DXHYYW
+[url] - [code-200] - https://static.zdassets.com/hc/assets/en-us.5357a97777d7f77bdf0a.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/svg-injector/1.1.3/svg-injector.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.10.0/highlight.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.min.js
+https://shoppers.help.route.com/hc/en-us/articles/6017831679511-Route-Package-Protection-Policies
+[url] - [code-200] - https://shoppers.help.route.com/hc/theming_assets/9175128/5847318620695/script.js?digest=32874093650071
+https://shoppers.help.route.com/hc/en-us/articles/24795541661079-How-to-check-the-status-of-a-claim
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.js
+https://shoppers.help.route.com/hc/en-us/articles/6026989008791-Shopper-FAQs
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.js
+
+[url] - [code-200] - https://static.zdassets.com/hc/assets/hc_enduser-f4a04b6285ef8d4fd369deeaf227bdc0.js

@@ -1,0 +1,2 @@
+https://login.microsoftonline.com:443/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?response_type=code&client_id=38955837-b1d0-4ca2-94e5-9b1d93d89a14&redirect_uri=https%3a%2f%2fcionow-serv.ciostage.accenture.com&scope=api%3a%2f%2f38955837-b1d0-4ca2-94e5-9b1d93d89a14%2fCIOStats.Read.Default+api%3a%2f%2fc52f4126-ff28-4bd9-bbfe-1429a828da33%2fCIOStats.Read.Default
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,22 @@
+https://awp.bmwgroup.com
+[url] - [code-200] - https://awp.bmwgroup.com/assets/JsInitializer.v2.js
+
+https://awp.bmwgroup.com/
+[url] - [code-200] - https://awp.bmwgroup.com/deprecated-hosts.js
+[url] - [code-200] - https://awp.bmwgroup.com/assets/OidcFlow.v2.js
+[url] - [code-200] - https://awp.bmwgroup.com/OidcFlow.v2.js
+[url] - [code-200] - https://awp.bmwgroup.com/log-collector.js
+[url] - [code-200] - https://awp.bmwgroup.com/assets/log-collector.js
+[url] - [code-200] - https://awp.bmwgroup.com/oidc/OidcConfigProvider.js
+[url] - [code-200] - https://awp.bmwgroup.com/assets/deprecated-hosts.js
+[url] - [code-200] - https://awp.bmwgroup.com/main-HKMOYCBB.js
+https://awp.bmwgroup.com/image/x-icon
+https://awp.bmwgroup.com/application/json
+https://awp.bmwgroup.com/access_token
+https://awp.bmwgroup.com/assets/application/x-www-form-urlencoded
+https://awp.bmwgroup.com/application/x-www-form-urlencoded
+https://awp.bmwgroup.com/api/logcollector/logs
+https://awp.bmwgroup.com/assets/application/json
+https://awp.bmwgroup.com/authorize
+https://awp.bmwgroup.com/token/revoke
+https://awp.bmwgroup.com/api/user/v1

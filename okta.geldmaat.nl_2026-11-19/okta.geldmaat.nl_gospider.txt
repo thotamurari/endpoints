@@ -1,0 +1,6 @@
+https://okta.geldmaat.nl/
+https://okta.geldmaat.nl/$
+https://okta.geldmaat.nl/login/login.htm
+https://okta.geldmaat.nl/app/UserHome?iss=https%3A%2F%2Fokta.geldmaat.nl&session_hint=AUTHENTICATED
+https://okta.geldmaat.nl/api/internal/brand/theme/style-sheet?touch-point=END_USER_DASHBOARD&v=ef76e8fe79e45cef5dbcb97f2f9cfeb211ff9b279e5986b3297a43d4ad1455dab6e89e6a714c6907863e030a85b91265
+[url] - [code-200] - https://eu1static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js

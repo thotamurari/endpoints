@@ -1,0 +1,40 @@
+https://dasa.accenture.com
+[url] - [code-200] - https://dasa.accenture.com/backbone/libs/systemjs/extras/use-default.js
+[url] - [code-200] - https://dasa.accenture.com/backbone/libs/systemjs/extras/amd.js
+
+[url] - [code-200] - https://dasa.accenture.com/backbone/libs/systemjs/system.js
+[url] - [code-200] - https://dasa.accenture.com/manifest.json
+https://dasa.accenture.com/
+[url] - [code-200] - https://dasa.accenture.com/main.bundle.js
+[url] - [code-200] - https://dasa.accenture.com/backbone-app.bundle.js
+[url] - [code-200] - https://dasa.accenture.com/backbone-single-spa-config.bundle.js
+https://dasa.accenture.com/z
+https://dasa.accenture.com/application/javascript
+https://dasa.accenture.com/backbone/libs/systemjs/application/javascript
+[url] - [code-200] - https://dasa.accenture.com/dasa/layout/dasa-layout.umd.js
+[url] - [code-200] - https://dasa.accenture.com/dasa/assistants/dasa-assistants.umd.js
+https://dasa.accenture.com/promise_array
+https://dasa.accenture.com/root/config
+https://dasa.accenture.com/async
+https://dasa.accenture.com/direct_resolve
+https://dasa.accenture.com/errors
+https://dasa.accenture.com/util
+https://dasa.accenture.com/finally
+https://dasa.accenture.com/queue
+https://dasa.accenture.com/context
+https://dasa.accenture.com/debuggability
+https://dasa.accenture.com/application/x-www-form-urlencoded
+https://dasa.accenture.com/thenables
+https://dasa.accenture.com/application/json
+https://dasa.accenture.com/promise
+https://dasa.accenture.com/method
+https://dasa.accenture.com/join
+https://dasa.accenture.com/catch_filter
+https://dasa.accenture.com/synchronous_inspection
+https://dasa.accenture.com/multipart/form-data
+https://dasa.accenture.com/cancel
+https://dasa.accenture.com/nodeback
+https://dasa.accenture.com/src/backbone
+https://dasa.accenture.com/bind
+https://dasa.accenture.com/schedule
+https://dasa.accenture.com/es5

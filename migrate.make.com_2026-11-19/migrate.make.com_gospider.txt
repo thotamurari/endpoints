@@ -1,0 +1,13 @@
+https://migrate.make.com
+[url] - [code-200] - https://cdn.make.com/js/debug.min.js
+[url] - [code-200] - https://migrate.make.com/assets//js/loadingIndicator.js
+[url] - [code-200] - https://cdn.make.com/js/moment-timezone.min.js
+[url] - [code-200] - https://migrate.make.com/assets//js/main.js
+[url] - [code-200] - https://migrate.make.com/assets//js/migroman-i18n.js
+[url] - [code-200] - https://cdn.make.com/js/moment.min.js
+[url] - [code-200] - https://cdn.make.com/js/jquery.min.js
+[url] - [code-200] - https://cdn.make.com/js/iml.min.js
+[url] - [code-200] - https://cdn.make.com/js/integromat.js
+[url] - [code-200] - https://migrate.make.com/assets//js/tempusdominus.min.js
+[url] - [code-200] - https://cdn.make.com/js/bootstrap.min.js
+[url] - [code-200] - https://migrate.make.com/assets//js/forman/forman.umd.js

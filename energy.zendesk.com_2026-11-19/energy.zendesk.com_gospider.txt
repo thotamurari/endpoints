@@ -1,0 +1,131 @@
+https://energy.zendesk.com/children
+https://energy.zendesk.com/groups
+https://energy.zendesk.com/organizations
+https://energy.zendesk.com/requests
+https://energy.zendesk.com/registration
+https://energy.zendesk.com/plans
+https://energy.zendesk.com/accounts
+https://energy.zendesk.com/account
+https://energy.zendesk.com/proxy
+https://energy.zendesk.com/rules
+https://energy.zendesk.com/tags
+https://energy.zendesk.com/ticket_fields
+https://energy.zendesk.com/reports
+https://energy.zendesk.com/search
+https://energy.zendesk.com/slas
+https://energy.zendesk.com/integrations
+https://energy.zendesk.com/users
+https://energy.zendesk.com/suspended_tickets
+https://energy.zendesk.com/events
+https://energy.zendesk.com/console
+https://energy.zendesk.com/requests/*/satisfaction/
+https://energy.zendesk.com/hc/activity
+https://energy.zendesk.com/hc/change_language/
+https://energy.zendesk.com/hc/communities/public/topics/*?*filter=
+https://energy.zendesk.com/hc/communities/public/questions$
+https://energy.zendesk.com/hc/communities/public/questions?*filter=
+https://energy.zendesk.com/hc/communities/public/questions/unanswered
+https://energy.zendesk.com/hc/*/signin
+https://energy.zendesk.com/hc/requests/
+https://energy.zendesk.com/hc/*/requests/
+https://energy.zendesk.com/hc/*/requests/new
+https://energy.zendesk.com/hc/*/search
+https://energy.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://energy.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://energy.zendesk.com/access/normal
+https://energy.zendesk.com/access/sso_bypass
+https://energy.zendesk.com/access/unauthenticated
+https://energy.zendesk.com/theming
+https://energy.zendesk.com/knowledge
+https://energy.zendesk.com/access/
+https://energy.zendesk.com/auth/
+https://energy.zendesk.com/cdn-cgi/
+https://energy.zendesk.com/tickets
+https://energy.zendesk.com
+https://energy.zendesk.com/agent/admin/ticket_fields
+https://energy.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fenergy.zendesk.com&auth_origin=360001644653%2Cfalse%2Ctrue&brand_id=360001644653&locale=8&return_to=https%3A%2F%2Fenergy.zendesk.com%2F&theme=hc
+https://contact.energy.ch/auth/v3/signin?return_to=https%3A%2F%2Fenergy.zendesk.com%2Ftags&role=end_user
+https://contact.energy.ch/auth/v3/signin?return_to=https%3A%2F%2Fenergy.zendesk.com%2Fusers&role=end_user
+https://contact.energy.ch/auth/v3/signin?brand_id=360001644653&return_to=https%3A%2F%2Fenergy.zendesk.com%2Ftheming&role=end_user
+https://contact.energy.ch/auth/v3/signin?return_to=https%3A%2F%2Fenergy.zendesk.com%2Fsuspended_tickets&role=end_user
+https://contact.energy.ch/auth/v3/signin?return_to=https%3A%2F%2Fenergy.zendesk.com%2Frules&role=end_user
+https://contact.energy.ch/auth/v3/signin?return_to=https%3A%2F%2Fenergy.zendesk.com%2Forganizations&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://energy.zendesk.com/hc
+https://energy.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://energy.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://energy.zendesk.com/auth/v3/_next/
+https://energy.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://energy.zendesk.com/_error
+https://energy.zendesk.com/application/json
+https://energy.zendesk.com/mfa/setup
+https://energy.zendesk.com/static/chunks/
+https://energy.zendesk.com/mfa/manage
+https://energy.zendesk.com/_app
+https://energy.zendesk.com/tsv
+https://energy.zendesk.com/error
+https://energy.zendesk.com/signin
+https://energy.zendesk.com/password/set
+https://energy.zendesk.com/sso_bypass
+https://energy.zendesk.com/mfa
+https://energy.zendesk.com/access/token
+https://energy.zendesk.com/password/forgot
+https://energy.zendesk.com/mfa/required
+https://energy.zendesk.com/register
+https://energy.zendesk.com/password/reset
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://contact.energy.ch/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://energy.zendesk.com/a/b
+https://energy.zendesk.com/
+https://energy.zendesk.com/a/i
+https://energy.zendesk.com/YY/MM/DD
+https://energy.zendesk.com/YYYY/MM/DD
+https://energy.zendesk.com/auth/v3/_next/image
+https://energy.zendesk.com/index
+https://energy.zendesk.com/_next/image
+https://energy.zendesk.com/image/webp
+https://energy.zendesk.com/_next
+https://energy.zendesk.com/next/router
+https://energy.zendesk.com/_next/
+https://energy.zendesk.com/api
+https://energy.zendesk.com/500
+https://energy.zendesk.com/text/css
+https://energy.zendesk.com/_not-found
+https://energy.zendesk.com/:path*
+https://energy.zendesk.com/index/
+https://energy.zendesk.com/404
+https://energy.zendesk.com/#?
+https://energy.zendesk.com/text/plain
+https://energy.zendesk.com/api/
+https://energy.zendesk.com/_document
+https://energy.zendesk.com/_next/development/request-insights
+https://energy.zendesk.com/text/partytown
+https://energy.zendesk.com/_global-error
+https://energy.zendesk.com/_next/data/
+https://energy.zendesk.com/i18next/PATH_KEY
+https://energy.zendesk.com/fantasy-land/filter
+https://energy.zendesk.com/fantasy-land/reduce
+https://energy.zendesk.com/fantasy-land/equals
+https://energy.zendesk.com/fantasy-land/map
+https://energy.zendesk.com/public/locales

@@ -1,0 +1,5 @@
+https://demo.gns.accenture.com/robots.txt
+https://demo.gns.accenture.com/
+https://demo.gns.accenture.com/sitemap.xml
+[ xml ] https://demo.gns.accenture.com/sitemap.xml matched!
+[ txt ] https://demo.gns.accenture.com/robots.txt matched!

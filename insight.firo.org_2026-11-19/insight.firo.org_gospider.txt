@@ -1,0 +1,14 @@
+https://insight.firo.org/address
+https://insight.firo.org/api
+https://insight.firo.org/transaction
+https://insight.firo.org
+https://insight.firo.org/
+[url] - [code-200] - https://insight.firo.org/socket.io/socket.io.js
+[url] - [code-200] - https://insight.firo.org/js/angularjs-all.min.js
+[url] - [code-200] - https://insight.firo.org/js/vendors.js
+[url] - [code-200] - https://insight.firo.org/js/vendors.min.js
+[url] - [code-200] - https://insight.firo.org/js/angularjs-all.js
+[url] - [code-200] - https://insight.firo.org/js/main.js
+[url] - [code-200] - https://insight.firo.org/js/main.min.js
+
+https://insight.firo.org/socket.io/application/octet-stream

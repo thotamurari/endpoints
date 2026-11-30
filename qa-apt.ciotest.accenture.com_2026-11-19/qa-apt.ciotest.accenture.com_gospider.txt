@@ -1,0 +1,9 @@
+https://qa-apt.ciotest.accenture.com
+[url] - [code-200] - https://qa-apt.ciotest.accenture.com/assets/planqmark.js
+[url] - [code-200] - https://qa-apt.ciotest.accenture.com/polyfills.js
+[url] - [code-200] - https://datadogrum-sdk.ciostage.accenture.com/datadog_rum_sdk.js
+https://qa-apt.ciotest.accenture.com/
+[url] - [code-200] - https://qa-apt.ciotest.accenture.com/main.js
+[url] - [code-200] - https://qa-apt.ciotest.accenture.com/styles.js
+[url] - [code-200] - https://qa-apt.ciotest.accenture.com/scripts.js
+

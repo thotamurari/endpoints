@@ -1,0 +1,4 @@
+https://d2uqej7bo24sqa.cloudfront.net/20240614193835/css/bootstrap.min.css
+https://d2uqej7bo24sqa.cloudfront.net/20240614193835/css/cognito-login.css
+https://d2uqej7bo24sqa.cloudfront.net/20240614193835/js/amazon-cognito-advanced-security-data.min.js
+https://developer.atg.se/login/oidc?response_type=code&client_id=3d00u1t4losae592qgju1ddsag&scope=email+openid&redirect_uri=https%3A%2F%2Fsso.aws.atg.se%2Fauthorize

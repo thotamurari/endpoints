@@ -1,0 +1,12 @@
+https://support.appsbd.com/site-security/ipblock.html
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js
+[url] - [code-200] - https://support.appsbd.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=recaptchaCall&render=explicit
+
+https://support.appsbd.com/application/x-ecmascript
+https://support.appsbd.com/application/ecmascript
+https://support.appsbd.com/application/x-javascript
+https://support.appsbd.com/application/javascript

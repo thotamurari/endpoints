@@ -1,0 +1,17 @@
+https://community.tadabase.io/
+https://community.tadabase.io/admin/
+https://community.tadabase.io/auth/
+https://community.tadabase.io/assets/browser-update*.js
+https://community.tadabase.io/email/
+https://community.tadabase.io/session
+https://community.tadabase.io/user-api-key
+https://community.tadabase.io/*?api_key*
+https://community.tadabase.io/*?*api_key*
+https://community.tadabase.io/badges
+https://community.tadabase.io/my
+https://community.tadabase.io/search
+https://community.tadabase.io/tag/*/l
+https://community.tadabase.io/g
+https://community.tadabase.io/t/*/*.rss
+https://community.tadabase.io/c/*.rss
+https://community.tadabase.io

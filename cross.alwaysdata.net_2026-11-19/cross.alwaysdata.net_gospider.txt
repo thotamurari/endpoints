@@ -1,0 +1,67 @@
+https://cross.alwaysdata.net/core/*.css$
+https://cross.alwaysdata.net/core/*.css?
+https://cross.alwaysdata.net/core/*.js$
+https://cross.alwaysdata.net/core/*.js?
+https://cross.alwaysdata.net/core/*.gif
+https://cross.alwaysdata.net/core/*.jpg
+https://cross.alwaysdata.net/core/*.jpeg
+https://cross.alwaysdata.net/core/*.png
+https://cross.alwaysdata.net/core/*.svg
+https://cross.alwaysdata.net/profiles/*.css$
+https://cross.alwaysdata.net/profiles/*.css?
+https://cross.alwaysdata.net/profiles/*.js$
+https://cross.alwaysdata.net/profiles/*.js?
+https://cross.alwaysdata.net/profiles/*.gif
+https://cross.alwaysdata.net/profiles/*.jpg
+https://cross.alwaysdata.net/profiles/*.jpeg
+https://cross.alwaysdata.net/profiles/*.png
+https://cross.alwaysdata.net/profiles/*.svg
+https://cross.alwaysdata.net/core/
+https://cross.alwaysdata.net/profiles/
+https://cross.alwaysdata.net/README.md
+https://cross.alwaysdata.net/composer/Metapackage/README.txt
+https://cross.alwaysdata.net/composer/Plugin/ProjectMessage/README.md
+https://cross.alwaysdata.net/composer/Plugin/Scaffold/README.md
+https://cross.alwaysdata.net/composer/Plugin/VendorHardening/README.txt
+https://cross.alwaysdata.net/composer/Template/README.txt
+https://cross.alwaysdata.net/modules/README.txt
+https://cross.alwaysdata.net/sites/README.txt
+https://cross.alwaysdata.net/themes/README.txt
+https://cross.alwaysdata.net/admin/
+https://cross.alwaysdata.net/comment/reply/
+https://cross.alwaysdata.net/filter/tips
+https://cross.alwaysdata.net/node/add/
+https://cross.alwaysdata.net/search/
+https://cross.alwaysdata.net/user/register
+https://cross.alwaysdata.net/user/password
+https://cross.alwaysdata.net/user/login
+https://cross.alwaysdata.net/user/logout
+https://cross.alwaysdata.net/media/oembed
+https://cross.alwaysdata.net/*/media/oembed
+https://cross.alwaysdata.net/index.php/admin/
+https://cross.alwaysdata.net/index.php/comment/reply/
+https://cross.alwaysdata.net/index.php/filter/tips
+https://cross.alwaysdata.net/index.php/node/add/
+https://cross.alwaysdata.net/index.php/search/
+https://cross.alwaysdata.net/index.php/user/password
+https://cross.alwaysdata.net/index.php/user/register
+https://cross.alwaysdata.net/index.php/user/login
+https://cross.alwaysdata.net/index.php/user/logout
+https://cross.alwaysdata.net/index.php/media/oembed
+https://cross.alwaysdata.net/index.php/*/media/oembed
+https://cross.alwaysdata.net
+https://cross.alwaysdata.net/index.php/search/node
+https://cross.alwaysdata.net/index.php/
+https://cross.alwaysdata.net/search/node
+https://cross.alwaysdata.net/
+[url] - [code-200] - https://cross.alwaysdata.net/sites/default/files/js/js_08wSL2BGm82up6X9YIGZzGmSr6nJwNmC-7rLa7ImhBo.js?scope=footer&delta=0&language=fr&theme=olivero&include=eJzLz8ksSy3K10_PyU9KzNEtLqnMycxL18mHChenJhYlZ-iWZ6akAgBmbhB_
+https://cross.alwaysdata.net/node/add
+http://cross.alwaysdata.net/rss.xml
+https://cross.alwaysdata.net/rss.xml
+
+[url] - [code-200] - https://cross.alwaysdata.net/sites/default/files/js/js_mDCsIxqa3z0ONdSgwyKYYmQ6_KO0GsYT_cku8pjiD6A.js?scope=footer&delta=0&language=fr&theme=olivero&include=eJzLz8ksSy3K10_PyU9KzNEtLqnMycxL18mHChenJhYlZ-iWZ6akwsVKEpOKAV85FYQ
+https://cross.alwaysdata.net/index.php/rss.xml
+[url] - [code-200] - https://cross.alwaysdata.net/core/assets/vendor/jquery/jquery.min.js?v=4.0.0-rc.1
+https://cross.alwaysdata.net/search/node/help
+[url] - [code-200] - https://cross.alwaysdata.net/core/assets/vendor/jquery/jquery.js?v=4.0.0-rc.1
+[url] - [code-200] - https://cross.alwaysdata.net/sites/default/files/js/js_L5__kJOJwYAuCWkui41C4zv4grhqkLIR2MngAXRPMfQ.js?scope=footer&delta=1&language=fr&theme=olivero&include=eJw9yEEOgCAMBMAPibypwAabbChpUePv9eRlDlPNkZufU7gvKYQjpo3QC5vx0y13WhGmWA919L8D4vVItza812Ibjw

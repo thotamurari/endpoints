@@ -1,0 +1,5 @@
+https://creda.accenture.com/sitemap.xml
+https://creda.accenture.com/
+https://creda.accenture.com/robots.txt
+[ redirect_uri - OpenRedir SSRF ]  in https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=5ec9c3f9-7699-4371-98aa-a37c0c63b5ba&scope=user.read%20openid%20profile%20offline_access&redirect_uri=https%3A%2F%2Fcreda.accenture.com%2Fcreda-api%2Freply&client-request-id=318bfdec-cb71-424d-aa68-cd5d46643fc6&response_mode=query&response_type=code&x-client-SKU=msal.js.node&x-client-VER=1.0.3&x-client-OS=linux&x-client-CPU=x64&client_info=1
+[ HTML comment ] <!-- Copyright (C) Microsoft Corporation. All rights reserved. --> in https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=5ec9c3f9-7699-4371-98aa-a37c0c63b5ba&scope=user.read%20openid%20profile%20offline_access&redirect_uri=https%3A%2F%2Fcreda.accenture.com%2Fcreda-api%2Freply&client-request-id=318bfdec-cb71-424d-aa68-cd5d46643fc6&response_mode=query&response_type=code&x-client-SKU=msal.js.node&x-client-VER=1.0.3&x-client-OS=linux&x-client-CPU=x64&client_info=1

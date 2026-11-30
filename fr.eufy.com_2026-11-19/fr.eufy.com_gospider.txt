@@ -1,0 +1,203 @@
+https://fr.eufy.com
+https://fr.eufy.com/
+https://fr.eufy.com/products/account
+https://fr.eufy.com/products/orders
+https://fr.eufy.com/products/checkout
+https://fr.eufy.com/*/products/account
+https://fr.eufy.com/*/products/orders
+https://fr.eufy.com/*/products/checkout
+https://fr.eufy.com/collections/account
+https://fr.eufy.com/collections/orders
+https://fr.eufy.com/collections/checkout
+https://fr.eufy.com/*/collections/account
+https://fr.eufy.com/*/collections/orders
+https://fr.eufy.com/*/collections/checkout
+https://fr.eufy.com/pages/checkout
+https://fr.eufy.com/*/pages/checkout
+https://fr.eufy.com/blogs/*account
+https://fr.eufy.com/blogs/*orders
+https://fr.eufy.com/blogs/*checkout
+https://fr.eufy.com/*/blogs/*account
+https://fr.eufy.com/*/blogs/*orders
+https://fr.eufy.com/*/blogs/*checkout
+https://fr.eufy.com/admin
+https://fr.eufy.com/cart/
+https://fr.eufy.com/*/cart/
+https://fr.eufy.com/checkout
+https://fr.eufy.com/*/checkout
+https://fr.eufy.com/checkouts/
+https://fr.eufy.com/*/checkouts/
+https://fr.eufy.com/orders
+https://fr.eufy.com/*/orders
+https://fr.eufy.com/account/login
+https://fr.eufy.com/*/account/login
+https://fr.eufy.com/account
+https://fr.eufy.com/*/account
+https://fr.eufy.com/56896913539
+https://fr.eufy.com/cdn/wpm/*.js
+https://fr.eufy.com/services
+https://fr.eufy.com/sf_*
+https://fr.eufy.com/.well-known/shopify/monorail
+https://fr.eufy.com/cart.js
+https://fr.eufy.com/*/cart.js
+https://fr.eufy.com/recommendations/products
+https://fr.eufy.com/*/recommendations/products
+https://fr.eufy.com/collections/*sort_by*
+https://fr.eufy.com/*/collections/*sort_by*
+https://fr.eufy.com/collections/*+*
+https://fr.eufy.com/collections/*%2B*
+https://fr.eufy.com/collections/*%2b*
+https://fr.eufy.com/*/collections/*+*
+https://fr.eufy.com/*/collections/*%2B*
+https://fr.eufy.com/*/collections/*%2b*
+https://fr.eufy.com/collections/*filter*&*filter*
+https://fr.eufy.com/*/collections/*filter*&*filter*
+https://fr.eufy.com/blogs/*+*
+https://fr.eufy.com/blogs/*%2B*
+https://fr.eufy.com/blogs/*%2b*
+https://fr.eufy.com/*/blogs/*+*
+https://fr.eufy.com/*/blogs/*%2B*
+https://fr.eufy.com/*/blogs/*%2b*
+https://fr.eufy.com/*?*ls=*&ls=*
+https://fr.eufy.com/*?*ls%3*ls%3*
+https://fr.eufy.com/*?*oseid=*
+https://fr.eufy.com/*?*preview_theme_id=*
+https://fr.eufy.com/*?*preview_script_id=*
+https://fr.eufy.com/*.json
+https://fr.eufy.com/apps/pp/shopifyservices/
+https://fr.eufy.com/discount/
+https://fr.eufy.com/*?pr_prod_strat=
+https://fr.eufy.com/*?yoReviewsPage=
+https://fr.eufy.com/*?section_id=
+https://fr.eufy.com/%2A%5B%5Cu4e00-%5Cu9fa5%5D+
+https://fr.eufy.com/*.atom
+https://fr.eufy.com/*?email=
+https://fr.eufy.com/*?e=
+https://fr.eufy.com/products/
+https://fr.eufy.com/*/products/
+https://fr.eufy.com/collections/
+https://fr.eufy.com/*/collections/
+https://fr.eufy.com/pages/
+https://fr.eufy.com/*/pages/
+https://fr.eufy.com/blogs/
+https://fr.eufy.com/*/blogs/
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/animations.js?v=88693664871331136111756432844
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/global.js?v=152862011079830610291756432845
+[url] - [code-200] - https://fr.eufy.com/checkouts/internal/preloads.js?locale=fr-FR&default_configuration_id=12812419
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/quantity-popover.js?v=987015268078116491756432846
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=fr-FR&default_configuration_id=12812419&shop_id=56896913539
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/details-disclosure.js?v=13653116266235556501756432845
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/cart.js?v=53973376719736494311756432844
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/details-modal.js?v=25581673532751508451756432845
+https://fr.eufy.com/.well-known/ucp
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/search-form.js?v=133129549252120666541756432846
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.fr.esm.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/constants.js?v=132983761750457495441756432845
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/pubsub.js?v=158357773527763999511756432846
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/compiled_assets/scripts.js?v=184325197989695213571756432864
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/cart-notification.js?v=133508293167896966491756432844
+https://fr.eufy.com/cart
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.shop-follow-button.fr.esm.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.hDw6osgr.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shop/t/4/assets/predictive-search.js?v=57209189334897115771756432846
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.fr.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.LULKpHMw.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.BbA9jrAW.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.7wtjuSsJ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Dwsmruq6.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.Cp-SYh0N.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.DLKuZ5QQ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/17324a0b-legacy.CQFvJgm9.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.C1DPlSKY.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.SjW_qmz8.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.D6two9i1.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DyvgNADa.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.DOtH3esM.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.BDXej-sl.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/2bff2525-legacy.C1A4zaoW.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.BC-AQp18.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.CZ6riTKA.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/2e90ff7a-legacy.D2DY1Vyr.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/10dab80e-legacy.DiWfKEnJ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/e4ba0749-legacy.C6fSEozg.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.sJP_o5ca.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a0df1226-legacy.fgg2cXaJ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/4296d9aa-legacy.BIiO6gaB.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/c1e3be47-legacy.C7hk7IDA.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.D8CtT9UB.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.DvbP73xj.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/4431ba3a-legacy.CVTTBmSB.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/842452fd-legacy.BE8DAl7H.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/8b1d1f25-legacy.Cl34W2xp.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/40bf165a-legacy.Du0xyG6b.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/6073d960-legacy.C_6e_Zz5.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/4db11b69-legacy.DU0h79bn.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.CzaS2fM_.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/68101692-legacy.DR6OPoCh.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/394584e5-legacy.BWnIpQJG.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.R4_me9ZI.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zToUVEHW.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/3cbb1bee-legacy.Cnk0H05o.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/c1adaf81-legacy.d2qyryhJ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.DUsl_Rco.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.Cls9aDMV.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/8b7d6012-legacy.D4eJrN22.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/3c7ea602-legacy.B81-n25B.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/0754daa8-legacy.BEczJM8s.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DjcLieVu.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a1e203ee-legacy.B51TqtC1.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CY-dTnx2.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.aT8fmRMH.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/f0d1912a-legacy.DlRKr6Y9.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.B5G8H7rI.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/49758c58-legacy.BnIQfBIf.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.BtcB9HiX.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/729daf6a-legacy.BWpAKSc6.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.BeqLU2Yo.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/58f88e89-legacy.DB4WM-wy.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/30df5a02-legacy.CdpoUozk.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/70676095-legacy.C4gluZJt.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/41038fc5-legacy.11geltsF.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/33cd60c3-legacy.C0WyT7ze.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BWXvVikC.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/565bff04-legacy.CPHkeBc7.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/b0920c52-legacy.BvDAv11A.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox-2025-07.CUjOAfdv.worker.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/eec09ba3-legacy.trecnryC.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Cvwfs4DZ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.CMNHcKTI.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/53feb4a7-legacy.CXiYzDpF.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/3ff26d79-legacy.CjWyqW9a.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.8ZfDoQTm.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/071c0ba4-legacy.smLAbNwe.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C5AET_n2.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/5d5cabdf-legacy.Drjk_TUI.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/ecbc70a8-legacy.Dv1BJnio.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/4b77f49a-legacy.DkPuqC1E.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DVskTZ80.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.BQwfqULl.worker.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/8d9b1fe6-legacy.RXnPzjC1.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337-legacy.CQ8RWpqZ.js
+[url] - [code-200] - https://fr.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://extensions.shopifycdn.com/shopifycloud/checkout-web/assets/c1/polyfills-entry-legacy.BIogXjpg.worker.js

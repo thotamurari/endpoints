@@ -1,0 +1,32 @@
+https://form.hm.com/
+https://form.hm.com/Member/UserAccount/UserLogin.action
+https://form.hm.com/js/
+https://form.hm.com/css/
+https://form.hm.com/fonts/
+https://form.hm.com/portal/#1074861
+[url] - [code-200] - https://form.hm.com/portal/js/jquery.js
+[url] - [code-200] - https://form.hm.com/portal/js/script.js
+[url] - [code-200] - https://form.hm.com/portal/js/commonOfflineScript.js
+
+https://form.hm.com/api0/definitions/contactFilters/
+https://form.hm.com/api0/password/restore?random=
+https://form.hm.com/api0/definitions/
+https://form.hm.com/api/v81/portal/tasks/batch/
+https://form.hm.com/api/v81/portal/tasks/
+https://form.hm.com/api0/password/change?random=
+https://form.hm.com/api0/brand/isSamlUsed/
+https://form.hm.com/OnlinePortal/CheckSession.action
+https://form.hm.com/api0/offline/appcache/auth_cookie
+https://form.hm.com/api/v81/portal/submit/incompleteresponses/
+https://form.hm.com/api0/definitions/prepareTasksExport?tdid=
+https://form.hm.com/portal/
+https://form.hm.com/api0/offline/appcache/rm_auth_cookie
+https://form.hm.com/api/portal/oauth20/session
+https://form.hm.com/api/v81/portal/tasks/tasksManagement/reassign/
+https://form.hm.com/api0/offline/appcache/full.manifest?_rnd=
+https://form.hm.com/reports/run/
+[url] - [code-200] - https://form.hm.com/dashboards/assets/run.68ed45ab9644b62698e4.js
+[url] - [code-200] - https://form.hm.com/dashboards/assets/unsupportedBrowsersAlert.68ed45ab9644b62698e4.js
+[url] - [code-200] - https://form.hm.com/dashboards/assets/common.68ed45ab9644b62698e4.js
+[url] - [code-200] - https://form.hm.com/dashboards/assets/webix.68ed45ab9644b62698e4.js
+[url] - [code-200] - https://form.hm.com/dashboards/assets/vendors.68ed45ab9644b62698e4.js

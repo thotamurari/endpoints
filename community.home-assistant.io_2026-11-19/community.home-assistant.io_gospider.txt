@@ -1,0 +1,17 @@
+https://community.home-assistant.io/
+https://community.home-assistant.io/admin/
+https://community.home-assistant.io/auth/
+https://community.home-assistant.io/assets/js/browser-update*.js
+https://community.home-assistant.io/email/
+https://community.home-assistant.io/session
+https://community.home-assistant.io/user-api-key
+https://community.home-assistant.io/*?api_key*
+https://community.home-assistant.io/*?*api_key*
+https://community.home-assistant.io/badges
+https://community.home-assistant.io/my
+https://community.home-assistant.io/search
+https://community.home-assistant.io/tag/*/l
+https://community.home-assistant.io/g
+https://community.home-assistant.io/t/*/*.rss
+https://community.home-assistant.io/c/*.rss
+https://community.home-assistant.io

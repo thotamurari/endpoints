@@ -1,0 +1,16 @@
+https://app.recruitly.io/login
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/stacked-menu/stacked-menu.min.js
+https://app.recruitly.io/google/login/auth2
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/jquery/jquery.min.js
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/bootstrap/js/bootstrap.min.js
+https://app.recruitly.io/outlook/login/auth2
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/flatpickr/flatpickr.min.js
+[url] - [code-200] - https://recruitlycdn.cc/js/jquery/3.1.0/jquery.min.js
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/javascript/theme.js
+https://app.recruitly.io/passkey/start
+https://app.recruitly.io/resetpassword
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/javascript/theme.min.js
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/bootstrap/js/popper.min.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/perfect-scrollbar/perfect-scrollbar.min.js
+[url] - [code-200] - https://recruitlycdn.cc/themes/vista/assets/vendor/select2/js/select2.min.js

@@ -1,0 +1,12 @@
+https://openfoodfacts.org/api
+https://openfoodfacts.org/cgi
+https://openfoodfacts.org/facets
+https://openfoodfacts.org/cgi/product_image.pl
+https://openfoodfacts.org/cgi/opensearch.pl
+https://openfoodfacts.org/
+https://world.openfoodfacts.org/
+https://world.openfoodfacts.org/cgi/manifest.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+https://world.openfoodfacts.org/cgi/opensearch.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js

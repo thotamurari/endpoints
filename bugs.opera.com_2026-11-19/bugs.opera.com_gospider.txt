@@ -1,0 +1,65 @@
+https://bugs.opera.com/sr/
+https://bugs.opera.com/si/
+https://bugs.opera.com/charts
+https://bugs.opera.com/secure/ConfigureReport.jspa
+https://bugs.opera.com/secure/ConfigureReport!default.jspa
+https://bugs.opera.com/secure/attachmentzip/
+https://bugs.opera.com/secure/AboutPage.jspa
+https://bugs.opera.com/secure/JiraCreditsPage!default.jspa
+https://bugs.opera.com/secure/credits/AroundTheWorld!default.jspa
+https://bugs.opera.com/secure/ViewKeyboardShortcuts!default.jspa
+https://bugs.opera.com/secure/ViewProfile.jspa
+https://bugs.opera.com/login.jsp
+https://bugs.opera.com
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fsecure%2Fattachmentzip
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=%2Fsecure%2FAboutPage.jspa&page_caps=&user_role=
+https://bugs.opera.com/secure/Dashboard.jspa
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-jsx-runtime-production/com.atlassian.plugins.react:INTERNAL-react-jsx-runtime-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en&react.devmode=false
+
+https://bugs.opera.com/secure/CreateIssue!default.jspa
+https://bugs.opera.com/osd.jsp
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:entrypoint-login-page-ui/com.atlassian.plugins.authentication.atlassian-authentication-plugin:entrypoint-login-page-ui.js?i18n-function-namespace-disabled=false&locale=en
+https://bugs.opera.com/secure/MyJiraHome.jspa
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-library-production/com.atlassian.plugins.react:INTERNAL-react-library-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en&react.devmode=false
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-dom-client-production/com.atlassian.plugins.react:INTERNAL-react-dom-client-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en&react.devmode=false
+https://bugs.opera.com/login.jsp?os_destination=%2Flogin.jsp
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_501/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_501.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira.webresources:jira-project-issuetype-fields.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:calendar-lib/jira.webresources:calendar-lib.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:groupbrowser/jira.webresources:groupbrowser.js
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_467/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_467.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:searchers-options/jira.webresources:searchers-options.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:calendar/jira.webresources:calendar.js
+[url] - [code-200] - https://bugs.opera.com/s/a2875082ed4a4fd190f16ac5412da165-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:jira-fields/jira.webresources:jira-fields.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/af0f9c76177bec1e8529bce9df6af719-CDN/-w5pv/11030014/i7qibg/dd1924c27eb9f3ceb6f663324276500e/_/download/contextbatch/js/atl.global,-_super/batch.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_513/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_513.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+[url] - [code-200] - https://bugs.opera.com/s/a2875082ed4a4fd190f16ac5412da165-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:group-pickers/jira.webresources:group-pickers.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:auto-theme-handler/jira.webresources:auto-theme-handler.js
+[url] - [code-200] - https://bugs.opera.com/s/5a417a5a8e20c6c8a0799dafc0d44773-CDN/-w5pv/11030014/i7qibg/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira.webresources:group-label-lozenge.js?locale=en
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=%2Fsecure%2FAboutPage.jspa%2Fsecure%2FAboutPage.jspa&page_caps=&user_role=
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_527/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_527.js?i18n-function-namespace-disabled=false&locale=en
+[url] - [code-200] - https://bugs.opera.com/includes/jira/resource-phase-checkpoint/hitCheckpoints.js
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_160/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_160.js?i18n-function-namespace-disabled=false&locale=en
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fs
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fatlassian%2Flibs%2Freact
+[url] - [code-200] - https://bugs.opera.com/includes/lib/calendar/Calendar-layerable.js
+[url] - [code-200] - https://bugs.opera.com/includes/jira/eventDeferrer/eventDeferrer.js
+[url] - [code-200] - https://bugs.opera.com/includes/lib/calendar/Calendar-localisation-moment.js
+[url] - [code-200] - https://bugs.opera.com/includes/jira/admin/group-browser/group-browser.js
+[url] - [code-200] - https://bugs.opera.com/includes/lib/calendar/Calendar-amd.js
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-dom-production/com.atlassian.plugins.react:INTERNAL-react-dom-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en&react.devmode=false
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fatlassian%2Flibs%2Freact%2Fjsx-runtime
+[url] - [code-200] - https://bugs.opera.com/s/4442c082d2e08af8f916cfa01c297c8e-CDN/-w5pv/11030014/i7qibg/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_730/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_730.js?i18n-function-namespace-disabled=false&locale=en
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fjira%2Fajs%2Flayer%2Finline-layer
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fjira%2Fajs%2Flayer%2Flayer-interactions
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fatlassian%2Flibs%2Freact-dom
+[url] - [code-200] - https://bugs.opera.com/includes/jira/common/autoThemeHandler.js
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fjira%2Flibs%2Fcalendar
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fjira%2Flibs%2Fcalendar-layerable-mixin
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fjira%2Futil%2Fevents
+[url] - [code-200] - https://bugs.opera.com/includes/lib/calendar/lang/calendar-en.js
+https://bugs.opera.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fbugs.opera.com%2Fatlassian%2Flibs%2Freact-dom%2Fclient

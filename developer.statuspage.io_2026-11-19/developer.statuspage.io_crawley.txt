@@ -1,0 +1,171 @@
+data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMSIgeD0iMCIgeT0iMCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCA1MTIgNTEyIiB4bWw6c3BhY2U9InByZXNlcnZlIj48cGF0aCBmaWxsPSIjMDEwMTAxIiBkPSJNNDU5LjcgMjMzLjRsLTkwLjUgOTAuNWMtNTAgNTAtMTMxIDUwLTE4MSAwIC03LjktNy44LTE0LTE2LjctMTkuNC0yNS44bDQyLjEtNDIuMWMyLTIgNC41LTMuMiA2LjgtNC41IDIuOSA5LjkgOCAxOS4zIDE1LjggMjcuMiAyNSAyNSA2NS42IDI0LjkgOTAuNSAwbDkwLjUtOTAuNWMyNS0yNSAyNS02NS42IDAtOTAuNSAtMjQuOS0yNS02NS41LTI1LTkwLjUgMGwtMzIuMiAzMi4yYy0yNi4xLTEwLjItNTQuMi0xMi45LTgxLjYtOC45bDY4LjYtNjguNmM1MC01MCAxMzEtNTAgMTgxIDBDNTA5LjYgMTAyLjMgNTA5LjYgMTgzLjQgNDU5LjcgMjMzLjR6TTIyMC4zIDM4Mi4ybC0zMi4yIDMyLjJjLTI1IDI0LjktNjUuNiAyNC45LTkwLjUgMCAtMjUtMjUtMjUtNjUuNiAwLTkwLjVsOTAuNS05MC41YzI1LTI1IDY1LjUtMjUgOTAuNSAwIDcuOCA3LjggMTIuOSAxNy4yIDE1LjggMjcuMSAyLjQtMS40IDQuOC0yLjUgNi44LTQuNWw0Mi4xLTQyYy01LjQtOS4yLTExLjYtMTgtMTkuNC0yNS44IC01MC01MC0xMzEtNTAtMTgxIDBsLTkwLjUgOTAuNWMtNTAgNTAtNTAgMTMxIDAgMTgxIDUwIDUwIDEzMSA1MCAxODEgMGw2OC42LTY4LjZDMjc0LjYgMzk1LjEgMjQ2LjQgMzkyLjMgMjIwLjMgMzgyLjJ6Ii8+PC9zdmc+Cg==
+https://support.atlassian.com/contact
+https://d1ykxpo828xni0.cloudfront.net/Statuspage-logo-padding.svg
+https://github.com/Redocly/redoc
+https://developer.statuspage.io/
+https://api.statuspage.io/v1/
+https://api.statuspage.io/v1/pages/asdf123/incidents.json
+https://api.statuspage.io/v1/pages/asdf123/incidents/jklm456.json
+https://manage.statuspage.io/login
+https://www.mycompany.com/
+https://help.statuspage.io/knowledge_base/topics/quarantined-subscribers
+http://example.com/
+http://stspg.io/803310a12
+# Code of Conduct\nPlease don't abuse the API, and please report all feature requests and issues to\nhttps://support.atlassian.com/contact\n\n# Rate Limiting\nEach API token is limited to 1 request / second as measured on a 60 second rolling window.\nTo get this limit increased, please contact us at https://support.atlassian.com/contact\n\nError codes 420 or 429 indicate that you have exceeded the rate limit and the request has been rejected.\n\n# Basics\n\n## HTTPS\nIt's required\n\n## URL Prefix\nIn order to maintain version integrity into the future, the API is versioned. All calls\ncurrently begin with the following prefix:\n\n  https://api.statuspage.io/v1/\n\n## RESTful Interface\nWherever possible, the API seeks to implement repeatable patterns with logical,\nrepresentative URLs and descriptive HTTP verbs. Below are some examples and conventions\nyou will see throughout the documentation.\n\n* Collections are buckets: https://api.statuspage.io/v1/pages/asdf123/incidents.json\n* Elements have unique IDs: https://api.statuspage.io/v1/pages/asdf123/incidents/jklm456.json\n* GET will retrieve information about a collection/element\n* POST will create an element in a collection\n* PATCH will update a single element\n* PUT will replace a single element in a collection (rarely used)\n* DELETE will destroy a single element\n\n## Sending Data\nInformation can be sent in the body as form urlencoded or JSON, but make sure the\nContent-Type header matches the body structure or the server gremlins will be angry.\n\nAll examples are provided in JSON format, however they can easily be converted to form encoding\nif required.  Some examples of how to convert things are below:\n\n    // JSON\n    {\n      \"incident\": {\n        \"name\": \"test incident\",\n        \"components\": [\"8kbf7d35c070\", \"vtnh60py4yd7\"]\n      }\n    }\n\n    // Form Encoded (using curl as an example):\n    curl -X POST https://api.statuspage.io/v1/example \\\n      -d \"incident[name]=test incident\" \\\n      -d \"incident[components][]=8kbf7d35c070\" \\\n      -d \"incident[components][]=vtnh60py4yd7\"\n\n# Authentication\n\n<!-- ReDoc-Inject: <security-definitions> -->
+Subscribers are those that receive notifications via email, sms, Slack, Microsoft Teams or webhook to incidents\nthat are reported and subsequently updated.\n\nSubscribers can be subscribed to:\n*  a status page, where they get all updates to every incident automatically,\n*  one or more components of a status page, where they get all updates to those\n   components automatically, or\n*  a specific incident, where they will only receive notifications for updates to that\n   incident after they subscribed (not applicable for Slack subscribers).\n\nIf a (page or component) subscriber fails to receive a notification, they will be\n[quarantined](https://help.statuspage.io/knowledge_base/topics/quarantined-subscribers).\nQuarantined subscribers are excluded from API responses and interactions by default.\n
+https://developer.statuspage.io/pages
+curl https://api.statuspage.io/v1/pages \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"page[name]=string\" \\\n  -d \"page[domain]=string\" \\\n  -d \"page[url]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_users
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"page_access_user[external_login]=string\" \\\n  -d \"page_access_user[email]=string\" \\\n  -d \"page_access_user[page_access_group_ids][]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_users/%7Bpage_access_user_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"page_access_user[external_login]=string\" \\\n  -d \"page_access_user[email]=string\" \\\n  -d \"page_access_user[page_access_group_ids][]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_users/%7Bpage_access_user_id%7D/components
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE \\\n  -d \"component_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"component_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"component_ids[]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_users/%7Bpage_access_user_id%7D/components/%7Bcomponent_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_users/%7Bpage_access_user_id%7D/metrics
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"metric_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"metric_ids[]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_users/%7Bpage_access_user_id%7D/metrics/%7Bmetric_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_users/{page_access_user_id}/metrics/{metric_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_groups
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"page_access_group[name]=string\" \\\n  -d \"page_access_group[component_ids][]=your-id\" \\\n  -d \"page_access_group[metric_ids][]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_groups/%7Bpage_access_group_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups/{page_access_group_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups/{page_access_group_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"page_access_group[name]=string\" \\\n  -d \"page_access_group[component_ids][]=your-id\" \\\n  -d \"page_access_group[metric_ids][]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups/{page_access_group_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_groups/%7Bpage_access_group_id%7D/components
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups{page_access_group_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups{page_access_group_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups{page_access_group_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"component_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups{page_access_group_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"component_ids[]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/page_access_groups/%7Bpage_access_group_id%7D/components/%7Bcomponent_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/page_access_groups{page_access_group_id}/components/{component_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"subscriber[email]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/unsubscribed
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/unsubscribed \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/count
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/count \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/histogram_by_state
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/histogram_by_state \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/reactivate
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/reactivate \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"subscribers[]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/unsubscribe
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/unsubscribe \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"subscribers[]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/resend_confirmation
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/resend_confirmation \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"subscribers[]=your-id\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/%7Bsubscriber_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/{subscriber_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/{subscriber_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"component_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/{subscriber_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/subscribers/%7Bsubscriber_id%7D/resend_confirmation
+curl https://api.statuspage.io/v1/pages/{page_id}/subscribers/{subscriber_id}/resend_confirmation \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incident_templates
+curl https://api.statuspage.io/v1/pages/{page_id}/incident_templates \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/incident_templates \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"template[name]=string\" \\\n  -d \"template[title]=string\" \\\n  -d \"template[body]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"incident[name]=string\" \\\n  -d \"incident[status]=string\" \\\n  -d \"incident[body]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/unresolved
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/unresolved \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/scheduled
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/scheduled \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/upcoming
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/upcoming \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/active_maintenance
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/active_maintenance \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"incident[name]=string\" \\\n  -d \"incident[status]=string\" \\\n  -d \"incident[body]=string\
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/incident_updates/%7Bincident_update_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/incident_updates/{incident_update_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"incident_update[wants_twitter_update]=true\" \\\n  -d \"incident_update[body]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/subscribers
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/subscribers \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/subscribers \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"email=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/subscribers/%7Bsubscriber_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/subscribers/{subscriber_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/subscribers/{subscriber_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/subscribers/%7Bsubscriber_id%7D/resend_confirmation
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/subscribers/{subscriber_id}/resend_confirmation \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/postmortem
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/postmortem \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/postmortem \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PUT \\\n  -d \"postmortem[body_draft]=string\
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/postmortem \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/postmortem/revert
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/postmortem/revert \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PUT\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/incidents/%7Bincident_id%7D/postmortem/publish
+curl https://api.statuspage.io/v1/pages/{page_id}/incidents/{incident_id}/postmortem/publish \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PUT \\\n  -d \"postmortem[notify_tweets]=true\" \\\n  -d \"postmortem[notify_subscribers]=true\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/components
+curl https://api.statuspage.io/v1/pages/{page_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/components \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"component[description]=string\" \\\n  -d \"component[status]=string\" \\\n  -d \"component[name]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/components/%7Bcomponent_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"component[description]=string\" \\\n  -d \"component[status]=string\" \\\n  -d \"component[name]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/components/%7Bcomponent_id%7D/uptime
+https://developer.statuspage.io/pages/%7Bpage_id%7D/components/%7Bcomponent_id%7D/page_access_users
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id}/page_access_users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"page_access_user_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id}/page_access_users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/components/%7Bcomponent_id%7D/page_access_groups
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id}/page_access_groups \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"page_access_group_ids[]=your-id\
+curl https://api.statuspage.io/v1/pages/{page_id}/components/{component_id}/page_access_groups \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/component-groups
+curl https://api.statuspage.io/v1/pages/{page_id}/component-groups \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/component-groups \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"component_group[components][]=your-id\" \\\n  -d \"component_group[name]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/component-groups/%7Bid%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/component-groups/{id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/component-groups/{id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/component-groups/{id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"component_group[components][]=your-id\" \\\n  -d \"component_group[name]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/component-groups/%7Bid%7D/uptime
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics/data
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics/data \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"data[metric_id][][timestamp]=0\" \\\n  -d \"data[metric_id][][value]=0\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics/%7Bmetric_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics/{metric_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics/{metric_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics/{metric_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"metric[name]=string\
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics/%7Bmetric_id%7D/data
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics/{metric_id}/data \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"data[timestamp]=0\" \\\n  -d \"data[value]=0\
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics/{metric_id}/data \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics_providers
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"metrics_provider[email]=string\" \\\n  -d \"metrics_provider[api_token]=string\" \\\n  -d \"metrics_provider[type]=string\
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics_providers/%7Bmetrics_provider_id%7D
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers/{metrics_provider_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers/{metrics_provider_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"metrics_provider[email]=string\" \\\n  -d \"metrics_provider[api_token]=string\" \\\n  -d \"metrics_provider[type]=string\
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers/{metrics_provider_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/metrics_providers/%7Bmetrics_provider_id%7D/metrics
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers/{metrics_provider_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"metric[name]=string\" \\\n  -d \"metric[transform]=string\" \\\n  -d \"metric[suffix]=string\
+curl https://api.statuspage.io/v1/pages/{page_id}/metrics_providers/{metrics_provider_id}/metrics \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/pages/%7Bpage_id%7D/status_embed_config
+curl https://api.statuspage.io/v1/pages/{page_id}/status_embed_config \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PATCH \\\n  -d \"status_embed_config[position]=string\" \\\n  -d \"status_embed_config[incident_background_color]=string\" \\\n  -d \"status_embed_config[maintenance_text_color]=string\
+curl https://api.statuspage.io/v1/pages/{page_id}/status_embed_config \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+https://developer.statuspage.io/organizations/%7Borganization_id%7D/users
+curl https://api.statuspage.io/v1/organizations/{organization_id}/users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/organizations/{organization_id}/users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X POST \\\n  -d \"user[email]=string\
+https://developer.statuspage.io/organizations/%7Borganization_id%7D/users/%7Buser_id%7D
+curl https://api.statuspage.io/v1/organizations/{organization_id}/users \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X DELETE\n
+https://developer.statuspage.io/organizations/%7Borganization_id%7D/permissions/%7Buser_id%7D
+curl https://api.statuspage.io/v1/organizations/{organization_id}/permissions/{user_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X GET\n
+curl https://api.statuspage.io/v1/organizations/{organization_id}/permissions/{user_id} \\\n  -H \"Authorization: OAuth your-api-key-goes-here\" \\\n  -X PUT \\\n  -d \"pages[page_id][page_configuration]=true\" \\\n  -d \"pages[page_id][incident_manager]=true\" \\\n  -d \"pages[page_id][maintenance_manager]=true\
+https://api.statuspage.io/v1
+#### Obtaining your API Key\n\nAuthentication is done via an API token provided in the Statuspage management interface.\n\n  1. Log in to your account at https://manage.statuspage.io/login.\n  2. Click on your avatar in the bottom left of your screen to access the user menu.\n  3. Click **API info**.\n\n### Passing your API key in an authorization header\n\nThe following example authenticates you with the Statuspage API.  Along with the Page ID\nlisted on the API page, we can fetch your page profile.\n\n    curl -H \"Authorization: OAuth 89a229ce1a8dbcf9ff30430fbe35eb4c0426574bca932061892cefd2138aa4b1\" \\\n      https://api.statuspage.io/v1/pages/gytm4qzbx9t6.json\n\n### Passing your API key in a query param\n\n    curl \"https://api.statuspage.io/v1/pages/gytm4qzbx9t6.json?api_key=89a229ce1a8dbcf9ff30430fbe35eb4c0426574bca932061892cefd2138aa4b1\"\n
+https://www.mycompany.com
+https://api.statuspage.io/v1/exampl
+quarantined](https://help.statuspage.io/knowledge_base/topics/quarantined-subscrib

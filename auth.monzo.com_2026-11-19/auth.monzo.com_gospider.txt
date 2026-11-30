@@ -1,0 +1,13 @@
+https://auth.monzo.com/*
+https://auth.monzo.com/
+https://auth.monzo.com
+https://auth.monzo.com/manifest.json
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/r3NqzsAFCI_aplo5tU9Qy/_ssgManifest.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/chunks/webpack-fe49e21536a4d9ba.js
+[url] - [code-200] - https://internal-api.monzo.com/static/util.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/r3NqzsAFCI_aplo5tU9Qy/_buildManifest.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/chunks/framework-e82a91356956e6c8.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/chunks/pages/index-2b44086f7b9818ac.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/chunks/main-4553847eec5831c5.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://static-assets.monzo.com/external-login/ea8e68223fcdf0e789a7e6ae00a6eeb372fe4ea9/_next/static/chunks/pages/_app-934f21fd11da404e.js

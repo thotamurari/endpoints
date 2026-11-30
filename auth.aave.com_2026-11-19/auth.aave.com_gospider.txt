@@ -1,0 +1,7 @@
+https://auth.aave.com/
+https://auth.aave.com/$
+https://auth.aave.com/login/login.htm
+https://auth.aave.com/app/UserHome?iss=https%3A%2F%2Fauth.aave.com&session_hint=AUTHENTICATED
+https://auth.aave.com/api/internal/brand/theme/style-sheet?touch-point=END_USER_DASHBOARD&v=3614aa9b7dc382b1ec5ae98e50cb8b942f7a2b7fb98b8f823640a71d4a74f97465da74b3213ff2d6534cc58c625b0ee8
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/apps/enduser-v2.enduser/0.0.1-2574-gb8658e9/static/js/main.js

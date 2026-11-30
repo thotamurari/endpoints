@@ -1,0 +1,11 @@
+https://beta.tadabase.io/signin
+https://beta.tadabase.io/signup
+[url] - [code-200] - https://beta.tadabase.io/vendor/bower_components/jquery/dist/jquery.min.js
+https://beta.tadabase.io/sso/google/login
+https://beta.tadabase.io/forgot-password
+[url] - [code-200] - https://beta.tadabase.io/vendor/bower_components/jquery/dist/jquery.js
+[url] - [code-200] - https://beta.tadabase.io/signin
+
+[url] - [code-200] - https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js
+[url] - [code-200] - https://web-sdk.smartlook.com/recorder.js
+[url] - [code-200] - https://assets.customer.io/assets/track.js

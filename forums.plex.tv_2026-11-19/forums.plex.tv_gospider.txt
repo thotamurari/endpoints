@@ -1,0 +1,45 @@
+https://forums.plex.tv/
+https://forums.plex.tv/admin/
+https://forums.plex.tv/auth/
+https://forums.plex.tv/assets/browser-update*.js
+https://forums.plex.tv/email/
+https://forums.plex.tv/session
+https://forums.plex.tv/user-api-key
+https://forums.plex.tv/*?api_key*
+https://forums.plex.tv/*?*api_key*
+https://forums.plex.tv/badges
+https://forums.plex.tv/my
+https://forums.plex.tv/search
+https://forums.plex.tv/tag/*/l
+https://forums.plex.tv/g
+https://forums.plex.tv/t/*/*.rss
+https://forums.plex.tv/c/*.rss
+https://forums.plex.tv
+[aws-s3] - //s3.amazonaws.com/icomoon.io
+https://forums.plex.tv/opensearch.xml
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/33bc3a057cf3dad15d64d21c5f13759f7caa4017.js?__ws=forums.plex.tv
+https://sea1.discourse-cdn.com/plex/theme-javascripts/1983c0be31b93431fc61ee818a4cc929aa77ec59.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/c5f2d96f44837987139c28f296b0f728050d6539.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/842a76074552efee2409dd68df1385080ea9853e.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/extra-locales/e9e643aacc8633193978648a9569109cba45a376/en/overrides.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/43aea58aff26d6da9ded9ff4028c61750d73e6aa.js?__ws=forums.plex.tv
+https://sea1.discourse-cdn.com/plex/theme-javascripts/d0fb10127975f39bebc6b463df6cb79ffa62623b.js?__ws=forums.plex.tv
+[url] - [code-200] - https://global.discourse-cdn.com/plex/assets/js/browser-update-91688f13.js
+
+[url] - [code-200] - https://global.discourse-cdn.com/plex/assets/js/browser-detect-47cf9e6d.js
+https://forums.plex.tv/manifest.webmanifest
+https://sea1.discourse-cdn.com/plex/theme-javascripts/f3fbebb28184d5f803a10fa95558c711fc347a6c.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/8a75191aab59dd8455eb6d56754ba3f24a07589b.js?__ws=forums.plex.tv
+https://sea1.discourse-cdn.com/plex/theme-javascripts/d4d22c46dfca865e105811f739f52e943ebe8ce5.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/899b2342029e39d5b991e08852835ab0b660d8a8.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/theme-javascripts/b1f23f3db69908be74038c555483b64e81cb62e3.js?__ws=forums.plex.tv
+[url] - [code-200] - https://sea1.discourse-cdn.com/plex/extra-locales/fa9c0685528ae87a0a50db8756c7403fb654aa9c/en/main.js
+[url] - [code-200] - https://global.discourse-cdn.com/plex/assets/js/google-universal-analytics-v4-43cb071f.js
+[url] - [code-200] - https://global.discourse-cdn.com/plex/assets/plugins/footnote_extra-95ffab71.js
+https://forums.plex.tv/u/
+[url] - [code-200] - https://global.discourse-cdn.com/plex/assets/js/discourse-b5l4rtm2.digested.js
+https://forums.plex.tv/latest.md
+https://forums.plex.tv/posts.rss
+https://forums.plex.tv/latest?no_definitions=true&page=1
+https://forums.plex.tv/latest.rss

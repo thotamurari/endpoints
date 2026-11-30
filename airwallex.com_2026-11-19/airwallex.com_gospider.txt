@@ -1,0 +1,43 @@
+https://airwallex.com
+https://airwallex.com/
+https://airwallex.com/app/
+https://airwallex.com/app1/
+https://airwallex.com/shopifyapp
+https://airwallex.com/webapp/fraud/
+https://airwallex.com/api/fx/
+https://airwallex.com/api/v1/
+https://airwallex.com/app/login
+https://airwallex.com/app1/static/*.js$
+https://airwallex.com/app1/static/*.css$
+https://airwallex.com/assets/elements.bundle.min.js
+https://airwallex.com/components/sdk/
+https://airwallex.com/corpsite-region
+https://airwallex.com/enet-ping
+https://airwallex.com/events/diagnostic/
+https://airwallex.com/hosted-sca/sdk/
+https://airwallex.com/iam-auth-middleware/
+https://airwallex.com/pay/
+https://airwallex.com/webapp/finos-copilot/
+https://airwallex.com/webapp/login/
+https://airwallex.com/widgets/sdk-controller/
+https://www.airwallex.com:443/app/
+https://www.airwallex.com:443/app/login
+https://www.airwallex.com:443/app1/
+https://www.airwallex.com:443/corpsite-region
+[url] - [code-200] - https://fast.appcues.com/73075.js
+[url] - [code-200] - https://static.airwallex.com/shared-common/ga4-config/loadEnvGa4Config.js
+https://www.airwallex.com:443/hosted-sca/sdk/
+https://www.airwallex.com:443/enet-ping
+https://www.airwallex.com:443/widgets/sdk-controller/
+https://www.airwallex.com:443/app1/public/manifest.json
+[url] - [code-200] - https://region-lookup.airwallex.com/region.js
+https://www.airwallex.com:443/widgets/hostedflows//public/manifest.json
+[url] - [code-200] - https://www.airwallex.com:443/app1/static/1.1325.0/js/main.497bc1aa9ff9dc9c73f7.js
+[url] - [code-200] - https://static.airwallex.com/webapp/fraud/device-fingerprint/webapp.js
+[url] - [code-200] - https://static.airwallex.com/hosted-sca/v3.25.3/static/js/lib-polyfill.99bc6be9.js
+[url] - [code-200] - https://static.airwallex.com/hosted-sca/v3.25.3/static/js/main.4bd204a6.js
+[url] - [code-200] - https://www.airwallex.com:443/widgets/hostedflows/static/1.90.1/js/main.ef44f29944a5650ad13e.js
+[url] - [code-200] - https://static.airwallex.com/hosted-sca/v3.25.3/static/js/lib-react.d8f8f62c.js
+
+[url] - [code-200] - https://static.airwallex.com/hosted-sca/v3.25.3/static/js/7993.76ce9b71.js
+[url] - [code-200] - https://static.airwallex.com/hosted-sca/v3.25.3/static/js/lib-router.3a481836.js

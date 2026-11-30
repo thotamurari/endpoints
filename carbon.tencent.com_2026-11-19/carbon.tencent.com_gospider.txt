@@ -1,0 +1,19 @@
+https://carbon.tencent.com/
+https://carbon.tencent.com
+[url] - [code-200] - https://carbon.tencent.com/globalConfig.js
+
+[url] - [code-200] - https://carbon.tencent.com/carbon-lab.0ee7b3db70.121.main.js
+[url] - [code-200] - https://ossweb-img.qq.com/images/js/TGMobileShare/TGMobileShare.min.js
+[url] - [code-200] - https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.js
+[url] - [code-200] - https://carbon.tencent.com/carbon-lab.45b53d92f6.54.main.js
+[url] - [code-200] - https://carbon.tencent.com/carbon-lab.d6b4b3d088.694.main.js
+https://carbon.tencent.com/logout?redirect=https://tanlive.com/logout?redirect=https://tanlive.cig.tencentcs.com/logout?return_to=https://carbon.tencent.com/
+[url] - [code-200] - https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.min.js
+https://carbon.tencent.com/text/css
+https://tanlive-idp.cig.tencentcs.com/sso/tn-fb24ab7b259b4ca09c918b14d328fbb9/ai-bbc8f4e866dc40778500c166452e3881/oidc/authorize?redirect_uri=https://carbon.tencent.com/api/iam/oauth2/link_callback&client_id=ai-bbc8f4e866dc40778500c166452e3881&scope=all&response_type=code&from=idp&state=carbonlab
+https://carbon.tencent.com/projects
+https://carbon.tencent.com/logout
+https://carbon.tencent.com/application/json
+https://carbon.tencent.com/multipart/form-data
+https://carbon.tencent.com/text/plain
+https://carbon.tencent.com/application/x-www-form-urlencoded

@@ -1,0 +1,15 @@
+https://datastax-oss.atlassian.net/
+https://datastax-oss.atlassian.net/wiki/
+https://datastax-oss.atlassian.net/sr/
+https://datastax-oss.atlassian.net/si/
+https://datastax-oss.atlassian.net/charts
+https://datastax-oss.atlassian.net/secure/ConfigureReport.jspa
+https://datastax-oss.atlassian.net/secure/ConfigureReport!default.jspa
+https://datastax-oss.atlassian.net/secure/admin/
+https://datastax-oss.atlassian.net/l/cx/
+https://datastax-oss.atlassian.net/login
+https://datastax-oss.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdatastax-oss.atlassian.net
+https://datastax-oss.atlassian.net/jira/projects
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F455d4d26-9225-4124-ae38-f55db5f54c69%26continue%3Dhttps%253A%252F%252Fdatastax-oss.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=admin--jira-atlas-75650&orgId=bdb7f27f-916c-4044-98f1-220779508418
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F455d4d26-9225-4124-ae38-f55db5f54c69%26continue%3Dhttps%253A%252F%252Fdatastax-oss.atlassian.net&application=admin--jira-atlas-75650&orgId=bdb7f27f-916c-4044-98f1-220779508418

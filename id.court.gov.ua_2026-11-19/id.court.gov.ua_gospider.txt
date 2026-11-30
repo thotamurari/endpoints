@@ -1,0 +1,10 @@
+https://id.court.gov.ua
+[url] - [code-200] - https://id.court.gov.ua/js/jquery/jquery-3.6.0.js
+[url] - [code-200] - https://id.court.gov.ua/js/jquery/jquery-ui-1.13.2.js
+[url] - [code-200] - https://id.court.gov.ua/js/jquery/jquery-ui-1.13.2.min.js
+[url] - [code-200] - https://id.court.gov.ua/js/app.js
+[url] - [code-200] - https://id.court.gov.ua/js/jquery/jquery-3.6.0.min.js
+
+[url] - [code-200] - https://id.court.gov.ua/settings.json
+[url] - [code-200] - https://id.court.gov.ua/download/CAs.json
+https://id.court.gov.ua/download/CACertificates.p7b

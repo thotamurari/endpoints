@@ -1,0 +1,19 @@
+https://id.vk.com/auth*
+https://id.vk.com/restore/?*
+https://id.vk.com/about/business/go/docs/ru/vkid/archive*
+https://id.vk.com/*?p=Home*
+https://id.vk.com/about/business/go/accounts*
+https://id.vk.com/button_one_tap_auth*
+https://id.vk.com/authorize*
+https://id.vk.com/floating_one_tap_auth*
+https://id.vk.com/disable_page
+https://id.vk.com/mail_auth
+https://id.vk.com/messenger
+https://id.vk.com/not_robot_captcha
+https://id.vk.com/qr_auth
+https://id.vk.com
+[url] - [code-200] - https://st.vk.com/vkid/vkid-bff/dist/projects/qrAuth-web/entrypoints/entry.080cbd73.js
+[url] - [code-200] - https://ad.mail.ru/static/sync-loader.js
+[url] - [code-200] - https://st.vk.com/vkid/vkid-bff/dist/projects/notRobotCaptcha-web/entrypoints/entry.243b7a49.js
+[url] - [code-200] - https://static.vk.com/vkid/1.1.1435/mail_auth.js
+[url] - [code-200] - https://static.vk.com/vkid/1.1.1435/messenger.js

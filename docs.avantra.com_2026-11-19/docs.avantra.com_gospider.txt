@@ -1,0 +1,4 @@
+https://docs.avantra.com/
+https://id.avantra.com/auth/realms/Support/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fdocs.avantra.com%2Foidc%2Fcallback&scope=openid+email+profile&code_challenge=dJ7FHu2kIng1NGc-2p-6IIa0Hv2j2lNXXpzVfS9Gx74&code_challenge_method=S256&state=otWZ2PhAvkcX8G1HWBcl89mDfZfuo7wpP0hmVnJw_Qo&nonce=6fiwaQspqeEkeES8XDCg7F4WTVLTHwrEXK4Vr4yMUOA&client_id=docs-prod&response_type=code
+https://id.avantra.com/auth/realms/Support/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fdocs.avantra.com%2Foidc%2Fcallback&scope=openid+email+profile&code_challenge=qZwLR89ztWRW9v2iX9oR_UuH1PBVXYiNG-jUOySioYU&code_challenge_method=S256&state=dXO1WlZbyX1qV95q37M6kfIqJUqAtLJpCZbCYlOz7Iw&nonce=kxedFQwKocftLpWjZ-QrDIiLjLjgCYkWl0hRfiO9yQw&client_id=docs-prod&response_type=code
+[url] - [code-200] - https://id.avantra.com/auth/resources/9l6hv/login/avantra-after-upgrade-to-v26/js/passwordVisibility.js

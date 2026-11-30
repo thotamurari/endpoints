@@ -1,0 +1,35 @@
+https://affapi.abhibus.com
+https://affapi.abhibus.com/cdn-cgi/
+https://affapi.abhibus.com/beta/
+https://affapi.abhibus.com/bus_search
+https://affapi.abhibus.com/confirmation
+https://affapi.abhibus.com/search
+https://affapi.abhibus.com/bus_search/
+https://affapi.abhibus.com/getonewayservices/
+https://affapi.abhibus.com/?source=
+https://affapi.abhibus.com/?*source=*
+https://affapi.abhibus.com/landingpage
+https://affapi.abhibus.com/views/home.php
+https://affapi.abhibus.com/payments/
+https://affapi.abhibus.com/api/
+https://affapi.abhibus.com/*.pdf$
+https://affapi.abhibus.com/logs/
+https://affapi.abhibus.com/*/_next/data/*
+https://affapi.abhibus.com/metrics/
+https://affapi.abhibus.com/blog/wp-content/*
+https://affapi.abhibus.com/account/sign_in
+https://affapi.abhibus.com/
+[url] - [code-200] - https://affapi.abhibus.com/static/js/vendor-abrs-ui.342e342e35.js
+[url] - [code-200] - https://affapi.abhibus.com/static/js/framework.342e342e35.js
+[url] - [code-200] - https://affapi.abhibus.com/static/js/redux.342e342e35.js
+[url] - [code-200] - https://affapi.abhibus.com/static/js/main.342e342e35.js
+http://affapi.abhibus.com/
+[url] - [code-200] - https://affapi.abhibus.com/static/index-BqhPCVV5.js
+https://affapi.abhibus.com/static/redux-vendor-MsHI4YmG.js
+https://affapi.abhibus.com/static/react-vendor-jcW0oj_Y.js
+https://affapi.abhibus.com/static/axios-BD1TcM6U.js
+[url] - [code-200] - http://affapi.abhibus.com/static/js/vendor-abrs-ui.342e342e35.js
+[url] - [code-200] - http://affapi.abhibus.com/static/js/framework.342e342e35.js
+[url] - [code-200] - http://affapi.abhibus.com/static/js/redux.342e342e35.js
+https://affapi.abhibus.com/static/sentry-BQIABCvg.js
+[url] - [code-200] - http://affapi.abhibus.com/static/js/main.342e342e35.js

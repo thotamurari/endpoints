@@ -1,0 +1,143 @@
+https://demeter.zendesk.com/children
+https://demeter.zendesk.com/groups
+https://demeter.zendesk.com/organizations
+https://demeter.zendesk.com/requests
+https://demeter.zendesk.com/registration
+https://demeter.zendesk.com/plans
+https://demeter.zendesk.com/accounts
+https://demeter.zendesk.com/account
+https://demeter.zendesk.com/proxy
+https://demeter.zendesk.com/rules
+https://demeter.zendesk.com/tags
+https://demeter.zendesk.com/ticket_fields
+https://demeter.zendesk.com/reports
+https://demeter.zendesk.com/search
+https://demeter.zendesk.com/slas
+https://demeter.zendesk.com/integrations
+https://demeter.zendesk.com/users
+https://demeter.zendesk.com/suspended_tickets
+https://demeter.zendesk.com/events
+https://demeter.zendesk.com/console
+https://demeter.zendesk.com/requests/*/satisfaction/
+https://demeter.zendesk.com/hc/activity
+https://demeter.zendesk.com/hc/change_language/
+https://demeter.zendesk.com/hc/communities/public/topics/*?*filter=
+https://demeter.zendesk.com/hc/communities/public/questions$
+https://demeter.zendesk.com/hc/communities/public/questions?*filter=
+https://demeter.zendesk.com/hc/communities/public/questions/unanswered
+https://demeter.zendesk.com/hc/*/signin
+https://demeter.zendesk.com/hc/requests/
+https://demeter.zendesk.com/hc/*/requests/
+https://demeter.zendesk.com/hc/*/requests/new
+https://demeter.zendesk.com/hc/*/search
+https://demeter.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://demeter.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://demeter.zendesk.com/access/normal
+https://demeter.zendesk.com/access/sso_bypass
+https://demeter.zendesk.com/access/unauthenticated
+https://demeter.zendesk.com/theming
+https://demeter.zendesk.com/knowledge
+https://demeter.zendesk.com/access/
+https://demeter.zendesk.com/auth/
+https://demeter.zendesk.com/cdn-cgi/
+https://demeter.zendesk.com/tickets
+https://demeter.zendesk.com
+https://demeter.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdmit.zendesk.com&auth_origin=7700728%2Cfalse%2Ctrue&brand_id=7700728&locale=1&return_to=https%3A%2F%2Fdemeter.zendesk.com%2F&theme=hc
+https://demeter.zendesk.com/agent/admin/ticket_fields
+https://support.dmit.co.th/auth/v3/signin?return_to=https%3A%2F%2Fdemeter.zendesk.com%2Ftags&role=end_user
+https://support.dmit.co.th/auth/v3/signin?return_to=https%3A%2F%2Fdemeter.zendesk.com%2Forganizations&role=end_user
+https://support.dmit.co.th/auth/v3/signin?return_to=https%3A%2F%2Fdemeter.zendesk.com%2Frules&role=end_user
+https://support.dmit.co.th/auth/v3/signin?return_to=https%3A%2F%2Fdemeter.zendesk.com%2Fusers&role=end_user
+https://support.demeterict.com/auth/v3/signin?brand_id=7700728&return_to=https%3A%2F%2Fdemeter.zendesk.com%2Ftheming&role=end_user
+https://support.dmit.co.th/auth/v3/signin?return_to=https%3A%2F%2Fdemeter.zendesk.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://demeter.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://demeter.zendesk.com/hc
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://demeter.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://demeter.zendesk.com/auth/v3/_next/
+https://demeter.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://demeter.zendesk.com/static/chunks/
+https://demeter.zendesk.com/_error
+https://demeter.zendesk.com/mfa
+https://demeter.zendesk.com/sso_bypass
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://demeter.zendesk.com/application/json
+https://demeter.zendesk.com/error
+https://demeter.zendesk.com/password/forgot
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://demeter.zendesk.com/register
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://demeter.zendesk.com/_app
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://demeter.zendesk.com/mfa/setup
+https://demeter.zendesk.com/mfa/manage
+https://demeter.zendesk.com/tsv
+https://demeter.zendesk.com/access/token
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://demeter.zendesk.com/signin
+https://demeter.zendesk.com/password/set
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://demeter.zendesk.com/mfa/required
+https://demeter.zendesk.com/password/reset
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.dmit.co.th/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.demeterict.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://demeter.zendesk.com/
+https://demeter.zendesk.com/YYYY/MM/DD
+https://demeter.zendesk.com/a/b
+https://demeter.zendesk.com/a/i
+https://demeter.zendesk.com/YY/MM/DD
+https://demeter.zendesk.com/_next/
+https://demeter.zendesk.com/#?
+https://demeter.zendesk.com/image/webp
+https://demeter.zendesk.com/_next/image
+https://demeter.zendesk.com/404
+https://demeter.zendesk.com/text/css
+https://demeter.zendesk.com/_next
+https://demeter.zendesk.com/text/plain
+https://demeter.zendesk.com/auth/v3/_next/image
+https://demeter.zendesk.com/:path*
+https://demeter.zendesk.com/text/partytown
+https://demeter.zendesk.com/api
+https://demeter.zendesk.com/_document
+https://demeter.zendesk.com/_not-found
+https://demeter.zendesk.com/index/
+https://demeter.zendesk.com/500
+https://demeter.zendesk.com/_next/data/
+https://demeter.zendesk.com/api/
+https://demeter.zendesk.com/_next/development/request-insights
+https://demeter.zendesk.com/next/router
+https://demeter.zendesk.com/_global-error
+https://demeter.zendesk.com/index
+https://demeter.zendesk.com/public/locales
+https://demeter.zendesk.com/fantasy-land/map
+https://demeter.zendesk.com/fantasy-land/equals
+https://demeter.zendesk.com/i18next/PATH_KEY
+https://demeter.zendesk.com/fantasy-land/reduce
+https://demeter.zendesk.com/fantasy-land/filter

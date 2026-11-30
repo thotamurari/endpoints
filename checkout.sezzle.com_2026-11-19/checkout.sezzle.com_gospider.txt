@@ -1,0 +1,14 @@
+https://checkout.sezzle.com
+[url] - [code-200] - https://checkout.sezzle.com/lib-router.b900dbdc.js
+[url] - [code-200] - https://checkout.sezzle.com/lib-react.16840983.js
+[url] - [code-200] - https://checkout.sezzle.com/index.56dd566f.js
+[url] - [code-200] - https://api.sezzle.com/v1/oscilar/proxy/l03tlcgg/loader.js
+[url] - [code-200] - https://checkout.sezzle.com/lib-axios.02f8d157.js
+[url] - [code-200] - https://checkout.sezzle.com/o.10adb001.js
+
+https://checkout.sezzle.com/application/x-www-form-urlencoded
+https://checkout.sezzle.com/application/json
+https://checkout.sezzle.com/multipart/form-data
+https://checkout.sezzle.com/react-router/dom
+https://checkout.sezzle.com/text/plain
+https://checkout.sezzle.com/lazy.action

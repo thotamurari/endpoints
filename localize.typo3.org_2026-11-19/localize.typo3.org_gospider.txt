@@ -1,0 +1,11 @@
+https://localize.typo3.org/xliff/status.html
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/typo3-universe.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/webcomponents-loader.js
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/statuspage.js
+
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/status/views/index.js
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/status/grid.js
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/vendor/ag-grid-community.min.js?t=1792426857
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/status/views/projects.js
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/status/data.js
+[url] - [code-200] - https://localize.typo3.org/xliff/assets/js/status/render-language.js

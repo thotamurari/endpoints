@@ -1,0 +1,7 @@
+https://dandamarketplace.accenture.com/robots.txt
+https://dandamarketplace.accenture.com/
+https://dandamarketplace.accenture.com/sitemap.xml
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://dandamarketplace.accenture.com/sitemap.xml matched!
+[ txt ] https://dandamarketplace.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://dandamarketplace.accenture.com/sitemap.xml

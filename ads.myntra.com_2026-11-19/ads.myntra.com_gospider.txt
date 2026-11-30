@@ -1,0 +1,1 @@
+https://console.cloud.flipkart.com/c/auth/init?client_id=ads&redirect_uri=https://ads.myntra.com/central_login_callback&kc_idp_hint=oidc&scope=openid%20email%20profile%20roles

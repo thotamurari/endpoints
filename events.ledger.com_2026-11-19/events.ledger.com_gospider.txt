@@ -1,0 +1,237 @@
+https://events.ledger.com/
+https://events.ledger.com/products/account
+https://events.ledger.com/products/orders
+https://events.ledger.com/products/checkout
+https://events.ledger.com/*/products/account
+https://events.ledger.com/*/products/orders
+https://events.ledger.com/*/products/checkout
+https://events.ledger.com/collections/account
+https://events.ledger.com/collections/orders
+https://events.ledger.com/collections/checkout
+https://events.ledger.com/*/collections/account
+https://events.ledger.com/*/collections/orders
+https://events.ledger.com/*/collections/checkout
+https://events.ledger.com/pages/checkout
+https://events.ledger.com/*/pages/checkout
+https://events.ledger.com/blogs/*account
+https://events.ledger.com/blogs/*orders
+https://events.ledger.com/blogs/*checkout
+https://events.ledger.com/*/blogs/*account
+https://events.ledger.com/*/blogs/*orders
+https://events.ledger.com/*/blogs/*checkout
+https://events.ledger.com/admin
+https://events.ledger.com/cart/
+https://events.ledger.com/*/cart/
+https://events.ledger.com/checkout
+https://events.ledger.com/*/checkout
+https://events.ledger.com/checkouts/
+https://events.ledger.com/*/checkouts/
+https://events.ledger.com/orders
+https://events.ledger.com/*/orders
+https://events.ledger.com/account/login
+https://events.ledger.com/*/account/login
+https://events.ledger.com/account
+https://events.ledger.com/*/account
+https://events.ledger.com/87078404420
+https://events.ledger.com/cdn/wpm/*.js
+https://events.ledger.com/services
+https://events.ledger.com/sf_*
+https://events.ledger.com/.well-known/shopify/monorail
+https://events.ledger.com/cart.js
+https://events.ledger.com/*/cart.js
+https://events.ledger.com/recommendations/products
+https://events.ledger.com/*/recommendations/products
+https://events.ledger.com/collections/*sort_by*
+https://events.ledger.com/*/collections/*sort_by*
+https://events.ledger.com/collections/*+*
+https://events.ledger.com/collections/*%2B*
+https://events.ledger.com/collections/*%2b*
+https://events.ledger.com/*/collections/*+*
+https://events.ledger.com/*/collections/*%2B*
+https://events.ledger.com/*/collections/*%2b*
+https://events.ledger.com/collections/*filter*&*filter*
+https://events.ledger.com/*/collections/*filter*&*filter*
+https://events.ledger.com/blogs/*+*
+https://events.ledger.com/blogs/*%2B*
+https://events.ledger.com/blogs/*%2b*
+https://events.ledger.com/*/blogs/*+*
+https://events.ledger.com/*/blogs/*%2B*
+https://events.ledger.com/*/blogs/*%2b*
+https://events.ledger.com/*?*ls=*&ls=*
+https://events.ledger.com/*?*ls%3*ls%3*
+https://events.ledger.com/*?*oseid=*
+https://events.ledger.com/*?*preview_theme_id=*
+https://events.ledger.com/*?*preview_script_id=*
+https://events.ledger.com/products/
+https://events.ledger.com/*/products/
+https://events.ledger.com/collections/
+https://events.ledger.com/*/collections/
+https://events.ledger.com/pages/
+https://events.ledger.com/*/pages/
+https://events.ledger.com/blogs/
+https://events.ledger.com/*/blogs/
+https://events.ledger.com
+https://events.ledger.com/.well-known/ucp
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/predictive-search.js?v=57209189334897115771728571252
+https://events.ledger.com/cart
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/quantity-popover.js?v=987015268078116491728571252
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/animations.js?v=88693664871331136111728571250
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/search-form.js?v=133129549252120666541728571252
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/constants.js?v=132983761750457495441728571250
+https://events.ledger.com/collections/all
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/details-modal.js?v=25581673532751508451728571250
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/global.js?v=152862011079830610291728571250
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/cart-notification.js?v=133508293167896966491728571250
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/compiled_assets/scripts.js?v=184325197989695213571789423211
+https://events.ledger.com/customer_authentication/redirect?locale=en&region_country=US
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+https://events.ledger.com/policies/privacy-policy
+[url] - [code-200] - https://events.ledger.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=2736816452
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/cart.js?v=53973376719736494311728571250
+
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/pubsub.js?v=158357773527763999511728571252
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/details-disclosure.js?v=13653116266235556501728571250
+[url] - [code-200] - https://events.ledger.com/cdn/shop/t/2/assets/localization-form.js?v=144176611646395275351728571251
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.Se3hy2Za.js
+https://events.ledger.com/products/secure-mode-cap-purple
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.LULKpHMw.js
+https://events.ledger.com/products/revenge-of-the-atom-tote-black
+https://events.ledger.com/products/ledger-nano-gen5-folio
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.R4_me9ZI.js
+https://events.ledger.com/products/ledger-phone-lanyard
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zToUVEHW.js
+https://events.ledger.com/products/proof-of-you-t-shirt-creme
+https://events.ledger.com/products/ledger-wallet-playing-card
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.CZ6riTKA.js
+https://events.ledger.com/products/ledger-nano-gen5
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CY-dTnx2.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.Cp-SYh0N.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.DvbP73xj.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.sJP_o5ca.js
+https://events.ledger.com/products/revenge-of-the-atom-t-shirt-black
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.Cls9aDMV.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.BDXej-sl.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C5AET_n2.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+https://events.ledger.com/products/ledger-flex-ferro-fuchsia
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e-legacy.CeaLe3Ho.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.BQNNsbUE.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Dwsmruq6.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.BzCjKrgJ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/542b75cf-legacy.g9Stxh_S.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.C1DPlSKY.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.hDw6osgr.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DURRdQM7.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DyvgNADa.js
+https://events.ledger.com/products/secure-mode-waterproof-phone-bag
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/e29daa9a-legacy.vIpBWxdG.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.DOtH3esM.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.8ZfDoQTm.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e-legacy.BVC571xr.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.B5G8H7rI.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/9e556116-legacy.CbBX27_i.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BWXvVikC.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.D6two9i1.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/64c3067d-legacy.drFH0six.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.CBkbnm9M.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.BbA9jrAW.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.SjW_qmz8.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DjcLieVu.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.BtcB9HiX.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.BH5I9h2p.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.CMNHcKTI.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Cvwfs4DZ.js
+https://events.ledger.com/products/ledger-nano-gen5-badges
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.ldYaSd_v.js
+https://events.ledger.com/products/san-antonio-spurs-ledger-nano-gen5-bundle
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.43k55lFS.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.D5vdZmt9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/c380a132-legacy.BITme9Q2.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/e6980119-legacy.EAymr-U4.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/114cc9d1-legacy.BvFx2qFg.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.7wtjuSsJ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.T-BdjNA9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.aT8fmRMH.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36-legacy.hj2RQ1r5.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/b2ef26e8-legacy.Dv7ioBv_.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/62a11d3e-legacy.B5W3mh85.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7-legacy.B77j0qLD.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/53e8828a-legacy.CfwgNy0A.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/8efef14b-legacy.DsY7Lf7w.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff-legacy.BtOQy4aF.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/0b704646-legacy.CKtb9hRT.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/2bce9289-legacy.D4I5rvFL.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.C2OTaorp.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0-legacy.NWRaJSwE.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.DZak6t-G.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/0be192b6-legacy.BGHQDRls.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/99bfe9cf-legacy.CRnGYq8f.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/b290e37f-legacy.ahiMyODu.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.CzaS2fM_.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/55432860-legacy.CS_jf79-.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/9a493f3d-legacy.C88ngjbW.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/b2371320-legacy.BnUK4MxF.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/70565d02-legacy.MxALu7vs.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/4205169c-legacy.Dxkj68a0.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.DLKuZ5QQ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/def19bdd-legacy.3Yhgg8et.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/e1177f6f-legacy.IwLCaDIt.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.BC-AQp18.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a735741f-legacy.BRqAjW6J.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a7ef2c81-legacy.DJrQbajW.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.BeqLU2Yo.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/2b0d1656-legacy.pYfaCa9p.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/3c46c6f5-legacy.Bhsd5eJH.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DVskTZ80.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+https://events.ledger.com/products/ledger-flex
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/045c921f-legacy.BYxn9-B9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/3839d836-legacy.CxgBP3S4.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/0d85278a-legacy.BTJCAVkt.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.D8CtT9UB.js
+https://events.ledger.com/products/ledger-stax
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.DUsl_Rco.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5d5cabdf-legacy.Drjk_TUI.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/71b36506-legacy.C_UB8NIF.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/abf134e3-legacy.BPiDsRE6.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded-legacy.BmJ-AYpX.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7-legacy.BEWZchXL.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a012ee00-legacy.CYV012Mm.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/dfb65aab-legacy.CREXm1Bv.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5677c11b-legacy.CBhj_EQU.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.CAuX5aBl.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/139f607b-legacy.BGl2FiMW.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/ea392d18-legacy.Dh-QAzEc.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.YeTckPRj.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5-legacy.DNCOAvYT.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.Kx6zlbhA.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5a1effbb-legacy.Dl0Q5RLQ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/c1adaf81-legacy.d2qyryhJ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.CQT-61x9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337-legacy.CQ8RWpqZ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/5f1fce8b-legacy.Dffn7rn9.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/21162507-legacy.DqWwuS7k.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.0QwA866F.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/a0df1226-legacy.fgg2cXaJ.js
+[url] - [code-200] - https://events.ledger.com/cdn/shopifycloud/checkout-web/assets/c1/bdb60128-legacy.0_zmopSQ.js

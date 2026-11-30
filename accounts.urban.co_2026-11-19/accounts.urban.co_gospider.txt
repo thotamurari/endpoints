@@ -1,0 +1,32 @@
+https://accounts.urban.co/login
+https://accounts.urban.co
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js
+[url] - [code-200] - https://accounts.urban.co/js/gdpr-vanilla.js
+[url] - [code-200] - https://accounts.urban.co/js/gdpr.js
+[url] - [code-200] - https://accounts.urban.co/accounts/runtime.90c6fb15fa3ababc.js
+[url] - [code-200] - https://accounts.urban.co/js/jquery.min.js
+[url] - [code-200] - https://accounts.urban.co/accounts/polyfills.33141c9305592ec4.js
+https://accounts.urban.co/
+
+[url] - [code-200] - https://accounts.urban.co/accounts/main.432572891131f10a.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=loadGRecaptchas&render=explicit
+[url] - [code-200] - https://accounts.urban.co/js/main-login.js
+https://accounts.urban.co/facebook-login
+[url] - [code-200] - https://accounts.urban.co/js/wa-loader.js
+[url] - [code-200] - https://accounts.urban.co/js/sweetalert2.min.js
+[url] - [code-200] - https://accounts.urban.co/js/app.js
+[url] - [code-200] - https://accounts.urban.co/js/libs/additional-methods.min.js
+https://accounts.urban.co/create-account
+[url] - [code-200] - https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.js
+[url] - [code-200] - https://platform.twitter.com/widgets.js
+https://accounts.urban.co/forgotten-password
+[url] - [code-200] - https://widget.trustpilot.com/bootstrap/v5/tp.widget.sync.bootstrap.min.js
+[url] - [code-200] - https://accounts.urban.co/js/chat-widget.js
+https://accounts.urban.co/claim-your-account
+[url] - [code-200] - https://widget.trustpilot.com/bootstrap/v5/tp.widget.sync.bootstrap.js
+[url] - [code-200] - https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js
+[url] - [code-200] - https://accounts.urban.co/js/libs/mobile-detect/mobile-detect.min.js
+[url] - [code-200] - https://accounts.urban.co/js/libs/jquery.validate.min.js
+https://accounts.urban.co/js/polyfills.
+[url] - [code-200] - https://accounts.urban.co/js/libs/swiper/swiper.jquery.min.js
+[url] - [code-200] - https://accounts.urban.co/js/web-accounts.js

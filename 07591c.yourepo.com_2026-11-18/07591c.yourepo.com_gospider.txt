@@ -1,0 +1,10 @@
+https://07591c.yourepo.com/
+https://07591c.yourepo.com/.well-known/
+https://07591c.yourepo.com/Release
+https://07591c.yourepo.com/cgi-bin
+https://07591c.yourepo.com/payment_endpoint
+https://07591c.yourepo.com/*.inc$
+https://07591c.yourepo.com/*.cgi
+https://07591c.yourepo.com/*.bz2$
+https://07591c.yourepo.com/*.deb$
+https://07591c.yourepo.com

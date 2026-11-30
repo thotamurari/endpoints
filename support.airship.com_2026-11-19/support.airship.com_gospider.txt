@@ -1,0 +1,72 @@
+https://support.airship.com/children
+https://support.airship.com/groups
+https://support.airship.com/organizations
+https://support.airship.com/requests
+https://support.airship.com/registration
+https://support.airship.com/plans
+https://support.airship.com/accounts
+https://support.airship.com/account
+https://support.airship.com/proxy
+https://support.airship.com/rules
+https://support.airship.com/tags
+https://support.airship.com/ticket_fields
+https://support.airship.com/reports
+https://support.airship.com/search
+https://support.airship.com/slas
+https://support.airship.com/integrations
+https://support.airship.com/users
+https://support.airship.com/suspended_tickets
+https://support.airship.com/events
+https://support.airship.com/console
+https://support.airship.com/requests/*/satisfaction/
+https://support.airship.com/hc/activity
+https://support.airship.com/hc/change_language/
+https://support.airship.com/hc/communities/public/topics/*?*filter=
+https://support.airship.com/hc/communities/public/questions$
+https://support.airship.com/hc/communities/public/questions?*filter=
+https://support.airship.com/hc/communities/public/questions/unanswered
+https://support.airship.com/hc/*/signin
+https://support.airship.com/hc/requests/
+https://support.airship.com/hc/*/requests/
+https://support.airship.com/hc/*/requests/new
+https://support.airship.com/hc/*/search
+https://support.airship.com/api/v2/help_center/*/articles/*/stats/view
+https://support.airship.com/api/v2/help_center/community/posts/*/stats/view
+https://support.airship.com/access/normal
+https://support.airship.com/access/sso_bypass
+https://support.airship.com/access/unauthenticated
+https://support.airship.com/theming
+https://support.airship.com/knowledge
+https://support.airship.com/access/
+https://support.airship.com/auth/
+https://support.airship.com/cdn-cgi/
+https://support.airship.com/tickets
+https://support.airship.com
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Ftickets%26timestamp%3D1795115391
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.airship.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.airship.com/agent/admin/ticket_fields
+https://support.airship.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdirigible.zendesk.com&auth_origin=2540966%2Ctrue%2Ctrue&brand_id=2540966&locale=1&return_to=https%3A%2F%2Fsupport.airship.com%2F&theme=hc
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Frules%26timestamp%3D1795115391
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Fusers%26timestamp%3D1795115390
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Fsuspended_tickets%26timestamp%3D1795115391
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Forganizations%26timestamp%3D1795115392
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26locale_id%3D1%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%26timestamp%3D1795115391
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.airship.com/hc
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Freports%26timestamp%3D1795115391
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Ftags%26timestamp%3D1795115391
+https://go.airship.com/accounts/login/?next=/accounts/support/login/us%3Fbrand_id%3D2540966%26locale_id%3D1%26return_to%3Dhttps%253A%252F%252Fsupport.airship.com%252Ftheming%26timestamp%3D1795115392
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.airship.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://support.airship.com/auth/v3/_next/
+https://support.airship.com/auth/v3/_next/static/chunks/static/chunks/

@@ -1,0 +1,13 @@
+https://ds.aircall.io/robots.txt
+https://ds.aircall.io/sitemap.xml
+https://ds.aircall.io/
+https://design.aircall.io/ds/latest/favicon.svg
+https://design.aircall.io/ds/latest/sb-manager/runtime.js
+https://design.aircall.io/ds/latest/sb-addons/designs-7/register-panel-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/a11y-3/manager-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/storybook-core-server-presets-0/common-manager-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/pseudo-states-4/manager-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/docs-1/manager-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/themes-2/manager-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/chromatic-com-storybook-5/manager-bundle.js
+https://design.aircall.io/ds/latest/sb-addons/vitest-6/manager-bundle.js

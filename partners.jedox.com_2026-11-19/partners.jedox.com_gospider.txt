@@ -1,0 +1,26 @@
+https://partners.jedox.com
+[url] - [code-200] - https://partners.jedox.com/js/config.js?rel=1794606592551
+
+[url] - [code-200] - https://checkout.stripe.com/checkout.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/lib/bootstrap/bootstrap.bundle.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/common/lib/calendar/js/calendar.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/common/lib/looker-embed-sdk.min.js?v=20260716
+[url] - [code-200] - https://partners.jedox.com/common/lib/hicharts/modules/accessibility.js?v=20261027
+[url] - [code-200] - https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js?rel=1794864575340
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@brightcove/player-loader@1.8.0/dist/brightcove-player-loader.min.js?rel=1794864575340
+https://partners.jedox.com/rest
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@brightcove/player-loader@1.8.0/dist/brightcove-player-loader.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/lib/bootstrap/bootstrap.bundle.min.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/common/lib/calendar/js/calendar.min.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/common/lib/third-party.js?v=20251222
+[url] - [code-200] - https://partners.jedox.com/dist/js/app.min.32d5531f.js?rel=1794864575340
+[url] - [code-200] - https://partners.jedox.com/dist/partials/app.templates.170aa75c.js?rel=1794864575340
+https://partners.jedox.com/embed/extensions
+https://partners.jedox.com/login/embed/
+https://partners.jedox.com/application/json
+https://partners.jedox.com/common/lib/application/json
+https://partners.jedox.com/embed/explore
+https://partners.jedox.com/embed/dashboards
+https://partners.jedox.com/embed/looks
+https://partners.jedox.com/lib/bootstrap/text/html
+https://partners.jedox.com/text/html

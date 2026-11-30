@@ -1,0 +1,8 @@
+https://login.mindyourpass.io/account/signin?ReturnUrl=%2F
+[url] - [code-200] - https://login.mindyourpass.io/lib/jquery/jquery-3.7.1.min.js
+[url] - [code-200] - https://login.mindyourpass.io/lib/argon2-browser/dist/argon2-bundled.min.js
+[url] - [code-200] - https://login.mindyourpass.io/lib/bowser/dist/bundle.js
+[url] - [code-200] - https://login.mindyourpass.io/lib/jquery-validation/jquery.validate.min.js
+[url] - [code-200] - https://login.mindyourpass.io/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+[url] - [code-200] - https://login.mindyourpass.io/js/site.js?v=rNMqbgJkA62hKYZW9ciVDbwadY5xSV10lGnMfvtYSB8
+

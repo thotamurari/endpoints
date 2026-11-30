@@ -1,0 +1,10 @@
+https://columbus.yourepo.com/
+https://columbus.yourepo.com/.well-known/
+https://columbus.yourepo.com/Release
+https://columbus.yourepo.com/cgi-bin
+https://columbus.yourepo.com/payment_endpoint
+https://columbus.yourepo.com/*.inc$
+https://columbus.yourepo.com/*.cgi
+https://columbus.yourepo.com/*.bz2$
+https://columbus.yourepo.com/*.deb$
+https://columbus.yourepo.com

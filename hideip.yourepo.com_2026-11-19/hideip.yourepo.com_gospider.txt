@@ -1,0 +1,10 @@
+https://hideip.yourepo.com
+https://hideip.yourepo.com/
+https://hideip.yourepo.com/.well-known/
+https://hideip.yourepo.com/Release
+https://hideip.yourepo.com/cgi-bin
+https://hideip.yourepo.com/payment_endpoint
+https://hideip.yourepo.com/*.inc$
+https://hideip.yourepo.com/*.cgi
+https://hideip.yourepo.com/*.bz2$
+https://hideip.yourepo.com/*.deb$

@@ -1,0 +1,14 @@
+https://account.bbc.com/.well-known/
+https://account.bbc.com/tvcode
+https://account.bbc.com/
+https://account.bbc.com
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/9d7294c56064018ead0b5fa9847fe082/js/orbit.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/9d7294c56064018ead0b5fa9847fe082/js/performance.js
+[url] - [code-200] - https://mybbc-analytics.files.bbci.co.uk/reverb-client-js/reverb-3.14.0.js
+[url] - [code-200] - https://nav.files.bbci.co.uk//user-activity-helper/c0196b23ab4499f687a7508ea8a59e0c/js/detectview.bundle.js
+[url] - [code-200] - https://static.files.bbci.co.uk/cookies/42887eb9773c46c1cbcd962d107f0aef/cookie-banner/cookie-library.bundle.js
+[url] - [code-200] - https://static.bbc.co.uk/frameworks/requirejs/lib.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/9d7294c56064018ead0b5fa9847fe082/js/redirect.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/9d7294c56064018ead0b5fa9847fe082/js/require.min.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/9d7294c56064018ead0b5fa9847fe082/js/polyfills.js
+[url] - [code-200] - https://static.files.bbci.co.uk/account/id-account/4280/js/react-bundle.min.js

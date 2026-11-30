@@ -1,0 +1,31 @@
+https://0692c3.wpmudev.org/robots.txt
+https://0692c3.wpmudev.org/sitemap.xml
+https://0692c3.wpmudev.org/
+[ txt ] https://wpmudev.com/robots.txt matched!
+[ xml ] https://wpmudev.com/sitemap.xml matched!
+[ HTML comment ] <!-- SMARTCRAWL SITEMAP --> in https://wpmudev.com/sitemap.xml
+[ HTML comment ] <!-- wphead starts here --> in https://wpmudev.com/
+[ HTML comment ] <!-- Google Tag Manager - deferred until first interaction; tags self-gate via Google Consent Mode v2 --> in https://wpmudev.com/
+[ HTML comment ] <!-- End Google Tag Manager --> in https://wpmudev.com/
+[ HTML comment ] <!-- Google Consent Mode v2 Defaults --> in https://wpmudev.com/
+[ HTML comment ] <!-- Cookiebot Consent Manager - Loaded directly for optimal blocking --> in https://wpmudev.com/
+[ HTML comment ] <!-- End Cookiebot --> in https://wpmudev.com/
+[ HTML comment ] <!-- SEO meta tags powered by SmartCrawl https://wpmudev.com/project/smartcrawl-wordpress-seo/ --> in https://wpmudev.com/
+[ HTML comment ] <!-- /SEO --> in https://wpmudev.com/
+[ HTML comment ] <!-- load google fonts deferred --> in https://wpmudev.com/
+[ HTML comment ] <!-- Icons --> in https://wpmudev.com/
+[ HTML comment ] <!-- end #wpmud-bf-hello-bar --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-header --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-primary-section --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-main-content --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-footer-details --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-footer-info --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-footer-wrapper__inner --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-footer-wrapper --> in https://wpmudev.com/
+[ HTML comment ] <!-- end mobile-cta --> in https://wpmudev.com/
+[ HTML comment ] <!-- start Mixpanel --> in https://wpmudev.com/
+[ HTML comment ] <!-- end Mixpanel --> in https://wpmudev.com/
+[ HTML comment ] <!-- end wpmud-subscribe-newsletter-modal --> in https://wpmudev.com/
+[ HTML comment ] <!-- Cookiebot Consent Cleanup --> in https://wpmudev.com/
+[ Email address ] dotlottie-web@0.23 in https://wpmudev.com/
+[ Email address ] 2019-WPMUDEV-Blue@2x.png in https://wpmudev.com/

@@ -1,0 +1,54 @@
+https://adminaccess.accenture.com/
+https://aadcdn.msftauth.net/shared/1.0/
+https://aadcdn.msftauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico
+https://adminaccess.accenture.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=be8528bc-1ee4-4086-9a87-f5cde4efae29\u0026redirect_uri=https%3a%2f%2fadminaccess.accenture.com%2f\u0026response_type=id_token\u0026scope=openid+profile\u0026state=OpenIdConnect.AuthenticationProperties%3dD7z-lMcdcgEonedZ720I8hXr_YT5A30diYwEV5_I0SPPGbLMEdprE3O6AurAEkvqa0HqPIUrKCsV8hg704r4T7Ur8NCeye0rvBdiZejq9pmOk6wmh4SMELPh9XlancJXav5PuNc_rlOcpHtizr_DkpdwyqK8Iey215oDhBLoPFXijn1xv6xtdExvJ8e596iT\u0026response_mode=form_post\u0026nonce=639306517279387427.ZTA1YmEzMmItOWM1Mi00ZGZmLTk3OTgtNDgwOTI0NTVhNDQ1NDA5ZDRkNmUtNmMzNy00YmI3LWFmMGYtMDEzZTgwNDM4ZmJh\u0026x-client-SKU=ID_NET472\u0026x-client-ver=8.12.1.0\u0026client-request-id=1d51fdff-6009-4bdd-afc4-10a8acca684f\u0026sso_reload=True
+https://login.microsoftonline.com/common/debugmode
+https://autologon.microsoftazuread-sso.com/{0}/winauth/sso?client-request-id=1d51fdff-6009-4bdd-afc4-10a8acca684f
+https://autologon.microsoftazuread-sso.com/{0}/winauth/ssoprobe?client-request-id=1d51fdff-6009-4bdd-afc4-10a8acca684f
+https://autologon.microsoftazuread-sso.com/{0}/winauth/iframe?client-request-id=1d51fdff-6009-4bdd-afc4-10a8acca684f\u0026isAdalRequest=False
+https://autologon.microsoftazuread-sso.com/common/winauth/sso/edgeredirect?client-request-id=1d51fdff-6009-4bdd-afc4-10a8acca684f\u0026origin=login.microsoftonline.com\u0026is_redirected=1
+https://login.microsoftonline.com
+https://login.microsoftonline.com/common/instrumentation/reportpageload
+https://login.microsoftonline.com/common/instrumentation/dssostatus
+https://adminaccess.accenture.com/common/handlers/watson
+https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/watson.min_82o5oyf7tvyeotpacdeksw2.js
+https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/watsonsupportwithjquery.3.5.min_dc940oomzau4rsu8qesnvg2.js
+https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/frameworksupport.min_w_45wzfqh6itn8s9ru_amw2.js
+https://aadcdn.msauth.net/
+https://aadcdn.msftauth.net/
+https://adminaccess.accenture.com/common/handlers/enverror
+https://login.microsoftonline.com/cookiesdisabled
+https://
+https://adminaccess.accenture.com/error.aspx?err=504
+https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://adminaccess.accenture.com/Content/normalize.css
+https://adminaccess.accenture.com/Content/themes/base/all.css
+https://adminaccess.accenture.com/Content/Site.css
+https://adminaccess.accenture.com/Content/css?v=GictcAG2YJ1QlrNY9uOFuQr-9ffEPRIvrtbC19TSqwo1
+https://adminaccess.accenture.com/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1
+https://adminaccess.accenture.com/bundles/jquery?v=JVBM4Dk7eZ-fjWvmxvoCeVR5MAt_3YXn4K7MRdHsuR81
+https://adminaccess.accenture.com/bundles/bootstrap?v=LyD8I-J1fLlrJpkPqvf15AON-HDEKaM0xXvbnvL1q8A1
+https://adminaccess.accenture.com/Content/themes/images/hrline.png
+https://adminaccess.accenture.com/Content/themes/images/fim_banner_right.png
+https://adminaccess.accenture.com/Content/themes/images/top_panel.png
+https://adminaccess.accenture.com/Content/themes/images/homepage_shade_corporate.png
+https://adminaccess.accenture.com/Content/themes/images/homepage_shade.png
+https://adminaccess.accenture.com/Content/themes/images/Garbage.png
+https://adminaccess.accenture.com/Content/themes/images/No.png
+https://adminaccess.accenture.com/Content/themes/images/Yes.png
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%280, 0, 0, 0.25%29'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%2386b7fe'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%230c63e4'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e

@@ -1,0 +1,10 @@
+https://beta.polleverywhere.com/
+https://beta.polleverywhere.com/$
+https://beta.polleverywhere.com/home$
+https://beta.polleverywhere.com/signup$
+https://beta.polleverywhere.com/login$
+https://beta.polleverywhere.com/.well-known/apple-app-site-association$
+https://beta.polleverywhere.com
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/presenter.3db883c98aacfa4320c3.js
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/vendors~activity-renderer~agave~embed~participant~presenter~slideware~storage-access~webex.81ca536d38ed36f2d45f.js
+https://beta.polleverywhere.com/.well-known/

@@ -1,0 +1,71 @@
+https://support.activtrak.com/children
+https://support.activtrak.com/groups
+https://support.activtrak.com/organizations
+https://support.activtrak.com/requests
+https://support.activtrak.com/registration
+https://support.activtrak.com/plans
+https://support.activtrak.com/accounts
+https://support.activtrak.com/account
+https://support.activtrak.com/proxy
+https://support.activtrak.com/rules
+https://support.activtrak.com/tags
+https://support.activtrak.com/ticket_fields
+https://support.activtrak.com/reports
+https://support.activtrak.com/search
+https://support.activtrak.com/slas
+https://support.activtrak.com/integrations
+https://support.activtrak.com/users
+https://support.activtrak.com/suspended_tickets
+https://support.activtrak.com/events
+https://support.activtrak.com/console
+https://support.activtrak.com/requests/*/satisfaction/
+https://support.activtrak.com/hc/activity
+https://support.activtrak.com/hc/change_language/
+https://support.activtrak.com/hc/communities/public/topics/*?*filter=
+https://support.activtrak.com/hc/communities/public/questions$
+https://support.activtrak.com/hc/communities/public/questions?*filter=
+https://support.activtrak.com/hc/communities/public/questions/unanswered
+https://support.activtrak.com/hc/*/signin
+https://support.activtrak.com/hc/requests/
+https://support.activtrak.com/hc/*/requests/
+https://support.activtrak.com/hc/*/requests/new
+https://support.activtrak.com/hc/*/search
+https://support.activtrak.com/api/v2/help_center/*/articles/*/stats/view
+https://support.activtrak.com/api/v2/help_center/community/posts/*/stats/view
+https://support.activtrak.com/access/normal
+https://support.activtrak.com/access/sso_bypass
+https://support.activtrak.com/access/unauthenticated
+https://support.activtrak.com/theming
+https://support.activtrak.com/knowledge
+https://support.activtrak.com/access/
+https://support.activtrak.com/auth/
+https://support.activtrak.com/cdn-cgi/
+https://support.activtrak.com/tickets
+https://support.activtrak.com
+https://support.activtrak.com/agent/admin/ticket_fields
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Fsuspended_tickets&role=end_user
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Fusers&role=end_user
+https://support.activtrak.com/auth/v3/signin?role=end_user
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Forganizations&role=end_user
+https://support.activtrak.com/hc/favicon
+https://support.activtrak.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.activtrak.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbirchgrove.zendesk.com&auth_origin=243554%2Ctrue%2Ctrue&brand_id=243554&locale=1&return_to=https%3A%2F%2Fsupport.activtrak.com%2F&theme=hc
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Ftags&role=end_user
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.activtrak.com/auth/v3/signin?brand_id=243554&return_to=https%3A%2F%2Fsupport.activtrak.com%2Ftheming&role=end_user
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Freports&role=agent
+https://support.activtrak.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.activtrak.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://support.activtrak.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://support.activtrak.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js

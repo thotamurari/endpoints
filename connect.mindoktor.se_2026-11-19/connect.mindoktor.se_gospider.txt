@@ -1,0 +1,15 @@
+https://connect.mindoktor.se
+[url] - [code-200] - https://connect.mindoktor.se/static/js/main.5ac51dd6.chunk.js
+[url] - [code-200] - https://connect.mindoktor.se/static/js/2.834d6ac2.chunk.js
+
+https://connect.mindoktor.se/static/js/application/json
+https://connect.mindoktor.se/room/:id
+https://connect.mindoktor.se/api
+https://connect.mindoktor.se/application/json
+https://connect.mindoktor.se/profile
+https://connect.mindoktor.se/invite/email
+https://connect.mindoktor.se/videochat
+https://connect.mindoktor.se/auth?pathname=
+https://connect.mindoktor.se/videochat/
+https://connect.mindoktor.se/invite/sms
+https://connect.mindoktor.se/room/

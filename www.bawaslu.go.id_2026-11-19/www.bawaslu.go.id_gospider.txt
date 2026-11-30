@@ -1,0 +1,147 @@
+https://www.bawaslu.go.id/core/*.css$
+https://www.bawaslu.go.id/core/*.css?
+https://www.bawaslu.go.id/core/*.js$
+https://www.bawaslu.go.id/core/*.js?
+https://www.bawaslu.go.id/core/*.gif
+https://www.bawaslu.go.id/core/*.jpg
+https://www.bawaslu.go.id/core/*.jpeg
+https://www.bawaslu.go.id/core/*.png
+https://www.bawaslu.go.id/core/*.svg
+https://www.bawaslu.go.id/profiles/*.css$
+https://www.bawaslu.go.id/profiles/*.css?
+https://www.bawaslu.go.id/profiles/*.js$
+https://www.bawaslu.go.id/profiles/*.js?
+https://www.bawaslu.go.id/profiles/*.gif
+https://www.bawaslu.go.id/profiles/*.jpg
+https://www.bawaslu.go.id/profiles/*.jpeg
+https://www.bawaslu.go.id/profiles/*.png
+https://www.bawaslu.go.id/profiles/*.svg
+https://www.bawaslu.go.id/core/
+https://www.bawaslu.go.id/profiles/
+https://www.bawaslu.go.id/README.md
+https://www.bawaslu.go.id/composer/Metapackage/README.txt
+https://www.bawaslu.go.id/composer/Plugin/ProjectMessage/README.md
+https://www.bawaslu.go.id/composer/Plugin/Scaffold/README.md
+https://www.bawaslu.go.id/composer/Plugin/VendorHardening/README.txt
+https://www.bawaslu.go.id/composer/Template/README.txt
+https://www.bawaslu.go.id/modules/README.txt
+https://www.bawaslu.go.id/sites/README.txt
+https://www.bawaslu.go.id/themes/README.txt
+https://www.bawaslu.go.id/web.config
+https://www.bawaslu.go.id/admin/
+https://www.bawaslu.go.id/comment/reply/
+https://www.bawaslu.go.id/filter/tips
+https://www.bawaslu.go.id/node/add/
+https://www.bawaslu.go.id/search/
+https://www.bawaslu.go.id/user/register
+https://www.bawaslu.go.id/user/password
+https://www.bawaslu.go.id/user/login
+https://www.bawaslu.go.id/user/logout
+https://www.bawaslu.go.id/media/oembed
+https://www.bawaslu.go.id/*/media/oembed
+https://www.bawaslu.go.id/index.php/admin/
+https://www.bawaslu.go.id/index.php/comment/reply/
+https://www.bawaslu.go.id/index.php/filter/tips
+https://www.bawaslu.go.id/index.php/node/add/
+https://www.bawaslu.go.id/index.php/search/
+https://www.bawaslu.go.id/index.php/user/password
+https://www.bawaslu.go.id/index.php/user/register
+https://www.bawaslu.go.id/index.php/user/login
+https://www.bawaslu.go.id/index.php/user/logout
+https://www.bawaslu.go.id/index.php/media/oembed
+https://www.bawaslu.go.id/index.php/*/media/oembed
+https://www.bawaslu.go.id
+https://www.bawaslu.go.id/index.php/id/search/node
+https://www.bawaslu.go.id/id
+https://www.bawaslu.go.id/index.php/id
+https://www.bawaslu.go.id/id/search/node
+https://www.bawaslu.go.id/
+[url] - [code-200] - https://www.bawaslu.go.id/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+https://www.bawaslu.go.id/index.php/id/user/login
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/pixastic.custom.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/debounce.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.knob.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/sites/default/files/languages/id_AGovvhhTN-3wAp5CPoXcanB4ygN4Y9hm8fukTV0XrSM.js?tm8458
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/drupalSettingsLoader.js?v=10.6.18
+
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/price-regulator/tmpl.js?v=1.x
+[url] - [code-200] - https://cdn.userway.org/widget.js
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/drupal.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/price-regulator/jquery.slider.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.tubular.1.0.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://www.bawaslu.go.id/modules/custom/nikadevs_cms/support/js/feedback.js?tm8458
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/message.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.fancybox.pack.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/price-regulator/jquery.dependClass-0.1.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/price-regulator/draggable-0.1.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/spin.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.touchSwipe.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.elevateZoom-3.0.8.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.appear.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/drupal.init.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/modules/contrib/google_analytics/js/google_analytics.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/price-regulator/jshashtable-2.1_src.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/country.js?v=1.x
+https://www.bawaslu.go.id/id/user/login
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/announce.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/bootstrap.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/progress.js?v=10.6.18
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/drupal.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.easing.1.3.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.royalslider.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/masonry.pkgd.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.easypiechart.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/raphael.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/main.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/price-regulator/jquery.numberformatter-1.2.3.js?v=1.x
+https://www.bawaslu.go.id/index.php/id/user/register
+[url] - [code-200] - https://www.bawaslu.go.id/modules/custom/nikadevs_cms/support/js/html2canvas.js?tm8458
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.imagesloaded.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/misc/ajax.js?v=10.6.18
+https://www.bawaslu.go.id/index.php/id/user/password
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.stellar.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/morris.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.mb.YTPlayer.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/SmoothScroll.js?v=1.x
+https://www.bawaslu.go.id/id/user/password
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/video.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.sparkline.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.selectBox.min.js?v=1.x
+https://www.bawaslu.go.id/id/user/register
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/isotope.pkgd.min.js?v=1.x
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/ladda.min.js?v=1.x
+https://www.bawaslu.go.id/id/profil/ketua-bawaslu-ri-dr-rahmat-bagja-sh-llm
+https://www.bawaslu.go.id/id/profil/anggota-bawaslu-ri-dr-herwyn-j-h-malonda-mpd-mh
+https://www.bawaslu.go.id/id/profil/visi-dan-misi
+https://www.bawaslu.go.id/id/profil/anggota-bawaslu-ri-dr-h-puadi-spd-mm
+https://www.bawaslu.go.id/id/profil/deputi-bidang-administrasi
+[url] - [code-200] - https://www.bawaslu.go.id/themes/custom/progressive/js/jquery.carouFredSel-6.2.1-packed.js?v=1.x
+https://www.bawaslu.go.id/id/filter/tips
+https://www.bawaslu.go.id/en/filter/tips
+https://www.bawaslu.go.id/id/profil/anggota-bawaslu-ri-totok-hariyono-sh
+https://www.bawaslu.go.id/id/profil/sekretaris-jenderal
+https://www.bawaslu.go.id/id/profil/kepala-pusat-data-dan-informasi
+https://www.bawaslu.go.id/id/profil/kepala-biro-fasilitasi-pengawasan-pemilu
+https://www.bawaslu.go.id/id/profil/sejarah-pengawasan-pemilu
+https://www.bawaslu.go.id/id/profil/inspektur-wilayah-ii
+https://www.bawaslu.go.id/id/profil/kepala-biro-fasilitasi-penyelesaian-sengketa-pemilu
+https://www.bawaslu.go.id/id/profil/kepala-biro-fasilitasi-penanganan-pelanggaran-pemilu
+[url] - [code-200] - https://www.bawaslu.go.id/core/assets/vendor/jquery/jquery.js?v=3.7.1
+https://www.bawaslu.go.id/id/profil/anggota-bawaslu-lolly-suhenty-ssosi-mh
+https://www.bawaslu.go.id/id/profil/kepala-biro-keuangan-dan-barang-milik-negara
+https://www.bawaslu.go.id/id/profil/inspektur-utama
+https://www.bawaslu.go.id/id/profil/kepala-biro-hukum-dan-humas
+https://www.bawaslu.go.id/id/profil/kepala-pusat-penelitian-pengembangan-pendidikan-dan-pelatihan
+https://www.bawaslu.go.id/id/profil/kepala-biro-perencanaan-dan-organisasi
+https://www.bawaslu.go.id/id/profil/tugas-wewenang-dan-kewajiban
+https://www.bawaslu.go.id/id/sengketa/putusan-sengketa-proses-pemilu
+https://www.bawaslu.go.id/id/profil/deputi-bidang-dukungan-teknis
+https://www.bawaslu.go.id/id/profil/sekretariat-jenderal-bawaslu
+https://www.bawaslu.go.id/id/profil/inspektur-wilayah-iii
+https://www.bawaslu.go.id/id/profil/inspektorat-wilayah-i
+https://www.bawaslu.go.id/id/pengumuman/rekrutmen-anggota-bawaslu-daerah
+https://www.bawaslu.go.id/id/lhkpn

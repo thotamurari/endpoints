@@ -1,0 +1,33 @@
+https://start.accept.portbase.com:443/
+[url] - [code-200] - https://start.accept.portbase.com:443/runtime.d456327b17a4dcb3.js
+[url] - [code-200] - https://start.accept.portbase.com:443/main.d04bd3c063e8a7c6.js
+[url] - [code-200] - https://start.accept.portbase.com:443/polyfills.8256c0f4b15d19dd.js
+
+https://start.accept.portbase.com:443/text/javascript
+https://start.accept.portbase.com:443/text/plain
+[url] - [code-200] - https://start.accept.portbase.com:443/nl.json
+[url] - [code-200] - https://start.accept.portbase.com:443/assets/googleAnalytics-b22559f0d5.js
+https://login.accept.portbase.com
+[url] - [code-200] - https://start.accept.portbase.com:443/en.json
+[url] - [code-200] - https://start.accept.portbase.com:443/zone.js
+https://acc-mgt.accept.portbase.com/acc-mgt/users/services
+https://start.accept.portbase.com:443/text/html
+https://start.accept.portbase.com:443/application/json
+https://token-api.accept.portbase.com/token/refresh
+https://start.accept.portbase.com:443/text/css
+https://acc-mgt.accept.portbase.com/acc-mgt/users/profile
+https://login.accept.portbase.com?redirect=https%3A%2F%2Fwww.accept.portbase.com%2Fmyprofile%2Fmyusernotifications.do&lang=en
+https://token-api.accept.portbase.com/token/logout
+[url] - [code-200] - https://login.accept.portbase.com/main.ee7f31f88ef5311f887d.js
+https://start.accept.portbase.com:443/image/x-icon
+https://www.accept.portbase.com:443/ecs/downloads/R068ExportShipmentsTemplate.xls
+https://login.accept.portbase.com/text/html
+https://login.accept.portbase.com/text/plain
+https://login.accept.portbase.com/text/xml
+https://login.accept.portbase.com/application/x-www-form-urlencoded
+https://login.preview-iamconnected.eu/?client_id=0oalzka3c8eV6GQvD0h7&redirect_uri=https://iamc-internal-api.accept.portbase.com/token/iamc-callback&state=
+[url] - [code-200] - https://login.accept.portbase.com/application/main.ee7f31f88ef5311f887d.js
+[url] - [code-200] - https://login.accept.portbase.com/text/main.ee7f31f88ef5311f887d.js
+[url] - [code-200] - https://login.preview-iamconnected.eu/polyfills-JM43HSLT.js
+[url] - [code-200] - https://login.preview-iamconnected.eu/scripts-MQ5IOWQV.js
+[url] - [code-200] - https://login.preview-iamconnected.eu/main-L5EV4LWC.js

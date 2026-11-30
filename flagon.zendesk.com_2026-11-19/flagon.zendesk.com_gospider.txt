@@ -1,0 +1,80 @@
+https://flagon.zendesk.com/children
+https://flagon.zendesk.com/groups
+https://flagon.zendesk.com/organizations
+https://flagon.zendesk.com/requests
+https://flagon.zendesk.com/registration
+https://flagon.zendesk.com/plans
+https://flagon.zendesk.com/accounts
+https://flagon.zendesk.com/account
+https://flagon.zendesk.com/proxy
+https://flagon.zendesk.com/rules
+https://flagon.zendesk.com/tags
+https://flagon.zendesk.com/ticket_fields
+https://flagon.zendesk.com/reports
+https://flagon.zendesk.com/search
+https://flagon.zendesk.com/slas
+https://flagon.zendesk.com/integrations
+https://flagon.zendesk.com/users
+https://flagon.zendesk.com/suspended_tickets
+https://flagon.zendesk.com/events
+https://flagon.zendesk.com/console
+https://flagon.zendesk.com/requests/*/satisfaction/
+https://flagon.zendesk.com/hc
+https://flagon.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://flagon.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://flagon.zendesk.com/access/normal
+https://flagon.zendesk.com/access/sso_bypass
+https://flagon.zendesk.com/access/unauthenticated
+https://flagon.zendesk.com/theming
+https://flagon.zendesk.com/knowledge
+https://flagon.zendesk.com/access/
+https://flagon.zendesk.com/auth/
+https://flagon.zendesk.com/cdn-cgi/
+https://flagon.zendesk.com/tickets
+https://flagon.zendesk.com
+https://flagon.zendesk.com/agent/admin/ticket_fields
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Freports&role=agent
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Fusers&role=end_user
+https://flagon.zendesk.com/auth/v3/signin?role=end_user
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Fsuspended_tickets&role=end_user
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Ftags&role=end_user
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Frules&role=end_user
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Forganizations&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://flagon.zendesk.com/auth/v3/signin?brand_id=38057505040018&return_to=https%3A%2F%2Fflagon.zendesk.com%2Ftheming&role=end_user
+https://flagon.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflagon.zendesk.com%2Ftickets&role=agent
+https://flagon.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/68f23103f9fe08258e05262a66e471a22504a064/v2/host-without-iframe.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://flagon.zendesk.com/auth/v3/password/forgot?brand_id=38057505040018&return_to=null&locale=en-us
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://flagon.zendesk.com/auth/v3/register?brand_id=38057505040018&return_to=null&locale=en-us
+
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://flagon.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://flagon.zendesk.com/auth/v3/password/forgot?brand_id=38057505040018&return_to=https%253A%252F%252Fflagon.zendesk.com%252Ftickets%253Fbrand_id%253D38057505040018&locale=en-us
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://flagon.zendesk.com/auth/v3/password/forgot?brand_id=38057505040018&return_to=https%253A%252F%252Fflagon.zendesk.com%252Freports%253Fbrand_id%253D38057505040018&locale=en-us
+https://flagon.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://flagon.zendesk.com/mobile/redirect
+https://flagon.zendesk.com/access/login
+[url] - [code-200] - https://flagon.zendesk.com/api/v2/users/me.json
+https://flagon.zendesk.com/auth/v3/api/v1/login/magic
+https://flagon.zendesk.com/auth/v3/signin
+https://flagon.zendesk.com/auth/v3/_next/image
+https://flagon.zendesk.com/auth/v3/password/forgot
+[url] - [code-200] - https://flagon.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://flagon.zendesk.com/mobile/switcher?is_mobile=false
+https://flagon.zendesk.com/password/validate_password
+https://flagon.zendesk.com/auth/v3/api/v1/password/forgot
+https://flagon.zendesk.com/auth/v3/register
+https://flagon.zendesk.com/

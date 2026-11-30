@@ -1,0 +1,10 @@
+https://61ddf6d9.yourepo.com/
+https://61ddf6d9.yourepo.com/.well-known/
+https://61ddf6d9.yourepo.com/Release
+https://61ddf6d9.yourepo.com/cgi-bin
+https://61ddf6d9.yourepo.com/payment_endpoint
+https://61ddf6d9.yourepo.com/*.inc$
+https://61ddf6d9.yourepo.com/*.cgi
+https://61ddf6d9.yourepo.com/*.bz2$
+https://61ddf6d9.yourepo.com/*.deb$
+https://61ddf6d9.yourepo.com

@@ -1,0 +1,133 @@
+https://jira.greenbone.net/servicedesk/customer/user/login?destination=portals
+https://jira.greenbone.net/osd.jsp
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js
+https://jira.greenbone.net/login.jsp?os_destination=%2Fservicedesk%2Fcustomer%2Fuser%2Flogin%3Fdestination%3Dportals
+
+https://jira.greenbone.net/secure/Dashboard.jspa
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:groupbrowser/jira.webresources:groupbrowser.js
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-library-production/com.atlassian.plugins.react:INTERNAL-react-library-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en-UK&react.devmode=false
+https://jira.greenbone.net/secure/MyJiraHome.jspa
+[url] - [code-200] - https://jira.greenbone.net/s/88d4fea76862888f160edef4ac5bfc93-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira.webresources:group-label-lozenge.js?locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira.webresources:jira-project-issuetype-fields.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://jira.greenbone.net/secure/AboutPage.jspa
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_513/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_513.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar-lib/jira.webresources:calendar-lib.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-fields/jira.webresources:jira-fields.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-dom-client-production/com.atlassian.plugins.react:INTERNAL-react-dom-client-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en-UK&react.devmode=false
+https://jira.greenbone.net/plugins/servlet/authplugin/tfaconfiguration
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-jsx-runtime-production/com.atlassian.plugins.react:INTERNAL-react-jsx-runtime-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en-UK&react.devmode=false
+https://jira.greenbone.net/secure/ViewKeyboardShortcuts!default.jspa
+https://jira.greenbone.net/secure/CreateIssue!default.jspa
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar/jira.webresources:calendar.js
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-dom-production/com.atlassian.plugins.react:INTERNAL-react-dom-production.js?i18n-function-namespace-disabled=false&isReactDevMode=false&locale=en-UK&react.devmode=false
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_467/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_467.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_501/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_501.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://jira.greenbone.net/secure/XrayNotificationSettingAction.jspa
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:auto-theme-handler/jira.webresources:auto-theme-handler.js
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:entrypoint-login-page-ui/com.atlassian.plugins.authentication.atlassian-authentication-plugin:entrypoint-login-page-ui.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://jira.greenbone.net/jira/admin/group-browser/group-label-lozenge
+[url] - [code-200] - https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira.webresources:group-pickers.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira.webresources:searchers-options.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_160/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_160.js?i18n-function-namespace-disabled=false&locale=en-UK
+[url] - [code-200] - https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+https://jira.greenbone.net/jira/libs/calendar
+https://jira.greenbone.net/secure/AboutPage.jspa/secure/AboutPage.jspa
+https://jira.greenbone.net/secure/credits/AroundTheWorld!default.jspa
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_527/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_527.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://jira.greenbone.net/jira/calendar/localisation-moment
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:groupbrowser/jira/admin/group-browser/group-label-lozenge
+[url] - [code-200] - https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_730/com.atlassian.plugins.authentication.atlassian-authentication-plugin:split_730.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://jira.greenbone.net/atlassian/libs/react
+https://jira.greenbone.net/jira/moment
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira/calendar/localisation-moment
+https://jira.greenbone.net/jira/ajs/layer/inline-layer
+https://jira.greenbone.net/includes/jira/admin/group-browser/group-label-lozenge.soy
+https://jira.greenbone.net/jira/ajs/select/suggestion-collection-model
+https://jira.greenbone.net/jira/skate
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira/libs/calendar
+https://jira.greenbone.net/jira/field/init-project-pickers
+https://jira.greenbone.net/jira/ajs/select/single-select
+https://jira.greenbone.net/jira/field/group-picker-util
+https://jira.greenbone.net/atlassian/libs/react-dom
+https://jira.greenbone.net/jira/util/events/types
+https://jira.greenbone.net/jira/libs/calendar-layerable-mixin
+https://jira.greenbone.net/jira/util/events
+https://jira.greenbone.net/atlassian/libs/react/jsx-runtime
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira/moment
+https://jira.greenbone.net/jira/lib/class
+https://jira.greenbone.net/jira/ajs/layer/layer-interactions
+https://jira.greenbone.net/jira/field/project-issue-type-select
+https://jira.greenbone.net/jira/field/init-project-issue-type-select
+https://jira.greenbone.net/atlassian/libs/react-dom/client
+https://jira.greenbone.net/jira/ajs/select/scrollable-single-select
+https://jira.greenbone.net/wrm/context-path
+https://jira.greenbone.net/jira/util/events/reasons
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-dom-client-production/atlassian/libs/react-dom/client
+https://jira.greenbone.net/s/88d4fea76862888f160edef4ac5bfc93-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira/skate
+https://jira.greenbone.net/jira/ajs/list/group-descriptor
+https://jira.greenbone.net/includes/jira/field/templates/groupPickerUtil.soy
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/ajs/select/multi-select
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/field/init-project-issue-type-select
+https://jira.greenbone.net/rest/api/2/groups/picker
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-library-production/atlassian/libs/react
+https://jira.greenbone.net/jira/field/init-multi-group-pickers
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/field/group-picker-util
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/ajs/select/suggestion-collection-model
+https://jira.greenbone.net/rest/api/2/version
+https://jira.greenbone.net/s/88d4fea76862888f160edef4ac5bfc93-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira/admin/group-browser/group-label-lozenge
+https://jira.greenbone.net/jira/ajs/select/multi-select
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/field/init-project-pickers
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar/jira/libs/calendar-layerable-mixin
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/lib/class
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar/jira/ajs/layer/layer-interactions
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/field/init-single-group-pickers
+https://jira.greenbone.net/jira/field/init-single-group-pickers
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:entrypoint-login-page-ui/atlassian/libs/react-dom
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/util/events
+https://jira.greenbone.net/jira/searchers/element/multi-select-custom-field-picker-options
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/util/events/reasons
+https://jira.greenbone.net/options
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/wrm/context-path
+https://jira.greenbone.net/jira/searchers/element/component-picker-options
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/field/project-issue-type-select
+https://jira.greenbone.net/jira/searchers/element/priority-picker-options
+https://jira.greenbone.net/jira/searchers/element/common-pickers-config
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar/jira/util/events
+https://jira.greenbone.net/rest/api/latest/customFields/
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/ajs/list/item-descriptor
+https://jira.greenbone.net/jira/util/formatter
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/util/events/reasons
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-jsx-runtime-production/atlassian/libs/react
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-dom-client-production/atlassian/libs/react-dom
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/util/events/types
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.1.6/_/download/batch/com.atlassian.plugins.react:INTERNAL-react-jsx-runtime-production/atlassian/libs/react/jsx-runtime
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar/jira/ajs/layer/inline-layer
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/field/init-multi-group-pickers
+https://jira.greenbone.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:calendar/jira/libs/calendar
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/ajs/select/single-select
+https://jira.greenbone.net/jira/searchers/element/common-pickers-utils
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/util/events
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira/ajs/select/scrollable-single-select
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/searchers/element/priority-picker-options
+https://jira.greenbone.net/s/f8e11cb7-ec2a-4bc1-bcaf-c9b2f0877179/_/download/resources/com.atlassian.plugins.authentication.atlassian-authentication-plugin:assets-f8e11cb7-ec2a-4bc1-bcaf-c9b2f0877179/
+https://jira.greenbone.net/rest/api/2/component/page
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/util/events/types
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/searchers/element/common-pickers-config
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/ajs/select/single-select
+https://jira.greenbone.net/jira/ajs/list/item-descriptor
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/util/formatter
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/searchers/element/common-pickers-utils
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/6.2.23/_/download/batch/com.atlassian.plugins.authentication.atlassian-authentication-plugin:entrypoint-login-page-ui/atlassian/libs/react
+https://jira.greenbone.net/jira/searchers/element/version-picker-options
+https://jira.greenbone.net/rest/api/2/priority/page
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/searchers/element/multi-select-custom-field-picker-options
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/ajs/list/item-descriptor
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/searchers/element/version-picker-options
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/ajs/list/group-descriptor
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/jira/searchers/element/component-picker-options
+[url] - [code-200] - https://jira.greenbone.net/s/3eb696f38729e72c5efe0ec32561c32c-CDN/-2u6pl1/11030014/1swbxm3/83326e6868a769c2741f907b7522d12c/_/download/contextbatch/js/_super,-jira.webresources:resource-phase-checkpoint-init/batch.js?i18n-function-namespace-disabled=false&locale=en-UK
+https://jira.greenbone.net/s/3c338d58c2ee82398b0227cc5fd294ab-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:searchers-options/wrm/context-path
+https://jira.greenbone.net/s/bdf39619ea12731f5e1cc4ddad12ab92-CDN/-2u6pl1/11030014/1swbxm3/1.0/_/download/batch/jira.webresources:group-pickers/jira/ajs/list/group-descriptor
+https://jira.greenbone.net/includes/jira/field/field-templates.soy

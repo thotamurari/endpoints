@@ -1,0 +1,18 @@
+https://cards.org.in/login_up.php
+[url] - [code-200] - https://cards.org.in/modules/letsencrypt/global.js?1793634282
+[url] - [code-200] - https://cards.org.in/cp/javascript/externals/prototype.js?1792664725
+[url] - [code-200] - https://cards.org.in/modules/notifier/global.js?1782495858
+[url] - [code-200] - https://cards.org.in/cp/javascript/externals/require.js?1792664725
+[url] - [code-200] - https://cards.org.in/ui-library/plesk-ui-library.min.js?1792664725
+[url] - [code-200] - https://cards.org.in/ui-library/plesk-ui-library.js?1792664725
+[url] - [code-200] - https://cards.org.in/cp/javascript/main.js?1792664725
+
+[url] - [code-200] - https://cards.org.in/cp/javascript/vendors.js?1792664725
+https://cards.org.in/modules/notifier/styles/
+https://cards.org.in/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Ftext%2Fjavascript
+https://cards.org.in/modules/notifier/js/
+https://cards.org.in/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Foverview%2Fid%2F
+https://cards.org.in/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Fview
+https://cards.org.in/login_up.php?success_redirect_url=%2Fmodules%2Fnotifier%2Findex.php%2Fnotifications
+https://cards.org.in/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fjson
+https://cards.org.in/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fx-www-form-urlencoded

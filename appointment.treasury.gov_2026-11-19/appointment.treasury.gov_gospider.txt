@@ -1,0 +1,23 @@
+https://appointment.treasury.gov
+https://appointment.treasury.gov/
+https://appointment.treasury.gov/?*un=*&pw=*
+https://appointment.treasury.gov/?*pw=*&un=*
+https://appointment.treasury.gov/secur/frontdoor.jsp?*sid=*
+https://appointment.treasury.gov/secur/contentDoor?*sid=*
+https://appointment.treasury.gov/secur/myDomainDoor?*sid=*
+https://appointment.treasury.gov/secur/LoginInterstitial.apexp
+https://appointment.treasury.gov/secur/login_portal.jsp?*pw=*
+https://appointment.treasury.gov/sserv/login.jsp?*pw=*
+https://appointment.treasury.gov/login.jsp?*pw=*
+https://appointment.treasury.gov/login/login.jsp?*pw=*
+https://appointment.treasury.gov/secur/login_page.jsp?*pw=*
+https://appointment.treasury.gov/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://appointment.treasury.gov/resource/1680819628000/twavesAppointments
+[url] - [code-200] - https://appointment.treasury.gov/static/111213/js/perf/stub.js
+[url] - [code-200] - https://appointment.treasury.gov/lightning/lightning.out.js?v=2
+
+[url] - [code-200] - https://appointment.treasury.gov/jslibrary/1746634855264/sfdc/IframeThirdPartyContextLogging.js
+[url] - [code-200] - https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=TREAS
+[url] - [code-200] - https://appointment.treasury.gov/jslibrary/1647410351264/sfdc/NetworkTracking.js
+[url] - [code-200] - https://appointment.treasury.gov/lightning/lightning.out.delegate.js?v=
+[url] - [code-200] - https://appointment.treasury.gov/lightning/lightning.out.js

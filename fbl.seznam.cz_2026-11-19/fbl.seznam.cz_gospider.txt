@@ -1,0 +1,80 @@
+https://fbl.seznam.cz
+https://fbl.seznam.cz/rules
+[url] - [code-200] - https://fbl.seznam.cz/js/fbl.js?1
+https://fbl.seznam.cz/orders
+https://fbl.seznam.cz/
+https://fbl.seznam.cz/recommendation
+https://fbl.seznam.cz/easy_unsubscribe
+https://fbl.seznam.cz/affiliate
+https://fbl.seznam.cz/unsubscribe
+https://fbl.seznam.cz/whitelist
+[url] - [code-200] - https://fbl.seznam.cz/locale/cs.js?1
+https://fbl.seznam.cz/agreement
+https://fbl.seznam.cz/database
+https://fbl.seznam.cz/feedbackloop
+[url] - [code-200] - https://fbl.seznam.cz/js/polyfills.js?1
+[url] - [code-200] - https://login.seznam.cz/js/api/3/login.js?1
+[url] - [code-200] - https://fbl.seznam.cz/js/d3/d3.min.js
+https://fbl.seznam.cz/rules?lang=en
+
+https://fbl.seznam.cz/rules?lang=cs
+https://fbl.seznam.cz/orders?lang=cs
+https://fbl.seznam.cz/recommendation?lang=en
+https://fbl.seznam.cz/easy_unsubscribe?lang=cs
+https://fbl.seznam.cz/easy_unsubscribe?lang=en
+https://fbl.seznam.cz/unsubscribe?lang=en
+https://fbl.seznam.cz/whitelist?lang=cs
+https://fbl.seznam.cz/orders?lang=en
+https://fbl.seznam.cz/recommendation?lang=cs
+https://fbl.seznam.cz/unsubscribe?lang=cs
+https://fbl.seznam.cz/agreement?lang=en
+https://fbl.seznam.cz/database?lang=cs
+https://fbl.seznam.cz/affiliate?lang=en
+https://fbl.seznam.cz/whitelist?lang=en
+https://fbl.seznam.cz/affiliate?lang=cs
+https://fbl.seznam.cz/agreement?lang=cs
+https://fbl.seznam.cz/database?lang=en
+https://fbl.seznam.cz/example
+https://fbl.seznam.cz/feedbackloop?lang=en
+https://fbl.seznam.cz/feedbackloop?lang=cs
+[url] - [code-200] - https://fbl.seznam.cz/locale/en.js?1
+https://login.seznam.cz/?serviceId=fbl&return_url=http%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop
+https://fbl.seznam.cz/feedbackloop%5C
+https://fbl.seznam.cz/example%5C
+https://fbl.seznam.cz/statistics/apidoc%5C
+https://fbl.seznam.cz/unsubscribe%5C
+https://fbl.seznam.cz/example?lang=cs
+https://fbl.seznam.cz/images/FBL_report_example.eml
+https://fbl.seznam.cz/example?lang=en
+https://login.seznam.cz/?serviceId=fbl&return_url=http%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop%3Flang%3Dcs
+https://login.seznam.cz/?serviceId=fbl&return_url=http%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop%3Flang%3Den
+https://fbl.seznam.cz/deleteDomain
+https://fbl.seznam.cz/api
+https://fbl.seznam.cz/application/json
+https://fbl.seznam.cz/saveDomain
+https://fbl.seznam.cz/create-api-key
+https://fbl.seznam.cz/access-save
+https://fbl.seznam.cz/order-parse
+https://fbl.seznam.cz/resend
+https://fbl.seznam.cz/access-delete
+https://fbl.seznam.cz/delete-api-key
+https://fbl.seznam.cz/text/csv
+[url] - [code-200] - https://login.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://login.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+https://fbl.seznam.cz/feedbackloop/
+https://login.seznam.cz/?serviceId=fbl&return_url=http%3A%2F%2Ffbl.seznam.cz%2F
+https://login.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop
+https://registrace.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+https://login.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop%3Flang%3Den
+https://registrace.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop%3Flang%3Den
+https://login.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop%3Flang%3Dcs
+https://registrace.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2Ffeedbackloop%3Flang%3Dcs
+[url] - [code-200] - https://registrace.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+https://fbl.seznam.cz/text/tab-separated-values
+https://fbl.seznam.cz/text/plain
+https://fbl.seznam.cz/application/xml
+https://login.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2F
+https://registrace.seznam.cz/?service=fbl&return_url=https%3A%2F%2Ffbl.seznam.cz%2F
+https://fbl.seznam.cz/text/html
+[url] - [code-200] - https://registrace.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e

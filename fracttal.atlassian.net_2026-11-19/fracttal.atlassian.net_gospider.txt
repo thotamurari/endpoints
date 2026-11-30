@@ -1,0 +1,16 @@
+https://fracttal.atlassian.net/
+https://fracttal.atlassian.net/wiki/
+https://fracttal.atlassian.net/sr/
+https://fracttal.atlassian.net/si/
+https://fracttal.atlassian.net/charts
+https://fracttal.atlassian.net/secure/ConfigureReport.jspa
+https://fracttal.atlassian.net/secure/ConfigureReport!default.jspa
+https://fracttal.atlassian.net/secure/admin/
+https://fracttal.atlassian.net/l/cx/
+https://fracttal.atlassian.net/login
+https://fracttal.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fddf16987-ac5a-4e96-b0dd-15bec8621060%26continue%3Dhttps%253A%252F%252Ffracttal.atlassian.net%252F&application=jira&orgId=f4fd4301-cbe1-479b-ada4-223a9874f43a
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fddf16987-ac5a-4e96-b0dd-15bec8621060%26continue%3Dhttps%253A%252F%252Ffracttal.atlassian.net&application=jira&orgId=f4fd4301-cbe1-479b-ada4-223a9874f43a
+https://id.atlassian.com/logout?continue=https%3A%2F%2Ffracttal.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fddf16987-ac5a-4e96-b0dd-15bec8621060%26continue%3Dhttps%253A%252F%252Ffracttal.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=f4fd4301-cbe1-479b-ada4-223a9874f43a
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fddf16987-ac5a-4e96-b0dd-15bec8621060%26continue%3Dhttps%253A%252F%252Ffracttal.atlassian.net%252Fwiki%252F&application=confluence&orgId=f4fd4301-cbe1-479b-ada4-223a9874f43a

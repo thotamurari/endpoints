@@ -1,0 +1,103 @@
+https://gitlab.zendesk.com/children
+https://gitlab.zendesk.com/groups
+https://gitlab.zendesk.com/organizations
+https://gitlab.zendesk.com/requests
+https://gitlab.zendesk.com/registration
+https://gitlab.zendesk.com/plans
+https://gitlab.zendesk.com/accounts
+https://gitlab.zendesk.com/account
+https://gitlab.zendesk.com/proxy
+https://gitlab.zendesk.com/rules
+https://gitlab.zendesk.com/tags
+https://gitlab.zendesk.com/ticket_fields
+https://gitlab.zendesk.com/reports
+https://gitlab.zendesk.com/search
+https://gitlab.zendesk.com/slas
+https://gitlab.zendesk.com/integrations
+https://gitlab.zendesk.com/users
+https://gitlab.zendesk.com/suspended_tickets
+https://gitlab.zendesk.com/events
+https://gitlab.zendesk.com/console
+https://gitlab.zendesk.com/requests/*/satisfaction/
+https://gitlab.zendesk.com/hc/activity
+https://gitlab.zendesk.com/hc/change_language/
+https://gitlab.zendesk.com/hc/communities/public/topics/*?*filter=
+https://gitlab.zendesk.com/hc/communities/public/questions$
+https://gitlab.zendesk.com/hc/communities/public/questions?*filter=
+https://gitlab.zendesk.com/hc/communities/public/questions/unanswered
+https://gitlab.zendesk.com/hc/*/signin
+https://gitlab.zendesk.com/hc/requests/
+https://gitlab.zendesk.com/hc/*/requests/
+https://gitlab.zendesk.com/hc/*/requests/new
+https://gitlab.zendesk.com/hc/*/search
+https://gitlab.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://gitlab.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://gitlab.zendesk.com/access/normal
+https://gitlab.zendesk.com/access/sso_bypass
+https://gitlab.zendesk.com/access/unauthenticated
+https://gitlab.zendesk.com/theming
+https://gitlab.zendesk.com/knowledge
+https://gitlab.zendesk.com/access/
+https://gitlab.zendesk.com/auth/
+https://gitlab.zendesk.com/cdn-cgi/
+https://gitlab.zendesk.com/tickets
+https://gitlab.zendesk.com
+https://gitlab.okta.com/app/zendesk/exk7db6n1Wz8em0Oh356/sso/saml?RelayState=https%3A%2F%2Fgitlab.zendesk.com%2Ftickets&brand_id=3252896&SAMLRequest=fZFbS8NAEIXf%2FRXLvueyMQayNCmhRQhUkVZ98G2zmdjFvdSdTa3%2Bemm0UBF9%0AnXMOZ%2Bab2fxgNNmDR%2BVsRVmc0nl9MUNh9I43Y9jaNbyOgIEcjLbIJ6Gio7fc%0ACVTIrTCAPEi%2BaW5WPItTvvMuOOk0PYv8nxCI4INylpJ2WdFjwEdD0UvJWBql%0AUMgoL4bLqMtlGg1DWXQllGlX5pS0iCO0FoOwoaJZmhURYxEr71nGr3Kel0%2BU%0APJ6uy%2BKUkuZUtnAWRwN%2BA36vJDysVxXdhrBDniTPKmjRxR9ge8CXWDqTCCkB%0AMTkuR%2BsJEJ%2FKff3bPEvO9W%2Bat8JAu7xzWsl30mjt3hYeRICKBj8CJdfOGxH%2B%0AJsViNk1UHw2TlYMRSjd97wGRJvVX68%2B31Ref%0A
+https://gitlab.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgitlab.zendesk.com&auth_origin=3252896%2Cfalse%2Ctrue&brand_id=3252896&locale=1&return_to=https%3A%2F%2Fgitlab.zendesk.com%2F&theme=hc
+https://gitlab.zendesk.com/agent/admin/ticket_fields
+https://support.gitlab.com/auth/v3/signin?return_to=https%3A%2F%2Fgitlab.zendesk.com%2Fsuspended_tickets&role=end_user
+https://support.gitlab.com/auth/v3/signin?brand_id=3252896&return_to=https%3A%2F%2Fgitlab.zendesk.com%2Ftheming&role=end_user
+https://support.gitlab.com/auth/v3/signin?return_to=https%3A%2F%2Fgitlab.zendesk.com%2Ftags&role=end_user
+https://support.gitlab.com/auth/v3/signin?return_to=https%3A%2F%2Fgitlab.zendesk.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://gitlab.okta.com/app/zendesk/exk7db6n1Wz8em0Oh356/sso/saml?RelayState=https%3A%2F%2Fgitlab.zendesk.com%2Freports&brand_id=3252896&SAMLRequest=fZFLT8MwEITv%2FRWR707iPEpqNamiVkiVCkItcODmOgu18KN4nVL49YhApSIE%0A150Zze6309nR6OgAHpWzNWFxSmbNaIrC6D1v%2B7Cza3jpAUN0NNoiH4Sa9N5y%0AJ1Aht8IA8iD5pr1a8SxO%2Bd674KTT5Czyf0Iggg%2FKWRItFzX5DHi63RaSQZ5S%0AOckFLcZpTqvuoqSyyvOiLKtMVB2Jlog9LC0GYUNNsjQbU8Yom9yyjJcFL9MH%0AEt2frsvilETtqWzuLPYG%2FAb8QUm4W69qsgthjzxJnlTQYhu%2Fg%2B0An2PpTCKk%0ABMTkcznSDID4UO6b3%2BZpcq5%2F07wWBpaLG6eVfItard3r3IMIUJPgeyDRpfNG%0AhL9JsZgNE9XRx8HKwQil267zgEiS5qv159ua0Qc%3D%0A
+https://support.gitlab.com/auth/v3/signin?return_to=https%3A%2F%2Fgitlab.zendesk.com%2Fusers&role=end_user
+https://gitlab.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.gitlab.com/auth/v3/signin?return_to=https%3A%2F%2Fgitlab.zendesk.com%2Forganizations&role=end_user
+https://gitlab.zendesk.com/hc
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://gitlab.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://gitlab.zendesk.com/_error
+https://gitlab.zendesk.com/auth/v3/_next/
+https://gitlab.zendesk.com/static/chunks/
+https://gitlab.zendesk.com/password/reset
+https://gitlab.zendesk.com/mfa/required
+https://gitlab.zendesk.com/mfa/setup
+https://gitlab.zendesk.com/sso_bypass
+https://gitlab.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://gitlab.zendesk.com/register
+https://gitlab.zendesk.com/mfa
+https://gitlab.zendesk.com/error
+https://gitlab.zendesk.com/application/json
+https://gitlab.zendesk.com/signin
+https://gitlab.zendesk.com/access/token
+https://gitlab.zendesk.com/tsv
+https://gitlab.zendesk.com/mfa/manage
+https://gitlab.zendesk.com/password/set
+https://gitlab.zendesk.com/password/forgot
+https://gitlab.zendesk.com/_app
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://gitlab.okta.com/app/zendesk/exk7db6n1Wz8em0Oh356/sso/saml?RelayState=https%3A%2F%2Fgitlab.zendesk.com&brand_id=3252896&SAMLRequest=fZFPTwIxEMXvfIqm9%2B5uCyzQsEs2EBMSNAbUg7fSHWRj%2F2Cni%2BinN6ySaIxe%0A572XN%2FOb6exkDTlCwMa7gvIko7OyN0VlzUFWbdy7Nby0gJGcrHEoO6GgbXDS%0AK2xQOmUBZdRyU12vpEgyeQg%2Beu0N%2FRb5P6EQIcTGO0qWi4KeA4H19WSU57sR%0AA8EFG4h8y8bbcZ%2BpvIZ6pzmvxYCSJWILS4dRuVhQkYmccc745I4LORzKLH%2Bk%0A5OFynUgySqpL2dw7bC2EDYRjo%2BF%2BvSroPsYDyjR9aqJR2%2BQdXA34nGhvU6U1%0AIKbn5WjZAZJdeSh%2Fm6fpd%2F2L5o2ysFzcetPoN1IZ41%2FnAVSEgsbQAiVXPlgV%0A%2FybFE95NmprtOqsEqxpT1XUARJqWn60%2F31b2PgA%3D%0A
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.gitlab.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js

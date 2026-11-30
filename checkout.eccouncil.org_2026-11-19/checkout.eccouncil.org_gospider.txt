@@ -1,0 +1,7 @@
+https://checkout.eccouncil.org
+[aws-s3] - //s3.amazonaws.com/samcart-foundation-prod
+[aws-s3] - samcart-foundation-prod.s3.amazonaws.com
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=onloadCallback&render=explicit
+[url] - [code-200] - https://widget.privy.com/assets/widget.js
+[url] - [code-200] - https://d2n844f18s487r.cloudfront.net/modules/templates/v2/shared/app-3cfe644138.js
+[url] - [code-200] - https://www.paypalobjects.com/api/checkout.js

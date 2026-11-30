@@ -1,0 +1,10 @@
+https://app.servicenow.com
+https://app.servicenow.com/
+https://app.servicenow.com/web-console/
+https://app.servicenow.com/admin-console/
+https://app.servicenow.com/jmx-console/
+[url] - [code-200] - https://app.servicenow.com/admin-console/login_2.js
+[url] - [code-200] - https://app.servicenow.com/admin-console/console-state.js
+
+[url] - [code-200] - https://app.servicenow.com/admin-console/b960c301-3dce-4486-abe3-c520b490b8d1.js
+https://app.servicenow.com/admin-console/admin-console

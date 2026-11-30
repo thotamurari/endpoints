@@ -1,0 +1,10 @@
+https://presenter.polleverywhere.com/
+https://presenter.polleverywhere.com/$
+https://presenter.polleverywhere.com/home$
+https://presenter.polleverywhere.com/signup$
+https://presenter.polleverywhere.com/login$
+https://presenter.polleverywhere.com/.well-known/apple-app-site-association$
+https://presenter.polleverywhere.com
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/vendors~activity-renderer~agave~embed~participant~presenter~slideware~storage-access~webex.81ca536d38ed36f2d45f.js
+https://presenter.polleverywhere.com/.well-known/
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/slideware.6a1597b5cb450582e8f0.js

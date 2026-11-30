@@ -1,0 +1,5 @@
+https://dev-mapi.indiamart.com/robots.txt
+https://dev-mapi.indiamart.com/sitemap.xml
+https://dev-mapi.indiamart.com/
+[ xml ] https://dev-mapi.indiamart.com/sitemap.xml matched!
+[ txt ] https://dev-mapi.indiamart.com/robots.txt matched!

@@ -1,0 +1,32 @@
+https://es-pt.openfoodfacts.org/api
+https://es-pt.openfoodfacts.org/cgi
+https://es-pt.openfoodfacts.org/facets
+https://es-pt.openfoodfacts.org/cgi/product_image.pl
+https://es-pt.openfoodfacts.org/cgi/opensearch.pl
+https://es-pt.openfoodfacts.org/
+https://es-pt.openfoodfacts.org
+https://es-pt.openfoodfacts.org?sort_by=popularity
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+https://es-pt.openfoodfacts.org/cgi/search.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+https://es-pt.openfoodfacts.org/cgi/search.pl?graph=1
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+https://es-pt.openfoodfacts.org?sort_by=last_modified_t
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+https://es-pt.openfoodfacts.org?sort_by=environmental_score_score
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/search.js?v=1794823997
+https://es-pt.openfoodfacts.org/7266?sort_by=popularity
+https://es-pt.openfoodfacts.org/2?sort_by=popularity
+https://es-pt.openfoodfacts.org/3?sort_by=popularity

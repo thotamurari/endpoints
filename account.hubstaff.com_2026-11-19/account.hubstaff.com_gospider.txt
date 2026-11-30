@@ -1,0 +1,9 @@
+https://account.hubstaff.com/
+https://account.hubstaff.com/login
+https://account.hubstaff.com/sso_login
+https://account.hubstaff.com/forgot_password
+[url] - [code-200] - https://us01ccistatic.zoom.us/us01cci/web-sdk/zcc-sdk.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/promise-polyfill@8/dist/polyfill.min.js
+[url] - [code-200] - https://account-assets.hubstaff.com/d9ec979c/application-1e26cbfee82a93d6ad53c3a9ed83b658b7d24183f916ecde669368383f1b294c.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/promise-polyfill@8/dist/polyfill.js
+[url] - [code-200] - https://account-assets.hubstaff.com/d9ec979c/fp.min-54beb85cec6d0385c2d81d23787f055050808c5faac57ad5887f766a931738fc.js

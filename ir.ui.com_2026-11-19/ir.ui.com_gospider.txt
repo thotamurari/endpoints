@@ -1,0 +1,102 @@
+https://ir.ui.com/core/*.css$
+https://ir.ui.com/core/*.css?
+https://ir.ui.com/core/*.js$
+https://ir.ui.com/core/*.js?
+https://ir.ui.com/core/*.gif
+https://ir.ui.com/core/*.jpg
+https://ir.ui.com/core/*.jpeg
+https://ir.ui.com/core/*.png
+https://ir.ui.com/core/*.svg
+https://ir.ui.com/profiles/*.css$
+https://ir.ui.com/profiles/*.css?
+https://ir.ui.com/profiles/*.js$
+https://ir.ui.com/profiles/*.js?
+https://ir.ui.com/profiles/*.gif
+https://ir.ui.com/profiles/*.jpg
+https://ir.ui.com/profiles/*.jpeg
+https://ir.ui.com/profiles/*.png
+https://ir.ui.com/profiles/*.svg
+https://ir.ui.com/core/
+https://ir.ui.com/profiles/
+https://ir.ui.com/README.txt
+https://ir.ui.com/web.config
+https://ir.ui.com/admin/
+https://ir.ui.com/comment/reply/
+https://ir.ui.com/filter/tips
+https://ir.ui.com/node/add/
+https://ir.ui.com/search/
+https://ir.ui.com/user/register
+https://ir.ui.com/user/password
+https://ir.ui.com/user/login
+https://ir.ui.com/user/logout
+https://ir.ui.com/media/oembed
+https://ir.ui.com/*/media/oembed
+https://ir.ui.com/index.php/admin/
+https://ir.ui.com/index.php/comment/reply/
+https://ir.ui.com/index.php/filter/tips
+https://ir.ui.com/index.php/node/add/
+https://ir.ui.com/index.php/search/
+https://ir.ui.com/index.php/user/password
+https://ir.ui.com/index.php/user/register
+https://ir.ui.com/index.php/user/login
+https://ir.ui.com/index.php/user/logout
+https://ir.ui.com/index.php/media/oembed
+https://ir.ui.com/index.php/*/media/oembed
+http://ir.ubnt.com/
+http://ir.ubnt.com/financial/financial-filings
+http://ir.ubnt.com/news-events/press-releases
+http://ir.ubnt.com/stock/stock-quote
+http://ir.ubnt.com/contact/contact-us
+http://ir.ubnt.com/company/board-of-directors
+http://ir.ubnt.com/company/committee-composition
+http://ir.ubnt.com/company/corporate-governance
+http://ir.ubnt.com/company/investor-faqs
+http://ir.ubnt.com/financial/sec-filings
+http://ir.ubnt.com/financial/quarterly-results
+http://ir.ubnt.com/news-events/events-presentation
+http://ir.ubnt.com/stock/analyst-coverage
+http://ir.ubnt.com/stock/investment-calculator
+http://ir.ubnt.com/stock/dividend-history
+http://ir.ubnt.com/download-library
+http://ir.ubnt.com/rss-feeds
+http://ir.ubnt.com/email-alert-subscription
+http://ir.ubnt.com/sitemap
+https://ir.ui.com
+https://ir.ui.com/
+https://ir.ui.com/search/results
+https://ir.ui.com/index.ph%70/company/committee-composition
+https://ir.ui.com/index.ph%70/company/board-of-directors
+https://ir.ui.com/index.ph%70/
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.1.7
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.1.7
+
+https://ir.ui.com/index.ph%70/company/investor-faqs
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.1.7
+https://ir.ui.com/download-library
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/form-min.js?v=10.1.7
+[url] - [code-200] - https://ir.ui.com/core/misc/drupalSettingsLoader.js?v=10.1.7
+[url] - [code-200] - https://ir.ui.com/core/misc/drupal.init.js?v=10.1.7
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.1.7
+https://ir.ui.com/index.ph%70/news-events/press-releases
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.1.7
+https://ir.ui.com/index.ph%70/stock/stock-quote
+https://ir.ui.com/index.ph%70/company/corporate-governance
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.1.7
+https://ir.ui.com/financial/financial-filings
+https://ir.ui.com/index.ph%70/contact/contact-us
+https://ir.ui.com/index.ph%70/news-events/events-presentation
+https://ir.ui.com/rss-feeds
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.1.7
+https://ir.ui.com/index.ph%70/financial/sec-filings
+[url] - [code-200] - https://ir.ui.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery/jquery.min.js?v=3.7.0
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.1.7
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery.ui/ui/safe-blur-min.js?v=10.1.7
+https://ir.ui.com/stock/stock-quote
+https://ir.ui.com/index.ph%70/financial/financial-filings
+https://ir.ui.com/index.ph%70/financial/quarterly-results
+[url] - [code-200] - https://ir.ui.com/core/misc/drupal.js?v=10.1.7
+https://ir.ui.com/financial/quarterly-results
+[url] - [code-200] - https://ir.ui.com/core/assets/vendor/jquery/jquery.js?v=3.7.0
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.js

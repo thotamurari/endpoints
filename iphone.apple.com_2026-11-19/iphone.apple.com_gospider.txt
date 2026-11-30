@@ -1,0 +1,17 @@
+https://www.apple.com/iphone/?cid=oas-us-domains-iphone.apple.com
+[url] - [code-200] - https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js
+[url] - [code-200] - https://www.apple.com/v/iphone/home/cl/built/scripts/overview/head.built.js
+[url] - [code-200] - https://www.apple.com/ac/pricing/latest-1/scripts/autopricing.built.js
+[url] - [code-200] - https://www.apple.com/metrics/echo/scripts/echo-beacon.min.js
+[url] - [code-200] - https://www.apple.com/metrics/echo/scripts/echo-beacon.js
+[url] - [code-200] - https://www.apple.com/metrics/echo/scripts/echo-core.min.js
+[url] - [code-200] - https://www.apple.com/metrics/ac-analytics/2.30.0/scripts/auto-init.js
+[url] - [code-200] - https://www.apple.com/metrics/echo/scripts/echo-init.min.js
+[url] - [code-200] - https://www.apple.com/metrics/echo/scripts/echo-init.js
+[url] - [code-200] - https://www.apple.com/ac/includes/acmi-handler/scripts/acmi-head.built.js
+[url] - [code-200] - https://www.apple.com/metrics/ac-analytics/2.30.0/scripts/ac-analytics.js
+[url] - [code-200] - https://www.apple.com/ac/globalfooter/8/en_US/scripts/ac-globalfooter.built.js
+[url] - [code-200] - https://www.apple.com/ac/includes/acmi-handler/scripts/autopricing-toggle.built.js
+[url] - [code-200] - https://www.apple.com/v/iphone/home/cl/built/scripts/overview/main.built.js
+[url] - [code-200] - https://www.apple.com/ac/ac-films/7.5.1/scripts/autofilms.built.js
+[url] - [code-200] - https://www.apple.com/ac/localeswitcher/4/en_US/scripts/localeswitcher.built.js

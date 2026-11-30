@@ -1,0 +1,29 @@
+https://forum.euler.finance/
+https://forum.euler.finance/admin/
+https://forum.euler.finance/auth/
+https://forum.euler.finance/assets/js/browser-update*.js
+https://forum.euler.finance/email/
+https://forum.euler.finance/session
+https://forum.euler.finance/user-api-key
+https://forum.euler.finance/*?api_key*
+https://forum.euler.finance/*?*api_key*
+https://forum.euler.finance/badges
+https://forum.euler.finance/my
+https://forum.euler.finance/search
+https://forum.euler.finance/tag/*/l
+https://forum.euler.finance/g
+https://forum.euler.finance/t/*/*.rss
+https://forum.euler.finance/c/*.rss
+https://forum.euler.finance
+https://forum.euler.finance/manifest.webmanifest
+[url] - [code-200] - https://forum.euler.finance/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://forum.euler.finance/opensearch.xml
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex007/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex007/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://yyz1.discourse-cdn.com/flex007/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=forum.euler.finance
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex007/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://yyz1.discourse-cdn.com/flex007/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+
+https://forum.euler.finance/latest.md
+https://forum.euler.finance/u/
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex007/assets/js/discourse-b5l4rtm2.digested.js

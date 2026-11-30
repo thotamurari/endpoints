@@ -1,0 +1,17 @@
+https://community.fastly.com/
+https://community.fastly.com/admin/
+https://community.fastly.com/auth/
+https://community.fastly.com/assets/js/browser-update*.js
+https://community.fastly.com/email/
+https://community.fastly.com/session
+https://community.fastly.com/user-api-key
+https://community.fastly.com/*?api_key*
+https://community.fastly.com/*?*api_key*
+https://community.fastly.com/badges
+https://community.fastly.com/my
+https://community.fastly.com/search
+https://community.fastly.com/tag/*/l
+https://community.fastly.com/g
+https://community.fastly.com/t/*/*.rss
+https://community.fastly.com/c/*.rss
+https://community.fastly.com

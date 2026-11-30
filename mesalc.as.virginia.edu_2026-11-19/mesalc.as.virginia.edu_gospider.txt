@@ -1,0 +1,106 @@
+https://mesalc.as.virginia.edu/core/*.css$
+https://mesalc.as.virginia.edu/core/*.css?
+https://mesalc.as.virginia.edu/core/*.js$
+https://mesalc.as.virginia.edu/core/*.js?
+https://mesalc.as.virginia.edu/core/*.avif
+https://mesalc.as.virginia.edu/core/*.gif
+https://mesalc.as.virginia.edu/core/*.jpg
+https://mesalc.as.virginia.edu/core/*.jpeg
+https://mesalc.as.virginia.edu/core/*.png
+https://mesalc.as.virginia.edu/core/*.svg
+https://mesalc.as.virginia.edu/core/*.webp
+https://mesalc.as.virginia.edu/profiles/*.css$
+https://mesalc.as.virginia.edu/profiles/*.css?
+https://mesalc.as.virginia.edu/profiles/*.js$
+https://mesalc.as.virginia.edu/profiles/*.js?
+https://mesalc.as.virginia.edu/profiles/*.avif
+https://mesalc.as.virginia.edu/profiles/*.gif
+https://mesalc.as.virginia.edu/profiles/*.jpg
+https://mesalc.as.virginia.edu/profiles/*.jpeg
+https://mesalc.as.virginia.edu/profiles/*.png
+https://mesalc.as.virginia.edu/profiles/*.svg
+https://mesalc.as.virginia.edu/profiles/*.webp
+https://mesalc.as.virginia.edu/core/
+https://mesalc.as.virginia.edu/profiles/
+https://mesalc.as.virginia.edu/README.md
+https://mesalc.as.virginia.edu/composer/Metapackage/README.txt
+https://mesalc.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://mesalc.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://mesalc.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://mesalc.as.virginia.edu/composer/Template/README.txt
+https://mesalc.as.virginia.edu/modules/README.txt
+https://mesalc.as.virginia.edu/sites/README.txt
+https://mesalc.as.virginia.edu/themes/README.txt
+https://mesalc.as.virginia.edu/admin/
+https://mesalc.as.virginia.edu/comment/reply/
+https://mesalc.as.virginia.edu/filter/tips
+https://mesalc.as.virginia.edu/node/add/
+https://mesalc.as.virginia.edu/search/
+https://mesalc.as.virginia.edu/search?
+https://mesalc.as.virginia.edu/user/register
+https://mesalc.as.virginia.edu/user/password
+https://mesalc.as.virginia.edu/user/login
+https://mesalc.as.virginia.edu/user/logout
+https://mesalc.as.virginia.edu/media/oembed
+https://mesalc.as.virginia.edu/*/media/oembed
+https://mesalc.as.virginia.edu/index.php/admin/
+https://mesalc.as.virginia.edu/index.php/comment/reply/
+https://mesalc.as.virginia.edu/index.php/filter/tips
+https://mesalc.as.virginia.edu/index.php/node/add/
+https://mesalc.as.virginia.edu/index.php/search/
+https://mesalc.as.virginia.edu/index.php/search?
+https://mesalc.as.virginia.edu/index.php/user/password
+https://mesalc.as.virginia.edu/index.php/user/register
+https://mesalc.as.virginia.edu/index.php/user/login
+https://mesalc.as.virginia.edu/index.php/user/logout
+https://mesalc.as.virginia.edu/index.php/media/oembed
+https://mesalc.as.virginia.edu/index.php/*/media/oembed
+https://mesalc.as.virginia.edu
+https://mesalc.as.virginia.edu/
+[url] - [code-200] - https://mesalc.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/base/blazy.base.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.xlazy.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/dblazy.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.raf.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.dataset.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.loading.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.promise.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.sanitizer.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.dom.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.viewport.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.polyfill.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/base/blazy.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.observer.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/slick/js/slick.load.min.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/plugin/blazy.once.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/gin_login/dist/js/wallpaper.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/base/io/bio.media.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.webp.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/blazy.load.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/themes/claro/js/messages.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/base/blazy.drupal.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/themes/claro/js/ajax.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.classlist.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/blazy/js/base/io/bio.min.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly75
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://mesalc.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://mesalc.as.virginia.edu/modules/contrib/google_tag/js/gtm.js

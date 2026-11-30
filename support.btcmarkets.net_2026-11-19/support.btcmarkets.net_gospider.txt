@@ -1,0 +1,91 @@
+https://support.btcmarkets.net/children
+https://support.btcmarkets.net/groups
+https://support.btcmarkets.net/organizations
+https://support.btcmarkets.net/requests
+https://support.btcmarkets.net/registration
+https://support.btcmarkets.net/plans
+https://support.btcmarkets.net/accounts
+https://support.btcmarkets.net/account
+https://support.btcmarkets.net/proxy
+https://support.btcmarkets.net/rules
+https://support.btcmarkets.net/tags
+https://support.btcmarkets.net/ticket_fields
+https://support.btcmarkets.net/reports
+https://support.btcmarkets.net/search
+https://support.btcmarkets.net/slas
+https://support.btcmarkets.net/integrations
+https://support.btcmarkets.net/users
+https://support.btcmarkets.net/suspended_tickets
+https://support.btcmarkets.net/events
+https://support.btcmarkets.net/console
+https://support.btcmarkets.net/requests/*/satisfaction/
+https://support.btcmarkets.net/hc/activity
+https://support.btcmarkets.net/hc/change_language/
+https://support.btcmarkets.net/hc/communities/public/topics/*?*filter=
+https://support.btcmarkets.net/hc/communities/public/questions$
+https://support.btcmarkets.net/hc/communities/public/questions?*filter=
+https://support.btcmarkets.net/hc/communities/public/questions/unanswered
+https://support.btcmarkets.net/hc/*/signin
+https://support.btcmarkets.net/hc/requests/
+https://support.btcmarkets.net/hc/*/requests/
+https://support.btcmarkets.net/hc/*/requests/new
+https://support.btcmarkets.net/hc/*/search
+https://support.btcmarkets.net/api/v2/help_center/*/articles/*/stats/view
+https://support.btcmarkets.net/api/v2/help_center/community/posts/*/stats/view
+https://support.btcmarkets.net/access/normal
+https://support.btcmarkets.net/access/sso_bypass
+https://support.btcmarkets.net/access/unauthenticated
+https://support.btcmarkets.net/theming
+https://support.btcmarkets.net/knowledge
+https://support.btcmarkets.net/access/
+https://support.btcmarkets.net/auth/
+https://support.btcmarkets.net/cdn-cgi/
+https://support.btcmarkets.net/tickets
+https://support.btcmarkets.net
+https://login.microsoftonline.com/5338998e-1bc0-42d1-a742-375327f07de3/saml2?RelayState=https%3A%2F%2Fsupport.btcmarkets.net%2Freports&brand_id=114094639374&SAMLRequest=fZFPT8JAEMXvfIrN3rftVgruhpY0EBMSNAbUg7dlO4aG%2FYM7W0Q%2FvaFKgge5%0Azrxf3ps3k%2BnRGnKAgK13JeVJRqfVYILKmr2su7h1K3jvACM5WuNQ9ouSdsFJ%0Ar7BF6ZQFlFHLdX2%2FlHmSyX3w0Wtv6AVynVCIEGLrHSWLeUlPQGAbzgs9yhs2%0AEkPOhrdqzMRwo5loCiF0rsagBCULxA4WDqNysaR5lo8Y54yLJy5kUcj85pWS%0Al%2FN1eZJRUp%2FNZt5hZyGsIRxaDc%2BrZUm3Me5RpukmaqvCDiImX%2BAawF2ivU2V%0A1oCYngLSqi9J9gFCdR2cpJfa33YflIXF%2FNGbVn%2BS2hj%2FMQugIpQ0hg4oufPB%0Aqvh%2Fczzh%2FaRt2FsvlWBVa%2BqmCYBI0%2BrH9e8bq8E3%0A
+https://support.btcmarkets.net/auth/v3/signin?role=end_user
+https://support.btcmarkets.net/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbtcmarkets.zendesk.com&auth_origin=114094639374%2Ctrue%2Ctrue&brand_id=114094639374&locale=1277&return_to=https%3A%2F%2Fsupport.btcmarkets.net%2F&theme=hc
+https://support.btcmarkets.net/auth/v3/signin?brand_id=114094639374&return_to=https%3A%2F%2Fsupport.btcmarkets.net%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.btcmarkets.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.btcmarkets.net%2Fusers&role=end_user
+https://support.btcmarkets.net/agent/admin/ticket_fields
+https://login.microsoftonline.com/5338998e-1bc0-42d1-a742-375327f07de3/saml2?RelayState=https%3A%2F%2Fsupport.btcmarkets.net%2Ftickets&brand_id=114094639374&SAMLRequest=fZHNbsIwEITvPEXkuxM7NEAsEhSBKkWiVQVtD70ZZxER%2FqFeh9I%2BfUVaJHoo%0A1935NLOz09nJ6OgIHltnC8JjRmblYIrS6IOourCzK3jvAEN0Mtqi6BcF6bwV%0ATmKLwkoDKIIS6%2BphKdKYiYN3wSmnyRVym5CI4EPrLInqRUHOgKdyw8Y5G%2BV0%0AmylJ7xrG6YaPMzqaDCWTQz5mwwmJasQOaotB2lCQlKUjyjnl%2BTPPRZaJNH0j%0A0evlujRmJKouZnNnsTPg1%2BCPrYKX1bIguxAOKJJkE5SRfg8B4y%2BwDeA%2BVs4k%0AUilATM4BSdmXJPoAvrwNTpNr7W%2B7j9JAvXhyulWfUaW1%2B5h7kAEKEnwHJLp3%0A3sjwf3M85v2kbei2lwowstVV03hAJEn54%2Fr3jeXgGw%3D%3D%0A
+https://support.btcmarkets.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.btcmarkets.net%2Forganizations&role=end_user
+https://support.btcmarkets.net/hc
+https://support.btcmarkets.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.btcmarkets.net%2Frules&role=end_user
+https://support.btcmarkets.net/hc/favicon
+https://support.btcmarkets.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.btcmarkets.net%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.btcmarkets.net/auth/v3/signin?return_to=https%3A%2F%2Fsupport.btcmarkets.net%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://support.btcmarkets.net/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://support.btcmarkets.net/auth/v3/_next/
+https://support.btcmarkets.net/auth/v3/register?brand_id=114094639374&return_to=null&locale=en-us
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+https://support.btcmarkets.net/auth/v3/password/forgot?brand_id=114094639374&return_to=null&locale=en-us
+https://support.btcmarkets.net/auth/v3/_next/image
+https://support.btcmarkets.net/mobile/redirect
+[url] - [code-200] - https://support.btcmarkets.net/api/v2/users/me.json
+https://support.btcmarkets.net/auth/v3/api/v1/login/magic
+https://support.btcmarkets.net/access/login
+https://support.btcmarkets.net/auth/v3/signin
+[url] - [code-200] - https://support.btcmarkets.net/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://support.btcmarkets.net/auth/v3/password/forgot
+https://support.btcmarkets.net/mobile/switcher?is_mobile=false
+https://support.btcmarkets.net/
+https://support.btcmarkets.net/auth/v3/register

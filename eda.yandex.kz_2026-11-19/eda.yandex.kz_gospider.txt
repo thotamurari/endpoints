@@ -1,0 +1,21 @@
+https://eda.yandex.kz/restaurant/preview/
+https://eda.yandex.kz/checkout/
+https://eda.yandex.kz/checkout/*
+https://eda.yandex.kz/internal/
+https://eda.yandex.kz/internal/*
+https://eda.yandex.kz/cart/
+https://eda.yandex.kz/blank/
+https://eda.yandex.kz/tracking/
+https://eda.yandex.kz/order/
+https://eda.yandex.kz/orders
+https://eda.yandex.kz/success/
+https://eda.yandex.kz/frontend-*
+https://eda.yandex.kz/eats
+https://eda.yandex.kz/api
+https://eda.yandex.kz/web-api
+https://eda.yandex.kz/promo/skidki
+https://eda.yandex.kz/
+https://eda.yandex.kz
+https://eda.yandex.kz/site.webmanifest?v=3
+[url] - [code-200] - https://yastatic.net/s3/eda-front/www/assets/buildid/eats.desktop-ee41a537ad73f402925a.js
+[url] - [code-200] - https://yastatic.net/s3/eda-front/www/assets/buildid/eats.vendors-7ee5d0a886b2824e0821.js

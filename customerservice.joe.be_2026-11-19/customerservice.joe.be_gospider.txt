@@ -1,0 +1,74 @@
+https://customerservice.joe.be/children
+https://customerservice.joe.be/groups
+https://customerservice.joe.be/organizations
+https://customerservice.joe.be/requests
+https://customerservice.joe.be/registration
+https://customerservice.joe.be/plans
+https://customerservice.joe.be/accounts
+https://customerservice.joe.be/account
+https://customerservice.joe.be/proxy
+https://customerservice.joe.be/rules
+https://customerservice.joe.be/tags
+https://customerservice.joe.be/ticket_fields
+https://customerservice.joe.be/reports
+https://customerservice.joe.be/search
+https://customerservice.joe.be/slas
+https://customerservice.joe.be/integrations
+https://customerservice.joe.be/users
+https://customerservice.joe.be/suspended_tickets
+https://customerservice.joe.be/events
+https://customerservice.joe.be/console
+https://customerservice.joe.be/requests/*/satisfaction/
+https://customerservice.joe.be/hc/activity
+https://customerservice.joe.be/hc/change_language/
+https://customerservice.joe.be/hc/communities/public/topics/*?*filter=
+https://customerservice.joe.be/hc/communities/public/questions$
+https://customerservice.joe.be/hc/communities/public/questions?*filter=
+https://customerservice.joe.be/hc/communities/public/questions/unanswered
+https://customerservice.joe.be/hc/*/signin
+https://customerservice.joe.be/hc/requests/
+https://customerservice.joe.be/hc/*/requests/
+https://customerservice.joe.be/hc/*/requests/new
+https://customerservice.joe.be/hc/*/search
+https://customerservice.joe.be/api/v2/help_center/*/articles/*/stats/view
+https://customerservice.joe.be/api/v2/help_center/community/posts/*/stats/view
+https://customerservice.joe.be/access/normal
+https://customerservice.joe.be/access/sso_bypass
+https://customerservice.joe.be/access/unauthenticated
+https://customerservice.joe.be/theming
+https://customerservice.joe.be/knowledge
+https://customerservice.joe.be/access/
+https://customerservice.joe.be/auth/
+https://customerservice.joe.be/cdn-cgi/
+https://customerservice.joe.be/tickets
+https://customerservice.joe.be
+https://customerservice.joe.be/auth/v3/signin?role=end_user
+https://customerservice.joe.be/agent/admin/ticket_fields
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.joe.be%2Forganizations&role=end_user
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.joe.be%2Ftags&role=end_user
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.joe.be%2Fsuspended_tickets&role=end_user
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.joe.be%2Fusers&role=end_user
+https://customerservice.joe.be/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcustomerservicedpgmedia.zendesk.com&auth_origin=360000007889%2Ctrue%2Ctrue&brand_id=360000007889&locale=1005&return_to=https%3A%2F%2Fcustomerservice.joe.be%2F&theme=hc
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.joe.be%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://customerservice.joe.be/auth/v3/signin?brand_id=360000007889&return_to=https%3A%2F%2Fcustomerservice.joe.be%2Ftheming&role=end_user
+https://customerservice.joe.be/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://customerservice.joe.be/hc
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://customerservice.joe.be/auth/v3/_next/static/chunks/static/chunks/
+https://customerservice.joe.be/auth/v3/_next/
+https://customerservice.joe.be/access/request_oauth?profile=facebook&brand_id=360000007889
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://customerservice.joe.be/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://customerservice.joe.be/auth/v3/register?brand_id=360000007889&return_to=null&locale=nl

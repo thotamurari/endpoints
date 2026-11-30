@@ -1,0 +1,72 @@
+http://ip.to
+https://ce.com.tw/wp-admin/
+https://ce.com.tw/wp-admin/admin-ajax.php
+https://ce.com.tw
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/wp-embed.min.js?ver=4.9.22
+https://ce.com.tw/wp-includes/wlwmanifest.xml
+https://ce.com.tw/feed/
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/wp-embed.js?ver=4.9.22
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/jquery/jquery.js?ver=1.12.4
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/jquery/jquery-migrate.js?ver=1.4.1
+[url] - [code-200] - https://ce.com.tw/wp-content/themes/twentyseventeen/assets/js/skip-link-focus-fix.js?ver=1.0
+[url] - [code-200] - https://ce.com.tw/wp-content/themes/twentyseventeen/assets/js/jquery.scrollTo.js?ver=2.1.2
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1
+https://ce.com.tw/comments/feed/
+[url] - [code-200] - https://ce.com.tw/wp-content/themes/twentyseventeen/assets/js/global.js?ver=1.0
+https://ce.com.tw/xmlrpc.php?rsd
+https://ce.com.tw/uncategorized/%e5%8a%89%e7%b4%b9%e5%94%90%e5%85%88%e7%94%9f%e7%94%9f%e5%b9%b3%e4%ba%8b%e7%95%a5/
+https://ce.com.tw/wp-json/
+https://ce.com.tw/uncategorized/hello-world/
+https://ce.com.tw/uncategorized/%e6%88%91%e5%80%91%e7%9a%84%e6%83%b3%e6%b3%95%e8%88%87%e5%81%9a%e6%b3%95/
+https://ce.com.tw/wp-login.php?redirect_to=https%3A%2F%2Fce.com.tw%2Fwp-admin%2F&reauth=1
+https://ce.com.tw/
+
+https://ce.com.tw/wp-login.php?action=lostpassword
+https://ce.com.tw/wp-admin/load-styles.php?c=1&dir=ltr&load%5B%5D=dashicons,buttons,forms,l10n,login&ver=4.9.22
+http://ce.com.tw/
+https://ce.com.tw/wp-login.php
+https://ce.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e5%258a%2589%25e7%25b4%25b9%25e5%2594%2590%25e5%2585%2588%25e7%2594%259f%25e7%2594%259f%25e5%25b9%25b3%25e4%25ba%258b%25e7%2595%25a5%2F
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/comment-reply.min.js?ver=4.9.22
+https://ce.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e5%258a%2589%25e7%25b4%25b9%25e5%2594%2590%25e5%2585%2588%25e7%2594%259f%25e7%2594%259f%25e5%25b9%25b3%25e4%25ba%258b%25e7%2595%25a5%2F&format=xml
+https://ce.com.tw/uncategorized/%e5%8a%89%e7%b4%b9%e5%94%90%e5%85%88%e7%94%9f%e7%94%9f%e5%b9%b3%e4%ba%8b%e7%95%a5/feed/
+https://ce.com.tw/xmlrpc.php
+https://ce.com.tw/uncategorized/hello-world/feed/
+[url] - [code-200] - https://ce.com.tw/wp-includes/js/comment-reply.js?ver=4.9.22
+https://ce.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fce.com.tw%2Funcategorized%2Fhello-world%2F
+https://ce.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e6%2588%2591%25e5%2580%2591%25e7%259a%2584%25e6%2583%25b3%25e6%25b3%2595%25e8%2588%2587%25e5%2581%259a%25e6%25b3%2595%2F&format=xml
+https://ce.com.tw/author/admin/
+https://ce.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fce.com.tw%2Funcategorized%2Fhello-world%2F&format=xml
+https://ce.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e6%2588%2591%25e5%2580%2591%25e7%259a%2584%25e6%2583%25b3%25e6%25b3%2595%25e8%2588%2587%25e5%2581%259a%25e6%25b3%2595%2F
+[url] - [code-200] - http://ce.com.tw/wp-content/themes/twentyseventeen/assets/js/global.js?ver=1.0
+https://ce.com.tw/uncategorized/hello-world/?replytocom=1
+[url] - [code-200] - http://ce.com.tw/wp-content/themes/twentyseventeen/assets/js/jquery.scrollTo.js?ver=2.1.2
+http://ce.com.tw/wp-includes/wlwmanifest.xml
+https://ce.com.tw/uncategorized/%e6%88%91%e5%80%91%e7%9a%84%e6%83%b3%e6%b3%95%e8%88%87%e5%81%9a%e6%b3%95/feed/
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/wp-embed.min.js?ver=4.9.22
+http://ce.com.tw/feed/
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/jquery/jquery-migrate.js?ver=1.4.1
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/wp-embed.js?ver=4.9.22
+http://ce.com.tw/comments/feed/
+http://ce.com.tw/uncategorized/hello-world/
+http://ce.com.tw/xmlrpc.php?rsd
+[url] - [code-200] - http://ce.com.tw/wp-content/themes/twentyseventeen/assets/js/skip-link-focus-fix.js?ver=1.0
+http://ce.com.tw/uncategorized/%e5%8a%89%e7%b4%b9%e5%94%90%e5%85%88%e7%94%9f%e7%94%9f%e5%b9%b3%e4%ba%8b%e7%95%a5/
+http://ce.com.tw/wp-json/
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/jquery/jquery.js?ver=1.12.4
+http://ce.com.tw/uncategorized/%e6%88%91%e5%80%91%e7%9a%84%e6%83%b3%e6%b3%95%e8%88%87%e5%81%9a%e6%b3%95/
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/comment-reply.js?ver=4.9.22
+http://ce.com.tw/uncategorized/hello-world/feed/
+http://ce.com.tw/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fce.com.tw%2Funcategorized%2Fhello-world%2F
+[url] - [code-200] - http://ce.com.tw/wp-includes/js/comment-reply.min.js?ver=4.9.22
+http://ce.com.tw/uncategorized/%e6%88%91%e5%80%91%e7%9a%84%e6%83%b3%e6%b3%95%e8%88%87%e5%81%9a%e6%b3%95/feed/
+http://ce.com.tw/author/admin/
+http://ce.com.tw/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fce.com.tw%2Funcategorized%2Fhello-world%2F&format=xml
+http://ce.com.tw/uncategorized/%e5%8a%89%e7%b4%b9%e5%94%90%e5%85%88%e7%94%9f%e7%94%9f%e5%b9%b3%e4%ba%8b%e7%95%a5/feed/
+http://ce.com.tw/xmlrpc.php
+http://ce.com.tw/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e6%2588%2591%25e5%2580%2591%25e7%259a%2584%25e6%2583%25b3%25e6%25b3%2595%25e8%2588%2587%25e5%2581%259a%25e6%25b3%2595%2F&format=xml
+http://ce.com.tw/uncategorized/hello-world/?replytocom=1
+http://ce.com.tw/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e5%258a%2589%25e7%25b4%25b9%25e5%2594%2590%25e5%2585%2588%25e7%2594%259f%25e7%2594%259f%25e5%25b9%25b3%25e4%25ba%258b%25e7%2595%25a5%2F
+http://ce.com.tw/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e5%258a%2589%25e7%25b4%25b9%25e5%2594%2590%25e5%2585%2588%25e7%2594%259f%25e7%2594%259f%25e5%25b9%25b3%25e4%25ba%258b%25e7%2595%25a5%2F&format=xml
+http://ce.com.tw/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fce.com.tw%2Funcategorized%2F%25e6%2588%2591%25e5%2580%2591%25e7%259a%2584%25e6%2583%25b3%25e6%25b3%2595%25e8%2588%2587%25e5%2581%259a%25e6%25b3%2595%2F
+http://ce.com.tw/author/admin/feed/

@@ -1,0 +1,15 @@
+https://cloudnc.atlassian.net/
+https://cloudnc.atlassian.net/wiki/
+https://cloudnc.atlassian.net/sr/
+https://cloudnc.atlassian.net/si/
+https://cloudnc.atlassian.net/charts
+https://cloudnc.atlassian.net/secure/ConfigureReport.jspa
+https://cloudnc.atlassian.net/secure/ConfigureReport!default.jspa
+https://cloudnc.atlassian.net/secure/admin/
+https://cloudnc.atlassian.net/l/cx/
+https://cloudnc.atlassian.net/login
+https://cloudnc.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F2edb6087-00f4-4968-bca5-fd6ade7628d4%26continue%3Dhttps%253A%252F%252Fcloudnc.atlassian.net%252F&application=jira&orgId=6ec97cb2-e5a1-4b62-8573-2966b40395d3
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcloudnc.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F2edb6087-00f4-4968-bca5-fd6ade7628d4%26continue%3Dhttps%253A%252F%252Fcloudnc.atlassian.net&application=jira&orgId=6ec97cb2-e5a1-4b62-8573-2966b40395d3
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F2edb6087-00f4-4968-bca5-fd6ade7628d4%26continue%3Dhttps%253A%252F%252Fcloudnc.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=6ec97cb2-e5a1-4b62-8573-2966b40395d3

@@ -1,0 +1,99 @@
+https://www.n-coe.in/core/*.css$
+https://www.n-coe.in/core/*.css?
+https://www.n-coe.in/core/*.js$
+https://www.n-coe.in/core/*.js?
+https://www.n-coe.in/core/*.avif
+https://www.n-coe.in/core/*.gif
+https://www.n-coe.in/core/*.jpg
+https://www.n-coe.in/core/*.jpeg
+https://www.n-coe.in/core/*.png
+https://www.n-coe.in/core/*.svg
+https://www.n-coe.in/core/*.webp
+https://www.n-coe.in/profiles/*.css$
+https://www.n-coe.in/profiles/*.css?
+https://www.n-coe.in/profiles/*.js$
+https://www.n-coe.in/profiles/*.js?
+https://www.n-coe.in/profiles/*.avif
+https://www.n-coe.in/profiles/*.gif
+https://www.n-coe.in/profiles/*.jpg
+https://www.n-coe.in/profiles/*.jpeg
+https://www.n-coe.in/profiles/*.png
+https://www.n-coe.in/profiles/*.svg
+https://www.n-coe.in/profiles/*.webp
+https://www.n-coe.in/core/
+https://www.n-coe.in/profiles/
+https://www.n-coe.in/README.md
+https://www.n-coe.in/composer/Metapackage/README.txt
+https://www.n-coe.in/composer/Plugin/ProjectMessage/README.md
+https://www.n-coe.in/composer/Plugin/Scaffold/README.md
+https://www.n-coe.in/composer/Plugin/VendorHardening/README.txt
+https://www.n-coe.in/composer/Template/README.txt
+https://www.n-coe.in/modules/README.txt
+https://www.n-coe.in/sites/README.txt
+https://www.n-coe.in/themes/README.txt
+https://www.n-coe.in/admin/
+https://www.n-coe.in/comment/reply/
+https://www.n-coe.in/filter/tips
+https://www.n-coe.in/node/add/
+https://www.n-coe.in/search/
+https://www.n-coe.in/search?
+https://www.n-coe.in/user/register
+https://www.n-coe.in/user/password
+https://www.n-coe.in/user/login
+https://www.n-coe.in/user/logout
+https://www.n-coe.in/media/oembed
+https://www.n-coe.in/*/media/oembed
+https://www.n-coe.in/index.php/admin/
+https://www.n-coe.in/index.php/comment/reply/
+https://www.n-coe.in/index.php/filter/tips
+https://www.n-coe.in/index.php/node/add/
+https://www.n-coe.in/index.php/search/
+https://www.n-coe.in/index.php/search?
+https://www.n-coe.in/index.php/user/password
+https://www.n-coe.in/index.php/user/register
+https://www.n-coe.in/index.php/user/login
+https://www.n-coe.in/index.php/user/logout
+https://www.n-coe.in/index.php/media/oembed
+https://www.n-coe.in/index.php/*/media/oembed
+https://www.n-coe.in
+https://www.n-coe.in/
+https://www.n-coe.in/index.php/search/node
+https://www.n-coe.in/search/node
+https://www.n-coe.in/index.php/
+https://www.n-coe.in/contact-us
+https://www.n-coe.in/startup-mentors
+https://www.n-coe.in/newsletters
+https://www.n-coe.in/academic-collaboration
+https://www.n-coe.in/about-us
+https://www.n-coe.in/investment-opportunities
+https://www.n-coe.in/research-collaboration
+https://www.n-coe.in/incubation-acceleration
+https://www.n-coe.in/incubated-startups
+[url] - [code-200] - https://www.n-coe.in/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://www.n-coe.in/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://www.n-coe.in/core/assets/vendor/once/once.js?v=1.0.1
+https://www.n-coe.in/csrn/
+https://www.n-coe.in/connect-with-us
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/scripts.js?v=1.x
+[url] - [code-200] - https://www.n-coe.in/core/misc/announce.js?v=11.4.11
+https://www.n-coe.in/research-projects
+https://www.n-coe.in/events
+https://www.n-coe.in/terms-of-service
+[url] - [code-200] - https://www.n-coe.in/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/recaptcha.js?tnwwhg
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/jquery-global.js?v=1.x
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/jquery-migrate.js?v=1.x
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/ScrollSmoother.min.js?v=1.x
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/smoother-script.js?v=1.x
+[url] - [code-200] - https://www.n-coe.in/modules/contrib/miniorange_2fa/includes/js/mo_kba_validation.js?v=11.4.11
+https://www.n-coe.in/privacy-policy
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LehayQtAAAAAGezx64cKCb7DBCMdvfeEKoOyJWT
+[url] - [code-200] - https://www.n-coe.in/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://www.n-coe.in/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://www.n-coe.in/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://www.n-coe.in/core/misc/tableresponsive.js?v=11.4.11
+https://www.n-coe.in/reports
+[url] - [code-200] - https://www.n-coe.in/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://www.n-coe.in/themes/custom/ncoe_theme/js/gsap.min.js?v=1.x
+[url] - [code-200] - https://www.n-coe.in/core/assets/vendor/jquery/jquery.min.js?v=4.0.0

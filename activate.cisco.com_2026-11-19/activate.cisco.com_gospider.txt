@@ -1,0 +1,5 @@
+https://activate.cisco.com
+https://id.cisco.com/oauth2/default/v1/authorize?redirect_uri=https%3A%2F%2Factivate.cisco.com%2Fsoftware%2Fredirect_uri&response_type=code&nonce=e0e38928de3e86b2fb0ccc79bead83d1&state=6f44c3ee2de64db5cb9c48d40b6a9515&scope=openid&client_id=swoidclogin-prod
+https://id.cisco.com/oauth2/default/v1/authorize?state=8c7f04c49b43f4b7d87337eb9986e27b&nonce=dd65ae029ced7142bee404a0d65082c8&redirect_uri=https%3A%2F%2Factivate.cisco.com%2Fsoftware%2Fredirect_uri&client_id=swoidclogin-prod&response_type=code&scope=openid
+https://id.cisco.com/oauth2/default/v1/authorize?state=43c423bb9b2c74e152c700d471e0d779&nonce=bbd486d8327e200434c633dabf38a5b8&redirect_uri=https%3A%2F%2Factivate.cisco.com%2Fsoftware%2Fredirect_uri&scope=openid&client_id=swoidclogin-prod&response_type=code
+https://id.cisco.com/oauth2/default/v1/authorize?state=46e697c43a034beca1bd9c1ff5182fd3&nonce=0e4d5baa33f6d5378a6c527e6ad8ca12&redirect_uri=https%3A%2F%2Factivate.cisco.com%2Fsoftware%2Fredirect_uri&response_type=code&scope=openid&client_id=swoidclogin-prod

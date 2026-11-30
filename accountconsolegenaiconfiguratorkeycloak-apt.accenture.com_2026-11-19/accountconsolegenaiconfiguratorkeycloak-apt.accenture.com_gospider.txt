@@ -1,0 +1,51 @@
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/master/console/
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/main-CCEN_uGR.js
+
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D/attack-detection/brute-force
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D/authentication
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D/client-policies
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D/components
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D/clients
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/FlowDetails-Bw9ly5zE.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/CreateClientScope-wVl0wQdH.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/CreateFlow-DdOnBR6m.js
+https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/admin/realms/%7Brealm%7D/groups
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/MappingDetails-C_XTf6ga.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AuthenticationSection-BwIyl8z6.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ClientScopesSection-_eVRtvou.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/EditClientScope-DDTeNIJf.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/NewPolicyDialog-SoyWulXx.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ClientsSection-DduPBx6d.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/CreateInitialAccessToken-CctPTY-Y.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ClientDetails-KhhXbnf4.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/NewClientForm-B5P7zhMg.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/DetailProvider-DQUcliT-.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/CreateClientRole-yxAloOzh.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/RealmRoleTabs-BbLFo1uB.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ImportForm-BB8X50EX.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ScopeDetails-DPY3_7N4.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/DedicatedScopes-bHoG8zUM.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/PermissionDetails-B2191bG2.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ResourceDetails-DVEcoq1O.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/EventsSection-BkdXdGDK.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/DetailSettings-CDdqacnU.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddSpiffeConnect-BPiB6T3H.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddKubernetesConnect-DL7L3Kt4.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/GroupsSection-DApNPtv1.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddOpenIdConnect-BcOPBza1.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddSamlConnect-CQa9MnaG.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddMapper-B3lLD4PX.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/IdentityProvidersSection-DixHlTRW.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/NewOrganization-CN8_25z2.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/OrganizationsSection-DiT5opa5.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddIdentityProvider-CacLPvvb.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddJWTAuthorizationGrant-D_Z22csw.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/AddOAuth2-DXxnIQwn.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/PermissionsConfigurationSection-BBlBEBMq.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/PermissionConfigurationDetails-Djoyg_4T.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/CustomProviderSettings-BSpXAEp8.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/DetailOrganization-DMTBOjlo.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/CreateUserFederationLdapSettings-DBemZMBR.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/RealmSection-OSGm6Slz.js
+[url] - [code-200] - https://accountconsolegenaiconfiguratorkeycloak-apt.accenture.com/resources/uwya8/admin/keycloak.v2/assets/ExecutorForm-DdwOE7e1.js

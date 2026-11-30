@@ -1,0 +1,97 @@
+https://bukomansimbi.go.ug/misc/*.css$
+https://bukomansimbi.go.ug/misc/*.css?
+https://bukomansimbi.go.ug/misc/*.js$
+https://bukomansimbi.go.ug/misc/*.js?
+https://bukomansimbi.go.ug/misc/*.gif
+https://bukomansimbi.go.ug/misc/*.jpg
+https://bukomansimbi.go.ug/misc/*.jpeg
+https://bukomansimbi.go.ug/misc/*.png
+https://bukomansimbi.go.ug/modules/*.css$
+https://bukomansimbi.go.ug/modules/*.css?
+https://bukomansimbi.go.ug/modules/*.js$
+https://bukomansimbi.go.ug/modules/*.js?
+https://bukomansimbi.go.ug/modules/*.gif
+https://bukomansimbi.go.ug/modules/*.jpg
+https://bukomansimbi.go.ug/modules/*.jpeg
+https://bukomansimbi.go.ug/modules/*.png
+https://bukomansimbi.go.ug/profiles/*.css$
+https://bukomansimbi.go.ug/profiles/*.css?
+https://bukomansimbi.go.ug/profiles/*.js$
+https://bukomansimbi.go.ug/profiles/*.js?
+https://bukomansimbi.go.ug/profiles/*.gif
+https://bukomansimbi.go.ug/profiles/*.jpg
+https://bukomansimbi.go.ug/profiles/*.jpeg
+https://bukomansimbi.go.ug/profiles/*.png
+https://bukomansimbi.go.ug/themes/*.css$
+https://bukomansimbi.go.ug/themes/*.css?
+https://bukomansimbi.go.ug/themes/*.js$
+https://bukomansimbi.go.ug/themes/*.js?
+https://bukomansimbi.go.ug/themes/*.gif
+https://bukomansimbi.go.ug/themes/*.jpg
+https://bukomansimbi.go.ug/themes/*.jpeg
+https://bukomansimbi.go.ug/themes/*.png
+https://bukomansimbi.go.ug/includes/
+https://bukomansimbi.go.ug/misc/
+https://bukomansimbi.go.ug/modules/
+https://bukomansimbi.go.ug/profiles/
+https://bukomansimbi.go.ug/scripts/
+https://bukomansimbi.go.ug/themes/
+https://bukomansimbi.go.ug/CHANGELOG.txt
+https://bukomansimbi.go.ug/cron.php
+https://bukomansimbi.go.ug/INSTALL.mysql.txt
+https://bukomansimbi.go.ug/INSTALL.pgsql.txt
+https://bukomansimbi.go.ug/INSTALL.sqlite.txt
+https://bukomansimbi.go.ug/install.php
+https://bukomansimbi.go.ug/INSTALL.txt
+https://bukomansimbi.go.ug/LICENSE.txt
+https://bukomansimbi.go.ug/MAINTAINERS.txt
+https://bukomansimbi.go.ug/update.php
+https://bukomansimbi.go.ug/UPGRADE.txt
+https://bukomansimbi.go.ug/xmlrpc.php
+https://bukomansimbi.go.ug/admin/
+https://bukomansimbi.go.ug/comment/reply/
+https://bukomansimbi.go.ug/filter/tips/
+https://bukomansimbi.go.ug/node/add/
+https://bukomansimbi.go.ug/search/
+https://bukomansimbi.go.ug/user/register/
+https://bukomansimbi.go.ug/user/password/
+https://bukomansimbi.go.ug/user/login/
+https://bukomansimbi.go.ug/user/logout/
+https://bukomansimbi.go.ug/?q=admin/
+https://bukomansimbi.go.ug/?q=comment/reply/
+https://bukomansimbi.go.ug/?q=filter/tips/
+https://bukomansimbi.go.ug/?q=node/add/
+https://bukomansimbi.go.ug/?q=search/
+https://bukomansimbi.go.ug/?q=user/password/
+https://bukomansimbi.go.ug/?q=user/register/
+https://bukomansimbi.go.ug/?q=user/login/
+https://bukomansimbi.go.ug/?q=user/logout/
+https://bukomansimbi.go.ug
+[url] - [code-200] - https://bukomansimbi.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+https://bukomansimbi.go.ug/rss.xml
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/form-single-submit.js?v=7.98
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/drupal.js?rz2esi
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/modules/jquery_update/replace/jquery/2.2/jquery.min.js?v=2.2.4
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/modules/jquery_update/js/jquery_browser.js?v=0.0.1
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/themes/medical_zymphonies_theme/js/custom.js?rz2esi
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/modules/nivo_slider/js/nivo_slider.js?rz2esi
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=2.2.4
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/modules/admin_menu/admin_devel/admin_devel.js?rz2esi
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/modules/jquery_update/replace/jquery/2.2/jquery.js?v=2.2.4
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/jquery-extend-3.4.0.js?v=1.4.4
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.4.4
+https://bukomansimbi.go.ug/news-notices
+[url] - [code-200] - https://bukomansimbi.go.ug/sites/all/libraries/nivo-slider/jquery.nivo.slider.pack.js?rz2esi
+https://bukomansimbi.go.ug/opportunites/external-job-advert-6
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/jquery.js?v=1.4.4
+https://bukomansimbi.go.ug/programmes
+https://bukomansimbi.go.ug/about-us
+[url] - [code-200] - https://bukomansimbi.go.ug/misc/tableheader.js?rz2esi
+https://bukomansimbi.go.ug/
+https://bukomansimbi.go.ug/dept/audit
+https://bukomansimbi.go.ug/dept/trade-industry-and-led
+https://bukomansimbi.go.ug/lg/location-size
+https://bukomansimbi.go.ug/dept/finance
+https://bukomansimbi.go.ug/lg/overview

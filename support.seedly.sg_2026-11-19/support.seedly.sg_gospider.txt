@@ -1,0 +1,70 @@
+https://support.seedly.sg
+https://support.seedly.sg/children
+https://support.seedly.sg/groups
+https://support.seedly.sg/organizations
+https://support.seedly.sg/requests
+https://support.seedly.sg/registration
+https://support.seedly.sg/plans
+https://support.seedly.sg/accounts
+https://support.seedly.sg/account
+https://support.seedly.sg/proxy
+https://support.seedly.sg/rules
+https://support.seedly.sg/tags
+https://support.seedly.sg/ticket_fields
+https://support.seedly.sg/reports
+https://support.seedly.sg/search
+https://support.seedly.sg/slas
+https://support.seedly.sg/integrations
+https://support.seedly.sg/users
+https://support.seedly.sg/suspended_tickets
+https://support.seedly.sg/events
+https://support.seedly.sg/console
+https://support.seedly.sg/requests/*/satisfaction/
+https://support.seedly.sg/hc/activity
+https://support.seedly.sg/hc/change_language/
+https://support.seedly.sg/hc/communities/public/topics/*?*filter=
+https://support.seedly.sg/hc/communities/public/questions$
+https://support.seedly.sg/hc/communities/public/questions?*filter=
+https://support.seedly.sg/hc/communities/public/questions/unanswered
+https://support.seedly.sg/hc/*/signin
+https://support.seedly.sg/hc/requests/
+https://support.seedly.sg/hc/*/requests/
+https://support.seedly.sg/hc/*/requests/new
+https://support.seedly.sg/hc/*/search
+https://support.seedly.sg/api/v2/help_center/*/articles/*/stats/view
+https://support.seedly.sg/api/v2/help_center/community/posts/*/stats/view
+https://support.seedly.sg/access/normal
+https://support.seedly.sg/access/sso_bypass
+https://support.seedly.sg/access/unauthenticated
+https://support.seedly.sg/theming
+https://support.seedly.sg/knowledge
+https://support.seedly.sg/access/
+https://support.seedly.sg/auth/
+https://support.seedly.sg/cdn-cgi/
+https://support.seedly.sg/tickets
+https://support.seedly.sg/agent/admin/ticket_fields
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Forganizations&role=end_user
+https://support.seedly.sg/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fmoneyherogroup.zendesk.com&auth_origin=38385830922521%2Ctrue%2Ctrue&brand_id=38385830922521&locale=1176&return_to=https%3A%2F%2Fsupport.seedly.sg%2F&theme=hc
+https://support.seedly.sg/auth/v3/signin?role=end_user
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Fsuspended_tickets&role=end_user
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Ftags&role=end_user
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Ftickets&role=agent
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Freports&role=agent
+https://support.seedly.sg/auth/v3/signin?brand_id=38385830922521&return_to=https%3A%2F%2Fsupport.seedly.sg%2Ftheming&role=end_user
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.seedly.sg/hc
+https://support.seedly.sg/hc/favicon
+https://moneyherogroup.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.seedly.sg%2Frules&role=end_user
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.seedly.sg/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+

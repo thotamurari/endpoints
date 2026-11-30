@@ -1,0 +1,11 @@
+https://shared.bitsoffreedom.nl/
+https://shared.bitsoffreedom.nl/login
+[url] - [code-200] - https://shared.bitsoffreedom.nl/dist/core-login.js?v=ce0c0ce9-16
+https://shared.bitsoffreedom.nl/apps/theming/icon?v=d43385aa
+https://shared.bitsoffreedom.nl/core/img/manifest.json
+[url] - [code-200] - https://shared.bitsoffreedom.nl/dist/core-main.js?v=ce0c0ce9-16
+https://shared.bitsoffreedom.nl/apps/theming/favicon?v=d43385aa
+
+https://shared.bitsoffreedom.nl/login/webauthn/finish
+https://shared.bitsoffreedom.nl/login/webauthn/start
+https://shared.bitsoffreedom.nl/lostpassword/email

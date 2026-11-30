@@ -1,0 +1,22 @@
+https://bijbouwe.24sessions.com/
+https://bijbouwe.24sessions.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-saas-config
+[url] - [code-200] - https://bijbouwe.24sessions.com/compiled/js/browsers-supported-sfu.js?v=v1.109.1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://bijbouwe.24sessions.com/app/login?state=init
+[url] - [code-200] - https://bijbouwe.24sessions.com/bundles/bazingajstranslation/js/translator.min.js?v=v1.109.1
+https://bijbouwe.24sessions.com/adviesrapport-marianne
+[url] - [code-200] - https://bijbouwe.24sessions.com/compiled/js/booking_widget_meeting_types.js?v=v1.109.1
+https://bijbouwe.24sessions.com/adviesrapport-agnes-2
+https://bijbouwe.24sessions.com/adviesgesprek-agnes-2
+https://bijbouwe.24sessions.com/orientatiegesprek
+https://bijbouwe.24sessions.com/adviesrapportbesprekenmetjakkob
+https://bijbouwe.24sessions.com/adviesgesprekmetjakkob
+https://bijbouwe.24sessions.com/adviesgesprek-marianne
+
+https://bijbouwe.24sessions.com/welkomstgesprek
+[url] - [code-200] - https://bijbouwe.24sessions.com/compiled/js/main.js?v=v1.109.1
+https://bijbouwe.24sessions.com/unsupported
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeiOM4UAAAAAJVEqg-GmAa-58zT5mcxAsxA-Ivk
+[url] - [code-200] - https://bijbouwe.24sessions.com/compiled/js/auth-login.js?v=v1.109.1
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-public

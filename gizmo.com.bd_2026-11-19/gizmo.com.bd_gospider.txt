@@ -1,0 +1,47 @@
+https://gizmo.com.bd
+https://gizmo.com.bd/admin/
+https://gizmo.com.bd/agent/
+https://gizmo.com.bd/counter/
+https://gizmo.com.bd/customer/
+https://gizmo.com.bd/merchant/
+https://gizmo.com.bd/rider/
+https://gizmo.com.bd/staff/
+https://gizmo.com.bd/supplier/
+https://gizmo.com.bd/
+[url] - [code-200] - https://gizmo.com.bd/runtime-config.js
+
+https://gizmo.com.bd/manifest.json
+https://gizmo.com.bd/runtime.js?v=202608141500
+[url] - [code-200] - https://gizmo.com.bd/store-theme-config.json
+https://gizmo.com.bd/tenant-config
+[url] - [code-200] - https://gizmo.com.bd/themes/store/landing/latest/manifest.json
+[url] - [code-200] - https://gizmo.com.bd/apps/store/dashboard/admin/latest/manifest.json
+[url] - [code-200] - https://gizmo.com.bd/apps/store/dashboard/admin-old/latest/manifest.json
+https://gizmo.com.bd/hack/v1/site-themes/resolve
+[url] - [code-200] - https://gizmo.com.bd/apps/site/dashboard/admin/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/edge/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/landing/20261110102825-0884003112/assets/index-CudmJ81k.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/foodi/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/boi/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/zeen/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/nur/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/zero/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/apps/store/dashboard/admin/20261117051953-913b364e64/client.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/digitalbook/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/creator/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/alixa/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/landing/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/store/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/landing/20261110102825-0884003112/client.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/tech/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/listing/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/apps/site/dashboard/admin/20261109093744-5aad36a16a/client.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/book/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/apps/store/dashboard/admin-old/20260718234758-2a8ef9f2c/client.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/sellhub/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/yousuf/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/edo/latest/manifest.json
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/apps/site/dashboard/admin/20261109093744-5aad36a16a/assets/index-B9JSyex7.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/apps/store/dashboard/admin/20261117051953-913b364e64/assets/index-Cs2fSuHg.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/apps/store/dashboard/admin-old/20260718234758-2a8ef9f2c/assets/index-BhoyO0sI.js
+[url] - [code-200] - https://bponi.sgp1.cdn.digitaloceanspaces.com/themes/store/landing/20261110102825-0884003112/server/entry-server.js

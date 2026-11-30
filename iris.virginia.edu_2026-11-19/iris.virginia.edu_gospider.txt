@@ -1,0 +1,130 @@
+https://iris.virginia.edu
+https://iris.virginia.edu/core/*.css$
+https://iris.virginia.edu/core/*.css?
+https://iris.virginia.edu/core/*.js$
+https://iris.virginia.edu/core/*.js?
+https://iris.virginia.edu/core/*.gif
+https://iris.virginia.edu/core/*.jpg
+https://iris.virginia.edu/core/*.jpeg
+https://iris.virginia.edu/core/*.png
+https://iris.virginia.edu/core/*.svg
+https://iris.virginia.edu/profiles/*.css$
+https://iris.virginia.edu/profiles/*.css?
+https://iris.virginia.edu/profiles/*.js$
+https://iris.virginia.edu/profiles/*.js?
+https://iris.virginia.edu/profiles/*.gif
+https://iris.virginia.edu/profiles/*.jpg
+https://iris.virginia.edu/profiles/*.jpeg
+https://iris.virginia.edu/profiles/*.png
+https://iris.virginia.edu/profiles/*.svg
+https://iris.virginia.edu/core/
+https://iris.virginia.edu/profiles/
+https://iris.virginia.edu/README.txt
+https://iris.virginia.edu/web.config
+https://iris.virginia.edu/admin/
+https://iris.virginia.edu/comment/reply/
+https://iris.virginia.edu/filter/tips/
+https://iris.virginia.edu/node/add/
+https://iris.virginia.edu/search/
+https://iris.virginia.edu/user/register/
+https://iris.virginia.edu/user/password/
+https://iris.virginia.edu/user/login/
+https://iris.virginia.edu/user/logout/
+https://iris.virginia.edu/index.php/admin/
+https://iris.virginia.edu/index.php/comment/reply/
+https://iris.virginia.edu/index.php/filter/tips/
+https://iris.virginia.edu/index.php/node/add/
+https://iris.virginia.edu/index.php/search/
+https://iris.virginia.edu/index.php/user/password/
+https://iris.virginia.edu/index.php/user/register/
+https://iris.virginia.edu/index.php/user/login/
+https://iris.virginia.edu/index.php/user/logout/
+https://iris.virginia.edu/
+https://iris.virginia.edu/filter/tips
+https://iris.virginia.edu/search/node
+[aws-s3] - //s3.amazonaws.com/downloads.mailchimp.com
+https://iris.virginia.edu/adisati-order
+https://iris.virginia.edu/staff
+https://iris.virginia.edu/about-us
+https://iris.virginia.edu/issues
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.19
+
+https://iris.virginia.edu/displacement
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.6.19
+https://iris.virginia.edu/articles/hot-topic
+https://iris.virginia.edu/fall-break-grandparents
+[url] - [code-200] - https://iris.virginia.edu/core/misc/debounce.js?v=10.6.19
+https://iris.virginia.edu/lullaby-lycorma
+https://iris.virginia.edu/taxonomy/term/551
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.19
+https://iris.virginia.edu/forgive-us-our-debts
+https://iris.virginia.edu/digital-afterlife-collection-our-past-selves
+https://iris.virginia.edu/many-headed-creature-my-big-blended-family
+https://iris.virginia.edu/taxonomy/term/521
+[url] - [code-200] - https://connect.facebook.net/en_US/sdk.js
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.19
+[url] - [code-200] - https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?top5z1
+https://iris.virginia.edu/need-conquer-everything
+https://iris.virginia.edu/problematic-male-characters-i-kind-jay-gatsby
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.19
+https://iris.virginia.edu/my-twin-pink-sheets
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.19
+https://iris.virginia.edu/jo-word-nerd-my-thoughts-gaggle
+[url] - [code-200] - https://iris.virginia.edu/core/misc/drupal.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.19
+https://iris.virginia.edu/taxonomy/term/536
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.promise.min.js?top5z1
+https://iris.virginia.edu/how-make-korean-foods-saved-me
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/underscore/underscore-min.js?v=1.13.8
+https://iris.virginia.edu/creating-melting-pot
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.6.19
+https://iris.virginia.edu/articles
+https://iris.virginia.edu/pass-wisdom-please
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/labels-min.js?v=1.13.2
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/misc/drupal.init.js?v=10.6.19
+https://iris.virginia.edu/taxonomy/term/546
+https://iris.virginia.edu/when-cultures-collide
+https://iris.virginia.edu/contact-us
+https://iris.virginia.edu/toast-feminine
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/data-min.js?v=1.13.2
+https://iris.virginia.edu/taxonomy/term/516
+https://iris.virginia.edu/taxonomy/term/531
+https://iris.virginia.edu/contact
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.polyfill.min.js?top5z1
+[url] - [code-200] - https://iris.virginia.edu/core/misc/drupalSettingsLoader.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.19
+https://iris.virginia.edu/queer-revival-queer-revivals-genderbent-casting-musical-theater
+https://iris.virginia.edu/letter-editor-4
+https://iris.virginia.edu/incantation-witch-hanoverton
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.classlist.min.js?top5z1
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/libraries/dompurify/dist/purify.min.js?v=10.6.19
+[url] - [code-200] - https://iris.virginia.edu/libraries/dompurify/dist/purify.js?v=10.6.19
+https://iris.virginia.edu/taxonomy/term/526
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/version-min.js?v=1.13.2
+https://iris.virginia.edu/conversation-my-dog-dining-table
+https://iris.virginia.edu/blue-balloons
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://iris.virginia.edu/core/assets/vendor/jquery/jquery.js?v=3.7.1
+https://iris.virginia.edu/last-supper
+https://iris.virginia.edu/cold-blooded
+https://iris.virginia.edu/coffee-stains-and-growing-pains
+https://iris.virginia.edu/jo-word-nerd-ache
+https://iris.virginia.edu/letter-editor-5
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=1.13.2
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.raf.min.js?top5z1
+https://iris.virginia.edu/dreaming-tv-static-brief-personal-account-techno-horror
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/blazy/js/plugin/blazy.xlazy.min.js?top5z1
+[url] - [code-200] - https://iris.virginia.edu/modules/contrib/blazy/js/plugin/blazy.once.min.js?top5z1

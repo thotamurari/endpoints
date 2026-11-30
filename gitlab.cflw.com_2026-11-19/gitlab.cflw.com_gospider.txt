@@ -1,0 +1,104 @@
+https://gitlab.cflw.com/
+https://gitlab.cflw.com/autocomplete/users
+https://gitlab.cflw.com/autocomplete/projects
+https://gitlab.cflw.com/search
+https://gitlab.cflw.com/admin
+https://gitlab.cflw.com/profile
+https://gitlab.cflw.com/dashboard
+https://gitlab.cflw.com/users
+https://gitlab.cflw.com/api/v*
+https://gitlab.cflw.com/help
+https://gitlab.cflw.com/s/
+https://gitlab.cflw.com/-/profile
+https://gitlab.cflw.com/-/profile/
+https://gitlab.cflw.com/-/user_settings/
+https://gitlab.cflw.com/-/ide/
+https://gitlab.cflw.com/-/experiment
+https://gitlab.cflw.com/users/sign_in
+https://gitlab.cflw.com/users/sign_up
+https://gitlab.cflw.com/users/*/snippets
+https://gitlab.cflw.com/*/new
+https://gitlab.cflw.com/*/edit
+https://gitlab.cflw.com/*/raw
+https://gitlab.cflw.com/*/realtime_changes
+https://gitlab.cflw.com/groups/*/-/analytics
+https://gitlab.cflw.com/groups/*/-/analytics/
+https://gitlab.cflw.com/groups/*/-/insights/
+https://gitlab.cflw.com/groups/*/-/issues_analytics
+https://gitlab.cflw.com/groups/*/-/contribution_analytics
+https://gitlab.cflw.com/groups/*/-/group_members
+https://gitlab.cflw.com/groups/*/-/saml/
+https://gitlab.cflw.com/groups/*/-/saml_group_links
+https://gitlab.cflw.com/groups/*/-/settings/
+https://gitlab.cflw.com/groups/*/-/billings
+https://gitlab.cflw.com/groups/*/-/hooks
+https://gitlab.cflw.com/groups/*/-/projects
+https://gitlab.cflw.com/*/*.git$
+https://gitlab.cflw.com/*/*.git/*
+https://gitlab.cflw.com/*/archive/
+https://gitlab.cflw.com/*/repository/archive*
+https://gitlab.cflw.com/*/activity
+https://gitlab.cflw.com/*/-/project_members
+https://gitlab.cflw.com/*/-/blame/
+https://gitlab.cflw.com/*/-/branches
+https://gitlab.cflw.com/*/-/commits/
+https://gitlab.cflw.com/*/-/commit
+https://gitlab.cflw.com/*/commit/*.patch
+https://gitlab.cflw.com/*/commit/*.diff
+https://gitlab.cflw.com/*/-/compare/
+https://gitlab.cflw.com/*/-/network/
+https://gitlab.cflw.com/*/path_locks
+https://gitlab.cflw.com/*/merge_requests/*.patch
+https://gitlab.cflw.com/*/merge_requests/*.diff
+https://gitlab.cflw.com/*/merge_requests/*/diffs
+https://gitlab.cflw.com/*/services
+https://gitlab.cflw.com/*/uploads/
+https://gitlab.cflw.com/*/-/import
+https://gitlab.cflw.com/*/-/requirements_management/
+https://gitlab.cflw.com/*/-/pipelines
+https://gitlab.cflw.com/*/-/pipeline_schedules
+https://gitlab.cflw.com/*/-/jobs
+https://gitlab.cflw.com/*/-/ci/
+https://gitlab.cflw.com/*/-/quality/
+https://gitlab.cflw.com/*/-/licenses
+https://gitlab.cflw.com/*/-/security/
+https://gitlab.cflw.com/*/-/dependencies
+https://gitlab.cflw.com/*/-/audit_events
+https://gitlab.cflw.com/*/-/on_demand_scans
+https://gitlab.cflw.com/*/-/feature_flags
+https://gitlab.cflw.com/*/-/ml/
+https://gitlab.cflw.com/*/-/environments
+https://gitlab.cflw.com/*/-/clusters
+https://gitlab.cflw.com/*/-/terraform
+https://gitlab.cflw.com/*/-/terraform_module_registry
+https://gitlab.cflw.com/*/-/*/configuration
+https://gitlab.cflw.com/*/-/error_tracking
+https://gitlab.cflw.com/*/-/metrics
+https://gitlab.cflw.com/*/-/alert_management
+https://gitlab.cflw.com/*/-/incidents
+https://gitlab.cflw.com/*/-/oncall_schedules
+https://gitlab.cflw.com/*/-/escalation_policies
+https://gitlab.cflw.com/*/-/*/service_desk
+https://gitlab.cflw.com/*/-/analytics
+https://gitlab.cflw.com/*/-/analytics/
+https://gitlab.cflw.com/*/-/value_stream_analytics
+https://gitlab.cflw.com/*/-/graphs/
+https://gitlab.cflw.com/*/insights/
+https://gitlab.cflw.com/*/-/pipelines/
+https://gitlab.cflw.com/*/-/settings/
+https://gitlab.cflw.com/*/-/hooks
+https://gitlab.cflw.com/*/-/usage_quotas
+https://gitlab.cflw.com/-/manifest.json
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.general-pages.admin.application_settings.s-758764d0.4e03df81.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-cdd82189.51b0f93b.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-2a5e5aa7.07c857b3.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-duo_panel-duo_panel.vue3-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.-808e6e09.466080f8.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/runtime.0fb0091b.bundle.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.ai_catalog-pages.explore.ana-dd0b1cb0.abc48cc4.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/pages.search.show.bde01aa5.chunk.js
+https://gitlab.cflw.com/search/opensearch.xml
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-pages.projects.blob.show-pages.projects.tree.show-pages.search.show-pages.search.show.vue3.b272cdac.chunk.js
+[url] - [code-200] - https://gitlab.cflw.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-0292a3cb.b360417c.chunk.js

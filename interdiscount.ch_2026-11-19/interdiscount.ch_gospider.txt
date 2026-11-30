@@ -1,0 +1,15 @@
+https://interdiscount.ch/*
+https://interdiscount.ch/*/watchlist
+https://interdiscount.ch/*/cart$
+https://interdiscount.ch/*/checkout
+https://interdiscount.ch/*/checkout/login
+https://interdiscount.ch/*/account/
+https://interdiscount.ch/*/comparison/
+https://interdiscount.ch/*search=*
+https://interdiscount.ch/*sort=*
+https://interdiscount.ch/*/documents
+https://interdiscount.ch/medias/*.jpg
+https://interdiscount.ch/medias/*.jpeg
+https://interdiscount.ch/medias/*.webP
+https://interdiscount.ch/medias/*.png
+https://interdiscount.ch

@@ -1,0 +1,206 @@
+https://disco.infineon.com
+https://disco.infineon.com/assets/user-preferences.options-CmDQMipX.js
+https://disco.infineon.com/assets/GoogleAnalyticsProvider.context-B7_qa5Zi.js
+https://disco.infineon.com/assets/ServiceUtils-kEttbIXO.js
+https://disco.infineon.com/assets/tanstack-vendor-Cbi4hYiD.js
+[url] - [code-200] - https://disco.infineon.com/registerSW.js
+
+https://disco.infineon.com/manifest.webmanifest
+https://disco.infineon.com/assets/utils-QmUgpwhl.js
+https://disco.infineon.com/assets/rolldown-runtime-XKyaHtl9.js
+https://disco.infineon.com/assets/http-client-B6lKcYgo.js
+https://disco.infineon.com/assets/useUserStore-CWo2mPsS.js
+https://disco.infineon.com/assets/mailto-lxp6PI2v.js
+https://disco.infineon.com/assets/react-vendor-Cr6-JM5G.js
+[url] - [code-200] - https://disco.infineon.com/env-config.js
+[url] - [code-200] - https://disco.infineon.com/assets/index-caU1yq4L.js
+[url] - [code-200] - https://disco.infineon.com/sw.js
+https://disco.infineon.com/assets/infineon-vendor-32PW9PqZ.js
+https://disco.infineon.com/index.html
+[url] - [code-200] - https://disco.infineon.com/assets/WelcomePage-Bb9D6IJ0.js
+[url] - [code-200] - https://disco.infineon.com/assets/ProductCrossSellsPage-B0jvmFUu.js
+https://disco.infineon.com/oidc-callback.html
+[url] - [code-200] - https://disco.infineon.com/assets/CrossReferenceResultsPage-DhsFsntT.js
+[url] - [code-200] - https://disco.infineon.com/assets/ProductDetailsPage-BJINcxt2.js
+[url] - [code-200] - https://disco.infineon.com/assets/OpportunityBoostResultsPage-DFDdwC2q.js
+[url] - [code-200] - https://disco.infineon.com/assets/RequestOppBoostAccessPage-DjTslvsK.js
+[url] - [code-200] - https://disco.infineon.com/assets/OpportunityCrossSellsPage-Cwz_KEVZ.js
+[url] - [code-200] - https://disco.infineon.com/src/components/ApplicationQuickViewModal/ApplicationQuickViewContent/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/DatasheetAction/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/BlockDiagramZoom/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/CrossSellsExpandablePanel/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/ShareAction/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ProductsInfo/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/MultiSelectFilter/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/FilterExpandable/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/AuthGuard/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ApplicationQuickViewModal/ApplicationQuickViewContent/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/ShareAction/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/UseCaseDropdown/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PwaSafeDownloadButton/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/CrossSellAction/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ProductsMetaData/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/MultiSelectFilter/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ChangelogList/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/UseCaseDropdown/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ApplicationQuickViewModal/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Disclaimer/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ChangelogDialog/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/AuthGuard/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/CollectionDetail/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ProductsMetaData/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Disclaimer/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/FilterExpandable/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ChangelogList/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/SearchSuggestion/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ApplicationQuickViewModal/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/SingleSelectFilter/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ApplicationQuickViewModal/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/CrossSellAction/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/StandardFilter/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Disclaimer/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/lib/mailto/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/SearchSuggestion/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/SupportCaseTrigger/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/VersionFooter/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/CollectionDetail/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PwaSafeDownloadButton/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/SupportCaseTrigger/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/UnsavedChangesGuard/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/FaqPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/lib/utils/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/SingleSelectFilter/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/SupportCaseTrigger/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ChangelogDialog/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/UnsavedChangesGuard/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/ShareAction/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/SingleSelectFilter/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PwaSafeDownloadButton/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/DiscoSpinner/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/AuthGuard/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/UnsavedChangesGuard/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ProductsInfo/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/hooks/useSupportedLanguages/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/GridView/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CrossReferenceResultsPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/CreateCollectionModal/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ProductsMetaData/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/CreateCollectionModal/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/CollectionDetail/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/lib/mailto/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/lib/mailto/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ChangelogPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/StandardFilter/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/BlockDiagramZoom/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/FilterExpandable/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ChangelogDialog/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/StandardFilter/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/CrossSellsExpandablePanel/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ChangelogList/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ApplicationQuickViewModal/ApplicationQuickViewContent/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/CrossSellsExpandablePanel/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/DiscoSpinner/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/Filter/MultiSelectFilter/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/DiscoSpinner/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ProductsInfo/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/BlockDiagramZoom/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Search/SearchSuggestion/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/CreateCollectionModal/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/FaqPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/FaqPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/AdminNotificationsView/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CrossReferenceResultsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/AdminChangelogView/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/GridView/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CrossReferenceResultsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ChangelogPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ChangelogPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityCrossSellsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/AdminChangelogView/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/DatasheetAction/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/RequestOppBoostAccessPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/AdminNotificationsView/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ProductDetailsPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/RequestOppBoostAccessPage/RequestOppBoosAccessForm/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ProductDetails/SampleAvailabilityList/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/StartPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/OppBoostLocked/MfaRequired/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/RequestOppBoostAccessPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/GridView/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/RequestOppBoostAccessPage/RequestOppBoosAccessForm/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/SettingsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ProductFinderResultsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/AdminChangelogView/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/SettingsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ProductFinderResultsPage/locales/cn.json
+https://disco.infineon.com/text/javascript
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/ListView/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/lib/utils/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/OppBoostLocked/MfaRequired/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/GlobalErrorBoundary/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FormActions/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/lib/utils/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/GlobalErrorBoundary/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Header/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Navigation/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityCrossSellsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ProductDetails/SampleAvailabilityList/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Navigation/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FormActions/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/ListView/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/ProductDetails/ParametricsList/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/OppBoostLocked/AccessRequest/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PageDialog/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/CollectionsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ProductDetailsPage/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Navigation/UserMenu/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/ListView/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityBoostResultsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PageDialog/locales/cn.json
+https://disco.infineon.com/text/css
+[url] - [code-200] - https://disco.infineon.com/src/components/OppBoostLocked/AccessRequest/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/OppBoostLocked/MfaRequired/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/StartPage/DefaultTabContent/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Navigation/UserMenu/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/AdminSettingsPage/AdminNotificationsView/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ProductFinderResultsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/RequestOppBoostAccessPage/RequestOppBoosAccessForm/locales/en.json
+https://disco.infineon.com/src/components/Products/ActionsMenu/ShareAction/locales/text/javascript
+https://disco.infineon.com/src/components/Disclaimer/locales/text/javascript
+[url] - [code-200] - https://disco.infineon.com/src/components/FilterList/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/OppBoostLocked/AccessRequest/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Header/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Navigation/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Navigation/UserMenu/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/OpportunityCrossSellsPage/locales/cn.json
+https://disco.infineon.com/src/components/AuthGuard/locales/text/javascript
+[url] - [code-200] - https://disco.infineon.com/src/components/Header/locales/jp.json
+https://disco.infineon.com/src/components/ChangelogDialog/locales/text/javascript
+[url] - [code-200] - https://disco.infineon.com/src/pages/RequestOppBoostAccessPage/locales/cn.json
+https://disco.infineon.com/src/components/Search/UseCaseDropdown/locales/text/javascript
+[url] - [code-200] - https://disco.infineon.com/src/pages/SettingsPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PaginationControls/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/StartPage/DefaultTabContent/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/GlobalErrorBoundary/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/FormActions/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PaginationControls/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/StartPage/DefaultTabContent/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/StartPage/locales/cn.json
+[url] - [code-200] - https://disco.infineon.com/src/pages/ProductDetailsPage/locales/jp.json
+[url] - [code-200] - https://disco.infineon.com/src/components/PaginationControls/locales/en.json
+[url] - [code-200] - https://disco.infineon.com/src/components/Products/ActionsMenu/BookmarkAction/locales/cn.json

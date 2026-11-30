@@ -1,0 +1,40 @@
+https://accounts.leantime.io/
+https://accounts.leantime.io/accounts/login
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-frameworks.3.15.3.min.js
+https://accounts.leantime.io/accounts/register
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/mermaid-init.js?id=1ab4e5045c5190a50de3389318ed1a55
+https://accounts.leantime.io/accounts/login?findWorkspace=1
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/marked-extensions.js?id=b1b77a11221f7a77f4c20de5f7f36831
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-chart-component.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/direct-actions.js?id=1f249cbf9fb28c656e7172776d925d30
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-footer.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-app.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/tiptap-integration.js?id=44cd360ab6cdf13ee55da2d19e0c667e
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-htmx.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/reactions/dist/js/sentiment.js?id=4f5bb678e418b3d5a1a7ab1aafe9b37c
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-gantt-component.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-framework-plugins.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/markdown-parser.js?id=22b8e870b14e250bc975ebd3aa3406db
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-frameworks.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-footer.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/stream-processor.js?id=d12dde91c18d5092c7541249ced7b151
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-app.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/copilot/dist/js/copilot.js?id=20f9617f53c5814a06eb4c4afe209f29
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-chart-component.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-htmx-extensions.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-tiptap-editor.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-framework-plugins.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/pgmpro/dist/js/board.js?id=8b934a2d60fdc309d479c9079393583f
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://accounts.leantime.io/api/static-asset/plugins/recurringtasks/dist/js/recurringTaskHelper.js?id=f90e242113139bcba8dbf351a3bd5428
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-table-component.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-tiptap-toolbar.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-gantt-component.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-htmx-extensions.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-htmx.3.15.3.min.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-table-component.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-global-component.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-tiptap-toolbar.3.15.3.js
+
+[url] - [code-200] - https://accounts.leantime.io/accounts/login?redirect=dist%2Fjs%2Fcompiled-calendar-component.3.15.3.js
+[url] - [code-200] - https://accounts.leantime.io/dist/js/compiled-calendar-component.3.15.3.min.js

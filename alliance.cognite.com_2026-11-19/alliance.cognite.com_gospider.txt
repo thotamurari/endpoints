@@ -1,0 +1,18 @@
+https://alliance.cognite.com/wp-admin/
+https://alliance.cognite.com/wp-admin/admin-ajax.php
+https://alliance.cognite.com
+[url] - [code-200] - https://alliance.cognite.com/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://alliance.cognite.com/xmlrpc.php?rsd
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6Lc6QvIpAAAAAHZ7ePG9UjCYHh7FIP3WQNMmKsp1
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?onload=recaptchaOnload&render=explicit
+[url] - [code-200] - https://alliance.cognite.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://assets.min.allbound.com/cookieconsent.min.js
+[url] - [code-200] - https://alliance.cognite.com/wp-content/plugins/user-meta-pro/assets/js/user-meta.js?ver=3.1.3
+[url] - [code-200] - https://alliance.cognite.com/wp-content/themes/allbound4.0/js/login-e1daf0b3c1.min.js
+[url] - [code-200] - https://alliance.cognite.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://alliance.cognite.com/wp-content/plugins/user-meta-pro/assets/js/jquery/jquery.placeholder.js?ver=3.1.3
+https://alliance.cognite.com/wp-json/
+[url] - [code-200] - https://alliance.cognite.com/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://alliance.cognite.com/
+
+https://alliance.cognite.com/wp-admin/admin-ajax.php?action=ab_resend_verification&user_email=

@@ -1,0 +1,15 @@
+https://ds.aircall.io/favicon.svg
+https://ds.aircall.io/sb-common-assets/nunito-sans-regular.woff2
+https://ds.aircall.io/sb-common-assets/nunito-sans-italic.woff2
+https://ds.aircall.io/sb-common-assets/nunito-sans-bold.woff2
+https://ds.aircall.io/sb-common-assets/nunito-sans-bold-italic.woff2
+https://ds.aircall.io/sb-manager/runtime.js
+https://ds.aircall.io/sb-addons/storybook-core-server-presets-0/common-manager-bundle.js
+https://ds.aircall.io/sb-addons/docs-1/manager-bundle.js
+https://ds.aircall.io/sb-addons/themes-2/manager-bundle.js
+https://ds.aircall.io/sb-addons/a11y-3/manager-bundle.js
+https://ds.aircall.io/sb-addons/pseudo-states-4/manager-bundle.js
+https://ds.aircall.io/sb-addons/chromatic-com-storybook-5/manager-bundle.js
+https://ds.aircall.io/sb-addons/vitest-6/manager-bundle.js
+https://ds.aircall.io/sb-addons/designs-7/register-panel-bundle.js
+https://design.aircall.io/blocks/latest

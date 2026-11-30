@@ -1,0 +1,108 @@
+https://fortuna.zendesk.com/children
+https://fortuna.zendesk.com/groups
+https://fortuna.zendesk.com/organizations
+https://fortuna.zendesk.com/requests
+https://fortuna.zendesk.com/registration
+https://fortuna.zendesk.com/plans
+https://fortuna.zendesk.com/accounts
+https://fortuna.zendesk.com/account
+https://fortuna.zendesk.com/proxy
+https://fortuna.zendesk.com/rules
+https://fortuna.zendesk.com/tags
+https://fortuna.zendesk.com/ticket_fields
+https://fortuna.zendesk.com/reports
+https://fortuna.zendesk.com/search
+https://fortuna.zendesk.com/slas
+https://fortuna.zendesk.com/integrations
+https://fortuna.zendesk.com/users
+https://fortuna.zendesk.com/suspended_tickets
+https://fortuna.zendesk.com/events
+https://fortuna.zendesk.com/console
+https://fortuna.zendesk.com/requests/*/satisfaction/
+https://fortuna.zendesk.com/hc/activity
+https://fortuna.zendesk.com/hc/change_language/
+https://fortuna.zendesk.com/hc/communities/public/topics/*?*filter=
+https://fortuna.zendesk.com/hc/communities/public/questions$
+https://fortuna.zendesk.com/hc/communities/public/questions?*filter=
+https://fortuna.zendesk.com/hc/communities/public/questions/unanswered
+https://fortuna.zendesk.com/hc/*/signin
+https://fortuna.zendesk.com/hc/requests/
+https://fortuna.zendesk.com/hc/*/requests/
+https://fortuna.zendesk.com/hc/*/requests/new
+https://fortuna.zendesk.com/hc/*/search
+https://fortuna.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://fortuna.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://fortuna.zendesk.com/access/normal
+https://fortuna.zendesk.com/access/sso_bypass
+https://fortuna.zendesk.com/access/unauthenticated
+https://fortuna.zendesk.com/theming
+https://fortuna.zendesk.com/knowledge
+https://fortuna.zendesk.com/access/
+https://fortuna.zendesk.com/auth/
+https://fortuna.zendesk.com/cdn-cgi/
+https://fortuna.zendesk.com/tickets
+https://fortuna.zendesk.com/auth/v3/signin?brand_id=360007033453&role=end_user
+https://fortuna.zendesk.com/agent/admin/ticket_fields
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Fusers&role=end_user
+https://fortuna.zendesk.com/auth/v3/signin?role=end_user
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Forganizations&role=end_user
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Ftags&role=end_user
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Ftickets&role=agent
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Fsuspended_tickets&role=end_user
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Freports&role=agent
+https://fortuna.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Ffortuna.zendesk.com%2Frules&role=end_user
+https://fortuna.zendesk.com/auth/v3/signin?brand_id=360007033453&return_to=https%3A%2F%2Ffortuna.zendesk.com%2Ftheming&role=end_user
+https://fortuna.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://fortuna.zendesk.com/hc
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://fortuna.zendesk.com/auth/v3/register?brand_id=360007033453&return_to=null&locale=en-gb
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://fortuna.zendesk.com/auth/v3/password/forgot?brand_id=360007033453&return_to=null&locale=en-gb
+https://fortuna.zendesk.com/auth/v3/_next/
+https://fortuna.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://fortuna.zendesk.com/mfa
+https://fortuna.zendesk.com/static/chunks/
+https://fortuna.zendesk.com/_error
+https://fortuna.zendesk.com/password/forgot
+https://fortuna.zendesk.com/mfa/setup
+https://fortuna.zendesk.com/password/set
+https://fortuna.zendesk.com/signin
+https://fortuna.zendesk.com/error
+https://fortuna.zendesk.com/sso_bypass
+https://fortuna.zendesk.com/register
+https://fortuna.zendesk.com/password/reset
+https://fortuna.zendesk.com/mfa/manage
+https://fortuna.zendesk.com/tsv
+https://fortuna.zendesk.com/mfa/required
+https://fortuna.zendesk.com/_app
+[url] - [code-200] - https://fortuna.zendesk.com/api/v2/users/me.json
+https://fortuna.zendesk.com/auth/v3/_next/image
+https://fortuna.zendesk.com/auth/v3/api/v1/login/magic
+https://fortuna.zendesk.com/access/login
+https://fortuna.zendesk.com/mobile/redirect
+https://fortuna.zendesk.com/auth/v3/signin
+https://fortuna.zendesk.com/auth/v3/password/forgot?brand_id=360007033453&return_to=https%253A%252F%252Ffortuna.zendesk.com%252Ftickets%253Fbrand_id%253D360007033453&locale=en-gb
+https://fortuna.zendesk.com/_next/static/immutable
+https://fortuna.zendesk.com/auth/v3/password/forgot
+https://fortuna.zendesk.com/application/json
+https://fortuna.zendesk.com/America/Halifax
+https://fortuna.zendesk.com/auth/v3/password/forgot?brand_id=360007033453&return_to=https%253A%252F%252Ffortuna.zendesk.com%252Freports%253Fbrand_id%253D360007033453&locale=en-gb
+[url] - [code-200] - https://fortuna.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://fortuna.zendesk.com/a/b
+https://fortuna.zendesk.com/YY/MM/DD
+https://fortuna.zendesk.com/a/i
+https://fortuna.zendesk.com/YYYY/MM/DD

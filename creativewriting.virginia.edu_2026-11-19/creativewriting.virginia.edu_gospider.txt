@@ -1,0 +1,157 @@
+https://creativewriting.virginia.edu/core/*.css$
+https://creativewriting.virginia.edu/core/*.css?
+https://creativewriting.virginia.edu/core/*.js$
+https://creativewriting.virginia.edu/core/*.js?
+https://creativewriting.virginia.edu/core/*.avif
+https://creativewriting.virginia.edu/core/*.gif
+https://creativewriting.virginia.edu/core/*.jpg
+https://creativewriting.virginia.edu/core/*.jpeg
+https://creativewriting.virginia.edu/core/*.png
+https://creativewriting.virginia.edu/core/*.svg
+https://creativewriting.virginia.edu/core/*.webp
+https://creativewriting.virginia.edu/profiles/*.css$
+https://creativewriting.virginia.edu/profiles/*.css?
+https://creativewriting.virginia.edu/profiles/*.js$
+https://creativewriting.virginia.edu/profiles/*.js?
+https://creativewriting.virginia.edu/profiles/*.avif
+https://creativewriting.virginia.edu/profiles/*.gif
+https://creativewriting.virginia.edu/profiles/*.jpg
+https://creativewriting.virginia.edu/profiles/*.jpeg
+https://creativewriting.virginia.edu/profiles/*.png
+https://creativewriting.virginia.edu/profiles/*.svg
+https://creativewriting.virginia.edu/profiles/*.webp
+https://creativewriting.virginia.edu/core/
+https://creativewriting.virginia.edu/profiles/
+https://creativewriting.virginia.edu/README.md
+https://creativewriting.virginia.edu/composer/Metapackage/README.txt
+https://creativewriting.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://creativewriting.virginia.edu/composer/Plugin/Scaffold/README.md
+https://creativewriting.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://creativewriting.virginia.edu/composer/Template/README.txt
+https://creativewriting.virginia.edu/modules/README.txt
+https://creativewriting.virginia.edu/sites/README.txt
+https://creativewriting.virginia.edu/themes/README.txt
+https://creativewriting.virginia.edu/admin/
+https://creativewriting.virginia.edu/comment/reply/
+https://creativewriting.virginia.edu/filter/tips
+https://creativewriting.virginia.edu/node/add/
+https://creativewriting.virginia.edu/search/
+https://creativewriting.virginia.edu/search?
+https://creativewriting.virginia.edu/user/register
+https://creativewriting.virginia.edu/user/password
+https://creativewriting.virginia.edu/user/login
+https://creativewriting.virginia.edu/user/logout
+https://creativewriting.virginia.edu/media/oembed
+https://creativewriting.virginia.edu/*/media/oembed
+https://creativewriting.virginia.edu/index.php/admin/
+https://creativewriting.virginia.edu/index.php/comment/reply/
+https://creativewriting.virginia.edu/index.php/filter/tips
+https://creativewriting.virginia.edu/index.php/node/add/
+https://creativewriting.virginia.edu/index.php/search/
+https://creativewriting.virginia.edu/index.php/search?
+https://creativewriting.virginia.edu/index.php/user/password
+https://creativewriting.virginia.edu/index.php/user/register
+https://creativewriting.virginia.edu/index.php/user/login
+https://creativewriting.virginia.edu/index.php/user/logout
+https://creativewriting.virginia.edu/index.php/media/oembed
+https://creativewriting.virginia.edu/index.php/*/media/oembed
+https://creativewriting.virginia.edu
+https://creativewriting.virginia.edu/index.php/user/login?destination=/index.php/search
+https://creativewriting.virginia.edu/
+https://creativewriting.virginia.edu/user/login?destination=/search
+https://creativewriting.virginia.edu/index.php/user/login?destination=/index.php/admin
+https://creativewriting.virginia.edu/index.php/user/login?destination=/index.php/user/register
+https://creativewriting.virginia.edu/user/login?destination=/node/add
+https://creativewriting.virginia.edu/user/login?destination=/user/register
+https://creativewriting.virginia.edu/index.php/user/login?destination=/index.php/node/add
+https://creativewriting.virginia.edu/user/login?destination=/admin
+[url] - [code-200] - https://creativewriting.virginia.edu/themes/custom/global_theme/lib/js/eyebrow-search.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+
+https://creativewriting.virginia.edu/apply
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+https://creativewriting.virginia.edu/funding
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+https://creativewriting.virginia.edu/people
+[url] - [code-200] - https://creativewriting.virginia.edu/modules/contrib/google_tag/js/gtag.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/drupal-superfish/sfsmallscreen.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://creativewriting.virginia.edu/themes/custom/global_theme/lib/js/superfish.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+https://creativewriting.virginia.edu/uva-arts-visiting-writer
+[url] - [code-200] - https://creativewriting.virginia.edu/themes/custom/global_theme/lib/js/superfish-megamenu.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/drupal-superfish/supersubs.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/themes/custom/global_theme/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/modules/contrib/superfish/js/superfish.js?v=2.0
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/drupal-superfish/jquery.hoverIntent.minified.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/drupal-superfish/supposition.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+https://creativewriting.virginia.edu/pwc
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+https://creativewriting.virginia.edu/ugrad
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/position.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+https://creativewriting.virginia.edu/uva-creative-writing-program-calendar-events
+https://creativewriting.virginia.edu/faculty-and-staff
+https://creativewriting.virginia.edu/about
+https://creativewriting.virginia.edu/minor
+[url] - [code-200] - https://creativewriting.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+https://creativewriting.virginia.edu/curriculum
+https://creativewriting.virginia.edu/henfield
+https://creativewriting.virginia.edu/contact
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/libraries/drupal-superfish/superfish.js?topdwq
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://creativewriting.virginia.edu/themes/custom/global_theme/lib/js/accordion-submenu.js?v=11.4.11
+[url] - [code-200] - https://creativewriting.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+https://creativewriting.virginia.edu/blair
+https://creativewriting.virginia.edu/other-visitors
+https://creativewriting.virginia.edu/more
+https://creativewriting.virginia.edu/spring-faculty-reading-brian-teare-and-micheline-aharonian-marcom
+https://creativewriting.virginia.edu/kapnick-fellow
+https://creativewriting.virginia.edu/lpc
+https://creativewriting.virginia.edu/kampa
+https://creativewriting.virginia.edu/resources
+https://creativewriting.virginia.edu/kapnick-distinguished-writer-residence
+https://creativewriting.virginia.edu/rosanna-warren-read-rotunda-dome-room
+https://creativewriting.virginia.edu/publications
+https://creativewriting.virginia.edu/events
+https://creativewriting.virginia.edu/rea-visiting-writers
+https://creativewriting.virginia.edu/pop-new-book-launch-and-poetry-reading
+https://creativewriting.virginia.edu/news
+https://creativewriting.virginia.edu/distinguished-visiting-writer-rosanna-warren
+https://creativewriting.virginia.edu/people/rita-dove
+https://creativewriting.virginia.edu/pop-new-book-launch-and-poetry-reading-w-lisa-russ-spaar-kiki-petrosino

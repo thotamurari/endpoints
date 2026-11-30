@@ -1,0 +1,14 @@
+https://counter.com.ar/robots.txt
+https://counter.com.ar/
+https://counter.com.ar/sitemap.xml
+[ xml ] https://counter.com.ar/sitemap.xml matched!
+[ txt ] https://counter.com.ar/robots.txt matched!
+[ IPv4 address ] 1.3.8.6 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 1.6.6.6 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 2.2.6.9 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 2.1.9.4 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 1.4.5.9 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 1.8.1.2 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 5.8.7.3 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 1.3.1.4 in https://counter.com.ar/sitemap.xml
+[ IPv4 address ] 2.1.7.3 in https://counter.com.ar/sitemap.xml

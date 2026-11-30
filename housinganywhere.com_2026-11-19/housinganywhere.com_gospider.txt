@@ -1,0 +1,16 @@
+https://housinganywhere.com/api/*
+https://housinganywhere.com/my/*
+https://housinganywhere.com/de/my/*
+https://housinganywhere.com/es/my/*
+https://housinganywhere.com/fr/my/*
+https://housinganywhere.com/it/my/*
+https://housinganywhere.com/nl/my/*
+https://housinganywhere.com/pt/my/*
+https://housinganywhere.com/zh/my/*
+https://housinganywhere.com/admin
+https://housinganywhere.com/*/admin
+https://housinganywhere.com/admin/*
+https://housinganywhere.com/*/admin/*
+https://housinganywhere.com/*?return_url=*
+https://housinganywhere.com/*/s/*?*
+https://housinganywhere.com

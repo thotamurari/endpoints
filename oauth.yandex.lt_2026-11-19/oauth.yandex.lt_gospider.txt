@@ -1,0 +1,14 @@
+https://oauth.yandex.lt/authorize%20
+https://oauth.yandex.lt/token%20
+https://oauth.yandex.lt/client
+https://oauth.yandex.lt/verification_code%20
+https://passport.yandex.lt/auth?retpath=https%3A%2F%2Foauth.yandex.lt%2F&noreturn=1&origin=oauth
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom-and-polyfills.min.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/oauth/v1.81.0/js/error.client.ru.js
+[url] - [code-200] - https://yastatic.net/s3/frontend/jslibs/jquery/3.7.1/jquery-3.7.1.min.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/oauth/v1.81.0/js/error.client.react.ru.js
+https://passport.yandex.lt/auth?retpath=https%3A%2F%2Foauth.yandex.lt%2Fclient%2Fnew%2Fid&noreturn=1&origin=oauth
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom-and-polyfills.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/baccf8521ce8e88b31b6.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/18fcab8bdf2b3fcf0607.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/b6ee347d5475b76d3c2a.js

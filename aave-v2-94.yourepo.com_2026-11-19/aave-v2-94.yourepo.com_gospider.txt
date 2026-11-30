@@ -1,0 +1,10 @@
+https://aave-v2-94.yourepo.com/
+https://aave-v2-94.yourepo.com/.well-known/
+https://aave-v2-94.yourepo.com/Release
+https://aave-v2-94.yourepo.com/cgi-bin
+https://aave-v2-94.yourepo.com/payment_endpoint
+https://aave-v2-94.yourepo.com/*.inc$
+https://aave-v2-94.yourepo.com/*.cgi
+https://aave-v2-94.yourepo.com/*.bz2$
+https://aave-v2-94.yourepo.com/*.deb$
+https://aave-v2-94.yourepo.com

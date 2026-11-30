@@ -1,0 +1,11 @@
+https://cactus.instructure.com/page_views/
+https://cactus.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/pt_BR-70712616dc.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Sao_Paulo-e24eebf3d1.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/moment/locale/pt-br-chunk-344ebdde07543edf.js
+https://cactus.instructure.com/web-app-manifest/manifest.json
+https://cactus.instructure.com/privacy_policy
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/d4b4394e5f15f30fb60e8e35cc936eb5/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

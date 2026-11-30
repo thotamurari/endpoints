@@ -1,0 +1,10 @@
+https://63a3fe.yourepo.com/
+https://63a3fe.yourepo.com/.well-known/
+https://63a3fe.yourepo.com/Release
+https://63a3fe.yourepo.com/cgi-bin
+https://63a3fe.yourepo.com/payment_endpoint
+https://63a3fe.yourepo.com/*.inc$
+https://63a3fe.yourepo.com/*.cgi
+https://63a3fe.yourepo.com/*.bz2$
+https://63a3fe.yourepo.com/*.deb$
+https://63a3fe.yourepo.com

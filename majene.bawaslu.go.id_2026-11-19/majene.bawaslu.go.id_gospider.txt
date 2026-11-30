@@ -1,0 +1,102 @@
+https://majene.bawaslu.go.id/core/*.css$
+https://majene.bawaslu.go.id/core/*.css?
+https://majene.bawaslu.go.id/core/*.js$
+https://majene.bawaslu.go.id/core/*.js?
+https://majene.bawaslu.go.id/core/*.gif
+https://majene.bawaslu.go.id/core/*.jpg
+https://majene.bawaslu.go.id/core/*.jpeg
+https://majene.bawaslu.go.id/core/*.png
+https://majene.bawaslu.go.id/core/*.svg
+https://majene.bawaslu.go.id/profiles/*.css$
+https://majene.bawaslu.go.id/profiles/*.css?
+https://majene.bawaslu.go.id/profiles/*.js$
+https://majene.bawaslu.go.id/profiles/*.js?
+https://majene.bawaslu.go.id/profiles/*.gif
+https://majene.bawaslu.go.id/profiles/*.jpg
+https://majene.bawaslu.go.id/profiles/*.jpeg
+https://majene.bawaslu.go.id/profiles/*.png
+https://majene.bawaslu.go.id/profiles/*.svg
+https://majene.bawaslu.go.id/core/
+https://majene.bawaslu.go.id/profiles/
+https://majene.bawaslu.go.id/README.md
+https://majene.bawaslu.go.id/composer/Metapackage/README.txt
+https://majene.bawaslu.go.id/composer/Plugin/ProjectMessage/README.md
+https://majene.bawaslu.go.id/composer/Plugin/Scaffold/README.md
+https://majene.bawaslu.go.id/composer/Plugin/VendorHardening/README.txt
+https://majene.bawaslu.go.id/composer/Template/README.txt
+https://majene.bawaslu.go.id/modules/README.txt
+https://majene.bawaslu.go.id/sites/README.txt
+https://majene.bawaslu.go.id/themes/README.txt
+https://majene.bawaslu.go.id/web.config
+https://majene.bawaslu.go.id/admin/
+https://majene.bawaslu.go.id/comment/reply/
+https://majene.bawaslu.go.id/filter/tips
+https://majene.bawaslu.go.id/node/add/
+https://majene.bawaslu.go.id/search/
+https://majene.bawaslu.go.id/user/register
+https://majene.bawaslu.go.id/user/password
+https://majene.bawaslu.go.id/user/login
+https://majene.bawaslu.go.id/user/logout
+https://majene.bawaslu.go.id/media/oembed
+https://majene.bawaslu.go.id/*/media/oembed
+https://majene.bawaslu.go.id/index.php/admin/
+https://majene.bawaslu.go.id/index.php/comment/reply/
+https://majene.bawaslu.go.id/index.php/filter/tips
+https://majene.bawaslu.go.id/index.php/node/add/
+https://majene.bawaslu.go.id/index.php/search/
+https://majene.bawaslu.go.id/index.php/user/password
+https://majene.bawaslu.go.id/index.php/user/register
+https://majene.bawaslu.go.id/index.php/user/login
+https://majene.bawaslu.go.id/index.php/user/logout
+https://majene.bawaslu.go.id/index.php/media/oembed
+https://majene.bawaslu.go.id/index.php/*/media/oembed
+https://majene.bawaslu.go.id
+https://majene.bawaslu.go.id/
+https://majene.bawaslu.go.id/search/node
+https://majene.bawaslu.go.id/index.php/
+https://majene.bawaslu.go.id/index.php/search/node
+https://majene.bawaslu.go.id/visi-dan-misi
+https://majene.bawaslu.go.id/tugas-wewenang-dan-kewajiban
+[url] - [code-200] - https://majene.bawaslu.go.id/themes/custom/bbanlamp/build/js/main.script.js?v=1.1.1
+https://majene.bawaslu.go.id/agenda
+https://majene.bawaslu.go.id/berita
+https://majene.bawaslu.go.id/pengawasan/pilkada-2020
+https://majene.bawaslu.go.id/alamat-kantor
+[url] - [code-200] - https://majene.bawaslu.go.id/sites/sulbar_majene/files/js/js_84WWBfRuXfUuNbkWy1cHIgGvX6M0eL1E28FcTLWRaSE.js?scope=footer&delta=4&language=id&theme=bbanlamp&include=eJxLTEkpyU_Mq9RPhDL00ory80p0kpIS83IScwv0i0sqc1IR3NLi1KLyxEqd9Pz89JzU-MS8xJzKkszkYn10AQAkBCND
+https://majene.bawaslu.go.id/profil/kepala-bagian-b
+https://majene.bawaslu.go.id/pengumuman
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+https://majene.bawaslu.go.id/pengawasan/pilkada-2017
+https://majene.bawaslu.go.id/tata-cara-permohonan-sengketa
+[url] - [code-200] - https://cdn.userway.org/widget.js
+https://majene.bawaslu.go.id/publikasi/video
+https://majene.bawaslu.go.id/pengawasan/pemilu-2019
+https://majene.bawaslu.go.id/sengketa/putusan-sengketa-proses-pemilu
+https://majene.bawaslu.go.id/pengawasan/pemilu-2024
+https://majene.bawaslu.go.id/pengawasan/pilkada-2024
+https://majene.bawaslu.go.id/publikasi/pers-release
+https://majene.bawaslu.go.id/berita/yanti-reski-amaliah-semangat-pahlawan-harus-hidup-dalam-pengabdian
+https://majene.bawaslu.go.id/pengawasan/pemilu-2014
+https://majene.bawaslu.go.id/pengawasan/pilkada-2015
+https://majene.bawaslu.go.id/profil/kepala-bagian
+https://majene.bawaslu.go.id/berita/sambut-pelantikan-saka-adhyasta-pemilu-bawaslu-majene-terima-kunjungan-kwarcab
+https://majene.bawaslu.go.id/publikasi/foto
+[url] - [code-200] - https://majene.bawaslu.go.id/sites/sulbar_majene/files/js/js_84WWBfRuXfUuNbkWy1cHIgGvX6M0eL1E28FcTLWRaSE.js?scope=footer&delta=6&language=id&theme=bbanlamp&include=eJxdyNEKgCAMRuEXinyk-E0zYW3iFrK37yYwujvnQ0omYA94Yz26sC0xgglXCwVEufuEdoqJjtryNDWnz96a-4AvRaRQ3sAgt7pr-MMDO2sxtQ
+https://majene.bawaslu.go.id/pengawasan/pilkada-2018
+[url] - [code-200] - https://majene.bawaslu.go.id/sites/sulbar_majene/files/js/js_5SLzW1N28v6XZCbmQMXMcXYgiNb1JA7CjRYvkIkSGtU.js?scope=footer&delta=0&language=id&theme=bbanlamp&include=eJxdyNEKgCAMRuEXinyk-E0zYW3iFrK37yYwujvnQ0omYA94Yz26sC0xgglXCwVEufuEdoqJjtryNDWnz96a-4AvRaRQ3sAgt7pr-MMDO2sxtQ
+https://majene.bawaslu.go.id/sejarah-pengawasan-pemilu
+[url] - [code-200] - https://majene.bawaslu.go.id/sites/sulbar_majene/files/js/js_-briLliUG2_p9rgRkt-r3HYmB3MXwE4SZqMpxHEF-V4.js?scope=footer&delta=2&language=id&theme=bbanlamp&include=eJxLTEkpyU_Mq9RPhDL00ory80p0kpIS83IScwv0i0sqc1IR3NLi1KLyxEqd9Pz89JzU-MS8xJzKkszkYn10AQAkBCND
+https://majene.bawaslu.go.id/profil/kepala-sekretariat
+https://majene.bawaslu.go.id/pengumuman/pengumuman-lelang
+[url] - [code-200] - https://majene.bawaslu.go.id/sites/sulbar_majene/files/js/js_ZKL7CSRi8aDxFn-MoazsrrIzqDuuxqtcMOX_azcFIrU.js?scope=footer&delta=2&language=id&theme=bbanlamp&include=eJxdyNEKgCAMRuEXinyk-E0zYW3iFrK37yYwujvnQ0omYA94Yz26sC0xgglXCwVEufuEdoqJjtryNDWnz96a-4AvRaRQ3sAgt7pr-MMDO2sxtQ
+https://majene.bawaslu.go.id/penindakan/putusan-sidang-penanganan-pelanggaran-pemilu
+https://majene.bawaslu.go.id/tata-cara-lapor-penanganan-pelanggaran-pemilu
+https://majene.bawaslu.go.id/pengumuman/pengumuman-pendaftaran-pengawas-tps-ptps-pada-pilkada-2024
+[url] - [code-200] - https://majene.bawaslu.go.id/sites/sulbar_majene/files/js/js_5SLzW1N28v6XZCbmQMXMcXYgiNb1JA7CjRYvkIkSGtU.js?scope=footer&delta=0&language=id&theme=bbanlamp&include=eJxLTEkpyU_Mq9RPhDL00ory80p0kpIS83IScwv0i0sqc1IR3NLi1KLyxEqd9Pz89JzU-MS8xJzKkszkYn10AQAkBCND
+https://majene.bawaslu.go.id/berita/perkuat-pencegahan-pelanggaran-bawaslu-majene-edukasi-asn-rsud-majene
+https://majene.bawaslu.go.id/berita/libatkan-mahasiswa-dan-pemerhati-pemilu-bawaslu-sulbar-sosialisasikan-layanan-ppid
+https://majene.bawaslu.go.id/search/node/help
+https://majene.bawaslu.go.id/berita/uji-petik-pdpb-bawaslu-majene-lakukan-pencermatan-langsung-ke-rumah-warga
+https://ppid-majene.bawaslu.go.id
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/umd/photoswipe.umd.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/umd/photoswipe-lightbox.umd.min.js

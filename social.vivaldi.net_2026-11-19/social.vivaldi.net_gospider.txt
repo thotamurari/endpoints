@@ -1,0 +1,9 @@
+https://social.vivaldi.net
+https://social.vivaldi.net/
+https://social.vivaldi.net/media_proxy/
+https://social.vivaldi.net/interact/
+https://social.vivaldi.net/api/v1/instance/domain_blocks
+https://social.vivaldi.net/manifest
+[url] - [code-200] - https://social-cdn.vivaldi.net/packs/application-bO8jCM8z.js
+[url] - [code-200] - https://social-cdn.vivaldi.net/packs/common-lwvm9nKJ.js
+[url] - [code-200] - https://social-cdn.vivaldi.net/packs/polyfills-BO_K2Jdc.js

@@ -1,0 +1,63 @@
+https://support.portbase.com/children
+https://support.portbase.com/groups
+https://support.portbase.com/organizations
+https://support.portbase.com/requests
+https://support.portbase.com/registration
+https://support.portbase.com/plans
+https://support.portbase.com/accounts
+https://support.portbase.com/account
+https://support.portbase.com/proxy
+https://support.portbase.com/rules
+https://support.portbase.com/tags
+https://support.portbase.com/ticket_fields
+https://support.portbase.com/reports
+https://support.portbase.com/search
+https://support.portbase.com/slas
+https://support.portbase.com/integrations
+https://support.portbase.com/users
+https://support.portbase.com/suspended_tickets
+https://support.portbase.com/events
+https://support.portbase.com/console
+https://support.portbase.com/requests/*/satisfaction/
+https://support.portbase.com/hc/activity
+https://support.portbase.com/hc/change_language/
+https://support.portbase.com/hc/communities/public/topics/*?*filter=
+https://support.portbase.com/hc/communities/public/questions$
+https://support.portbase.com/hc/communities/public/questions?*filter=
+https://support.portbase.com/hc/communities/public/questions/unanswered
+https://support.portbase.com/hc/*/signin
+https://support.portbase.com/hc/requests/
+https://support.portbase.com/hc/*/requests/
+https://support.portbase.com/hc/*/requests/new
+https://support.portbase.com/hc/*/search
+https://support.portbase.com/api/v2/help_center/*/articles/*/stats/view
+https://support.portbase.com/api/v2/help_center/community/posts/*/stats/view
+https://support.portbase.com/access/normal
+https://support.portbase.com/access/sso_bypass
+https://support.portbase.com/access/unauthenticated
+https://support.portbase.com/theming
+https://support.portbase.com/knowledge
+https://support.portbase.com/access/
+https://support.portbase.com/auth/
+https://support.portbase.com/cdn-cgi/
+https://support.portbase.com/tickets
+https://support.portbase.com
+https://support.portbase.com/agent/admin/ticket_fields
+https://support.portbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.portbase.com%2Frules&role=end_user
+https://support.portbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.portbase.com%2Forganizations&role=end_user
+https://login.microsoftonline.com/d1bf327b-7b45-4662-956b-e4ba70a92dec/saml2?RelayState=https%3A%2F%2Fsupport.portbase.com%2Ftickets&brand_id=21640337796370&SAMLRequest=fZFLT8MwEITv%2FRWW70nskIJiNamiVkiRCkLlceDmOBs1wo%2FgdUrh16MGKpUD%0Ave7Op9mdWSwPRpM9eOydLSiPGV2WswVKowdRjWFnt%2FA%2BAgZyMNqimBYFHb0V%0ATmKPwkoDKIISj9XdRqQxE4N3wSmn6RlymZCI4EPvLCX1uqBHwEd5BjeybfIo%0AZyyPsq7LoobzLJJt0you5%2FOm6SipEUeoLQZpQ0FTll5HnEc8f0qZYKlgV6%2BU%0AvJy%2BS2NGSXUyWzmLowH%2FCH7fK3jebgq6C2FAkSSD86GRCPEX2BbwLVbOJFIp%0AQEyO59FyikhM9r68hC2Sc%2BVvsvfSQL1%2BcLpXn6TS2n2sPMgABQ1%2BBEpunTcy%0A%2FJ8aj%2Fk06duom6QCjOx11bYeEGlS%2Frj%2BrbCcfQM%3D%0A
+https://support.portbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.portbase.com%2Fsuspended_tickets&role=end_user
+https://support.portbase.com/auth/v3/signin?role=end_user
+https://login.microsoftonline.com/d1bf327b-7b45-4662-956b-e4ba70a92dec/saml2?RelayState=https%3A%2F%2Fsupport.portbase.com%2Freports&brand_id=21640337796370&SAMLRequest=fZFPT8JAEMXvfIpm79tuV8CyoSUNxKQJGgPqwdt2O4TG%2FVN3toh%2BekOVBA9y%0AnXm%2FvJn35ouj0dEBPLbO5iSNGVkUozlKoztR9mFvN%2FDeA4boaLRFMSxy0nsr%0AnMQWhZUGUAQltuX9WvCYic674JTT5AK5TkhE8KF1lkTVKicnwNPZOFMsu51Q%0AnmY1HdfNDZVcSqrkZMprNs6aXU2iCrGHymKQNuSEMz6laUrT2RNngnHB%2BCuJ%0AXs7f8ZiRqDybLZ3F3oDfgj%2B0Cp4365zsQ%2BhQJEnnfKglQvwFtgF8i5UziVQK%0AEJPTeaQYIhKDvS%2BuYfPkUvmb7IM0UK0enW7VZ1Rq7T6WHmSAnATfA4nunDcy%0A%2FJ9aGqfDpG3obpAKMLLVZdN4QCRJ8eP6t8Ji9A0%3D%0A
+https://support.portbase.com/auth/v3/signin?brand_id=21640337796370&return_to=https%3A%2F%2Fsupport.portbase.com%2Ftheming&role=end_user
+https://support.portbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.portbase.com%2Ftags&role=end_user
+https://support.portbase.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.portbase.com/hc/favicon
+https://support.portbase.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.portbase.com%2Fusers&role=end_user
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://login.microsoftonline.com/d1bf327b-7b45-4662-956b-e4ba70a92dec/saml2?RelayState=https%3A%2F%2Fsupport.portbase.com%2Ftickets&brand_id=21640337796370&SAMLRequest=fZFRT8IwFIXf%2BRVN37u1Y%2BBo2MgCMVmCxoD64FvpLmFxbWdvh%2BivN0xJ9EFe%0A7z1fzr3nzBcn05IjeGyczamIOF0Uozkq03ay7MPBbuCtBwzkZFqLcljktPdW%0AOoUNSqsMoAxabsu7tUwiLjvvgtOupb%2BQ64RCBB8aZympVjk9A55NNGRiUqfs%0AJgNgaZombJbup2yqeD3e7bMxFztKKsQeKotB2ZDThCdTJgQTs8eES5FInr1Q%0A8nz5Lok4JeXFbOks9gb8Fvyx0fC0Wef0EEKHMo4758NOIUSfYGvA10g7Eyut%0AATE%2Bn0eLISI52PviGjaPfyt%2Fkr1XBqrVg2sb%2FUHKtnXvSw8qQE6D74GSW%2BeN%0ACv%2BnJiIxTJqa7QepBKOatqxrD4g0Lr5d%2F1ZYjL4A%0A
+https://login.microsoftonline.com/d1bf327b-7b45-4662-956b-e4ba70a92dec/saml2?RelayState=https%3A%2F%2Fsupport.portbase.com%2Freports&brand_id=21640337796370&SAMLRequest=fZFPT8JAEMXvfIrN3rftFkS6oSUNxKQJGgPqwdu2O4TG%2FVN3toh%2BekOVBA9y%0AnXm%2FvJn35ouj0eQAHltnc8qjhC6K0Ryl0Z0o%2B7C3G3jvAQM5Gm1RDIuc9t4K%0AJ7FFYaUBFKER2%2FJ%2BLdIoEZ13wTVO0wvkOiERwYfWWUqqVU5PgGdKzSYzXmdM%0A1buaTW6nwOT4RrFUwXQ8S3imeE1JhdhDZTFIG3KaJumUcc549pQmgqciyV4p%0AeTl%2Fl0YJJeXZbOks9gb8FvyhbeB5s87pPoQORRx3zodaIkRfYBXgW9Q4E8um%0AAcT4dB4thojEYO%2BLa9g8vlT%2BJvsgDVSrR6fb5pOUWruPpQcZIKfB90DJnfNG%0Ahv9T4xEfJq1iu0EqwMhWl0p5QKRx8eP6t8Ji9A0%3D%0A

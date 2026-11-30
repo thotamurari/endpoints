@@ -1,0 +1,164 @@
+https://vego.com/
+https://vego.com/products/account
+https://vego.com/products/orders
+https://vego.com/products/checkout
+https://vego.com/*/products/account
+https://vego.com/*/products/orders
+https://vego.com/*/products/checkout
+https://vego.com/collections/account
+https://vego.com/collections/orders
+https://vego.com/collections/checkout
+https://vego.com/*/collections/account
+https://vego.com/*/collections/orders
+https://vego.com/*/collections/checkout
+https://vego.com/pages/checkout
+https://vego.com/*/pages/checkout
+https://vego.com/blogs/*account
+https://vego.com/blogs/*orders
+https://vego.com/blogs/*checkout
+https://vego.com/*/blogs/*account
+https://vego.com/*/blogs/*orders
+https://vego.com/*/blogs/*checkout
+https://vego.com/admin
+https://vego.com/cart/
+https://vego.com/*/cart/
+https://vego.com/checkout
+https://vego.com/*/checkout
+https://vego.com/checkouts/
+https://vego.com/*/checkouts/
+https://vego.com/orders
+https://vego.com/*/orders
+https://vego.com/account/login
+https://vego.com/*/account/login
+https://vego.com/account
+https://vego.com/*/account
+https://vego.com/69132320994
+https://vego.com/cdn/wpm/*.js
+https://vego.com/services
+https://vego.com/sf_*
+https://vego.com/.well-known/shopify/monorail
+https://vego.com/cart.js
+https://vego.com/*/cart.js
+https://vego.com/recommendations/products
+https://vego.com/*/recommendations/products
+https://vego.com/collections/*sort_by*
+https://vego.com/*/collections/*sort_by*
+https://vego.com/collections/*+*
+https://vego.com/collections/*%2B*
+https://vego.com/collections/*%2b*
+https://vego.com/*/collections/*+*
+https://vego.com/*/collections/*%2B*
+https://vego.com/*/collections/*%2b*
+https://vego.com/collections/*filter*&*filter*
+https://vego.com/*/collections/*filter*&*filter*
+https://vego.com/blogs/*+*
+https://vego.com/blogs/*%2B*
+https://vego.com/blogs/*%2b*
+https://vego.com/*/blogs/*+*
+https://vego.com/*/blogs/*%2B*
+https://vego.com/*/blogs/*%2b*
+https://vego.com/*?*ls=*&ls=*
+https://vego.com/*?*ls%3*ls%3*
+https://vego.com/*?*oseid=*
+https://vego.com/*?*preview_theme_id=*
+https://vego.com/*?*preview_script_id=*
+https://vego.com/products/
+https://vego.com/*/products/
+https://vego.com/collections/
+https://vego.com/*/collections/
+https://vego.com/pages/
+https://vego.com/*/pages/
+https://vego.com/blogs/
+https://vego.com/*/blogs/
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=16744674&shop_id=69132320994
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.js
+[url] - [code-200] - https://vego.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=16744674
+https://apps.apple.com/app/vego-composter/id6475712596
+[url] - [code-200] - https://code.jquery.com/jquery-3.2.1.min.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://widget.gotolstoy.com/we/widget.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js
+https://vego.com/cdn/shop/t/2/assets/theme.min.js?v=63730711615758423811774596584
+
+https://vego.com/.well-known/ucp
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/R8eUT3/klaviyo.js?company_id=R8eUT3
+[url] - [code-200] - https://play.gotolstoy.com/widget-v2/widget.brand-mcp.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://content.9gtb.com/loader.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.2.1.js
+[url] - [code-200] - https://play.gotolstoy.com/widget-v2/widget.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.Dfm9oVYA.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.DCLcgI9-.js
+https://vego.com/cdn/shop/t/2/assets/vendor.min.js?v=153568988338036480961736758396
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fvego.composter%2F
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DwGWHBeW.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.DOkhNfxV.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.CB1UdxDB.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.CZbmQwaY.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.BV_lN6fH.js
+https://vego.com/cart
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.COdBh6at.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.DDKMvf0u.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.qTRpIFrs.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.C3ORHIAZ.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.BkroUdop.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.B5279uxj.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.COhr9KGK.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.DXfvruNx.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.CkD8jKU1.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.RKCxT5nr.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.CA8oQlW5.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.cO2thyk-.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.B_HnVFTo.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.BGyzLcQi.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.t3ZLRUVn.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.CgMnwayY.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Bd4P4R6V.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/e6980119-legacy.B0B0SDTM.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.Co-g2_m6.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DYnkSx5L.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.C-lVvdUl.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.-4NYCmO6.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.DJEJ1Hcj.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.D2o-soJf.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.BnUdjVj7.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/0b704646-legacy.fUn8QXtz.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.C91-a034.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.DwXVB_24.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.qq08iQko.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.RcvRykY_.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/62a11d3e-legacy.xtmJPNKG.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.BouCWfXx.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.DAWJb4iV.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.DtI-mNmI.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.05rNAd7R.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/5a1effbb-legacy.Cr8NPmR3.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C006LZ0j.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337-legacy.CQ8RWpqZ.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/4ddb1a76-legacy.DXZ7xHBP.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.Bb1d6hwb.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/ff52cf6d-legacy.g9Stxh_S.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.Se3hy2Za.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.R8pRleqa.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.CoBCiu8G.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/3839d836-legacy.DkHnIyob.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.CLd-Kx1V.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/4205169c-legacy.C7Qcx8md.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/c4303b96-legacy.D8awurfY.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.e0WZv1zI.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.BH1Xv1I_.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.lAguuc8F.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.fXOUjxVL.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/69f8f26d-legacy.BeIa6x3s.js
+[url] - [code-200] - https://vego.com/cdn/shopifycloud/checkout-web/assets/c1/dfb65aab-legacy.kI0yaivO.js

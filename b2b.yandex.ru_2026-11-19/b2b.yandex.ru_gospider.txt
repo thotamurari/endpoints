@@ -1,0 +1,34 @@
+https://b2b.yandex.ru/search
+https://b2b.yandex.ru/*.doc$
+https://b2b.yandex.ru/*.docx$
+https://b2b.yandex.ru/*.pdf$
+https://b2b.yandex.ru/*.csv$
+https://b2b.yandex.ru/*?nw=*
+https://b2b.yandex.ru/*?from=
+https://b2b.yandex.ru/food_industry_mobile
+https://b2b.yandex.ru/food_industry
+https://b2b.yandex.ru/explorer
+https://b2b.yandex.ru/adv/expert/exam/*/*
+https://b2b.yandex.ru/adv/*&search_source=
+https://b2b.yandex.ru/adv/*&source=
+https://b2b.yandex.ru/adv/*&utm_referrer=
+https://b2b.yandex.ru/adv/*&lr=
+https://b2b.yandex.ru/adv/*&search_domain=
+https://b2b.yandex.ru/adv/*&usg=
+https://b2b.yandex.ru/adv/*&sa=
+https://b2b.yandex.ru/adv/*&ust=
+https://b2b.yandex.ru/adv/*&ved=
+https://b2b.yandex.ru/adv/*?*&search_source=
+https://b2b.yandex.ru/adv/*?*&source=
+https://b2b.yandex.ru/adv/*?*&utm_referrer=
+https://b2b.yandex.ru/adv/*?*&lr=
+https://b2b.yandex.ru/adv/*?*&search_domain=
+https://b2b.yandex.ru/adv/*?*&usg=
+https://b2b.yandex.ru/adv/*?*&sa=
+https://b2b.yandex.ru/adv/*?*&ust=
+https://b2b.yandex.ru/adv/*?*&ved=
+https://b2b.yandex.ru
+https://b2b.yandex.ru/index
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom.min.js
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom.js
+https://b2b.yandex.ru/all

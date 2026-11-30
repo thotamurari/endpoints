@@ -1,0 +1,100 @@
+https://alfa.com.tw/
+https://alfa.com.tw/products/account
+https://alfa.com.tw/products/orders
+https://alfa.com.tw/products/checkout
+https://alfa.com.tw/*/products/account
+https://alfa.com.tw/*/products/orders
+https://alfa.com.tw/*/products/checkout
+https://alfa.com.tw/collections/account
+https://alfa.com.tw/collections/orders
+https://alfa.com.tw/collections/checkout
+https://alfa.com.tw/*/collections/account
+https://alfa.com.tw/*/collections/orders
+https://alfa.com.tw/*/collections/checkout
+https://alfa.com.tw/pages/checkout
+https://alfa.com.tw/*/pages/checkout
+https://alfa.com.tw/blogs/*account
+https://alfa.com.tw/blogs/*orders
+https://alfa.com.tw/blogs/*checkout
+https://alfa.com.tw/*/blogs/*account
+https://alfa.com.tw/*/blogs/*orders
+https://alfa.com.tw/*/blogs/*checkout
+https://alfa.com.tw/admin
+https://alfa.com.tw/cart/
+https://alfa.com.tw/*/cart/
+https://alfa.com.tw/checkout
+https://alfa.com.tw/*/checkout
+https://alfa.com.tw/checkouts/
+https://alfa.com.tw/*/checkouts/
+https://alfa.com.tw/orders
+https://alfa.com.tw/*/orders
+https://alfa.com.tw/account/login
+https://alfa.com.tw/*/account/login
+https://alfa.com.tw/account
+https://alfa.com.tw/*/account
+https://alfa.com.tw/67990847707
+https://alfa.com.tw/cdn/wpm/*.js
+https://alfa.com.tw/services
+https://alfa.com.tw/sf_*
+https://alfa.com.tw/.well-known/shopify/monorail
+https://alfa.com.tw/cart.js
+https://alfa.com.tw/*/cart.js
+https://alfa.com.tw/recommendations/products
+https://alfa.com.tw/*/recommendations/products
+https://alfa.com.tw/collections/*sort_by*
+https://alfa.com.tw/*/collections/*sort_by*
+https://alfa.com.tw/collections/*+*
+https://alfa.com.tw/collections/*%2B*
+https://alfa.com.tw/collections/*%2b*
+https://alfa.com.tw/*/collections/*+*
+https://alfa.com.tw/*/collections/*%2B*
+https://alfa.com.tw/*/collections/*%2b*
+https://alfa.com.tw/collections/*filter*&*filter*
+https://alfa.com.tw/*/collections/*filter*&*filter*
+https://alfa.com.tw/blogs/*+*
+https://alfa.com.tw/blogs/*%2B*
+https://alfa.com.tw/blogs/*%2b*
+https://alfa.com.tw/*/blogs/*+*
+https://alfa.com.tw/*/blogs/*%2B*
+https://alfa.com.tw/*/blogs/*%2b*
+https://alfa.com.tw/*?*ls=*&ls=*
+https://alfa.com.tw/*?*ls%3*ls%3*
+https://alfa.com.tw/*?*oseid=*
+https://alfa.com.tw/*?*preview_theme_id=*
+https://alfa.com.tw/*?*preview_script_id=*
+https://alfa.com.tw/products/
+https://alfa.com.tw/*/products/
+https://alfa.com.tw/collections/
+https://alfa.com.tw/*/collections/
+https://alfa.com.tw/pages/
+https://alfa.com.tw/*/pages/
+https://alfa.com.tw/blogs/
+https://alfa.com.tw/*/blogs/
+https://www.alfa.com.tw/cart.js
+https://www.alfa.com.tw/cart
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/global.js?v=184345515105158409801793522018
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/details-modal.js?v=25581673532751508451793522016
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/pubsub.js?v=25310214064522200911793522050
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/constants.js?v=132983761750457495441793522015
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/cart-notification.js?v=133508293167896966491793521999
+
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/animations.js?v=88693664871331136111793521998
+https://www.alfa.com.tw/.well-known/ucp
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/quantity-popover.js?v=987015268078116491793522051
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1edcd-97a1-79d5-988f-a342476e31e9/ecomposer-163/assets/ecom.js
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/details-disclosure.js?v=13653116266235556501793522015
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/compiled_assets/scripts.js?v=90487813905515327061793522095
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://www.alfa.com.tw/checkouts/internal/preloads.js?locale=en-TW
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/search-form.js?v=133129549252120666541793522053
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/cart.js?v=25986244538023964561793521999
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shop/t/25/assets/predictive-search.js?v=57209189334897115771793522048
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://www.alfa.com.tw/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js

@@ -1,0 +1,6 @@
+https://login.pega.com/
+https://login.pega.com/$
+https://login.pega.com/login/login.htm
+https://login.pega.com/app/global_redirect/0oanf967szqtyuQmv357/login
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

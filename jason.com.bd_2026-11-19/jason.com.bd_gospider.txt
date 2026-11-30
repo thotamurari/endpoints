@@ -1,0 +1,211 @@
+https://jason.com.bd
+https://jason.com.bd/
+https://jason.com.bd/products/account
+https://jason.com.bd/products/orders
+https://jason.com.bd/products/checkout
+https://jason.com.bd/*/products/account
+https://jason.com.bd/*/products/orders
+https://jason.com.bd/*/products/checkout
+https://jason.com.bd/collections/account
+https://jason.com.bd/collections/orders
+https://jason.com.bd/collections/checkout
+https://jason.com.bd/*/collections/account
+https://jason.com.bd/*/collections/orders
+https://jason.com.bd/*/collections/checkout
+https://jason.com.bd/pages/checkout
+https://jason.com.bd/*/pages/checkout
+https://jason.com.bd/blogs/*account
+https://jason.com.bd/blogs/*orders
+https://jason.com.bd/blogs/*checkout
+https://jason.com.bd/*/blogs/*account
+https://jason.com.bd/*/blogs/*orders
+https://jason.com.bd/*/blogs/*checkout
+https://jason.com.bd/admin
+https://jason.com.bd/cart/
+https://jason.com.bd/*/cart/
+https://jason.com.bd/checkout
+https://jason.com.bd/*/checkout
+https://jason.com.bd/checkouts/
+https://jason.com.bd/*/checkouts/
+https://jason.com.bd/orders
+https://jason.com.bd/*/orders
+https://jason.com.bd/account/login
+https://jason.com.bd/*/account/login
+https://jason.com.bd/account
+https://jason.com.bd/*/account
+https://jason.com.bd/82542723296
+https://jason.com.bd/cdn/wpm/*.js
+https://jason.com.bd/services
+https://jason.com.bd/sf_*
+https://jason.com.bd/.well-known/shopify/monorail
+https://jason.com.bd/cart.js
+https://jason.com.bd/*/cart.js
+https://jason.com.bd/recommendations/products
+https://jason.com.bd/*/recommendations/products
+https://jason.com.bd/collections/*sort_by*
+https://jason.com.bd/*/collections/*sort_by*
+https://jason.com.bd/collections/*+*
+https://jason.com.bd/collections/*%2B*
+https://jason.com.bd/collections/*%2b*
+https://jason.com.bd/*/collections/*+*
+https://jason.com.bd/*/collections/*%2B*
+https://jason.com.bd/*/collections/*%2b*
+https://jason.com.bd/collections/*filter*&*filter*
+https://jason.com.bd/*/collections/*filter*&*filter*
+https://jason.com.bd/blogs/*+*
+https://jason.com.bd/blogs/*%2B*
+https://jason.com.bd/blogs/*%2b*
+https://jason.com.bd/*/blogs/*+*
+https://jason.com.bd/*/blogs/*%2B*
+https://jason.com.bd/*/blogs/*%2b*
+https://jason.com.bd/*?*ls=*&ls=*
+https://jason.com.bd/*?*ls%3*ls%3*
+https://jason.com.bd/*?*oseid=*
+https://jason.com.bd/*?*preview_theme_id=*
+https://jason.com.bd/*?*preview_script_id=*
+https://jason.com.bd/products/
+https://jason.com.bd/*/products/
+https://jason.com.bd/collections/
+https://jason.com.bd/*/collections/
+https://jason.com.bd/pages/
+https://jason.com.bd/*/pages/
+https://jason.com.bd/blogs/
+https://jason.com.bd/*/blogs/
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/component-cart-quantity-selector.js?v=168493463479860323171793883863
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+https://jason.com.bd/cart
+https://jason.com.bd/cdn/shop/t/4/assets/utilities.js?v=146389619279146486931793883863
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+https://jason.com.bd/cdn/shop/t/4/assets/section-renderer.js?v=165897709872489896681793883863
+https://jason.com.bd/.well-known/ucp
+https://jason.com.bd/customer_authentication/redirect?locale=en&region_country=BD
+https://jason.com.bd/cdn/shop/t/4/assets/scrolling.js?v=150624857339144090701793883863
+https://jason.com.bd/cdn/shop/t/4/assets/section-hydration.js?v=108434990705342316311793883863
+https://jason.com.bd/cdn/shop/t/4/assets/component.js?v=175690430936884589731793883863
+https://jason.com.bd/cdn/shop/t/4/assets/focus.js?v=60436577539430446401793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/volume-pricing.js?v=15442793518842484731793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/quick-add.js?v=167901185833023072821794788192
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/rte-formatter.js?v=40306132146590816021793883863
+[url] - [code-200] - https://jason.com.bd/checkouts/internal/preloads.js?locale=en-BD
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/gift-card-recipient-form.js?v=170482155849799299241793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/header-actions.js?v=157135685635924702181793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/product-price.js?v=179333985604099329921793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/auto-close-details.js?v=58350291535404441581793883863
+https://jason.com.bd/cdn/shop/t/4/assets/events.js?v=164878410936539277451793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/page-view-event.js?v=12823247316348680231793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/component-cart-items.js?v=127832818749408924831793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/product-inventory.js?v=7173209571153411411793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/overflow-list.js?v=46858356770684902511793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/product-sku.js?v=28741104639155857071793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/header.js?v=146686092481561649561793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/variant-picker.js?v=129568775235719593381794788192
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/floating-panel.js?v=151277338116891310371793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/dialog.js?v=63938224858955938561793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/video-background.js?v=25237992823806706551793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/fly-to-cart.js?v=48483246440248933081793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/cart-icon.js?v=161134087893342399831793883863
+https://jason.com.bd/cdn/shop/t/4/assets/recently-viewed-products.js?v=94729125001750262651793883863
+https://jason.com.bd/cdn/shop/t/4/assets/morph.js?v=163551064521986254391793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/component-quantity-selector.js?v=125177944711255157891793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/header-drawer.js?v=121243031541024704371793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/accordion-custom.js?v=105323356731531709191793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/media-gallery.js?v=154207211298275592001793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/volume-pricing-info.js?v=150538418000149674651793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/layered-slideshow.js?v=138774518814230246261793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/price-per-item.js?v=10699834226661578971793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/cart-drawer.js?v=129123240733586304381793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/media.js?v=147729010330982515121793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/predictive-search.js?v=15475842567255168871793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/product-form.js?v=182322005050512164671793883863
+[url] - [code-200] - https://cdn.shopify.com/storefront/web-components/account.js
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/theme-drawer.js?v=50597297055209832711793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/product-card.js?v=80689566448612614681793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/standard-actions-override.js?v=171683365447094389611793883863
+
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/header-menu.js?v=180055770396888081091793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/slideshow.js?v=139426550682216308701793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/cart-discount.js?v=131878396574145547181793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/show-more.js?v=94563802205717136101793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shop/t/4/assets/anchored-popover.js?v=41103074827070742301793883863
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.Ci4ep96d.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.fUScGZgX.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.DTfvKb6C.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.CxVpMHXs.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.CyNTDs-P.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DuWbmFMd.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.DyY3XXAb.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/9a493f3d-legacy.CuXMJjQB.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/2b0d1656-legacy.pYfaCa9p.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.CZP9MWpN.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.CcqQ4wXR.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.BKjP5Ise.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/62a11d3e-legacy.COFbKo7Y.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.DfxanZ0r.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/0d85278a-legacy.BTJCAVkt.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.CSkuPz_q.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e-legacy.DioLurBT.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.BkO-8_SZ.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/e1177f6f-legacy.D81-JJJG.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.CQ-0-A02.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.B2ptyi47.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.D4yjCGxE.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.fd42xxex.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/4205169c-legacy.BWIlGYQ3.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.DTz6gl9C.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/2bce9289-legacy.DPQEtafQ.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DhyO1ON3.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/e6980119-legacy.CayA0os0.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.D5g6e-RU.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.FrIm_xMC.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/0be192b6-legacy.BGHQDRls.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BlA5q2iI.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DKlBiMH9.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.Se3hy2Za.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.tBj_3s1Z.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.BpKQM8Jz.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.DwDget8a.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.DSovUlyf.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.CsF9kXBi.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.Dr7ZBkFl.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.DSoNW7N1.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.DbTXgsUn.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/53e8828a-legacy.BD8ffwAP.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.7jIsX8gS.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.BwOZIP_Y.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.C5x4h9IG.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.BfY3QK86.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.CUc-oxNv.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy._yemu6uL.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.Dsn6N4k4.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.tWCCWfyv.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.BOkrTMfh.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.DEbunL_o.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.fK8RVMjj.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.CyUoi6ZS.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.Ddf9My6a.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.C_IznOmQ.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.CuJFrMlv.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.tKeO30nV.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.Bn5kToSm.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.DfWtIb09.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.BRMm6Wc_.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.DIEaBfwS.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0-legacy.PX5hHyxr.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/64c3067d-legacy.DgcXwwcS.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/dfb65aab-legacy.CPy0KK4P.js
+[url] - [code-200] - https://jason.com.bd/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js

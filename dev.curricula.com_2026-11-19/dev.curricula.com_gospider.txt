@@ -1,0 +1,9 @@
+https://dev.curricula.com/
+https://dev.curricula.com
+[url] - [code-200] - https://d2v8pn2kg220hg.cloudfront.net/57e0ff8e-0245-4c2c-b2b3-d4add56adcc6/build/assets/laravel-tel-input-6CYFkiFI.js
+https://dev.curricula.com/login
+[url] - [code-200] - https://d2v8pn2kg220hg.cloudfront.net/57e0ff8e-0245-4c2c-b2b3-d4add56adcc6/build/assets/app-VkOlKa1p.js
+https://dev.curricula.com/integrations/google/authorize-sso
+https://dev.curricula.com/password/reset
+https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=9952e961-ec88-4b1f-b667-7377e61571dc&redirect_uri=https%3A%2F%2Fdev.curricula.com%2Foauth%2Fsso%2Fcallbacks%2Fmicrosoft&prompt=select_account&response_type=code&scope=openid+email+profile&state=%7B%22flow%22%3A%22learner%22%2C%22group_code%22%3Anull%7D
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

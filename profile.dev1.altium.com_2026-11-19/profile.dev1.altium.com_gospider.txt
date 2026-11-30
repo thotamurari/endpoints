@@ -1,0 +1,12 @@
+https://profile.dev1.altium.com
+[url] - [code-200] - https://profile.dev1.altium.com/global/common.js?5a126041fd8efdc17cc0
+[url] - [code-200] - https://profile.dev1.altium.com/user-profile/index.js?5a126041fd8efdc17cc0
+
+https://profile.dev1.altium.com/global/application/json
+https://profile.dev1.altium.com/global/application/x-www-form-urlencoded
+https://profile.dev1.altium.com/global/multipart/form-data
+https://profile.dev1.altium.com/pinia.action
+https://profile.dev1.altium.com/application/x-www-form-urlencoded
+https://profile.dev1.altium.com/global/pinia.action
+https://profile.dev1.altium.com/application/json
+https://profile.dev1.altium.com/multipart/form-data

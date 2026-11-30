@@ -1,0 +1,5 @@
+https://sarphati-vouchers.acc.amsterdam.nl
+[url] - [code-200] - https://sarphati-vouchers.acc.amsterdam.nl/static/admin/js/theme.js
+https://sarphati-vouchers.acc.amsterdam.nl/
+https://login.microsoftonline.com/72fca1b1-2c2e-4376-a445-294d80196804/oauth2/v2.0/authorize?response_type=code&scope=openid+email&client_id=322c6e4c-eed0-4866-a1b2-a2ae3eb2fbaa&redirect_uri=https%3A%2F%2Fsarphati-vouchers.acc.amsterdam.nl%2Foidc%2Fcallback%2F&state=QOT4CYrbSixvRUlChwSfii9Qhk59RxWP&nonce=1q9ggilOk6Yk4h3tjCfCh5u75FiDbx16
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

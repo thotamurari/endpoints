@@ -1,0 +1,30 @@
+https://api.cyberchimps.com
+https://api.cyberchimps.com/
+https://api.cyberchimps.com/index.php?rest_route=/
+https://api.cyberchimps.com/xmlrpc.php?rsd
+https://api.cyberchimps.com/?feed=rss2
+[url] - [code-200] - https://api.cyberchimps.com/wp-content/themes/kadence/assets/js/navigation.min.js?ver=1.1.49
+https://api.cyberchimps.com/?page_id=2
+https://api.cyberchimps.com/?p=1
+https://api.cyberchimps.com/?feed=comments-rss2
+https://api.cyberchimps.com/?cat=1
+https://api.cyberchimps.com/xmlrpc.php
+https://api.cyberchimps.com/index.php?rest_route=/wp/v2/pages/2
+[url] - [code-200] - https://api.cyberchimps.com/wp-content/themes/kadence/assets/js/splide-init.min.js?ver=1.1.49
+https://api.cyberchimps.com/index.php?rest_route=/wp/v2/categories/1
+https://api.cyberchimps.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fapi.cyberchimps.com%2F%3Fpage_id%3D2&format=xml
+https://api.cyberchimps.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fapi.cyberchimps.com%2F%3Fp%3D1
+[url] - [code-200] - https://api.cyberchimps.com/wp-includes/js/comment-reply.min.js?ver=6.7.2
+https://api.cyberchimps.com/wp-admin/
+https://api.cyberchimps.com/?feed=rss2&page_id=2
+https://api.cyberchimps.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fapi.cyberchimps.com%2F%3Fp%3D1&format=xml
+https://api.cyberchimps.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fapi.cyberchimps.com%2F%3Fpage_id%3D2
+https://api.cyberchimps.com/?p=1&replytocom=1
+https://api.cyberchimps.com/?feed=rss2&p=1
+https://api.cyberchimps.com/?feed=rss2&cat=1
+[url] - [code-200] - https://api.cyberchimps.com/wp-content/themes/kadence/assets/js/splide.min.js?ver=1.1.49
+https://api.cyberchimps.com/index.php?rest_route=/wp/v2/posts/1
+[url] - [code-200] - https://api.cyberchimps.com/wp-includes/js/comment-reply.js?ver=6.7.2
+
+https://api.cyberchimps.com/wp-content/themes/kadence/assets/js/text/html/
+https://api.cyberchimps.com/text/html/

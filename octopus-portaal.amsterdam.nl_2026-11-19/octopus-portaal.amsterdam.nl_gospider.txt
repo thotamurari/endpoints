@@ -1,0 +1,18 @@
+https://octopus-portaal.amsterdam.nl
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/main-es5.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/runtime-es2015.js
+https://octopus-portaal.amsterdam.nl/
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/main-es2015.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/polyfills-es2015.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/scripts.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/runtime-es5.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/polyfills-es5.js
+
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/-es2015.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/-es5.js
+https://octopus-portaal.amsterdam.nl/image/x-icon
+https://octopus-portaal.amsterdam.nl/text/javascript
+[url] - [code-200] - https://js.monitor.azure.com/scripts/a/ai.0.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/vendor-es2015.js
+[url] - [code-200] - https://octopus-portaal.amsterdam.nl/vendor-es5.js
+https://octopus-portaal.amsterdam.nl/text/xml

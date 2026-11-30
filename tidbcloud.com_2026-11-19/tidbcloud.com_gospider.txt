@@ -1,0 +1,112 @@
+https://tidbcloud.com/$
+https://tidbcloud.com/free-trial
+https://tidbcloud.com/favicon.ico
+https://tidbcloud.com/
+https://tidbcloud.com
+https://tidbcloud.com/manifest.json
+[url] - [code-200] - https://tidbcloud.com/gtag.js?id=G-S1MXFRQBKY
+[url] - [code-200] - https://tidbcloud.com/static/js/index.955f0bc0.js
+[url] - [code-200] - https://tidbcloud.com/static/js/vendors.24ac6ca6.js
+
+[url] - [code-200] - https://tidbcloud.com/gtm.js
+[url] - [code-200] - https://www.google-analytics.com/analytics.js
+[url] - [code-200] - https://tidbcloud.com/pagead/conversion_async.js
+https://tidbcloud.com/pagead/landing?
+https://tidbcloud.com/text/javascript
+https://tidbcloud.com/gtag/js?id=
+[url] - [code-200] - https://tidbcloud.com/analytics.js
+[url] - [code-200] - https://tidbcloud.com/ec.js
+https://tidbcloud.com/auth_redirect
+https://tidbcloud.com/text/css
+https://tidbcloud.com/signup
+https://tidbcloud.com/.netlify/scripts/rum
+[url] - [code-200] - https://tidbcloud.com/pagead/gtm.js
+[url] - [code-200] - https://snap.licdn.com/li.lms-analytics/insight.min.js
+https://tidbcloud.com/pagead/text/css
+https://tidbcloud.com/pagead/text/javascript
+https://tidbcloud.com/tidbs/:id/changefeed/:changefeedId
+https://tidbcloud.com/enterprise/signin
+https://tidbcloud.com/clusters
+https://tidbcloud.com/tidbs/new
+https://tidbcloud.com/org-settings
+https://tidbcloud.com/project
+https://tidbcloud.com/tidbs/:id/data-pipeline/create
+https://tidbcloud.com/tidbs/:id/slow-query/detail
+https://tidbcloud.com/tidbs
+https://tidbcloud.com/tidbs/:id/networking
+https://tidbcloud.com/tidbs/:id/data-migration/create
+https://tidbcloud.com/tidbs/:id/edit-spendlimit
+https://tidbcloud.com/tidbs/:id/diagnosis/sql-repository/detail
+https://tidbcloud.com/tidbs/:id/alert-subscription
+https://tidbcloud.com/tidbs/:id/security
+https://tidbcloud.com/tidbs/recycle-bin/:id/restore
+https://tidbcloud.com/tidbs/:id/imports
+https://tidbcloud.com/tidbs/:id/diagnosis/sql-statement-v2
+https://tidbcloud.com/tidbs/:id/diagnosis
+https://tidbcloud.com/tidbs/:id/imports/create-import
+https://www.gs.us-west-2.aws.observability.tidbcloud.com/api/v1
+https://tidbcloud.com/tidbs/:id/restore
+https://tidbcloud.com/tidbs/:id/sql-users
+https://tidbcloud.com/tidbs/:id/diagnosis/sql-repository
+https://tidbcloud.com/tidbs/:id/exports/create
+https://tidbcloud.com/tidbs/recycle-bin
+https://tidbcloud.com/tidbs/:id/backup/restore
+https://tidbcloud.com/tidbs/:id/data-pipeline
+https://tidbcloud.com/tidbs/:id/diagnosis/sql-statement/detail
+https://tidbcloud.com/tidbs/project-migration
+https://tidbcloud.com/tidbs/:id/changefeed/edit-changefeed
+https://tidbcloud.com/tidbs/:id/data-pipeline/:pipelineId
+https://tidbcloud.com/tidbs/:id/backups
+https://tidbcloud.com/tidbs/:id/sqleditor
+https://tidbcloud.com/tidbs/:id/diagnosis/slow-query/detail
+https://tidbcloud.com/tidbs/:id/data-migration
+https://tidbcloud.com/tidbs/:id/sql-statement/detail
+https://tidbcloud.com/tidbs/:id/edit-capacity
+https://tidbcloud.com/tidbs/:id/changefeed/create-changefeed
+https://tidbcloud.com/tidbs/:id/diagnosis/index-advisor
+https://tidbcloud.com/tidbs/:id/integration
+https://tidbcloud.com/clusters/:id/changefeed/:changefeedId
+https://tidbcloud.com/clusters/:id/integration
+https://tidbcloud.com/tidbs/:id/monitoring
+https://tidbcloud.com/tidbs/:id/aws-bedrock
+https://tidbcloud.com/tidbs/:id/backup
+https://tidbcloud.com/clusters/:id/diagnosis/sql-statement-v2
+https://tidbcloud.com/tidbs/:id/slow-query
+https://tidbcloud.com/tidbs/:id/sql-statement
+https://tidbcloud.com/org-settings/projects
+https://tidbcloud.com/tidbs/:id/branches
+https://tidbcloud.com/tidbs/:id/diagnosis/key-viz
+https://tidbcloud.com/tidbs/:id/overview
+https://tidbcloud.com/tidbs/:id/integrations
+https://tidbcloud.com/tidbs/restore-from-cloud-storage
+https://tidbcloud.com/tidbs/:id/changefeed/edit
+https://tidbcloud.com/tidbs/:id/imports/:importId
+https://tidbcloud.com/tidbs/:id/exports
+https://tidbcloud.com/tidbs/:id/events
+https://tidbcloud.com/tidbs/:id/sql-statement-v2
+https://tidbcloud.com/tidbs/:id/diagnosis/slow-query
+https://tidbcloud.com/clusters/:id/branches
+https://tidbcloud.com/tidbs/:id/data-import
+https://tidbcloud.com/tidbs/:id/backup/export
+https://tidbcloud.com/tidbs/:id
+https://tidbcloud.com/tidbs/:id/changefeed/create
+https://tidbcloud.com/tidbs/:id/data-migration/:jobId
+https://tidbcloud.com/tidbs/:id/data-pipeline/:pipelineId/edit
+https://tidbcloud.com/tidbs/:id/modifying
+https://tidbcloud.com/tidbs/:id/changefeed
+https://tidbcloud.com/tidbs/restore-from-another-plan
+https://tidbcloud.com/clusters/:id/overview
+https://tidbcloud.com/tidbs/:id/top-ru
+https://tidbcloud.com/tidbs/:id/nodes
+https://tidbcloud.com/tidbs/:id/metrics
+https://tidbcloud.com/tidbs/:id/calibrate_resource
+https://tidbcloud.com/tidbs/:id/audit-log
+https://tidbcloud.com/tidbs/:id/exports/create-export
+https://tidbcloud.com/tidbs/:id/alerts/rules
+https://tidbcloud.com/tidbs/:id/diagnosis/sql-statement
+https://tidbcloud.com/clusters/:id/sqleditor
+https://tidbcloud.com/tidbs/:id/alerts
+https://tidbcloud.com/clusters/:id/edit-capacity
+https://external-customer.prod.investibook.tidbcloud.com/
+https://tidbcloud.com/clusters/:id/edit-spendlimit
+https://tidbcloud.com/clusters/:id/modifying

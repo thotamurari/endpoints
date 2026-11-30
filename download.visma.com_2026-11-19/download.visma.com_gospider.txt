@@ -1,0 +1,21 @@
+https://download.visma.com/Account/Login?ReturnUrl=%2F
+[url] - [code-200] - https://download.visma.com/js/site.js?v=0ANrW09VsgugMs2mjvn-OxRyw7PlqhBLt49tHS6l_90
+[url] - [code-200] - https://download.visma.com/lib/jquery.easing-1.4.2/jquery.easing.min.js
+[url] - [code-200] - https://download.visma.com/lib/bootstrap5-toggle/js/bootstrap5-toggle.jquery.js
+[url] - [code-200] - https://download.visma.com/lib/bootstrap537/dist/js/bootstrap.bundle.min.js
+https://download.visma.com/Account/Login?ReturnUrl=%2FHome%2FIndex
+[url] - [code-200] - https://download.visma.com/lib/jquery-ajax-unobtrusive/dist/jquery.unobtrusive-ajax.min.js
+[url] - [code-200] - https://download.visma.com/lib/jquery.easing-1.4.2/jquery.easing.js
+[url] - [code-200] - https://download.visma.com/lib/bootstrap5-toggle/js/bootstrap5-toggle.jquery.min.js
+[url] - [code-200] - https://download.visma.com/lib/jquery-ajax-unobtrusive/dist/jquery.unobtrusive-ajax.js
+[url] - [code-200] - https://download.visma.com/lib/jquery/dist/jquery.min.js
+[url] - [code-200] - https://download.visma.com/lib/jquery/dist/jquery.js
+
+[url] - [code-200] - https://download.visma.com/lib/bootstrap537/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://download.visma.com/lib/fontawesome/js/all.min.js?v=aGdNuM88_IcDaYzzasR0KFA8v9Iq9p3PeyAlIJpnpHU
+[url] - [code-200] - https://download.visma.com/lib/fontawesome/js/all.js?v=aGdNuM88_IcDaYzzasR0KFA8v9Iq9p3PeyAlIJpnpHU
+https://download.visma.com/Notification/UnSubscribe
+https://download.visma.com/Account/Login?ReturnUrl=%2FSearch%3FQuery%3D
+https://download.visma.com/Download/ToggleAdminToolbar
+https://download.visma.com/Notification/RetriveUnseenNotifications
+https://download.visma.com/Notification/RetriveNotifications

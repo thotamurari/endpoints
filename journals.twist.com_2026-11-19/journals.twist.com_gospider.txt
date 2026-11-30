@@ -1,0 +1,64 @@
+https://journals.twist.com/index.html
+https://journals.twist.com/a/
+https://journals.twist.com/j/
+https://journals.twist.com/_j
+https://journals.twist.com/admin
+https://journals.twist.com/join
+https://journals.twist.com/joined
+https://journals.twist.com/token_redirect
+https://journals.twist.com/google_register_redirect
+https://journals.twist.com/google_redirect
+https://journals.twist.com/google_register
+https://journals.twist.com/api
+https://journals.twist.com/app
+https://journals.twist.com
+https://journals.twist.com/login?lang=en
+https://journals.twist.com/home
+[url] - [code-200] - https://journals.twist.com/_next/static/E-53_lOSDEgsGxBRDKVGw/_buildManifest.js
+[url] - [code-200] - https://journals.twist.com/_next/static/E-53_lOSDEgsGxBRDKVGw/_ssgManifest.js
+https://journals.twist.com/async
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/main-f0736608300831cb.js
+https://journals.twist.com/help
+https://journals.twist.com/remote-work-guides
+https://journals.twist.com/help/articles/download-twist-OEgZFaqN?lang=en
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/pages/index-eb3304eac8ef9bb0.js
+https://journals.twist.com/customer-stories
+https://journals.twist.com/pricing
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/1695-18e10eec7f8e67b0.js
+https://journals.twist.com/security
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://journals.twist.com/integrations
+https://journals.twist.com/slack-alternative
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/framework-6c17f08e07d1abc4.js
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/4801-f84f10cb415fdd10.js
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/webpack-70b903073f431ecb.js
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/1382-131f67920022f756.js
+
+https://journals.twist.com/user-flags
+https://journals.twist.com/:nextInternalLocale/api/:path*
+https://journals.twist.com/_next/
+https://journals.twist.com/:nextInternalLocale/api/remote-work-guides
+https://journals.twist.com/:nextInternalLocale/api/ping
+https://journals.twist.com/:nextInternalLocale/:path*
+https://journals.twist.com/404
+https://journals.twist.com/help/contact/[topic]
+https://journals.twist.com/help/contact/login
+https://journals.twist.com/help/contact/requests/[id]
+https://journals.twist.com/help/contact
+https://journals.twist.com/static/chunks/
+https://journals.twist.com/_error
+https://journals.twist.com/help/contact/requests
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/pages/_app-d2cc08a538c0d70b.js
+https://journals.twist.com/help/preview
+https://journals.twist.com/_next/static/chunks/static/chunks/
+https://journals.twist.com/_app
+https://journals.twist.com/help/articles/[slug]
+[url] - [code-200] - https://journals.twist.com/_next/static/chunks/pages/user-flags-3c11afe695e32b32.js
+https://journals.twist.com/500
+https://journals.twist.com/:nextInternalLocale
+https://journals.twist.com/sitemap
+https://journals.twist.com/home#featureSection
+https://journals.twist.com/help/articles/download-twist-OEgZFaqN
+https://journals.twist.com/home#benefitsSection
+https://journals.twist.com/help/search
+https://journals.twist.com/help/categories/[...slug]

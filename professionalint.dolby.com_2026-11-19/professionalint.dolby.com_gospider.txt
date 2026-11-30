@@ -1,0 +1,29 @@
+https://professionalint.dolby.com/
+https://professionalint.dolby.com/quality-assurance/catchall/Tab2name/
+https://professionalint.dolby.com/quality-assurance/catchall/video/
+https://professionalint.dolby.com/quality-assurance/catchall/VideoGallery/
+https://professionalint.dolby.com/quality-assurance/catchall/Tab5/
+https://professionalint.dolby.com/quality-assurance/catchall/tab6/
+https://professionalint.dolby.com/quality-assurance/catchall/Tab7/
+https://professionalint.dolby.com/quality-assurance/catchall/tab8/
+https://professionalint.dolby.com/quality-assurance/catchall/tab9/
+https://professionalint.dolby.com/quality-assurance/catchall/tab10/
+https://professionalint.dolby.com/quality-assurance/catchall/tab11/
+https://professionalint.dolby.com/quality-assurance/catchall/tab12/
+https://professionalint.dolby.com/de/product/professional-broadcast-products/
+https://professionalint.dolby.com/product/broadcast/
+https://professionalint.dolby.com/product/broadcast/vm600/
+https://professionalint.dolby.com/product/broadcast/dp591/
+https://professionalint.dolby.com/product/broadcast/dp590/
+https://professionalint.dolby.com/product/broadcast/dolby-media-producer-suite/
+https://professionalint.dolby.com/product/broadcast/dolby-professional-reference-decoder-dp580/
+https://professionalint.dolby.com/quality-assurance/catchall/
+https://professionalint.dolby.com/en-gb/quality-assurance/catchall/
+https://login.optimizely.com/oauth2/default/v1/authorize?client_id=0oa7aok48vCD7eir8697&redirect_uri=https%3A%2F%2Fprofessionalint.dolby.com%2Fsignin-oid&response_type=code&scope=openid%20profile%20email%20offline_access%20idx_instancepermissions&code_challenge=5OcspIZfvjwMRzLB5ZUkmO3hY1SLpyLcp0q_nsORlRM&code_challenge_method=S256&response_mode=form_post&nonce=639307069972241539.NWRhZjhlM2QtNmFkZS00NTE5LWFjZTEtNDQwMDlkOWU4ZGFlMDRkZjM5ZGQtOGJkMi00NzhkLWJmZDUtMzg3YmRlOGIyZjA5&state=CfDJ8K610h75MLRLkR3T_H6E7fBWP-38BeMQj7wAW-z4-TnjS9zf5d4medNKx-EvZNweivD60tiJq77QG6XKZwHAzFPFLkmfKBVpke7wwTkvYMSlL1q-zlgZQ2JOyaOG04vxLO0D4wfOeSfNCAzbuJheGmZpoSdflFcWpWcushgbOd4hrdGrnkrwYBTzBqCUMK6W2K5MkUYZG6FQ81wVQcLsCMOFOlaSmDPHRKfB6V7uNdtmB8SNZqrSKXSnDqMni7a-7liDd0s6V83lZS4CW2D0-iaWxtSxDrz-d3r-_7-Sks26tquQyVUHxSJdVZkJCqPhLiB6JFhoMft43ZJFIWD0eAnM6rSiwCK4ZGQ5rYvba7f_SjPWrYYo2rzkYu22hxOxaA&x-client-SKU=ID_NET8_0&x-client-ver=8.3.0.0
+https://login.optimizely.com/oauth2/default/v1/authorize?client_id=0oa7aok48vCD7eir8697&redirect_uri=https%3A%2F%2Fprofessionalint.dolby.com%2Fsignin-oid&response_type=code&scope=openid%20profile%20email%20offline_access%20idx_instancepermissions&code_challenge=dChf_GpPiVMiewd0zL_oX63ZkACgpYKDXUZe-5qDNZc&code_challenge_method=S256&response_mode=form_post&nonce=639307069983449463.Y2E0Y2E2M2UtOTUyMi00YzBkLThkMGUtZTQ0NDdjOGFkZTU1NTI5MmI1MDktNzdlOS00NjlkLWE1YTgtYWE0NzNiNDg5MWQ1&state=CfDJ8K610h75MLRLkR3T_H6E7fCIhu4o4XZOR11IXTAWIG8QcRJRmVjNir4rTwKTKzEg7wm1MXUniQ_vaQYW-KP3R8HxJcgUSdW6ZbL_rJ3wMjrOqrxw8WZH2VPnrS3prBVAnFfeBSzjlEsSl2VZSMqrzmcwOZMsGuBFOzA4bhsrZNeI2vvW34ZA1pe_k9r3-7pppaxIcAtiac3jXzFZHDWGJCBXdrG7BMo-hw48UEvCTz9bjemH8rbiJYnQxZYtHovtsGUJVDNmy2GAHSagkcSO6wHXrs_loXqHa5JZ7_x-2xaqa9i9wvHr2zYMfGbt1LS9d7z2VssbkYLMnAPgEKn8GmFy50nLwMB06ATkSYd_eyWniuYEJ4ADlr2mP9HLa6OMjg&x-client-SKU=ID_NET8_0&x-client-ver=8.3.0.0
+[url] - [code-200] - https://cdn.optimizely.com/datafiles/STSnmoXKhZyrkAwDcsyBq.json/tag.js
+[url] - [code-200] - https://common.optimizely.com/components/web-components.js
+[url] - [code-200] - https://unpkg.com/@optimizely/optimizely-sdk@5.3.5/dist/optimizely.browser.umd.min.js
+[url] - [code-200] - https://cdn.optimizely.com/public/5935064/s/app_signin.js
+[url] - [code-200] - https://unpkg.com/@optimizely/optimizely-sdk@5.3.5/dist/optimizely.browser.umd.js
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js

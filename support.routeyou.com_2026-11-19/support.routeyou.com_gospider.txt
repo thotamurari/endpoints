@@ -1,0 +1,94 @@
+https://support.routeyou.com
+https://support.routeyou.com/children
+https://support.routeyou.com/groups
+https://support.routeyou.com/organizations
+https://support.routeyou.com/requests
+https://support.routeyou.com/registration
+https://support.routeyou.com/plans
+https://support.routeyou.com/accounts
+https://support.routeyou.com/account
+https://support.routeyou.com/proxy
+https://support.routeyou.com/rules
+https://support.routeyou.com/tags
+https://support.routeyou.com/ticket_fields
+https://support.routeyou.com/reports
+https://support.routeyou.com/search
+https://support.routeyou.com/slas
+https://support.routeyou.com/integrations
+https://support.routeyou.com/users
+https://support.routeyou.com/suspended_tickets
+https://support.routeyou.com/events
+https://support.routeyou.com/console
+https://support.routeyou.com/requests/*/satisfaction/
+https://support.routeyou.com/hc/activity
+https://support.routeyou.com/hc/change_language/
+https://support.routeyou.com/hc/communities/public/topics/*?*filter=
+https://support.routeyou.com/hc/communities/public/questions$
+https://support.routeyou.com/hc/communities/public/questions?*filter=
+https://support.routeyou.com/hc/communities/public/questions/unanswered
+https://support.routeyou.com/hc/*/signin
+https://support.routeyou.com/hc/requests/
+https://support.routeyou.com/hc/*/requests/
+https://support.routeyou.com/hc/*/requests/new
+https://support.routeyou.com/hc/*/search
+https://support.routeyou.com/api/v2/help_center/*/articles/*/stats/view
+https://support.routeyou.com/api/v2/help_center/community/posts/*/stats/view
+https://support.routeyou.com/access/normal
+https://support.routeyou.com/access/sso_bypass
+https://support.routeyou.com/access/unauthenticated
+https://support.routeyou.com/theming
+https://support.routeyou.com/knowledge
+https://support.routeyou.com/access/
+https://support.routeyou.com/auth/
+https://support.routeyou.com/cdn-cgi/
+https://support.routeyou.com/tickets
+https://support.routeyou.com/agent/admin/ticket_fields
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Ftags&role=end_user
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Forganizations&role=end_user
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Freports&role=agent
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Frules&role=end_user
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Ftickets&role=agent
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Fsuspended_tickets&role=end_user
+https://support.routeyou.com/auth/v3/signin?role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.routeyou.com/hc
+https://support.routeyou.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.routeyou.com%2Fusers&role=end_user
+https://support.routeyou.com/hc/favicon
+https://support.routeyou.com/auth/v3/signin?brand_id=114094939834&return_to=https%3A%2F%2Fsupport.routeyou.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+https://support.routeyou.com/auth/v3/register?brand_id=114094939834&return_to=null&locale=nl
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://support.routeyou.com/auth/v3/password/forgot?brand_id=114094939834&return_to=https%253A%252F%252Fsupport.routeyou.com%252Freports%253Fbrand_id%253D114094939834&locale=nl
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+https://support.routeyou.com/auth/v3/password/forgot?brand_id=114094939834&return_to=https%253A%252F%252Fsupport.routeyou.com%252Ftickets%253Fbrand_id%253D114094939834&locale=nl
+https://support.routeyou.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.routeyou.com/auth/v3/_next/
+https://support.routeyou.com/mobile/redirect
+https://support.routeyou.com/auth/v3/_next/image
+[url] - [code-200] - https://support.routeyou.com/api/v2/users/me.json
+https://support.routeyou.com/auth/v3/api/v1/login/magic
+https://support.routeyou.com/auth/v3/signin
+https://support.routeyou.com/auth/v3/password/forgot
+https://support.routeyou.com/access/login
+[url] - [code-200] - https://support.routeyou.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://support.routeyou.com/mobile/switcher?is_mobile=false
+https://support.routeyou.com/
+https://support.routeyou.com/_next/image
+https://support.routeyou.com/404
+https://support.routeyou.com/auth/v3/register
+https://support.routeyou.com/auth/v3/api/v1/password/forgot
+https://support.routeyou.com/500
+https://support.routeyou.com/password/validate_password
+https://support.routeyou.com/#?

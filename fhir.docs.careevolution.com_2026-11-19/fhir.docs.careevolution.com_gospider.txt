@@ -1,0 +1,125 @@
+https://fhir.docs.careevolution.com/*?*
+https://fhir.docs.careevolution.com
+https://fhir.docs.careevolution.com/
+https://fhir.docs.careevolution.com/interface/
+[url] - [code-200] - https://fhir.docs.careevolution.com/assets/scripts/google_tag_manager.js
+
+https://fhir.docs.careevolution.com/overview/examples/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.js
+https://fhir.docs.careevolution.com/help.html
+[url] - [code-200] - https://fhir.docs.careevolution.com/assets/scripts/copy_code.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.js
+[url] - [code-200] - https://fhir.docs.careevolution.com/assets/scripts/scroll_follow.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js
+[url] - [code-200] - https://cdn.careevolution.com/consent-banner/setDefaultGtagConsent.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js
+https://fhir.docs.careevolution.com/interface
+https://fhir.docs.careevolution.com/overview/tutorials/
+[url] - [code-200] - https://fhir.docs.careevolution.com/assets/scripts/collapse_toggle.js
+https://fhir.docs.careevolution.com/overview/
+https://fhir.docs.careevolution.com/assets/images/CareEvolution%20FHIR%20API%20Terms%20Of%20Use.pdf
+https://fhir.docs.careevolution.com/overview/usecases/
+[url] - [code-200] - https://cdn.careevolution.com/consent-banner/addConsentBanner.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.js
+[url] - [code-200] - https://fhir.docs.careevolution.com/assets/scripts/lightslider.min.js
+[url] - [code-200] - https://kit.fontawesome.com/16d8270eed.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.min.js
+https://fhir.docs.careevolution.com/overview/tutorials/explore.html
+https://fhir.docs.careevolution.com/changes/
+https://fhir.docs.careevolution.com/overview/examples/csharp_client.html
+https://fhir.docs.careevolution.com/overview/examples/sitespecific.html
+https://fhir.docs.careevolution.com/interface/stu3
+https://fhir.docs.careevolution.com/interface/dstu2
+https://fhir.docs.careevolution.com/interface/r4
+https://fhir.docs.careevolution.com/overview/tutorials/next-steps.html
+https://fhir.docs.careevolution.com/overview/tutorials/endpoints.html
+https://fhir.docs.careevolution.com/overview/tutorials/access.html
+https://fhir.docs.careevolution.com/overview/examples/postman.html
+https://fhir.docs.careevolution.com/overview/terms_of_use.html
+https://fhir.docs.careevolution.com/overview/tutorials/authentication.html
+https://fhir.docs.careevolution.com/overview/tutorials/mapping.html
+https://fhir.docs.careevolution.com/overview/tutorials/resources.html
+https://fhir.docs.careevolution.com/overview/tutorials/index.html
+https://fhir.docs.careevolution.com/overview/tutorials/requests.html
+https://fhir.docs.careevolution.com/overview/tutorials/responses.html
+https://fhir.docs.careevolution.com/overview/tutorials/postdata.html
+https://fhir.docs.careevolution.com/overview/usecases/visits.html
+https://fhir.docs.careevolution.com/overview/usecases/dischargesummary.html
+https://fhir.docs.careevolution.com/overview/usecases/providerlist.html
+https://fhir.docs.careevolution.com/overview/usecases/medlist.html
+https://fhir.docs.careevolution.com/overview/tutorials/error_handling.html
+https://fhir.docs.careevolution.com/overview/usecases/labresults.html
+https://fhir.docs.careevolution.com/overview/index.html
+https://fhir.docs.careevolution.com/overview/tutorials/valuesets.html
+https://fhir.docs.careevolution.com/overview/tutorials/codes.html
+https://fhir.docs.careevolution.com/overview/usecases/adtnotification.html
+https://fhir.docs.careevolution.com/overview/usecases/problemlist.html
+https://fhir.docs.careevolution.com/overview/usecases/immunizationhistory.html
+https://fhir.docs.careevolution.com/overview/tutorials/providers.html
+https://fhir.docs.careevolution.com/overview/usecases/findpatient.html
+https://fhir.docs.careevolution.com/overview/examples/index.html
+https://fhir.docs.careevolution.com/interface/r4/resources/servicerequest.html
+https://fhir.docs.careevolution.com/interface/r4/resources/practitioner.html
+https://fhir.docs.careevolution.com/interface/r4/resources/encounter.html
+https://fhir.docs.careevolution.com/interface/r4/resources/explanationofbenefit.html
+https://fhir.docs.careevolution.com/interface/r4/resources/condition.html
+https://fhir.docs.careevolution.com/interface/r4/resources/immunization.html
+https://fhir.docs.careevolution.com/interface/r4/resources/valueset.html
+https://fhir.docs.careevolution.com/interface/r4/resources/procedure.html
+https://fhir.docs.careevolution.com/interface/r4/resources/patient.html
+https://fhir.docs.careevolution.com/interface/r4/resources/medicationdispense.html
+https://fhir.docs.careevolution.com/interface/r4/provider_directory.html
+https://fhir.docs.careevolution.com/interface/r4/resources/observation.html
+https://fhir.docs.careevolution.com/interface/r4/operations/classify.html
+https://fhir.docs.careevolution.com/interface/r4/resources/medicationadministration.html
+https://fhir.docs.careevolution.com/interface/r4/operations/text-search.html
+https://fhir.docs.careevolution.com/interface/r4/resources/medicationrequest.html
+https://fhir.docs.careevolution.com/interface/r4/resources/binary.html
+https://fhir.docs.careevolution.com/interface/r4/resources/diagnosticreport.html
+https://fhir.docs.careevolution.com/interface/r4/resources/list.html
+https://fhir.docs.careevolution.com/interface/r4/resources/location.html
+https://fhir.docs.careevolution.com/interface/r4/resources/claim.html
+https://fhir.docs.careevolution.com/interface/r4/operations/visits.html
+https://fhir.docs.careevolution.com/interface/r4/compartments/
+https://fhir.docs.careevolution.com/interface/r4/resources/
+https://fhir.docs.careevolution.com/interface/r4/
+https://fhir.docs.careevolution.com/interface/r4/resources/allergyintolerance.html
+https://fhir.docs.careevolution.com/interface/r4/operations/remove.html
+https://fhir.docs.careevolution.com/interface/r4/resources/task.html
+https://fhir.docs.careevolution.com/interface/r4/resources/specimen.html
+https://fhir.docs.careevolution.com/interface/r4/operations/
+https://fhir.docs.careevolution.com/interface/r4/operations/patient-bulk-export.html
+https://fhir.docs.careevolution.com/interface/r4/resources/provenance.html
+https://fhir.docs.careevolution.com/interface/r4/resources/basic.html
+https://fhir.docs.careevolution.com/interface/r4/resources/structuredefinition.html
+https://fhir.docs.careevolution.com/interface/r4/resources/operationdefinition.html
+https://fhir.docs.careevolution.com/interface/r4/operations/submit-data.html
+https://fhir.docs.careevolution.com/interface/r4/resources/conceptmap.html
+https://fhir.docs.careevolution.com/interface/r4/resources/coverage.html
+https://fhir.docs.careevolution.com/interface/r4/operations/add.html
+https://fhir.docs.careevolution.com/interface/r4/resources/person.html
+https://fhir.docs.careevolution.com/interface/r4/operations/code-terms.html
+https://fhir.docs.careevolution.com/interface/r4/resources/subscription.html
+https://fhir.docs.careevolution.com/interface/r4/operations/office-visits.html
+https://fhir.docs.careevolution.com/interface/r4/resources/documentreference.html
+https://fhir.docs.careevolution.com/interface/r4/operations/compose-coding-system.html
+https://fhir.docs.careevolution.com/interface/r4/resources/consent.html
+https://fhir.docs.careevolution.com/interface/r4/resources/questionnaireresponse.html
+https://fhir.docs.careevolution.com/interface/r4/resources/device.html
+https://fhir.docs.careevolution.com/interface/r4/resources/group.html
+https://fhir.docs.careevolution.com/interface/r4/operations/compose-demographic-identifier-system.html
+https://fhir.docs.careevolution.com/interface/r4/operations/get-page.html
+https://fhir.docs.careevolution.com/interface/r4/resources/goal.html
+https://fhir.docs.careevolution.com/interface/r4/resources/careteam.html
+https://fhir.docs.careevolution.com/interface/r4/operations/remove-wrong-code-terms.html
+https://fhir.docs.careevolution.com/interface/r4/operations/care-gaps.html
+https://fhir.docs.careevolution.com/interface/r4/resources/careplan.html
+https://fhir.docs.careevolution.com/interface/r4/operations/everything.html
+https://fhir.docs.careevolution.com/interface/r4/resources/organization.html
+https://fhir.docs.careevolution.com/interface/r4/resources/endpoint.html
+https://fhir.docs.careevolution.com/interface/r4/operations/emergency-department.html
+https://fhir.docs.careevolution.com/interface/r4/resources/questionnaire.html
+https://fhir.docs.careevolution.com/interface/r4/operations/validate-coding-system.html
+https://fhir.docs.careevolution.com/interface/r4/operations/compose-identifier-system.html
+https://fhir.docs.careevolution.com/interface/r4/operations/validate.html
+https://fhir.docs.careevolution.com/interface/r4/operations/validate-identifier-system.html

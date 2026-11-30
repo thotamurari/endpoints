@@ -1,0 +1,2 @@
+https://analytics.listrak.com/login
+https://analytics.listrak.com/password/reset?email={{(email || '') | encodeURIComponent}}

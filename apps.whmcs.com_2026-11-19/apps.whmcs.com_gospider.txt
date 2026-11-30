@@ -1,0 +1,16 @@
+https://apps.whmcs.com
+https://apps.whmcs.com/web-hosting
+https://apps.whmcs.com/cloud
+https://apps.whmcs.com/payments
+[url] - [code-200] - https://www.whmcs.com/assets/javascript/scripts.js?v=6
+https://apps.whmcs.com/domains
+https://apps.whmcs.com/security
+https://apps.whmcs.com/other
+https://apps.whmcs.com/messaging
+[url] - [code-200] - https://www.whmcs.com/assets/vendors/jquery/dist/jquery.min.js
+[url] - [code-200] - https://www.whmcs.com/assets/vendors/bootstrap-sass/assets/javascripts/bootstrap.min.js
+[url] - [code-200] - https://www.whmcs.com/assets/javascript/lightbox.js
+https://apps.whmcs.com/marketing
+[url] - [code-200] - https://www.whmcs.com/assets/vendors/jquery/dist/jquery.js
+[url] - [code-200] - https://www.whmcs.com/assets/vendors/bootstrap-sass/assets/javascripts/bootstrap.js
+[url] - [code-200] - https://www.whmcs.com/assets/javascript/lightbox.min.js

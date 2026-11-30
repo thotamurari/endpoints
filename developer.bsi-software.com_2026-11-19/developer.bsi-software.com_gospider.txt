@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/a84d1ea4-463e-440e-b502-4fbef1c1e535/oauth2/v2.0/authorize?approval_prompt=force&client_id=9fd29e0e-083e-4984-bdd8-2aeca3ee7d27&redirect_uri=https%3A%2F%2Fdeveloper.bsi-software.com%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=4vKMkyYW1IY--sJ25F5UyI3EKt4C1MoKAWgp0mSsfTk%3A%2Fbooks%2Fmain%2Findex.html
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,77 @@
+https://evo.zendesk.com/children
+https://evo.zendesk.com/groups
+https://evo.zendesk.com/organizations
+https://evo.zendesk.com/requests
+https://evo.zendesk.com/registration
+https://evo.zendesk.com/plans
+https://evo.zendesk.com/accounts
+https://evo.zendesk.com/account
+https://evo.zendesk.com/proxy
+https://evo.zendesk.com/rules
+https://evo.zendesk.com/tags
+https://evo.zendesk.com/ticket_fields
+https://evo.zendesk.com/reports
+https://evo.zendesk.com/search
+https://evo.zendesk.com/slas
+https://evo.zendesk.com/integrations
+https://evo.zendesk.com/users
+https://evo.zendesk.com/suspended_tickets
+https://evo.zendesk.com/events
+https://evo.zendesk.com/console
+https://evo.zendesk.com/requests/*/satisfaction/
+https://evo.zendesk.com/hc/activity
+https://evo.zendesk.com/hc/change_language/
+https://evo.zendesk.com/hc/communities/public/topics/*?*filter=
+https://evo.zendesk.com/hc/communities/public/questions$
+https://evo.zendesk.com/hc/communities/public/questions?*filter=
+https://evo.zendesk.com/hc/communities/public/questions/unanswered
+https://evo.zendesk.com/hc/*/signin
+https://evo.zendesk.com/hc/requests/
+https://evo.zendesk.com/hc/*/requests/
+https://evo.zendesk.com/hc/*/requests/new
+https://evo.zendesk.com/hc/*/search
+https://evo.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://evo.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://evo.zendesk.com/access/normal
+https://evo.zendesk.com/access/sso_bypass
+https://evo.zendesk.com/access/unauthenticated
+https://evo.zendesk.com/theming
+https://evo.zendesk.com/knowledge
+https://evo.zendesk.com/access/
+https://evo.zendesk.com/auth/
+https://evo.zendesk.com/cdn-cgi/
+https://evo.zendesk.com/tickets
+https://evo.zendesk.com
+https://evo.zendesk.com/agent/admin/ticket_fields
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Freports&role=agent
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Forganizations&role=end_user
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Fusers&role=end_user
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Fsuspended_tickets&role=end_user
+https://support.4humanhrm.no/auth/v3/signin?brand_id=2521726&return_to=https%3A%2F%2Fevo.zendesk.com%2Ftheming&role=end_user
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Frules&role=end_user
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Ftags&role=end_user
+https://support.4humanhrm.no/auth/v3/signin?return_to=https%3A%2F%2Fevo.zendesk.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://evo.zendesk.com/hc/favicon
+https://evo.zendesk.com/hc
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://support.4humanhrm.no/auth/v3/password/forgot?brand_id=2521726&return_to=https%253A%252F%252Fevo.zendesk.com%252Freports%253Fbrand_id%253D2521726&locale=no
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://support.4humanhrm.no/auth/v3/password/forgot?brand_id=2521726&return_to=https%253A%252F%252Fevo.zendesk.com%252Ftickets%253Fbrand_id%253D2521726&locale=no
+https://login.microsoftonline.com/7f23b988-35a4-4381-9369-fda84bff4b54/saml2?RelayState=https%3A%2F%2Fevo.zendesk.com%2Freports%3Fbrand_id%3D2521726&brand_id=2521726&SAMLRequest=fZFPT8JAEMXvfIrN3rftFtKWDS1pICZN0BhQD96W7RAa9w%2FubBH99IYqCZro%0Add57eTO%2Fmc1PRpMjeOycLSmPEjqvRjOURh9E3Ye9XcNrDxjIyWiLYhBK2nsr%0AnMQOhZUGUAQlNvXtSqRRIg7eBaecpleR%2FxMSEXzonKWkWZb0HPBsy3MueQYs%0AH6uMTdQuYTLbFSyfFFCMt6Da6ZaSBrGHxmKQNpQ0TdKMcc749IEnYpyLpHim%0A5OlyXRollNSXsoWz2BvwG%2FDHTsHjelXSfQgHFHEMRxd9gG0BXyLlTCyVAsT4%0AvBmtBjpiaPbVL%2Bcsvha%2FOd5JA83y3ulOvZNaa%2Fe28CADlDT4Hii5cd7I8Dcj%0AHvFh0rVsN1gFGNnpum09INK4%2Bmr9%2BbBq9Ak%3D%0A
+https://login.microsoftonline.com/7f23b988-35a4-4381-9369-fda84bff4b54/saml2?RelayState=https%3A%2F%2Fevo.zendesk.com%2Ftickets%3Fbrand_id%3D2521726&brand_id=2521726&SAMLRequest=fZFPS8NAEMXv%2FRTL3pPsxtK6S5MSWoRAFWnVg7fNZkqD%2B6fubGr100ujhSro%0Add57vJnfzOZHa8gBAnbeFZSnjM7L0QyVNXtZ9XHn1vDaA0ZytMahHISC9sFJ%0Ar7BD6ZQFlFHLTXW7knnK5D746LU39CLyf0IhQoidd5TUy4KeAiHRrM3FVlwn%0AMJm0ybgRkDSiZYlQUzXW06YZC05JjdhD7TAqFwuas3yScJ5w8cCZvJpKJp4p%0AeTpfl6eMkupctvAOewthA%2BHQaXhcrwq6i3GPMsvg4NMPcC3gS6q9zZTWgJid%0ANqPlQEcOzaH85Zxll%2BI3xztloV7ee9Ppd1IZ498WAVSEgsbQAyU3PlgV%2F2bE%0AUz5MujbZDlYJVnWmatsAiDQrv1p%2FPqwcfQI%3D%0A
+[url] - [code-200] - https://support.4humanhrm.no/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

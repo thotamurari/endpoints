@@ -1,0 +1,40 @@
+https://cjenvironmental.postaffiliatepro.com/api/
+https://cjenvironmental.postaffiliatepro.com/accounts/default1/
+https://cjenvironmental.postaffiliatepro.com/accounts/
+https://cjenvironmental.postaffiliatepro.com/affiliates/js/
+https://cjenvironmental.postaffiliatepro.com/include/
+https://cjenvironmental.postaffiliatepro.com/install/
+https://cjenvironmental.postaffiliatepro.com/plugins/
+https://cjenvironmental.postaffiliatepro.com/merchants/js/
+https://cjenvironmental.postaffiliatepro.com/samples_tests/
+https://cjenvironmental.postaffiliatepro.com
+[url] - [code-200] - https://cjenvironmental.postaffiliatepro.com/scripts/trackjs.js
+[url] - [code-200] - https://cjenvironmental.postaffiliatepro.com/themes/signup/Trace/trace.js
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sale_tracking_normal.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/cookie_info.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sale_tracking_docu.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/banners_subid.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/banners_sample.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/banners_linking.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/signup_html.php
+https://cjenvironmental.postaffiliatepro.com/affiliates/terms-conditions.php
+https://cjenvironmental.postaffiliatepro.com/affiliates/privacy-policy.php
+
+https://cjenvironmental.postaffiliatepro.com/affiliates/login.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&data1=somedata&data2=even_more_data
+https://cjenvironmental.postaffiliatepro.com/affiliates/signup.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=testchnl
+https://cjenvironmental.postaffiliatepro.com/samples_tests/reftestaff/11110001.html
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001
+https://cjenvironmental.postaffiliatepro.com/scripts/trackjs.php
+https://cjenvironmental.postaffiliatepro.com/scripts/get_affinfo.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110002
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=mychannel2
+https://cjenvironmental.postaffiliatepro.com/scripts/salejs.php
+https://cjenvironmental.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110004
+https://cjenvironmental.postaffiliatepro.com/scripts/click.php?a_aid=testaff&a_bid=11110001
+https://cjenvironmental.postaffiliatepro.com/scripts/track.php
+https://cjenvironmental.postaffiliatepro.com/scripts/clickjs.php
+[url] - [code-200] - https://cjenvironmental.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.SignupApplication.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://cjenvironmental.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.AffiliateLoginModule.nocache.js?ver=5.16.16.0

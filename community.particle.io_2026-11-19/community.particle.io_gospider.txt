@@ -1,0 +1,17 @@
+https://community.particle.io/
+https://community.particle.io/admin/
+https://community.particle.io/auth/
+https://community.particle.io/assets/js/browser-update*.js
+https://community.particle.io/email/
+https://community.particle.io/session
+https://community.particle.io/user-api-key
+https://community.particle.io/*?api_key*
+https://community.particle.io/*?*api_key*
+https://community.particle.io/badges
+https://community.particle.io/my
+https://community.particle.io/search
+https://community.particle.io/tag/*/l
+https://community.particle.io/g
+https://community.particle.io/t/*/*.rss
+https://community.particle.io/c/*.rss
+https://community.particle.io

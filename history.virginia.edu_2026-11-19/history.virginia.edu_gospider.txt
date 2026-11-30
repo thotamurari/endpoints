@@ -1,0 +1,89 @@
+https://history.virginia.edu/core/*.css$
+https://history.virginia.edu/core/*.css?
+https://history.virginia.edu/core/*.js$
+https://history.virginia.edu/core/*.js?
+https://history.virginia.edu/core/*.avif
+https://history.virginia.edu/core/*.gif
+https://history.virginia.edu/core/*.jpg
+https://history.virginia.edu/core/*.jpeg
+https://history.virginia.edu/core/*.png
+https://history.virginia.edu/core/*.svg
+https://history.virginia.edu/core/*.webp
+https://history.virginia.edu/profiles/*.css$
+https://history.virginia.edu/profiles/*.css?
+https://history.virginia.edu/profiles/*.js$
+https://history.virginia.edu/profiles/*.js?
+https://history.virginia.edu/profiles/*.avif
+https://history.virginia.edu/profiles/*.gif
+https://history.virginia.edu/profiles/*.jpg
+https://history.virginia.edu/profiles/*.jpeg
+https://history.virginia.edu/profiles/*.png
+https://history.virginia.edu/profiles/*.svg
+https://history.virginia.edu/profiles/*.webp
+https://history.virginia.edu/core/
+https://history.virginia.edu/profiles/
+https://history.virginia.edu/README.md
+https://history.virginia.edu/composer/Metapackage/README.txt
+https://history.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://history.virginia.edu/composer/Plugin/Scaffold/README.md
+https://history.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://history.virginia.edu/composer/Template/README.txt
+https://history.virginia.edu/modules/README.txt
+https://history.virginia.edu/sites/README.txt
+https://history.virginia.edu/themes/README.txt
+https://history.virginia.edu/admin/
+https://history.virginia.edu/comment/reply/
+https://history.virginia.edu/filter/tips
+https://history.virginia.edu/node/add/
+https://history.virginia.edu/search/
+https://history.virginia.edu/search?
+https://history.virginia.edu/user/register
+https://history.virginia.edu/user/password
+https://history.virginia.edu/user/login
+https://history.virginia.edu/user/logout
+https://history.virginia.edu/media/oembed
+https://history.virginia.edu/*/media/oembed
+https://history.virginia.edu/index.php/admin/
+https://history.virginia.edu/index.php/comment/reply/
+https://history.virginia.edu/index.php/filter/tips
+https://history.virginia.edu/index.php/node/add/
+https://history.virginia.edu/index.php/search/
+https://history.virginia.edu/index.php/search?
+https://history.virginia.edu/index.php/user/password
+https://history.virginia.edu/index.php/user/register
+https://history.virginia.edu/index.php/user/login
+https://history.virginia.edu/index.php/user/logout
+https://history.virginia.edu/index.php/media/oembed
+https://history.virginia.edu/index.php/*/media/oembed
+https://history.virginia.edu
+https://history.virginia.edu/user/login?destination=/admin
+https://history.virginia.edu/index.php/user/login?destination=/index.php/search
+https://history.virginia.edu/user/login?destination=/search
+https://history.virginia.edu/index.php/user/login?destination=/index.php/node/add
+https://history.virginia.edu/user/login?destination=/node/add
+https://history.virginia.edu/index.php/user/login?destination=/index.php/user/register
+https://history.virginia.edu/index.php/user/login?destination=/index.php/admin
+https://history.virginia.edu/user/login?destination=/user/register
+[url] - [code-200] - https://history.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly28
+https://history.virginia.edu/
+[url] - [code-200] - https://history.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly28
+[url] - [code-200] - https://history.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+
+[url] - [code-200] - https://history.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly28
+[url] - [code-200] - https://history.virginia.edu/core/themes/claro/js/ajax.js?toly28
+[url] - [code-200] - https://history.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://history.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://history.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://history.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://history.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/themes/claro/js/messages.js?toly28
+[url] - [code-200] - https://history.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://history.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://history.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://history.virginia.edu/modules/contrib/google_tag/js/gtm.js

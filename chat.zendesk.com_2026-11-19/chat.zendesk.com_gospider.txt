@@ -1,0 +1,108 @@
+https://chat.zendesk.com/children
+https://chat.zendesk.com/groups
+https://chat.zendesk.com/organizations
+https://chat.zendesk.com/requests
+https://chat.zendesk.com/registration
+https://chat.zendesk.com/plans
+https://chat.zendesk.com/accounts
+https://chat.zendesk.com/account
+https://chat.zendesk.com/proxy
+https://chat.zendesk.com/rules
+https://chat.zendesk.com/tags
+https://chat.zendesk.com/ticket_fields
+https://chat.zendesk.com/reports
+https://chat.zendesk.com/search
+https://chat.zendesk.com/slas
+https://chat.zendesk.com/integrations
+https://chat.zendesk.com/users
+https://chat.zendesk.com/suspended_tickets
+https://chat.zendesk.com/events
+https://chat.zendesk.com/console
+https://chat.zendesk.com/requests/*/satisfaction/
+https://chat.zendesk.com/hc/activity
+https://chat.zendesk.com/hc/change_language/
+https://chat.zendesk.com/hc/communities/public/topics/*?*filter=
+https://chat.zendesk.com/hc/communities/public/questions$
+https://chat.zendesk.com/hc/communities/public/questions?*filter=
+https://chat.zendesk.com/hc/communities/public/questions/unanswered
+https://chat.zendesk.com/hc/*/signin
+https://chat.zendesk.com/hc/requests/
+https://chat.zendesk.com/hc/*/requests/
+https://chat.zendesk.com/hc/*/requests/new
+https://chat.zendesk.com/hc/*/search
+https://chat.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://chat.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://chat.zendesk.com/access/normal
+https://chat.zendesk.com/access/sso_bypass
+https://chat.zendesk.com/access/unauthenticated
+https://chat.zendesk.com/theming
+https://chat.zendesk.com/knowledge
+https://chat.zendesk.com/access/
+https://chat.zendesk.com/auth/
+https://chat.zendesk.com/cdn-cgi/
+https://chat.zendesk.com/tickets
+https://chat.zendesk.com
+https://chat.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fz1legacy.zendesk.com&auth_origin=521878%2Cfalse%2Ctrue&brand_id=521878&locale=1&return_to=https%3A%2F%2Fchat.zendesk.com%2F&theme=hc
+https://chat.zendesk.com/auth/v3/signin?role=end_user
+https://chat.zendesk.com/agent/admin/ticket_fields
+https://chat.zendesk.com/hc
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fchat.zendesk.com%2Ftags&role=end_user
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fchat.zendesk.com%2Fusers&role=end_user
+https://chat.zendesk.com/hc/favicon
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fchat.zendesk.com%2Forganizations&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://zendesk.okta.com/app/zendesk/exkpn0sfnDlibXnoa2p6/sso/saml?RelayState=https%3A%2F%2Fchat.zendesk.com%2Freports&brand_id=521878&SAMLRequest=fZFPT8JAEMXvfIrN3rfdFqh0Q0saiEkTNAbUg7d1O0jj%2FsGdLQKf3lglwUS9%0AzryXN%2FN709nBaLIHj62zBU0iTmflYIrS6J2ourC1K3jrAAM5GG1R9IuCdt4K%0AJ7FFYaUBFEGJdXWzFGnExc674JTT9MLyv0Migg%2Bts5TUi4J%2BGjybXE0AnjcN%0AG2WQstEw3zCZj8eMQy6HE1A8zzJKasQOaotB2lDQlKcZSxKW5Pc8EzwXaf5E%0AyeP5uzTilFTnsLmz2Bnwa%2FD7VsHDalnQbQg7FHF8SjS8SHWMTmAbwNdIORNL%0ApQAx%2FjyPlj0i0cf78jf5NL5UfBO9lQbqxZ3TrTqSSmv3PvcgAxQ0%2BA4ouXbe%0AyPA3rSRK%2BknbsE0vFWBkq6um8YBI4%2FIr9Wd15eAD%0A
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fchat.zendesk.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fchat.zendesk.com%2Frules&role=end_user
+https://zendesk.okta.com/app/zendesk/exkpn0sfnDlibXnoa2p6/sso/saml?RelayState=https%3A%2F%2Fchat.zendesk.com%2Ftickets&brand_id=521878&SAMLRequest=fZFLb8IwEITv%2FArLdyd2GlGwSFAEqhSJVhV9HHozzlKi%2BkG9DgV%2BfUVaJCq1%0Ave7OaHa%2FmUz31pAdBGy9K6hIOJ2Wgwkqa7ay6uLGLeG9A4xkb41D2S8K2gUn%0AvcIWpVMWUEYtH6rbhcwSLrfBR6%2B9oReW%2Fx0KEUJsvaOknhf0ZAhstYI8F6BY%0Alq9GLL%2BCa6ZgDUzpPFecjxrIhpTUiB3UDqNysaAZz4ZMCCbGj3wo%2BVhmoxdK%0Ans%2FfZQmnpDqHzbzDzkJ4gLBrNTwtFwXdxLhFmaZHYeBV6UNyBNcAviXa21Rp%0ADYjp6Txa9ohkHx%2FK3%2BST9FLxTfROWajn9960%2BkAqY%2FzHLICKUNAYOqDkxger%0A4t%2B0RCL6SduwdS%2BVYFVrqqYJgEjT8iv1Z3Xl4BM%3D%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://chat.zendesk.com/auth/v3/signin?brand_id=521878&return_to=https%3A%2F%2Fchat.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://chat.zendesk.com/auth/v3/_next/
+https://chat.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://chat.zendesk.com/static/chunks/
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://chat.zendesk.com/mfa/manage
+https://chat.zendesk.com/password/reset
+https://chat.zendesk.com/_error
+https://chat.zendesk.com/tsv
+https://chat.zendesk.com/mfa/setup
+https://chat.zendesk.com/register
+https://chat.zendesk.com/sso_bypass
+https://chat.zendesk.com/mfa/required
+https://chat.zendesk.com/signin
+https://chat.zendesk.com/error
+https://chat.zendesk.com/_app
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://chat.zendesk.com/password/forgot
+https://chat.zendesk.com/access/token
+https://chat.zendesk.com/password/set
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://chat.zendesk.com/application/json
+https://chat.zendesk.com/auth/v3/password/forgot?brand_id=521878&return_to=null&locale=en-us
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://chat.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://chat.zendesk.com/access/request_oauth?profile=facebook&brand_id=521878
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://z1legacy.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://chat.zendesk.com/auth/v3/_next/image
+https://chat.zendesk.com/_next/static/immutable

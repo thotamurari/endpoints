@@ -1,0 +1,23 @@
+https://assetcenter.dolby.com
+[url] - [code-200] - https://assetcenter.dolby.com/js/login.js
+https://assetcenter.dolby.com/
+
+https://assetcenter.dolby.com/manifest.json
+[url] - [code-200] - https://assetcenter.dolby.com/lib/sffjs/sffjs.js
+[url] - [code-200] - https://assetcenter.dolby.com/lib/sffjs/cultures/stringformat.en.js
+https://assetcenter.dolby.com/reset-password
+[url] - [code-200] - https://assetcenter.dolby.com/lib/fetch/fetch.js
+[url] - [code-200] - https://assetcenter.dolby.com/lib/core-js/shim.js
+https://assetcenter.dolby.com/contact-us
+[url] - [code-200] - https://assetcenter.dolby.com/lib/core-js/shim.min.js
+https://assetcenter.dolby.com/registration
+[url] - [code-200] - https://assetcenter.dolby.com/lib/sffjs/sffjs.min.js
+[url] - [code-200] - https://assetcenter.dolby.com/js/site.js
+[url] - [code-200] - https://assetcenter.dolby.com/lib/underscore/underscore-min.js
+https://assetcenter.dolby.com/authentication/checkuserstatus
+[url] - [code-200] - https://assetcenter.dolby.com/js/form.js
+[url] - [code-200] - https://assetcenter.dolby.com/js/reset-password.js
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js
+https://assetcenter.dolby.com/css/registration.scss
+[url] - [code-200] - https://assetcenter.dolby.com/js/registration.js?v=9qfLQacFuqT5coHnjV6J848urpygD9NzpgaZR2QmUM0
+https://assetcenter.dolby.com/images/EULA_Dolby_Asset_Center.pdf

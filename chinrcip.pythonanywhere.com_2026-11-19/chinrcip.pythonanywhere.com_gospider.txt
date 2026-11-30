@@ -1,0 +1,21 @@
+https://chinrcip.pythonanywhere.com
+[url] - [code-200] - https://chinrcip.pythonanywhere.com/static/main.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/javascript/javascript.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/turtle/turtle.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/xml/xml.js
+https://chinrcip.pythonanywhere.com/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/javascript/javascript.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/ntriples/ntriples.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/xml/xml.min.js
+[url] - [code-200] - https://unpkg.com/jsonlint@1.6.3/web/jsonlint.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/addon/lint/json-lint.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/turtle/turtle.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/addon/lint/html-lint.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/codemirror.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/addon/lint/lint.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/codemirror.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.47.0/mode/ntriples/ntriples.min.js
+
+[url] - [code-200] - https://unpkg.com/jshint@2.9.6/dist/jshint.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/mermaid@9.2.2/dist/mermaid.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/mermaid@9.2.2/dist/mermaid.min.js

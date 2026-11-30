@@ -1,0 +1,8 @@
+https://staging.wpmudev.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.js
+[url] - [code-200] - https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.js
+[url] - [code-200] - https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.min.js
+[url] - [code-200] - https://staging.wpmudev.com/out/app.js

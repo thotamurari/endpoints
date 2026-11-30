@@ -1,0 +1,131 @@
+https://forge.zendesk.com/children
+https://forge.zendesk.com/groups
+https://forge.zendesk.com/organizations
+https://forge.zendesk.com/requests
+https://forge.zendesk.com/registration
+https://forge.zendesk.com/plans
+https://forge.zendesk.com/accounts
+https://forge.zendesk.com/account
+https://forge.zendesk.com/proxy
+https://forge.zendesk.com/rules
+https://forge.zendesk.com/tags
+https://forge.zendesk.com/ticket_fields
+https://forge.zendesk.com/reports
+https://forge.zendesk.com/search
+https://forge.zendesk.com/slas
+https://forge.zendesk.com/integrations
+https://forge.zendesk.com/users
+https://forge.zendesk.com/suspended_tickets
+https://forge.zendesk.com/events
+https://forge.zendesk.com/console
+https://forge.zendesk.com/requests/*/satisfaction/
+https://forge.zendesk.com/hc/activity
+https://forge.zendesk.com/hc/change_language/
+https://forge.zendesk.com/hc/communities/public/topics/*?*filter=
+https://forge.zendesk.com/hc/communities/public/questions$
+https://forge.zendesk.com/hc/communities/public/questions?*filter=
+https://forge.zendesk.com/hc/communities/public/questions/unanswered
+https://forge.zendesk.com/hc/*/signin
+https://forge.zendesk.com/hc/requests/
+https://forge.zendesk.com/hc/*/requests/
+https://forge.zendesk.com/hc/*/requests/new
+https://forge.zendesk.com/hc/*/search
+https://forge.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://forge.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://forge.zendesk.com/access/normal
+https://forge.zendesk.com/access/sso_bypass
+https://forge.zendesk.com/access/unauthenticated
+https://forge.zendesk.com/theming
+https://forge.zendesk.com/knowledge
+https://forge.zendesk.com/access/
+https://forge.zendesk.com/auth/
+https://forge.zendesk.com/cdn-cgi/
+https://forge.zendesk.com/tickets
+https://forge.zendesk.com
+https://forge.zendesk.com/agent/admin/ticket_fields
+https://forge.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fforge.zendesk.com&auth_origin=1311887%2Cfalse%2Ctrue&brand_id=1311887&locale=1&return_to=https%3A%2F%2Fforge.zendesk.com%2F&theme=hc
+https://forge.zendesk.com/auth/v3/signin?role=end_user
+https://forge.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fforge.zendesk.com%2Fsuspended_tickets&role=end_user
+https://forge.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fforge.zendesk.com%2Frules&role=end_user
+https://login.microsoftonline.com/67bff79e-7f91-4433-a8e5-c9252d2ddc1d/saml2?RelayState=https%3A%2F%2Fforge.zendesk.com%2Freports&brand_id=1311887&SAMLRequest=fZFPT8JAEMXvfIrN3rftVrDthpY0EJMmaAyoB2%2FrdpDG%2FYM7W0Q%2FvaFKgge8%0Azrxf3sx709nBaLIHj52zJeVRQmfVaIrS6J2o%2B7C1K3jvAQM5GG1RDIuS9t4K%0AJ7FDYaUBFEGJdX27FGmUiJ13wSmn6RnyPyERwYfOWUqaRUmPgGdqnCiY5Ipx%0AVbRsnGYFK%2FKsYLxI%2BeYqe2kBMkoaxB4ai0HaUNI0Sa8Z54wXD5yLNBd88kzJ%0A0%2Bm7NEooqU9mc2exN%2BDX4PedgsfVsqTbEHYo4njj%2FCtEX2BbwLdIORNLpQAx%0APt5GqyEfMXj76iIzjc9lv5neSQPN4t7pTn2SWmv3MfcgA5Q0%2BB4ouXHeyHA5%0ALx7xYdK1bDNIBRjZ6bptPSDSuPpx%2FVteNfoG%0A
+https://forge.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fforge.zendesk.com%2Ftags&role=end_user
+https://forge.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fforge.zendesk.com%2Fusers&role=end_user
+https://forge.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fforge.zendesk.com%2Forganizations&role=end_user
+https://forge.zendesk.com/auth/v3/signin?brand_id=1311887&return_to=https%3A%2F%2Fforge.zendesk.com%2Ftheming&role=end_user
+https://login.microsoftonline.com/67bff79e-7f91-4433-a8e5-c9252d2ddc1d/saml2?RelayState=https%3A%2F%2Fforge.zendesk.com%2Ftickets&brand_id=1311887&SAMLRequest=fZFPT8JAEMXvfIrN3rftFqx0Q0saiAkJGgPqwdt2O5XG%2FYM7W0Q%2FvaFKoge8%0Azrxf3sx7s%2FnRaHIAj52zBeVRQuflaIbS6L2o%2BrCzG3jrAQM5Gm1RDIuC9t4K%0AJ7FDYaUBFEGJbXW7FmmUiL13wSmn6S%2Fkf0Iigg%2Bds5SslgU9AZ4lalznk0Sx%0ArL3O2KSdSFaP04wpGDd1ntX5VHJKVog9rCwGaUNB0yTNGOeM5w%2Bci3Qq%2BNUz%0AJU%2Fn79IooaQ6my2cxd6A34I%2FdAoeN%2BuC7kLYo4jj1vkXiD7BNoCvkXImlkoB%0AYny6jZZDPmLw9uVFZhb%2Flv1keicNrJb3Tnfqg1Rau%2FeFBxmgoMH3QMmN80aG%0Ay3nxiA%2BTrmHtIBVgZKerpvGASOPy2%2FVveeXoCw%3D%3D%0A
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://login.microsoftonline.com/67bff79e-7f91-4433-a8e5-c9252d2ddc1d/saml2?RelayState=https%3A%2F%2Fforge.zendesk.com&brand_id=1311887&SAMLRequest=fZFPT8JAEMXvfIrN3rft1gplQ0saiEkTNAbUg7ftdpDG%2FYM7W0Q%2FvbFKgge8%0Azrxf3sx7s%2FnRaHIAj52zBeVRQuflaIbS6L2o%2BrCza3jrAQM5Gm1RDIuC9t4K%0AJ7FDYaUBFEGJTXW7EmmUiL13wSmn6RnyPyERwYfOWUrqZUG%2FAc%2F4dJy00%2BaK%0A5dtGsUxmE5ZPmobxZpIkOYcszxQlNWIPtcUgbShomqRjxjnj0wfORZqL9PqZ%0AkqfTd2mUUFKdzBbOYm%2FAb8AfOgWP61VBdyHsUcTx1vkXiD7BtoCvkXImlkoB%0AYvx9Gy2HfMTg7cuLzCw%2Bl%2F1meicN1Mt7pzv1QSqt3fvCgwxQ0OB7oOTGeSPD%0A5bx4xIdJ17LtIBVgZKertvWASOPyx%2FVveeXoCw%3D%3D%0A
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://zendesk-jwt-server.autodesk.io?brand_id=1311887&locale_id=1&return_to=https%3A%2F%2Fforge.zendesk.com&timestamp=1795087704
+https://forge.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://forge.zendesk.com/auth/v3/_next/
+https://forge.zendesk.com/static/chunks/
+https://forge.zendesk.com/_app
+https://forge.zendesk.com/sso_bypass
+https://forge.zendesk.com/mfa/required
+https://forge.zendesk.com/password/reset
+https://forge.zendesk.com/auth/v3/_next/image
+https://forge.zendesk.com/register
+https://forge.zendesk.com/mfa/manage
+https://forge.zendesk.com/mfa/setup
+https://forge.zendesk.com/mfa
+https://forge.zendesk.com/tsv
+https://forge.zendesk.com/access/token
+https://forge.zendesk.com/_error
+https://forge.zendesk.com/password/set
+https://forge.zendesk.com/error
+https://forge.zendesk.com/signin
+https://forge.zendesk.com/application/json
+https://forge.zendesk.com/password/forgot
+[url] - [code-200] - https://forge.zendesk.com/api/v2/users/me.json
+https://forge.zendesk.com/_next/static/immutable
+https://forge.zendesk.com/access/login
+https://forge.zendesk.com/mobile/redirect
+https://forge.zendesk.com/auth/v3/api/v1/login/magic
+https://forge.zendesk.com/auth/v3/signin
+https://forge.zendesk.com/auth/v3/password/forgot
+https://forge.zendesk.com/America/Los_Angeles
+https://forge.zendesk.com/mobile/switcher?is_mobile=false
+https://forge.zendesk.com/a/i
+https://forge.zendesk.com/a/b
+https://forge.zendesk.com/
+https://forge.zendesk.com/YY/MM/DD
+https://forge.zendesk.com/YYYY/MM/DD
+[url] - [code-200] - https://forge.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://forge.zendesk.com/404
+https://forge.zendesk.com/500
+https://forge.zendesk.com/_not-found
+https://forge.zendesk.com/next/router
+https://forge.zendesk.com/_next/data/
+https://forge.zendesk.com/api/
+https://forge.zendesk.com/api
+https://forge.zendesk.com/index
+https://forge.zendesk.com/_document
+https://forge.zendesk.com/text/css
+https://forge.zendesk.com/image/webp
+https://forge.zendesk.com/#?
+https://forge.zendesk.com/_next/
+https://forge.zendesk.com/_next/development/request-insights
+https://forge.zendesk.com/_next
+https://forge.zendesk.com/:path*
+https://forge.zendesk.com/index/
+https://forge.zendesk.com/text/plain
+https://forge.zendesk.com/_next/image
+https://forge.zendesk.com/_global-error
+https://forge.zendesk.com/text/partytown
+https://forge.zendesk.com/auth/v3/register
+https://forge.zendesk.com/verification/details

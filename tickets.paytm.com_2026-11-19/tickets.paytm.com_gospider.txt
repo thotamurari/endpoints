@@ -1,0 +1,85 @@
+https://tickets.paytm.com/*/1000
+https://tickets.paytm.com/shop/search
+https://tickets.paytm.com/blog/wp-login
+https://tickets.paytm.com/blog/wp-admin
+https://tickets.paytm.com/v1
+https://tickets.paytm.com/blog/wp-includes/
+https://tickets.paytm.com/blog/wp-app.php/
+https://tickets.paytm.com/bus-tickets/search/
+https://tickets.paytm.com/bus/search/
+https://tickets.paytm.com/hotels/search/
+https://tickets.paytm.com/flights/flightSearch/
+https://tickets.paytm.com/train-tickets/searchTrains/
+https://tickets.paytm.com/trains/searchTrains/
+https://tickets.paytm.com/hotels/list
+https://tickets.paytm.com/hotels/details
+https://tickets.paytm.com/flights/undefined/
+https://tickets.paytm.com/movies/
+https://tickets.paytm.com
+https://tickets.paytm.com/
+[url] - [code-200] - https://pwebassets.paytm.com/firefly-modules/es-module-shims/index.js
+https://tickets.paytm.com/travel/offers/
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-flights/assets/vendors.5c542966.modern.js
+https://tickets.paytm.com/trains/
+[url] - [code-200] - https://pwebassets.paytm.com/firefly-modules/polyfill/v1/legacy-browser.js
+[url] - [code-200] - https://pwebassets.paytm.com/firefly-modules/polyfill/v1/modern-browser.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-flights/assets/vendors.c4356a77.legacy.js
+https://tickets.paytm.com/bus/
+https://tickets.paytm.com/flights/
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-flights/assets/client.02a6639c.legacy.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-flights/assets/client.dab745c9.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/Offers.2f79d15d.chunk.legacy.js
+https://tickets.paytm.com/travel/offers
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/4123.e1411761.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/vendors.a523283c.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/client.e8ca80fb.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/Offers.5b5327c7.chunk.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/client.dc9b240c.legacy.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/vendors.faa01fc2.legacy.js
+https://tickets.paytm.com/trains/train-running-status
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/4390.e332a343.chunk.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/2248.a71d914f.chunk.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/7725.b00f6e8b.chunk.modern.js
+https://tickets.paytm.com/trains/chennai-to-goa-trains
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/2402.2fa90b4e.chunk.modern.js
+https://tickets.paytm.com/trains/mumbai-to-goa-trains
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/6071.cff1648e.chunk.modern.js
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/8290.c827939b.chunk.modern.js
+https://tickets.paytm.com/trains/chennai-to-bangalore-trains
+[url] - [code-200] - https://travel-assets-akamai.paytm.com/travel/mweb-train/assets/trainHome.7c9440f8.chunk.modern.js
+https://tickets.paytm.com/trains/bangalore-to-hyderabad-trains
+https://tickets.paytm.com/trains/delhi-to-goa-trains
+https://tickets.paytm.com/trains/irctc-account-login
+https://tickets.paytm.com/trains/chennai-to-hyderabad-trains
+https://tickets.paytm.com/trains/pnr-status
+https://tickets.paytm.com/trains/delhi-to-bangalore-trains
+https://tickets.paytm.com/trains/bangalore-to-delhi-trains
+https://tickets.paytm.com/trains/mumbai-to-delhi-trains
+https://tickets.paytm.com/trains/mumbai-to-pune-trains
+https://tickets.paytm.com/trains/bangalore-to-mumbai-trains
+https://tickets.paytm.com/trains/bangalore-to-kolkata-trains
+https://tickets.paytm.com/trains/hyderabad-to-pune-trains
+https://tickets.paytm.com/trains/hyderabad-to-chennai-trains
+https://tickets.paytm.com/trains/pune-to-goa-trains
+https://tickets.paytm.com/trains/ahmedabad-to-mumbai-trains
+https://tickets.paytm.com/trains/jaipur-to-kolkata-trains
+https://tickets.paytm.com/trains/mysore-to-bangalore-trains
+https://tickets.paytm.com/trains/kanpur-to-delhi-trains
+https://tickets.paytm.com/trains/hyderabad-to-mumbai-trains
+https://tickets.paytm.com/trains/patna-to-delhi-trains
+https://tickets.paytm.com/trains/delhi-to-kolkata-trains
+https://tickets.paytm.com/trains/coimbatore-to-chennai-trains
+https://tickets.paytm.com/trains/madurai-to-chennai-trains
+https://tickets.paytm.com/trains/jaipur-to-delhi-trains
+https://tickets.paytm.com/trains/nagpur-to-pune-trains
+https://tickets.paytm.com/trains/guwahati-to-kolkata-trains
+https://tickets.paytm.com/trains/bangalore-to-goa-trains
+https://tickets.paytm.com/trains/bangalore-to-chennai-trains
+https://tickets.paytm.com/trains/bhusaval-to-pune-trains
+https://tickets.paytm.com/trains/tirupati-to-hyderabad-trains
+https://tickets.paytm.com/trains/agra-to-delhi-trains
+https://tickets.paytm.com/trains/pune-to-mumbai-trains
+https://tickets.paytm.com/trains/vijayawada-to-hyderabad-trains
+https://tickets.paytm.com/trains/delhi-to-pune-trains
+https://tickets.paytm.com/trains/hyderabad-to-bangalore-trains
+https://tickets.paytm.com/trains/delhi-to-mumbai-trains

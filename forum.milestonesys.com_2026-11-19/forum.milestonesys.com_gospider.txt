@@ -1,0 +1,49 @@
+https://forum.milestonesys.com/
+https://forum.milestonesys.com/admin/
+https://forum.milestonesys.com/auth/
+https://forum.milestonesys.com/assets/browser-update*.js
+https://forum.milestonesys.com/email/
+https://forum.milestonesys.com/session
+https://forum.milestonesys.com/user-api-key
+https://forum.milestonesys.com/*?api_key*
+https://forum.milestonesys.com/*?*api_key*
+https://forum.milestonesys.com/badges
+https://forum.milestonesys.com/my
+https://forum.milestonesys.com/search
+https://forum.milestonesys.com/tag/*/l
+https://forum.milestonesys.com/g
+https://forum.milestonesys.com/t/*/*.rss
+https://forum.milestonesys.com/c/*.rss
+https://forum.milestonesys.com
+[url] - [code-200] - https://forum.milestonesys.com/assets/vendor.2194963d8d1f6c93d58c8c9b4faf28c4-6a5d417b.js
+https://forum.milestonesys.com/opensearch.xml
+
+https://forum.milestonesys.com/assets/js/plugins/discourse-data-explorer_main-bqzkxbhn.digested.js
+https://forum.milestonesys.com/assets/js/plugins/checklist_main-1p3bjggv.digested.js
+[url] - [code-200] - https://forum.milestonesys.com/assets/plugins/footnote_extra-95ffab71.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-solved_main-cmz0o9s1.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-topic-voting_main-jzzqfijt.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-narrative-bot_main-gh0c6fb0.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-templates_main-e1po3swx.digested.js
+https://forum.milestonesys.com/assets/js/plugins/footnote_main-otcg5ooz.digested.js
+https://forum.milestonesys.com/assets/js/plugins/poll_main-5ipjn2mi.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-lazy-videos_main-5wa4fff1.digested.js
+https://forum.milestonesys.com/assets/js/plugins/chat_chunk.DaaNcb-5onmph0q.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-chat-integration_main-kq87fl5z.digested.js
+https://forum.milestonesys.com/assets/start-discourse-ed0c531d.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-presence_main-dqchx0tw.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-details_main-85oane3s.digested.js
+[url] - [code-200] - https://forum.milestonesys.com/extra-locales/03ccfdef355fdcfa142facd9bd30464c253307ee/en/mf.js?__ws=forum.milestonesys.com
+https://forum.milestonesys.com/manifest.webmanifest
+https://forum.milestonesys.com/assets/js/plugins/spoiler-alert_main-ku7h39dg.digested.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-openid-connect_main-2dhjwu9u.digested.js
+https://forum.milestonesys.com/assets/browser-update-296c1fea.js
+[url] - [code-200] - https://forum.milestonesys.com/extra-locales/824ea35d3e3cd39cf7125abc4033344848f97d5f/en/main.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-assign_main-n0yb8yit.digested.js
+[url] - [code-200] - https://forum.milestonesys.com/assets/browser-detect-eda0902d.js
+[url] - [code-200] - https://forum.milestonesys.com/assets/chunk.8a7b74c6fc4ab0aa62f6.d41d8cd9.js
+https://forum.milestonesys.com/assets/js/plugins/discourse-local-dates_main-c3wpu5s0.digested.js
+[url] - [code-200] - https://forum.milestonesys.com/theme-javascripts/8f64b71e16c278147124e28b7dc38680958002ba.js?__ws=forum.milestonesys.com
+https://forum.milestonesys.com/assets/js/plugins/discourse-data-explorer_chunk.NBkfC6-bqzkxbhn.digested.js
+https://forum.milestonesys.com/assets/js/plugins/chat_main-5onmph0q.digested.js
+https://forum.milestonesys.com/u/

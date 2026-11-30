@@ -1,0 +1,23 @@
+https://vx.ad.nl
+https://vx.ad.nl/register/submitRegistration*
+https://vx.ad.nl/home/register*
+https://vx.ad.nl/register
+https://vx.ad.nl/member
+https://vx.ad.nl/member/*
+https://vx.ad.nl/admin
+https://vx.ad.nl/admin/*
+https://vx.ad.nl/consumer
+https://vx.ad.nl/consumer/*
+https://vx.ad.nl/publisher
+https://vx.ad.nl/publisher/*
+https://vx.ad.nl/id/api/v1/identity/userinfo
+[url] - [code-200] - https://vx.ad.nl/js/captcha-utils.js
+[url] - [code-200] - https://vx.ad.nl/js/bootstrap-modern.min.js
+[url] - [code-200] - https://vx.ad.nl/js/jquery-postmessage.min.js
+https://vx.ad.nl/manifest.json
+
+[url] - [code-200] - https://vx.ad.nl/js/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://vx.ad.nl/js/jquery/jquery-3.6.0.js
+[url] - [code-200] - https://vx.ad.nl/js/mother-modern-2.0.js?v=17.37.0
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=
+https://vx.ad.nl/js/ZeroClipboard.swf

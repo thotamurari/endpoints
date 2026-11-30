@@ -1,0 +1,54 @@
+https://dashboard.com.ar/wp-admin/
+https://dashboard.com.ar/wp-admin/admin-ajax.php
+https://www.dashboard.com.ar/
+https://www.dashboard.com.ar/wp-login.php?redirect_to=https%3A%2F%2Fdashboard.com.ar%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.dashboard.com.ar/wp-admin/js/user-profile.min.js?ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/wp-util.min.js?ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/dist/a11y.js?ver=3156534cc54473497e14
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381
+
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/wp-util.js?ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-admin/js/password-strength-meter.js?ver=6.7.11
+https://www.dashboard.com.ar/wp-admin/load-styles.php?c=0&dir=ltr&load%5Bchunk_0%5D=dashicons,buttons,forms,l10n,login&ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-admin/js/user-profile.js?ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/underscore.js?ver=1.13.7
+[url] - [code-200] - https://www.dashboard.com.ar/wp-admin/js/password-strength-meter.min.js?ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/dist/a11y.min.js?ver=3156534cc54473497e14
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/dist/i18n.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/underscore.min.js?ver=1.13.7
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/dist/dom-ready.js?ver=f77871ff7694fffea381
+https://www.dashboard.com.ar/wp-login.php?action=lostpassword
+https://www.dashboard.com.ar/wp-login.php
+https://www.dashboard.com.ar/feed/
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/automatic-copyright-year/script.js?ver=1.0
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/lib/swiper/swiper.js?ver=4.4.6
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+https://www.dashboard.com.ar/xmlrpc.php?rsd
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+https://www.dashboard.com.ar/comments/feed/
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/happyforms/inc/assets/js/frontend.js?ver=1.9.2
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/lib/dialog/dialog.js?ver=4.7.3
+https://www.dashboard.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.dashboard.com.ar%2F&format=xml
+https://www.dashboard.com.ar/wp-json/
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.js?ver=4.0.2
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/happyforms/core/assets/js/frontend/email.js?ver=1.9.2
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/comment-reply.js?ver=6.7.11
+https://www.dashboard.com.ar/wp-json/wp/v2/pages/25
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.7.3
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/jquery/ui/core.js?ver=1.13.3
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/comment-reply.min.js?ver=6.7.11
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/happyforms/core/assets/js/lib/happyforms-select.js?ver=1.9.2
+https://www.dashboard.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.dashboard.com.ar%2F
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/themes/neve/assets/js/frontend.js?ver=2.5.1
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=2.8.5
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/happyforms/core/assets/js/frontend/long-text.js?ver=1.9.2
+[url] - [code-200] - https://www.dashboard.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/js/frontend.js?ver=2.8.5
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/lib/swiper/swiper.min.js?ver=4.4.6
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=2.8.5
+[url] - [code-200] - https://www.dashboard.com.ar/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=2.8.5
+https://campus.dashboard.com.ar/login/index.php

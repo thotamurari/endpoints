@@ -1,0 +1,122 @@
+https://ips.infineon.com/Logo.svg
+https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+https://ssgtm.infineon.com/gtm.js?id=
+https://ips.infineon.com/js/runtime.33db2785.js
+https://ips.infineon.com/js/chunk-vendors.a7422d15.js
+https://ips.infineon.com/js/app.e5398ce5.js
+https://ips.infineon.com/css/chunk-vendors.0978ba91.css
+https://ips.infineon.com/css/app.fc29d678.css
+https://ssgtm.infineon.com/tms?id=
+https://ips.infineon.com/img/buy.64892199.svg
+https://ips.infineon.com/img/model.00647309.svg
+https://ips.infineon.com/img/pdf.785eb50d.svg
+https://ips.infineon.com/img/edit.4ef295da.svg
+https://ips.infineon.com/img/diagram.4296f90f.svg
+https://ips.infineon.com/img/arrow-left.b2f98800.svg
+https://ips.infineon.com/img/arrow-right.3353f7d1.svg
+data:image/svg+xml;charset=utf-8,%3Csvg width='8' height='6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.91 5.211 4.41.201a.52.52 0 0 0-.82 0L.09 5.21A.502.502 0 0 0 .5 6h7a.5.5 0 0 0 .41-.789Z' fill='%231D1D1D'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg width='8' height='6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7.91 5.211 4.41.201a.52.52 0 0 0-.82 0L.09 5.21A.502.502 0 0 0 .5 6h7a.5.5 0 0 0 .41-.789Z' fill='%23999'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg width='8' height='6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m.09.789 3.5 5.01a.52.52 0 0 0 .82 0L7.91.79A.502.502 0 0 0 7.5 0h-7a.5.5 0 0 0-.41.789Z' fill='%231D1D1D'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg width='8' height='6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m.09.789 3.5 5.01a.52.52 0 0 0 .82 0L7.91.79A.502.502 0 0 0 7.5 0h-7a.5.5 0 0 0-.41.789Z' fill='%23999'/%3E%3C/svg%3E
+https://ips.infineon.com/
+https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@200;400;600&display=swap
+https://fonts.googleapis.com/css2?family=Roboto:wght@200;400&display=swap
+https://fonts.googleapis.com/css2?family=Roboto&family=Source+Sans+3:ital@0;1&display=swap
+https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap
+https://ips.infineon.com/img/Search.18200a8a.svg
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath fill='%2328a745' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='5'%3E%3Cpath fill='%23343a40' d='M2 0 0 2h4zm0 5L0 3h4z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23dc3545'%3E%3Ccircle cx='6' cy='6' r='4.5'/%3E%3Cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3E%3Ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath fill='%23fff' d='m6.564.75-3.59 3.612-1.538-1.55L0 4.26l2.974 2.99L8 2.193z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Cpath stroke='%23fff' d='M0 2h4'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%23fff'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cpath stroke='rgba(0, 0, 0, 0.5)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cpath stroke='rgba(255, 255, 255, 0.5)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' width='8' height='8'%3E%3Cpath d='m5.25 0-4 4 4 4 1.5-1.5L4.25 4l2.5-2.5L5.25 0z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' width='8' height='8'%3E%3Cpath d='m2.75 0-1.5 1.5L3.75 4l-2.5 2.5L2.75 8l4-4-4-4z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none'%3E%3Cpath opacity='.3' d='m51 1 25 23 24 22H1l25-22zm0 100 25-23 24-22H1l25 22z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none'%3E%3Cpath d='m51 1 25 23 24 22H1l25-22z'/%3E%3Cpath opacity='.3' d='m51 101 25-23 24-22H1l25 22z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none'%3E%3Cpath opacity='.3' d='m51 1 25 23 24 22H1l25-22z'/%3E%3Cpath d='m51 101 25-23 24-22H1l25 22z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' opacity='.3' d='m51 1 25 23 24 22H1l25-22zm0 100 25-23 24-22H1l25 22z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='m51 1 25 23 24 22H1l25-22z'/%3E%3Cpath fill='%23fff' opacity='.3' d='m51 101 25-23 24-22H1l25 22z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' opacity='.3' d='m51 1 25 23 24 22H1l25-22z'/%3E%3Cpath fill='%23fff' d='m51 101 25-23 24-22H1l25 22z'/%3E%3C/svg%3E
+https://ips.infineon.com/img/Down2.46dcef3d.svg
+https://ips.infineon.com/img/Clear.cbb7c87e.svg
+https://ips.infineon.com/img/Down.b6705e55.svg
+https://ips.infineon.com/img/Clear-1920.562a2097.svg
+https://ips.infineon.com/img/Down-1920.81bd400d.svg
+https://ips.infineon.com/img/Down2-1920.14150380.svg
+https://ips.infineon.com/img/Clear-1366.8e689644.svg
+https://ips.infineon.com/img/Down-1366.bc739884.svg
+https://ips.infineon.com/img/Down2-1366.753484da.svg
+https://ips.infineon.com/img/Up2.3764c467.svg
+https://ips.infineon.com/img/Up.0b1d031d.svg
+https://ips.infineon.com/img/Cross.95d54bef.svg
+https://ips.infineon.com/img/buy-16.6157206d.svg
+https://ips.infineon.com/img/download.830929a0.svg
+https://ips.infineon.com/img/Arrow-16.72b1c83f.svg
+https://ips.infineon.com/img/Pdf.005488a9.svg
+https://ips.infineon.com/img/%D0%A1ross-1920.3a71df46.svg
+https://ips.infineon.com/img/Group2.311b7a49.svg
+https://ips.infineon.com/img/Group1920.e9e65c3b.svg
+https://ips.infineon.com/img/Vector.392da689.svg
+https://ips.infineon.com/img/VectorHover.e736d722.svg
+https://ips.infineon.com/img/Vector-1366.6fcf6e07.svg
+https://ips.infineon.com/img/VectorHover-1366.f60d3c64.svg
+https://
+https://ips.infineon.com/oauth2/callback
+https//
+https://ips.infineon.com/auth/refresh-token
+https://ips.infineon.com/feature
+https://ips.infineon.com/transient-thermal-impedance
+https://ips.infineon.com/img/file-pdf-16-white.b65859e1.svg
+https://ips.infineon.com/img/Menu-left.e5159aa2.svg
+https://ips.infineon.com/img/Cross-16.b1d716d3.svg
+https://ips.infineon.com/img/Description-16.c16eeca7.svg
+https://ips.infineon.com/img/Table-16.8416d99b.svg
+https://ips.infineon.com/img/Simulation-16.70979947.svg
+https://ips.infineon.com/img/circuits.1a20c2a3.svg
+https://ips.infineon.com/img/package.e055d052.svg
+https://ips.infineon.com/img/open-menu.8c4280e2.svg
+https://ips.infineon.com/img/open-menu-ocean.eb0632dd.svg
+https://ips.infineon.com/img/Filter-white.6e865435.svg
+https://ips.infineon.com/img/Arrow-down.365ea50c.svg
+https://ips.infineon.com/img/minus-16.1feb7ece.svg
+https://ips.infineon.com/img/plus-16.5b5ab521.svg
+https://ips.infineon.com/img/Chevron-up-dark.20274a69.svg
+https://ips.infineon.com/img/Description.7b25d4dc.svg
+https://ips.infineon.com/img/Description-16-ocean.4310672e.svg
+https://ips.infineon.com/img/Table-16-ocean.711f4769.svg
+https://ips.infineon.com/img/Simulation-16-ocean.e642906d.svg
+https://ips.infineon.com/img/circuits-ocean.641326dd.svg
+https://ips.infineon.com/img/package-ocean.31d35282.svg
+https://ips.infineon.com/img/Arrow-down-ocean.560abb75.svg
+https://ips.infineon.com/img/Chevron-up.dbd368bc.svg
+https://ips.infineon.com/img/minus-16-ocean.ec4c6305.svg
+https://ips.infineon.com/img/plus-16-ocean.e4a64b2c.svg
+https://ips.infineon.com/img/Description-white.c52d6adc.svg
+https://ips.infineon.com/img/Windows-24-white.3c7ad03a.svg
+https://ips.infineon.com/img/Menu-left-24-white.9874453d.svg
+https://ips.infineon.com/img/Windows-24.f183f37e.svg
+https://ips.infineon.com/img/Menu-left-24.237471f7.svg
+https://ips.infineon.com/img/Vector-up.fbdf90ee.svg
+https://ips.infineon.com/img/Vector-up-active.7c21c5dc.svg
+https://ips.infineon.com/img/Vector-down.4dacc148.svg
+https://ips.infineon.com/img/Vector-down-active.ac51c839.svg
+https://ips.infineon.com/img/Preferences-16.e3f35ddf.svg
+https://ips.infineon.com/img/Close.b4125e6e.svg
+https://ips.infineon.com/img/Cross-16-ocean.9690bed7.svg
+https://ips.infineon.com/img/Reset.ad9e4cf0.svg
+https://ips.infineon.com/img/arrow-left-24.d8ea5511.svg
+https://ips.infineon.com/img/arrow-left-24-green.f8943689.svg
+https://ips.infineon.com/img/arrow-right-24.b6133523.svg
+https://ips.infineon.com/img/arrow-right-24-white.9b2f6780.svg
+https://ips.infineon.com/img/Pen.db2fe722.svg
+https://ips.infineon.com/img/Filter.82294bd3.svg
+https://ips.infineon.com/img/buy-16-white.82c7b31e.svg
+https://ips.infineon.com/img/download-white.0cc7f9e7.svg
+https://ips.infineon.com/img/file-pdf-16.fbe60a7a.svg
+https://ips.infineon.com/img/Arrow-right.1a1b2fd2.svg
+https://ips.infineon.com/img/Check.6eb2a63b.svg
+https://ips.infineon.com/img/Info-box.b93ffed1.svg
+https://ips.infineon.com/img/Email.5a8c62c4.svg

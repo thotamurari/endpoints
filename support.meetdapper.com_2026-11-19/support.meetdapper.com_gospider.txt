@@ -1,0 +1,72 @@
+https://support.meetdapper.com/children
+https://support.meetdapper.com/groups
+https://support.meetdapper.com/organizations
+https://support.meetdapper.com/requests
+https://support.meetdapper.com/registration
+https://support.meetdapper.com/plans
+https://support.meetdapper.com/accounts
+https://support.meetdapper.com/account
+https://support.meetdapper.com/proxy
+https://support.meetdapper.com/rules
+https://support.meetdapper.com/tags
+https://support.meetdapper.com/ticket_fields
+https://support.meetdapper.com/reports
+https://support.meetdapper.com/search
+https://support.meetdapper.com/slas
+https://support.meetdapper.com/integrations
+https://support.meetdapper.com/users
+https://support.meetdapper.com/suspended_tickets
+https://support.meetdapper.com/events
+https://support.meetdapper.com/console
+https://support.meetdapper.com/requests/*/satisfaction/
+https://support.meetdapper.com/hc/activity
+https://support.meetdapper.com/hc/change_language/
+https://support.meetdapper.com/hc/communities/public/topics/*?*filter=
+https://support.meetdapper.com/hc/communities/public/questions$
+https://support.meetdapper.com/hc/communities/public/questions?*filter=
+https://support.meetdapper.com/hc/communities/public/questions/unanswered
+https://support.meetdapper.com/hc/*/signin
+https://support.meetdapper.com/hc/requests/
+https://support.meetdapper.com/hc/*/requests/
+https://support.meetdapper.com/hc/*/requests/new
+https://support.meetdapper.com/hc/*/search
+https://support.meetdapper.com/api/v2/help_center/*/articles/*/stats/view
+https://support.meetdapper.com/api/v2/help_center/community/posts/*/stats/view
+https://support.meetdapper.com/access/normal
+https://support.meetdapper.com/access/sso_bypass
+https://support.meetdapper.com/access/unauthenticated
+https://support.meetdapper.com/theming
+https://support.meetdapper.com/knowledge
+https://support.meetdapper.com/access/
+https://support.meetdapper.com/auth/
+https://support.meetdapper.com/cdn-cgi/
+https://support.meetdapper.com/tickets
+https://support.meetdapper.com
+https://support.meetdapper.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.meetdapper.com%2Ftags&role=end_user
+https://support.meetdapper.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdapperservices.zendesk.com&auth_origin=360004351013%2Ctrue%2Ctrue&brand_id=360004351013&locale=1&return_to=https%3A%2F%2Fsupport.meetdapper.com%2F&theme=hc
+https://support.meetdapper.com/agent/admin/ticket_fields
+https://support.meetdapper.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.meetdapper.com%2Frules&role=end_user
+https://support.meetdapper.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.meetdapper.com%2Fsuspended_tickets&role=end_user
+https://support.meetdapper.com/auth/v3/signin?role=end_user
+https://support.meetdapper.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.meetdapper.com%2Forganizations&role=end_user
+https://support.meetdapper.com/auth/v3/signin?brand_id=360004351013&return_to=https%3A%2F%2Fsupport.meetdapper.com%2Ftheming&role=end_user
+https://support.meetdapper.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.meetdapper.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.meetdapper.com/hc/favicon
+https://support.meetdapper.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://axiomzenportfolio.okta.com/app/zendesk/exk7ip2146X6bCdJP357/sso/saml?RelayState=https%3A%2F%2Fsupport.meetdapper.com%2Ftickets&brand_id=360004351013&SAMLRequest=hZFPT8JAEMXvfIrN3rftVsB2Q0saiEkTNAbUg7fNdgiN%2B6fubBH99IYCCR7U%0A67z55b15M5sfjCZ78Ng6W1AeJXRejmYoje5E1YedXcN7DxjIwWiLYhAK2nsr%0AnMQWhZUGUAQlNtX9SqRRIjrvglNO0yvkb0Iigg%2Bts5TUy4IeAc8UZCobQ85u%0AYDxl48n2luWNzBioCc%2BzTE1TnlFSI%2FZQWwzShoKmSTplnDOeP6WJSLjg%2FJWS%0Al8t1aZRQUl3MFs5ib8BvwO9bBc%2FrVUF3IXQo4riRXQceTwpGX2AbwLdIORNL%0ApQAxPoak5VCUGEL48n94Fl%2Fvn1t%2BkAbq5aPTrfokldbuY%2BFBBiho8D1Qcue8%0AkeH3BnnEh0nbsO2wKsDIVldN4wGRxuXJ9ec7y9E3%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://axiomzenportfolio.okta.com/app/zendesk/exk7ip2146X6bCdJP357/sso/saml?RelayState=https%3A%2F%2Fsupport.meetdapper.com%2Freports&brand_id=360004351013&SAMLRequest=hZHNTsMwEITvfQrL9yR2miBqNamiVkiRCkIUOHBznK0a4Z%2FgdUrh6VFTKpUD%0AcN3ZTzM7O18cjCZ78Ng5W1AeM7ooJ3OURveiGsLOPsDbABjIwWiLYhQKOngr%0AnMQOhZUGUAQlNtXtWqQxE713wSmn6QXyNyERwYfOWUrqVUGPgI9mLGsanqsI%0AmiaPMiZZJK%2BnEGXbNG3y6TTL2ZaSGnGA2mKQNhQ0ZelVxHnEZ48pE4wLnr5Q%0A8ny%2BLo0ZJdXZbOksDgb8Bvy%2BU%2FD0sC7oLoQeRZK0su%2FB40nB%2BBNsC%2FgaK2cS%0AqRQgJseQtByLEmMIX%2F4Pz5PL%2Fe%2BW76SBenXvdKc%2BSKW1e196kAEKGvwAlNw4%0Ab2T4vUEe83HStdF2XBVgZKertvWASJPy5PrzneXkCw%3D%3D%0A
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://support.meetdapper.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://support.meetdapper.com/auth/v3/_next/
+https://support.meetdapper.com/auth/v3/_next/static/chunks/static/chunks/

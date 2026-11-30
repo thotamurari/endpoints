@@ -1,0 +1,116 @@
+https://kalangala.go.ug/misc/*.css$
+https://kalangala.go.ug/misc/*.css?
+https://kalangala.go.ug/misc/*.js$
+https://kalangala.go.ug/misc/*.js?
+https://kalangala.go.ug/misc/*.gif
+https://kalangala.go.ug/misc/*.jpg
+https://kalangala.go.ug/misc/*.jpeg
+https://kalangala.go.ug/misc/*.png
+https://kalangala.go.ug/modules/*.css$
+https://kalangala.go.ug/modules/*.css?
+https://kalangala.go.ug/modules/*.js$
+https://kalangala.go.ug/modules/*.js?
+https://kalangala.go.ug/modules/*.gif
+https://kalangala.go.ug/modules/*.jpg
+https://kalangala.go.ug/modules/*.jpeg
+https://kalangala.go.ug/modules/*.png
+https://kalangala.go.ug/profiles/*.css$
+https://kalangala.go.ug/profiles/*.css?
+https://kalangala.go.ug/profiles/*.js$
+https://kalangala.go.ug/profiles/*.js?
+https://kalangala.go.ug/profiles/*.gif
+https://kalangala.go.ug/profiles/*.jpg
+https://kalangala.go.ug/profiles/*.jpeg
+https://kalangala.go.ug/profiles/*.png
+https://kalangala.go.ug/themes/*.css$
+https://kalangala.go.ug/themes/*.css?
+https://kalangala.go.ug/themes/*.js$
+https://kalangala.go.ug/themes/*.js?
+https://kalangala.go.ug/themes/*.gif
+https://kalangala.go.ug/themes/*.jpg
+https://kalangala.go.ug/themes/*.jpeg
+https://kalangala.go.ug/themes/*.png
+https://kalangala.go.ug/includes/
+https://kalangala.go.ug/misc/
+https://kalangala.go.ug/modules/
+https://kalangala.go.ug/profiles/
+https://kalangala.go.ug/scripts/
+https://kalangala.go.ug/themes/
+https://kalangala.go.ug/CHANGELOG.txt
+https://kalangala.go.ug/cron.php
+https://kalangala.go.ug/INSTALL.mysql.txt
+https://kalangala.go.ug/INSTALL.pgsql.txt
+https://kalangala.go.ug/INSTALL.sqlite.txt
+https://kalangala.go.ug/install.php
+https://kalangala.go.ug/INSTALL.txt
+https://kalangala.go.ug/LICENSE.txt
+https://kalangala.go.ug/MAINTAINERS.txt
+https://kalangala.go.ug/update.php
+https://kalangala.go.ug/UPGRADE.txt
+https://kalangala.go.ug/xmlrpc.php
+https://kalangala.go.ug/admin/
+https://kalangala.go.ug/comment/reply/
+https://kalangala.go.ug/filter/tips/
+https://kalangala.go.ug/node/add/
+https://kalangala.go.ug/search/
+https://kalangala.go.ug/user/register/
+https://kalangala.go.ug/user/password/
+https://kalangala.go.ug/user/login/
+https://kalangala.go.ug/user/logout/
+https://kalangala.go.ug/?q=admin/
+https://kalangala.go.ug/?q=comment/reply/
+https://kalangala.go.ug/?q=filter/tips/
+https://kalangala.go.ug/?q=node/add/
+https://kalangala.go.ug/?q=search/
+https://kalangala.go.ug/?q=user/password/
+https://kalangala.go.ug/?q=user/register/
+https://kalangala.go.ug/?q=user/login/
+https://kalangala.go.ug/?q=user/logout/
+https://kalangala.go.ug
+[url] - [code-200] - https://kalangala.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+https://kalangala.go.ug/rss.xml
+https://kalangala.go.ug/
+https://kalangala.go.ug/search/node
+https://kalangala.go.ug/departments
+https://kalangala.go.ug/lg/vision-mission
+https://kalangala.go.ug/dept/education
+https://kalangala.go.ug/lg/location-size
+[url] - [code-200] - https://kalangala.go.ug/sites/all/modules/google_analytics/googleanalytics.js?rkpjes
+https://kalangala.go.ug/programme/parish-development-model
+[url] - [code-200] - https://kalangala.go.ug/misc/jquery.once.js?v=1.2
+https://kalangala.go.ug/lg/overview
+https://kalangala.go.ug/about-us
+https://kalangala.go.ug/service
+[url] - [code-200] - https://kalangala.go.ug/misc/drupal.js?rkpjes
+[url] - [code-200] - https://kalangala.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.10.2
+https://kalangala.go.ug/Tenders
+[url] - [code-200] - https://kalangala.go.ug/sites/all/modules/jquery_update/replace/jquery/1.10/jquery.min.js?v=1.10.2
+https://kalangala.go.ug/Tourism
+[url] - [code-200] - https://kalangala.go.ug/misc/jquery-extend-3.4.0.js?v=1.10.2
+https://kalangala.go.ug/lg/population-culture
+https://kalangala.go.ug/dept/management-support
+https://kalangala.go.ug/contact
+https://kalangala.go.ug/dept/finance-planning
+https://kalangala.go.ug/Forms
+https://kalangala.go.ug/jobs
+https://kalangala.go.ug/Reports
+https://kalangala.go.ug/opportunities
+[url] - [code-200] - https://kalangala.go.ug/sites/all/modules/admin_menu/admin_devel/admin_devel.js?rkpjes
+[url] - [code-200] - https://kalangala.go.ug/sites/all/themes/lgs/js/custom.js?rkpjes
+[url] - [code-200] - https://kalangala.go.ug/misc/drupal.js?0
+[url] - [code-200] - https://kalangala.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.4.4
+https://kalangala.go.ug/dept/trade-industry-and-local-economic-development-commercial
+https://kalangala.go.ug/news/acf-opening-new-opportunities-farmers-and-agribusinesses-kalangala
+https://kalangala.go.ug/announcement
+https://kalangala.go.ug/dept/community-based
+https://kalangala.go.ug/lg/political-and-administrative-structure
+https://kalangala.go.ug/publications
+[url] - [code-200] - https://kalangala.go.ug/sites/all/modules/nivo_slider/js/nivo_slider.js?rkpjes
+https://kalangala.go.ug/publications/pdm-beneficiary-list
+https://kalangala.go.ug/content/sebandeke-richard
+https://kalangala.go.ug/publications/service-delivery-standards
+https://kalangala.go.ug/publications/approved-salary-structure
+https://kalangala.go.ug/dept/natural-resources
+https://kalangala.go.ug/opportunites/come-tour-and-learn
+https://kalangala.go.ug/news/1st-quarter-cash-limits-fy202627

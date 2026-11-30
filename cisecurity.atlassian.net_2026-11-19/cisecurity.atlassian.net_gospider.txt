@@ -1,0 +1,15 @@
+https://cisecurity.atlassian.net/
+https://cisecurity.atlassian.net/wiki/
+https://cisecurity.atlassian.net/sr/
+https://cisecurity.atlassian.net/si/
+https://cisecurity.atlassian.net/charts
+https://cisecurity.atlassian.net/secure/ConfigureReport.jspa
+https://cisecurity.atlassian.net/secure/ConfigureReport!default.jspa
+https://cisecurity.atlassian.net/secure/admin/
+https://cisecurity.atlassian.net/l/cx/
+https://cisecurity.atlassian.net/login
+https://cisecurity.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F44582e36-0628-4701-aab7-b655db989a34%26continue%3Dhttps%253A%252F%252Fcisecurity.atlassian.net%252F&application=jira&orgId=c836e1e4-9f65-4e05-9e93-22a0b39a2a0e
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F44582e36-0628-4701-aab7-b655db989a34%26continue%3Dhttps%253A%252F%252Fcisecurity.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=c836e1e4-9f65-4e05-9e93-22a0b39a2a0e
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcisecurity.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F44582e36-0628-4701-aab7-b655db989a34%26continue%3Dhttps%253A%252F%252Fcisecurity.atlassian.net&application=jira&orgId=c836e1e4-9f65-4e05-9e93-22a0b39a2a0e

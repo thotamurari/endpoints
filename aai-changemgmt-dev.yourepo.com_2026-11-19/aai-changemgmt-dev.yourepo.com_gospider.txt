@@ -1,0 +1,10 @@
+https://aai-changemgmt-dev.yourepo.com/
+https://aai-changemgmt-dev.yourepo.com/.well-known/
+https://aai-changemgmt-dev.yourepo.com/Release
+https://aai-changemgmt-dev.yourepo.com/cgi-bin
+https://aai-changemgmt-dev.yourepo.com/payment_endpoint
+https://aai-changemgmt-dev.yourepo.com/*.inc$
+https://aai-changemgmt-dev.yourepo.com/*.cgi
+https://aai-changemgmt-dev.yourepo.com/*.bz2$
+https://aai-changemgmt-dev.yourepo.com/*.deb$
+https://aai-changemgmt-dev.yourepo.com

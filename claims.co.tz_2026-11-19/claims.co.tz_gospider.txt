@@ -1,0 +1,49 @@
+https://claims.co.tz/wp-admin/
+https://claims.co.tz/wp-admin/admin-ajax.php
+https://claims.co.tz
+http://claims.co.tz/wp-login.php?redirect_to=http%3A%2F%2Fclaims.co.tz%2Fwp-admin%2F&reauth=1
+https://claims.co.tz/feed/
+https://claims.co.tz/2025/06/17/hello-world/
+[url] - [code-200] - http://claims.co.tz/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+https://claims.co.tz/
+https://claims.co.tz/comments/feed/
+[url] - [code-200] - http://claims.co.tz/wp-admin/js/password-strength-meter.js?ver=7.1.5
+http://claims.co.tz/
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/underscore.js?ver=1.13.8
+https://claims.co.tz/xmlrpc.php?rsd
+[url] - [code-200] - http://claims.co.tz/wp-admin/js/user-profile.min.js?ver=7.1.5
+http://claims.co.tz/wp-login.php?action=lostpassword
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - http://claims.co.tz/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/wp-tooltip.js?ver=7.1.5
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+https://claims.co.tz/wp-json/
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/wp-util.min.js?ver=7.1.5
+http://claims.co.tz/wp-admin/load-styles.php?c=0&dir=ltr&load%5Bchunk_0%5D=dashicons,buttons,forms,l10n,wp-base-styles,wp-tooltip,login&ver=7.1.5
+
+http://claims.co.tz/wp-login.php
+http://claims.co.tz/feed/
+http://claims.co.tz/2025/06/17/hello-world/
+http://claims.co.tz/xmlrpc.php?rsd
+https://claims.co.tz/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fclaims.co.tz%2F2025%2F06%2F17%2Fhello-world%2F&format=xml
+http://claims.co.tz/comments/feed/
+https://claims.co.tz/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fclaims.co.tz%2F2025%2F06%2F17%2Fhello-world%2F
+https://claims.co.tz/2025/06/17/hello-world/feed/
+[url] - [code-200] - https://claims.co.tz/wp-includes/js/comment-reply.js?ver=7.1.5
+https://claims.co.tz/2025/06/17/hello-world/?replytocom=1
+https://claims.co.tz/wp-json/wp/v2/posts/1
+http://claims.co.tz/wp-json/
+[url] - [code-200] - https://claims.co.tz/wp-includes/js/comment-reply.min.js?ver=7.1.5
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/comment-reply.min.js?ver=7.1.5
+http://claims.co.tz/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fclaims.co.tz%2F2025%2F06%2F17%2Fhello-world%2F&format=xml
+[url] - [code-200] - http://claims.co.tz/wp-includes/js/comment-reply.js?ver=7.1.5
+http://claims.co.tz/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fclaims.co.tz%2F2025%2F06%2F17%2Fhello-world%2F
+http://claims.co.tz/2025/06/17/hello-world/?replytocom=1
+http://claims.co.tz/2025/06/17/hello-world/feed/
+http://claims.co.tz/wp-json/wp/v2/posts/1

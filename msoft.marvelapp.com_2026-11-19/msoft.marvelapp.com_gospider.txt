@@ -1,0 +1,80 @@
+https://msoft.marvelapp.com
+https://msoft.marvelapp.com/manifest.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/main.0080267d.chunk.js
+[url] - [code-200] - https://statics.teams.microsoft.com/sdk/v1.2/js/MicrosoftTeams.js
+
+[url] - [code-200] - https://statics.teams.microsoft.com/sdk/v1.2/js/MicrosoftTeams.min.js
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/2.a0089961.chunk.js
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/openUrl.json
+[url] - [code-200] - https://msoft.marvelapp.com/doubletap.json
+https://msoft.marvelapp.com/player/:vanityId/:type
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/overlayTransition.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/doubletap.json
+https://msoft.marvelapp.com/error
+[url] - [code-200] - https://msoft.marvelapp.com/resize.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/removeOverlay.json
+https://msoft.marvelapp.com/config
+[url] - [code-200] - https://msoft.marvelapp.com/removeOverlay.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/resize.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/player.json
+[url] - [code-200] - https://msoft.marvelapp.com/scrollContainer.json
+[url] - [code-200] - https://msoft.marvelapp.com/openUrl.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/overlay.json
+[url] - [code-200] - https://msoft.marvelapp.com/overlay.json
+https://msoft.marvelapp.com/signup
+https://msoft.marvelapp.com/personal/
+[url] - [code-200] - https://msoft.marvelapp.com/timer.json
+[url] - [code-200] - https://msoft.marvelapp.com/player.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/navigation.json
+https://msoft.marvelapp.com/signin
+[url] - [code-200] - https://msoft.marvelapp.com/pinch.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/pinch.json
+https://msoft.marvelapp.com/static/js/image/png
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/swipe.json
+https://msoft.marvelapp.com/static/js/text/css
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/mousemove.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/scrollContainer.json
+[url] - [code-200] - https://msoft.marvelapp.com/goalReached.json
+https://msoft.marvelapp.com/static/js/static/js/
+[url] - [code-200] - https://msoft.marvelapp.com/screen.json
+https://msoft.marvelapp.com/personal
+[url] - [code-200] - https://msoft.marvelapp.com/startRecording.json
+https://msoft.marvelapp.com/list/tabs/:type
+[url] - [code-200] - https://msoft.marvelapp.com/mousemove.json
+https://msoft.marvelapp.com/static/js/text/javascript
+[url] - [code-200] - https://msoft.marvelapp.com/swipe.json
+https://msoft.marvelapp.com/config/
+[url] - [code-200] - https://msoft.marvelapp.com/overlayTransition.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/user.json
+[url] - [code-200] - https://msoft.marvelapp.com/navigation.json
+[url] - [code-200] - https://msoft.marvelapp.com/tap.json
+https://msoft.marvelapp.com/oauth/redirect/:type/
+[url] - [code-200] - https://msoft.marvelapp.com/stopRecording.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/hotspot.json
+[url] - [code-200] - https://msoft.marvelapp.com/screenTransition.json
+https://msoft.marvelapp.com/signin/:rootpage
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/timer.json
+https://msoft.marvelapp.com/oauth/redirect/signin/
+https://msoft.marvelapp.com/text/css
+[url] - [code-200] - https://msoft.marvelapp.com/user.json
+[url] - [code-200] - https://msoft.marvelapp.com/scroll.json
+[url] - [code-200] - https://msoft.marvelapp.com/hotspot.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/tap.json
+https://msoft.marvelapp.com/company
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/stopRecording.json
+https://msoft.marvelapp.com/help
+https://msoft.marvelapp.com/player/
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/goalReached.json
+https://msoft.marvelapp.com/oauth/callback
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/screen.json
+https://msoft.marvelapp.com/text/javascript
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/startRecording.json
+https://msoft.marvelapp.com/static/js/
+https://msoft.marvelapp.com/oauth/redirect/signup/
+https://msoft.marvelapp.com/tab/
+[url] - [code-200] - https://msoft.marvelapp.com/miss.json
+https://msoft.marvelapp.com/remove
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/scroll.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/miss.json
+[url] - [code-200] - https://msoft.marvelapp.com/static/js/screenTransition.json
+https://msoft.marvelapp.com/image/png

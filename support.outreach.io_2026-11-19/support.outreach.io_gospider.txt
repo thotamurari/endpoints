@@ -1,0 +1,53 @@
+https://support.outreach.io/
+https://support.outreach.io/support/search
+https://support.outreach.io/support/tickets/
+https://support.outreach.io/support/login
+https://support.outreach.io/support/login-verification
+https://support.outreach.io/login/normal/
+https://support.outreach.io/helpdesk/attachments
+https://support.outreach.io/helpdesk/
+https://support.outreach.io/public/tickets/
+https://support.outreach.io/*/hit$
+https://support.outreach.io/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://outreach-916409258370076526.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Foutreach-help.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsupport.outreach.io
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+https://support.outreach.io/support/tickets/new
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/frameworks-c88a824bbb2bde9ff8a5cdeb9805a21b3b81f0389c8cab84f8ad7b0ae1c087c9.js
+https://outreach-916409258370076526.myfreshworks.com/login/auth/1770244941245?client_id=451979510707337272&redirect_uri=https%3A%2F%2Foutreach-help.freshdesk.com%2Ffreshid%2Fcustomer_authorize_callback%3Fhd%3Dsupport.outreach.io
+[url] - [code-200] - https://dash.freshworks.com/us-login/static/js/main.34291b1f.js
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/preview-interactions.js
+https://support.outreach.io/support/search/solutions
+https://support.outreach.io/support/solutions/159000556242
+https://support.outreach.io/support/solutions/159000556238
+https://support.outreach.io/support/solutions/159000558930
+https://support.outreach.io/support/solutions/159000558356
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/locales/en.js
+https://support.outreach.io/support/solutions/159000556241
+https://support.outreach.io/support/solutions/articles/159000437513-outreach-product-release-notes-november-2026
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/integrations.js
+https://support.outreach.io/support/solutions/159000556245
+https://support.outreach.io/support/solutions/159000556244
+https://support.outreach.io/support/solutions/159000558938
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/marketplace.js
+https://support.outreach.io/support/solutions/159000559259
+https://support.outreach.io/support/solutions/159000558928
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/nonce.js
+https://support.outreach.io/support/solutions/159000556239
+https://support.outreach.io/support/solutions/159000556237
+https://support.outreach.io/support/solutions/articles/159000426394
+https://support.outreach.io/support/solutions/159000558929
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/head.js
+[url] - [code-200] - https://support.outreach.io/assets/cdn/portal/scripts/bottom.js
+
+https://support.outreach.io/support/solutions/159000556243
+https://support.outreach.io/support/solutions/159000556246

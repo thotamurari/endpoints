@@ -1,0 +1,16 @@
+https://ecilia.atlassian.net/
+https://ecilia.atlassian.net/wiki/
+https://ecilia.atlassian.net/sr/
+https://ecilia.atlassian.net/si/
+https://ecilia.atlassian.net/charts
+https://ecilia.atlassian.net/secure/ConfigureReport.jspa
+https://ecilia.atlassian.net/secure/ConfigureReport!default.jspa
+https://ecilia.atlassian.net/secure/admin/
+https://ecilia.atlassian.net/l/cx/
+https://ecilia.atlassian.net/login
+https://ecilia.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fecilia.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc65bb8ea-6745-420c-91af-5a1c2d9bce57%26continue%3Dhttps%253A%252F%252Fecilia.atlassian.net%252F&application=jira&orgId=f6a42222-0d11-4a73-bb1b-6fb73f64fb5d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fc65bb8ea-6745-420c-91af-5a1c2d9bce57%26continue%3Dhttps%253A%252F%252Fecilia.atlassian.net%252Fwiki%252F&application=confluence&orgId=f6a42222-0d11-4a73-bb1b-6fb73f64fb5d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc65bb8ea-6745-420c-91af-5a1c2d9bce57%26continue%3Dhttps%253A%252F%252Fecilia.atlassian.net&application=jira&orgId=f6a42222-0d11-4a73-bb1b-6fb73f64fb5d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc65bb8ea-6745-420c-91af-5a1c2d9bce57%26continue%3Dhttps%253A%252F%252Fecilia.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=f6a42222-0d11-4a73-bb1b-6fb73f64fb5d

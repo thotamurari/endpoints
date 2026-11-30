@@ -1,0 +1,105 @@
+https://class.zendesk.com/children
+https://class.zendesk.com/groups
+https://class.zendesk.com/organizations
+https://class.zendesk.com/requests
+https://class.zendesk.com/registration
+https://class.zendesk.com/plans
+https://class.zendesk.com/accounts
+https://class.zendesk.com/account
+https://class.zendesk.com/proxy
+https://class.zendesk.com/rules
+https://class.zendesk.com/tags
+https://class.zendesk.com/ticket_fields
+https://class.zendesk.com/reports
+https://class.zendesk.com/search
+https://class.zendesk.com/slas
+https://class.zendesk.com/integrations
+https://class.zendesk.com/users
+https://class.zendesk.com/suspended_tickets
+https://class.zendesk.com/events
+https://class.zendesk.com/console
+https://class.zendesk.com/requests/*/satisfaction/
+https://class.zendesk.com/hc/activity
+https://class.zendesk.com/hc/change_language/
+https://class.zendesk.com/hc/communities/public/topics/*?*filter=
+https://class.zendesk.com/hc/communities/public/questions$
+https://class.zendesk.com/hc/communities/public/questions?*filter=
+https://class.zendesk.com/hc/communities/public/questions/unanswered
+https://class.zendesk.com/hc/*/signin
+https://class.zendesk.com/hc/requests/
+https://class.zendesk.com/hc/*/requests/
+https://class.zendesk.com/hc/*/requests/new
+https://class.zendesk.com/hc/*/search
+https://class.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://class.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://class.zendesk.com/access/normal
+https://class.zendesk.com/access/sso_bypass
+https://class.zendesk.com/access/unauthenticated
+https://class.zendesk.com/theming
+https://class.zendesk.com/knowledge
+https://class.zendesk.com/access/
+https://class.zendesk.com/auth/
+https://class.zendesk.com/cdn-cgi/
+https://class.zendesk.com/tickets
+https://class.zendesk.com
+https://class.zendesk.com/agent/admin/ticket_fields
+https://class.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fclass.zendesk.com&auth_origin=360001249652%2Cfalse%2Ctrue&brand_id=360001249652&locale=1277&return_to=https%3A%2F%2Fclass.zendesk.com%2F&theme=hc
+https://support.class.com.au/auth/v3/signin?return_to=https%3A%2F%2Fclass.zendesk.com%2Ftickets&role=agent
+https://support.class.com.au/auth/v3/signin?return_to=https%3A%2F%2Fclass.zendesk.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://class.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://class.zendesk.com/hc
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://class.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://class.zendesk.com/password/reset
+https://class.zendesk.com/register
+https://class.zendesk.com/signin
+https://class.zendesk.com/tsv
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://class.zendesk.com/password/forgot
+https://class.zendesk.com/_error
+https://class.zendesk.com/mfa/manage
+https://class.zendesk.com/error
+https://class.zendesk.com/password/set
+https://class.zendesk.com/sso_bypass
+https://class.zendesk.com/auth/v3/_next/
+https://class.zendesk.com/application/json
+https://class.zendesk.com/mfa
+https://class.zendesk.com/mfa/required
+https://class.zendesk.com/access/token
+https://class.zendesk.com/_app
+https://support.class.com.au/auth/v3/password/forgot?brand_id=360001249652&return_to=https%253A%252F%252Fclass.zendesk.com%252Ftickets%253Fbrand_id%253D360001249652&locale=en-us
+https://class.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://class.zendesk.com/static/chunks/
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://class.zendesk.com/mfa/setup
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://class.zendesk.com/auth/v2/login/continue_with_sso_tracking?remote_auth_id=360002420192&role=consumer&brand_id=360001249652
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://login.microsoftonline.com/04cec6fe-dada-491a-bc0b-653bb8deb15b/saml2?RelayState=https%3A%2F%2Fclass.zendesk.com%2Ftickets%3Fbrand_id%3D360001249652&brand_id=360001249652&SAMLRequest=fZHNTsMwEITvfQrLdydx0oTWalJFrZAiFYRa4MDNcjZqhH%2BK1ymFp0cNVIJD%0Aue7Op9mdWSxPRpMjeOydLSmPErqsJguURh9EPYS93cLbABjIyWiLYlyUdPBW%0AOIk9CisNoAhK7Oq7jUijRBy8C045TX8h%2FxMSEXzonaWkWZf0DHim8iztcpWx%0AaZfO2XR2kzPZzhVL26yDQnKuZhklDeIAjcUgbShpmqQF45zx%2BWNSCD4XefFC%0AyfPluzRKKKkvZitncTDgd%2BCPvYKn7aak%2BxAOKOJYaYkYfYJtAV8j5UwslQLE%0A%2BHwbrcZ8xOjtq6vMIv4t%2B8n0Xhpo1g9O9%2BqD1Fq795UHGaCkwQ9Aya3zRobr%0AefGIj5O%2BZd0oFWBkr%2Bu29YBI4%2Brb9W951eQL%0A
+https://class.zendesk.com/auth/v2/login/continue_with_sso_tracking?remote_auth_id=360002420192&role=agent&return_to=https%3A%2F%2Fclass.zendesk.com%2Ftickets%3Fbrand_id%3D360001249652&brand_id=360001249652
+https://support.class.com.au/auth/v3/password/forgot?brand_id=360001249652&return_to=https%253A%252F%252Fclass.zendesk.com%252Freports%253Fbrand_id%253D360001249652&locale=en-us
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://class.zendesk.com/auth/v2/login/continue_with_sso_tracking?remote_auth_id=360002420192&role=agent&return_to=https%3A%2F%2Fclass.zendesk.com%2Freports%3Fbrand_id%3D360001249652&brand_id=360001249652
+https://login.microsoftonline.com/04cec6fe-dada-491a-bc0b-653bb8deb15b/saml2?RelayState=https%3A%2F%2Fclass.zendesk.com%2Freports%3Fbrand_id%3D360001249652&brand_id=360001249652&SAMLRequest=fZHNTsMwEITvfQrLdydOCIFYSaqoFVKkglALHLi5zlaN8E%2FxOqXw9KiBSuVQ%0ArrvzaXZnyunBaLIHj72zFU0iTqf1pERp9E40Q9jaJbwPgIEcjLYoxkVFB2%2BF%0Ak9ijsNIAiqDEqrlfiDTiYuddcMppeob8T0hE8KF3lpJ2XtEj4Jm6zQtQec6y%0ANM9YBgqYzNYZ21xJvi5yrtb8hpIWcYDWYpA2VDTlac6ShCXFE89FUojr4pWS%0Al9N3acQpaU5mM2dxMOBX4Pe9gufloqLbEHYo4lhpiRh9ge0A3yLlTCyVAsT4%0AeButx3zE6O3ri0wZn8t%2BM32QBtr5o9O9%2BiSN1u5j5kEGqGjwA1By57yR4XJe%0ASZSMk75jm1EqwMheN13nAZHG9Y%2Fr3%2FLqyTc%3D%0A
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://support.class.com.au/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://class.zendesk.com/

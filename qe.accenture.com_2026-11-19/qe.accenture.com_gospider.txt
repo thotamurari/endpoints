@@ -1,0 +1,43 @@
+https://qe.accenture.com
+[url] - [code-200] - https://qe.accenture.com/js/internal/sso.js
+
+[url] - [code-200] - https://qe.accenture.com/js/jquery-3.5.1.min.js
+[url] - [code-200] - https://qe.accenture.com/js/Security/crypto.js
+[url] - [code-200] - https://qe.accenture.com/js/Security/aes_new.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/msal.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/bootstrap-5.3.3/js/bootstrap.bundle.js
+[url] - [code-200] - https://qe.accenture.com/js/Security/pbkdf2_new.js
+https://qe.accenture.com/sso.html
+[url] - [code-200] - https://qe.accenture.com/js/plugins/bootstrap-5.3.3/js/bootstrap.bundle.min.js
+https://qe.accenture.com/unauthorized.html
+https://qe.accenture.com/home.html
+[url] - [code-200] - https://qe.accenture.com/js/plugins/aos/aos.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/themes/animated.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/angularNav.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/archive.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/search.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/themes/frozen.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/successStories.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/notifications/toastr/toastr.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/visitsAndFeedback.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/plugins/forceDirected.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/plugins/rangeSelector.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/addUpdateData.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/Tag-Input-Plugin/tagsinput.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/dataTable/buttons.html5.min.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/themes/material.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/plugins/sunburst.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/dataTable/jquery.dataTables.min.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/charts.js
+[url] - [code-200] - https://qe.accenture.com/js/internal/common.js
+[url] - [code-200] - https://qe.accenture.com/js/angular/angular-route.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/dataTable/dataTables.buttons.min.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/maps.js
+[url] - [code-200] - https://qe.accenture.com/js/angular/angular.min.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/plugins/annotation.js
+[url] - [code-200] - https://qe.accenture.com/js/plugins/amcharts4_10_21/core.js
+https://qe.accenture.com/views/successStoriesNew.jsp
+https://qe.accenture.com/views/addUpdateData.jsp
+[url] - [code-200] - https://qe.accenture.com/js/plugins/dataTable/datatables.export.js
+https://qe.accenture.com/views/portal.jsp
+https://qe.accenture.com/views/searchPortal.jsp

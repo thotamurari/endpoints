@@ -1,0 +1,67 @@
+https://apollo.zendesk.com/children
+https://apollo.zendesk.com/groups
+https://apollo.zendesk.com/organizations
+https://apollo.zendesk.com/requests
+https://apollo.zendesk.com/registration
+https://apollo.zendesk.com/plans
+https://apollo.zendesk.com/accounts
+https://apollo.zendesk.com/account
+https://apollo.zendesk.com/proxy
+https://apollo.zendesk.com/rules
+https://apollo.zendesk.com/tags
+https://apollo.zendesk.com/ticket_fields
+https://apollo.zendesk.com/reports
+https://apollo.zendesk.com/search
+https://apollo.zendesk.com/slas
+https://apollo.zendesk.com/integrations
+https://apollo.zendesk.com/users
+https://apollo.zendesk.com/suspended_tickets
+https://apollo.zendesk.com/events
+https://apollo.zendesk.com/console
+https://apollo.zendesk.com/requests/*/satisfaction/
+https://apollo.zendesk.com/hc/activity
+https://apollo.zendesk.com/hc/change_language/
+https://apollo.zendesk.com/hc/communities/public/topics/*?*filter=
+https://apollo.zendesk.com/hc/communities/public/questions$
+https://apollo.zendesk.com/hc/communities/public/questions?*filter=
+https://apollo.zendesk.com/hc/communities/public/questions/unanswered
+https://apollo.zendesk.com/hc/*/signin
+https://apollo.zendesk.com/hc/requests/
+https://apollo.zendesk.com/hc/*/requests/
+https://apollo.zendesk.com/hc/*/requests/new
+https://apollo.zendesk.com/hc/*/search
+https://apollo.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://apollo.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://apollo.zendesk.com/access/normal
+https://apollo.zendesk.com/access/sso_bypass
+https://apollo.zendesk.com/access/unauthenticated
+https://apollo.zendesk.com/theming
+https://apollo.zendesk.com/knowledge
+https://apollo.zendesk.com/access/
+https://apollo.zendesk.com/auth/
+https://apollo.zendesk.com/cdn-cgi/
+https://apollo.zendesk.com/tickets
+https://apollo.zendesk.com
+https://apollo.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fapollo.zendesk.com&auth_origin=422121%2Cfalse%2Ctrue&brand_id=422121&locale=16&return_to=https%3A%2F%2Fapollo.zendesk.com%2F&theme=hc
+https://apollo.zendesk.com/auth/v3/signin?brand_id=422121&return_to=https%3A%2F%2Fapollo.zendesk.com%2Ftheming&role=end_user
+https://apollo.zendesk.com/auth/v3/signin?role=end_user
+https://engie.okta-emea.com/app/engie_zendeskapollo_1/exkabha4wzkQH0aBO0i7/sso/saml/?RelayState=https%3A%2F%2Fapollo.zendesk.com%2Ftickets&brand_id=422121&SAMLRequest=fZFPT8JAEMXvfIpm79vutoBlQ0saiEkTNAbUg7dlO4TG%2FVN3toh%2BekPVBGP0%0AOu%2B9vJnfzBcno6MjeGydLQiPGVmUozlKoztR9eFgN%2FDSA4boZLRFMQgF6b0V%0ATmKLwkoDKIIS2%2BpmLdKYic674JTT5CLyf0Iigg%2BtsySqVwU5BzzNJ0w1%2B6sZ%0AlSpL6XjKJN2N8z3N8glPeZMxtgMS1Yg91BaDtKEgKUunlHPKZ%2FcsE1kuJvyJ%0ARI%2Ff16UxI1H1XbZ0FnsDfgv%2B2Cp42KwLcgihQ5EksnNau%2FgdbAP4HCtnEqkU%0AICbn5Ug5ABJDuS9%2Fm%2BfJpf5F81YaqFd3TrfqLaq0dq9LDzJAQYLvgUTXzhsZ%0A%2FibFYz5M2obuB6sAI1tdNY0HRJKUn60%2F31aOPgA%3D%0A
+https://engie.okta-emea.com/app/engie_zendeskapollo_1/exkabha4wzkQH0aBO0i7/sso/saml/?RelayState=https%3A%2F%2Fapollo.zendesk.com%2Freports&brand_id=422121&SAMLRequest=fZFbS8NAEIXf%2ByuWfc9lk%2FS2JCmhRQhUkVZ98G27mdLgXuLOplZ%2FvTRaqIi%2B%0AzjmHM%2FNNvjhpRY7gsLWmoCyM6aIc5Si06njV%2B4PZwGsP6MlJK4N8EAraO8Ot%0AwBa5ERqQe8m31e2aJ2HMO2e9lVbRq8j%2FCYEIzrfWUFKvCnoOuKCZg5gmLA1Y%0AnEyCDLJpIMZ7FkzTmcySXTZJd4KSGrGH2qAXxhc0OVsZC9j8IU55OuPj5JmS%0Ap8t1SRhTUl3KltZgr8FtwR1bCY%2BbdUEP3nfIo0h0VikbfoBpAF9CaXUkpATE%0A6LwcLQdAfCh35W9zHl3r3zTvhIZ6dW9VK99JpZR9WzoQHgrqXQ%2BU3Finhf%2Bb%0AFAvZMGmbYD9YOWjRqqppHCDSqPxq%2Ffm2cvQJ%0A
+https://apollo.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fapollo.zendesk.com%2Ftags&role=end_user
+https://apollo.zendesk.com/agent/admin/ticket_fields
+https://apollo.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fapollo.zendesk.com%2Forganizations&role=end_user
+https://apollo.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fapollo.zendesk.com%2Frules&role=end_user
+https://apollo.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fapollo.zendesk.com%2Fusers&role=end_user
+https://apollo.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fapollo.zendesk.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+https://apollo.zendesk.com/hc/favicon
+https://apollo.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://apollo.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://apollo.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://apollo.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://apollo.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://apollo.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://apollo.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js

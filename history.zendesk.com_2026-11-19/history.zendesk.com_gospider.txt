@@ -1,0 +1,84 @@
+https://history.zendesk.com
+https://history.zendesk.com/children
+https://history.zendesk.com/groups
+https://history.zendesk.com/organizations
+https://history.zendesk.com/requests
+https://history.zendesk.com/registration
+https://history.zendesk.com/plans
+https://history.zendesk.com/accounts
+https://history.zendesk.com/account
+https://history.zendesk.com/proxy
+https://history.zendesk.com/rules
+https://history.zendesk.com/tags
+https://history.zendesk.com/ticket_fields
+https://history.zendesk.com/reports
+https://history.zendesk.com/search
+https://history.zendesk.com/slas
+https://history.zendesk.com/integrations
+https://history.zendesk.com/users
+https://history.zendesk.com/suspended_tickets
+https://history.zendesk.com/events
+https://history.zendesk.com/console
+https://history.zendesk.com/requests/*/satisfaction/
+https://history.zendesk.com/hc/activity
+https://history.zendesk.com/hc/change_language/
+https://history.zendesk.com/hc/communities/public/topics/*?*filter=
+https://history.zendesk.com/hc/communities/public/questions$
+https://history.zendesk.com/hc/communities/public/questions?*filter=
+https://history.zendesk.com/hc/communities/public/questions/unanswered
+https://history.zendesk.com/hc/*/signin
+https://history.zendesk.com/hc/requests/
+https://history.zendesk.com/hc/*/requests/
+https://history.zendesk.com/hc/*/requests/new
+https://history.zendesk.com/hc/*/search
+https://history.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://history.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://history.zendesk.com/access/normal
+https://history.zendesk.com/access/sso_bypass
+https://history.zendesk.com/access/unauthenticated
+https://history.zendesk.com/theming
+https://history.zendesk.com/knowledge
+https://history.zendesk.com/access/
+https://history.zendesk.com/auth/
+https://history.zendesk.com/cdn-cgi/
+https://history.zendesk.com/tickets
+https://history.zendesk.com/agent/admin/ticket_fields
+https://okta.aegm.com/app/zendesk/exk1edbb3x9Jklep21t8/sso/saml?RelayState=https%3A%2F%2Fhistory.zendesk.com%2Ftickets&brand_id=814868&SAMLRequest=fZFRT8IwFIXf%2BRVN37u1czLWsJEFYrIEjQH1wbey3YWFtcXeDtBfb5iSYKK%2B%0A3nu%2BnHPPnc5OuiMHcNhak1ERcDrLR1NUutvLovdbs4K3HtCTk%2B4MymGR0d4Z%0AaRW2KI3SgNJXcl3cL2UUcLl31tvKdvQK%2BZ9QiOB8aw0l5SKjZ8CxJhYxT28F%0Ai5KGs7jZcKZSVbNNBXGaJONkktSUlIg9lAa9Mj6jEY%2FGTAgm0idxI%2FlERpNX%0ASl4u10UBp6S4mM2twV6DW4M7tBU8r5YZ3Xq%2FRxmGCgz4o3U7DD7A1IC7oLI6%0AVFUFiOE5IM2HkuQQwOW%2FA9PwWvPd6oPSUC4ebddW76ToOnucO1AeMupdD5Tc%0AWaeV%2F7sxEYhh0tasGaQStGq7oq4dINIw%2F3L9%2Bb589Ak%3D%0A
+https://aenetworks.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhistory.zendesk.com%2Fsuspended_tickets&role=end_user
+https://okta.aegm.com/app/zendesk/exk1edbb3x9Jklep21t8/sso/saml?RelayState=https%3A%2F%2Fhistory.zendesk.com%2Freports&brand_id=814868&SAMLRequest=fZFPT8JAEMXvfIrN3rftFoJlQ0saiEkTNAbUg7ftdhoa9g%2FubAH99IYqiSbq%0Adeb98t68mS%2FORpMjeOyczSmPErooRnOURh9E2Yed3cBrDxjI2WiLYljktPdW%0AOIkdCisNoAhKbMu7tUijRBy8C045Tb8h%2FxMSEXzonKWkWuX0AniWzYC3dTNm%0AE5hlbFKrMZtldc3SCb9pJZ%2FW6bSlpELsobIYpA05TZN0yjhnfPbIxyLJRJq9%0AUPJ8vS6NEkrKq9nSWewN%2BC34Y6fgabPO6S6EA4o4lmAhnJzfY%2FQOtgHcR8qZ%0AWCoFiPElIC2GksQQwBe%2FA%2FP4u%2Bar1XtpoFo9ON2pN1Jq7U5LDzJAToPvgZJb%0A540MfzfGIz5Muoa1g1SAkZ0um8YDIo2LT9ef7ytGHw%3D%3D%0A
+https://aenetworks.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhistory.zendesk.com%2Frules&role=end_user
+https://aenetworks.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhistory.zendesk.com%2Ftags&role=end_user
+https://aenetworks.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhistory.zendesk.com%2Fusers&role=end_user
+https://support.history.com/auth/v3/signin?brand_id=814868&return_to=https%3A%2F%2Fhistory.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://aenetworks.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhistory.zendesk.com%2Forganizations&role=end_user
+https://history.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://history.zendesk.com/hc
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://aenetworks.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://ok4static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://ok4static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.history.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

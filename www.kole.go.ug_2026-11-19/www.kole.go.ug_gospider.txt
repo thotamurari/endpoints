@@ -1,0 +1,89 @@
+https://www.kole.go.ug/misc/*.css$
+https://www.kole.go.ug/misc/*.css?
+https://www.kole.go.ug/misc/*.js$
+https://www.kole.go.ug/misc/*.js?
+https://www.kole.go.ug/misc/*.gif
+https://www.kole.go.ug/misc/*.jpg
+https://www.kole.go.ug/misc/*.jpeg
+https://www.kole.go.ug/misc/*.png
+https://www.kole.go.ug/modules/*.css$
+https://www.kole.go.ug/modules/*.css?
+https://www.kole.go.ug/modules/*.js$
+https://www.kole.go.ug/modules/*.js?
+https://www.kole.go.ug/modules/*.gif
+https://www.kole.go.ug/modules/*.jpg
+https://www.kole.go.ug/modules/*.jpeg
+https://www.kole.go.ug/modules/*.png
+https://www.kole.go.ug/profiles/*.css$
+https://www.kole.go.ug/profiles/*.css?
+https://www.kole.go.ug/profiles/*.js$
+https://www.kole.go.ug/profiles/*.js?
+https://www.kole.go.ug/profiles/*.gif
+https://www.kole.go.ug/profiles/*.jpg
+https://www.kole.go.ug/profiles/*.jpeg
+https://www.kole.go.ug/profiles/*.png
+https://www.kole.go.ug/themes/*.css$
+https://www.kole.go.ug/themes/*.css?
+https://www.kole.go.ug/themes/*.js$
+https://www.kole.go.ug/themes/*.js?
+https://www.kole.go.ug/themes/*.gif
+https://www.kole.go.ug/themes/*.jpg
+https://www.kole.go.ug/themes/*.jpeg
+https://www.kole.go.ug/themes/*.png
+https://www.kole.go.ug/includes/
+https://www.kole.go.ug/misc/
+https://www.kole.go.ug/modules/
+https://www.kole.go.ug/profiles/
+https://www.kole.go.ug/scripts/
+https://www.kole.go.ug/themes/
+https://www.kole.go.ug/CHANGELOG.txt
+https://www.kole.go.ug/cron.php
+https://www.kole.go.ug/INSTALL.mysql.txt
+https://www.kole.go.ug/INSTALL.pgsql.txt
+https://www.kole.go.ug/INSTALL.sqlite.txt
+https://www.kole.go.ug/install.php
+https://www.kole.go.ug/INSTALL.txt
+https://www.kole.go.ug/LICENSE.txt
+https://www.kole.go.ug/MAINTAINERS.txt
+https://www.kole.go.ug/update.php
+https://www.kole.go.ug/UPGRADE.txt
+https://www.kole.go.ug/xmlrpc.php
+https://www.kole.go.ug/admin/
+https://www.kole.go.ug/comment/reply/
+https://www.kole.go.ug/filter/tips/
+https://www.kole.go.ug/node/add/
+https://www.kole.go.ug/search/
+https://www.kole.go.ug/user/register/
+https://www.kole.go.ug/user/password/
+https://www.kole.go.ug/user/login/
+https://www.kole.go.ug/user/logout/
+https://www.kole.go.ug/?q=admin/
+https://www.kole.go.ug/?q=comment/reply/
+https://www.kole.go.ug/?q=filter/tips/
+https://www.kole.go.ug/?q=node/add/
+https://www.kole.go.ug/?q=search/
+https://www.kole.go.ug/?q=user/password/
+https://www.kole.go.ug/?q=user/register/
+https://www.kole.go.ug/?q=user/login/
+https://www.kole.go.ug/?q=user/logout/
+https://www.kole.go.ug
+[url] - [code-200] - https://www.kole.go.ug/sites/all/modules/admin_menu/admin_devel/admin_devel.js?sc1d3s
+[url] - [code-200] - https://www.kole.go.ug/misc/jquery-extend-3.4.0.js?v=1.12.4
+[url] - [code-200] - https://www.kole.go.ug/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://www.kole.go.ug/sites/all/libraries/nivo-slider/jquery.nivo.slider.pack.js?sc1d3s
+[url] - [code-200] - https://www.kole.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://www.kole.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.12.4
+[url] - [code-200] - https://www.kole.go.ug/sites/all/modules/jquery_update/js/jquery_browser.js?v=0.0.1
+[url] - [code-200] - https://www.kole.go.ug/misc/drupal.js?sc1d3s
+[url] - [code-200] - https://www.kole.go.ug/sites/all/modules/nivo_slider/js/nivo_slider.js?sc1d3s
+[url] - [code-200] - https://www.kole.go.ug/sites/all/themes/lgs/js/custom.js?sc1d3s
+[url] - [code-200] - https://www.kole.go.ug/sites/all/modules/jquery_update/replace/jquery/1.12/jquery.min.js?v=1.12.4
+https://www.kole.go.ug/Tourism
+https://www.kole.go.ug/laws
+https://www.kole.go.ug/events
+https://www.kole.go.ug/dept/education
+https://www.kole.go.ug/News
+https://www.kole.go.ug/news/grievances-box
+https://www.kole.go.ug/Forms
+https://www.kole.go.ug/news-notices

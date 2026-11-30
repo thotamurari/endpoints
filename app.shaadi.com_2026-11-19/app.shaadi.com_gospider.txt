@@ -1,0 +1,16 @@
+https://app.shaadi.com
+https://app.shaadi.com/
+[url] - [code-200] - https://app.shaadi.com/assets/js/pursue.js?q=2
+
+[url] - [code-200] - https://app.shaadi.com/assets/js/load-flex-polyfil.js
+[url] - [code-200] - https://unpkg.com/@babel/polyfill@7.4.0/dist/polyfill.js
+[url] - [code-200] - https://unpkg.com/@babel/polyfill@7.4.0/dist/polyfill.min.js
+[url] - [code-200] - https://app.shaadi.com/assets/polyfills-legacy-DV7wYyxW.js
+[url] - [code-200] - https://app.shaadi.com/assets/js/preload-polyfill.js
+https://app.shaadi.com/manifest.json?v=2
+[url] - [code-200] - https://app.shaadi.com/assets/index-15efe1f5.js
+https://app.shaadi.com/profile-creation/step/
+[url] - [code-200] - https://cdn.sign3.in/jarvis-web/web_sdk/enc/v_1_0_2.umd.js
+[url] - [code-200] - https://img2.shaadi.com/assests/2016/js/da-2-8-2.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/flexibility/2.0.1/flexibility.js
+https://app.shaadi.com/assets/vendor-2be2c031.js

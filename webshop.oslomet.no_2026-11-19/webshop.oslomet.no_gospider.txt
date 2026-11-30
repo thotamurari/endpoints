@@ -1,0 +1,62 @@
+https://webshop.oslomet.no
+https://webshop.oslomet.no/wp-content/uploads/wc-logs/
+https://webshop.oslomet.no/wp-content/uploads/woocommerce_transient_files/
+https://webshop.oslomet.no/wp-content/uploads/woocommerce_uploads/
+https://webshop.oslomet.no/*?add-to-cart=
+https://webshop.oslomet.no/*?*add-to-cart=
+https://webshop.oslomet.no/wp-admin/
+https://webshop.oslomet.no/wp-admin/admin-ajax.php
+https://webshop.oslomet.no/logg-inn/?redirect_to=https://webshop.oslomet.no/wp-admin/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.js?ver=1.19.1
+https://webshop.oslomet.no/xmlrpc.php
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.2.1
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-confirm/3.2.0/jquery-confirm.min.js?ver=3.2.0
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js?ver=1.19.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.mobile.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://webshop.oslomet.no/xmlrpc.php?rsd
+https://webshop.oslomet.no/wp-json/wp/v2/pages/1638
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.2.1
+
+https://webshop.oslomet.no/comments/feed/
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.2.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/iteket-basis/vendors/jquery-validation-1.19.1/localization/messages_no.min.js?ver=1.19.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/comment-reply.js?ver=7.1.5
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/oslomet-webshop-divi-theme/js/divi-child.js?ver=1791917545
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.2.1
+https://webshop.oslomet.no/feed/
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+https://webshop.oslomet.no/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwebshop.oslomet.no%2F&format=xml
+https://webshop.oslomet.no/avbrutt-betaling/
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/jquery.form.min.js?ver=4.3.0
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/core/admin/js/common.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/motion-effects.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/comment-reply.min.js?ver=7.1.5
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.2.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/iteket-basis/vendors/jquery-validation-1.19.1/jquery.validate.min.js?ver=1.19.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.2.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+https://webshop.oslomet.no/personvern/
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/stop-user-enumeration/frontend/js/frontend.js?ver=1.7.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/ui/datepicker.js?ver=1.14.2
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.2.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/iteket-basis/vendors/jquery-validation-1.19.1/localization/messages_no.js?ver=1.19.1
+https://webshop.oslomet.no/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwebshop.oslomet.no%2F
+https://webshop.oslomet.no/
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/salvattore.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/easypiechart.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.2.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/iteket-basis/vendors/jquery-validation-1.19.1/jquery.validate.js?ver=1.19.1
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/sticky-elements.js?ver=4.27.9
+https://webshop.oslomet.no/nytt-passord/?redirect_to
+https://webshop.oslomet.no/logg-inn/
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/magnific-popup.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/plugins/iteket-basis/assets/js/frontend/script.js?ver=3.11.20
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/jquery.form.js?ver=4.3.0
+[url] - [code-200] - https://webshop.oslomet.no/wp-content/themes/Divi/js/scripts.min.js?ver=4.27.9
+[url] - [code-200] - https://webshop.oslomet.no/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://webshop.oslomet.no/wp-json/

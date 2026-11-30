@@ -1,0 +1,21 @@
+https://rocket.ixigo.com/videos/default-og.jpg
+https://rocket.ixigo.com/
+https://rocket.ixigo.com/*.pdf$
+https://rocket.ixigo.com/*.mp4$
+https://rocket.ixigo.com/reports/
+https://rocket.ixigo.com/policies/
+https://rocket.ixigo.com/legal/
+https://rocket.ixigo.com/investors/
+https://rocket.ixigo.com/investors/*
+https://rocket.ixigo.com/apple-touch-icon.png$
+https://rocket.ixigo.com/favicon-96x96.png$
+https://rocket.ixigo.com/favicon.ico$
+https://rocket.ixigo.com/favicon.svg$
+https://rocket.ixigo.com/site.webmanifest$
+https://rocket.ixigo.com/web-app-manifest-192x192.png$
+https://rocket.ixigo.com/web-app-manifest-512x512.png$
+https://rocket.ixigo.com/group/group-booking-air-india
+https://rocket.ixigo.com/group/
+https://rocket.ixigo.com
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js

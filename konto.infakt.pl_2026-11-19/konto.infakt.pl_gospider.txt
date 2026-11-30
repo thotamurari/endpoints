@@ -1,0 +1,11 @@
+https://konto.infakt.pl/api/
+https://konto.infakt.pl/oauth/
+https://konto.infakt.pl/wyloguj
+https://konto.infakt.pl
+https://konto.infakt.pl/auth/apple
+https://konto.infakt.pl/manifest.json
+[url] - [code-200] - https://konto.infakt.infaktcdn.pl/assets/infakt_components-b1def9a32d2c2b04614d687c9040c0a96e7dee65edc3283fb9a1909d22c31df6.js
+https://konto.infakt.pl/auth/google_oauth2
+https://konto.infakt.pl/rejestracja
+https://konto.infakt.pl/haslo/nowe
+[url] - [code-200] - https://konto.infakt.infaktcdn.pl/assets/authorization-0720488cf1486b21413768cd9f546c96e06d564f87bedc841e43a6b112f59e59.js

@@ -1,0 +1,116 @@
+https://www.joomla.org/*.js***************
+https://www.joomla.org/*.css**************
+https://www.joomla.org/*.png**************
+https://www.joomla.org/*.jpg**************
+https://www.joomla.org/*.jpeg**************
+https://www.joomla.org/*.gif**************
+https://www.joomla.org/*.eot**************
+https://www.joomla.org/*.woff**************
+https://www.joomla.org/*.ttf**************
+https://www.joomla.org/*.svg**************
+https://www.joomla.org/*.otf**************
+https://www.joomla.org/*.pdf**************
+https://www.joomla.org/*.PNG**************
+https://www.joomla.org/*.JPG**************
+https://www.joomla.org/*.JPEG**************
+https://www.joomla.org/*.mp3**************
+https://www.joomla.org/administrator/
+https://www.joomla.org/cache/
+https://www.joomla.org/cdn/
+https://www.joomla.org/cgi-bin/
+https://www.joomla.org/cli/
+https://www.joomla.org/components/
+https://www.joomla.org/includes/
+https://www.joomla.org/installation/
+https://www.joomla.org/language/
+https://www.joomla.org/layouts/
+https://www.joomla.org/libraries/
+https://www.joomla.org/lists/
+https://www.joomla.org/media/
+https://www.joomla.org/modules/
+https://www.joomla.org/plugins/
+https://www.joomla.org/templates/
+https://www.joomla.org/t3-assets/
+https://www.joomla.org/tmp/
+https://www.joomla.org/videos/
+https://www.joomla.org
+https://www.joomla.org/current-sponsors.html
+https://www.joomla.org/search.opensearch
+https://www.joomla.org/about-joomla/partners.html
+[url] - [code-200] - https://www.joomla.org/media/vendor/skipto/js/skipto.min.js?4.1.7
+[url] - [code-200] - https://www.joomla.org/media/regularlabs/js/script.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/templates/site/joomla/js/js.cookie.min.js?2.1.4
+https://www.joomla.org/media-press.html
+[url] - [code-200] - https://www.joomla.org/media/system/js/messages.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/system/js/core.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/templates/site/joomla/js/js.cookie.js?2.1.4
+[url] - [code-200] - https://www.joomla.org/media/com_finder/js/finder.js?50b424
+https://www.joomla.org/about-joomla.html
+https://www.joomla.org/core-features.html
+https://www.joomla.org/privacy-policy.html
+https://www.joomla.org/cookie-policy.html
+https://www.joomla.org/announcements/release-news/joomla-6-2-is-here.html
+[url] - [code-200] - https://www.joomla.org/media/vendor/awesomplete/js/awesomplete.js?1.1.7
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/collapse.min.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7
+https://www.joomla.org/announcements.html
+https://www.joomla.org/accessibility-statement.html
+https://www.joomla.org/sponsorship-application.html
+[url] - [code-200] - https://www.joomla.org/media/templates/site/joomla/js/blockadblock.js?3.2.1
+[url] - [code-200] - https://www.joomla.org/media/vendor/skipto/js/skipto.js?4.1.7
+https://www.joomla.org/announcements/release-news/joomla-5-4-10-bugfix-release.html
+[url] - [code-200] - https://www.joomla.org/media/com_finder/js/finder.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/mod_menu/js/menu.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/vendor/hotkeysjs/js/hotkeys.js?3.13.15
+[url] - [code-200] - https://www.joomla.org/media/mod_login/js/admin-login.min.js?50b424
+https://identity.joomla.org/sso/module.php/saml/idp/singleSignOnService?SAMLRequest=hVJNT8MwDP0rVe5tSbYyGq2TBhNi0oBpGxy4oLR1t6A0KXFK4d%2BTdSCGxMcpjv2en%2F3kMYpaNXzaup1ewXML6ILXWmnkfSEjrdXcCJTItagBuSv4enq94Cw64Y01zhRGkSPK3wyBCNZJo0kwn2XkkQ1HOdCE0UokwEbDnFZpSlmeVnlZQpLQ4aBK0gFNzkhwDxY9MyO%2BkacjtjDX6IR2PnXCTkNKQ5puGOXJKWf0gQQzv43UwvWsnXMN8jiWJWgn3Vv0ZEytRGTsNkY0cW3KVkHU7Jp4v4fH%2BUDqrYK13OpbvQb7IgsgwfRzhwujsa3BflTuVosvla7r%2FhPAw8tCUWCf%2FZws9L6%2B%2BI8lwfLD4XOpSz%2FL3%2BbmBxDyq81mGS5v1xsyGe8leG%2BWnfw83Dg%2BxowPB3Hju89nS6Nk8RZcGlsL97s4jWifkWVY9VDeamygkJWE0humlOkuLAgHGamEQiDx5KD6%2FfIm7w%3D%3D&RelayState=https%3A%2F%2Fwww.joomla.org%2Fadministrator%2Findex.php%3Foption%3Dcom_sso%26task%3Dlogin.login%26profile%3Didentity-provider
+[url] - [code-200] - https://www.joomla.org/media/system/js/fields/validate.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/dropdown.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/mod_menu/js/menu.js?50b424
+https://identity.joomla.org/sso/module.php/saml/idp/singleSignOnService?SAMLRequest=hVLfT8IwEP5Xlr7vR4cbrgEShBhJUIigD76YbrtBTdfOXgfy31uGRk0Un3q9%2B7777r7cAHktGzZu7Vbdw2sLaL23WipkXWFIWqOY5iiQKV4DMluw1fh2zuIgYo3RVhdakm%2BU8wyOCMYKrYg3mw7Jcy%2BHrJf3Kc2TGIo4yqsiS9M072eX%2FR6nVZVEZZJwyC6I9wgGHXNIXCNHR2xhptByZV0qilOfUp9m65iyJGVx9ES8qdtGKG471tbaBlkYihKUFfYQvGhdSx5oswkRdVjrspUQNNsmPO7hcC4QaiNhJTZqoVZgdqIA4o0%2Fd5hohW0N5qPycD%2F%2FUtnv9%2F8J4OmNfV5gl%2F2czHe%2B7tzHEG%2F54fCVUKWb5by5%2BQmE7Ga9XvrLxWpNRoOjBOvMMqPfhxuE3zGD00Hcue6z6VJLURy8a21qbv8WpwHtMqL0qw7KWoUNFKISUDrDpNT7iQFuYUgqLhFIODqp%2Fry80Ts%3D&RelayState=https%3A%2F%2Fwww.joomla.org%2Flogin.html%3Ftask%3Dlogin.login%26profile%3Didentity-provider
+[url] - [code-200] - https://www.joomla.org/media/plg_system_webauthn/js/login.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/plg_system_shortcut/js/shortcut.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/plg_system_webauthn/js/login.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/system/js/keepalive.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/collapse.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/mod_login/js/admin-login.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/dropdown.min.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/system/js/fields/validate.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/system/js/keepalive.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/regularlabs/js/script.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/system/js/core.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/templates/site/joomla/js/template.js?50b424
+https://www.joomla.org/sponsor.html
+[url] - [code-200] - https://www.joomla.org/media/system/js/messages.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/vendor/hotkeysjs/js/hotkeys.min.js?3.13.15
+[url] - [code-200] - https://www.joomla.org/media/templates/administrator/atum/js/template.min.js?50b424
+https://www.joomla.org/about-joomla/the-project.html
+[url] - [code-200] - https://www.joomla.org/media/system/js/fields/passwordview.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/plg_system_shortcut/js/shortcut.min.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/templates/administrator/atum/js/template.js?50b424
+[url] - [code-200] - https://www.joomla.org/media/system/js/fields/passwordview.min.js?50b424
+https://www.joomla.org/
+https://www.joomla.org/contribute-to-joomla.html
+https://www.joomla.org/announcements
+
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/popper.min.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/popper.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/dom.js?5.3.8
+[url] - [code-200] - https://www.joomla.org/media/vendor/bootstrap/js/dom.min.js?5.3.8
+https://www.joomla.org/media/regularlabs/js/application/x-www-form-urlencoded
+https://www.joomla.org/media/regularlabs/js/administrator/index.php
+https://www.joomla.org/media/system/js/application/x-www-form-urlencoded
+https://www.joomla.org/administrator/index.php
+https://www.joomla.org/media/system/js/text/html
+https://www.joomla.org/media/regularlabs/js/index.php
+https://www.joomla.org/rss-news-feeds.html
+https://www.joomla.org/awards.html
+https://www.joomla.org/about-joomla/create-and-share.html
+https://www.joomla.org/about-joomla/getting-started.html
+https://www.joomla.org/about-joomla/extension-partners.html
+https://www.joomla.org/about-joomla/the-project/code-of-conduct.html
+https://www.joomla.org/about-joomla/the-project/mission-vision-and-values.html
+https://www.joomla.org/media/vendor/skipto/js/text/css
+https://www.joomla.org/media/system/js/index.php
+https://www.joomla.org/media/system/js/index.php?option=com_example&view=example
+https://www.joomla.org/mailing-lists.html

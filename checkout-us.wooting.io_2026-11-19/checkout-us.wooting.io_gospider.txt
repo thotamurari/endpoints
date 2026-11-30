@@ -1,0 +1,107 @@
+https://checkout-us.wooting.io/
+https://checkout-us.wooting.io/products/account
+https://checkout-us.wooting.io/products/orders
+https://checkout-us.wooting.io/products/checkout
+https://checkout-us.wooting.io/*/products/account
+https://checkout-us.wooting.io/*/products/orders
+https://checkout-us.wooting.io/*/products/checkout
+https://checkout-us.wooting.io/collections/account
+https://checkout-us.wooting.io/collections/orders
+https://checkout-us.wooting.io/collections/checkout
+https://checkout-us.wooting.io/*/collections/account
+https://checkout-us.wooting.io/*/collections/orders
+https://checkout-us.wooting.io/*/collections/checkout
+https://checkout-us.wooting.io/pages/checkout
+https://checkout-us.wooting.io/*/pages/checkout
+https://checkout-us.wooting.io/blogs/*account
+https://checkout-us.wooting.io/blogs/*orders
+https://checkout-us.wooting.io/blogs/*checkout
+https://checkout-us.wooting.io/*/blogs/*account
+https://checkout-us.wooting.io/*/blogs/*orders
+https://checkout-us.wooting.io/*/blogs/*checkout
+https://checkout-us.wooting.io/admin
+https://checkout-us.wooting.io/cart/
+https://checkout-us.wooting.io/*/cart/
+https://checkout-us.wooting.io/checkout
+https://checkout-us.wooting.io/*/checkout
+https://checkout-us.wooting.io/checkouts/
+https://checkout-us.wooting.io/*/checkouts/
+https://checkout-us.wooting.io/orders
+https://checkout-us.wooting.io/*/orders
+https://checkout-us.wooting.io/account/login
+https://checkout-us.wooting.io/*/account/login
+https://checkout-us.wooting.io/account
+https://checkout-us.wooting.io/*/account
+https://checkout-us.wooting.io/77330612508
+https://checkout-us.wooting.io/cdn/wpm/*.js
+https://checkout-us.wooting.io/services
+https://checkout-us.wooting.io/sf_*
+https://checkout-us.wooting.io/.well-known/shopify/monorail
+https://checkout-us.wooting.io/cart.js
+https://checkout-us.wooting.io/*/cart.js
+https://checkout-us.wooting.io/recommendations/products
+https://checkout-us.wooting.io/*/recommendations/products
+https://checkout-us.wooting.io/collections/*sort_by*
+https://checkout-us.wooting.io/*/collections/*sort_by*
+https://checkout-us.wooting.io/collections/*+*
+https://checkout-us.wooting.io/collections/*%2B*
+https://checkout-us.wooting.io/collections/*%2b*
+https://checkout-us.wooting.io/*/collections/*+*
+https://checkout-us.wooting.io/*/collections/*%2B*
+https://checkout-us.wooting.io/*/collections/*%2b*
+https://checkout-us.wooting.io/collections/*filter*&*filter*
+https://checkout-us.wooting.io/*/collections/*filter*&*filter*
+https://checkout-us.wooting.io/blogs/*+*
+https://checkout-us.wooting.io/blogs/*%2B*
+https://checkout-us.wooting.io/blogs/*%2b*
+https://checkout-us.wooting.io/*/blogs/*+*
+https://checkout-us.wooting.io/*/blogs/*%2B*
+https://checkout-us.wooting.io/*/blogs/*%2b*
+https://checkout-us.wooting.io/*?*ls=*&ls=*
+https://checkout-us.wooting.io/*?*ls%3*ls%3*
+https://checkout-us.wooting.io/*?*oseid=*
+https://checkout-us.wooting.io/*?*preview_theme_id=*
+https://checkout-us.wooting.io/*?*preview_script_id=*
+https://checkout-us.wooting.io/products/
+https://checkout-us.wooting.io/*/products/
+https://checkout-us.wooting.io/collections/
+https://checkout-us.wooting.io/*/collections/
+https://checkout-us.wooting.io/pages/
+https://checkout-us.wooting.io/*/pages/
+https://checkout-us.wooting.io/blogs/
+https://checkout-us.wooting.io/*/blogs/
+https://checkout-us.wooting.io
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/cart.js?v=80361240427046189311686718113
+https://checkout-us.wooting.io/ja/cart
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/animations.js?v=114255849464433187621686718111
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/files/fing_load.js?v=10193119923076170796
+
+https://checkout-us.wooting.io/cart
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/constants.js?v=58251544750838685771686718130
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/pubsub.js?v=158357773527763999511686718139
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/cart-notification.js?v=133508293167896966491686718113
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/localization-form.js?v=98683197766447567971686718133
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/details-modal.js?v=25581673532751508451686718131
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+https://checkout-us.wooting.io/.well-known/ucp
+[url] - [code-200] - https://checkout-us.wooting.io/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=21070108
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/details-disclosure.js?v=13653116266235556501686718131
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/search-form.js?v=133129549252120666541686718141
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/compiled_assets/scripts.js?v=91059222781711287881686718170
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/global.js?v=139248116715221171191686718132
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shop/t/1/assets/predictive-search.js?v=162273246065392412141686718136
+https://checkout-us.wooting.io/policies/shipping-policy
+https://checkout-us.wooting.io/collections/all
+https://checkout-us.wooting.io/pages/contact
+https://checkout-us.wooting.io/zh/cart
+https://checkout-us.wooting.io/products/gift-card
+https://checkout-us.wooting.io/ja
+https://checkout-us.wooting.io/zh
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.-VbUJtMG.js
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.ZE-CXg_R.js
+[url] - [code-200] - https://checkout-us.wooting.io/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.CeRn4_Nw.js

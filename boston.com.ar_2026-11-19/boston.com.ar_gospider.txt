@@ -1,0 +1,57 @@
+https://boston.com.ar/wp-json/
+https://boston.com.ar/?rest_route=
+https://boston.com.ar/wp-admin/
+https://boston.com.ar/wp-login
+https://boston.com.ar/cgi-bin
+https://boston.com.ar/*/feed
+https://boston.com.ar/*?s=
+https://boston.com.ar/uncategorized
+https://boston.com.ar/*?q=
+https://boston.com.ar/blog
+https://boston.com.ar/*.js
+https://boston.com.ar/*.css
+https://boston.com.ar/*.webp
+https://boston.com.ar/*.jpg
+https://boston.com.ar/*.jpeg
+https://boston.com.ar/*.png
+https://boston.com.ar/deposito-y-retiro/
+https://boston.com.ar/condiciones-generales/
+https://boston.com.ar/politica-de-autoexclusion/
+https://boston.com.ar/politica-aml/
+https://boston.com.ar/juego-responsable/
+https://boston.com.ar/politica-de-privacidad/
+https://boston.com.ar/terminos-y-condiciones/
+https://boston.com.ar/soporte/
+https://boston.com.ar/codigo-promocional/
+https://boston.com.ar/bono/
+https://boston.com.ar/app/
+https://boston.com.ar/
+https://boston.com.ar/wp-login.php?redirect_to=https%3A%2F%2Fboston.com.ar%2Fwp-admin%2F&reauth=1
+https://boston.com.ar/wp-login.php?action=lostpassword
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/wp-tooltip.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://boston.com.ar/wp-admin/js/password-strength-meter.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://boston.com.ar/wp-admin/js/password-strength-meter.min.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-admin/js/user-profile.min.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-admin/js/user-profile.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/wp-util.min.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/wp-util.js?ver=7.1.2
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://boston.com.ar/wp-login.php
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://boston.com.ar/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216

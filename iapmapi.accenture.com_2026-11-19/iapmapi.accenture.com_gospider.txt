@@ -1,0 +1,21 @@
+https://iapmapi.accenture.com
+[url] - [code-200] - https://iapmapi.accenture.com/runtime.4c27cd44dde7a70d.js
+[url] - [code-200] - https://iapmapi.accenture.com/assets/js/jquery.min.js
+[url] - [code-200] - https://iapmapi.accenture.com/scripts.f1cee00cfb79dc07.js
+[url] - [code-200] - https://iapmapi.accenture.com/assets/js/jquery.js
+[url] - [code-200] - https://iapmapi.accenture.com/polyfills.2696f0c04ed6cf1a.js
+https://iapmapi.accenture.com/portal
+
+[url] - [code-200] - https://iapmapi.accenture.com/assets/toolkit/scripts/toolkit.js
+https://iapmapi.accenture.com/image/png
+https://iapmapi.accenture.com/assets/js/image/png
+https://iapmapi.accenture.com/application/json
+https://iapmapi.accenture.com/application/x-www-form-urlencoded
+https://iapmapi.accenture.com/text/xml
+https://iapmapi.accenture.com/assets/js/application/x-www-form-urlencoded
+https://iapmapi.accenture.com/assets/js/text/xml
+https://iapmapi.accenture.com/assets/js/text/html
+https://iapmapi.accenture.com/assets/js/text/plain
+https://iapmapi.accenture.com/text/html
+https://iapmapi.accenture.com/text/plain
+[url] - [code-200] - https://iapmapi.accenture.com/main.244257b57aff5d72.js

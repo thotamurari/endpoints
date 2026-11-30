@@ -1,0 +1,5 @@
+https://onepasslab.dev.accenture.com/
+https://login.microsoftonline.com/f522a16c-72da-4c45-ae3f-e5e0e324fbd2/oauth2/v2.0/authorize?approval_prompt=force&client_id=7803986a-2613-43bf-afea-d5c30b1c9155&redirect_uri=https%3A%2F%2Fonepasslab.dev.accenture.com%2Foauth2%2Fcallback&response_type=code&scope=openid+profile+email&state=rzc2QV28dxfE7T8PyfA30Cr3dRTgmM3UdVyjxT2SCfo%3A%2F
+https://login.microsoftonline.com/f522a16c-72da-4c45-ae3f-e5e0e324fbd2/oauth2/v2.0/authorize?approval_prompt=force&client_id=7803986a-2613-43bf-afea-d5c30b1c9155&redirect_uri=https%3A%2F%2Fonepasslab.dev.accenture.com%2Foauth2%2Fcallback&response_type=code&scope=openid+profile+email&state=el-7e1y0u4osnQwKgr96G6wojTpS1aY8BLZG5kBzeW8%3A%2F
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

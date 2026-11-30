@@ -1,0 +1,13 @@
+https://sso.t-mobile.cz/v2/
+[url] - [code-200] - https://cdn.t-mobile.cz/js/cookie-checker/cookies.js
+[url] - [code-200] - https://cdn.t-mobile.cz/js/cookie-checker/cookies-blocker.min.js
+[url] - [code-200] - https://sso.t-mobile.cz/v2/config.js
+
+[url] - [code-200] - https://sso.t-mobile.cz/v2/vendor/@tmcz/solar-loader/index.min.js
+[url] - [code-200] - https://sso.t-mobile.cz/v2/assets/index-686d5683.js
+https://sso.t-mobile.cz/api/
+https://sso.t-mobile.cz/ucet/odemceni-hesla
+[url] - [code-200] - https://sso.t-mobile.cz/ucet/vendor/@tmcz/solar-loader/index.js
+[url] - [code-200] - https://sso.t-mobile.cz/ucet/vendor/@tmcz/solar-loader/index.min.js
+[url] - [code-200] - https://sso.t-mobile.cz/ucet/config.js
+[url] - [code-200] - https://sso.t-mobile.cz/ucet/assets/index-a13d15c9.js

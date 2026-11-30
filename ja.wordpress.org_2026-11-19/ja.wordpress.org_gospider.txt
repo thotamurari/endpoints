@@ -1,0 +1,45 @@
+https://ja.wordpress.org/wp-admin/
+https://ja.wordpress.org/wp-admin/admin-ajax.php
+https://ja.wordpress.org/wp-admin/load-scripts.php
+https://ja.wordpress.org/wp-admin/load-styles.php
+https://ja.wordpress.org/plugins/search/
+https://ja.wordpress.org
+https://login.wordpress.org/?redirect_to=https%3A%2F%2Fja.wordpress.org%2Fwp-admin%2F&locale=ja
+https://ja.wordpress.org/plugins/
+[url] - [code-200] - https://login.wordpress.org/wp-content/mu-plugins/pub-sync/blocks/time/build/view.js?ver=385bfe9134bf98c52dda
+https://login.wordpress.org/?redirect_to=https%3A%2F%2Fja.wordpress.org%2Fwp-admin%2F&locale=ja&output_format=md
+https://ja.wordpress.org/
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=reCaptcha_v3_init&render=6LckXrgUAAAAANrzcMN7iy_WxvmMcseaaRW-YFts&ver=3
+https://ja.wordpress.org/wp-content/plugins/gutenberg/build/modules/interactivity/index.min.js?ver=7b290c1d3da1e77618ce
+https://ja.wordpress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fja.wordpress.org%2F
+[url] - [code-200] - https://ja.wordpress.org/wp-content/mu-plugins/pub-sync/blocks/time/build/view.js?ver=385bfe9134bf98c52dda
+[url] - [code-200] - https://ja.wordpress.org/wp-content/mu-plugins/pub-sync/blocks/global-header-footer/js/view.js?ver=1794860761
+[url] - [code-200] - https://stats.wp.com/e-202647.js
+[url] - [code-200] - https://ja.wordpress.org/wp-content/mu-plugins/pub-sync/blocks/language-suggest/build/front.js?ver=5f3f8a2de66964d2bf04
+https://ja.wordpress.org/comments/feed/
+[url] - [code-200] - https://ja.wordpress.org/wp-content/plugins/gutenberg/build/modules/block-library/navigation/view.js?ver=459046a3816f848f72d6-20240308
+[url] - [code-200] - https://ja.wordpress.org/wp-content/plugins/gutenberg/build/modules/block-library/navigation/view.min.js?ver=459046a3816f848f72d6-20240308
+https://ja.wordpress.org/?output_format=md
+
+https://ja.wordpress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fja.wordpress.org%2F&format=xml
+https://ja.wordpress.org/wp-json/wp/v2/pages/3700
+https://ja.wordpress.org/patterns/
+https://ja.wordpress.org/download/
+https://ja.wordpress.org/2026/11/11/wordpress-7-2-beta-5/
+https://ja.wordpress.org/themes/
+https://ja.wordpress.org/faq/
+https://ja.wordpress.org/about/privacy/
+https://ja.wordpress.org/support/
+https://ja.wordpress.org/news/
+https://ja.wordpress.org/2008/11/02/showcase/
+https://ja.wordpress.org/feed/
+https://ja.wordpress.org/2026/11/19/wordpress-7-1-5/
+https://ja.wordpress.org/category/general/
+https://ja.wordpress.org/support/forums/
+https://ja.wordpress.org/category/releases/
+https://ja.wordpress.org/about/
+https://ja.wordpress.org/category/announcement/
+https://ja.wordpress.org/get-involved/
+https://ja.wordpress.org/2026/11/18/wordpress-7-2-release-candidate-1/
+https://ja.wordpress.org/download/releases/7.1/
+https://ja.wordpress.org/wp-json/

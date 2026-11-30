@@ -1,0 +1,19 @@
+https://status.hiveos.farm/login
+https://status.hiveos.farm/dashboard
+https://status.hiveos.farm
+[url] - [code-200] - https://status.hiveos.farm/js/jquery-3.3.1.min.js
+[url] - [code-200] - https://status.hiveos.farm/js/main.js
+[url] - [code-200] - https://status.hiveos.farm/js/bootstrap.min.js
+
+https://status.hiveos.farm/service/17
+https://status.hiveos.farm/service/21
+https://status.hiveos.farm/service/19
+https://status.hiveos.farm/service/18
+https://status.hiveos.farm/service/11
+https://status.hiveos.farm/service/10
+https://status.hiveos.farm/service/8
+[url] - [code-200] - https://status.hiveos.farm/js/Chart.bundle.min.js
+https://status.hiveos.farm/service/13
+https://status.hiveos.farm/service/12
+[url] - [code-200] - https://status.hiveos.farm/charts.js
+https://status.hiveos.farm/logs

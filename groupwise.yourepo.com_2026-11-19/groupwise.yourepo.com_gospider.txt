@@ -1,0 +1,10 @@
+https://groupwise.yourepo.com/
+https://groupwise.yourepo.com/.well-known/
+https://groupwise.yourepo.com/Release
+https://groupwise.yourepo.com/cgi-bin
+https://groupwise.yourepo.com/payment_endpoint
+https://groupwise.yourepo.com/*.inc$
+https://groupwise.yourepo.com/*.cgi
+https://groupwise.yourepo.com/*.bz2$
+https://groupwise.yourepo.com/*.deb$
+https://groupwise.yourepo.com

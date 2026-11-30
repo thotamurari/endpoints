@@ -1,0 +1,10 @@
+https://ict.bite.lt/auth/managers/sign_in
+https://ict.bite.lt/auth/managers/sign_in?locale=en
+[url] - [code-200] - https://ict.bite.lt/assets/public-bc73e230.js
+https://ict.bite.lt/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NTEsInB1ciI6ImJsb2JfaWQifX0=--79cd2bd9aea56207248ed9a31159f455195fab57/ICT_Selfcare_terms_of_use_LT.pdf?disposition=attachment&locale=lt
+https://ict.bite.lt/auth/managers/sign_in?locale=lt
+https://ict.bite.lt/auth/managers/password/new?locale=lt
+https://ict.bite.lt/auth/managers/unlock/new?locale=lt
+https://ict.bite.lt/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NTIsInB1ciI6ImJsb2JfaWQifX0=--dc1c7b51c0cf2829ba6e9ea8ed48a37f6e80055d/ICT_Selfcare_terms_of_use_LT.pdf?disposition=attachment&locale=en
+https://ict.bite.lt/auth/managers/password/new?locale=en
+https://ict.bite.lt/auth/managers/unlock/new?locale=en

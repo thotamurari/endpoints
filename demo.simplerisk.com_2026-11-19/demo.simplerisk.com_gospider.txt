@@ -1,0 +1,20 @@
+https://demo.simplerisk.com
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/jquery/dist/jquery.min.js?20261105-001
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://demo.simplerisk.com/js/simplerisk/alert-helper.js?20261105-001
+https://demo.simplerisk.com/reset.php
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/jquery/dist/jquery.js?20261105-001
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/jquery-ui/dist/jquery-ui.min.js?20261105-001
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/toastr/build/toastr.min.js?20261105-001
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/bootstrap/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://demo.simplerisk.com/vendor/node_modules/jquery-ui/dist/jquery-ui.js?20261105-001
+https://demo.simplerisk.com/index.php
+
+https://demo.simplerisk.com/vendor/node_modules/jquery/dist/text/xml
+https://demo.simplerisk.com/vendor/node_modules/jquery/dist/text/html
+https://demo.simplerisk.com/vendor/node_modules/jquery/dist/text/plain
+https://demo.simplerisk.com/vendor/node_modules/bootstrap/dist/js/text/html
+https://demo.simplerisk.com/vendor/node_modules/jquery/dist/application/x-www-form-urlencoded
+https://demo.simplerisk.com/vendor/node_modules/jquery-ui/dist/mm/dd/yy
+https://demo.simplerisk.com/vendor/node_modules/jquery-ui/dist/next/prev
+https://demo.simplerisk.com/vendor/node_modules/jquery-ui/dist/valid/invalid

@@ -1,0 +1,10 @@
+https://cloudpit.io/login
+https://cloudpit.io/password/reset
+[url] - [code-200] - https://cloudpit.io/js/vendor/common.js?ver=v7.26.84
+[url] - [code-200] - https://cloudpit.io/js/modules/auth/login.js?ver=v7.26.84
+[url] - [code-200] - https://cloudpit.io/vendor/js/app.js?ver=v7.26.84
+[url] - [code-200] - https://cloudpit.io/js/app.js?ver=v7.26.84
+[url] - [code-200] - https://cloudpit.io/js-localization/localization.js
+https://cloudpit.io/login/request
+[url] - [code-200] - https://cloudpit.io/js/modules/auth/password_reset.js?ver=v7.26.84
+

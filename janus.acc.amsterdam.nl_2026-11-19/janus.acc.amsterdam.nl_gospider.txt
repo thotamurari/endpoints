@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/72fca1b1-2c2e-4376-a445-294d80196804/oauth2/v2.0/authorize?response_type=code&redirect_uri=https%3A%2F%2Fjanus.acc.amsterdam.nl%2F&client_id=c65c5fae-bda1-4624-8904-e6f6534959d3&nonce=e43658373e168aec1a4d499fcbfc5de9&state=76b8ef928059ee802078820613ca19d3&scope=openid+profile+email+openid
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

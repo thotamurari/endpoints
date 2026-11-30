@@ -1,0 +1,17 @@
+https://community.doctolib.de/
+https://community.doctolib.de/admin/
+https://community.doctolib.de/auth/
+https://community.doctolib.de/assets/js/browser-update*.js
+https://community.doctolib.de/email/
+https://community.doctolib.de/session
+https://community.doctolib.de/user-api-key
+https://community.doctolib.de/*?api_key*
+https://community.doctolib.de/*?*api_key*
+https://community.doctolib.de/badges
+https://community.doctolib.de/my
+https://community.doctolib.de/search
+https://community.doctolib.de/tag/*/l
+https://community.doctolib.de/g
+https://community.doctolib.de/t/*/*.rss
+https://community.doctolib.de/c/*.rss
+https://community.doctolib.de

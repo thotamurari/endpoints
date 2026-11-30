@@ -1,0 +1,46 @@
+https://meeting.tencent.com/s/
+https://meeting.tencent.com/p/
+https://meeting.tencent.com/l/
+https://meeting.tencent.com/dm/
+https://meeting.tencent.com/dw/
+https://meeting.tencent.com/dp/
+https://meeting.tencent.com/crm/
+https://meeting.tencent.com/crw/
+https://meeting.tencent.com/ctw/
+https://meeting.tencent.com/ctm/
+https://meeting.tencent.com/cw/
+https://meeting.tencent.com/ct/
+https://meeting.tencent.com/cm/
+https://meeting.tencent.com/ys/
+https://meeting.tencent.com/rs/
+https://meeting.tencent.com/v2/yuanbao/minutes/
+https://meeting.tencent.com/user-center/
+https://meeting.tencent.com/v2/cloud-record/
+https://meeting.tencent.com/meeting-record/
+https://meeting.tencent.com/live/
+https://meeting.tencent.com/detail.html
+https://meeting.tencent.com/qrcode-login
+https://meeting.tencent.com/msgcode-login
+https://meeting.tencent.com/partner-login
+https://meeting.tencent.com/*login
+https://meeting.tencent.com/download-center
+https://meeting.tencent.com/regist
+https://meeting.tencent.com/source.meeting.qq.com/
+https://meeting.tencent.com
+[url] - [code-200] - https://meeting.tencent.com/packages/meeting-library/build/axios@0.0.1.js
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/user-center/static/dll/dataLibs.dll.js?d597a8f3ae27b3d833ec
+https://cdn.meeting.tencent.com/assets/user-center//manifest.json
+https://meeting.tencent.com/v2/cloud-record/share
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/user-center/static/js/main.077306b7.js
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/user-center/static/dll/reactLibs.dll.js?d597a8f3ae27b3d833ec
+[url] - [code-200] - https://open.work.weixin.qq.com/wwopen/js/jwxwork-1.0.0.js
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/global/js/moment@2.29.4.min.js
+[url] - [code-200] - https://res.wx.qq.com/open/js/jweixin-1.2.0.js
+https://cdn.meeting.tencent.com/assets/meeting-live/manifest.json
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/meeting-live/static/js/quick-title.77637432.chunk.js
+
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/meeting-live/static/js/main.77637432.chunk.js
+[url] - [code-200] - https://ssl.captcha.qq.com/TCaptcha.js
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/meeting-live/libs/tim-js.2.25.0-20221220.js
+https://meeting.tencent.com/wemeet-tapi/
+[url] - [code-200] - https://cdn.meeting.tencent.com/assets/meeting-live/static/js/common.77637432.chunk.js

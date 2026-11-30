@@ -1,0 +1,39 @@
+https://home.org.br/wp-admin/
+https://home.org.br/wp-admin/admin-ajax.php
+https://home.org.br
+https://home.org.br/wp-login.php?redirect_to=https%3A%2F%2Fhome.org.br%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.11
+[url] - [code-200] - https://home.org.br/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=6.4.4
+[url] - [code-200] - https://home.org.br/wp-content/plugins/download-manager/assets/modal/wpdm-modal.min.js?ver=3.3.77
+[url] - [code-200] - https://home.org.br/wp-content/plugins/download-manager/assets/js/wpdm.js?ver=6.2.16
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.11
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/hooks.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://home.org.br/wp-content/plugins/download-manager/assets/modal/wpdm-modal.js?ver=3.3.77
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/js/frontend.js?ver=3.23.4
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.js?ver=4.0.2
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2
+[url] - [code-200] - https://home.org.br/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.js?ver=6.4.4
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2
+[url] - [code-200] - https://home.org.br/wp-content/plugins/download-manager/assets/js/wpdm.min.js?ver=6.2.16
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/hooks.min.js?ver=4169d3cf8e8d95a3d6d5
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/i18n.min.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://home.org.br/wp-content/plugins/download-manager/assets/js/front.min.js?ver=3.3.77
+[url] - [code-200] - https://home.org.br/wp-content/plugins/download-manager/assets/js/front.js?ver=3.3.77
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/i18n.js?ver=9e794f35a71bb98672ae
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.0
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/jquery.form.min.js?ver=4.3.0
+[url] - [code-200] - https://home.org.br/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.1.5
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.23.4
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.23.4
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/jquery.js?ver=3.6.4
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/jquery.form.js?ver=4.3.0
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/ui/core.js?ver=1.13.2
+https://home.org.br/wp-includes/wlwmanifest.xml
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.23.4
+[url] - [code-200] - https://home.org.br/wp-includes/js/jquery/jquery.min.js?ver=3.6.4
+[url] - [code-200] - https://home.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=3.23.4
+[url] - [code-200] - https://home.org.br/wp-includes/js/dist/vendor/wp-polyfill-inert.js?ver=3.1.2

@@ -1,0 +1,10 @@
+https://api.plumsail.com/
+https://api.plumsail.com/swagger/index.html
+[url] - [code-200] - https://api.plumsail.com/swagger/index.js
+
+[url] - [code-200] - https://api.plumsail.com/swagger/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://api.plumsail.com/swagger/swagger-ui-bundle.js
+[url] - [code-200] - https://api.plumsail.com/swagger/DocumentsAPI/swagger.json
+https://api.plumsail.com/swagger/oauth2-redirect.html
+[url] - [code-200] - https://api.plumsail.com/swagger/documents-v2/swagger.json
+[url] - [code-200] - https://api.plumsail.com/swagger/SharePointAPI/swagger.json

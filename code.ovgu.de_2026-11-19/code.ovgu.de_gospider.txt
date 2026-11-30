@@ -1,0 +1,106 @@
+https://code.ovgu.de/users/sign_in
+https://code.ovgu.de/
+https://code.ovgu.de/autocomplete/users
+https://code.ovgu.de/autocomplete/projects
+https://code.ovgu.de/search
+https://code.ovgu.de/admin
+https://code.ovgu.de/profile
+https://code.ovgu.de/dashboard
+https://code.ovgu.de/users
+https://code.ovgu.de/api/v*
+https://code.ovgu.de/help
+https://code.ovgu.de/s/
+https://code.ovgu.de/-/profile
+https://code.ovgu.de/-/profile/
+https://code.ovgu.de/-/user_settings/
+https://code.ovgu.de/-/ide/
+https://code.ovgu.de/-/experiment
+https://code.ovgu.de/users/sign_up
+https://code.ovgu.de/users/*/snippets
+https://code.ovgu.de/*/new
+https://code.ovgu.de/*/edit
+https://code.ovgu.de/*/raw
+https://code.ovgu.de/*/realtime_changes
+https://code.ovgu.de/groups/*/-/analytics
+https://code.ovgu.de/groups/*/-/analytics/
+https://code.ovgu.de/groups/*/-/insights/
+https://code.ovgu.de/groups/*/-/issues_analytics
+https://code.ovgu.de/groups/*/-/contribution_analytics
+https://code.ovgu.de/groups/*/-/group_members
+https://code.ovgu.de/groups/*/-/saml/
+https://code.ovgu.de/groups/*/-/saml_group_links
+https://code.ovgu.de/groups/*/-/settings/
+https://code.ovgu.de/groups/*/-/billings
+https://code.ovgu.de/groups/*/-/hooks
+https://code.ovgu.de/groups/*/-/projects
+https://code.ovgu.de/*/*.git$
+https://code.ovgu.de/*/*.git/*
+https://code.ovgu.de/*/archive/
+https://code.ovgu.de/*/repository/archive*
+https://code.ovgu.de/*/activity
+https://code.ovgu.de/*/-/project_members
+https://code.ovgu.de/*/-/blame/
+https://code.ovgu.de/*/-/branches
+https://code.ovgu.de/*/-/commits/
+https://code.ovgu.de/*/-/commit
+https://code.ovgu.de/*/commit/*.patch
+https://code.ovgu.de/*/commit/*.diff
+https://code.ovgu.de/*/-/compare/
+https://code.ovgu.de/*/-/network/
+https://code.ovgu.de/*/path_locks
+https://code.ovgu.de/*/merge_requests/*.patch
+https://code.ovgu.de/*/merge_requests/*.diff
+https://code.ovgu.de/*/merge_requests/*/diffs
+https://code.ovgu.de/*/services
+https://code.ovgu.de/*/uploads/
+https://code.ovgu.de/*/-/import
+https://code.ovgu.de/*/-/requirements_management/
+https://code.ovgu.de/*/-/pipelines
+https://code.ovgu.de/*/-/pipeline_schedules
+https://code.ovgu.de/*/-/jobs
+https://code.ovgu.de/*/-/ci/
+https://code.ovgu.de/*/-/quality/
+https://code.ovgu.de/*/-/licenses
+https://code.ovgu.de/*/-/security/
+https://code.ovgu.de/*/-/dependencies
+https://code.ovgu.de/*/-/audit_events
+https://code.ovgu.de/*/-/on_demand_scans
+https://code.ovgu.de/*/-/feature_flags
+https://code.ovgu.de/*/-/ml/
+https://code.ovgu.de/*/-/environments
+https://code.ovgu.de/*/-/clusters
+https://code.ovgu.de/*/-/terraform
+https://code.ovgu.de/*/-/terraform_module_registry
+https://code.ovgu.de/*/-/*/configuration
+https://code.ovgu.de/*/-/error_tracking
+https://code.ovgu.de/*/-/metrics
+https://code.ovgu.de/*/-/alert_management
+https://code.ovgu.de/*/-/incidents
+https://code.ovgu.de/*/-/oncall_schedules
+https://code.ovgu.de/*/-/escalation_policies
+https://code.ovgu.de/*/-/*/service_desk
+https://code.ovgu.de/*/-/analytics
+https://code.ovgu.de/*/-/analytics/
+https://code.ovgu.de/*/-/value_stream_analytics
+https://code.ovgu.de/*/-/graphs/
+https://code.ovgu.de/*/insights/
+https://code.ovgu.de/*/-/pipelines/
+https://code.ovgu.de/*/-/settings/
+https://code.ovgu.de/*/-/hooks
+https://code.ovgu.de/*/-/usage_quotas
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/pages.sessions.new.afc2eff0.chunk.js
+https://code.ovgu.de/search/opensearch.xml
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--1ccd7d89.8deea551.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/runtime.d768783b.bundle.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.db04dd7a.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.sessions.new-pages.users-pages.users.show-62bbbb3c.ec8c904f.chunk.js
+https://code.ovgu.de/-/manifest.json
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.snippets.show-super_sidebar.af1f9ecd.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.search.show-super_sidebar.052f515d.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.706284b3.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-c78a0679.f4864b25.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/super_sidebar.392c40de.chunk.js
+[url] - [code-200] - https://code.ovgu.de/assets/webpack/commons-pages.registrations.new-pages.sessions.new.bd757b99.chunk.js
+https://code.ovgu.de/-/users/terms

@@ -1,0 +1,12 @@
+https://verzekeren-et.abnamro.nl/Axon/log-on
+https://verzekeren-et.abnamro.nl/Axon/
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/jscript/tracking.js?07b51bc91ede9eb15c59033138af558eaf63b3b1
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/jscript/maps.js?07b51bc91ede9eb15c59033138af558eaf63b3b1
+
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/jscript/labeler.js?07b51bc91ede9eb15c59033138af558eaf63b3b1
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/states.js
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/jscript/logging.js?07b51bc91ede9eb15c59033138af558eaf63b3b1
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/bootstrap.js?useDebugMode=
+[url] - [code-200] - https://verzekeren-et.abnamro.nl/Axon/jscript/static-self-service.js?07b51bc91ede9eb15c59033138af558eaf63b3b1
+https://verzekeren-et.abnamro.nl/Axon/services/rest/authenticated/remote-user/details-for-front-end
+https://verzekeren-et.abnamro.nl/Axon/services/rest/authenticated/my-properties/details-for-front-end

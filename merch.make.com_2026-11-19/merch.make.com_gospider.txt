@@ -1,0 +1,15 @@
+https://merch.make.com/
+https://merch.make.com/module/kbprivateshop/login
+[url] - [code-200] - https://merch.make.com/modules/kbprivateshop/views/js/front/bootstrap.js
+[url] - [code-200] - https://merch.make.com/modules/kbprivateshop/views/js/front/custom.js
+[url] - [code-200] - https://merch.make.com/modules/kbprivateshop/views/js/front/moment.js
+[url] - [code-200] - https://merch.make.com/modules/kbprivateshop/views/js/front/jquery.min.js
+https://merch.make.com/module/kbprivateshop/forgot
+[url] - [code-200] - https://merch.make.com/module/kbprivateshop/login
+[url] - [code-200] - https://merch.make.com/modules/kbprivateshop/views/js/front/date-picker.js
+[url] - [code-200] - https://merch.make.com/modules/kbprivateshop/views/js/front/bootstrap.min.js
+
+https://merch.make.com/modules/kbprivateshop/views/js/front/text/plain
+https://merch.make.com/modules/kbprivateshop/views/js/front/application/x-www-form-urlencoded
+https://merch.make.com/modules/kbprivateshop/views/js/front/text/xml
+https://merch.make.com/modules/kbprivateshop/views/js/front/text/html

@@ -1,0 +1,135 @@
+https://gift.co.th/
+https://gift.co.th/products/account
+https://gift.co.th/products/orders
+https://gift.co.th/products/checkout
+https://gift.co.th/*/products/account
+https://gift.co.th/*/products/orders
+https://gift.co.th/*/products/checkout
+https://gift.co.th/collections/account
+https://gift.co.th/collections/orders
+https://gift.co.th/collections/checkout
+https://gift.co.th/*/collections/account
+https://gift.co.th/*/collections/orders
+https://gift.co.th/*/collections/checkout
+https://gift.co.th/pages/checkout
+https://gift.co.th/*/pages/checkout
+https://gift.co.th/blogs/*account
+https://gift.co.th/blogs/*orders
+https://gift.co.th/blogs/*checkout
+https://gift.co.th/*/blogs/*account
+https://gift.co.th/*/blogs/*orders
+https://gift.co.th/*/blogs/*checkout
+https://gift.co.th/admin
+https://gift.co.th/cart/
+https://gift.co.th/*/cart/
+https://gift.co.th/checkout
+https://gift.co.th/*/checkout
+https://gift.co.th/checkouts/
+https://gift.co.th/*/checkouts/
+https://gift.co.th/orders
+https://gift.co.th/*/orders
+https://gift.co.th/account/login
+https://gift.co.th/*/account/login
+https://gift.co.th/account
+https://gift.co.th/*/account
+https://gift.co.th/75493015735
+https://gift.co.th/cdn/wpm/*.js
+https://gift.co.th/services
+https://gift.co.th/sf_*
+https://gift.co.th/.well-known/shopify/monorail
+https://gift.co.th/cart.js
+https://gift.co.th/*/cart.js
+https://gift.co.th/recommendations/products
+https://gift.co.th/*/recommendations/products
+https://gift.co.th/collections/*sort_by*
+https://gift.co.th/*/collections/*sort_by*
+https://gift.co.th/collections/*+*
+https://gift.co.th/collections/*%2B*
+https://gift.co.th/collections/*%2b*
+https://gift.co.th/*/collections/*+*
+https://gift.co.th/*/collections/*%2B*
+https://gift.co.th/*/collections/*%2b*
+https://gift.co.th/collections/*filter*&*filter*
+https://gift.co.th/*/collections/*filter*&*filter*
+https://gift.co.th/blogs/*+*
+https://gift.co.th/blogs/*%2B*
+https://gift.co.th/blogs/*%2b*
+https://gift.co.th/*/blogs/*+*
+https://gift.co.th/*/blogs/*%2B*
+https://gift.co.th/*/blogs/*%2b*
+https://gift.co.th/*?*ls=*&ls=*
+https://gift.co.th/*?*ls%3*ls%3*
+https://gift.co.th/*?*oseid=*
+https://gift.co.th/*?*preview_theme_id=*
+https://gift.co.th/*?*preview_script_id=*
+https://gift.co.th/products/
+https://gift.co.th/*/products/
+https://gift.co.th/collections/
+https://gift.co.th/*/collections/
+https://gift.co.th/pages/
+https://gift.co.th/*/pages/
+https://gift.co.th/blogs/
+https://gift.co.th/*/blogs/
+https://gift.co.th
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.th.esm.js
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/layered-slideshow.js?v=30135417790894624731791972786
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+https://gift.co.th/cdn/shop/t/5/assets/utilities.js?v=59721549236175535191791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/localization.js?v=15585934801240115691791972786
+[url] - [code-200] - https://gift.co.th/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/product-inventory.js?v=7173209571153411411791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/overflow-list.js?v=46858356770684902511791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/product-card.js?v=37238785082130356571791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/video-background.js?v=25237992823806706551791972786
+https://gift.co.th/cdn/shop/t/5/assets/scrolling.js?v=162288454571026455011791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/price-per-item.js?v=115937180292451397851791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/popover-polyfill.js?v=119029313658895111201791972786
+https://gift.co.th/cdn/shop/t/5/assets/section-hydration.js?v=108434990705342316311791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/quick-add.js?v=43065342542833269571791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/product-price.js?v=179333985604099329921791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/slideshow.js?v=28306258147874261831791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/dialog.js?v=144816527575655702281791972786
+https://gift.co.th/cdn/shop/t/5/assets/morph.js?v=182601902166245204061791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/volume-pricing.js?v=15442793518842484731791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/page-view-event.js?v=12823247316348680231791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/cart-icon.js?v=109428858171217037751791972786
+[url] - [code-200] - https://gift.co.th/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/product-sku.js?v=28741104639155857071791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/fly-to-cart.js?v=48483246440248933081791972786
+https://gift.co.th/cdn/shop/t/5/assets/section-renderer.js?v=44511745960026958271791972786
+https://gift.co.th/cdn/shop/t/5/assets/component.js?v=175690430936884589731791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/product-form.js?v=75424241456978697291791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/view-transitions.js?v=92646219599560127141791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/component-cart-items.js?v=14476580701730542761791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/auto-close-details.js?v=58350291535404441581791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/component-cart-quantity-selector.js?v=168493463479860323171791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/rte-formatter.js?v=40306132146590816021791972786
+https://gift.co.th/cdn/shop/t/5/assets/events.js?v=99399773727497444581791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/volume-pricing-info.js?v=94479640769665442661791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/media.js?v=37825095869491791421791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/header-menu.js?v=95929844569485293131791972786
+https://gift.co.th/cdn/shop/t/5/assets/recently-viewed-products.js?v=94729125001750262651791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/accordion-custom.js?v=105323356731531709191791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/media-gallery.js?v=154207211298275592001791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/cart-discount.js?v=138990160074728809221791972786
+[url] - [code-200] - https://gift.co.th/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/header-actions.js?v=157135685635924702181791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/header.js?v=183210491532312943441791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/standard-actions-override.js?v=171683365447094389611791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/gift-card-recipient-form.js?v=170482155849799299241791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/theme-drawer.js?v=155110645205299884131791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/component-quantity-selector.js?v=67906657287482036641791972786
+https://gift.co.th/cdn/shop/t/5/assets/focus.js?v=60436577539430446401791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/floating-panel.js?v=151277338116891310371791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/show-more.js?v=94563802205717136101791972786
+https://gift.co.th/.well-known/ucp
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/anchored-popover.js?v=143987075196095667371791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/predictive-search.js?v=162722252387887966571791972786
+[url] - [code-200] - https://gift.co.th/checkouts/internal/preloads.js?locale=th-TH
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/header-drawer.js?v=121243031541024704371791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/variant-picker.js?v=21977969907998071131791972786
+[url] - [code-200] - https://gift.co.th/cdn/shop/t/5/assets/quote-form-width.js?v=49213582085140298671791972786
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fperfectgift.co.th%2F
+https://gift.co.th/cart
+

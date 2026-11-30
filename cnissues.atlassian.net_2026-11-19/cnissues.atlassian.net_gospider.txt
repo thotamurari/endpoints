@@ -1,0 +1,16 @@
+https://cnissues.atlassian.net/
+https://cnissues.atlassian.net/wiki/
+https://cnissues.atlassian.net/sr/
+https://cnissues.atlassian.net/si/
+https://cnissues.atlassian.net/charts
+https://cnissues.atlassian.net/secure/ConfigureReport.jspa
+https://cnissues.atlassian.net/secure/ConfigureReport!default.jspa
+https://cnissues.atlassian.net/secure/admin/
+https://cnissues.atlassian.net/l/cx/
+https://cnissues.atlassian.net/login
+https://cnissues.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa8ac6974-503b-4994-8b05-16a19c075fc7%26continue%3Dhttps%253A%252F%252Fcnissues.atlassian.net%252F&application=jira&orgId=97931309-e671-41ca-bff0-acff9723f628
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fa8ac6974-503b-4994-8b05-16a19c075fc7%26continue%3Dhttps%253A%252F%252Fcnissues.atlassian.net%252Fwiki%252F&application=confluence&orgId=97931309-e671-41ca-bff0-acff9723f628
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcnissues.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa8ac6974-503b-4994-8b05-16a19c075fc7%26continue%3Dhttps%253A%252F%252Fcnissues.atlassian.net&application=jira&orgId=97931309-e671-41ca-bff0-acff9723f628
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa8ac6974-503b-4994-8b05-16a19c075fc7%26continue%3Dhttps%253A%252F%252Fcnissues.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=97931309-e671-41ca-bff0-acff9723f628

@@ -1,0 +1,10 @@
+https://formacion.yourepo.com/
+https://formacion.yourepo.com/.well-known/
+https://formacion.yourepo.com/Release
+https://formacion.yourepo.com/cgi-bin
+https://formacion.yourepo.com/payment_endpoint
+https://formacion.yourepo.com/*.inc$
+https://formacion.yourepo.com/*.cgi
+https://formacion.yourepo.com/*.bz2$
+https://formacion.yourepo.com/*.deb$
+https://formacion.yourepo.com

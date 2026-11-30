@@ -1,0 +1,78 @@
+https://aa-test.zendesk.com/children
+https://aa-test.zendesk.com/groups
+https://aa-test.zendesk.com/organizations
+https://aa-test.zendesk.com/requests
+https://aa-test.zendesk.com/registration
+https://aa-test.zendesk.com/plans
+https://aa-test.zendesk.com/accounts
+https://aa-test.zendesk.com/account
+https://aa-test.zendesk.com/proxy
+https://aa-test.zendesk.com/rules
+https://aa-test.zendesk.com/tags
+https://aa-test.zendesk.com/ticket_fields
+https://aa-test.zendesk.com/reports
+https://aa-test.zendesk.com/search
+https://aa-test.zendesk.com/slas
+https://aa-test.zendesk.com/integrations
+https://aa-test.zendesk.com/users
+https://aa-test.zendesk.com/suspended_tickets
+https://aa-test.zendesk.com/events
+https://aa-test.zendesk.com/console
+https://aa-test.zendesk.com/requests/*/satisfaction/
+https://aa-test.zendesk.com/hc/activity
+https://aa-test.zendesk.com/hc/change_language/
+https://aa-test.zendesk.com/hc/communities/public/topics/*?*filter=
+https://aa-test.zendesk.com/hc/communities/public/questions$
+https://aa-test.zendesk.com/hc/communities/public/questions?*filter=
+https://aa-test.zendesk.com/hc/communities/public/questions/unanswered
+https://aa-test.zendesk.com/hc/*/signin
+https://aa-test.zendesk.com/hc/requests/
+https://aa-test.zendesk.com/hc/*/requests/
+https://aa-test.zendesk.com/hc/*/requests/new
+https://aa-test.zendesk.com/hc/*/search
+https://aa-test.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://aa-test.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://aa-test.zendesk.com/access/normal
+https://aa-test.zendesk.com/access/sso_bypass
+https://aa-test.zendesk.com/access/unauthenticated
+https://aa-test.zendesk.com/theming
+https://aa-test.zendesk.com/knowledge
+https://aa-test.zendesk.com/access/
+https://aa-test.zendesk.com/auth/
+https://aa-test.zendesk.com/cdn-cgi/
+https://aa-test.zendesk.com
+https://aa-test.zendesk.com/tickets
+https://aa-test.zendesk.com/auth/v3/signin?role=end_user
+https://aa-test.zendesk.com/agent/admin/ticket_fields
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Ftags&role=end_user
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Fsuspended_tickets&role=end_user
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Ftickets&role=agent
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Fusers&role=end_user
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Forganizations&role=end_user
+https://aa-test.zendesk.com/hc/favicon
+https://aa-test.zendesk.com/auth/v3/signin?brand_id=14241743006100&return_to=https%3A%2F%2Faa-test.zendesk.com%2Ftheming&role=end_user
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Freports&role=agent
+https://dedrone1678280960.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Faa-test.zendesk.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://aa-test.zendesk.com/hc
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://aa-test.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://aa-test.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://aa-test.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://aa-test.zendesk.com/auth/v3/password/forgot?brand_id=14241743006100&return_to=null&locale=en-us
+[url] - [code-200] - https://aa-test.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://aa-test.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://aa-test.zendesk.com/auth/v3/register?brand_id=14241743006100&return_to=null&locale=en-us
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://dedrone1678280960.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://aa-test.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js

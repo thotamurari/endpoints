@@ -1,0 +1,11 @@
+https://community.contentsquare.com/private/login
+https://community.contentsquare.com/ssoproxy/login?ssoType=token
+[url] - [code-200] - https://cdn-euw1.insided.com/2026-11-18-16-29-21-fd2806214b/dist/destination/js/4252.js
+[url] - [code-200] - https://cdn-euw1.insided.com/sdk/integrations/v1.7.1/connectors-sdk.js
+https://community.contentsquare.com/private/register
+[url] - [code-200] - https://cdn-euw1.insided.com/2026-11-18-16-29-21-fd2806214b/dist/destination/js/app.js
+[url] - [code-200] - https://cdn-euw1.insided.com/2026-11-18-16-29-21-fd2806214b/dist/destination/js/9755.js
+https://community.contentsquare.com/private/resetPassword
+[url] - [code-200] - https://cdn-euw1.insided.com/2026-11-18-16-29-21-fd2806214b/dist/destination/js/6708.js
+https://community.contentsquare.com/site/terms
+[url] - [code-200] - https://cdn-euw1.insided.com/2026-11-18-16-29-21-fd2806214b/dist/destination/js/preact-app.js

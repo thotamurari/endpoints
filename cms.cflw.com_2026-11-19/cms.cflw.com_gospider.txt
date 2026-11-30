@@ -1,0 +1,5 @@
+https://iam.cflw.com/realms/cflw-platform/protocol/openid-connect/auth?approval_prompt=auto&client_id=strapi&code_challenge=3F77ovpWtNwIyslRBgY6X8lZd6vg8bJiJh_SMSfe-ig&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fcms.cflw.com%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=8YW7SAUpIuVm1ZR0ohl11WjStbPuZ2zWKQ7neCzaY5w%3A%252F
+https://cms.cflw.com/
+https://iam.cflw.com/realms/cflw-platform/protocol/openid-connect/auth?approval_prompt=auto&client_id=strapi&code_challenge=ry6DgumBUU46fUnXALwRnVdA1uq0B6bfXiHJsl87GiY&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fcms.cflw.com%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=wwoc4o5xHo3j5apFbgFOtknKsAhA4EbOpxg7dsn6NtA%3A%252F
+[url] - [code-200] - https://iam.cflw.com/resources/d3483/login/cflw/js/menu-button-links.js
+[url] - [code-200] - https://iam.cflw.com/resources/d3483/login/cflw/js/passwordVisibility.js

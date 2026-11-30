@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/ce5330fc-da76-4db0-8b83-9dfdd963f09a/oauth2/v2.0/authorize?approval_prompt=force&client_id=1e91de1d-7fa3-4e25-b74f-e42a67f3feec&redirect_uri=https%3A%2F%2Fdocs.borealisgroup.com%2Foauth2%2Fcallback&response_type=code&scope=openid&state=uYOLBdSezb9BF1nQQ7GLwdjOL16zaHcPbSsdi5ouh8Y%3A%2F
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

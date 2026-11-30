@@ -1,0 +1,19 @@
+https://fin.crowdin.com/translate/
+https://fin.crowdin.com/u/messages/
+https://fin.crowdin.com/checkout
+https://fin.crowdin.com/invite
+https://fin.crowdin.com
+https://fin.crowdin.com:443/u/messages
+https://fin.crowdin.com:443/translate
+https://fin.crowdin.com/
+https://fin.crowdin.com/manifest.json
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/apps/dist/host.js
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/static/js/styles.c305fba1.js
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/css-variables.js
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/static/js/reports-deps.083bf09b.js
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/static/js/indernal-deps.b6b05de0.js
+https://fin.crowdin.com:443/manifest.json
+https://fin.crowdin.com:443/
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/static/js/code-editor-deps.c4d0010e.js
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/static/js/main.e948cd93.js
+[url] - [code-200] - https://enterprise-euw1-statics.crowdin.net/enterprise/a6628983/static/js/deps.26156737.js

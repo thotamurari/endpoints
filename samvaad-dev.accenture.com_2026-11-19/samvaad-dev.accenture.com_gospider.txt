@@ -1,0 +1,22 @@
+https://samvaad-dev.accenture.com/app/
+https://samvaad-dev.accenture.com/system/
+https://samvaad-dev.accenture.com/writable/
+https://samvaad-dev.accenture.com/tests/
+https://samvaad-dev.accenture.com/vendor/
+https://samvaad-dev.accenture.com/spark
+https://samvaad-dev.accenture.com/login
+https://samvaad-dev.accenture.com/logout
+https://samvaad-dev.accenture.com/auth/
+https://samvaad-dev.accenture.com/admin/
+https://samvaad-dev.accenture.com/assets/
+https://samvaad-dev.accenture.com/css/
+https://samvaad-dev.accenture.com/js/
+https://samvaad-dev.accenture.com/images/
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?scope=openid%20profile%20email%20User.Read&state=47ed4717f88d7b66a5391c6397cdd9de&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fsamvaad-dev.accenture.com%2Fmicrosoft-callback&client_id=6efb06fa-2a24-4dcb-913d-978162a8a42a
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?scope=openid%20profile%20email%20User.Read&state=4a9d7a9b6a2ac2a3032e96dc46aad2f0&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fsamvaad-dev.accenture.com%2Fmicrosoft-callback&client_id=6efb06fa-2a24-4dcb-913d-978162a8a42a
+[url] - [code-200] - https://samvaad-dev.accenture.com/js/logoutpage.js
+[url] - [code-200] - https://samvaad-dev.accenture.com/js/jquery-3.7.1.min.js
+[url] - [code-200] - https://samvaad-dev.accenture.com/js/bootstrap.min.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+
+[url] - [code-200] - https://samvaad-dev.accenture.com/js/html2pdf.bundle.min.js

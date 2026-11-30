@@ -1,0 +1,85 @@
+https://jira.atlassian.com/sr/
+https://jira.atlassian.com/si/
+https://jira.atlassian.com/charts
+https://jira.atlassian.com/secure/ConfigureReport.jspa
+https://jira.atlassian.com/secure/ConfigureReport!default.jspa
+https://jira.atlassian.com/secure/attachmentzip/
+https://jira.atlassian.com/issues/?jql=*
+https://jira.atlassian.com/login.jsp
+https://jira.atlassian.com/plugins/servlet/mobile
+https://jira.atlassian.com/secure/admin/
+https://jira.atlassian.com/secure/attachment/
+https://jira.atlassian.com/secure/Dashboard.jspa
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fsecure%25252Fattachmentzip%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D993e40d1-cadc-4db5-a127-f3e8743ca6e2%26response_type%3Dcode
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fcharts%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D1b1d862b-1b8b-467c-89fa-18f94c0d4ae8%26response_type%3Dcode
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D9102e8dc-15c5-4a65-a0a7-23c5cef30a22%26response_type%3Dcode
+https://jira.atlassian.com
+[url] - [code-200] - https://jira.atlassian.com/s/-rzc65s/10030026/1l3t98f/7.1.15/_/plugins/servlet/mobile/download/resources/com.atlassian.soy.soy-template-plugin:soy-deps/atlassian-deps.js
+[url] - [code-202] - https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fs%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D2e75c2f2-fa1a-49a5-a058-6d4a3083878e%26response_type%3Dcode
+[url] - [code-200] - https://jira.atlassian.com/s/-rzc65s/10030026/1l3t98f/7.1.15/_/plugins/servlet/mobile/download/resources/com.atlassian.soy.soy-template-plugin:soy-deps/soyutils.js
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/146725a1700cb37dd647bc39c2541efa-CDN/-rzc65s/10030026/1l3t98f/38d6ba4834ce5d631fc4a32e7e10c9f6/_/plugins/servlet/mobile/download/contextbatch/js/mob-general/batch.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-202] - https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fs%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D21d994f0-df1b-4d99-a683-b9353746b418%26response_type%3Dcode
+https://jira.atlassian.com/secure/AboutPage.jspa/secure/AboutPage.jspa
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js?plugins.jquery.migrate.not.load=false
+https://jira.atlassian.com/osd.jsp
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/2c55e4f1d26dfaa736de841959b25265-CDN/-rzc65s/10030026/1l3t98f/63dac6193fc46058afa72d84a098ac98/_/download/contextbatch/js/atl.global,-_super/batch.js?i18n-function-namespace-disabled=false&locale=en-US&plugins.jquery.migrate.not.load=false
+
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:groupbrowser/jira.webresources:groupbrowser.js
+https://jira.atlassian.com/secure/AboutPage.jspa
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:calendar/jira.webresources:calendar.js
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/be8973cdffae20d255360b28f5517bb6-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira.webresources:group-label-lozenge.js?locale=en-US
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253D%25252Fsecure%25252FConfigureReport%252521default.jspa%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3De9b16f96-44cd-437a-903f-dbf66ed879f8%26response_type%3Dcode
+https://jira.atlassian.com/issues/
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/146725a1700cb37dd647bc39c2541efa-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:calendar-lib/jira.webresources:calendar-lib.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/146725a1700cb37dd647bc39c2541efa-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:autocomplete/jira.webresources:autocomplete.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/146725a1700cb37dd647bc39c2541efa-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira.webresources:jira-project-issuetype-fields.js?i18n-function-namespace-disabled=false&locale=en-US
+https://jira.atlassian.com/secure/BrowseProjects.jspa
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/146725a1700cb37dd647bc39c2541efa-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:searchers-options/jira.webresources:searchers-options.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/1b0afac9cb07e8cfbf04ca4c9abed1af-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:jira-fields/jira.webresources:jira-fields.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+https://jira.atlassian.com/secure/CreateIssue!default.jspa
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253D%25252Fsecure%25252FConfigureReport.jspa%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D1ee21a39-435e-42ef-b643-7a6be41c4906%26response_type%3Dcode
+[url] - [code-200] - https://atl-onetrust-wrapper.atlassian.com/assets/atl-onetrust-wrapper.min.js
+https://jira.atlassian.com/secure/MyJiraHome.jspa
+[url] - [code-202] - https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fnewrelic.js%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D891bcf4d-bb2b-4e45-92ab-e35e83b78574%26response_type%3Dcode
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:auto-theme-handler/jira.webresources:auto-theme-handler.js
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-rzc65s/10030026/1l3t98f/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-lib.js
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/1b0afac9cb07e8cfbf04ca4c9abed1af-CDN/-rzc65s/10030026/1l3t98f/1.0/_/download/batch/jira.webresources:group-pickers/jira.webresources:group-pickers.js?i18n-function-namespace-disabled=false&locale=en-US
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253D%25252Fissues%25252F%25253Fjql%25253D%25252A%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D499406f7-0624-4f9d-89c9-ac0c47129297%26response_type%3Dcode
+https://jira.atlassian.com/secure/LinkJiraIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/credits/AroundTheWorld!default.jspa
+https://jira.atlassian.com/secure/AssignIssue.jspa?atl_token=AKVY-YUFR-9LM7-97AB_70d74abf9b624291b58d92ec1a415946882bcbef_lout&id={0}&&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/RankTop.jspa?issueId={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/CreateSubTaskIssue!default.jspa?parentIssueId={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/AddComment!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ArchiveIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ViewKeyboardShortcuts!default.jspa
+https://jira.atlassian.com/secure/MoveSubTaskChooseOperation!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/VoteOrWatchIssue.jspa?atl_token=AKVY-YUFR-9LM7-97AB_70d74abf9b624291b58d92ec1a415946882bcbef_lout&id={0}&vote=vote&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ViewVoters!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ShowAttachScreenshotFormAction!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/MoveIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/AssignIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/CloneIssueDetails!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/VoteOrWatchIssue.jspa?atl_token=AKVY-YUFR-9LM7-97AB_70d74abf9b624291b58d92ec1a415946882bcbef_lout&id={0}&watch=unwatch&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/RankBottom.jspa?issueId={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/VoteOrWatchIssue.jspa?atl_token=AKVY-YUFR-9LM7-97AB_70d74abf9b624291b58d92ec1a415946882bcbef_lout&id={0}&vote=unvote&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/EditLabels!default.jspa?id={0}&returnUrl=/secure/issues
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/1b0afac9cb07e8cfbf04ca4c9abed1af-CDN/-rzc65s/10030026/1l3t98f/110.3.25/_/download/batch/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-banner-component/com.atlassian.jira.jira-tzdetect-plugin:tzdetect-banner-component.js?i18n-function-namespace-disabled=false&locale=en-US
+https://jira.atlassian.com/secure/EditIssue!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ConvertSubTask.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/AttachFile!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/VoteOrWatchIssue.jspa?atl_token=AKVY-YUFR-9LM7-97AB_70d74abf9b624291b58d92ec1a415946882bcbef_lout&id={0}&watch=watch&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/FindOnBoard.jspa?issueId={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/CreateWorklog!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ManageWatchers!default.jspa?id={0}&returnUrl=/secure/issues
+https://jira.atlassian.com/secure/ConvertIssue.jspa?id={0}&returnUrl=/secure/issues
+[url] - [code-202] - https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fs%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D6465c55c-bd09-4a3c-bd21-81b71917bd2e%26response_type%3Dcode
+https://jira.atlassian.com/secure/DeleteIssue!default.jspa?id={0}&returnUrl=/secure/issues
+[url] - [code-202] - https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fbase.js%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3Da82c8cf4-12cc-422a-bda5-0c07c6788c08%26response_type%3Dcode
+[url] - [code-202] - https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fdeps.js%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3Df6d09e75-ec68-4f16-b290-7febd1451db5%26response_type%3Dcode
+[url] - [code-200] - https://d348glwp6teod6.cloudfront.net/s/f59b66d67ba9cc2127f18bd4f12c1a0f-CDN/-rzc65s/10030026/1l3t98f/4f14f7bfacec02544027e8dd71a1fde1/_/download/contextbatch/js/_super,-jira.webresources:resource-phase-checkpoint-init/batch.js?i18n-function-namespace-disabled=false&locale=en-US&plugins.jquery.migrate.not.load=false
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fbrowse%25252F%252524issue.key%252526returnUrl%25253D%25252Fsecure%25252Fissues%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D70231d2d-d185-49dd-816b-30060e2f3ce3%26response_type%3Dcode
+https://id.atlassian.com/login?continue=https%3A%2F%2Fauth.atlassian.com%2Fauthorize%3Fredirect_uri%3Dhttps%253A%252F%252Fjira.atlassian.com%252Fplugins%252Fservlet%252Fauthentication%253Fauth_plugin_original_url%253Dhttps%25253A%25252F%25252Fjira.atlassian.com%25252Fs%25253FpermissionViolation%25253Dtrue%26client_id%3DIxYiM0Mnu4QwMrWq0GqEaPnHV5s4fX2O%26scope%3Dopenid%2520email%2520profile%26state%3D5adeadc2-fb8f-4e77-80c6-b5c4620100d0%26response_type%3Dcode

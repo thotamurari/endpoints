@@ -1,0 +1,17 @@
+https://elementor.atlassian.net/
+https://elementor.atlassian.net/wiki/
+https://elementor.atlassian.net/sr/
+https://elementor.atlassian.net/si/
+https://elementor.atlassian.net/charts
+https://elementor.atlassian.net/secure/ConfigureReport.jspa
+https://elementor.atlassian.net/secure/ConfigureReport!default.jspa
+https://elementor.atlassian.net/secure/admin/
+https://elementor.atlassian.net/l/cx/
+https://elementor.atlassian.net/login
+https://elementor.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fbc79594b-ab29-4483-8266-81959ca3f62f%26continue%3Dhttps%253A%252F%252Felementor.atlassian.net&application=jira&orgId=bcc52ba5-1c62-4e72-a16e-98c45c6d8046
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fbc79594b-ab29-4483-8266-81959ca3f62f%26continue%3Dhttps%253A%252F%252Felementor.atlassian.net%252F&application=jira&orgId=bcc52ba5-1c62-4e72-a16e-98c45c6d8046
+https://id.atlassian.com/logout?continue=https%3A%2F%2Felementor.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fbc79594b-ab29-4483-8266-81959ca3f62f%26continue%3Dhttps%253A%252F%252Felementor.atlassian.net%252Fwiki%252F&application=confluence&orgId=bcc52ba5-1c62-4e72-a16e-98c45c6d8046
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fbc79594b-ab29-4483-8266-81959ca3f62f%26continue%3Dhttps%253A%252F%252Felementor.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=bcc52ba5-1c62-4e72-a16e-98c45c6d8046
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.7a11b389.js

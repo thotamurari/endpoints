@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=471a8ac5-dab1-4ef1-961c-47100017a149&response_type=code&redirect_uri=https%3A%2F%2Foculus.accenture.com%2Fapi%2Fauth%2FgetAToken&response_mode=query&state=GFMDDW3HY6R0&scope=471a8ac5-dab1-4ef1-961c-47100017a149%2Fuser_impersonation
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

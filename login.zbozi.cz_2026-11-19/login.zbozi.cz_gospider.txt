@@ -1,0 +1,15 @@
+https://login.zbozi.cz
+[url] - [code-200] - https://login.zbozi.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://login.zbozi.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+
+https://login.zbozi.cz/logout
+https://login.zbozi.cz/refresh-secure
+https://login.zbozi.cz/tfa
+https://login.zbozi.cz/?idp-error=mismatch
+https://login.zbozi.cz/gdpr-delete
+https://login.zbozi.cz/resident-key
+https://login.zbozi.cz/recover
+[url] - [code-200] - https://gacz.hit.gemius.pl/xgemius.js
+https://login.seznam.cz/?serviceId=ucet&returnURL=https%3A%2F%2Flogin.zbozi.cz%2Freauth
+https://login.seznam.cz/?serviceId=ucet&returnURL=https%3A%2F%2Flogin.zbozi.cz%2Fsecure

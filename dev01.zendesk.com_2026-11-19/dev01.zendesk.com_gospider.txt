@@ -1,0 +1,63 @@
+https://dev01.zendesk.com/children
+https://dev01.zendesk.com/groups
+https://dev01.zendesk.com/organizations
+https://dev01.zendesk.com/requests
+https://dev01.zendesk.com/registration
+https://dev01.zendesk.com/plans
+https://dev01.zendesk.com/accounts
+https://dev01.zendesk.com/account
+https://dev01.zendesk.com/proxy
+https://dev01.zendesk.com/rules
+https://dev01.zendesk.com/tags
+https://dev01.zendesk.com/ticket_fields
+https://dev01.zendesk.com/reports
+https://dev01.zendesk.com/search
+https://dev01.zendesk.com/slas
+https://dev01.zendesk.com/integrations
+https://dev01.zendesk.com/users
+https://dev01.zendesk.com/suspended_tickets
+https://dev01.zendesk.com/events
+https://dev01.zendesk.com/console
+https://dev01.zendesk.com/requests/*/satisfaction/
+https://dev01.zendesk.com/hc/activity
+https://dev01.zendesk.com/hc/change_language/
+https://dev01.zendesk.com/hc/communities/public/topics/*?*filter=
+https://dev01.zendesk.com/hc/communities/public/questions$
+https://dev01.zendesk.com/hc/communities/public/questions?*filter=
+https://dev01.zendesk.com/hc/communities/public/questions/unanswered
+https://dev01.zendesk.com/hc/*/signin
+https://dev01.zendesk.com/hc/requests/
+https://dev01.zendesk.com/hc/*/requests/
+https://dev01.zendesk.com/hc/*/requests/new
+https://dev01.zendesk.com/hc/*/search
+https://dev01.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://dev01.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://dev01.zendesk.com/access/normal
+https://dev01.zendesk.com/access/sso_bypass
+https://dev01.zendesk.com/access/unauthenticated
+https://dev01.zendesk.com/theming
+https://dev01.zendesk.com/knowledge
+https://dev01.zendesk.com/access/
+https://dev01.zendesk.com/auth/
+https://dev01.zendesk.com/cdn-cgi/
+https://dev01.zendesk.com/tickets
+https://dev01.zendesk.com
+https://vtj.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdev01.zendesk.com%2Freports&role=agent
+https://dev01.zendesk.com/agent/admin/ticket_fields
+https://vtj.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdev01.zendesk.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://dev01.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://vtj.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js

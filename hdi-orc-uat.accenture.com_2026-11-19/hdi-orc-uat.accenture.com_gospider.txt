@@ -1,0 +1,5 @@
+https://hdi-orc-uat.accenture.com/
+https://login.microsoftonline.com/40b97eb8-0e2a-4b10-9e5d-5e3d18532f01/oauth2/v2.0/authorize?response_type=code&scope=openid&client_id=f14f47d6-437f-45de-b7cf-e65dd447b010&state=lF9N1AMHf0FwzyEU4y8lOLA7aJc&redirect_uri=https%3A%2F%2Fhdi-orc-uat.accenture.com%2Fauth%2F&nonce=6kVMMgJ98_CHNXnrbmUbICqrt-I_tWzfUQukuFOBo-g&code_challenge=HdwShYWyDvKxGgqRebW5hw_Pj22gyzHZpFNYmlXRDUo&code_challenge_method=S256
+https://login.microsoftonline.com/40b97eb8-0e2a-4b10-9e5d-5e3d18532f01/oauth2/v2.0/authorize?response_type=code&scope=openid&client_id=f14f47d6-437f-45de-b7cf-e65dd447b010&state=Tr2UnjkuwrSY1rFGfBVEqgBiuHE&redirect_uri=https%3A%2F%2Fhdi-orc-uat.accenture.com%2Fauth%2F&nonce=12nG2yxkI8_rWTL3dRSjadoeU3QWSh7X1s4zzt8kDdM&code_challenge=c-3a9KiJGo6Vmk78szxuIw5dSIm7UulnWU34weZ6c4s&code_challenge_method=S256
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

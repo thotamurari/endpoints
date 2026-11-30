@@ -1,0 +1,22 @@
+https://app.amnic.com
+https://app.amnic.com/manifest.json
+[url] - [code-200] - https://app.amnic.com/config.js
+
+https://app.amnic.com/?from_sso=true&type=okta\
+https://app.amnic.com/?from_sso=true&type=entra\
+https://app.amnic.com/?from_sso=true&type=googleworkspace\
+https://app.amnic.com/?from_sso=true&type=keycloak\
+https://app.amnic.com/?from_sso=true&type=ciscoduo\
+https://app.amnic.com/
+https://app.amnic.com/%5C
+https://in.app.amnic.com/
+[url] - [code-200] - https://app.amnic.com/static/js/main.bbe5a645.js
+[url] - [code-200] - https://in.app.amnic.com/config.js
+https://in.app.amnic.com/manifest.json
+https://in.app.amnic.com/?from_sso=true&type=ciscoduo\
+https://in.app.amnic.com/%5C
+https://in.app.amnic.com/?from_sso=true&type=entra\
+https://in.app.amnic.com/?from_sso=true&type=okta\
+https://in.app.amnic.com/?from_sso=true&type=googleworkspace\
+https://in.app.amnic.com/?from_sso=true&type=keycloak\
+[url] - [code-200] - https://in.app.amnic.com/static/js/main.bbe5a645.js

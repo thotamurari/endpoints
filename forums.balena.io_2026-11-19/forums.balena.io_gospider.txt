@@ -1,0 +1,33 @@
+https://forums.balena.io/
+https://forums.balena.io/admin/
+https://forums.balena.io/auth/
+https://forums.balena.io/assets/js/browser-update*.js
+https://forums.balena.io/email/
+https://forums.balena.io/session
+https://forums.balena.io/user-api-key
+https://forums.balena.io/*?api_key*
+https://forums.balena.io/*?*api_key*
+https://forums.balena.io/badges
+https://forums.balena.io/my
+https://forums.balena.io/search
+https://forums.balena.io/tag/*/l
+https://forums.balena.io/g
+https://forums.balena.io/t/*/*.rss
+https://forums.balena.io/c/*.rss
+https://forums.balena.io
+https://forums.balena.io/opensearch.xml
+[url] - [code-200] - https://sea2.discourse-cdn.com/balena/theme-javascripts/b1efaba266100d348bd3180578ec3fdbe8376bd2.js?__ws=forums.balena.io
+
+[url] - [code-200] - https://forums.balena.io/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://sea2.discourse-cdn.com/balena/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=forums.balena.io
+[url] - [code-200] - https://global.discourse-cdn.com/balena/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@klaxit/cookie-consent@0.3.4/dist/cookie-consent.js
+https://forums.balena.io/manifest.webmanifest
+[url] - [code-200] - https://global.discourse-cdn.com/balena/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/balena/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+[url] - [code-200] - https://global.discourse-cdn.com/balena/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/analytics-client@3.1.1/dist/bundle.js
+[url] - [code-200] - https://global.discourse-cdn.com/balena/assets/js/discourse-b5l4rtm2.digested.js
+https://forums.balena.io/u/
+https://forums.balena.io/latest.md
+https://forums.balena.io/u

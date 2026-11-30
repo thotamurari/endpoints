@@ -1,0 +1,9 @@
+https://hrasam.ciostage.accenture.com/%20%20%20#%20Disallow%20crawling%20of%20all%20pages%0D
+https://hrasam.ciostage.accenture.com/$%20%20%20#%20Allow%20the%20root%20(index)%20page%20only%0D
+https://hrasam.ciostage.accenture.com
+[url] - [code-200] - https://hrasam.ciostage.accenture.com/runtime.js
+https://hrasam.ciostage.accenture.com/
+[url] - [code-200] - https://hrasam.ciostage.accenture.com/polyfills-es5.js
+[url] - [code-200] - https://hrasam.ciostage.accenture.com/main.js
+[url] - [code-200] - https://hrasam.ciostage.accenture.com/polyfills.js
+[url] - [code-200] - https://hrasam.ciostage.accenture.com/vendor.js

@@ -1,0 +1,150 @@
+https://labsadmin.detectify.com/wp/wp-admin/
+https://labsadmin.detectify.com/wp/wp-admin/admin-ajax.php
+https://labsadmin.detectify.com
+https://labs.detectify.com/writeups/do-you-dare-to-show-your-php-easter-egg/
+https://labs.detectify.com/writeups/pharmacy-hack-explained/
+https://labs.detectify.com/how-to/exploiting-universal-xss-in-opera/
+https://labs.detectify.com/how-to/exploiting-an-xss/
+https://labs.detectify.com/writeups/local-file-inclusions-in-perl-cgi/
+https://labs.detectify.com/writeups/reflected-xss-vulnerabilities/
+https://labs.detectify.com/ethical-hacking/details-on-the-java-how-to-disable/
+https://labs.detectify.com/ethical-hacking/ultimate-sql-injection-payload/
+https://labs.detectify.com/writeups/chrome-xss-protection-bias-using-rails/
+https://labs.detectify.com/writeups/5-contexts-where-the-xss-auditor-wont-help-you/
+https://labs.detectify.com/how-to/patching-the-bash-vulnerability-affecting-web-servers-and-many-other-services/
+https://labs.detectify.com/writeups/hostile-subdomain-takeover-using-heroku-github-desk-more/
+https://labs.detectify.com/writeups/hijacking-of-abandoned-subdomains-part-2/
+https://labs.detectify.com/writeups/finding-an-xss-in-an-html-based-android-application/
+https://labs.detectify.com/security-guidance/stealing-files-from-web-servers-by-exploiting-a-popular-pdf-generator/
+https://labs.detectify.com/writeups/building-an-xss-polyglot-through-swf-and-csp/
+https://labs.detectify.com/writeups/google-xss-turkey/
+https://labs.detectify.com/ethical-hacking/using-google-cloud-to-bypass-noscript/
+https://labs.detectify.com/how-to/how-i-disabled-your-chrome-security-extensions/
+https://labs.detectify.com/writeups/how-patreon-got-hacked-publicly-exposed-werkzeug-debugger/
+https://labs.detectify.com/ethical-hacking/bypassing-sop-and-shouting-hello-before-you-cross-the-pond/
+https://labs.detectify.com/ethical-hacking/content-security-policy-csp-bypassing-form-action-with-reflected-xss/
+https://labs.detectify.com/how-to/using-reverse-engineering-techniques-to-see-how-a-common-malware-packer-works/
+https://labs.detectify.com/writeups/fusion-challenges-level02-write-up/
+https://labs.detectify.com/security-guidance/7-tools-that-have-influenced-the-reversing-community/
+https://labs.detectify.com/writeups/using-chromes-web-custom-data-uti-to-inject-a-stored-xss-in-slack/
+https://labs.detectify.com/ethical-hacking/the-story-of-ev-ssl-aws-and-trailing-dot-domains/
+https://labs.detectify.com/security-guidance/the-pitfalls-of-postmessage/
+https://labs.detectify.com/writeups/postmessage-xss-on-a-million-sites/
+https://labs.detectify.com/crowdsource-community/stored-xss-ing-millions-of-sites-through-html-comment-box/
+https://labs.detectify.com/ethical-hacking/sqli-in-insert-worse-than-select/
+https://labs.detectify.com/security-guidance/login-logout-csrf-time-to-reconsider/
+https://labs.detectify.com/writeups/ios-7-lock-screen-bypass-write-up/
+https://labs.detectify.com/writeups/another-ios-lock-screen-bypass-control-center-turned-off/
+https://labs.detectify.com/security-guidance/the-lesser-known-pitfalls-of-allowing-file-uploads-on-your-website/
+https://labs.detectify.com/how-to/how-the-celebrity-hack-could-have-been-done/
+https://labs.detectify.com/security-guidance/chrome-extensions-google-is-tracking-you/
+https://labs.detectify.com/writeups/slack-bot-token-leakage-exposing-business-critical-information/
+https://labs.detectify.com/writeups/how-i-made-lastpass-give-me-all-your-passwords/
+https://labs.detectify.com/crowdsource-community/guest-blog-bypassing-domain-control-verification-with-dns-response-spoofing/
+https://labs.detectify.com/crowdsource-community/guest-blog-dont-leave-your-grid-wide-open/
+https://labs.detectify.com/security-guidance/security-questions-are-not-secure/
+https://labs.detectify.com/writeups/how-i-exploited-acme-tls-sni-01-issuing-lets-encrypt-ssl-certs-for-any-domain-using-shared-hosting/
+https://labs.detectify.com/ethical-hacking/changing-the-url-of-social-media-sharing-buttons/
+https://labs.detectify.com/crowdsource-community/graphql-abuse-bypass-account-level-permissions-through-parameter-smuggling/
+https://labs.detectify.com/ethical-hacking/abuse-mitm-possible-regardless-of-https/
+https://labs.detectify.com/ethical-hacking/thinking-outside-of-the-password-manager-box/
+https://labs.detectify.com/crowdsource-community/investigation-of-php-web-shell-hexedglobals-3793-variants/
+https://labs.detectify.com/how-to/tutorial-php-webshell-de-obfuscation/
+https://labs.detectify.com/security-guidance/modern-php-security-part-1-bug-classes/
+https://labs.detectify.com/crowdsource-community/cve-2020-29653-stealing-froxlor-login-credentials-using-dangling-markup/
+https://labs.detectify.com/crowdsource-community/top-12-hacker-tips-to-secure-your-spa-from-crowdsource/
+https://labs.detectify.com/security-guidance/what-is-a-prototype-pollution-vulnerability-and-how-does-page-fetch-help/
+https://labs.detectify.com/how-to/set-up-docker-for-varnish-http-2-request-smuggling/
+https://labs.detectify.com/security-guidance/how-blue-teams-can-defend-against-dependency-confusion-and-other-novel-supply-chain-attacks/
+https://labs.detectify.com/security-guidance/10-types-of-web-vulnerabilities-that-are-often-missed/
+https://labs.detectify.com/security-guidance/how-i-found-the-grafana-zero-day-path-traversal-exploit-that-gave-me-access-to-your-logs/
+https://labs.detectify.com/ethical-hacking/discovering-the-origin-host-to-bypass-waf/
+https://labs.detectify.com/ethical-hacking/hack-with-goodfaith-to-automate-and-scale-ethical-hacking/
+https://labs.detectify.com/ethical-hacking/common-security-vulnerabilities-in-core-aws-services-exploitation-and-mitigation/
+https://labs.detectify.com/crowdsource-community/module-disclosures-now-available-for-hackers-on-detectify-crowdsource/
+https://labs.detectify.com/ethical-hacking/should-you-learn-to-code-before-you-learn-to-hack/
+https://labs.detectify.com/ethical-hacking/determining-your-hacking-targets-with-recon-and-automation/
+https://labs.detectify.com/crowdsource-community/detectify-crowdsource-offers-ethical-hackers-more-than-continuous-bounties/
+https://labs.detectify.com/how-to/advanced-subdomain-reconnaissance-how-to-enhance-an-ethical-hackers-easm/
+https://labs.detectify.com/security-guidance/tips-for-running-an-onion/
+https://labs.detectify.com/ethical-hacking/how-to-supercharge-your-hacking-mindset-workflow-productivity-and-checklist/
+https://labs.detectify.com/crowdsource-community/new-reward-system-to-accelerate-learning-and-growth-on-detectify/
+https://labs.detectify.com/ethical-hacking/hakluke-creating-the-perfect-bug-bounty-automation/
+https://labs.detectify.com/security-guidance/ssrf-vulnerabilities-and-where-to-find-them/
+https://labs.detectify.com/writeups/how-i-got-the-bug-bounty-for-mega-co-nz-xss/
+https://labs.detectify.com/writeups/hacking-cloudkit-how-i-accidentally-deleted-your-apple-shortcuts/
+https://labs.detectify.com/security-guidance/xss-using-quirky-implementations-of-acme-http-01/
+https://labs.detectify.com/ethical-hacking/solutions-to-the-twins-of-ten-xss-challenge/
+https://labs.detectify.com/how-to/xss-challenge-twins-of-ten/
+https://labs.detectify.com/crowdsource-community/enhancing-the-detectify-crowdsource-reward-system-with-more-continuous-and-lucrative-payouts/
+https://labs.detectify.com/crowdsource-community/interview-crowdsource-hacker-gehaxelt/
+https://labs.detectify.com/crowdsource-community/2022-detectify-crowdsource-awards/
+https://labs.detectify.com/security-guidance/trackmania-a-chrome-plugin-to-stalk-your-friends-on-tinder/
+https://labs.detectify.com/security-guidance/the-danger-of-recycled-phone-numbers/
+https://labs.detectify.com/ethical-hacking/middleware-middleware-everywhere-and-lots-of-misconfigurations-to-fix/
+https://labs.detectify.com/how-to/hack-apis-in-2021/
+https://labs.detectify.com/how-to/hack-web-applications-in-2022-part-2/
+https://labs.detectify.com/how-to/hack-web-applications/
+https://labs.detectify.com/crowdsource-community/how-i-found-a-persistent-xss-affecting-thousands-of-career-sites/
+https://labs.detectify.com/how-to/look-for-tls-private-keys-on-docker-hub/
+https://labs.detectify.com/writeups/account-hijacking-using-dirty-dancing-in-sign-in-oauth-flows/
+https://labs.detectify.com/security-guidance/what-hpkp-is-but-isnt/
+https://labs.detectify.com/writeups/combining-host-header-injection-and-lax-host-parsing-serving-malicious-data/
+https://labs.detectify.com/writeups/hacking-slack-using-postmessage-and-websocket-reconnect-to-steal-your-precious-token/
+https://labs.detectify.com/ethical-hacking/bountydash-a-local-bug-bounty-statistics-dashboard/
+https://labs.detectify.com/writeups/a-deep-dive-into-aws-s3-access-controls-taking-full-control-over-your-assets/
+https://labs.detectify.com/how-to/using-google-analytics-for-data-extraction/
+https://labs.detectify.com/ethical-hacking/scratching-the-surface-of-host-headers-in-safari/
+https://labs.detectify.com/ethical-hacking/haklukes-huge-list-of-resources-for-beginner-hackers/
+https://labs.detectify.com/writeups/bypassing-and-exploiting-bucket-upload-policies-and-signed-urls/
+https://labs.detectify.com/security-guidance/modern-php-security-part-2-breaching-and-hardening-the-php-engine/
+https://labs.detectify.com/writeups/how-i-hijacked-the-top-level-domain-of-a-sovereign-state/
+https://labs.detectify.com/ethical-hacking/scaling-security-automation-with-docker/
+https://labs.detectify.com/crowdsource-community/detectify-awarded-its-biggest-bounty-ever-during-the-height-of-log4j/
+https://labs.detectify.com/writeups/undocumented-authentication-bypass-issue-in-aem-package-manager-blog-updated/
+https://labs.detectify.com/ethical-hacking/detectify-releases-ugly-duckling-an-open-source-web-scanner-for-ethical-hackers/
+https://labs.detectify.com/security-guidance/csp-flaws-cookie-fixation/
+https://labs.detectify.com/writeups/dissecting-the-chrome-extension-facebook-malware/
+https://labs.detectify.com/security-guidance/leveraging-aws-quicksight-dashboards-to-visualize-recon-data/
+https://labs.detectify.com/crowdsource-community/2023-detectify-crowdsource-awards-meet-the-winners/
+https://labs.detectify.com/security-guidance/reducing-the-attack-surface-in-aws/
+https://labs.detectify.com/crowdsource-community/2024-detectify-crowdsource-awards-meet-the-winners/
+https://labs.detectify.com/writeups/ai-agents-building-security-tests/
+https://labs.detectify.com/how-to/how-we-invented-the-tesla-dom-doom-xss/
+https://labs.detectify.com/crowdsource-community/crowdsource-awards-2025-celebrating-our-community-of-elite-ethical-hackers/
+https://labs.detectify.com/how-to/how-to-hack-apis-in-2026/
+https://labs.detectify.com/category/crowdsource-community/
+https://labs.detectify.com/category/ethical-hacking/
+https://labs.detectify.com/category/how-to/
+https://labs.detectify.com/category/security-guidance/
+https://labs.detectify.com/category/writeups/
+https://labsadmin.detectify.com/wp/wp-login.php?redirect_to=https%3A%2F%2Flabsadmin.detectify.com%2Fwp%2Fwp-admin%2F&reauth=1
+https://labsadmin.detectify.com/wp/wp-login.php?action=lostpassword
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/wp-tooltip.js?ver=7.1
+https://labsadmin.detectify.com/
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-admin/js/password-strength-meter.js?ver=7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/wp-util.js?ver=7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-admin/js/user-profile.min.js?ver=7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-admin/js/password-strength-meter.min.js?ver=7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/wp-util.min.js?ver=7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-admin/js/user-profile.js?ver=7.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://labsadmin.detectify.com/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+https://labsadmin.detectify.com/wp/wp-login.php

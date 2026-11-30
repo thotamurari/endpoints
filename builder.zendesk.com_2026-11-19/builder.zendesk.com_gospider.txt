@@ -1,0 +1,80 @@
+https://builder.zendesk.com
+https://builder.zendesk.com/children
+https://builder.zendesk.com/groups
+https://builder.zendesk.com/organizations
+https://builder.zendesk.com/requests
+https://builder.zendesk.com/registration
+https://builder.zendesk.com/plans
+https://builder.zendesk.com/accounts
+https://builder.zendesk.com/account
+https://builder.zendesk.com/proxy
+https://builder.zendesk.com/rules
+https://builder.zendesk.com/tags
+https://builder.zendesk.com/ticket_fields
+https://builder.zendesk.com/reports
+https://builder.zendesk.com/search
+https://builder.zendesk.com/slas
+https://builder.zendesk.com/integrations
+https://builder.zendesk.com/users
+https://builder.zendesk.com/suspended_tickets
+https://builder.zendesk.com/events
+https://builder.zendesk.com/console
+https://builder.zendesk.com/requests/*/satisfaction/
+https://builder.zendesk.com/hc/activity
+https://builder.zendesk.com/hc/change_language/
+https://builder.zendesk.com/hc/communities/public/topics/*?*filter=
+https://builder.zendesk.com/hc/communities/public/questions$
+https://builder.zendesk.com/hc/communities/public/questions?*filter=
+https://builder.zendesk.com/hc/communities/public/questions/unanswered
+https://builder.zendesk.com/hc/*/signin
+https://builder.zendesk.com/hc/requests/
+https://builder.zendesk.com/hc/*/requests/
+https://builder.zendesk.com/hc/*/requests/new
+https://builder.zendesk.com/hc/*/search
+https://builder.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://builder.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://builder.zendesk.com/access/normal
+https://builder.zendesk.com/access/sso_bypass
+https://builder.zendesk.com/access/unauthenticated
+https://builder.zendesk.com/theming
+https://builder.zendesk.com/knowledge
+https://builder.zendesk.com/access/
+https://builder.zendesk.com/auth/
+https://builder.zendesk.com/cdn-cgi/
+https://builder.zendesk.com/tickets
+https://builder.zendesk.com/agent/admin/ticket_fields
+https://builder.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fanimoto.zendesk.com&auth_origin=858997%2Cfalse%2Ctrue&brand_id=858997&locale=1&return_to=https%3A%2F%2Fbuilder.zendesk.com%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/auth/4c5ed517b4440c31232f791bf88ce05cefa76719/v2/host-without-iframe.js
+https://builder.zendesk.com/hc/favicon
+https://builder.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://builder.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://builder.zendesk.com/password/set
+https://builder.zendesk.com/auth/v3/_next/
+https://builder.zendesk.com/mfa/manage
+https://builder.zendesk.com/tsv
+https://builder.zendesk.com/register
+https://builder.zendesk.com/_error
+https://builder.zendesk.com/mfa
+https://builder.zendesk.com/error
+https://builder.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://builder.zendesk.com/mfa/setup
+https://builder.zendesk.com/_app
+https://builder.zendesk.com/password/forgot
+https://builder.zendesk.com/sso_bypass
+https://builder.zendesk.com/application/json
+https://builder.zendesk.com/mfa/required
+https://builder.zendesk.com/password/reset
+https://builder.zendesk.com/signin
+https://builder.zendesk.com/static/chunks/
+https://builder.zendesk.com/access/token

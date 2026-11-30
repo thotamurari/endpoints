@@ -1,0 +1,73 @@
+https://asana.zendesk.com/children
+https://asana.zendesk.com/groups
+https://asana.zendesk.com/organizations
+https://asana.zendesk.com/requests
+https://asana.zendesk.com/registration
+https://asana.zendesk.com/plans
+https://asana.zendesk.com/accounts
+https://asana.zendesk.com/account
+https://asana.zendesk.com/proxy
+https://asana.zendesk.com/rules
+https://asana.zendesk.com/tags
+https://asana.zendesk.com/ticket_fields
+https://asana.zendesk.com/reports
+https://asana.zendesk.com/search
+https://asana.zendesk.com/slas
+https://asana.zendesk.com/integrations
+https://asana.zendesk.com/users
+https://asana.zendesk.com/suspended_tickets
+https://asana.zendesk.com/events
+https://asana.zendesk.com/console
+https://asana.zendesk.com/requests/*/satisfaction/
+https://asana.zendesk.com/hc/activity
+https://asana.zendesk.com/hc/change_language/
+https://asana.zendesk.com/hc/communities/public/topics/*?*filter=
+https://asana.zendesk.com/hc/communities/public/questions$
+https://asana.zendesk.com/hc/communities/public/questions?*filter=
+https://asana.zendesk.com/hc/communities/public/questions/unanswered
+https://asana.zendesk.com/hc/*/signin
+https://asana.zendesk.com/hc/requests/
+https://asana.zendesk.com/hc/*/requests/
+https://asana.zendesk.com/hc/*/requests/new
+https://asana.zendesk.com/hc/*/search
+https://asana.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://asana.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://asana.zendesk.com/access/normal
+https://asana.zendesk.com/access/sso_bypass
+https://asana.zendesk.com/access/unauthenticated
+https://asana.zendesk.com/theming
+https://asana.zendesk.com/knowledge
+https://asana.zendesk.com/access/
+https://asana.zendesk.com/auth/
+https://asana.zendesk.com/cdn-cgi/
+https://asana.zendesk.com/tickets
+https://asana.zendesk.com
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Forganizations&brand_id=360003713994&SAMLRequest=fZFPT8JAEMXvfopm7213t1johpY0EJMmaAyoB2%2FLdgiN%2Bwd3toh%2BekOVBA94%0AnXm%2FvJn3prOj0dEBPHbOloQllMyqmylKo%2Fei7sPOruC9BwzR0WiLYliUpPdW%0AOIkdCisNoAhKrOv7peAJFXvvglNOkwvkf0Iigg%2BdsyRqFiU5AT6GvIB8c5vH%0A40xm8YhzGhfZVsYTxjcTzqQaq4JEDWIPjcUgbSgJpzyPGYtZ8URHgmaC0VcS%0AvZy%2F4wklUX02mzuLvQG%2FBn%2FoFDyvliXZhbBHkaYSpZXJF9gW8C1RzqRSKUBM%0AT7eRashHDN6%2BuspM00vZb6YP0kCzeHS6U59RrbX7mHuQAUoSfA8kunPeyHA9%0AL5awYdK18XaQCjCy03XbekAkafXj%2Bre86uYb%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Ftheming&brand_id=360003713994&SAMLRequest=fZFLT8MwEITv%2FRWW707s0AdYTaqoFVKkglALHLi59laN8KN4nVL49aiBSnAo%0A1935NLsz09nRWXKAiG3wJRUZp7NqMEXl7F7WXdr5Fbx1gIkcnfUo%2B0VJu%2Bhl%0AUNii9MoByqTlur5byiLjch9DCjpY%2Bgv5n1CIEFMbPCXNoqQnILJtARswQ8Ou%0AxcSw4cSMmBoXmhWbMR%2BBEYKPtpQ0iB00HpPyqaQFL8ZMCCZuHvlQ8ispxAsl%0Az%2BfvioxTUp%2FN5sFj5yCuIR5aDU%2BrZUl3Ke1R5rlC5VX2Cd4AvmY6uFxpDYj5%0A6TZa9fnI3jtWF5lp%2Flv2k%2Bm9ctAsHoJt9QeprQ3v8wgqQUlT7ICS2xCdSpfz%0AEpnoJ61h214qwanW1sZEQKR59e36t7xq8AU%3D%0A
+https://asana.zendesk.com/agent/admin/ticket_fields
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Fusers&brand_id=360003713994&SAMLRequest=fZFLT8MwEITv%2FRWW707spC%2BsJlXUCqlSQagFDtyMs1Ej%2FChepxR%2BPWqgUjmU%0A6%2B58mt2Z2fxoDTlAwNa7goqE03k5mKGyZi%2BrLu7cBt47wEiO1jiU%2FaKgXXDS%0AK2xROmUBZdRyW92tZZZwuQ8%2Beu0NvUD%2BJxQihNh6R8lqWdATEFjejDPRAGfT%0A0XTMhryZMKVzzpqcT0Z5Nhlmr0DJCrGDlcOoXCxoxrMxE4KJm0c%2BlDyXgr9Q%0A8nz%2BLks4JdXZbOEddhbCFsKh1fC0WRd0F%2BMeZZoqVE4lX%2BBqwLdEe5sqrQEx%0APd1Gyz4f2XuH8iozSy9lv5neKwur5YM3rf4klTH%2BYxFARShoDB1QcuuDVfF6%0AXiIR%2FaStWdNLJVjVmqquAyDStPxx%2FVteOfgG%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Ftickets&brand_id=360003713994&SAMLRequest=fZFLb8IwEITv%2FArLdyd2eFskKAJVikSrCtoeejPOIqL6Qb0Opf31FWmR6IFe%0Ad%2BfT7M7M5idryBECNt7lVCSczoveDJU1B1m2ce%2FW8N4CRnKyxqHsFjltg5Ne%0AYYPSKQsoo5ab8n4ls4TLQ%2FDRa2%2FoFfI%2FoRAhxMY7SqplTs9AYOPpoK%2FHesr4%0AZCfYIBsJts2EZhM9HNa7seCcbympEFuoHEblYk4zno2YEExMn%2FhA8r4U%2FJWS%0Al8t3WcIpKS9mC%2B%2BwtRA2EI6Nhuf1Kqf7GA8o01Shcir5AlcDviXa21RpDYjp%0A%2BTZadPnIzjsUN5lZei37zfRBWaiWj940%2BpOUxviPRQAVIacxtEDJnQ9Wxdt5%0AiUR0k6Zmu04qwarGlHUdAJGmxY%2Fr3%2FKK3jc%3D%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com&brand_id=360003713994&SAMLRequest=fZFPT8JAEMXvfIrN3rftlhbphpY0EBMSNAbUg7d1Ow2N%2Bwd3toh%2BekOVBA94%0AnXm%2FvJn3ZvOj0eQAHjtnS8qjhM6r0Qyl0XtR92FnN%2FDeAwZyNNqiGBYl7b0V%0ATmKHwkoDKIIS2%2FpuLdIoEXvvglNO0wvkf0Iigg%2Bds5SsliU9AZ69ttm04ZOG%0AyXHesqxoczadQMNyVcBNNs2BjwtKVog9rCwGaUNJ0ySdMM4ZLx6TTCRjwZMX%0ASp7P36VRQkl9Nls4i70BvwV%2F6BQ8bdYl3YWwRxHHEqWV0RfYBvAtUs7EUilA%0AjE%2B30WrIRwzevrrKzOJL2W%2Bm99LAavngdKc%2BSa21%2B1h4kAFKGnwPlNw6b2S4%0AnheP%2BDDpGtYOUgFGdrpuGg%2BINK5%2BXP%2BWV42%2BAQ%3D%3D%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Frules&brand_id=360003713994&SAMLRequest=fZFBT8JAEIXv%2FIpm79t2S8F2Q0saiEkTNAbUg7dxO4TG7i7ubBH99YYqCR7w%0AOvO%2BvJn3ZvOj7oIDOmqtKZgIYzYvRzMC3e1l1fudWeN7j%2BSDo%2B4MyWFRsN4Z%0AaYFakgY0kvRKbqq7lUzCWO6d9VbZjl0g%2FxNAhM631rCgXhbsBDiexuMtqGzC%0AM8hfeQoTwfMbBVxss3Sa5uM8nWQsqIl6rA15ML5gSZxMuRBc5I9xKuOxFPEL%0AC57P3yVhzILqbLawhnqNboPu0Cp8Wq8KtvN%2BTzKKgMBA%2BIWmQXoLldURKIVE%0A0ek2Vg75yMHblVeZWXQp%2B830HjTWywfbteozqLrOfiwcgseCedcjC26t0%2BCv%0A5yVCMUzahm8HqUQNbVc1jUMiFpU%2Frn%2FLK0ff%0A
+https://asana.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fasana.zendesk.com&auth_origin=360003713994%2Cfalse%2Ctrue&brand_id=360003713994&locale=1&return_to=https%3A%2F%2Fasana.zendesk.com%2F&theme=hc
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com&brand_id=360003713994&SAMLRequest=fZFPT8JAEMXvfIrN3rfdLaCwoSUNxKQJGgPqwdt2O4TG%2FYM7W0Q%2FvaFKgge8%0Azrxf3sx7s%2FnRGnKAgK13ORUJp%2FNiMENlzV6WXdy5Nbx3gJEcrXEo%2B0VOu%2BCk%0AV9iidMoCyqjlprxfySzhch989NobeoH8TyhECLH1jpJqmdMTEBif1FqMt2PG%0Aaz1ho6GeslpnDYPhZLTltzVkkzElFWIHlcOoXMxpxrMbJgQT0yc%2BknwoBX%2Bl%0A5OX8XZZwSsqz2cI77CyEDYRDq%2BF5vcrpLsY9yjRVqJxKvsA1gG%2BJ9jZVWgNi%0AerqNFn0%2BsvcOxVVmll7KfjN9UBaq5aM3rf4kpTH%2BYxFARchpDB1QcueDVfF6%0AXiIR%2FaRt2LaXSrCqNWXTBECkafHj%2Bre8YvAN%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Freports&brand_id=360003713994&SAMLRequest=fZHNbsIwEITvPIXlu5M4hKhYJCgCVYpEqwpoD705ziKi%2Bod6HUr79BVpkeiB%0AXnfn0%2BzOzOYno8kRPHbOFpRHCZ2XoxlKow%2Bi6sPeruG9BwzkZLRFMSwK2nsr%0AnMQOhZUGUAQlNtXDSqRRIg7eBaecplfI%2F4REBB86ZymplwU9A56pXZZmbTtm%0Ad7lKWZZPGyZ53jDV5I2c7PJxO5lQUiP2UFsM0oaCpkmaM84Zn26TTCRjwZNX%0ASl4u36VRQkl1MVs4i70BvwF%2F7BQ8r1cF3YdwQBHHEqWV0RfYFvAtUs7EUilA%0AjM%2B30XLIRwzevrzJzOJr2W%2Bmj9JAvXxyulOfpNLafSw8yAAFDb4HSu6dNzLc%0AzotHfJh0LdsNUgFGdrpqWw%2BINC5%2FXP%2BWV46%2BAQ%3D%3D%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Fsuspended_tickets&brand_id=360003713994&SAMLRequest=fZFLT8MwEITv%2FArLdyd2%2BqCxmlRRK6RIBaEWOHBzna0a4UfxOqXw61EDlcqh%0AXHfn0%2BzOTGdHa8gBArbeFVQknM7Kmykqa%2Fay6uLOreC9A4zkaI1D2S8K2gUn%0AvcIWpVMWUEYt19X9UmYJl%2Fvgo9fe0Avkf0IhQoitd5TUi4KegMC2GtRgPJ6w%0ALB9N2HAzEUzlQ84GQtxCPhpvsk1OSY3YQe0wKhcLmvFszIRgIn%2FiQ8kHUvBX%0ASl7O32UJp6Q6m829w85CWEM4tBqeV8uC7mLco0xThcqp5AtcA%2FiWaG9TpTUg%0ApqfbaNnnI3vvUF5lpuml7DfTB2WhXjx60%2BpPUhnjP%2BYBVISCxtABJXc%2BWBWv%0A5yUS0U%2Fahm17qQSrWlM1TQBEmpY%2Frn%2FLK2%2B%2BAQ%3D%3D%0A
+https://asana.okta.com/app/zendesk/exk5o5lyd1l8KYOXX4x7/sso/saml?RelayState=https%3A%2F%2Fasana.zendesk.com%2Ftags&brand_id=360003713994&SAMLRequest=fZHNTsMwEITvPIXluxMnDf2xmlRRK6RIBaEWOHDbOls1IraL1ymFp0cNVCqH%0Act2dT7M7M50dTcsO6KlxNudJJPmsuJkSmHavyi7s7ArfO6TAjqa1pPpFzjtv%0AlQNqSFkwSCpotS7vlyqNpNp7F5x2Lb9A%2FieACH1onOWsWuT8BHgBozHKW50J%0AHA03IqsnmdgMQIrtcDTeZOMaJ7DlrCLqsLIUwIacpzIdiiQRyeRJZkoOVCJf%0AOXs5f5dGkrPybDZ3ljqDfo3%2B0Gh8Xi1zvgthTyqOgcBC9IW2RnqLtDMxaI1E%0A8ek2XvT5qN7bF1eZaXwp%2B830AQxWi0fXNvqTlW3rPuYeIWDOg%2B%2BQszvnDYTr%0AeSVR0k%2BaWmx7qUIDTVvWtUciHhc%2Frn%2FLK26%2BAQ%3D%3D%0A
+https://asana.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://asana.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/66c727c077c7cff92f1061c76db85974224bd49c/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://asana.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://asana.zendesk.com/auth/v3/_next/
+https://asana.zendesk.com/auth/v3/_next/static/chunks/static/chunks/

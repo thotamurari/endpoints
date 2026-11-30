@@ -1,0 +1,4 @@
+https://experts.atlassian.com/robots.txt
+https://experts.atlassian.com/
+https://experts.atlassian.com/sitemap.xml
+[ continue - OpenRedir SSRF ]  in https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F971dbda6-0d18-4ffb-98f6-bdaa815a1c26%26continue%3Dhttps%253A%252F%252Fatlassianpartners.atlassian.net%252Fwiki%252Fspaces%252Fresources%252Foverview&application=admin--confluence-atlas-75650&orgId=753bkbj9-2b36-1ddk-76d9-kbjj638j3a49

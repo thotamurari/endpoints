@@ -1,0 +1,42 @@
+https://em-chiemgau.postaffiliatepro.com/api/
+https://em-chiemgau.postaffiliatepro.com/accounts/default1/
+https://em-chiemgau.postaffiliatepro.com/accounts/
+https://em-chiemgau.postaffiliatepro.com/affiliates/js/
+https://em-chiemgau.postaffiliatepro.com/include/
+https://em-chiemgau.postaffiliatepro.com/install/
+https://em-chiemgau.postaffiliatepro.com/plugins/
+https://em-chiemgau.postaffiliatepro.com/merchants/js/
+https://em-chiemgau.postaffiliatepro.com/samples_tests/
+https://em-chiemgau.postaffiliatepro.com
+https://em-chiemgau.postaffiliatepro.com/
+[url] - [code-200] - https://em-chiemgau.postaffiliatepro.com/scripts/trackjs.js
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sale_tracking_normal.php
+
+https://em-chiemgau.postaffiliatepro.com/samples_tests/banners_sample.php
+https://em-chiemgau.postaffiliatepro.com/affiliates/
+https://em-chiemgau.postaffiliatepro.com/samples_tests/banners_subid.php
+https://em-chiemgau.postaffiliatepro.com/samples_tests/signup_html.php
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php
+https://em-chiemgau.postaffiliatepro.com/samples_tests/cookie_info.php
+https://em-chiemgau.postaffiliatepro.com/samples_tests/banners_linking.php
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sale_tracking_docu.php
+https://em-chiemgau.postaffiliatepro.com/scripts/salejs.php
+https://em-chiemgau.postaffiliatepro.com/scripts/clickjs.php
+https://em-chiemgau.postaffiliatepro.com/scripts/trackjs.php
+https://em-chiemgau.postaffiliatepro.com/scripts/get_affinfo.php
+https://em-chiemgau.postaffiliatepro.com/scripts/track.php
+https://em-chiemgau.postaffiliatepro.com/merchants/login.php
+https://em-chiemgau.postaffiliatepro.com/affiliates/signup.php
+https://em-chiemgau.postaffiliatepro.com/affiliates/login.php
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110004
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=mychannel2
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110002
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&data1=somedata&data2=even_more_data
+https://em-chiemgau.postaffiliatepro.com/scripts/click.php?a_aid=testaff&a_bid=11110001
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=testchnl
+https://em-chiemgau.postaffiliatepro.com/samples_tests/reftestaff/11110001.html
+https://em-chiemgau.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001
+[url] - [code-200] - https://em-chiemgau.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.SignupApplication.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?hl=de
+[url] - [code-200] - https://em-chiemgau.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.AffiliateLoginModule.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://em-chiemgau.postaffiliatepro.com/merchants/js/com.qualityunit.pap.MerchantLoginModule.nocache.js?ver=5.16.16.0

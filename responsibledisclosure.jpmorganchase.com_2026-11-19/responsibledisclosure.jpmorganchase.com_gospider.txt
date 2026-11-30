@@ -1,0 +1,65 @@
+https://responsibledisclosure.jpmorganchase.com/children
+https://responsibledisclosure.jpmorganchase.com/groups
+https://responsibledisclosure.jpmorganchase.com/organizations
+https://responsibledisclosure.jpmorganchase.com/requests
+https://responsibledisclosure.jpmorganchase.com/registration
+https://responsibledisclosure.jpmorganchase.com/plans
+https://responsibledisclosure.jpmorganchase.com/accounts
+https://responsibledisclosure.jpmorganchase.com/account
+https://responsibledisclosure.jpmorganchase.com/proxy
+https://responsibledisclosure.jpmorganchase.com/rules
+https://responsibledisclosure.jpmorganchase.com/tags
+https://responsibledisclosure.jpmorganchase.com/ticket_fields
+https://responsibledisclosure.jpmorganchase.com/reports
+https://responsibledisclosure.jpmorganchase.com/search
+https://responsibledisclosure.jpmorganchase.com/slas
+https://responsibledisclosure.jpmorganchase.com/integrations
+https://responsibledisclosure.jpmorganchase.com/users
+https://responsibledisclosure.jpmorganchase.com/suspended_tickets
+https://responsibledisclosure.jpmorganchase.com/events
+https://responsibledisclosure.jpmorganchase.com/console
+https://responsibledisclosure.jpmorganchase.com/requests/*/satisfaction/
+https://responsibledisclosure.jpmorganchase.com/hc/activity
+https://responsibledisclosure.jpmorganchase.com/hc/change_language/
+https://responsibledisclosure.jpmorganchase.com/hc/communities/public/topics/*?*filter=
+https://responsibledisclosure.jpmorganchase.com/hc/communities/public/questions$
+https://responsibledisclosure.jpmorganchase.com/hc/communities/public/questions?*filter=
+https://responsibledisclosure.jpmorganchase.com/hc/communities/public/questions/unanswered
+https://responsibledisclosure.jpmorganchase.com/hc/*/signin
+https://responsibledisclosure.jpmorganchase.com/hc/requests/
+https://responsibledisclosure.jpmorganchase.com/hc/*/requests/
+https://responsibledisclosure.jpmorganchase.com/hc/*/requests/new
+https://responsibledisclosure.jpmorganchase.com/hc/*/search
+https://responsibledisclosure.jpmorganchase.com/api/v2/help_center/*/articles/*/stats/view
+https://responsibledisclosure.jpmorganchase.com/api/v2/help_center/community/posts/*/stats/view
+https://responsibledisclosure.jpmorganchase.com/access/normal
+https://responsibledisclosure.jpmorganchase.com/access/sso_bypass
+https://responsibledisclosure.jpmorganchase.com/access/unauthenticated
+https://responsibledisclosure.jpmorganchase.com/theming
+https://responsibledisclosure.jpmorganchase.com/knowledge
+https://responsibledisclosure.jpmorganchase.com/access/
+https://responsibledisclosure.jpmorganchase.com/auth/
+https://responsibledisclosure.jpmorganchase.com/cdn-cgi/
+https://responsibledisclosure.jpmorganchase.com/tickets
+https://responsibledisclosure.jpmorganchase.com
+https://responsibledisclosure.jpmorganchase.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fvrd.zendesk.com&auth_origin=360002289314%2Ctrue%2Ctrue&brand_id=360002289314&locale=1&return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2F&theme=hc
+https://responsibledisclosure.jpmorganchase.com/agent/admin/ticket_fields
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?role=end_user
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Fusers&role=end_user
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Ftags&role=end_user
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?brand_id=360002289314&return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Ftheming&role=end_user
+https://synack.okta.com/app/zendesk/exkmkliq6bNBXRwaU4h6/sso/saml?RelayState=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Freports&brand_id=360002289314&SAMLRequest=fZFLb8IwEITv%2FArL9zwcAiEWCYpAlSLRqoK2h96MsxFR%2FaBeh9L%2B%2Boq0SPRA%0Ar7vzaXZn5ouTVuQIDjtrCsrCmC7K0RyFVgde9X5vNvDeA3py0sogHxYF7Z3h%0AVmCH3AgNyL3k2%2Bp%2BzZMw5gdnvZVW0Svkf0IggvOdNZTUq4KeARe0EkTa5lmQ%0ATaYiSNMsD3YpY0Gzy2ds3M5Y1qaU1Ig91Aa9ML6gSZxMA8YClj%2BxGWdjPolf%0AKXm5fJeEMSXVxWxpDfYa3BbcsZPwvFkXdO%2F9AXkUHV0TfoFpAN9CaXUkpATE%0A6HwZLYd0%2BODsyhvEPLoW%2Feb5IDTUq0erOvlJKqXsx9KB8FBQ73qg5M46Lfzt%0ArFjIhknXBO0g5aBFp6qmcYBIo%2FLH9W9x5egb%0A
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Frules&role=end_user
+https://responsibledisclosure.jpmorganchase.com/auth/v3/signin?return_to=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Forganizations&role=end_user
+https://synack.okta.com/app/zendesk/exkmkliq6bNBXRwaU4h6/sso/saml?RelayState=https%3A%2F%2Fresponsibledisclosure.jpmorganchase.com%2Ftickets&brand_id=360002289314&SAMLRequest=fZHNbsIwEITvPIXlu5M4EBQsEhSBKkWiVQVtD705ziKi%2Bod6HUr79BVpkeiB%0AXnfn0%2BzOzBcno8kRPHbOFpRHCV2UozlKow%2Bi6sPebuC9BwzkZLRFMSwK2nsr%0AnMQOhZUGUAQlttX9WqRRIg7eBaecplfI%2F4REBB86ZympVwU9A5412STP8%2FGM%0ApZLv2GQKijVNM2Uqm012jZLjTOWU1Ig91BaDtKGgaZJOGeeMz554LvhYZMkr%0AJS%2BX79IooaS6mC2dxd6A34I%2FdgqeN%2BuC7kM4oIjjo2%2BjL7At4FuknImlUoAY%0Any%2Bj5ZCOGJx9eYOYx9ei3zwfpIF69eh0pz5JpbX7WHqQAQoafA%2BU3DlvZLid%0AFY%2F4MOlathukAozsdNW2HhBpXP64%2Fi2uHH0D%0A
+https://responsibledisclosure.jpmorganchase.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://responsibledisclosure.jpmorganchase.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://ok10static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://responsibledisclosure.jpmorganchase.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://responsibledisclosure.jpmorganchase.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://responsibledisclosure.jpmorganchase.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+

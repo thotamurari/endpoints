@@ -1,0 +1,8 @@
+https://miamioh.instructure.com/page_views/
+https://auth.miamioh.edu/cas/login?service=https%3A%2F%2Fmiamioh.instructure.com%2Flogin%2Fcas
+[url] - [code-200] - https://auth.miamioh.edu/cas/js/mu-login-a04972c1d4bb00d9d21fa644c0d4a318.js
+[url] - [code-200] - https://auth.miamioh.edu/cas/webjars/jquery/3.7.1/jquery.min-2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://auth.miamioh.edu/cas/js/components/modernizr/modernizr-b2789b551b55a5a715231d41192bc8ca.js
+[url] - [code-200] - https://auth.miamioh.edu/cas/js/cas-41583b77baa5f6049dca2ae5db235294.js
+[url] - [code-200] - https://auth.miamioh.edu/cas/webjars/bootstrap/5.3.8/js/bootstrap.min-a92b3364fb0a7349f2a1c31a7ad5ed5e.js
+[url] - [code-200] - https://auth.miamioh.edu/cas/webjars/material-components-web/14.0.0/dist/material-components-web.min-3c99031127092dd1984f2e3aa6aeed8b.js

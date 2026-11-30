@@ -1,0 +1,8 @@
+https://opr.ciotest.accenture.com/sitemap.xml
+https://opr.ciotest.accenture.com/
+https://opr.ciotest.accenture.com/robots.txt
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://opr.ciotest.accenture.com/sitemap.xml matched!
+[ txt ] https://opr.ciotest.accenture.com/robots.txt matched!
+[ Email address ] msal-browser@4.27 in https://opr.ciotest.accenture.com/sitemap.xml
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://opr.ciotest.accenture.com/sitemap.xml

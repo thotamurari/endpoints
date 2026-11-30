@@ -1,0 +1,9 @@
+https://www.aarb.org.br/wp-admin/
+https://www.aarb.org.br/wp-admin/admin-ajax.php
+https://www.aarb.org.br
+https://aarb.org.br/wp-login.php?redirect_to=https%3A%2F%2Fwww.aarb.org.br%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://aarb.org.br/wp-content/plugins/google-captcha/js/script.js?ver=1.67
+[url] - [code-200] - https://aarb.org.br/wp-includes/js/jquery/jquery.js?ver=1.12.4
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit&ver=1.67
+[url] - [code-200] - https://aarb.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1
+[url] - [code-200] - https://aarb.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=1.4.1

@@ -1,0 +1,8 @@
+https://demo.likemagic.tech/sitemap.xml
+https://demo.likemagic.tech/robots.txt
+https://demo.likemagic.tech/
+[ txt ] https://demo.likemagic.tech/robots.txt matched!
+[ xml ] https://demo.likemagic.tech/sitemap.xml matched!
+[ HTML comment ] <!--$--> in https://app.supademo.com/
+[ HTML comment ] <!--/$--> in https://app.supademo.com/
+[ HTML comment ] <!--$!--> in https://app.supademo.com/

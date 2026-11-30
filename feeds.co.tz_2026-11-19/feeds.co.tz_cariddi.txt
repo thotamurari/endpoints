@@ -1,0 +1,8 @@
+https://feeds.co.tz/robots.txt
+https://feeds.co.tz/
+https://feeds.co.tz/sitemap.xml
+http://www.thecitizen.co.tz/
+https://co.tz/javascript:toggleDisplay('news');
+https://co.tz/javascript:toggleDisplay('business');
+https://co.tz/javascript:toggleDisplay('sport');
+https://co.tz/javascript:toggleDisplay('technology');

@@ -1,0 +1,7 @@
+https://curationconsole.ciostage.accenture.com/robots.txt
+https://curationconsole.ciostage.accenture.com/sitemap.xml
+https://curationconsole.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://curationconsole.ciostage.accenture.com/robots.txt matched!
+[ xml ] https://curationconsole.ciostage.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://curationconsole.ciostage.accenture.com/robots.txt

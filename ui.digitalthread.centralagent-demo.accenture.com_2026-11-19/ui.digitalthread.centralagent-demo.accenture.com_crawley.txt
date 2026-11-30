@@ -1,0 +1,8 @@
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/login/keycloak.v2/img/favicon.ico
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/common/keycloak/vendor/patternfly-v5/patternfly.min.css
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/common/keycloak/vendor/patternfly-v5/patternfly-addons.css
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/login/keycloak.v2/css/styles.css
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/common/keycloak/vendor/rfc4648/rfc4648.js
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/login/keycloak.v2/js/passwordVisibility.js
+https://ui.digitalthread.centralagent-demo.accenture.com/resources/1zyhi/login/keycloak.v2/js/authChecker.js
+https://ui.digitalthread.centralagent-demo.accenture.com/realms/AgenticDemo/login-actions/restart?client_id=agenticdemo-oauth-server-ui&skip_logout=true

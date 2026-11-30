@@ -1,0 +1,10 @@
+https://datacenter.yourepo.com/
+https://datacenter.yourepo.com/.well-known/
+https://datacenter.yourepo.com/Release
+https://datacenter.yourepo.com/cgi-bin
+https://datacenter.yourepo.com/payment_endpoint
+https://datacenter.yourepo.com/*.inc$
+https://datacenter.yourepo.com/*.cgi
+https://datacenter.yourepo.com/*.bz2$
+https://datacenter.yourepo.com/*.deb$
+https://datacenter.yourepo.com

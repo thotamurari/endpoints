@@ -1,0 +1,9 @@
+https://academy.dirk.nl/login/index.php
+[url] - [code-200] - https://academy.dirk.nl/lib/javascript.php/1790169356/lib/requirejs/require.min.js
+https://academy.dirk.nl/login/forgot_password.php
+[url] - [code-200] - https://academy.dirk.nl/lib/javascript.php/1790169356/lib/javascript-static.js
+[url] - [code-200] - https://academy.dirk.nl/lib/javascript.php/1790169356/lib/polyfills/polyfill.js
+[url] - [code-200] - https://academy.dirk.nl/lib/javascript.php/1790169356/lib/requirejs/require.js
+
+https://academy.dirk.nl/auth/saml2/login.php?wants&idp=dab6941c9c94ab751172d2f56e474375&passive=off
+https://academy.dirk.nl/theme/styles.php/customerboost/1790169356_1788429103/all

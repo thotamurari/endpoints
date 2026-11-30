@@ -1,0 +1,83 @@
+https://backtoschool.dc.gov/core/*.css$
+https://backtoschool.dc.gov/core/*.css?
+https://backtoschool.dc.gov/core/*.js$
+https://backtoschool.dc.gov/core/*.js?
+https://backtoschool.dc.gov/core/*.gif
+https://backtoschool.dc.gov/core/*.jpg
+https://backtoschool.dc.gov/core/*.jpeg
+https://backtoschool.dc.gov/core/*.png
+https://backtoschool.dc.gov/core/*.svg
+https://backtoschool.dc.gov/profiles/*.css$
+https://backtoschool.dc.gov/profiles/*.css?
+https://backtoschool.dc.gov/profiles/*.js$
+https://backtoschool.dc.gov/profiles/*.js?
+https://backtoschool.dc.gov/profiles/*.gif
+https://backtoschool.dc.gov/profiles/*.jpg
+https://backtoschool.dc.gov/profiles/*.jpeg
+https://backtoschool.dc.gov/profiles/*.png
+https://backtoschool.dc.gov/profiles/*.svg
+https://backtoschool.dc.gov/core/
+https://backtoschool.dc.gov/profiles/
+https://backtoschool.dc.gov/README.md
+https://backtoschool.dc.gov/composer/Metapackage/README.txt
+https://backtoschool.dc.gov/composer/Plugin/ProjectMessage/README.md
+https://backtoschool.dc.gov/composer/Plugin/Scaffold/README.md
+https://backtoschool.dc.gov/composer/Plugin/VendorHardening/README.txt
+https://backtoschool.dc.gov/composer/Template/README.txt
+https://backtoschool.dc.gov/modules/README.txt
+https://backtoschool.dc.gov/sites/README.txt
+https://backtoschool.dc.gov/themes/README.txt
+https://backtoschool.dc.gov/web.config
+https://backtoschool.dc.gov/admin/
+https://backtoschool.dc.gov/comment/reply/
+https://backtoschool.dc.gov/filter/tips
+https://backtoschool.dc.gov/node/add/
+https://backtoschool.dc.gov/search/
+https://backtoschool.dc.gov/user/register
+https://backtoschool.dc.gov/user/password
+https://backtoschool.dc.gov/user/login
+https://backtoschool.dc.gov/user/logout
+https://backtoschool.dc.gov/media/oembed
+https://backtoschool.dc.gov/*/media/oembed
+https://backtoschool.dc.gov/index.php/admin/
+https://backtoschool.dc.gov/index.php/comment/reply/
+https://backtoschool.dc.gov/index.php/filter/tips
+https://backtoschool.dc.gov/index.php/node/add/
+https://backtoschool.dc.gov/index.php/search/
+https://backtoschool.dc.gov/index.php/user/password
+https://backtoschool.dc.gov/index.php/user/register
+https://backtoschool.dc.gov/index.php/user/login
+https://backtoschool.dc.gov/index.php/user/logout
+https://backtoschool.dc.gov/index.php/media/oembed
+https://backtoschool.dc.gov/index.php/*/media/oembed
+https://backtoschool.dc.gov
+https://backtoschool.dc.gov/
+https://backtoschool.dc.gov/guide
+https://backtoschool.dc.gov/rss.xml
+https://backtoschool.dc.gov/sites/default/files/dc/sites/backtoschool/featured_content/What-Families-Need-to-Know-About-Transportation-and-DCPS-Cellphone-Policy_0.pdf
+https://backtoschool.dc.gov/events
+https://backtoschool.dc.gov/page/family-support
+https://backtoschool.dc.gov/page/meet-your-education-leaders
+https://backtoschool.dc.gov/page/tech-help
+https://backtoschool.dc.gov/transportation
+https://backtoschool.dc.gov/page/learning-and-academic-support
+https://backtoschool.dc.gov/attendance
+https://backtoschool.dc.gov/page/afterschool-out-school-time
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbacktoschool.dc.gov%2Fnode&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://backtoschool.dc.gov/page/back-school-ready-and-enroll
+[url] - [code-200] - https://backtoschool.dc.gov/modules/contrib/seckit/js/seckit.document_write.js
+https://backtoschool.dc.gov/health
+https://backtoschool.dc.gov/release/mayor-bowser-releases-2026-2027-back-school-checklist-shares-immunization-resources-ahead
+[url] - [code-200] - https://backtoschool.dc.gov/sites/default/files/js/js_hRmO4UnxG86alMFLxtmWEV8VQvxh5EiZhJarNPSI6gA.js?scope=footer&delta=0&language=en&theme=dc_campaigns&include=eJxLSY5PTswtSMxMzyvWT6oozslMSS3SSUEWTc_JT0rM0S1OLsosKClGlcsvz0lOLMovLU7NAQA8Ux0k
+[url] - [code-200] - https://cdn1.readspeaker.com/script/6295/webReader/webReader.js?pids=wr
+https://backtoschool.dc.gov/events?type=All&field_date_time_value{{ value }}{{ date }}=now&field_date_time_value2{{ value }}{{ date }}=&=Search
+[url] - [code-200] - https://backtoschool.dc.gov/core/assets/vendor/jquery/jquery.js
+[url] - [code-200] - https://backtoschool.dc.gov/core/assets/vendor/jquery/jquery.min.js
+https://backtoschool.dc.gov/collegeandcareer
+[url] - [code-200] - https://siteimproveanalytics.com/js/siteanalyze_6002505.js
+[url] - [code-200] - https://backtoschool.dc.gov/sites/default/files/js/js_sb1nYlqptlSiTf0Wye5y918L3k8lO89p0in_3sjgSLc.js?scope=footer&delta=0&language=en&theme=dc_campaigns&include=eJxLSY5PTswtSMxMzyvWT8_JT0rM0S1OLsosKCkGAJPrCq8
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbacktoschool.dc.gov%2Fuser%2Flogin&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbacktoschool.dc.gov%2Ffilter%2Ftips&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbacktoschool.dc.gov%2Fuser%2Fpassword&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://backtoschool.dc.gov/themes/custom/dc_agency_bluesteel/

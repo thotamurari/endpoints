@@ -1,0 +1,53 @@
+https://acme.noticeable.io
+https://acme.noticeable.io/feed.rss
+https://acme.noticeable.io/labels/announcement
+https://acme.noticeable.io/feeds
+https://acme.noticeable.io/publications/we-are-starting-a-changelog
+https://acme.noticeable.io/publications/improving-customer-retention
+https://acme.noticeable.io/
+https://acme.noticeable.io/labels/marketing
+https://acme.noticeable.io/subscriptions
+[url] - [code-200] - https://assets.noticeable.news/templates/shared/js/index.min.js
+https://acme.noticeable.io/publications/formatting-posts-with-markdown
+https://acme.noticeable.io/labels/tips
+https://acme.noticeable.io/labels/new
+https://acme.noticeable.io/labels/announcement,tips
+https://acme.noticeable.io/labels/announcement,marketing
+https://acme.noticeable.io/labels/
+https://acme.noticeable.io/labels/announcement,new
+https://acme.noticeable.io/labels/marketing,tips
+https://acme.noticeable.io/tips.rss
+https://acme.noticeable.io/feed.json
+https://acme.noticeable.io/labels/new,tips
+https://acme.noticeable.io/announcement.json
+https://x.com/share?text=Markdown formatting 🎨&url=https://acme.noticeable.io
+https://acme.noticeable.io/new.json
+https://acme.noticeable.io/tips.atom
+https://acme.noticeable.io/feed.atom
+https://acme.noticeable.io/new.rss
+[url] - [code-200] - https://assets.noticeable.news/templates/shared/js/subscription-form.js
+https://www.linkedin.com/shareArticle?mini=true&url=https://acme.noticeable.io&title=We're starting a changelog 📣
+[url] - [code-200] - https://acme.noticeable.io/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+https://www.facebook.com/sharer/sharer.php?caption=Improving customer retention 🚀&u=https://acme.noticeable.io
+[url] - [code-200] - https://assets.noticeable.news/templates/shared/js/subscription-form.min.js
+https://acme.noticeable.io/marketing.json
+https://acme.noticeable.io/marketing.atom
+https://acme.noticeable.io/labels/marketing,new
+https://www.linkedin.com/shareArticle?mini=true&url=https://acme.noticeable.io&title=Improving customer retention 🚀
+https://x.com/share?text=Improving customer retention 🚀&url=https://acme.noticeable.io
+[url] - [code-200] - https://assets.noticeable.news/templates/shared/js/index.js
+https://acme.noticeable.io/new.atom
+https://acme.noticeable.io/announcement.rss
+https://acme.noticeable.io/announcement.atom
+https://acme.noticeable.io/tips.json
+https://www.facebook.com/sharer/sharer.php?caption=Markdown formatting 🎨&u=https://acme.noticeable.io
+https://x.com/share?text=We're starting a changelog 📣&url=https://acme.noticeable.io
+https://www.linkedin.com/shareArticle?mini=true&url=https://acme.noticeable.io&title=Markdown formatting 🎨
+https://acme.noticeable.io/marketing.rss
+https://acme.noticeable.io/labels/announcement,marketing,tips
+https://acme.noticeable.io/labels/announcement,new,tips
+https://acme.noticeable.io/labels/announcement,marketing,new
+https://www.facebook.com/sharer/sharer.php?caption=We're starting a changelog 📣&u=https://acme.noticeable.io
+https://acme.noticeable.io/labels/marketing,new,tips
+https://acme.noticeable.io/labels/announcement,marketing,new,tips

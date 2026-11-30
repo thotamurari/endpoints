@@ -1,0 +1,10 @@
+https://elvis.yourepo.com/
+https://elvis.yourepo.com/.well-known/
+https://elvis.yourepo.com/Release
+https://elvis.yourepo.com/cgi-bin
+https://elvis.yourepo.com/payment_endpoint
+https://elvis.yourepo.com/*.inc$
+https://elvis.yourepo.com/*.cgi
+https://elvis.yourepo.com/*.bz2$
+https://elvis.yourepo.com/*.deb$
+https://elvis.yourepo.com

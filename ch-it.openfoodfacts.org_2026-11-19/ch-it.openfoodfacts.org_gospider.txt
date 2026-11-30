@@ -1,0 +1,31 @@
+https://ch-it.openfoodfacts.org/api
+https://ch-it.openfoodfacts.org/cgi
+https://ch-it.openfoodfacts.org/facets
+https://ch-it.openfoodfacts.org/cgi/product_image.pl
+https://ch-it.openfoodfacts.org/cgi/opensearch.pl
+https://ch-it.openfoodfacts.org/
+https://ch-it.openfoodfacts.org
+https://ch-it.openfoodfacts.org/cgi/manifest.pl
+https://ch-it.openfoodfacts.org/scopri
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+https://ch-it.openfoodfacts.org/cgi/search.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+https://ch-it.openfoodfacts.org/?sort_by=environmental_score_score
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/search.js?v=1794823997
+https://ch-it.openfoodfacts.org/3?sort_by=environmental_score_score
+https://ch-it.openfoodfacts.org/3?sort_by=popularity
+https://ch-it.openfoodfacts.org/6?sort_by=environmental_score_score

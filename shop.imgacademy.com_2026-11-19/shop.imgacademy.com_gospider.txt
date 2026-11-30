@@ -1,0 +1,121 @@
+https://shop.imgacademy.com/
+https://shop.imgacademy.com/products/account
+https://shop.imgacademy.com/products/orders
+https://shop.imgacademy.com/products/checkout
+https://shop.imgacademy.com/*/products/account
+https://shop.imgacademy.com/*/products/orders
+https://shop.imgacademy.com/*/products/checkout
+https://shop.imgacademy.com/collections/account
+https://shop.imgacademy.com/collections/orders
+https://shop.imgacademy.com/collections/checkout
+https://shop.imgacademy.com/*/collections/account
+https://shop.imgacademy.com/*/collections/orders
+https://shop.imgacademy.com/*/collections/checkout
+https://shop.imgacademy.com/pages/checkout
+https://shop.imgacademy.com/*/pages/checkout
+https://shop.imgacademy.com/blogs/*account
+https://shop.imgacademy.com/blogs/*orders
+https://shop.imgacademy.com/blogs/*checkout
+https://shop.imgacademy.com/*/blogs/*account
+https://shop.imgacademy.com/*/blogs/*orders
+https://shop.imgacademy.com/*/blogs/*checkout
+https://shop.imgacademy.com/admin
+https://shop.imgacademy.com/cart/
+https://shop.imgacademy.com/*/cart/
+https://shop.imgacademy.com/checkout
+https://shop.imgacademy.com/*/checkout
+https://shop.imgacademy.com/checkouts/
+https://shop.imgacademy.com/*/checkouts/
+https://shop.imgacademy.com/orders
+https://shop.imgacademy.com/*/orders
+https://shop.imgacademy.com/account/login
+https://shop.imgacademy.com/*/account/login
+https://shop.imgacademy.com/account
+https://shop.imgacademy.com/*/account
+https://shop.imgacademy.com/6617694275
+https://shop.imgacademy.com/cdn/wpm/*.js
+https://shop.imgacademy.com/services
+https://shop.imgacademy.com/sf_*
+https://shop.imgacademy.com/.well-known/shopify/monorail
+https://shop.imgacademy.com/cart.js
+https://shop.imgacademy.com/*/cart.js
+https://shop.imgacademy.com/recommendations/products
+https://shop.imgacademy.com/*/recommendations/products
+https://shop.imgacademy.com/collections/*sort_by*
+https://shop.imgacademy.com/*/collections/*sort_by*
+https://shop.imgacademy.com/collections/*+*
+https://shop.imgacademy.com/collections/*%2B*
+https://shop.imgacademy.com/collections/*%2b*
+https://shop.imgacademy.com/*/collections/*+*
+https://shop.imgacademy.com/*/collections/*%2B*
+https://shop.imgacademy.com/*/collections/*%2b*
+https://shop.imgacademy.com/collections/*filter*&*filter*
+https://shop.imgacademy.com/*/collections/*filter*&*filter*
+https://shop.imgacademy.com/blogs/*+*
+https://shop.imgacademy.com/blogs/*%2B*
+https://shop.imgacademy.com/blogs/*%2b*
+https://shop.imgacademy.com/*/blogs/*+*
+https://shop.imgacademy.com/*/blogs/*%2B*
+https://shop.imgacademy.com/*/blogs/*%2b*
+https://shop.imgacademy.com/*?*ls=*&ls=*
+https://shop.imgacademy.com/*?*ls%3*ls%3*
+https://shop.imgacademy.com/*?*oseid=*
+https://shop.imgacademy.com/*?*preview_theme_id=*
+https://shop.imgacademy.com/*?*preview_script_id=*
+https://shop.imgacademy.com/products/
+https://shop.imgacademy.com/*/products/
+https://shop.imgacademy.com/collections/
+https://shop.imgacademy.com/*/collections/
+https://shop.imgacademy.com/pages/
+https://shop.imgacademy.com/*/pages/
+https://shop.imgacademy.com/blogs/
+https://shop.imgacademy.com/*/blogs/
+https://shop.imgacademy.com/cdn/shop/t/7/assets/template.gift_card.js?v=11493504920060676271715356021
+https://shop.imgacademy.com/cdn/shop/t/7/assets/manifest.json?v=116077071823307028851719566113
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=8060974&shop_id=6617694275
+https://shop.imgacademy.com/cdn/shop/t/7/assets/template.index@template.product.js?v=16140137710790436761788901249
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://app-script.monsido.com/v2/monsido-script.js
+https://shop.imgacademy.com/cdn/shop/t/7/assets/template.index.js?v=91198135025201047471715356022
+[url] - [code-200] - https://cdn.shopify.com/s/javascripts/currencies.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/ajaxinate.min.js?v=108459762515727366271695652738
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/01-rep-functionality.js?v=54137237206069879061792762141
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/jquery.cookie.js?v=60796084563280840391695652775
+https://shop.imgacademy.com/pages/booking
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/HackTimer.min.js?v=37212904327987506121695652768
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/01-marketing-params.js?v=7826032898559750521793128297
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/01-coaching-identity.js?v=136706213679527515331793727823
+https://shop.imgacademy.com/.well-known/ucp
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?render=6Lf4M24mAAAAABqrj05I53HCnghWF4pacywWhtoW
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/HackTimer.js?v=37212904327987506121695652768
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/mmenu-jquery.mmenu.js?v=166094735750727885891695652784
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/layout.theme.js?v=144012968432145828481773170037
+https://shop.imgacademy.com/cdn/shop/t/7/assets/template.login.js?v=84185692565424462151715356019
+https://shop.imgacademy.com/cdn/shop/t/7/assets/template.product.js?v=60127423025831038991715355876
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.23.0/moment.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/01-main.js?v=30274874331578704871790197979
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+https://shop.imgacademy.com/cdn/shop/t/7/assets/template.addresses.js?v=159088038943470003611715356020
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/camp-builder-lead.js?v=164346141844296239141783059256
+[url] - [code-200] - https://app-ab12.marketo.com/js/forms2/js/forms2.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/01-global-cart.js?v=91913957095608061081695652715
+[url] - [code-200] - https://shop.imgacademy.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=8060974
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/cart.js?v=127344261360529982751792768672
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/mmenu-jquery.mmenu.offcanvas.js?v=174368839800197293401695652784
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/vendors@layout.theme.js?v=116689376027590633281715355907
+https://shop.imgacademy.com/cart
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.23.0/moment.min.js
+[url] - [code-200] - https://shop.imgacademy.com/cdn/shop/t/7/assets/00-jquery-ui.js?v=173059897130974531331695652714
+
+[url] - [code-200] - https://cdn-4.convertexperiments.com/v1/js/100412396-100415420.js?environment=production
+[url] - [code-200] - https://app-ab12.marketo.com/js/forms2/js/forms2.js
+[url] - [code-200] - https://shop.imgacademy.com/cart/update.js
+https://shop.imgacademy.com/cart/add

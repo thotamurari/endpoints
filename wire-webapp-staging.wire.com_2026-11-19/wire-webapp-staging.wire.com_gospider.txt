@@ -1,0 +1,16 @@
+https://wire-webapp-staging.wire.com/
+https://wire-webapp-staging.wire.com/auth/
+https://wire-webapp-staging.wire.com
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/checkBrowser.js?v=1.3.0-160a40c
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/loader.js?v=1.3.0-160a40c
+
+[url] - [code-200] - https://wire-webapp-staging.wire.com/libs/wire/telemetry/embed.js
+[url] - [code-200] - https://wire-webapp-staging.wire.com/config.js
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/dexie.js?v=1.3.0-160a40c
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/basicBrowserFeatureCheck.js?v=1.3.0-160a40c
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/runtime.js?v=1.3.0-160a40c
+https://wire-webapp-staging.wire.com/unsupported/
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/vendor.js?v=1.3.0-160a40c
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/boomerang.min.js
+[url] - [code-200] - https://wire-webapp-staging.wire.com/min/auth.js?v=1.3.0-160a40c
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/countly_boomerang.js

@@ -1,0 +1,49 @@
+https://checkout.tochka.com
+https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/webpack-c3d51dc4bcf88854.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/main-app-da120fdb54c586e5.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/e8686b1f-4bdcea7744baa9d5.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/754-996a140e304fc4ae.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/c16f53c3-c99e5a4d74cd331a.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/1776-447e48bab95ef601.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/20908419-ae500e52796f1633.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/app/global-error-8ce1915369bb55de.js
+https://checkout.tochka.com/shared-api/polyfills?features=default%2Ces5%2Ces2015%2Ces2016%2Ces2017%2Ces2018%2Ces2019%2CIntersectionObserverEntry%2CIntersectionObserver%2CResizeObserver%2CMutationObserver%2Cscroll%2Ces2020%2Ces2021%2Ces2022%2CAbortController
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/app/%5BsiteType%5D/not-found-aa00dbbe2578381f.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/8545-394cb5204b293c00.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/837-067e9ffb64acc31e.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/app/%5BsiteType%5D/layout-a5dc0f015076690b.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/7055-b91fe968b86c0aa7.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/5772-d50687bbe77fa447.js
+
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/4bd1b696-16ed67e887a73b3c.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/app/%5BsiteType%5D/loading-e076986661e94f8b.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/5364-5cc479e6622f157d.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/app/layout-4b41217773ebd322.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/6978-7fb46d56ae450571.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/58e02751-5536efd00e8f12e4.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/4315-6dc1b2e286b75154.js
+[url] - [code-200] - https://checkout.tochka.com/static/v1/social-commerce/checkout/assets/_next/static/chunks/7272-8852f594749a272c.js
+https://checkout.tochka.com/sentry-example-page
+https://checkout.tochka.com/next/dynamic
+https://checkout.tochka.com/:siteType/:pageUid
+https://checkout.tochka.com/:siteType/:pageUid/:productUid
+https://checkout.tochka.com/:siteType
+https://checkout.tochka.com/:siteType/:pageUid/order
+https://checkout.tochka.com/:siteType/:pageUid/feedback
+https://checkout.tochka.com/:siteType/:pageUid/order_from_cart
+https://checkout.tochka.com/:siteType/:pageUid/order/:orderUid
+https://checkout.tochka.com/:siteType/feedback
+https://checkout.tochka.com/next/app
+https://checkout.tochka.com/:siteType/:pageUid/profile
+https://checkout.tochka.com/image/webp
+https://checkout.tochka.com/:siteType/:pageUid/profile/edit
+https://checkout.tochka.com/_next/static/media/
+https://checkout.tochka.com/_next/image
+https://checkout.tochka.com/419
+https://checkout.tochka.com/shared-api/polyfills?features=
+https://checkout.tochka.com/412
+https://checkout.tochka.com/416
+https://checkout.tochka.com/417
+https://checkout.tochka.com/tochka-ui/alert
+https://checkout.tochka.com/tochka-ui/footer

@@ -1,0 +1,16 @@
+https://internal.support.eye.security/
+https://internal.support.eye.security/wiki/
+https://internal.support.eye.security/sr/
+https://internal.support.eye.security/si/
+https://internal.support.eye.security/charts
+https://internal.support.eye.security/secure/ConfigureReport.jspa
+https://internal.support.eye.security/secure/ConfigureReport!default.jspa
+https://internal.support.eye.security/secure/admin/
+https://internal.support.eye.security/l/cx/
+https://internal.support.eye.security/login
+https://internal.support.eye.security/logout
+https://internal.support.eye.security/servicedesk/customer/user/login?destination=portals
+https://id.atlassian.com/logout?continue=https%3A%2F%2Finternal.support.eye.security
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa3f7c70f-6314-462c-ac9c-f23359383189%26continue%3Dhttps%253A%252F%252Finternal.support.eye.security&application=admin--jira-atlas-75650&orgId=d6e0803d-a764-4b43-919c-65ca9534369e
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fa3f7c70f-6314-462c-ac9c-f23359383189%26continue%3Dhttps%253A%252F%252Finternal.support.eye.security%252Fwiki%252F&application=admin--confluence-atlas-75650&orgId=d6e0803d-a764-4b43-919c-65ca9534369e
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa3f7c70f-6314-462c-ac9c-f23359383189%26continue%3Dhttps%253A%252F%252Finternal.support.eye.security%252Fsecure%252Fadmin%252Fdefault.jsp&application=admin--jira-atlas-75650&orgId=d6e0803d-a764-4b43-919c-65ca9534369e

@@ -1,0 +1,22 @@
+https://web.monzo.com
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/718-c7bba8324569c966.js
+https://web.monzo.com/manifest.json
+[url] - [code-200] - https://web.monzo.com/_next/static/khrJQNJQLJoN2a5Xkhb7K/_buildManifest.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/webpack-a6eda5bedb89e4ef.js
+
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/361-ca18f69355057404.js
+[url] - [code-200] - https://web.monzo.com/_next/static/khrJQNJQLJoN2a5Xkhb7K/_ssgManifest.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/main-1410371472cec6ec.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/696-e223ca32b3990719.js
+[url] - [code-200] - https://internal-api.monzo.com/static/util.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/pages/_app-ad43cc7d437a2495.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/235-b3bdab5f9d100797.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/framework-5bce41c9c86ef3ac.js
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/848-5a235c4cf90dd845.js
+https://web.monzo.com/
+[url] - [code-200] - https://web.monzo.com/_next/static/chunks/pages/index-39c26c34e468f001.js
+https://web.monzo.com/business
+https://web.monzo.com/lost-card
+https://web.monzo.com/emergency-logout
+https://web.monzo.com/callback

@@ -1,0 +1,5 @@
+https://stats.jenkins.io
+[url] - [code-200] - https://unpkg.com/@webcomponents/webcomponentsjs@2.6.0/webcomponents-loader.js
+[url] - [code-200] - https://unpkg.com/lit@2.4.0/polyfill-support.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ionicons/8.0.13/ionicons/ionicons.esm.js
+[url] - [code-200] - https://stats.jenkins.io/assets/index-D1a6U7uq.js

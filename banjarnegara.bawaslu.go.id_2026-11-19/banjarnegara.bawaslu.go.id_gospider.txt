@@ -1,0 +1,111 @@
+https://banjarnegara.bawaslu.go.id/core/*.css$
+https://banjarnegara.bawaslu.go.id/core/*.css?
+https://banjarnegara.bawaslu.go.id/core/*.js$
+https://banjarnegara.bawaslu.go.id/core/*.js?
+https://banjarnegara.bawaslu.go.id/core/*.gif
+https://banjarnegara.bawaslu.go.id/core/*.jpg
+https://banjarnegara.bawaslu.go.id/core/*.jpeg
+https://banjarnegara.bawaslu.go.id/core/*.png
+https://banjarnegara.bawaslu.go.id/core/*.svg
+https://banjarnegara.bawaslu.go.id/profiles/*.css$
+https://banjarnegara.bawaslu.go.id/profiles/*.css?
+https://banjarnegara.bawaslu.go.id/profiles/*.js$
+https://banjarnegara.bawaslu.go.id/profiles/*.js?
+https://banjarnegara.bawaslu.go.id/profiles/*.gif
+https://banjarnegara.bawaslu.go.id/profiles/*.jpg
+https://banjarnegara.bawaslu.go.id/profiles/*.jpeg
+https://banjarnegara.bawaslu.go.id/profiles/*.png
+https://banjarnegara.bawaslu.go.id/profiles/*.svg
+https://banjarnegara.bawaslu.go.id/core/
+https://banjarnegara.bawaslu.go.id/profiles/
+https://banjarnegara.bawaslu.go.id/README.md
+https://banjarnegara.bawaslu.go.id/composer/Metapackage/README.txt
+https://banjarnegara.bawaslu.go.id/composer/Plugin/ProjectMessage/README.md
+https://banjarnegara.bawaslu.go.id/composer/Plugin/Scaffold/README.md
+https://banjarnegara.bawaslu.go.id/composer/Plugin/VendorHardening/README.txt
+https://banjarnegara.bawaslu.go.id/composer/Template/README.txt
+https://banjarnegara.bawaslu.go.id/modules/README.txt
+https://banjarnegara.bawaslu.go.id/sites/README.txt
+https://banjarnegara.bawaslu.go.id/themes/README.txt
+https://banjarnegara.bawaslu.go.id/web.config
+https://banjarnegara.bawaslu.go.id/admin/
+https://banjarnegara.bawaslu.go.id/comment/reply/
+https://banjarnegara.bawaslu.go.id/filter/tips
+https://banjarnegara.bawaslu.go.id/node/add/
+https://banjarnegara.bawaslu.go.id/search/
+https://banjarnegara.bawaslu.go.id/user/register
+https://banjarnegara.bawaslu.go.id/user/password
+https://banjarnegara.bawaslu.go.id/user/login
+https://banjarnegara.bawaslu.go.id/user/logout
+https://banjarnegara.bawaslu.go.id/media/oembed
+https://banjarnegara.bawaslu.go.id/*/media/oembed
+https://banjarnegara.bawaslu.go.id/index.php/admin/
+https://banjarnegara.bawaslu.go.id/index.php/comment/reply/
+https://banjarnegara.bawaslu.go.id/index.php/filter/tips
+https://banjarnegara.bawaslu.go.id/index.php/node/add/
+https://banjarnegara.bawaslu.go.id/index.php/search/
+https://banjarnegara.bawaslu.go.id/index.php/user/password
+https://banjarnegara.bawaslu.go.id/index.php/user/register
+https://banjarnegara.bawaslu.go.id/index.php/user/login
+https://banjarnegara.bawaslu.go.id/index.php/user/logout
+https://banjarnegara.bawaslu.go.id/index.php/media/oembed
+https://banjarnegara.bawaslu.go.id/index.php/*/media/oembed
+https://banjarnegara.bawaslu.go.id
+[url] - [code-200] - https://cdn.userway.org/widget.js
+https://banjarnegara.bawaslu.go.id/
+https://banjarnegara.bawaslu.go.id/search/node
+https://banjarnegara.bawaslu.go.id/index.php/
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/umd/photoswipe.umd.min.js
+https://banjarnegara.bawaslu.go.id/profil/profil-komisioner
+https://banjarnegara.bawaslu.go.id/pengawasan/pilkada-2024
+https://banjarnegara.bawaslu.go.id/pengawasan/pemilu-2014
+https://banjarnegara.bawaslu.go.id/tugas-wewenang-dan-kewajiban
+https://banjarnegara.bawaslu.go.id/sejarah
+https://banjarnegara.bawaslu.go.id/index.php/search/node
+https://banjarnegara.bawaslu.go.id/pengawasan/pilkada-2020
+https://banjarnegara.bawaslu.go.id/profil/struktur-organisasi
+https://banjarnegara.bawaslu.go.id/sengketa/putusan-sengketa-proses-pemilu
+https://banjarnegara.bawaslu.go.id/visi-misi
+https://banjarnegara.bawaslu.go.id/pengawasan/pemilu-2019
+https://banjarnegara.bawaslu.go.id/pengawasan/pilkada-2017
+https://banjarnegara.bawaslu.go.id/pengawasan/pilkada-2018
+https://banjarnegara.bawaslu.go.id/tata-cara-permohonan-sengketa
+https://banjarnegara.bawaslu.go.id/pengawasan/pemilu-2024
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/sites/banjarnegara/files/js/js_KoZiSEww6KugaNui12X9znJknZhCQxuEu_LjEEijkwY.js?scope=footer&delta=0&language=id&theme=bbanlamp&include=eJxdyNEKgCAMRuEXinyk-E0zYW3iFrK37yYwujvnQ0omYA94Yz26sC0xgglXCwVEufuEdoqJjtryNDWnz96a-4AvRaRQ3sAgt7pr-MMDO2sxtQ
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/sites/banjarnegara/files/js/js_aWZuo_BCeXZl51ztrDi3Nc8cLAuCwiX15Z8hlDLjMrY.js?scope=footer&delta=6&language=id&theme=bbanlamp&include=eJxdyNEKgCAMRuEXinyk-E0zYW3iFrK37yYwujvnQ0omYA94Yz26sC0xgglXCwVEufuEdoqJjtryNDWnz96a-4AvRaRQ3sAgt7pr-MMDO2sxtQ
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/umd/photoswipe-lightbox.umd.min.js
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/sites/banjarnegara/files/js/js_mwBt2Ts-eLSJGjHdcRZd8Y3A5ucS9uE4VuT4P7TcgFs.js?scope=footer&delta=2&language=id&theme=bbanlamp&include=eJxdyNEKgCAMRuEXinyk-E0zYW3iFrK37yYwujvnQ0omYA94Yz26sC0xgglXCwVEufuEdoqJjtryNDWnz96a-4AvRaRQ3sAgt7pr-MMDO2sxtQ
+https://banjarnegara.bawaslu.go.id/tata-cara-lapor-penanganan-pelanggaran-pemilu
+https://banjarnegara.bawaslu.go.id/pengumuman/pengumuman-lolos-seleksi-administrasi-tenaga-pendukung-satpam-dan-pramubakti-bawaslu
+https://banjarnegara.bawaslu.go.id/penindakan/putusan-sidang-penanganan-pelanggaran-pemilu
+https://banjarnegara.bawaslu.go.id/pengawasan/pilkada-2015
+https://banjarnegara.bawaslu.go.id/publikasi/video
+https://banjarnegara.bawaslu.go.id/berita/warga-yang-paham-pelanggaran-pemilu-tak-punya-tempat-bawaslu-banjarnegara-ajak-warga
+https://banjarnegara.bawaslu.go.id/pengumuman/rekrutmen-tenaga-pendukung-satpam-dan-pramusaji-bawaslu-kabupaten-banjarnegara-tahun
+https://banjarnegara.bawaslu.go.id/berita/ketua-bawaslu-banjarnegara-ajak-masyarakat-desa-kutawuluh-bertransformasi-dari-pemilih
+https://banjarnegara.bawaslu.go.id/pengumuman/pengumuman-hasil-seleksi-administrasi-calon-anggota-panwaslu-kelurahandesa
+https://banjarnegara.bawaslu.go.id/index.php/berita/mengawasi-pemilu-bisa-dimulai-dari-hal-sederhana-bawaslu-banjarnegara-ajak-warga
+https://banjarnegara.bawaslu.go.id/publikasi/pers-release
+https://banjarnegara.bawaslu.go.id/berita
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/sites/banjarnegara/files/js/js_KoZiSEww6KugaNui12X9znJknZhCQxuEu_LjEEijkwY.js?scope=footer&delta=0&language=id&theme=bbanlamp&include=eJxLTEkpyU_Mq9RPhDL00ory80p0kpIS83IScwv0i0sqc1IR3NLi1KLyxEqd9Pz89JzU-MS8xJzKkszkYn10AQAkBCND
+https://banjarnegara.bawaslu.go.id/pengumuman/pengumuman-kelulusan-peserta-pendidikan-pengawas-partisipatif-p2p-daring-tahun-2025
+https://banjarnegara.bawaslu.go.id/publikasi/foto
+https://banjarnegara.bawaslu.go.id/pengumuman/pengumuman-lolos-seleksi-tenang-pendukung-satpam-dan-pramubakti-bawaslu-kabupaten
+https://banjarnegara.bawaslu.go.id/pengumuman
+https://banjarnegara.bawaslu.go.id/index.php/berita/tak-bisa-memilih-untuk-tak-terpengaruh-politik-ketua-bawaslu-banjarnegara-ajak-warga
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/sites/banjarnegara/files/js/js_VH2_-17mn27yy6fWxuCIZHgkOZ8tYi2IGbvDC-JTXyA.js?scope=footer&delta=2&language=id&theme=bbanlamp&include=eJxLTEkpyU_Mq9RPhDL00ory80p0kpIS83IScwv0i0sqc1IR3NLi1KLyxEqd9Pz89JzU-MS8xJzKkszkYn10AQAkBCND
+https://banjarnegara.bawaslu.go.id/index.php/berita/sadar-politik-dimulai-dari-hal-terdekat-bawaslu-banjarnegara-ajak-warga-brengkok-tolak
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/sites/banjarnegara/files/js/js_aWZuo_BCeXZl51ztrDi3Nc8cLAuCwiX15Z8hlDLjMrY.js?scope=footer&delta=4&language=id&theme=bbanlamp&include=eJxLTEkpyU_Mq9RPhDL00ory80p0kpIS83IScwv0i0sqc1IR3NLi1KLyxEqd9Pz89JzU-MS8xJzKkszkYn10AQAkBCND
+[url] - [code-200] - https://banjarnegara.bawaslu.go.id/themes/custom/bbanlamp/build/js/main.script.js?v=1.1.1
+https://ppid-banjarnegara.bawaslu.go.id
+https://banjarnegara.bawaslu.go.id/index.php/search/node/help
+https://banjarnegara.bawaslu.go.id/berita/mengawasi-pemilu-bisa-dimulai-dari-hal-sederhana-bawaslu-banjarnegara-ajak-warga
+https://banjarnegara.bawaslu.go.id/search/node/help
+https://banjarnegara.bawaslu.go.id/index.php/profil/profil-komisioner
+https://banjarnegara.bawaslu.go.id/index.php/visi-misi
+https://banjarnegara.bawaslu.go.id/index.php/tugas-wewenang-dan-kewajiban
+https://banjarnegara.bawaslu.go.id/index.php/pengawasan/pilkada-2015
+https://banjarnegara.bawaslu.go.id/index.php/pengawasan/pemilu-2019
+https://banjarnegara.bawaslu.go.id/index.php/profil/struktur-organisasi
+https://banjarnegara.bawaslu.go.id/index.php/pengawasan/pilkada-2020

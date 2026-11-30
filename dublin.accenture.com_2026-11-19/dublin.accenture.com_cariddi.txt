@@ -1,0 +1,7 @@
+https://dublin.accenture.com/robots.txt
+https://dublin.accenture.com/
+https://dublin.accenture.com/sitemap.xml
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://scaleinnovation.accenture.com/demo/robots.txt matched!
+[ xml ] https://scaleinnovation.accenture.com/demo/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.217 --> in https://scaleinnovation.accenture.com/demo/sitemap.xml

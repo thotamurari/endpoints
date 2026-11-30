@@ -1,0 +1,12 @@
+https://office.polleverywhere.com
+https://office.polleverywhere.com/
+https://office.polleverywhere.com/$
+https://office.polleverywhere.com/home$
+https://office.polleverywhere.com/signup$
+https://office.polleverywhere.com/login$
+https://office.polleverywhere.com/.well-known/apple-app-site-association$
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/vendors~agave.115363bad2fcd4481183.js
+[url] - [code-200] - https://appsforoffice.microsoft.com/lib/1/hosted/Office.js
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/vendors~activity-renderer~agave~embed~participant~presenter~slideware~storage-access~webex.81ca536d38ed36f2d45f.js
+[url] - [code-200] - https://beta-cdn.polleverywhere.com/assets/js/agave.fd8cf09e05c14b5440ba.js
+https://office.polleverywhere.com/.well-known/

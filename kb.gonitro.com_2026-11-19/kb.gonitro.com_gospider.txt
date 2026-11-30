@@ -1,0 +1,48 @@
+https://kb.gonitro.com/
+https://kb.gonitro.com/?*un=*&pw=*
+https://kb.gonitro.com/?*pw=*&un=*
+https://kb.gonitro.com/secur/frontdoor.jsp?*sid=*
+https://kb.gonitro.com/secur/contentDoor?*sid=*
+https://kb.gonitro.com/secur/myDomainDoor?*sid=*
+https://kb.gonitro.com/secur/LoginInterstitial.apexp
+https://kb.gonitro.com/secur/login_portal.jsp?*pw=*
+https://kb.gonitro.com/sserv/login.jsp?*pw=*
+https://kb.gonitro.com/login.jsp?*pw=*
+https://kb.gonitro.com/login/login.jsp?*pw=*
+https://kb.gonitro.com/secur/login_page.jsp?*pw=*
+https://kb.gonitro.com/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://kb.gonitro.com/knowledgebase/
+https://kb.gonitro.com/knowledgebase/?*un=*&pw=*
+https://kb.gonitro.com/knowledgebase/?*pw=*&un=*
+[url] - [code-200] - https://kb.gonitro.com/soap/ajax/33.0/connection.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/app-module.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1461345020000/SiteSamples/js/bootstrap.min.js
+https://kb.gonitro.com/knowledgebase/resource/1462388510000/favicon
+https://kb.gonitro.com/knowledgebase/knowledgebase
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/kb-service.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/kb-controller.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/angular-sanitize/angular-sanitize.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/search/search-module.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/answers/answers-routes.js
+
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/static/111213/js/perf/stub.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/spinner/spin.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/angular-bootstrap/ui-bootstrap-tpls-0.14.3.min.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/jslibrary/1647410351264/sfdc/NetworkTracking.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/angular-ui-router/release/angular-ui-router.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/search/search-routes.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/jslibrary/1746634855264/sfdc/IframeThirdPartyContextLogging.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/lunr/lunr.min.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/jslibrary/1637251311264/sfdc/VFRemote.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/spinner/angular-spinner.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/kb-module.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/app-routes.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/angular/angular.min.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/answers/answers-module.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/kb-routes.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/answers/answers-controller.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/js/kb/search/search-controller.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/jquery/dist/jquery-2.1.4.min.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1461345020000/SiteSamples/js/bootstrap.js
+[url] - [code-200] - https://kb.gonitro.com/knowledgebase/resource/1714532791000/ngKnowledgeAppMin/app/vendor/lodash/lodash.min.js
+https://kb.gonitro.com/knowledgebase

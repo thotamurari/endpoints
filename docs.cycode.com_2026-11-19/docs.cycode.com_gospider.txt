@@ -1,0 +1,2 @@
+https://app.cycode.com/auth/realms/cycode/protocol/openid-connect/auth?approval_prompt=force&client_id=docs&code_challenge=dkLOYU468_mW8oKSa8uJhww0mqVPOYnmEwOOTSKvidE&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fapp.cycode.com%2Foauth2%2Fcallback&response_type=code&scope=openid&state=j1Vu2w5didGg6IpaurXRAMOjgYCRp453joX7BGFoCBg%3Ahttp%3A%2F%2Fdocs.cycode.com%2F
+[url] - [code-200] - https://app.cycode.com/auth/resources/k4yqo/login/cycode-theme-keycloakify/dist/assets/index-IHBbS2cG.js

@@ -1,0 +1,6 @@
+https://developer.metamask.io/sitemap.xml
+https://developer.metamask.io/robots.txt
+https://developer.metamask.io/
+[ txt ] https://developer.metamask.com/robots.txt matched!
+[ xml ] https://developer.metamask.com/sitemap.xml matched!
+[ HTML comment ] <!-- built files will be auto injected --> in https://developer.metamask.com/robots.txt

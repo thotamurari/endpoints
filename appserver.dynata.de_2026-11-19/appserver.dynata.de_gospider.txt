@@ -1,0 +1,11 @@
+https://appserver.dynata.de
+https://appserver.dynata.de:2087
+https://appserver.dynata.de:2096
+https://appserver.dynata.de:2083
+[url] - [code-200] - https://appserver.dynata.de:2087/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+[url] - [code-200] - https://appserver.dynata.de:2096/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+https://appserver.dynata.de:2087/?locale=es_419
+https://appserver.dynata.de:2087?locale=de
+https://appserver.dynata.de:2087?locale=el
+https://appserver.dynata.de:2087?locale=es
+https://appserver.dynata.de:2087/?locale=cs

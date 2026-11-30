@@ -1,0 +1,16 @@
+https://ecsiproduct.atlassian.net/
+https://ecsiproduct.atlassian.net/wiki/
+https://ecsiproduct.atlassian.net/sr/
+https://ecsiproduct.atlassian.net/si/
+https://ecsiproduct.atlassian.net/charts
+https://ecsiproduct.atlassian.net/secure/ConfigureReport.jspa
+https://ecsiproduct.atlassian.net/secure/ConfigureReport!default.jspa
+https://ecsiproduct.atlassian.net/secure/admin/
+https://ecsiproduct.atlassian.net/l/cx/
+https://ecsiproduct.atlassian.net/login
+https://ecsiproduct.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Ff283b109-3c47-4373-9ae4-258e9808b225%26continue%3Dhttps%253A%252F%252Fecsiproduct.atlassian.net%252F&application=admin--jira-atlas-75650&orgId=d1ca5c5a-3565-1935-685a-1d46kccbbd05
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Ff283b109-3c47-4373-9ae4-258e9808b225%26continue%3Dhttps%253A%252F%252Fecsiproduct.atlassian.net&application=admin--jira-atlas-75650&orgId=d1ca5c5a-3565-1935-685a-1d46kccbbd05
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fecsiproduct.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Ff283b109-3c47-4373-9ae4-258e9808b225%26continue%3Dhttps%253A%252F%252Fecsiproduct.atlassian.net%252Fwiki%252F&application=admin--confluence-atlas-75650&orgId=d1ca5c5a-3565-1935-685a-1d46kccbbd05
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Ff283b109-3c47-4373-9ae4-258e9808b225%26continue%3Dhttps%253A%252F%252Fecsiproduct.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=admin--jira-atlas-75650&orgId=d1ca5c5a-3565-1935-685a-1d46kccbbd05

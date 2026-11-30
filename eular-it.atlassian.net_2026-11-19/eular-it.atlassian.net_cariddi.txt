@@ -1,0 +1,5 @@
+https://eular-it.atlassian.net/sitemap.xml
+https://eular-it.atlassian.net/
+https://eular-it.atlassian.net/robots.txt
+[ continue - OpenRedir SSRF ]  in https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fa42309ed-5642-4f6d-afed-16a427674b51%26continue%3Dhttps%253A%252F%252Fengage.hub.eular.org&application=jira&orgId=k08895bd-4172-1j1j-7745-d04adcj0d9j2
+[ txt ] https://eular-it.atlassian.net/robots.txt matched!

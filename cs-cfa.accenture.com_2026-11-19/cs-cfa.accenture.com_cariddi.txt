@@ -1,0 +1,7 @@
+https://cs-cfa.accenture.com/robots.txt
+https://cs-cfa.accenture.com/sitemap.xml
+https://cs-cfa.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://cs-cfa.accenture.com/robots.txt matched!
+[ xml ] https://cs-cfa.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://cs-cfa.accenture.com/sitemap.xml

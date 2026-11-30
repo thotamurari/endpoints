@@ -1,0 +1,96 @@
+https://vilkaar.kundeservice.tv2.dk/children
+https://vilkaar.kundeservice.tv2.dk/groups
+https://vilkaar.kundeservice.tv2.dk/organizations
+https://vilkaar.kundeservice.tv2.dk/requests
+https://vilkaar.kundeservice.tv2.dk/registration
+https://vilkaar.kundeservice.tv2.dk/plans
+https://vilkaar.kundeservice.tv2.dk/accounts
+https://vilkaar.kundeservice.tv2.dk/account
+https://vilkaar.kundeservice.tv2.dk/proxy
+https://vilkaar.kundeservice.tv2.dk/rules
+https://vilkaar.kundeservice.tv2.dk/tags
+https://vilkaar.kundeservice.tv2.dk/ticket_fields
+https://vilkaar.kundeservice.tv2.dk/reports
+https://vilkaar.kundeservice.tv2.dk/search
+https://vilkaar.kundeservice.tv2.dk/slas
+https://vilkaar.kundeservice.tv2.dk/integrations
+https://vilkaar.kundeservice.tv2.dk/users
+https://vilkaar.kundeservice.tv2.dk/suspended_tickets
+https://vilkaar.kundeservice.tv2.dk/events
+https://vilkaar.kundeservice.tv2.dk/console
+https://vilkaar.kundeservice.tv2.dk/requests/*/satisfaction/
+https://vilkaar.kundeservice.tv2.dk/hc/activity
+https://vilkaar.kundeservice.tv2.dk/hc/change_language/
+https://vilkaar.kundeservice.tv2.dk/hc/communities/public/topics/*?*filter=
+https://vilkaar.kundeservice.tv2.dk/hc/communities/public/questions$
+https://vilkaar.kundeservice.tv2.dk/hc/communities/public/questions?*filter=
+https://vilkaar.kundeservice.tv2.dk/hc/communities/public/questions/unanswered
+https://vilkaar.kundeservice.tv2.dk/hc/*/signin
+https://vilkaar.kundeservice.tv2.dk/hc/requests/
+https://vilkaar.kundeservice.tv2.dk/hc/*/requests/
+https://vilkaar.kundeservice.tv2.dk/hc/*/requests/new
+https://vilkaar.kundeservice.tv2.dk/hc/*/search
+https://vilkaar.kundeservice.tv2.dk/api/v2/help_center/*/articles/*/stats/view
+https://vilkaar.kundeservice.tv2.dk/api/v2/help_center/community/posts/*/stats/view
+https://vilkaar.kundeservice.tv2.dk/access/normal
+https://vilkaar.kundeservice.tv2.dk/access/sso_bypass
+https://vilkaar.kundeservice.tv2.dk/access/unauthenticated
+https://vilkaar.kundeservice.tv2.dk/theming
+https://vilkaar.kundeservice.tv2.dk/knowledge
+https://vilkaar.kundeservice.tv2.dk/access/
+https://vilkaar.kundeservice.tv2.dk/auth/
+https://vilkaar.kundeservice.tv2.dk/cdn-cgi/
+https://vilkaar.kundeservice.tv2.dk/tickets
+https://vilkaar.kundeservice.tv2.dk
+https://vilkaar.kundeservice.tv2.dk/agent/admin/ticket_fields
+https://vilkaar.kundeservice.tv2.dk/auth/v3/signin?role=end_user
+https://vilkaar.kundeservice.tv2.dk/auth/v3/signin?brand_id=360001076794&return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Ftheming&role=end_user
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Frules&role=end_user
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Freports&role=agent
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Fusers&role=end_user
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Ftags&role=end_user
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Forganizations&role=end_user
+https://vilkaar.kundeservice.tv2.dk/hc/favicon
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Ftickets&role=agent
+https://vilkaar.kundeservice.tv2.dk/hc
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://tv2.kundeservice.tv2.dk/auth/v3/signin?return_to=https%3A%2F%2Fvilkaar.kundeservice.tv2.dk%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://vilkaar.kundeservice.tv2.dk/auth/v3/password/forgot?brand_id=360001076794&return_to=null&locale=da
+https://vilkaar.kundeservice.tv2.dk/auth/v3/register?brand_id=360001076794&return_to=null&locale=da
+
+[url] - [code-200] - https://tv2.kundeservice.tv2.dk/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/
+https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/static/chunks/static/chunks/
+https://vilkaar.kundeservice.tv2.dk/auth/v3/_next/image
+[url] - [code-200] - https://vilkaar.kundeservice.tv2.dk/api/v2/users/me.json
+https://vilkaar.kundeservice.tv2.dk/mobile/redirect
+https://vilkaar.kundeservice.tv2.dk/access/login
+https://vilkaar.kundeservice.tv2.dk/auth/v3/api/v1/login/magic
+https://vilkaar.kundeservice.tv2.dk/auth/v3/signin
+https://vilkaar.kundeservice.tv2.dk/auth/v3/password/forgot
+https://vilkaar.kundeservice.tv2.dk/mobile/switcher?is_mobile=false

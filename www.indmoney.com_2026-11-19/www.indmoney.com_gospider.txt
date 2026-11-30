@@ -1,0 +1,48 @@
+https://www.indmoney.com/dashboard
+https://www.indmoney.com/stencil/
+https://www.indmoney.com/cdn-cgi/
+https://www.indmoney.com/.well-known/
+https://www.indmoney.com/api/
+https://www.indmoney.com/investments/
+https://www.indmoney.com/app/
+https://www.indmoney.com/widget/
+https://www.indmoney.com/onboarding/
+https://www.indmoney.com/pay/
+https://www.indmoney.com/lumpsum/
+https://www.indmoney.com/futures-and-options/options/*-call-price$
+https://www.indmoney.com/futures-and-options/options/*-put-price$
+https://www.indmoney.com/futures-and-options/futures/*-fut-price$
+https://www.indmoney.com/setup-auto-pay/
+https://www.indmoney.com/setup-new-auto-pay/
+https://www.indmoney.com/rebalance/
+https://www.indmoney.com/family-dashboard
+https://www.indmoney.com/webview
+https://www.indmoney.com
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/popper.js
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/onelink.js
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/popper.min.js
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/bootstrap.min.js
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/jquery.min.js
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/bootstrap.js
+[url] - [code-200] - https://www.indmoney.com/assets/scripts/jquery.js
+https://www.indmoney.com/manifest.json
+
+https://www.indmoney.com/application/json
+[url] - [code-200] - https://www.indmoney.com/static/js/main.6b312f3e.js
+https://www.indmoney.com/Ajax/DataUrl/Excluded
+https://www.indmoney.com/assets/scripts/application/json
+https://www.indmoney.com/called
+https://www.indmoney.com/API/noticeError/called
+https://www.indmoney.com/assets/scripts/Ajax/DataUrl/Excluded
+https://www.indmoney.com/assets/scripts/text/javascript
+https://www.indmoney.com/assets/scripts/API/noticeError/called
+https://www.indmoney.com/text/javascript
+https://www.indmoney.com/text/html
+[url] - [code-200] - https://www.indmoney.com/popper.js
+https://www.indmoney.com/assets/scripts/text/html
+https://www.indmoney.com/text/plain
+https://www.indmoney.com/assets/scripts/text/plain
+https://www.indmoney.com/text/xml
+https://www.indmoney.com/assets/scripts/application/x-www-form-urlencoded
+https://www.indmoney.com/application/x-www-form-urlencoded
+https://www.indmoney.com/assets/scripts/text/xml

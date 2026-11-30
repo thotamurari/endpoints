@@ -1,0 +1,5 @@
+https://login.dzbank.de/auth/realms/EBP/protocol/openid-connect/auth?response_type=code&client_id=intranet&scope=openid&redirect_uri=https%3A%2F%2Fi-net.dzbank.de%2Fcallback%2Fj_security_check&state=kMttvmpxPKfpuudfWOklFQ
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/passwordVisibility.js
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/dzEbpPasswordRules.js
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/dzEbpLogoutRemoveDefaultAccountLink.js
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/dzEbpLogoutAutoConfirm.js

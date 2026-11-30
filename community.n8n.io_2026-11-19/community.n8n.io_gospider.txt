@@ -1,0 +1,17 @@
+https://community.n8n.io/
+https://community.n8n.io/admin/
+https://community.n8n.io/auth/
+https://community.n8n.io/assets/js/browser-update*.js
+https://community.n8n.io/email/
+https://community.n8n.io/session
+https://community.n8n.io/user-api-key
+https://community.n8n.io/*?api_key*
+https://community.n8n.io/*?*api_key*
+https://community.n8n.io/badges
+https://community.n8n.io/my
+https://community.n8n.io/search
+https://community.n8n.io/tag/*/l
+https://community.n8n.io/g
+https://community.n8n.io/t/*/*.rss
+https://community.n8n.io/c/*.rss
+https://community.n8n.io

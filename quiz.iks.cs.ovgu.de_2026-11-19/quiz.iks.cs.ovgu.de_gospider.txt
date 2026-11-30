@@ -1,0 +1,7 @@
+https://quiz.iks.cs.ovgu.de
+https://quiz.iks.cs.ovgu.de/manifest.json
+[url] - [code-200] - https://quiz.iks.cs.ovgu.de/static/js/main.29ff608c.chunk.js
+[url] - [code-200] - https://quiz.iks.cs.ovgu.de/static/js/2.58d68b26.chunk.js
+
+https://quiz.iks.cs.ovgu.de/signup
+https://quiz.iks.cs.ovgu.de/quiz/:id/:quizTakerId/:isQuizComplete

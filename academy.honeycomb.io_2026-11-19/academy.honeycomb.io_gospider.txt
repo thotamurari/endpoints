@@ -1,0 +1,16 @@
+https://academy.honeycomb.io/learners/sign_in
+https://academy.honeycomb.io/auth/*
+https://academy.honeycomb.io/app
+[aws-s3] - //s3.amazonaws.com/static.northpass.com
+[url] - [code-200] - https://academy.honeycomb.io/assets/i18n-67ac5b212d3a13f3778bd5e995918c13512cf5db958ae4100bd4fbd29b5af2a1.js
+https://academy.honeycomb.io/app/learning_paths
+https://academy.honeycomb.io/app/courses/f4f4161f-f8e0-491a-ba7c-e2fda4848816
+https://academy.honeycomb.io/app/courses/db387289-8c6c-45ca-bbaa-7409c7a6c325
+https://academy.honeycomb.io/learners/sign_out
+https://academy.honeycomb.io/app/courses/13ad6a1c-2cd9-46d3-b6c3-c7dc45b5bf4f
+https://academy.honeycomb.io/app/catalog
+[url] - [code-200] - https://app.northpass.com/assets/service-web-sdk/index.js
+[url] - [code-200] - https://cdn.northpass.com/assets/service-teaching-host-ui/locales-learning.2c5da744ac6c6b15ffda.js
+[url] - [code-200] - https://cdn.northpass.com/assets/service-teaching-host-ui/banners.8898269053ca256bdf38.js
+https://academy.honeycomb.io/learners/password/new
+https://academy.honeycomb.io/sign_up

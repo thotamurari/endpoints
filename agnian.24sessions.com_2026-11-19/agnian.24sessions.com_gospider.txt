@@ -1,0 +1,46 @@
+https://agnian.24sessions.com/
+https://agnian.24sessions.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-saas-config
+https://agnian.24sessions.com/app/login?state=init
+[url] - [code-200] - https://agnian.24sessions.com/bundles/bazingajstranslation/js/translator.min.js?v=v1.109.1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://agnian.24sessions.com/compiled/js/browsers-supported.js?v=v1.109.1
+[url] - [code-200] - https://agnian.24sessions.com/compiled/js/booking_widget_meeting_types.js?v=v1.109.1
+https://agnian.24sessions.com/videochat-2
+https://agnian.24sessions.com/introcall
+[url] - [code-200] - https://agnian.24sessions.com/compiled/js/auth-login.js?v=v1.109.1
+[url] - [code-200] - https://agnian.24sessions.com/compiled/js/main.js?v=v1.109.1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeiOM4UAAAAAJVEqg-GmAa-58zT5mcxAsxA-Ivk
+
+https://agnian.24sessions.com/unsupported
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-public
+https://agnian.24sessions.com/api/v1/
+https://agnian.24sessions.com/instance/users/roles/
+https://agnian.24sessions.com/instance/meeting-types/
+https://agnian.24sessions.com/relationships/roles/
+https://agnian.24sessions.com/compiled/js/instance/meeting-types/
+https://agnian.24sessions.com/instance/notifications/emails/templates/
+https://agnian.24sessions.com/compiled/js/instance/meetings/recordings/video/
+https://agnian.24sessions.com/compiled/js/instance/users/
+https://agnian.24sessions.com/compiled/js/instance/meetings/meeting-progress/
+https://agnian.24sessions.com/instance/meetings/
+https://agnian.24sessions.com/instance/meetings/recordings/video/
+https://agnian.24sessions.com/relationships/notifications/emails/templates/
+https://agnian.24sessions.com/compiled/js/instance/meetings/recordings/audio/
+https://agnian.24sessions.com/instance/users/groups/
+https://agnian.24sessions.com/compiled/js/instance/notifications/emails/templates/
+https://agnian.24sessions.com/instance/users/
+https://agnian.24sessions.com/instance/meetings/recordings/audio/
+https://agnian.24sessions.com/instance/meetings/meeting-progress/
+https://agnian.24sessions.com/compiled/js/instance/meetings/
+https://agnian.24sessions.com/compiled/js/instance/users/roles/
+https://agnian.24sessions.com/compiled/js/instance/users/groups/
+https://agnian.24sessions.com/compiled/js/instance/goal-trackers/
+https://agnian.24sessions.com/instance/users/license-types/
+https://agnian.24sessions.com/compiled/js/instance/meetings/detailed/
+https://agnian.24sessions.com/instance/goal-trackers/
+https://agnian.24sessions.com/compiled/js/instance/users/license-types/
+https://agnian.24sessions.com/compiled/js/instance/storage/disclaimer/
+https://agnian.24sessions.com/app/addons/saml/api/
+https://agnian.24sessions.com/instance/storage/disclaimer/
+[url] - [code-200] - https://agnian.24sessions.com/compiled/js/booking_widget_all_types.js?v=v1.109.1

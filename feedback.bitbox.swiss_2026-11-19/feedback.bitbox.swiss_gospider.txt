@@ -1,0 +1,110 @@
+https://feedback.bitbox.swiss
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/9289-e42425103964e027.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/2167-886c3c4371e51dfa.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/9664-6ae5f172a80212ae.js
+https://feedback.bitbox.swiss/_next/static/chunks/webpack-3462f8cff9e2a0e8.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/layout-b2b953fdecbc5903.js
+
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/9287-10c908197f682dbd.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/main-app-018698493b33ad8d.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/59c6eb5a-5ad5fef433f05a46.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/global-error-8e02f733366102c0.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/87c73c54-aa8049383d55fcc1.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/not-found-c8d4b61a81d0a926.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/18-8f2cbd04c6b539a5.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/996-10385ad1723115a9.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/error-afcf5f1ebe52b0bf.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/2888-74e407d9fea189c2.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/9020-dc95235c66cde1b9.js
+https://feedback.bitbox.swiss/#?
+https://feedback.bitbox.swiss/
+https://feedback.bitbox.swiss/environments/:environmentId/segments
+https://feedback.bitbox.swiss/environments/:environmentId/contacts
+https://feedback.bitbox.swiss/auth/forgot-password/reset/success
+https://feedback.bitbox.swiss/environments/:environmentId/project/general
+https://feedback.bitbox.swiss/organizations/:organizationId/landing
+https://feedback.bitbox.swiss/environments/:environmentId/contacts/:contactId
+https://feedback.bitbox.swiss/environments/:environmentId/settings/profile
+https://feedback.bitbox.swiss/environments/:environmentId/settings/enterprise
+https://feedback.bitbox.swiss/auth/forgot-password/email-sent
+https://feedback.bitbox.swiss/environments/:environmentId/project
+https://feedback.bitbox.swiss/environments/:environmentId/surveys
+https://feedback.bitbox.swiss/api/
+https://feedback.bitbox.swiss/organizations/:organizationId/projects/new/channel
+https://feedback.bitbox.swiss/billing-confirmation
+https://feedback.bitbox.swiss/verify-email-change
+https://feedback.bitbox.swiss/organizations/:organizationId/projects/new/settings
+https://feedback.bitbox.swiss/setup/organization/:organizationId/invite
+https://feedback.bitbox.swiss/environments/:environmentId/surveys/:surveyId/edit
+https://feedback.bitbox.swiss/environments/:environmentId/project/app-connection
+https://feedback.bitbox.swiss/environments/:environmentId/surveys/:surveyId/responses
+https://feedback.bitbox.swiss/environments
+https://feedback.bitbox.swiss/environments/:environmentId
+https://feedback.bitbox.swiss/environments/:environmentId/project/integrations/google-sheets
+https://feedback.bitbox.swiss/_next/data/
+https://feedback.bitbox.swiss/environments/:environmentId/project/look
+https://feedback.bitbox.swiss/setup/organization/create
+https://feedback.bitbox.swiss/environments/:environmentId/project/tags
+https://feedback.bitbox.swiss/auth/forgot-password/reset
+https://feedback.bitbox.swiss/environments/:environmentId/project/teams
+https://feedback.bitbox.swiss/auth/verify
+https://feedback.bitbox.swiss/auth/signup
+https://feedback.bitbox.swiss/organizations/:organizationId/projects/new/mode
+https://feedback.bitbox.swiss/environments/:environmentId/surveys/:surveyId/summary
+https://feedback.bitbox.swiss/setup/signup
+https://feedback.bitbox.swiss/index/
+https://feedback.bitbox.swiss/environments/:environmentId/settings/api-keys
+https://feedback.bitbox.swiss/auth/signup-without-verification-success
+https://feedback.bitbox.swiss/environments/:environmentId/settings/general
+https://feedback.bitbox.swiss/environments/:environmentId/project/integrations/webhooks
+https://feedback.bitbox.swiss/c/:jwt
+https://feedback.bitbox.swiss/environments/:environmentId/settings/billing
+https://feedback.bitbox.swiss/environments/:environmentId/surveys/templates
+https://feedback.bitbox.swiss/environments/:environmentId/project/integrations/airtable
+https://feedback.bitbox.swiss/environments/:environmentId/connect
+https://feedback.bitbox.swiss/setup/intro
+https://feedback.bitbox.swiss/environments/:environmentId/xm-templates
+https://feedback.bitbox.swiss/environments/:environmentId/project/integrations/notion
+https://feedback.bitbox.swiss/environments/:environmentId/project/integrations
+https://feedback.bitbox.swiss/auth/forgot-password
+https://feedback.bitbox.swiss/environments/:environmentId/surveys/:surveyId
+https://feedback.bitbox.swiss/s/:surveyId
+https://feedback.bitbox.swiss/environments/:environmentId/project/integrations/slack
+https://feedback.bitbox.swiss/environments/:environmentId/settings
+https://feedback.bitbox.swiss/invite
+https://feedback.bitbox.swiss/environments/:environmentId/settings/teams
+https://feedback.bitbox.swiss/environments/:environmentId/settings/notifications
+https://feedback.bitbox.swiss/email-change-without-verification-success
+https://feedback.bitbox.swiss/auth/login
+https://feedback.bitbox.swiss/environments/:environmentId/project/languages
+https://feedback.bitbox.swiss/auth/verification-requested
+https://feedback.bitbox.swiss/_next/
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/7933-e35b6e67e6206a73.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/(auth)/layout-dc2839c7108e4a3a.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/8254-33757a98b3c1230b.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/c/%5Bjwt%5D/page-6d826985590e85b1.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/6053-23d9a06b3238ccf3.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/(app)/billing-confirmation/page-e2bbea40189c874d.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/(app)/layout-2ce3546ff2ff1d9e.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/489-6d30e1a733b37fcc.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/(auth)/invite/page-901434753465ab47.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/7440-e62a7347b04549a5.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/5281-0f5c0e9e77002b2a.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/(auth)/verify-email-change/page-d69c099f9374c2f5.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/2482-7b800d386fdd400e.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/8682-1b3925ce36d3eef9.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/6006-26ddd9c0be20326e.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/setup/layout-d3abfada46d3c1ac.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/setup/(fresh-instance)/intro/page-361263836ee61e19.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/s/%5BsurveyId%5D/page-ebd4cc702e6b33ad.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/8672-7ddd8edccf305df0.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/1404-c7b71aaf9688e1f5.js
+[url] - [code-200] - https://feedback.bitbox.swiss/_next/static/chunks/app/(auth)/email-change-without-verification-success/page-1092de182f5d870e.js
+https://feedback.bitbox.swiss/_next/image
+https://feedback.bitbox.swiss/environments/
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=
+https://feedback.bitbox.swiss/_next/static/media/
+https://feedback.bitbox.swiss/api/auth/signin?
+https://feedback.bitbox.swiss/s/
+https://feedback.bitbox.swiss/js/surveys.umd.cjs

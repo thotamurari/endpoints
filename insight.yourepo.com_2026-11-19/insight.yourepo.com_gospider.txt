@@ -1,0 +1,10 @@
+https://insight.yourepo.com/
+https://insight.yourepo.com/.well-known/
+https://insight.yourepo.com/Release
+https://insight.yourepo.com/cgi-bin
+https://insight.yourepo.com/payment_endpoint
+https://insight.yourepo.com/*.inc$
+https://insight.yourepo.com/*.cgi
+https://insight.yourepo.com/*.bz2$
+https://insight.yourepo.com/*.deb$
+https://insight.yourepo.com

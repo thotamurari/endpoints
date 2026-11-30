@@ -1,0 +1,9 @@
+https://admin.garaz.cz/login
+https://login.seznam.cz?service=garaz&return_url=https%3A%2F%2Fadmin.garaz.cz%2F
+https://registrace.seznam.cz/?service=garaz&return_url=https%3A%2F%2Fadmin.garaz.cz%2F
+[url] - [code-200] - https://login.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+https://login.seznam.cz/?service=garaz&return_url=https%3A%2F%2Fadmin.garaz.cz%2F
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+[url] - [code-200] - https://login.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://registrace.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://registrace.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e

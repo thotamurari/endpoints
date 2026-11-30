@@ -1,0 +1,13 @@
+https://argo.com.ar/
+https://argo.com.ar/.well-known/
+https://argo.com.ar/assets/
+https://argo.com.ar/nbproject/
+https://argo.com.ar/protected/
+https://argo.com.ar/*.css$
+https://argo.com.ar/*.js$
+https://argo.com.ar/*.json$
+https://argo.com.ar/search
+https://argo.com.ar/*?query=
+https://argo.com.ar/*?utm_source=
+https://argo.com.ar/*?session_id=
+https://argo.com.ar

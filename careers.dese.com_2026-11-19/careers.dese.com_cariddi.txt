@@ -1,0 +1,19 @@
+https://careers.dese.com/robots.txt
+https://careers.dese.com/sitemap.xml
+https://careers.dese.com/
+https://dese.com/javascript:void(0);
+[ HTML comment ] <!-- Load Vue --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- Production environment - Load bundled components --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- Load component styles --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- Loader that doesn't require importing or using a 'module' sadly we have to wait until it exists though! --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- Popper for tooltips --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- panel-body --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- panel-footer --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- panel --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- container --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- container-fixed --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- Refer.io Script that will be used throughout the site --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- GA4 - Google tag (gtag.js) --> in https://deseresearch.applicantpro.com/jobs/
+[ HTML comment ] <!-- Google Translate For Placeholders --> in https://deseresearch.applicantpro.com/jobs/
+[ Email address ] vue@3.5.13 in https://deseresearch.applicantpro.com/jobs/
+[ Email address ] popper.js@1.16 in https://deseresearch.applicantpro.com/jobs/

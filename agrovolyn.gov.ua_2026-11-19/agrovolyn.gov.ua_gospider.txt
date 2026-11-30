@@ -1,0 +1,85 @@
+https://agrovolyn.gov.ua/misc/*.css$
+https://agrovolyn.gov.ua/misc/*.css?
+https://agrovolyn.gov.ua/misc/*.js$
+https://agrovolyn.gov.ua/misc/*.js?
+https://agrovolyn.gov.ua/misc/*.gif
+https://agrovolyn.gov.ua/misc/*.jpg
+https://agrovolyn.gov.ua/misc/*.jpeg
+https://agrovolyn.gov.ua/misc/*.png
+https://agrovolyn.gov.ua/modules/*.css$
+https://agrovolyn.gov.ua/modules/*.css?
+https://agrovolyn.gov.ua/modules/*.js$
+https://agrovolyn.gov.ua/modules/*.js?
+https://agrovolyn.gov.ua/modules/*.gif
+https://agrovolyn.gov.ua/modules/*.jpg
+https://agrovolyn.gov.ua/modules/*.jpeg
+https://agrovolyn.gov.ua/modules/*.png
+https://agrovolyn.gov.ua/profiles/*.css$
+https://agrovolyn.gov.ua/profiles/*.css?
+https://agrovolyn.gov.ua/profiles/*.js$
+https://agrovolyn.gov.ua/profiles/*.js?
+https://agrovolyn.gov.ua/profiles/*.gif
+https://agrovolyn.gov.ua/profiles/*.jpg
+https://agrovolyn.gov.ua/profiles/*.jpeg
+https://agrovolyn.gov.ua/profiles/*.png
+https://agrovolyn.gov.ua/themes/*.css$
+https://agrovolyn.gov.ua/themes/*.css?
+https://agrovolyn.gov.ua/themes/*.js$
+https://agrovolyn.gov.ua/themes/*.js?
+https://agrovolyn.gov.ua/themes/*.gif
+https://agrovolyn.gov.ua/themes/*.jpg
+https://agrovolyn.gov.ua/themes/*.jpeg
+https://agrovolyn.gov.ua/themes/*.png
+https://agrovolyn.gov.ua/includes/
+https://agrovolyn.gov.ua/misc/
+https://agrovolyn.gov.ua/modules/
+https://agrovolyn.gov.ua/profiles/
+https://agrovolyn.gov.ua/scripts/
+https://agrovolyn.gov.ua/themes/
+https://agrovolyn.gov.ua/CHANGELOG.txt
+https://agrovolyn.gov.ua/cron.php
+https://agrovolyn.gov.ua/INSTALL.mysql.txt
+https://agrovolyn.gov.ua/INSTALL.pgsql.txt
+https://agrovolyn.gov.ua/INSTALL.sqlite.txt
+https://agrovolyn.gov.ua/install.php
+https://agrovolyn.gov.ua/INSTALL.txt
+https://agrovolyn.gov.ua/LICENSE.txt
+https://agrovolyn.gov.ua/MAINTAINERS.txt
+https://agrovolyn.gov.ua/update.php
+https://agrovolyn.gov.ua/UPGRADE.txt
+https://agrovolyn.gov.ua/xmlrpc.php
+https://agrovolyn.gov.ua/admin/
+https://agrovolyn.gov.ua/comment/reply/
+https://agrovolyn.gov.ua/filter/tips/
+https://agrovolyn.gov.ua/node/add/
+https://agrovolyn.gov.ua/search/
+https://agrovolyn.gov.ua/user/register/
+https://agrovolyn.gov.ua/user/password/
+https://agrovolyn.gov.ua/user/login/
+https://agrovolyn.gov.ua/user/logout/
+https://agrovolyn.gov.ua/?q=admin/
+https://agrovolyn.gov.ua/?q=comment/reply/
+https://agrovolyn.gov.ua/?q=filter/tips/
+https://agrovolyn.gov.ua/?q=node/add/
+https://agrovolyn.gov.ua/?q=search/
+https://agrovolyn.gov.ua/?q=user/password/
+https://agrovolyn.gov.ua/?q=user/register/
+https://agrovolyn.gov.ua/?q=user/login/
+https://agrovolyn.gov.ua/?q=user/logout/
+https://agrovolyn.gov.ua
+[url] - [code-200] - https://code.jquery.com/jquery-1.8.3.js
+[url] - [code-200] - https://code.jquery.com/jquery-1.8.3.min.js
+https://agrovolyn.gov.ua/
+https://agrovolyn.gov.ua/tag/yagodi
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/transition.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/default/files/languages/uk_Yb9K7hTDoBX8kU1hJcI8dXHcCm6vyhGi8AMp2gsvm6k.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/libraries/colorbox/jquery.colorbox-min.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/bootstrap/js/bootstrap.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/button.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/misc/drupal.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/popover.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/carousel.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.8.3
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/scrollspy.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/dropdown.js?t57wq0
+[url] - [code-200] - https://agrovolyn.gov.ua/sites/all/themes/agrovolyn/bootstrap/assets/javascripts/bootstrap/collapse.js?t57wq0

@@ -1,0 +1,10 @@
+https://analytics.home-assistant.io
+https://analytics.home-assistant.io/statistics
+https://analytics.home-assistant.io/apps
+https://analytics.home-assistant.io/integrations
+https://analytics.home-assistant.io/
+[url] - [code-200] - https://analytics.home-assistant.io/static/chartjs-adapter-date-fns.bundle.min.js
+[url] - [code-200] - https://analytics.home-assistant.io/static/chart.umd.js
+[url] - [code-200] - https://analytics.home-assistant.io/static/svgMap.min.js
+[url] - [code-200] - https://analytics.home-assistant.io/static/svg-pan-zoom.min.js
+

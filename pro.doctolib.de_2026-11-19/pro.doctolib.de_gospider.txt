@@ -1,0 +1,9 @@
+https://auth.doctolib.de/pro/realms/doctolib-pro/protocol/openid-connect/auth?client_id=pro-de-client&esid=w4o00IfMf2PAlUQ_mrH3vIs6&max_age=0&nonce=ca384faa81f011831e877ceab6697581&redirect_uri=https%3A%2F%2Fpro.doctolib.de%2Fauth%2Fpro_de%2Fcallback&response_type=code&scope=openid%20email&ssid=ub00unk-26aDxFHljM7Z&state=ddc9ce93e1c6bb30dfc9bc6ed699e4e8&ui_locales=de
+https://pro.doctolib.de/
+https://pro.doctolib.de/$
+https://pro.doctolib.de/session/
+https://pro.doctolib.de/signin
+https://pro.doctolib.de/substitution/
+[url] - [code-200] - https://assets.doctolib.fr/authentication/pro/assets/login-Dp0cLHvs.js
+https://auth.doctolib.de/pro/realms/doctolib-pro/protocol/openid-connect/auth?client_id=pro-de-client&esid=1EzchH2ynGbHEe8ooGbQgKVS&max_age=0&nonce=7a26a348e5e8613ac3b881ae9cd9c33e&redirect_uri=https%3A%2F%2Fpro.doctolib.de%2Fauth%2Fpro_de%2Fcallback&response_type=code&scope=openid%20email&ssid=ub00unk-Wb0kbdNaYRAf&state=128781890a14988e76b318a32d07d61e&ui_locales=de
+https://auth.doctolib.de/pro/realms/doctolib-pro/protocol/openid-connect/auth?client_id=pro-de-client&esid=pzqwYjzLTI-v18jgvPayx-DR&max_age=0&nonce=f5364131ba007fa4bd9a98d065afca26&redirect_uri=https%3A%2F%2Fpro.doctolib.de%2Fauth%2Fpro_de%2Fcallback&response_type=code&scope=openid%20email&ssid=ub00unk-14h5TIK9hjow&state=080b6b43cc08db28fa1014df5a50981a&ui_locales=de

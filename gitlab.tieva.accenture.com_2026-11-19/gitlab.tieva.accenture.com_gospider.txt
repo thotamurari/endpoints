@@ -1,0 +1,141 @@
+https://gitlab.tieva.accenture.com/
+https://gitlab.tieva.accenture.com/autocomplete/users
+https://gitlab.tieva.accenture.com/autocomplete/projects
+https://gitlab.tieva.accenture.com/search
+https://gitlab.tieva.accenture.com/admin
+https://gitlab.tieva.accenture.com/profile
+https://gitlab.tieva.accenture.com/dashboard
+https://gitlab.tieva.accenture.com/users
+https://gitlab.tieva.accenture.com/api/v*
+https://gitlab.tieva.accenture.com/help
+https://gitlab.tieva.accenture.com/s/
+https://gitlab.tieva.accenture.com/-/profile
+https://gitlab.tieva.accenture.com/-/profile/
+https://gitlab.tieva.accenture.com/-/user_settings/
+https://gitlab.tieva.accenture.com/-/ide/
+https://gitlab.tieva.accenture.com/-/experiment
+https://gitlab.tieva.accenture.com/users/sign_in
+https://gitlab.tieva.accenture.com/users/sign_up
+https://gitlab.tieva.accenture.com/users/*/snippets
+https://gitlab.tieva.accenture.com/*/new
+https://gitlab.tieva.accenture.com/*/edit
+https://gitlab.tieva.accenture.com/*/raw
+https://gitlab.tieva.accenture.com/*/realtime_changes
+https://gitlab.tieva.accenture.com/groups/*/-/analytics
+https://gitlab.tieva.accenture.com/groups/*/-/analytics/
+https://gitlab.tieva.accenture.com/groups/*/-/insights/
+https://gitlab.tieva.accenture.com/groups/*/-/issues_analytics
+https://gitlab.tieva.accenture.com/groups/*/-/contribution_analytics
+https://gitlab.tieva.accenture.com/groups/*/-/group_members
+https://gitlab.tieva.accenture.com/groups/*/-/saml/
+https://gitlab.tieva.accenture.com/groups/*/-/saml_group_links
+https://gitlab.tieva.accenture.com/groups/*/-/settings/
+https://gitlab.tieva.accenture.com/groups/*/-/billings
+https://gitlab.tieva.accenture.com/groups/*/-/hooks
+https://gitlab.tieva.accenture.com/groups/*/-/projects
+https://gitlab.tieva.accenture.com/*/*.git$
+https://gitlab.tieva.accenture.com/*/*.git/*
+https://gitlab.tieva.accenture.com/*/archive/
+https://gitlab.tieva.accenture.com/*/repository/archive*
+https://gitlab.tieva.accenture.com/*/activity
+https://gitlab.tieva.accenture.com/*/-/project_members
+https://gitlab.tieva.accenture.com/*/-/blame/
+https://gitlab.tieva.accenture.com/*/-/branches
+https://gitlab.tieva.accenture.com/*/-/commits/
+https://gitlab.tieva.accenture.com/*/-/commit
+https://gitlab.tieva.accenture.com/*/commit/*.patch
+https://gitlab.tieva.accenture.com/*/commit/*.diff
+https://gitlab.tieva.accenture.com/*/-/compare/
+https://gitlab.tieva.accenture.com/*/-/network/
+https://gitlab.tieva.accenture.com/*/path_locks
+https://gitlab.tieva.accenture.com/*/merge_requests/*.patch
+https://gitlab.tieva.accenture.com/*/merge_requests/*.diff
+https://gitlab.tieva.accenture.com/*/merge_requests/*/diffs
+https://gitlab.tieva.accenture.com/*/services
+https://gitlab.tieva.accenture.com/*/uploads/
+https://gitlab.tieva.accenture.com/*/-/import
+https://gitlab.tieva.accenture.com/*/-/requirements_management/
+https://gitlab.tieva.accenture.com/*/-/pipelines
+https://gitlab.tieva.accenture.com/*/-/pipeline_schedules
+https://gitlab.tieva.accenture.com/*/-/jobs
+https://gitlab.tieva.accenture.com/*/-/ci/
+https://gitlab.tieva.accenture.com/*/-/quality/
+https://gitlab.tieva.accenture.com/*/-/licenses
+https://gitlab.tieva.accenture.com/*/-/security/
+https://gitlab.tieva.accenture.com/*/-/dependencies
+https://gitlab.tieva.accenture.com/*/-/audit_events
+https://gitlab.tieva.accenture.com/*/-/on_demand_scans
+https://gitlab.tieva.accenture.com/*/-/feature_flags
+https://gitlab.tieva.accenture.com/*/-/ml/
+https://gitlab.tieva.accenture.com/*/-/environments
+https://gitlab.tieva.accenture.com/*/-/clusters
+https://gitlab.tieva.accenture.com/*/-/terraform
+https://gitlab.tieva.accenture.com/*/-/terraform_module_registry
+https://gitlab.tieva.accenture.com/*/-/*/configuration
+https://gitlab.tieva.accenture.com/*/-/error_tracking
+https://gitlab.tieva.accenture.com/*/-/metrics
+https://gitlab.tieva.accenture.com/*/-/alert_management
+https://gitlab.tieva.accenture.com/*/-/incidents
+https://gitlab.tieva.accenture.com/*/-/oncall_schedules
+https://gitlab.tieva.accenture.com/*/-/escalation_policies
+https://gitlab.tieva.accenture.com/*/-/*/service_desk
+https://gitlab.tieva.accenture.com/*/-/analytics
+https://gitlab.tieva.accenture.com/*/-/analytics/
+https://gitlab.tieva.accenture.com/*/-/value_stream_analytics
+https://gitlab.tieva.accenture.com/*/-/graphs/
+https://gitlab.tieva.accenture.com/*/insights/
+https://gitlab.tieva.accenture.com/*/-/pipelines/
+https://gitlab.tieva.accenture.com/*/-/settings/
+https://gitlab.tieva.accenture.com/*/-/hooks
+https://gitlab.tieva.accenture.com/*/-/usage_quotas
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/runtime.ea79027a.bundle.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/pages.sessions.new.1980aed2.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--b635524d.b3338b4b.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-b344e337.050faeee.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-f8003152.f196957a.chunk.js
+https://gitlab.tieva.accenture.com/-/manifest.json
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/super_sidebar.ff1bc863.chunk.js
+https://gitlab.tieva.accenture.com/search/opensearch.xml
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-super_sidebar-super_sidebar.vue3.e38d27a4.chunk.js
+https://gitlab.tieva.accenture.com/explore
+https://gitlab.tieva.accenture.com/help/subscriptions/_index.md
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.service_accounts-p-03200518.ed8822a6.chunk.js
+https://gitlab.tieva.accenture.com/help/user/ssh.md
+https://gitlab.tieva.accenture.com/help/administration/_index.md
+https://gitlab.tieva.accenture.com/help/policy/maintenance.md
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.registrations.new-pages.sessions.new.e2ddcfe6.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/tracker.1eb446cb.chunk.js
+https://gitlab.tieva.accenture.com/help/user/_index.md
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.e1736b7d.chunk.js
+https://gitlab.tieva.accenture.com/help/user/gitlab_duo/_index.md
+https://gitlab.tieva.accenture.com/help/ci/environments/_index.md
+https://gitlab.tieva.accenture.com/help/tutorials/_index.md
+https://gitlab.tieva.accenture.com/help/administration/backup_restore/_index.md
+https://gitlab.tieva.accenture.com/help/
+https://gitlab.tieva.accenture.com/help/development/documentation/_index.md
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/pages.help.index.6a599929.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.search.show-super_sidebar.e41625fd.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+https://gitlab.tieva.accenture.com/help/api/rest/_index.md
+https://gitlab.tieva.accenture.com/help/install/_index.md
+https://gitlab.tieva.accenture.com/help/user/permissions.md
+https://gitlab.tieva.accenture.com/help/administration/reference_architectures/_index.md
+https://gitlab.tieva.accenture.com/help/update/_index.md
+https://gitlab.tieva.accenture.com/help/development/_index.md
+https://gitlab.tieva.accenture.com/help/administration/auth/_index.md
+https://gitlab.tieva.accenture.com/help/user/profile/account/two_factor_authentication.md
+https://gitlab.tieva.accenture.com/help/api/graphql/_index.md
+https://gitlab.tieva.accenture.com/help/user/import/_index.md
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.dashboard.home-pages.projects.wikis-pages.projects.wikis.diff-pages.projects.wikis.dif-f71a1250.0b5e3635.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.sh-4ce70f9d.15dca315.chunk.js
+https://gitlab.tieva.accenture.com/help/ci/runners/configure_runners.md
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.search.show-pages.search.show.vue3.10db9ce8.chunk.js
+https://gitlab.tieva.accenture.com/help/instance_configuration
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/pages.search.show.4d445baf.chunk.js
+[url] - [code-200] - https://gitlab.tieva.accenture.com/assets/webpack/commons-pages.groups.saved_views.show-pages.groups.work_items-pages.groups.work_items.show-pages.pro-164ac21d.01932e06.chunk.js

@@ -1,0 +1,23 @@
+https://orcaterm.cloud.tencent.com/terminal
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/jquery-3.2.1.min.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/web_sdk.6ed945214f6bd8901812.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/app/third-party/babel-polyfill/6.4.7/polyfill.min.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/orcaterm_start.fe33e727d66e3039913f.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/orcaterm_locale.554a6196f2e149429bf8.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/orcaterm_icon.782e2b964a6c2afa37a6.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/react.063d1659873820b5654f.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/web-streams-polyfill/polyfill.6010356d2744eeaf6f8f90e89b8f170a.js?max_age=31536000
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/ot_utils.735f2b19a9bd6eaddc3b.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/corejs.44d4ffaf59eca52c0907.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/orcaterm_lib.aa0d9c293931f72e6f1e.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/app/third-party/babel-polyfill/6.4.7/polyfill.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/ot_ai_packages.4fb94d9ed6c9e02cd72d.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/agent_ui.63d35afcaef22f888cb3.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/common.9ec7845348d734123d71.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/xterm.91b45df1485ad51f898e.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/tea_component.53cdc4f4e0058764d2f6.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/tools.7c2cf62672c7c7f0ca08.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/monaco_editor.b596a5059ade0700ac46.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/orcaterm_app.f0a50ec48b3522ae0b36.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/cloud_chat_ui.d2dda726b8fcd5219cdc.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/orcaterm/vendor/vendor.f3cffe256464aab0bd69.js

@@ -1,0 +1,20 @@
+https://futures-docs.poloniex.com/favicon.ico
+https://api-docs.poloniex.com/
+https://api-docs.poloniex.com/zh/
+\n<div id="__docusaurus-base-url-issue-banner" style="border: thick solid red; background-color: rgb(255, 230, 179); margin: 20px; padding: 20px; font-size: 20px;">\n   <p style="font-weight: bold; font-size: 30px;">Your Docusaurus site did not load properly.</p>\n   <p>A very common reason is a wrong site <a href="https://docusaurus.io/docs/docusaurus.config.js/#baseUrl" style="font-weight: bold;">baseUrl configuration</a>.</p>\n   <p>Current configured baseUrl = <span style="font-weight: bold; color: red;">/</span>  (default value)</p>\n   <p>We suggest trying baseUrl = <span id="__docusaurus-base-url-issue-banner-suggestion-container" style="font-weight: bold; color: green;"></span></p>\n</div>\n
+https://futures-docs.poloniex.com/
+https://futures-docs.poloniex.com/assets/js/futures-v3.js
+https://futures-docs.poloniex.com/assets/css/styles.59fecac6.css
+https://futures-docs.poloniex.com/assets/js/runtime~main.b128f3f3.js
+https://futures-docs.poloniex.com/assets/js/main.c17b7fd0.js
+https://futures-docs.poloniex.com/img/polo-icon-32x32.png
+https://futures-docs.poloniex.com/spot/
+https://futures-docs.poloniex.com/v3/futures/
+https://futures-docs.poloniex.com/changelog/spot
+https://futures-docs.poloniex.com/faq
+https://github.com/poloniex/polo-sdk-java
+https://github.com/poloniex/polo-sdk-python
+https://futures-docs.poloniex.com/zh/
+https://futures-docs.poloniex.com/spot
+https://futures-docs.poloniex.com/v3/futures
+https://poloniex.com/

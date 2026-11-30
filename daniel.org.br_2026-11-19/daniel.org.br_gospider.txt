@@ -1,0 +1,43 @@
+https://daniel.org.br/wp-admin/
+https://daniel.org.br/wp-admin/admin-ajax.php
+https://daniel.org.br
+https://daniel.org.br/wp-login.php?redirect_to=https%3A%2F%2Fdaniel.org.br%2Fwp-admin%2F&reauth=1
+https://daniel.org.br/wp-login.php?action=lostpassword
+[url] - [code-200] - https://daniel.org.br/wp-admin/js/user-profile.min.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/dom-ready.js?ver=a06281ae5cf5500e9317
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/wp-util.min.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/a11y.js?ver=af934e5259bc51b8718e
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/wp-util.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/hooks.js?ver=7496969728ca0f95732d
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/i18n.js?ver=781d11515ad3d91786ec
+[url] - [code-200] - https://daniel.org.br/wp-admin/js/password-strength-meter.min.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://daniel.org.br/wp-admin/js/password-strength-meter.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://daniel.org.br/wp-admin/js/user-profile.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/underscore.min.js?ver=1.13.8
+https://daniel.org.br/
+https://daniel.org.br/wp-login.php
+https://daniel.org.br/image-credits/
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/jquery/ui/core.js?ver=1.13.3
+https://daniel.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdaniel.org.br%2F&format=xml
+https://daniel.org.br/nossos-projetos/
+https://daniel.org.br/wp-json/
+[url] - [code-200] - https://daniel.org.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.3.6
+[url] - [code-200] - https://daniel.org.br/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+[url] - [code-200] - https://daniel.org.br/wp-content/plugins/cmsmasters-elementor-addon/assets/lib/headroom/headroom.min.js?ver=0.12.0
+[url] - [code-200] - https://d335luupugsy2.cloudfront.net/js/loader-scripts/7a379352-285e-462a-b156-89b9681e3d06-loader.js?ver=7.0.8
+[url] - [code-200] - https://daniel.org.br/wp-content/plugins/cmsmasters-elementor-addon/assets/lib/basicScroll/basicScroll.js?ver=3.0.3
+[url] - [code-200] - https://daniel.org.br/wp-content/plugins/cmsmasters-elementor-addon/assets/lib/hc-sticky/hc-sticky.js?ver=2.2.6

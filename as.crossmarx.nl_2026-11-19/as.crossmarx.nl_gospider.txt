@@ -1,0 +1,24 @@
+https://as.crossmarx.nl
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@alpinejs/persist@3.16.0/dist/cdn.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/alpinejs@3.16.0/dist/cdn.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@alpinejs/persist@3.16.0/dist/cdn.js
+[url] - [code-200] - https://as.crossmarx.nl/webresources/bootstrap/bootstrap-4.6.1/dist/js/bootstrap.bundle.js
+https://as.crossmarx.nl/engine?service=session&cmd=asklogin
+https://as.crossmarx.nl/engine?service=dashboard&cmd=start
+https://as.crossmarx.nl/
+[url] - [code-200] - https://as.crossmarx.nl/webresources/js/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://as.crossmarx.nl/webresources/bootstrap/bootstrap-4.6.1/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/alpinejs@3.16.0/dist/cdn.js
+[url] - [code-200] - https://as.crossmarx.nl/webresources/4.5/js/cx.js?v=5DDA25339E9B6E052FBFC14AD7B2A3D3
+https://as.crossmarx.nl/engine?service=session&cmd=login&backstage=false
+https://as.crossmarx.nl/engine?service=session&cmd=resetpassword&source-document=1
+
+https://as.crossmarx.nl/engine?service=session&cmd=sendresetpasswordmail&execute=true
+https://as.crossmarx.nl/engine?service=session&cmd=stayalive
+https://as.crossmarx.nl/engine
+https://as.crossmarx.nl/engine/expired
+[url] - [code-200] - https://as.crossmarx.nl/webresources/bootstrap/bootstrap-5.3.3/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://as.crossmarx.nl/webresources/bootstrap/bootstrap-5.3.3/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://as.crossmarx.nl/webresources/5.2/js/admin.js?v=5DDA25339E9B6E052FBFC14AD7B2A3D3
+[url] - [code-200] - https://as.crossmarx.nl/webresources/5.2/js/cx.js?v=5DDA25339E9B6E052FBFC14AD7B2A3D3
+https://as.crossmarx.nl/engine?service=session&cmd=asklogin&studio=true

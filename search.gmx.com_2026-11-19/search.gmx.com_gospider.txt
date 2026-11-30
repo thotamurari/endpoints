@@ -1,0 +1,27 @@
+https://search.gmx.com
+https://search.gmx.com/modules/
+https://search.gmx.com/assets/
+https://search.gmx.com/spamprotection
+https://search.gmx.com/web/result
+[url] - [code-200] - https://www.google.com/adsense/search/ads.js
+https://search.gmx.com/settings
+[url] - [code-200] - https://dl.gmx.com/permission/live/portal/v1/ppp/js/permission-client-compat.js
+[url] - [code-200] - https://dl.gmx.com/permission/live/portal/v1/ppp/js/permission-client.js
+https://search.gmx.com/web
+https://search.gmx.com/assets/pwa/manifest.json
+[url] - [code-200] - https://search.gmx.com/assets/js/main.js?179511342
+[url] - [code-200] - https://dl.gmx.com/tcf/live/v1/js/tcf-api.js
+[url] - [code-200] - https://search.gmx.com/assets/js/cohort.js?179511342
+[url] - [code-200] - https://s.uicdn.com/mampkg/@mamdev/core.frontend.libs.captchafox/api.js?lang=en
+
+[url] - [code-200] - https://search.gmx.com/common/js/sugg.js?lang=en&179511342
+[url] - [code-200] - https://search.gmx.com/modules/cohort.json
+https://search.gmx.com/submitfeedback?
+https://search.gmx.com/feedback?q=
+[url] - [code-200] - https://s.uicdn.com/mampkg/@mamdev/core.frontend.libs.captchafox/api.js
+https://search.gmx.com/sugg
+https://search.gmx.com/web/result?q=`+str_replace(
+[url] - [code-200] - https://search.gmx.com/common/js/sugg.js?lang=en&179511343
+[url] - [code-200] - https://search.gmx.com/assets/js/cohort.js?179511343
+https://search.gmx.com/web/result?origin=web&q=%60%20str_replace%28&comp=nav_web
+[url] - [code-200] - https://search.gmx.com/assets/js/main.js?179511343

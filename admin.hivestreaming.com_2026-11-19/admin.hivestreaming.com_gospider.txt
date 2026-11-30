@@ -1,0 +1,7 @@
+https://admin.hivestreaming.com/users/sign_in
+https://admin.hivestreaming.com/
+[url] - [code-200] - https://dmc1acwvwny3.cloudfront.net/atatus.js
+[url] - [code-200] - https://admin.hivestreaming.com/assets/application-97432646c15f4f0825ab0ba86f68e73569c2adef8b7c94e9800879fab319985a.js
+https://login.microsoftonline.com/common/oauth2/authorize?client_id=77a97594-947c-49d7-b4f5-c9cee94b2cb7&redirect_uri=https%3A%2F%2Fadmin.hivestreaming.com%2Fusers%2Fauth%2Fazure_oauth2%2Fcallback&response_type=code&state=249586d7d93dcdace9886512bb6542491f499473212a77d9
+https://admin.hivestreaming.com/users/password/new
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

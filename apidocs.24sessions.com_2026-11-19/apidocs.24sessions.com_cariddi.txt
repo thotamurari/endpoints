@@ -1,0 +1,9 @@
+https://apidocs.24sessions.com/sitemap.xml
+https://apidocs.24sessions.com/
+https://apidocs.24sessions.com/robots.txt
+https://apidocs.24sessions.com/favicon.png
+[ txt ] https://apidocs.24sessions.com/robots.txt matched!
+[ HTML comment ] <!-- needed for adaptive design --> in https://apidocs.24sessions.com/
+[ HTML comment ] <!--
+    ReDoc doesn't change outer page styles
+    --> in https://apidocs.24sessions.com/

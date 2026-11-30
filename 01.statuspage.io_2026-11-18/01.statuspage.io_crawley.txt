@@ -1,0 +1,27 @@
+https://01.statuspage.io/api/
+https://01.statuspage.io/embed/
+https://ds-cdn.prod-east.frontend.public.atl-paas.net/
+https://ds-cdn.prod-east.frontend.public.atl-paas.net/assets/fonts/atlassian-sans/v3/AtlassianSans-latin.woff2
+https://ds-cdn.prod-east.frontend.public.atl-paas.net/assets/font-rules/v5/atlassian-fonts.css
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-57x57-precomposed-5c491f48c00b91d5cf8b0839521a13b98ba3cd2167c5e0e53040ccf401227556.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-72x72-precomposed-94327076268b47cc7da838952f5e89a5ed9dcdde2734db231491e328d23e9962.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-114x114-precomposed-1e9664e05d1a3dc5cd67ee3b3c17215526a04a3b0a2e018bd26c5fa73482392f.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-120x120-precomposed-5d71ac87ecfc852fef52505af1eade3674709a530e7ed2ddb3ff44ab62db52f7.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-144x144-precomposed-f140e6b87ce676b2388742ebce8292476ba938f73a49c4c15e86565a224bb93d.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-152x152-precomposed-38fe2c387837f45dfab255be5670c7b3aad29cf6dbc5b8e4cdce30f61259b9ce.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-167x167-precomposed-b776218c8fb96a430158776d0749c2f81143c94f40c4427e53e32e4c786c87c0.png
+https://dka575ofm4ao0.cloudfront.net/assets/base/apple-touch-icon-180x180-precomposed-8819023509ff72c1f8945709243c9bab8b40c9bac0eb7891ad75b36600c7c7f9.png
+https://dka575ofm4ao0.cloudfront.net/assets/pages/status/team25_favicon-313b4d106cf304ed5ca8ecfd6042a5920973c2475adbefdd26bf6772479bd4d7.png
+https://01.statuspage.io/history.atom
+https://01.statuspage.io/history.rss
+https://dka575ofm4ao0.cloudfront.net/assets/status/status_manifest-bacce514623b1bcc6a34b048b079d9c748ed56fe60243e73a9493e7ffcbc7cdf.css
+https://dka575ofm4ao0.cloudfront.net/assets/jquery-3.5.1.min-729e416557a365062a8a20f0562f18aa171da57298005d392312670c706c68de.js
+https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js
+https://manage.statuspage.io/login
+https://01.statuspage.io/
+https://www.atlassian.com/software/statuspage?utm_campaign=01.statuspage.io&utm_content=SP-notifications&utm_medium=powered-by&utm_source=inapp
+https://01.statuspage.io/access_request.json
+https://dka575ofm4ao0.cloudfront.net/assets/status_manifest-ab467a80be343aa9e3b6649e9ebc5ca7061dc1445f70ea19f652adaeb9294c5f.js
+https://01.statuspage.io/subscriptions/track_attempt
+https://www.recaptcha.net/recaptcha/enterprise.js?onload=onloadCallback&render=explicit
+<span class="color-secondary powered-by"><a class="color-secondary" target="_blank" rel="noopener noreferrer nofollow" href="https://www.atlassian.com/software/statuspage?utm_campaign=01.statuspage.io&amp;utm_content=SP-notifications&amp;utm_medium=powered-by&amp;utm_source=inapp">Powered by Atlassian Statuspage</a></span>

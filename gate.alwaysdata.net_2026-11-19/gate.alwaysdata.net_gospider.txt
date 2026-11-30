@@ -1,0 +1,7 @@
+https://gate.alwaysdata.net
+https://gate.alwaysdata.net/manifest.webmanifest
+[url] - [code-200] - https://gate.alwaysdata.net/assets/login.js?v=161
+
+https://gate.alwaysdata.net/api/nfc-login.php
+https://gate.alwaysdata.net/api/login-capabilities.php
+https://gate.alwaysdata.net/api/google-login.php

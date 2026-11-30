@@ -1,0 +1,50 @@
+https://www.scanii.com/$
+https://www.scanii.com/features
+https://www.scanii.com/pricing
+https://www.scanii.com/public/
+https://www.scanii.com/assets/
+https://www.scanii.com/css/
+https://www.scanii.com/favicon.ico
+https://www.scanii.com/logout
+https://www.scanii.com/forgot-password
+https://www.scanii.com/accounts/
+https://www.scanii.com/users/
+https://www.scanii.com/api/
+https://www.scanii.com/error
+https://www.scanii.com
+[url] - [code-200] - https://www.scanii.com/static/vendor/es-module-shims/es-module-shims.js
+[url] - [code-200] - https://www.scanii.com/static/js/index.js
+https://www.scanii.com/accounts
+
+https://www.scanii.com/security
+https://www.scanii.com/
+https://www.scanii.com/accounts?next=quick-purchase/Premium/Monthly
+https://www.scanii.com/accounts?next=quick-purchase/Plus/Monthly
+https://www.scanii.com/accounts?next=quick-purchase/Basic/Monthly
+https://www.scanii.com/signup
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/pricing-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/toggle-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/time-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/account/contentid-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/number-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/search-result-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/account/team-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/error-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/account/key-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/helpscout-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/private-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/time-picker-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/local-datetime-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/getting-started-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/clipboard-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/google-tag-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/account/account-usage-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/user/user-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/chart-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/otp-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/account/account-settings-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/admin/admin-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/disable-on-action-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/account/account-billing-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/public-page-controller.js
+[url] - [code-200] - https://www.scanii.com/static/js/controllers/partials/transition-controller.js

@@ -1,0 +1,81 @@
+https://example.ui.com/
+https://example.ui.com
+[url] - [code-200] - https://example.ui.com/portal/static/js/runtime.4f6ff9d9.js
+[url] - [code-200] - https://example.ui.com/portal/static/firebase-app-10.8.0.js
+[url] - [code-200] - https://example.ui.com/portal/static/js/index.22b2e206.js
+[url] - [code-200] - https://example.ui.com/portal/static/firebase-messaging-10.8.0.js
+
+[url] - [code-200] - https://example.ui.com/portal/static/js/framework.68865134.js
+[url] - [code-200] - https://example.ui.com/portal/static/js/715.8bc5b5b9.js
+[url] - [code-200] - https://example.ui.com/portal/static/js/3307.4434c84a.js
+[url] - [code-200] - https://example.ui.com/portal/static/js/5675.8824388d.js
+[url] - [code-200] - https://example.ui.com/portal/static/js/uidCmpMfa.8f5b4a66.js
+https://example.ui.com/text/css
+https://example.ui.com/static/css/
+https://example.ui.com/static/js/
+[url] - [code-200] - https://example.ui.com/portal/static/js/heavy-libs.f0cbef23.js
+https://example.ui.com/firebase-cloud-messaging-push-scope
+https://example.ui.com/application/json
+[url] - [code-200] - https://example.ui.com/portal/static/js/ubnt.dc8c0b4e.js
+[url] - [code-200] - https://example.ui.com/firebase-messaging-sw.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.8.0/firebase-messaging-compat.js
+[url] - [code-200] - https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js
+https://example.ui.com/portal/
+https://example.ui.com/sso/saml/sp_initiated/
+https://example.ui.com/app/ldap/sso?unique_id=
+https://example.ui.com/manage-account
+https://example.ui.com/processing
+https://example.ui.com/access/elements/add
+https://example.ui.com/oauth/
+https://example.ui.com/push/token
+https://example.ui.com/push/token/delete
+https://example.ui.com/approval/cc-to-me/
+https://example.ui.com/commit
+https://example.ui.com/workflow/api/v1
+https://example.ui.com/mentioned-me
+https://example.ui.com/deactivate-workspace
+https://example.ui.com/pending
+https://example.ui.com/enroll
+https://example.ui.com/user/exchange_token
+https://example.ui.com/approval/my-request/
+https://example.ui.com/auth
+https://example.ui.com/announcement/api/v1
+https://example.ui.com/global/anns
+https://example.ui.com/account/info
+https://example.ui.com/helpdesk/
+https://example.ui.com/approve/
+https://example.ui.com/external/
+https://example.ui.com/idp_initiated
+https://example.ui.com/receipt
+https://example.ui.com/images/notification/
+https://example.ui.com/manage-account/security
+https://example.ui.com/web-chat
+https://example.ui.com/site/
+https://example.ui.com/mobile/
+https://example.ui.com/admin/app/user_tab
+https://example.ui.com/my-requests
+https://example.ui.com/client/
+https://example.ui.com/enroll-expired
+https://example.ui.com/approval/done/
+https://example.ui.com/admin/app/user_tab/
+https://example.ui.com/approve?approve=approve&req=
+[url] - [code-200] - https://example.ui.com/firebase-messaging-sw-custom.js
+https://example.ui.com/app/sso/
+https://example.ui.com/me/anns/
+https://example.ui.com/read
+https://example.ui.com/all-tickets
+https://example.ui.com/app/
+https://example.ui.com/download/linux
+https://example.ui.com/approval/
+https://example.ui.com/proxy/access/api/v2/ws/signaling?roomId=
+https://example.ui.com/app
+https://example.ui.com/user/company_worker/location/application/review
+https://example.ui.com/fail-info
+https://example.ui.com/approval/pending/
+https://example.ui.com/mdm/profile
+https://example.ui.com/sso/saml/idp_initiated/
+https://example.ui.com/account/login_out
+https://example.ui.com/authn/api/v1
+https://example.ui.com/webChat/noticeSubmitted/refresh
+https://example.ui.com/text/html
+https://example.ui.com/workspace/anns/

@@ -1,0 +1,8 @@
+https://castatic.ciotest.accenture.com
+[url] - [code-200] - https://castatic.ciotest.accenture.com/jquery.min.js
+[url] - [code-200] - https://castatic.ciotest.accenture.com/jquery.js
+
+https://castatic.ciotest.accenture.com/text/xml
+https://castatic.ciotest.accenture.com/text/html
+https://castatic.ciotest.accenture.com/application/x-www-form-urlencoded
+https://castatic.ciotest.accenture.com/text/plain

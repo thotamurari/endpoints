@@ -1,0 +1,97 @@
+https://arcadia.zendesk.com/children
+https://arcadia.zendesk.com/groups
+https://arcadia.zendesk.com/organizations
+https://arcadia.zendesk.com/requests
+https://arcadia.zendesk.com/registration
+https://arcadia.zendesk.com/plans
+https://arcadia.zendesk.com/accounts
+https://arcadia.zendesk.com/account
+https://arcadia.zendesk.com/proxy
+https://arcadia.zendesk.com/rules
+https://arcadia.zendesk.com/tags
+https://arcadia.zendesk.com/ticket_fields
+https://arcadia.zendesk.com/reports
+https://arcadia.zendesk.com/search
+https://arcadia.zendesk.com/slas
+https://arcadia.zendesk.com/integrations
+https://arcadia.zendesk.com/users
+https://arcadia.zendesk.com/suspended_tickets
+https://arcadia.zendesk.com/events
+https://arcadia.zendesk.com/console
+https://arcadia.zendesk.com/requests/*/satisfaction/
+https://arcadia.zendesk.com/hc/activity
+https://arcadia.zendesk.com/hc/change_language/
+https://arcadia.zendesk.com/hc/communities/public/topics/*?*filter=
+https://arcadia.zendesk.com/hc/communities/public/questions$
+https://arcadia.zendesk.com/hc/communities/public/questions?*filter=
+https://arcadia.zendesk.com/hc/communities/public/questions/unanswered
+https://arcadia.zendesk.com/hc/*/signin
+https://arcadia.zendesk.com/hc/requests/
+https://arcadia.zendesk.com/hc/*/requests/
+https://arcadia.zendesk.com/hc/*/requests/new
+https://arcadia.zendesk.com/hc/*/search
+https://arcadia.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://arcadia.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://arcadia.zendesk.com/access/normal
+https://arcadia.zendesk.com/access/sso_bypass
+https://arcadia.zendesk.com/access/unauthenticated
+https://arcadia.zendesk.com/theming
+https://arcadia.zendesk.com/knowledge
+https://arcadia.zendesk.com/access/
+https://arcadia.zendesk.com/auth/
+https://arcadia.zendesk.com/cdn-cgi/
+https://arcadia.zendesk.com/tickets
+https://arcadia.zendesk.com
+https://arcadia.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Farcadia.zendesk.com&auth_origin=2320916%2Cfalse%2Ctrue&brand_id=2320916&locale=1&return_to=https%3A%2F%2Farcadia.zendesk.com%2F&theme=hc
+https://arcadia.zendesk.com/agent/admin/ticket_fields
+https://arcadia.okta.com/app/zendesk/exkqd5cvgmFYyqrw3357/sso/saml?RelayState=https%3A%2F%2Farcadia.zendesk.com%2Freports&brand_id=2320916&SAMLRequest=fZFbT8JAEIXf%2FRXNvveKtHRDSxqISRM0BtQH34btEDbuBXe2iP56Q5UEE%2FV1%0A5pycme9MZ0etggM6ktZULI0SNquvpgRa7XnT%2B51Z4WuP5IOjVob4sKhY7wy3%0AQJK4AY3EveDr5nbJsyjhe2e9FVaxC8v%2FDiBC56U1LGgXFTsZXCiydDPZwjjM%0Ai1ESXmNehlDmm3DcYVF2k23RQcqClqjH1pAH4yuWJVkepmmYlg%2FJiI8znhTP%0ALHg6f5dFCQuac9jcGuo1ujW6gxT4uFpWbOf9nngcgxPQSYg%2B0HRIL5GwOgYh%0AkCg%2BXcfqgRAf0l39i3oaXwq%2Bed6BxnZxb5UU70GjlH2bOwSPFfOuRxbcWKfB%0A%2F80qjdJhIrtwO0g5apCq6TqHRCyuv1J%2FFldffQI%3D%0A
+https://arcadia.okta.com/app/zendesk/exkqd5cvgmFYyqrw3357/sso/saml?RelayState=https%3A%2F%2Farcadia.zendesk.com%2Ftickets&brand_id=2320916&SAMLRequest=fZHNTsMwEITvPEXkexI7%2FY3VpIpaIUUqCLXAgdvWWVSL2C5epxSeHjVQqUjA%0AdXdGs%2FvNbH40bXRAT9rZgomEs3l5NSMw7V5WXdjZNb52SCE6mtaS7BcF67yV%0ADkiTtGCQZFByU92sZJZwufcuOOVadmH53wFE6IN2lkX1smAng48HE84FcoiH%0AOc%2FjYT7N4i1MMG5GsJ0oBYNmLFhUE3VYWwpgQ8Eyno1jIWKR3%2FOBHGWST59Y%0A9Hj%2BLks4i6pz2MJZ6gz6DfqDVviwXhVsF8KeZJqCV9BoSD7QNkgviXImBaWQ%0AKD1dx8qekOzTffmLepZeCr553oLBennnWq3eo6pt3dvCIwQsWPAdsujaeQPh%0Ab1YiEf1EN%2FFzL5VoQLdV03gkYmn5lfqzuPLqEw%3D%3D%0A
+https://platformsupport.arcadia.com/auth/v3/signin?return_to=https%3A%2F%2Farcadia.zendesk.com%2Fsuspended_tickets&role=end_user
+https://platformsupport.arcadia.com/auth/v3/signin?return_to=https%3A%2F%2Farcadia.zendesk.com%2Fusers&role=end_user
+https://platformsupport.arcadia.com/auth/v3/signin?return_to=https%3A%2F%2Farcadia.zendesk.com%2Forganizations&role=end_user
+https://platformsupport.arcadia.com/auth/v3/signin?return_to=https%3A%2F%2Farcadia.zendesk.com%2Frules&role=end_user
+https://arcadia.zendesk.com/hc/favicon
+https://platformsupport.arcadia.com/auth/v3/signin?return_to=https%3A%2F%2Farcadia.zendesk.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+https://platformsupport.arcadia.com/auth/v3/signin?brand_id=2320916&return_to=https%3A%2F%2Farcadia.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://arcadia.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://arcadia.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+
+https://arcadia.zendesk.com/error
+https://arcadia.zendesk.com/_error
+https://arcadia.zendesk.com/auth/v3/_next/
+https://arcadia.zendesk.com/password/set
+https://arcadia.zendesk.com/static/chunks/
+https://arcadia.zendesk.com/mfa
+https://arcadia.zendesk.com/register
+https://arcadia.zendesk.com/mfa/setup
+https://arcadia.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://arcadia.zendesk.com/password/reset
+https://arcadia.zendesk.com/tsv
+https://arcadia.zendesk.com/mfa/required
+https://arcadia.zendesk.com/application/json
+https://arcadia.zendesk.com/access/token
+https://arcadia.zendesk.com/_app
+https://arcadia.zendesk.com/signin
+https://arcadia.zendesk.com/password/forgot
+https://arcadia.zendesk.com/sso_bypass
+https://arcadia.zendesk.com/mfa/manage
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://arcadia.okta.com/app/zendesk/exkqd5cvgmFYyqrw3357/sso/saml?RelayState=https%3A%2F%2Farcadia.zendesk.com&brand_id=2320916&SAMLRequest=fZFLT8MwEITv%2FRWW705i01esJlXUCilSQagFDtyMs1Uj%2FChepxR%2BPWqgUpGA%0A6%2B6MZveb2fxoDTlAwNa7gvIko%2FNyMENlzV5WXdy5Nbx2gJEcrXEo%2B0VBu%2BCk%0AV9iidMoCyqjlprpZSZFkch989NobemH536EQIcTWO0rqZUFPhsDy8SSbTvmI%0ANcA5G245sOdpPmJTPh7mAoSCZkJJjdhB7TAqFwsqMjFmnDOe32dXciSkGD5R%0A8nj%2BTiQZJdU5bOEddhbCBsKh1fCwXhV0F%2BMeZZqqoFXTquQDXAP4kmhvU6U1%0AIKan62jZE5J9eih%2FUc%2FSS8E3z1tloV7eedPqd1IZ498WAVSEgsbQASXXPlgV%0A%2F2bFE95P2oZte6kEq1pTNU0ARJqWX6k%2FiysHnw%3D%3D%0A
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://platformsupport.arcadia.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js

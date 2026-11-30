@@ -1,0 +1,66 @@
+https://support.klei.com/children
+https://support.klei.com/groups
+https://support.klei.com/organizations
+https://support.klei.com/requests
+https://support.klei.com/registration
+https://support.klei.com/plans
+https://support.klei.com/accounts
+https://support.klei.com/account
+https://support.klei.com/proxy
+https://support.klei.com/rules
+https://support.klei.com/tags
+https://support.klei.com/ticket_fields
+https://support.klei.com/reports
+https://support.klei.com/search
+https://support.klei.com/slas
+https://support.klei.com/integrations
+https://support.klei.com/users
+https://support.klei.com/suspended_tickets
+https://support.klei.com/events
+https://support.klei.com/console
+https://support.klei.com/requests/*/satisfaction/
+https://support.klei.com/hc/activity
+https://support.klei.com/hc/change_language/
+https://support.klei.com/hc/communities/public/topics/*?*filter=
+https://support.klei.com/hc/communities/public/questions$
+https://support.klei.com/hc/communities/public/questions?*filter=
+https://support.klei.com/hc/communities/public/questions/unanswered
+https://support.klei.com/hc/*/signin
+https://support.klei.com/hc/requests/
+https://support.klei.com/hc/*/requests/
+https://support.klei.com/hc/*/requests/new
+https://support.klei.com/hc/*/search
+https://support.klei.com/api/v2/help_center/*/articles/*/stats/view
+https://support.klei.com/api/v2/help_center/community/posts/*/stats/view
+https://support.klei.com/access/normal
+https://support.klei.com/access/sso_bypass
+https://support.klei.com/access/unauthenticated
+https://support.klei.com/theming
+https://support.klei.com/knowledge
+https://support.klei.com/access/
+https://support.klei.com/auth/
+https://support.klei.com/cdn-cgi/
+https://support.klei.com/tickets
+https://support.klei.com
+https://support.klei.com/agent/admin/ticket_fields
+https://accounts.klei.com/login?goto=https://support.klei.com/organizations
+https://accounts.klei.com/login?goto=https://support.klei.com/users
+https://accounts.klei.com/login?goto=https://support.klei.com/tags
+https://accounts.klei.com/login?goto=https://support.klei.com/theming
+https://accounts.klei.com/login?goto=https://support.klei.com
+https://accounts.klei.com/login?goto=https://support.klei.com/rules
+https://support.klei.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fklei.zendesk.com&auth_origin=360002417352%2Ctrue%2Ctrue&brand_id=360002417352&locale=1&return_to=https%3A%2F%2Fsupport.klei.com%2F&theme=hc
+https://accounts.klei.com/login?goto=https://support.klei.com/suspended_tickets
+https://support.klei.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://accounts.klei.com/assets/js/main.min.js?v=202611191940
+https://support.klei.com/hc
+[url] - [code-200] - https://accounts.klei.com/assets/js/vue.min.js?v=202611191940
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://accounts.klei.com/assets/js/mixins.min.js?v=202611191940
+[url] - [code-200] - https://accounts.klei.com/assets/js/vueres.min.js?v=202611191940
+[url] - [code-200] - https://accounts.klei.com/assets/js/login.min.js?v=202611191940
+[url] - [code-200] - https://accounts.klei.com/assets/js/navbar.min.js?v=202611191940
+https://support.klei.com/hc/en-us/articles/360029880791-Player-Creation-Guidelines
+[url] - [code-200] - https://support.klei.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js

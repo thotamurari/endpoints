@@ -1,0 +1,16 @@
+https://web-api-01.medatixx.de/
+https://web-api-01.medatixx.de/t3lib/
+https://web-api-01.medatixx.de/typo3/
+https://web-api-01.medatixx.de/typo3conf/
+https://web-api-01.medatixx.de/typo3conf/ext/
+https://web-api-01.medatixx.de/typo3temp/
+https://web-api-01.medatixx.de/*?id=*               #%20non-realurl%20URLs
+https://web-api-01.medatixx.de/%2AcHash%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20no%20cHash
+https://web-api-01.medatixx.de/%2Atx_powermail_pi1%20%20%20%20#%20no%20powermail%20thanks%20pages
+https://web-api-01.medatixx.de/%2Atx_form_formframework%20%20%20%20#%20no%20forms
+https://web-api-01.medatixx.de
+[url] - [code-200] - https://web-api-01.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/es-module-shims.js
+https://web-api-01.medatixx.de/typo3/login/password-reset/forget?loginProvider=1433416747
+[url] - [code-200] - https://web-api-01.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/java-script-item-handler.js?1776163892
+
+https://web-api-01.medatixx.de/typo3/login?loginProvider=1433416747

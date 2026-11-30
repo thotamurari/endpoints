@@ -1,0 +1,73 @@
+https://02.scalr.io:443/v2/
+[aws-s3] - //s3.amazonaws.com/cdn.releasenotes.io
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/chunks/main-97673c5e58e341b7.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/5kEb2ZBHVJWy_xZ9f8OAG/_ssgManifest.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/chunks/framework-c431090f227c0479.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/chunks/pages/index-2a8153611c4df064.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/chunks/webpack-dc95a8a81a982b1e.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/5kEb2ZBHVJWy_xZ9f8OAG/_buildManifest.js
+[url] - [code-200] - https://cdn.vitally.io/vitally.js/v1/vitally.js
+[url] - [code-200] - https://02.scalr.io:443/v2/_next/static/chunks/pages/_app-baba9f89578f707a.js
+
+https://02.scalr.io/v2/
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/5kEb2ZBHVJWy_xZ9f8OAG/_ssgManifest.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/5kEb2ZBHVJWy_xZ9f8OAG/_buildManifest.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/chunks/webpack-dc95a8a81a982b1e.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/chunks/framework-c431090f227c0479.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/chunks/pages/index-2a8153611c4df064.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/chunks/main-97673c5e58e341b7.js
+[url] - [code-200] - https://02.scalr.io/v2/_next/static/chunks/pages/_app-baba9f89578f707a.js
+https://02.scalr.io:443/v2/a/:accountId/integrations/integration-opa/:path*
+https://02.scalr.io/v2/a/:accountId/run-policy-engine/:path*
+https://02.scalr.io:443/v2/a/:accountId/run-policy-engine/:path*
+https://02.scalr.io/v2/a/:accountId/run-policy-engine/:path*/
+https://02.scalr.io/v2/a/:accountId/integrations/integration-opa/:path*
+https://02.scalr.io:443/v2/a/:accountId/run-policy-engine/:path*/
+https://02.scalr.io/v2/e/:envId/workspaces/create
+https://02.scalr.io:443/v2/e/:id/user/:path*
+https://02.scalr.io:443/v2/user/:path*?environmentId=:id
+https://02.scalr.io/v2/environment/workspaces/:wsId/:path*?environmentId=:envId&workspaceId=:wsId
+https://02.scalr.io/v2/user/:path*?environmentId=:id
+https://02.scalr.io:443/v2/a/:accountId/integrations/integration-opa/:path*/
+https://02.scalr.io/v2/environment/workspaces/create?environmentId=:envId
+https://02.scalr.io:443/v2/e/:envId/workspaces/:wsId/:path*
+https://02.scalr.io:443/v2/environment/workspaces/create?environmentId=:envId
+https://02.scalr.io/v2/e/:id/user/:path*
+https://02.scalr.io/v2/a/:accountId/integrations/integration-opa/:path*/
+https://02.scalr.io:443/v2/?tfApiTokens
+https://02.scalr.io:443/v2/?resetPassword&hash=:hash
+https://02.scalr.io/v2/a/:accountId/environments/:envId/:path*
+https://02.scalr.io:443/v2/a/:accountId/environments/:envId/:path*
+https://02.scalr.io:443/v2/?samlProxy
+https://02.scalr.io/v2/tf-api-tokens
+https://02.scalr.io/v2/a/:id/:path*
+https://02.scalr.io:443/v2/account/:path*?accountId=:id
+https://02.scalr.io/v2/?tfApiTokens
+https://02.scalr.io/v2/account/environments/create
+https://02.scalr.io/v2/?signup
+https://02.scalr.io/v2/account/:path*?accountId=:id
+https://02.scalr.io:443/v2/a/:accountId/environments/create
+https://02.scalr.io/v2/reset-password/:hash
+https://02.scalr.io:443/v2/environment/:path*?environmentId=:id
+https://02.scalr.io:443/v2/account/environments/:envId/:path*?navScope=account&accountId=:accountId&environmentId=:envId
+https://02.scalr.io/v2/?resetPassword&hash=:hash
+https://02.scalr.io/v2/signup
+https://02.scalr.io/v2/a/:accountId/environments/create
+https://02.scalr.io/v2/e/:envId/workspaces/:wsId/:path*
+https://02.scalr.io:443/v2/account/environments/create
+https://02.scalr.io:443/v2/e/:envId/workspaces/create
+https://02.scalr.io:443/v2/environment/workspaces/:wsId/:path*?environmentId=:envId&workspaceId=:wsId
+https://02.scalr.io:443/v2/signup
+https://02.scalr.io/v2/account/environments/:envId/:path*?navScope=account&accountId=:accountId&environmentId=:envId
+https://02.scalr.io:443/v2/e/:id/:path*
+https://02.scalr.io:443/v2/?signup
+https://02.scalr.io:443/v2/reset-password/:hash
+https://02.scalr.io/v2/saml-proxy
+https://02.scalr.io:443/v2/a/:id/:path*
+https://02.scalr.io/v2/e/:id/:path*
+https://02.scalr.io/v2/environment/:path*?environmentId=:id
+https://02.scalr.io/v2/?samlProxy
+https://02.scalr.io:443/v2/tf-api-tokens
+https://02.scalr.io:443/v2/saml-proxy

@@ -1,0 +1,9 @@
+https://security.ably.com
+https://security.ably.com/
+https://security.ably.com/api/
+https://security.ably.com/api/share/
+https://security.ably.com/api/statuspage/share/
+https://security.ably.com/_next/data/
+https://security.ably.com/preview
+https://security.ably.com/*/preview
+https://security.ably.com/*/external

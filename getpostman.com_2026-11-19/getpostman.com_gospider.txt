@@ -1,0 +1,7 @@
+https://getpostman.com
+https://getpostman.com/
+https://getpostman.com/search?*          #%20client-side%20search:%20nothing%20to%20index,%20infinite%20params
+https://getpostman.com/search/?*
+https://getpostman.com/*/run/create/?*   #%20%22Run%20in%20Postman%22%20action%20endpoint,%20not%20a%20document
+https://getpostman.com/*/run/create?*
+https://getpostman.com/*?ctx=*           #%20context%20param,%20duplicates%20every%20page

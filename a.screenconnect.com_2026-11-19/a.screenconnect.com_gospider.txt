@@ -1,0 +1,52 @@
+https://a.screenconnect.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.2/angular-route.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-animate/1.8.2/angular-animate.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.2/angular-route.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui-select/0.12.0/select.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui/0.4.0/angular-ui.min.js
+[url] - [code-200] - https://a.screenconnect.com/scripts/polyfill.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui-utils/0.1.1/angular-ui-utils.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-animate/1.8.2/angular-animate.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.js
+[url] - [code-200] - https://a.screenconnect.com/scripts/base.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ng-dialog/1.4.0/js/ngDialog.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ng-dialog/1.4.0/js/ngDialog.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui/0.4.0/angular-ui.js
+[url] - [code-200] - https://a.screenconnect.com/CommonScript.js
+[url] - [code-200] - https://a.screenconnect.com/scripts/app.js?v2
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.js
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular-ui-select/0.12.0/select.js
+https://a.screenconnect.com/Service/GetSecurityContext
+https://a.screenconnect.com/Service/GetWebScriptTypes
+https://a.screenconnect.com/views/tabs.html?v1
+https://a.screenconnect.com/views/park.html
+https://a.screenconnect.com/views/instances.html?v1
+https://a.screenconnect.com/views/billing.html?v1
+https://a.screenconnect.com/views/profile.html?v1
+https://a.screenconnect.com/views/trialRedirectError.html?v1
+https://a.screenconnect.com/scripts/Service/GetProfileInfo
+https://a.screenconnect.com/views/trialRedirect.html?v1
+https://a.screenconnect.com/scripts/Service/GetLicenseOptionsForNewInstance
+https://a.screenconnect.com/scripts/Service/GetComplianceAreaInfo
+https://a.screenconnect.com/Service/GetUserLocationFromIP
+https://a.screenconnect.com/Service/GetSnapshotInfo
+https://a.screenconnect.com/Service/GetComplianceAreaInfo
+https://a.screenconnect.com/Service/GetInstanceLicenseSelectionInfo
+https://a.screenconnect.com/scripts/Service/GetInstanceLicenseSelectionInfo
+https://a.screenconnect.com/scripts/Service/GetSnapshotInfo
+https://a.screenconnect.com/views/login.html?v1
+https://a.screenconnect.com/scripts/Service/GetBillingInfo
+https://a.screenconnect.com/scripts/Service/GetLicenseCodeLicenseSelectionInfo
+https://a.screenconnect.com/Service/GetTabInfo
+https://a.screenconnect.com/scripts/Service/GetCurrentCardLastDigits
+https://a.screenconnect.com/scripts/Service/GetTabInfo
+https://a.screenconnect.com/Service/GetLicenseCodeLicenseSelectionInfo
+https://a.screenconnect.com/Service/GetAccountInstanceInfo
+https://a.screenconnect.com/scripts/Service/GetAccountInstanceInfo
+https://a.screenconnect.com/Service/GetBillingInfo
+https://a.screenconnect.com/
+https://a.screenconnect.com/Service/GetAccountInstanceInfo/false/false
+https://a.screenconnect.com/Service/GetCurrentCardLastDigits

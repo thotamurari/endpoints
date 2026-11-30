@@ -1,0 +1,138 @@
+https://echols.as.virginia.edu/core/*.css$
+https://echols.as.virginia.edu/core/*.css?
+https://echols.as.virginia.edu/core/*.js$
+https://echols.as.virginia.edu/core/*.js?
+https://echols.as.virginia.edu/core/*.avif
+https://echols.as.virginia.edu/core/*.gif
+https://echols.as.virginia.edu/core/*.jpg
+https://echols.as.virginia.edu/core/*.jpeg
+https://echols.as.virginia.edu/core/*.png
+https://echols.as.virginia.edu/core/*.svg
+https://echols.as.virginia.edu/core/*.webp
+https://echols.as.virginia.edu/profiles/*.css$
+https://echols.as.virginia.edu/profiles/*.css?
+https://echols.as.virginia.edu/profiles/*.js$
+https://echols.as.virginia.edu/profiles/*.js?
+https://echols.as.virginia.edu/profiles/*.avif
+https://echols.as.virginia.edu/profiles/*.gif
+https://echols.as.virginia.edu/profiles/*.jpg
+https://echols.as.virginia.edu/profiles/*.jpeg
+https://echols.as.virginia.edu/profiles/*.png
+https://echols.as.virginia.edu/profiles/*.svg
+https://echols.as.virginia.edu/profiles/*.webp
+https://echols.as.virginia.edu/core/
+https://echols.as.virginia.edu/profiles/
+https://echols.as.virginia.edu/README.md
+https://echols.as.virginia.edu/composer/Metapackage/README.txt
+https://echols.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://echols.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://echols.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://echols.as.virginia.edu/composer/Template/README.txt
+https://echols.as.virginia.edu/modules/README.txt
+https://echols.as.virginia.edu/sites/README.txt
+https://echols.as.virginia.edu/themes/README.txt
+https://echols.as.virginia.edu/admin/
+https://echols.as.virginia.edu/comment/reply/
+https://echols.as.virginia.edu/filter/tips
+https://echols.as.virginia.edu/node/add/
+https://echols.as.virginia.edu/search/
+https://echols.as.virginia.edu/search?
+https://echols.as.virginia.edu/user/register
+https://echols.as.virginia.edu/user/password
+https://echols.as.virginia.edu/user/login
+https://echols.as.virginia.edu/user/logout
+https://echols.as.virginia.edu/media/oembed
+https://echols.as.virginia.edu/*/media/oembed
+https://echols.as.virginia.edu/index.php/admin/
+https://echols.as.virginia.edu/index.php/comment/reply/
+https://echols.as.virginia.edu/index.php/filter/tips
+https://echols.as.virginia.edu/index.php/node/add/
+https://echols.as.virginia.edu/index.php/search/
+https://echols.as.virginia.edu/index.php/search?
+https://echols.as.virginia.edu/index.php/user/password
+https://echols.as.virginia.edu/index.php/user/register
+https://echols.as.virginia.edu/index.php/user/login
+https://echols.as.virginia.edu/index.php/user/logout
+https://echols.as.virginia.edu/index.php/media/oembed
+https://echols.as.virginia.edu/index.php/*/media/oembed
+https://echols.as.virginia.edu
+https://echols.as.virginia.edu/
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/themes/claro/js/messages.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://echols.as.virginia.edu/modules/contrib/gin_login/dist/js/wallpaper.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly9n
+[url] - [code-200] - https://use.fontawesome.com/releases/v6.4.0/js/v4-shims.js
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/themes/claro/js/ajax.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/themes/custom/global_theme/lib/js/eyebrow-search.js?v=11.4.11
+[url] - [code-200] - https://use.fontawesome.com/releases/v6.4.0/js/all.js
+[url] - [code-200] - https://echols.as.virginia.edu/themes/custom/global_theme/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+https://echols.as.virginia.edu/admission-echols-scholars-program
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+https://echols.as.virginia.edu/why-echols
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/themes/custom/global_theme/lib/js/superfish-megamenu.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/drupal-superfish/supersubs.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+https://echols.as.virginia.edu/history
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/drupal-superfish/jquery.hoverIntent.minified.js?toly9n
+https://echols.as.virginia.edu/rising-second-year-admissions-process
+https://echols.as.virginia.edu/echols-imp-program
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/drupal-superfish/superfish.js?toly9n
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/themes/custom/global_theme/lib/js/accordion-submenu.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/drupal-superfish/supposition.js?toly9n
+https://echols.as.virginia.edu/mission-and-values-0
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/drupal-superfish/sfsmallscreen.js?toly9n
+https://echols.as.virginia.edu/visiting-uva
+https://echols.as.virginia.edu/frequently-asked-questions-faqs-about-echols-scholars-program
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/themes/custom/global_theme/lib/js/superfish.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+https://echols.as.virginia.edu/scholarships-echols-scholars
+[url] - [code-200] - https://echols.as.virginia.edu/modules/contrib/superfish/js/superfish.js?v=2.0
+[url] - [code-200] - https://echols.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+https://echols.as.virginia.edu/our-team
+[url] - [code-200] - https://echols.as.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+https://echols.as.virginia.edu/program-offerings
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+[url] - [code-200] - https://echols.as.virginia.edu/core/misc/position.js?v=11.4.11
+https://echols.as.virginia.edu/getting-involved
+[url] - [code-200] - https://echols.as.virginia.edu/modules/custom/braid_uva_shortcodes/assets/js/accordion.js?v=1.x
+https://echols.as.virginia.edu/sites/default/files/2025-03/Echols-IMP-Application-Form-2017_0.pdf

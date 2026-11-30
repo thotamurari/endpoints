@@ -1,0 +1,87 @@
+https://music.yandex.by/oauth
+https://music.yandex.by/login-status
+https://music.yandex.by/not-found
+https://music.yandex.by/*token=
+https://music.yandex.by/search
+https://music.yandex.by/music-history
+https://music.yandex.by/invite
+https://music.yandex.by/fm
+https://music.yandex.by/partner
+https://music.yandex.by/wizard
+https://music.yandex.by/complaint
+https://music.yandex.by/music/
+https://music.yandex.by/radio/
+https://music.yandex.by/users/
+https://music.yandex.by/iframe
+https://music.yandex.by/slides
+https://music.yandex.by/promolanding/
+https://music.yandex.by/artist/*/familiar
+https://music.yandex.by/multivibe/
+https://music.yandex.by/webview
+https://music.yandex.by/myvibe/
+https://music.yandex.by/fragment
+https://music.yandex.by/get
+https://music.yandex.by/external
+https://music.yandex.by/embed
+https://music.yandex.by/adv
+https://music.yandex.by/handlers
+https://music.yandex.by/api
+https://music.yandex.by
+[url] - [code-200] - https://music.yandex.by/iframe/config.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/e155f9ad-de3e4ff62f4bf66d.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/app/(product)/(core)/layout-d672042c844a8eee.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/main-app-63dca047e20acee1.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/app/(technical)/layout-becb9f57e05f6a49.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/62254-4ece4e8a35cf1b78.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/97234-29d8f98730b1e98a.js
+
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/52288-22e2d8188e62818e.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/18128-8209a17abb16f3d1.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/87627-8e5031e5e390fce5.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/21199-d95a4596c9ec87fa.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/96904-60c2337505952427.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/webpack-a948758bed68ed38.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/26360-96f793c5a3c4483e.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/92959-cc12503ed68a9115.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/35200-32adc71825228494.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/90688-fa2f577d6c88f40d.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/1223-1afcebf837846063.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/app/global-error-7d8c1a00be557e12.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/28927-99170b94be2c1917.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/25080-c3d0fd1da3f28609.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/7266-3fc6374684afbedd.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/40617-5eb9f169441781a7.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/app/(technical)/login-status/page-3478cb36408f903e.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/33578-137af601c5065987.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/52300-4ce4789be8ae9002.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/49124-50229671c439dd7e.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/71625-1a504b96e3c7eaa9.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/53883-a6750ea82827267d.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/49780-6446b6a54c74601c.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/73861d58-e1e68913d3efe04c.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/86943-855da18b0bf85b96.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/66363-0f2b9381321abb5a.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/21002-5a152a3839429aa6.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/59441-fcdd787f3b489188.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/93206-951acd65bb1641ed.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/62670-f30f592f7d17cc6e.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/17005-147124421eed80a3.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/11372-4d420d1f714af434.js
+[url] - [code-200] - https://payment-widget.plus.yandex.ru/payment-manager.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/28bdd4cd-e152fe2e5a6b3ca4.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/e06a6886-e71db4367d5a8074.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/iframe/v1.87.0/assets/index.CdNQIznC.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/667-761845befb476e19.js
+[url] - [code-200] - https://music.yandex.by/complaint/config.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/55127-02e1f343e285a1ee.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/99755-e24d02a6623913b0.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/complaint-form/v1.22.0/assets/index.B-k-U768.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/19934-568b5f198eba6240.js
+[url] - [code-200] - https://music.yandex.by/fm/config.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/4301d3d9-9da5d1d30782a331.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/app/(technical)/oauth/page-3d42da20163f325c.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/music/v4.1745.1/_next/static/chunks/68738-d7cf48d2c59499a2.js
+[url] - [code-200] - https://music.yandex.by/partner/config.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/fm/v1.52.0/assets/index.BrUxrf9C.js
+[url] - [code-200] - https://yastatic-net.ru/s3/music-frontend-static/partner/v1.50.0/assets/index.DAxjCASH.js

@@ -1,0 +1,33 @@
+https://community.piwik.pro/
+https://community.piwik.pro/admin/
+https://community.piwik.pro/auth/
+https://community.piwik.pro/assets/js/browser-update*.js
+https://community.piwik.pro/email/
+https://community.piwik.pro/session
+https://community.piwik.pro/user-api-key
+https://community.piwik.pro/*?api_key*
+https://community.piwik.pro/*?*api_key*
+https://community.piwik.pro/badges
+https://community.piwik.pro/my
+https://community.piwik.pro/search
+https://community.piwik.pro/tag/*/l
+https://community.piwik.pro/g
+https://community.piwik.pro/t/*/*.rss
+https://community.piwik.pro/c/*.rss
+https://community.piwik.pro
+https://community.piwik.pro/manifest.webmanifest
+https://community.piwik.pro/latest.md
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex005/theme-javascripts/80d918c3bf3cbab6cc8148d7089b3967fc7c068f.js?__ws=community.piwik.pro
+
+https://community.piwik.pro/opensearch.xml
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex005/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex005/extra-locales/d2ecbdbf8a9a6326774d4b4738bd7253e1b105af/en/overrides.js?__ws=community.piwik.pro
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex005/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex005/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.piwik.pro
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex005/theme-javascripts/32aadfbb2622e59ed43105dbc3a63b39a373c9a7.js?__ws=community.piwik.pro
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex005/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://community.piwik.pro/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex005/extra-locales/336f3b537ecf17c1d3fe19791a8b13d8ecfb5d53/en/main.js
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex005/assets/js/discourse-ddwyyiws.digested.js
+https://community.piwik.pro/u/
+https://community.piwik.pro/u

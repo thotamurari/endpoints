@@ -1,0 +1,7 @@
+https://accessinnovation.accenture.com/robots.txt
+https://accessinnovation.accenture.com/
+https://accessinnovation.accenture.com/sitemap.xml
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://accessinnovation.accenture.com/sitemap.xml matched!
+[ txt ] https://accessinnovation.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.217 --> in https://accessinnovation.accenture.com/robots.txt

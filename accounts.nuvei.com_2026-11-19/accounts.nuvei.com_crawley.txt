@@ -1,0 +1,92 @@
+https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+https://accounts.nuvei.com/favicon-32x32.webp?v2
+https://accounts.nuvei.com/assets/index-BORNbIYU.js
+https://accounts.nuvei.com/assets/home-BjnRQKWP.js
+https://accounts.nuvei.com/assets/dashboard-D6mNG7Py.js
+https://accounts.nuvei.com/assets/operation-details-JsO__7Sn.js
+https://accounts.nuvei.com/assets/add-funds-Dk0lI44l.js
+https://accounts.nuvei.com/assets/payment-C2VcZIs3.js
+https://accounts.nuvei.com/assets/parties-BJYgO51f.js
+https://accounts.nuvei.com/assets/corporate-api-CdwE4-uR.js
+https://accounts.nuvei.com/assets/payments-batches-C1o2kN5G.js
+https://accounts.nuvei.com/assets/home-Db2WBNGS.css
+https://accounts.nuvei.com/assets/dashboard-WMqnxBHi.css
+https://accounts.nuvei.com/assets/operation-details-h-uOb6NH.css
+https://accounts.nuvei.com/assets/add-funds-CZt6TOvk.css
+https://accounts.nuvei.com/assets/parties-CZ_ktN2n.css
+https://accounts.nuvei.com/assets/corporate-api-Cz3jhqlU.css
+https://accounts.nuvei.com/assets/payments-batches-B1MxA_Nh.css
+https://accounts.nuvei.com/assets/index-CzhlO85S.css
+https://accounts.nuvei.com/assets/images/loader.svg
+https://accounts.nuvei.com/assets/images/logo.svg
+https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092
+https://accounts.nuvei.com/ui-api/v1/self/residence-address
+https://accounts.nuvei.com/ui-api/v1/corresponding-bank-ibans
+https://accounts.nuvei.com/ui-api/v1/action-tokens
+https://accounts.nuvei.com/ui-api/v1/corporate-api/certificates
+https://accounts.nuvei.com/ui-api/v1/corporate-api/certificate-signing-requests
+https://accounts.nuvei.com/ui-api/v1/corporate-api/public-keys
+https://accounts.nuvei.com/ui-api/v1/operations/confirm
+https://accounts.nuvei.com/ui-api/v1/operations/confirmation
+https://accounts.nuvei.com/ui-api/v1/operations/delete
+https://accounts.nuvei.com/ui-api/v1/corporate-api/webhooks
+https://accounts.nuvei.com/ui-api/v1/corporate-api/webhooks/statuses
+https://accounts.nuvei.com/ui-api/v1/auth/login
+https://accounts.nuvei.com/ui-api/v1/auth/logout
+https://accounts.nuvei.com/ui-api/v1/auth/touch
+https://accounts.nuvei.com/ui-api/v1/auth/resend
+https://accounts.nuvei.com/ui-api/v1/google-captcha
+https://accounts.nuvei.com/ui-api/v1/auth/password
+https://accounts.nuvei.com/ui-api/v1/currency-exchange
+https://accounts.nuvei.com/ui-api/v1/currency-exchange/rate
+https://accounts.nuvei.com/ui-api/v1/currency-exchange/currencies
+https://accounts.nuvei.com/ui-api/v1/corporate-api/document-exchange
+https://accounts.nuvei.com/ui-api/v1/beneficiary-verifications
+https://accounts.nuvei.com/ui-api/v1/payment-initiations/profiles
+https://accounts.nuvei.com/ui-api/v1/stablecoin/merchant
+https://accounts.nuvei.com/ui-api/v1/statement-delivery/email-configurations
+https://accounts.nuvei.com/ui-api/v1/stablecoin/conversions/quote
+https://accounts.nuvei.com/ui-api/v1/stablecoin/conversions
+https://accounts.nuvei.com/ui-api/v1/sepa-payment-splits/summary
+https://accounts.nuvei.com/ui-api/v1/sepa-payment-splits/non-crypto-pain001
+https://accounts.nuvei.com/ui-api/v1/sepa-payment-splits/crypto-conversions
+https://accounts.nuvei.com/ui-api/v1/sepa-payment-splits/non-crypto-csv
+https://accounts.nuvei.com/ui-api/v1/corporate-api/incoming-payments
+https://accounts.nuvei.com/ui-api/v1/corporate-api/incoming-payments/payer-accounts
+https://accounts.nuvei.com/ui-api/v1/corporate-api/payment-notifications
+https://accounts.nuvei.com/ui-api/v1/corporate-api/partner-notifications/resend
+https://accounts.nuvei.com/ui-api/v1/corporate-api/allowed-ips
+https://accounts.nuvei.com/assets/roboto-v30-latin-100-Dww5OzbW.woff2
+https://accounts.nuvei.com/assets/roboto-v30-latin-100-C5u4Lasg.woff
+https://accounts.nuvei.com/assets/roboto-v30-latin-300-ThHrQhYb.woff2
+https://accounts.nuvei.com/assets/roboto-v30-latin-300-CDXAfhRl.woff
+https://accounts.nuvei.com/assets/roboto-v30-latin-regular-mTIRXP6Y.woff2
+https://accounts.nuvei.com/assets/roboto-v30-latin-regular-CEBEUyyq.woff
+https://accounts.nuvei.com/assets/roboto-v30-latin-500-Dxdx3aXO.woff2
+https://accounts.nuvei.com/assets/roboto-v30-latin-500-j0ba7u44.woff
+https://accounts.nuvei.com/assets/roboto-v30-latin-700-CeM5gOv8.woff2
+https://accounts.nuvei.com/assets/roboto-v30-latin-700-7z0HfM8a.woff
+https://accounts.nuvei.com/assets/roboto-v30-latin-900-C7sVBXJt.woff2
+https://accounts.nuvei.com/assets/roboto-v30-latin-900-Yv75Cvt_.woff
+https://accounts.nuvei.com/ui-api/v1/auth/password-recovery/email
+https://accounts.nuvei.com/ui-api/v1/auth/password-recovery/phone
+https://accounts.nuvei.com/ui-api/v1/auth/password-recovery/document
+https://accounts.nuvei.com/ui-api/v1/auth/token
+https://accounts.nuvei.com/
+https://accounts.nuvei.com/operation/:id
+https://accounts.nuvei.com/:pathMatch(.*)*
+https://docs-accounts.nuvei.com/docs/introduction-to-corporate-api
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23dee2e6' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%280, 0, 0, 0.25%29'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%2386b7fe'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28255, 255, 255, 0.25%29'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2861, 64, 69, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e
+https://docs-accounts.nuvei.com/docs/webhook-configuration

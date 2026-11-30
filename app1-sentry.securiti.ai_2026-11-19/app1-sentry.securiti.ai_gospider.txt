@@ -1,0 +1,8 @@
+https://app1-sentry.securiti.ai/
+https://app1-sentry.securiti.ai:443/auth/login/sentry/
+[url] - [code-200] - https://app1-sentry.securiti.ai:443/_static/1794959170/sentry/js/ads.js
+[url] - [code-200] - https://app1-sentry.securiti.ai:443/_static/1794959174/sentry/js/ads.js
+[url] - [code-200] - https://app1-sentry.securiti.ai:443/_static/1794959170/sentry/dist/app.js
+[url] - [code-200] - https://app1-sentry.securiti.ai:443/_static/1794959174/sentry/dist/app.js
+[url] - [code-200] - https://app1-sentry.securiti.ai:443/_static/1794959170/sentry/dist/vendor.js
+[url] - [code-200] - https://app1-sentry.securiti.ai:443/_static/1794959174/sentry/dist/vendor.js

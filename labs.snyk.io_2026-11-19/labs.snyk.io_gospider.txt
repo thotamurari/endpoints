@@ -1,0 +1,7 @@
+https://labs.snyk.io/
+https://labs.snyk.io/*.json$
+https://labs.snyk.io/*_buildManifest.js$
+https://labs.snyk.io/*_middlewareManifest.js$
+https://labs.snyk.io/*_ssgManifest.js$
+https://labs.snyk.io/*.js$
+https://labs.snyk.io

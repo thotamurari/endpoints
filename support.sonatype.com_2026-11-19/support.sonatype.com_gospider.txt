@@ -1,0 +1,64 @@
+https://support.sonatype.com/children
+https://support.sonatype.com/groups
+https://support.sonatype.com/organizations
+https://support.sonatype.com/requests
+https://support.sonatype.com/registration
+https://support.sonatype.com/plans
+https://support.sonatype.com/accounts
+https://support.sonatype.com/account
+https://support.sonatype.com/proxy
+https://support.sonatype.com/rules
+https://support.sonatype.com/tags
+https://support.sonatype.com/ticket_fields
+https://support.sonatype.com/reports
+https://support.sonatype.com/search
+https://support.sonatype.com/slas
+https://support.sonatype.com/integrations
+https://support.sonatype.com/users
+https://support.sonatype.com/suspended_tickets
+https://support.sonatype.com/events
+https://support.sonatype.com/console
+https://support.sonatype.com/requests/*/satisfaction/
+https://support.sonatype.com/hc/activity
+https://support.sonatype.com/hc/change_language/
+https://support.sonatype.com/hc/communities/public/topics/*?*filter=
+https://support.sonatype.com/hc/communities/public/questions$
+https://support.sonatype.com/hc/communities/public/questions?*filter=
+https://support.sonatype.com/hc/communities/public/questions/unanswered
+https://support.sonatype.com/hc/*/signin
+https://support.sonatype.com/hc/requests/
+https://support.sonatype.com/hc/*/requests/
+https://support.sonatype.com/hc/*/requests/new
+https://support.sonatype.com/hc/*/search
+https://support.sonatype.com/api/v2/help_center/*/articles/*/stats/view
+https://support.sonatype.com/api/v2/help_center/community/posts/*/stats/view
+https://support.sonatype.com/access/normal
+https://support.sonatype.com/access/sso_bypass
+https://support.sonatype.com/access/unauthenticated
+https://support.sonatype.com/theming
+https://support.sonatype.com/knowledge
+https://support.sonatype.com/access/
+https://support.sonatype.com/auth/
+https://support.sonatype.com/cdn-cgi/
+https://support.sonatype.com/tickets
+https://support.sonatype.com
+https://support.sonatype.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fsonatype.zendesk.com&auth_origin=1172426%2Ctrue%2Ctrue&brand_id=1172426&locale=1&return_to=https%3A%2F%2Fsupport.sonatype.com%2F&theme=hc
+https://support.sonatype.com/agent/admin/ticket_fields
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.sonatype.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://support.sonatype.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.sonatype.com/auth/v3/_next/
+https://support.sonatype.com/
+https://support.sonatype.com/_next/image
+https://support.sonatype.com/500
+https://support.sonatype.com/auth/v3/_next/image
+https://support.sonatype.com/404
+https://support.sonatype.com/#?

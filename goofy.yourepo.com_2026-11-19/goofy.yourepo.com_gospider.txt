@@ -1,0 +1,10 @@
+https://goofy.yourepo.com/
+https://goofy.yourepo.com/.well-known/
+https://goofy.yourepo.com/Release
+https://goofy.yourepo.com/cgi-bin
+https://goofy.yourepo.com/payment_endpoint
+https://goofy.yourepo.com/*.inc$
+https://goofy.yourepo.com/*.cgi
+https://goofy.yourepo.com/*.bz2$
+https://goofy.yourepo.com/*.deb$
+https://goofy.yourepo.com

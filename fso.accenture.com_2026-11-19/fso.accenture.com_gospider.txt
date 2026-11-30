@@ -1,0 +1,25 @@
+https://fso.accenture.com/
+https://fso.accenture.com/Identity/Account/Login?ReturnUrl=%2F
+[url] - [code-200] - https://fso.accenture.com/node_modules/devextreme-dist/js/dx.aspnet.mvc.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/bootstrap/dist/js/bootstrap.min.js
+https://fso.accenture.com/Identity/Account/ForgotPassword
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/devextreme-aspnet-data/js/dx.aspnet.data.js
+[url] - [code-200] - https://fso.accenture.com/js/devextreme-license.js
+https://fso.accenture.com/Home/Privacy
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-validation/dist/jquery.validate.min.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jszip/dist/jszip.min.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-validation/dist/jquery.validate.js
+https://fso.accenture.com/Registration/UserRegistration?returnUrl=%2F
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-ui/dist/jquery-ui.min.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery/dist/jquery.min.js
+[url] - [code-200] - https://fso.accenture.com/js/dev.extreme.layout.js?v=6g2RWCJYXoxQT-L_9DMehzQkrJm7EO4XqEFKDh9TbUY
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery/dist/jquery.js
+
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-ui/dist/jquery-ui.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/bootstrap/dist/js/bootstrap.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jszip/dist/jszip.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-ajax-unobtrusive/dist/jquery.unobtrusive-ajax.min.js
+[url] - [code-200] - https://fso.accenture.com/node_modules/jquery-ajax-unobtrusive/dist/jquery.unobtrusive-ajax.js
+[url] - [code-200] - https://fso.accenture.com/js/user.registration.js?v=jrcDRUT0z42XdGtbaHIR2uxMFCF8HCnydByzA6jr5kQ

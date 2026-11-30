@@ -1,0 +1,22 @@
+https://support.stalw.art/
+https://support.stalw.art/admin/
+https://support.stalw.art/auth/
+https://support.stalw.art/assets/js/browser-update*.js
+https://support.stalw.art/email/
+https://support.stalw.art/session
+https://support.stalw.art/user-api-key
+https://support.stalw.art/*?api_key*
+https://support.stalw.art/*?*api_key*
+https://support.stalw.art/badges
+https://support.stalw.art/my
+https://support.stalw.art/search
+https://support.stalw.art/tag/*/l
+https://support.stalw.art/g
+https://support.stalw.art/t/*/*.rss
+https://support.stalw.art/c/*.rss
+https://support.stalw.art
+https://support.stalw.art/opensearch.xml
+https://support.stalw.art/theme-javascripts/e5bd731dfad18ea74b4c83232f05d5fac6e92baf.js?__ws=support.stalw.art
+https://support.stalw.art/manifest.webmanifest
+[url] - [code-200] - https://support.stalw.art/theme-javascripts/3d92c941d6c2c4014d0e9a0d2e7e3f229af1859d.js?__ws=support.stalw.art
+[url] - [code-200] - https://support.stalw.art/extra-locales/98d2fa61df25f7c1c929a985460c4569d01bcb7a/en/overrides.js?__ws=support.stalw.art

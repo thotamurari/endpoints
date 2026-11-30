@@ -1,0 +1,103 @@
+https://berlin.mofa.go.ug/
+https://berlin.mofa.go.ug/core/*.css$
+https://berlin.mofa.go.ug/core/*.css?
+https://berlin.mofa.go.ug/core/*.js$
+https://berlin.mofa.go.ug/core/*.js?
+https://berlin.mofa.go.ug/core/*.gif
+https://berlin.mofa.go.ug/core/*.jpg
+https://berlin.mofa.go.ug/core/*.jpeg
+https://berlin.mofa.go.ug/core/*.png
+https://berlin.mofa.go.ug/core/*.svg
+https://berlin.mofa.go.ug/profiles/*.css$
+https://berlin.mofa.go.ug/profiles/*.css?
+https://berlin.mofa.go.ug/profiles/*.js$
+https://berlin.mofa.go.ug/profiles/*.js?
+https://berlin.mofa.go.ug/profiles/*.gif
+https://berlin.mofa.go.ug/profiles/*.jpg
+https://berlin.mofa.go.ug/profiles/*.jpeg
+https://berlin.mofa.go.ug/profiles/*.png
+https://berlin.mofa.go.ug/profiles/*.svg
+https://berlin.mofa.go.ug/core/
+https://berlin.mofa.go.ug/profiles/
+https://berlin.mofa.go.ug/README.md
+https://berlin.mofa.go.ug/composer/Metapackage/README.txt
+https://berlin.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://berlin.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://berlin.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://berlin.mofa.go.ug/composer/Template/README.txt
+https://berlin.mofa.go.ug/modules/README.txt
+https://berlin.mofa.go.ug/sites/README.txt
+https://berlin.mofa.go.ug/themes/README.txt
+https://berlin.mofa.go.ug/web.config
+https://berlin.mofa.go.ug/admin/
+https://berlin.mofa.go.ug/comment/reply/
+https://berlin.mofa.go.ug/filter/tips
+https://berlin.mofa.go.ug/node/add/
+https://berlin.mofa.go.ug/search/
+https://berlin.mofa.go.ug/user/register
+https://berlin.mofa.go.ug/user/password
+https://berlin.mofa.go.ug/user/login
+https://berlin.mofa.go.ug/user/logout
+https://berlin.mofa.go.ug/media/oembed
+https://berlin.mofa.go.ug/*/media/oembed
+https://berlin.mofa.go.ug/index.php/admin/
+https://berlin.mofa.go.ug/index.php/comment/reply/
+https://berlin.mofa.go.ug/index.php/filter/tips
+https://berlin.mofa.go.ug/index.php/node/add/
+https://berlin.mofa.go.ug/index.php/search/
+https://berlin.mofa.go.ug/index.php/user/password
+https://berlin.mofa.go.ug/index.php/user/register
+https://berlin.mofa.go.ug/index.php/user/login
+https://berlin.mofa.go.ug/index.php/user/logout
+https://berlin.mofa.go.ug/index.php/media/oembed
+https://berlin.mofa.go.ug/index.php/*/media/oembed
+https://berlin.mofa.go.ug
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.2.9
+https://berlin.mofa.go.ug/index.php/
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/core/assets/vendor/jquery/jquery.js?v=3.7.1
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/core/misc/drupal.init.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+https://berlin.mofa.go.ug/index.php/search/node
+[url] - [code-200] - https://berlin.mofa.go.ug/core/misc/drupal.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/extlink/js/extlink.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.2.9
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+https://berlin.mofa.go.ug/search/node
+[url] - [code-200] - https://berlin.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://berlin.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.js?v=10.2.9

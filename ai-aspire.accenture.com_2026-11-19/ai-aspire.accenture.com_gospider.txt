@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=d113b42c-8077-43b3-8735-33a808f4d0c0&response_type=id_token&redirect_uri=https%3A%2F%2Fai-aspire.accenture.com%2Faspire%2F_api%2Flogin%2Fsso&response_mode=form_post&scope=openid+email+profile&state=Lw%3D%3D&nonce=0e14d70cf2d94be2d06cc64063364fdd20d56b0871546c1aa7956cffaccddf27
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

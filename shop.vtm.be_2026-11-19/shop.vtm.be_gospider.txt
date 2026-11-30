@@ -1,0 +1,99 @@
+https://shop.vtm.be/
+https://shop.vtm.be/products/account
+https://shop.vtm.be/products/orders
+https://shop.vtm.be/products/checkout
+https://shop.vtm.be/*/products/account
+https://shop.vtm.be/*/products/orders
+https://shop.vtm.be/*/products/checkout
+https://shop.vtm.be/collections/account
+https://shop.vtm.be/collections/orders
+https://shop.vtm.be/collections/checkout
+https://shop.vtm.be/*/collections/account
+https://shop.vtm.be/*/collections/orders
+https://shop.vtm.be/*/collections/checkout
+https://shop.vtm.be/pages/checkout
+https://shop.vtm.be/*/pages/checkout
+https://shop.vtm.be/blogs/*account
+https://shop.vtm.be/blogs/*orders
+https://shop.vtm.be/blogs/*checkout
+https://shop.vtm.be/*/blogs/*account
+https://shop.vtm.be/*/blogs/*orders
+https://shop.vtm.be/*/blogs/*checkout
+https://shop.vtm.be/admin
+https://shop.vtm.be/cart/
+https://shop.vtm.be/*/cart/
+https://shop.vtm.be/checkout
+https://shop.vtm.be/*/checkout
+https://shop.vtm.be/checkouts/
+https://shop.vtm.be/*/checkouts/
+https://shop.vtm.be/orders
+https://shop.vtm.be/*/orders
+https://shop.vtm.be/account/login
+https://shop.vtm.be/*/account/login
+https://shop.vtm.be/account
+https://shop.vtm.be/*/account
+https://shop.vtm.be/103937573209
+https://shop.vtm.be/cdn/wpm/*.js
+https://shop.vtm.be/services
+https://shop.vtm.be/sf_*
+https://shop.vtm.be/.well-known/shopify/monorail
+https://shop.vtm.be/cart.js
+https://shop.vtm.be/*/cart.js
+https://shop.vtm.be/recommendations/products
+https://shop.vtm.be/*/recommendations/products
+https://shop.vtm.be/collections/*sort_by*
+https://shop.vtm.be/*/collections/*sort_by*
+https://shop.vtm.be/collections/*+*
+https://shop.vtm.be/collections/*%2B*
+https://shop.vtm.be/collections/*%2b*
+https://shop.vtm.be/*/collections/*+*
+https://shop.vtm.be/*/collections/*%2B*
+https://shop.vtm.be/*/collections/*%2b*
+https://shop.vtm.be/collections/*filter*&*filter*
+https://shop.vtm.be/*/collections/*filter*&*filter*
+https://shop.vtm.be/blogs/*+*
+https://shop.vtm.be/blogs/*%2B*
+https://shop.vtm.be/blogs/*%2b*
+https://shop.vtm.be/*/blogs/*+*
+https://shop.vtm.be/*/blogs/*%2B*
+https://shop.vtm.be/*/blogs/*%2b*
+https://shop.vtm.be/*?*ls=*&ls=*
+https://shop.vtm.be/*?*ls%3*ls%3*
+https://shop.vtm.be/*?*oseid=*
+https://shop.vtm.be/*?*preview_theme_id=*
+https://shop.vtm.be/*?*preview_script_id=*
+https://shop.vtm.be/products/
+https://shop.vtm.be/*/products/
+https://shop.vtm.be/collections/
+https://shop.vtm.be/*/collections/
+https://shop.vtm.be/pages/
+https://shop.vtm.be/*/pages/
+https://shop.vtm.be/blogs/
+https://shop.vtm.be/*/blogs/
+https://shop.vtm.be/.well-known/ucp
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://shop.vtm.be/checkouts/internal/preloads.js?locale=nl-BE
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.nl.esm.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/nf-sso.js?v=16110255977580173361793608124
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/vendor.js?v=171999034329291802321782712202
+https://shop.vtm.be/products/vertel-eens-bomma
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/theme.js?v=49833631371821815251793193765
+[url] - [code-200] - https://myprivacy-static.dpgmedia.net/consent.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/localization.js?v=165830939209485909551778064632
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/nf-sso.min.js?v=16110255977580173361793608124
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/main.js?v=20674947452351374361793608122
+https://shop.vtm.be/cart
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/cart-store.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/cart-drawer.js
+https://shop.vtm.be/cart/add
+[url] - [code-200] - https://shop.vtm.be/cdn/shop/t/2/assets/cart-toast.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.CgMnwayY.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.BP0P6gRk.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.-4NYCmO6.js
+[url] - [code-200] - https://shop.vtm.be/cdn/shopifycloud/checkout-web/assets/c1/55432860-legacy.As5cojDL.js

@@ -1,0 +1,88 @@
+https://kassa.prismanote.com
+[aws-s3] - prismanotetest.s3.amazonaws.com
+[aws-s3] - prismanote.s3.amazonaws.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/locale/en-gb.js
+https://kassa.prismanote.com/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-annotation/0.5.7/chartjs-plugin-annotation.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/locale/de.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/locale/nl.js
+[url] - [code-200] - https://unpkg.com/sweetalert@2.1.2/dist/sweetalert.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/signature_pad@2.3.2/dist/signature_pad.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-sanitize@1.6.1/angular-sanitize.js
+[url] - [code-200] - https://cdn.jsdelivr.net/gh/SheetJS/js-codepage/dist/cputils.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/locale/es.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-sanitize@1.6.1/angular-sanitize.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/filters.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/lodash@4.17.10/lodash.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/toastr-options.js
+[url] - [code-200] - https://static.filestackapi.com/v3/filestack.js
+https://kassa.prismanote.com/manifest.webmanifest
+[url] - [code-200] - https://cdn.jsdelivr.net/jquery/2.1.4/jquery.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/js2zpl.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/moment@2.8.2/min/moment.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-cookies@1.6.1/angular-cookies.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-ui-bootstrap@2.4.0/dist/ui-bootstrap-tpls.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-animate@1.6.1/angular-animate.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/signature_pad@2.3.2/dist/signature_pad.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-touch@1.6.1/angular-touch.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/highcharts@9.0.1/modules/exporting.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.0.0/crypto-js.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/locale/fr.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/disable-scroll.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-touch@1.6.1/angular-touch.js
+[url] - [code-200] - https://unpkg.com/dexie@2.0.4/dist/dexie.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-annotation/0.5.7/chartjs-plugin-annotation.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-cookies@1.6.1/angular-cookies.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular@1.6.1/angular.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/socket.io/2.2.0/socket.io.slim.js
+[url] - [code-200] - https://cdn.jsdelivr.net/angular.ui-router/1.0.1/angular-ui-router.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/bootstrap-notify.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/JsonToCsv.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/zoho-chat.js
+
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/bootstrap-tour.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/directives.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts.min.js
+[url] - [code-200] - https://unpkg.com/libphonenumber-js@1.9.2/bundle/libphonenumber-min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/libs.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/moment.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.0.0/crypto-js.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/pn2escpos.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/highcharts@9.0.1/highcharts.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular-animate@1.6.1/angular-animate.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/services.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/jquery/2.1.4/jquery.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/bootstrap-notify.js
+[url] - [code-200] - https://cdn.jsdelivr.net/angular.ui-router/1.0.1/angular-ui-router.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/lodash@4.17.10/lodash.js
+https://kassa.prismanote.com/text/javascript
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/angular@1.6.1/angular.js
+https://kassa.prismanote.com/inc/scripts/text/javascript
+[url] - [code-200] - https://kassa.prismanote.com/inc/libs.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bluebird/3.3.5/bluebird.min.js
+[url] - [code-200] - https://kassa.prismanote.com/inc/scripts/common-grape.js
+https://kassa.prismanote.com/inc/text/css
+https://kassa.prismanote.com/inc/text/javascript
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bluebird/3.3.5/bluebird.js
+[url] - [code-200] - https://diffuser-cdn.app-us1.com/diffuser/diffuser.js
+https://kassa.prismanote.com/inc/scripts/sha384-02icBwcoftjtOXiGInO5AGxT8rHHdAZPN5wk822r/erpFrZaCdZvqTOgIwMStoBf
+https://kassa.prismanote.com/text/css
+https://kassa.prismanote.com/inc/sha384-nf7JuW1vIuAuaVY1Pk97qp1C9OCg8xb7jYnuQnVK/T3FeN1Sw3bjZi159R2EF5v/
+[url] - [code-200] - https://www.google-analytics.com/analytics.js
+https://kassa.prismanote.com/inc/scripts/sha384-8gBf6Y4YYq7Jx97PIqmTwLPin4hxIzQw5aDmUg/DDhul9fFpbbLcLh3nTIIDJKhx
+https://kassa.prismanote.com/sha384-u4vVudBaVphJuXJ5BskWwV2AvgqjVmlTn09LZ2TAABA7UBHbGTp88ZK0/ZHkyAnX
+https://kassa.prismanote.com/inc/sha384-02icBwcoftjtOXiGInO5AGxT8rHHdAZPN5wk822r/erpFrZaCdZvqTOgIwMStoBf
+https://kassa.prismanote.com/inc/scripts/sha384-u4vVudBaVphJuXJ5BskWwV2AvgqjVmlTn09LZ2TAABA7UBHbGTp88ZK0/ZHkyAnX
+https://kassa.prismanote.com/inc/sha384-8gBf6Y4YYq7Jx97PIqmTwLPin4hxIzQw5aDmUg/DDhul9fFpbbLcLh3nTIIDJKhx
+https://kassa.prismanote.com/inc/scripts/text/css
+https://kassa.prismanote.com/sha384-02icBwcoftjtOXiGInO5AGxT8rHHdAZPN5wk822r/erpFrZaCdZvqTOgIwMStoBf
+https://kassa.prismanote.com/inc/sha384-u4vVudBaVphJuXJ5BskWwV2AvgqjVmlTn09LZ2TAABA7UBHbGTp88ZK0/ZHkyAnX
+https://kassa.prismanote.com/sha384-0DrKBsfUuJe/vqjia1HviapRn4mR1BYfCpQ9gT7qjSKu8TrzTe2tlbK3cI9i9EwV
+https://kassa.prismanote.com/sha384-nf7JuW1vIuAuaVY1Pk97qp1C9OCg8xb7jYnuQnVK/T3FeN1Sw3bjZi159R2EF5v/
+https://kassa.prismanote.com/inc/sha384-0DrKBsfUuJe/vqjia1HviapRn4mR1BYfCpQ9gT7qjSKu8TrzTe2tlbK3cI9i9EwV
+https://kassa.prismanote.com/sha384-8gBf6Y4YYq7Jx97PIqmTwLPin4hxIzQw5aDmUg/DDhul9fFpbbLcLh3nTIIDJKhx
+https://kassa.prismanote.com/inc/scripts/sha384-0DrKBsfUuJe/vqjia1HviapRn4mR1BYfCpQ9gT7qjSKu8TrzTe2tlbK3cI9i9EwV

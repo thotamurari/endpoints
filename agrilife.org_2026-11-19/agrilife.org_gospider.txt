@@ -1,0 +1,33 @@
+https://agrilife.org
+https://agrilife.org/wp-admin/
+https://agrilife.org/wp-login.php
+https://signon.agnet.tamu.edu/cas/login?service=https%3A%2F%2Fagrilife.org%2Fwp-login.php
+https://signon.agnet.tamu.edu/cas/login?service=https%3A%2F%2Fagrilife.org%2Fwp-login.php%3Fredirect_to%3Dhttps%253A%252F%252Fagrilife.org%252Fwp-admin%252F
+https://agrilife.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fagrilife.org%2F
+https://agrilife.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fagrilife.org%2F&format=xml
+https://agrilife.org/agency/extension-home/
+https://agrilife.org/wp-json/wp/v2/pages/6
+[url] - [code-200] - https://agrilife.org/wp-content/plugins/stop-user-enumeration/frontend/js/frontend.js?ver=1.7.10
+[url] - [code-200] - https://agrilife.org/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js?ver=11.3.0
+https://agrilife.org/feed/
+https://agrilife.org/agency/tvmdl-home/
+https://agrilife.org/
+https://agrilife.org/xmlrpc.php?rsd
+https://agrilife.org/wp-json/
+https://agrilife.org/agency/research-home/
+[url] - [code-200] - https://agrilife.org/wp-content/plugins/duracelltomi-google-tag-manager/build/gtm4wp-form-move-tracker.js?ver=2.1.1
+[url] - [code-200] - https://agrilife.org/wp-content/themes/agriflex4/js/public.min.js?ver=1774504247
+https://agrilife.org/agency/tfs-home/
+https://agrilife.org/agency/college-home/
+[url] - [code-200] - https://agrilife.org/wp-content/themes/genesis/lib/js/skip-links.min.js?ver=3.6.2
+[url] - [code-200] - https://agrilife.org/wp-content/themes/agriflex4/js/foundation.concat.js?ver=1774504247
+[url] - [code-200] - https://agrilife.org/wp-content/themes/genesis/lib/js/skip-links.js?ver=3.6.2
+[url] - [code-200] - https://agrilife.org/wp-includes/js/jquery/jquery-migrate.js?ver=1.4.1
+[url] - [code-200] - https://agrilife.org/wp-content/plugins/duracelltomi-google-tag-manager/build/gtm4wp-client-device-data.js?ver=2.1.1
+[url] - [code-200] - https://agrilife.org/wp-content/plugins/genesis-blocks/dist/assets/js/dismiss.js?ver=1787393236
+[url] - [code-200] - https://agrilife.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1
+[url] - [code-200] - https://agrilife.org/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.js?ver=11.3.0
+[url] - [code-200] - https://agrilife.org/wp-includes/js/jquery/jquery.js?ver=1.12.4
+
+[url] - [code-200] - https://signon.agnet.tamu.edu/cas/js/cas-cd46228f2a9b608731f0c9dacfb9758c.js
+[url] - [code-200] - https://signon.agnet.tamu.edu/cas/themes/cas6classic/js/cas-a95cd382ad0844de4d77038c55c197ae.js

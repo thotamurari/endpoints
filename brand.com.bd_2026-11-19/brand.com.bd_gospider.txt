@@ -1,0 +1,67 @@
+https://brand.com.bd
+https://brand.com.bd/wp-content/uploads/wc-logs/
+https://brand.com.bd/wp-content/uploads/woocommerce_transient_files/
+https://brand.com.bd/wp-content/uploads/woocommerce_uploads/
+https://brand.com.bd/*?add-to-cart=
+https://brand.com.bd/*?*add-to-cart=
+https://brand.com.bd/wp-admin/
+https://brand.com.bd/wp-admin/admin-ajax.php
+https://brand.com.bd/feed/
+[url] - [code-200] - https://brand.com.bd/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+https://brand.com.bd/comments/feed/
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-content/themes/brand-com-bd/assets/js/navigation.js?ver=3.47.0
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://brand.com.bd/letstart
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+https://brand.com.bd/login/
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://brand.com.bd/xmlrpc.php?rsd
+[url] - [code-200] - https://brand.com.bd/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+https://brand.com.bd/
+https://brand.com.bd/brand-admin/?redirect_to=https%3A%2F%2Fbrand.com.bd%2Fwp-admin%2F&reauth=1
+https://brand.com.bd/letstart/
+https://brand.com.bd/home/
+[url] - [code-200] - https://brand.com.bd/wp-admin/js/user-profile.min.js?ver=7.1.5
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+https://brand.com.bd/wp-json/
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+https://brand.com.bd/wp-login.php?action=lostpassword
+[url] - [code-200] - https://brand.com.bd/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/wp-util.min.js?ver=7.1.5
+[url] - [code-200] - https://brand.com.bd/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - https://brand.com.bd/wp-includes/js/wp-tooltip.js?ver=7.1.5
+[url] - [code-200] - https://brand.com.bd/wp-admin/js/password-strength-meter.js?ver=7.1.5
+https://brand.com.bd/brand-admin/
+https://brand.com.bd/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrand.com.bd%2Flogin%2F&format=xml
+https://brand.com.bd/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrand.com.bd%2Flogin%2F
+https://brand.com.bd/wp-json/wp/v2/pages/38
+https://brand.com.bd/my-account/lost-password/
+https://brand.com.bd/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrand.com.bd%2Fhome%2F
+https://brand.com.bd/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrand.com.bd%2Fhome%2F&format=xml
+https://brand.com.bd/wp-json/wp/v2/pages/11

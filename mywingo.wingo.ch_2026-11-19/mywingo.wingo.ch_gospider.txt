@@ -1,0 +1,16 @@
+https://mywingo.wingo.ch/$
+https://mywingo.wingo.ch/eCare/de/users/sign_in
+https://mywingo.wingo.ch/eCare/fr/users/sign_in
+https://mywingo.wingo.ch/eCare/it/users/sign_in
+https://mywingo.wingo.ch/
+https://mywingo.wingo.ch/wingo_app_redirect?locale=de
+[url] - [code-200] - https://mywingo.wingo.ch/assets/sessions/new-c50ab529bd44d579231e2711907787f4c9aea56e818c2f0706e8af664c9fbeb6.js
+https://mywingo.wingo.ch/eCare/de/users/password/new
+https://mywingo.wingo.ch/assets/wingo/favicon/manifest-0e1c30c1f102fcc66218e823b8fe89f3fe49547095b879a4f5c76868e623f223.json
+https://mywingo.wingo.ch/wingo_app_redirect?locale=fr
+https://mywingo.wingo.ch/wingo_app_redirect?locale=it
+[url] - [code-200] - https://pay.datatrans.com/upp/payment/js/datatrans-2.0.0.min.js
+[url] - [code-200] - https://mywingo.wingo.ch/assets/application-6dab887a8d49069b088663dc7b26bfd62556e583720c049870ee6ebf640ed04f.js
+https://mywingo.wingo.ch/eCare/it/users/password/new
+[url] - [code-200] - https://pay.datatrans.com/upp/payment/js/datatrans-2.0.0.js
+https://mywingo.wingo.ch/eCare/fr/users/password/new

@@ -1,0 +1,38 @@
+https://arztsoftware.medatixx.de/
+https://arztsoftware.medatixx.de/t3lib/
+https://arztsoftware.medatixx.de/typo3/
+https://arztsoftware.medatixx.de/typo3conf/
+https://arztsoftware.medatixx.de/typo3conf/ext/
+https://arztsoftware.medatixx.de/typo3temp/
+https://arztsoftware.medatixx.de/*?id=*               #%20non-realurl%20URLs
+https://arztsoftware.medatixx.de/%2AcHash%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20no%20cHash
+https://arztsoftware.medatixx.de/%2Atx_powermail_pi1%20%20%20%20#%20no%20powermail%20thanks%20pages
+https://arztsoftware.medatixx.de/%2Atx_form_formframework%20%20%20%20#%20no%20forms
+https://arztsoftware.medatixx.de/start
+[url] - [code-200] - https://arztsoftware.medatixx.de/_assets/e8c90b9983c1cf95dcc0174e76f0c198/JavaScript/cookie_consent.js?1713862925
+https://arztsoftware.medatixx.de/praxissoftware-loesungen
+https://arztsoftware.medatixx.de/zusatzloesungen/xonvid
+[url] - [code-200] - https://arztsoftware.medatixx.de/typo3temp/assets/compressed/3a1a87238308a043f3614a8d4aac864c-96bc47e464e9686085e0fd4c16c38b8b.js?1795024966
+
+https://arztsoftware.medatixx.de/kontakt
+[url] - [code-200] - https://arztsoftware.medatixx.de/typo3temp/assets/compressed/mail-1437bc45d5f3de7bdd5a2d017ecd1094.js?1795024900
+https://arztsoftware.medatixx.de/software/xisynet
+https://arztsoftware.medatixx.de/zusatzloesungen/xarchiv
+https://arztsoftware.medatixx.de/praxissoftware/zusatzloesungen/xpanel
+https://arztsoftware.medatixx.de/impressum
+https://arztsoftware.medatixx.de/praxissoftware/zusatzloesungen/praxis-patienten-kommunikation
+https://arztsoftware.medatixx.de/kundenservice/xconcept
+https://arztsoftware.medatixx.de/kundenservice/xisynet
+https://arztsoftware.medatixx.de/faq
+https://arztsoftware.medatixx.de/software/el
+https://arztsoftware.medatixx.de/software/xconcept
+https://arztsoftware.medatixx.de/kundenservice/kundennummer
+https://arztsoftware.medatixx.de/zusatzloesungen/xwebtermin
+[url] - [code-200] - https://arztsoftware.medatixx.de/typo3temp/assets/js/59cb7c5e3fccb968fb36c2e97ef8bf95.js?1795024899
+[url] - [code-200] - https://arztsoftware.medatixx.de/typo3temp/assets/compressed/scripts.min-ee02c508eb3b9076db86bf945f3675bb.js?1795024966
+https://arztsoftware.medatixx.de/zusatzloesungen/ximpfen
+https://arztsoftware.medatixx.de/kundenservice
+https://arztsoftware.medatixx.de/software/xcomfort
+https://arztsoftware.medatixx.de/datenschutz
+https://arztsoftware.medatixx.de/kundenservice/medatixx-1
+https://arztsoftware.medatixx.de/kundenservice/xcomfort

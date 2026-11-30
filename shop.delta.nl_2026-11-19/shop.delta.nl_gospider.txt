@@ -1,0 +1,99 @@
+https://shop.delta.nl/*/modules/*.css
+https://shop.delta.nl/*/modules/*.js
+https://shop.delta.nl/*/modules/*.png
+https://shop.delta.nl/*/modules/*.jpg
+https://shop.delta.nl/*/modules/*.gif
+https://shop.delta.nl/*/modules/*.svg
+https://shop.delta.nl/*/modules/*.webp
+https://shop.delta.nl/js/jquery/*
+https://shop.delta.nl/*?order=
+https://shop.delta.nl/*?tag=
+https://shop.delta.nl/*?id_currency=
+https://shop.delta.nl/*?search_query=
+https://shop.delta.nl/*?back=
+https://shop.delta.nl/*?n=
+https://shop.delta.nl/*&order=
+https://shop.delta.nl/*&tag=
+https://shop.delta.nl/*&id_currency=
+https://shop.delta.nl/*&search_query=
+https://shop.delta.nl/*&back=
+https://shop.delta.nl/*&n=
+https://shop.delta.nl/*controller=addresses
+https://shop.delta.nl/*controller=address
+https://shop.delta.nl/*controller=authentication
+https://shop.delta.nl/*controller=cart
+https://shop.delta.nl/*controller=discount
+https://shop.delta.nl/*controller=footer
+https://shop.delta.nl/*controller=get-file
+https://shop.delta.nl/*controller=header
+https://shop.delta.nl/*controller=history
+https://shop.delta.nl/*controller=identity
+https://shop.delta.nl/*controller=images.inc
+https://shop.delta.nl/*controller=init
+https://shop.delta.nl/*controller=my-account
+https://shop.delta.nl/*controller=order
+https://shop.delta.nl/*controller=order-slip
+https://shop.delta.nl/*controller=order-detail
+https://shop.delta.nl/*controller=order-follow
+https://shop.delta.nl/*controller=order-return
+https://shop.delta.nl/*controller=order-confirmation
+https://shop.delta.nl/*controller=pagination
+https://shop.delta.nl/*controller=password
+https://shop.delta.nl/*controller=pdf-invoice
+https://shop.delta.nl/*controller=pdf-order-return
+https://shop.delta.nl/*controller=pdf-order-slip
+https://shop.delta.nl/*controller=product-sort
+https://shop.delta.nl/*controller=registration
+https://shop.delta.nl/*controller=search
+https://shop.delta.nl/*controller=statistics
+https://shop.delta.nl/*controller=attachment
+https://shop.delta.nl/*controller=guest-tracking
+https://shop.delta.nl/app/
+https://shop.delta.nl/cache/
+https://shop.delta.nl/classes/
+https://shop.delta.nl/config/
+https://shop.delta.nl/controllers/
+https://shop.delta.nl/download/
+https://shop.delta.nl/js/
+https://shop.delta.nl/localization/
+https://shop.delta.nl/log/
+https://shop.delta.nl/mails/
+https://shop.delta.nl/modules/
+https://shop.delta.nl/override/
+https://shop.delta.nl/pdf/
+https://shop.delta.nl/src/
+https://shop.delta.nl/tools/
+https://shop.delta.nl/translations/
+https://shop.delta.nl/upload/
+https://shop.delta.nl/var/
+https://shop.delta.nl/vendor/
+https://shop.delta.nl/webservice/
+https://shop.delta.nl/address
+https://shop.delta.nl/addresses
+https://shop.delta.nl/cart
+https://shop.delta.nl/discount
+https://shop.delta.nl/guest-tracking
+https://shop.delta.nl/identity
+https://shop.delta.nl/my-account
+https://shop.delta.nl/order
+https://shop.delta.nl/order-confirmation
+https://shop.delta.nl/order-follow
+https://shop.delta.nl/credit-slip
+https://shop.delta.nl/search
+https://shop.delta.nl/checkout
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/parsley-i18n/nl.extra.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/parsley.min.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/checkout.js?v=1794581023
+[url] - [code-200] - https://shop.delta.nl/modules/rcpgtagmanager/views/js/hook/trackingClient.bundle.js?v=4.4.4
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/parsley-i18n/nl.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/jq-datepicker/jquery-ui.min.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/jq-datepicker/i18n-nl.js
+
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/jquery.min.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/analytics.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/iban.js
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/libs.js
+https://shop.delta.nl/search?s=0
+[url] - [code-200] - https://shop.delta.nl/modules/cmncheckitout/views/js/scripts.js
+https://shop.delta.nl/deltadeals/23-telefoon-aanbod-delta
+[url] - [code-200] - https://shop.delta.nl/themes/delta/assets/cache/bottom-827c0844.js

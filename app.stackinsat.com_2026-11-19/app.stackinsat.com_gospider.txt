@@ -1,0 +1,14 @@
+https://app.stackinsat.com
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/container-query-polyfill@1/dist/container-query-polyfill.modern.js
+[url] - [code-200] - https://cdn.checkout.com/js/framesv2.min.js
+https://app.stackinsat.com/manifest.webmanifest
+https://app.stackinsat.com/
+[url] - [code-200] - https://app.stackinsat.com/runtime.5b3e6a35bf1c02ae.js
+[url] - [code-200] - https://app.stackinsat.com/polyfills.1917285b25cf55d0.js
+[url] - [code-200] - https://app.stackinsat.com/scripts.e9ed3e7886fb7b9f.js
+
+[url] - [code-200] - https://app.stackinsat.com/main.53e0d178e2a4ea24.js
+https://app.stackinsat.com/text/xml
+https://app.stackinsat.com/text/plain
+https://app.stackinsat.com/application/x-www-form-urlencoded
+https://app.stackinsat.com/text/html

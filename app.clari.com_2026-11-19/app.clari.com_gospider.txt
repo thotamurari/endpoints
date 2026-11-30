@@ -1,0 +1,17 @@
+https://app.clari.com
+[url] - [code-200] - https://app.clari.com/static/runtime.3a9fe8126894083a3445.js
+[url] - [code-200] - https://cdn.pubnub.com/sdk/javascript/pubnub.4.21.6.min.js
+[url] - [code-200] - https://app.clari.com/static/app.776b773d61474ff910cc.js
+[url] - [code-200] - https://cdn.pubnub.com/sdk/javascript/pubnub.4.21.6.js
+
+https://app.clari.com/GrooveApp
+https://app.clari.com/WorkspaceSettingsApp
+https://app.clari.com/WingmanApp
+https://app.clari.com/static/
+[url] - [code-200] - https://dev.copilot.clari.com/remoteEntry.js
+https://app.clari.com/PersonalSettingsApp
+[url] - [code-200] - https://copilot.clari.com/remoteEntry.js
+[url] - [code-200] - https://app.dev.groove.clari.com/grooveRemoteEntry.js
+[url] - [code-200] - https://groove.clari.com/grooveRemoteEntry.js
+[url] - [code-200] - https://dev1.copilot.clari.com/remoteEntry.js
+[url] - [code-200] - https://app.dev.groove.clari.com/review/dev/grooveRemoteEntry.js

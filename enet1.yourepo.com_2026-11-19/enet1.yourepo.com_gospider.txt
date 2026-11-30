@@ -1,0 +1,10 @@
+https://enet1.yourepo.com/
+https://enet1.yourepo.com/.well-known/
+https://enet1.yourepo.com/Release
+https://enet1.yourepo.com/cgi-bin
+https://enet1.yourepo.com/payment_endpoint
+https://enet1.yourepo.com/*.inc$
+https://enet1.yourepo.com/*.cgi
+https://enet1.yourepo.com/*.bz2$
+https://enet1.yourepo.com/*.deb$
+https://enet1.yourepo.com

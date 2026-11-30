@@ -1,0 +1,90 @@
+https://sanity.io/
+https://sanity.io/.well-known/
+https://sanity.io/debug
+https://sanity.io/styleguide
+https://sanity.io/manage
+https://sanity.io/showcase
+https://sanity.io/api/preview
+https://sanity.io/v2-docs
+https://sanity.io/*.json*
+https://sanity.io/collections/vendors?q=*
+https://www.sanity.io/
+https://www.sanity.io/manage
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/unk2JiNa_FrH9ybVuggc6/_ssgManifest.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/main-0029ec2b7dc5a369.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage-8c6fd9cadae1d820.js
+
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/framework-d0d34d6074e66766.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/webpack-c349ba1aced0cd5f.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/unk2JiNa_FrH9ybVuggc6/_buildManifest.js
+[url] - [code-200] - https://cmp.osano.com/16CLWDTCcnYWI2HHP/e53d2bde-32d5-45a1-ab1a-16b98951bfe3/osano.js
+https://www.sanity.io/manage/activity
+https://sanity.io/static/chunks/
+https://www.sanity.io/manage-assets/_next/static/chunks/static/chunks/
+https://www.sanity.io/manage-assets/_next/
+[url] - [code-200] - https://vercel.live/_next-live/feedback/feedback.js
+https://sanity.io/manage-assets/_next/
+https://www.sanity.io/manage/personal/projects
+https://www.sanity.io/manage/personal/account-settings
+https://www.sanity.io/organizations/personal
+https://www.sanity.io/manage/create-new-team
+https://www.sanity.io/organizations/personal/:tabId*
+https://www.sanity.io/manage/org/[[...subPath]]
+https://www.sanity.io/manage/entry
+https://www.sanity.io/account/settings
+https://www.sanity.io/_favicon/:path*
+https://www.sanity.io/manage/last-active
+https://www.sanity.io/manage/claim/[claimToken]
+https://www.sanity.io/manage/personal
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/activity-ceac94bc134defd9.js
+https://www.sanity.io/manage/personal/[tabId]
+https://www.sanity.io/manage/personal/[tabId]/[headingId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/api/webhooks/new
+https://www.sanity.io/manage/project/[projectId]
+https://www.sanity.io/manage/project/[projectId]/studio
+https://www.sanity.io/manage/webhooks/share
+https://www.sanity.io/manage/project/[projectId]/[...subPath]
+https://www.sanity.io/organizations/[orgId]/blueprints/[stackId]
+https://www.sanity.io/manage/tree-test
+https://www.sanity.io/organizations/[orgId]/api/functions/[functionId]
+https://www.sanity.io/user/invite/unknown/[inviteId]
+https://www.sanity.io/manage/personal/project/[projectId]/[...subPath]
+https://www.sanity.io/organizations/[orgId]
+https://www.sanity.io/manage/project/[projectId]/request-edit-access
+https://sanity.io/manage/personal/projects
+https://www.sanity.io/manage/personal/project/[projectId]
+https://www.sanity.io/user/invite/project/[inviteId]
+https://www.sanity.io/organizations/[orgId]/arrears-upgrade
+https://www.sanity.io/organizations/[orgId]/blueprints/[stackId]/operations/[operationId]
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/create-new-team-3ebd7eee6e374bc9.js
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/api/functions
+https://www.sanity.io/user/invite/organization/[inviteId]
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/personal-42ea0da3d69dd90e.js
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/blueprints/[stackId]/operations/[operationId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/api/functions/[functionId]
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/personal/%5BtabId%5D/%5BheadingId%5D-cc67396e85bdaf22.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/entry-21da0b379c0d596a.js
+https://www.sanity.io/organizations/[orgId]/settings/saml/[providerId]/configure
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/personal/account-settings-0fd825742f85ec82.js
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/[tabId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/[tabId]/[headingId]
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/last-active-68631d7084d3a8b5.js
+https://www.sanity.io/manage/personal/:tabId*
+https://www.sanity.io/organizations/[orgId]/settings/caps
+https://www.sanity.io/organizations/[orgId]/[tabId]/[headingId]
+https://www.sanity.io/organizations/[orgId]/api/functions/[functionId]/runs/[runId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/api
+https://sanity.io/_favicon/:path*
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/org/%5B%5B...subPath%5D%5D-7c82e6ffa2e5a0d4.js
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/api/webhooks/[webhookId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/blueprints/[stackId]
+https://www.sanity.io/organizations/[orgId]/project/[projectId]/api/functions/[functionId]/runs/[runId]
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/organizations/%5BorgId%5D/project/%5BprojectId%5D/api/webhooks/new-19447952a03dbe29.js
+https://www.sanity.io/organizations/[orgId]/[tabId]
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/project/%5BprojectId%5D/request-edit-access-67752015d1786df4.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/4521-3201f45828169c38.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/user/invite/unknown/%5BinviteId%5D-f12222e30e27c006.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/project/%5BprojectId%5D/%5B...subPath%5D-d436bdfd2d122f37.js
+[url] - [code-200] - https://www.sanity.io/manage-assets/_next/static/chunks/pages/manage/personal/%5BtabId%5D-0a21a67882cc08a3.js

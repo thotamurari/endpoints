@@ -1,0 +1,14 @@
+https://my.typo3.org
+[url] - [code-200] - https://app.usercentrics.eu/latest/main.js
+https://my.typo3.org/
+[url] - [code-200] - https://my.typo3.org/build/app.50a4d4a2.js
+[url] - [code-200] - https://my.typo3.org/build/226.e3d3d226.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/webcomponents-loader.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/typo3-universe.js
+https://my.typo3.org/faq/
+[url] - [code-200] - https://my.typo3.org/bundles/template/app.5c574c07.js
+[url] - [code-200] - https://my.typo3.org/build/runtime.41fefee1.js
+https://my.typo3.org/contract-withdrawal/
+
+https://login.typo3.com/realms/TYPO3/protocol/openid-connect/auth?scope=openid%20profile%20roles%20email&state=109abeb675bb77a4f689c790299f5e08&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fmy.typo3.org%2Foauth%2Fcallback&client_id=my-typo3-org
+[url] - [code-200] - https://my.typo3.org/build/342.b1cd4f91.js

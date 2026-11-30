@@ -1,0 +1,16 @@
+https://byteverse-dev.byteprophecy.accenture.com/platform/
+[url] - [code-200] - https://byteverse-dev.byteprophecy.accenture.com/platform/config.js
+
+https://byteverse-dev.byteprophecy.accenture.com/platform/manifest.webmanifest
+https://byteverse-dev.byteprophecy.accenture.com/platform/manifest.json
+https://byteverse-dev.byteprophecy.accenture.com/gen-ai/
+https://byteverse-dev.byteprophecy.accenture.com/platform/api/auth/sign-out?redirect_uri=https://byteverse-dev.byteprophecy.accenture.com/platform
+[url] - [code-200] - https://byteverse-dev.byteprophecy.accenture.com/platform/assets/index-db8f906c.js
+https://byteverse-dev.byteprophecy.accenture.com/keycloak/realms/dataverse/protocol/openid-connect/auth?client_id=dataverse&scope=openid%20email%20profile&response_type=code&redirect_uri=https%3A%2F%2Fbyteverse-dev.byteprophecy.accenture.com%2Fplatform%2Fapi%2Fauth%2Fcallback
+https://byteverse-dev.byteprophecy.accenture.com/gen-ai/manifest.json
+[url] - [code-200] - https://byteverse-dev.byteprophecy.accenture.com/gen-ai/config.js
+[url] - [code-200] - https://byteverse-dev.byteprophecy.accenture.com/gen-ai/assets/index-32be7bb5.js
+https://byteverse-dev.byteprophecy.accenture.com/keycloak/realms/dataverse/broker/oidc/login?client_id=dataverse&tab_id=WQlvbVt_hC0&client_data=eyJydSI6Imh0dHBzOi8vYnl0ZXZlcnNlLWRldi5ieXRlcHJvcGhlY3kuYWNjZW50dXJlLmNvbS9wbGF0Zm9ybS9hcGkvYXV0aC9jYWxsYmFjayIsInJ0IjoiY29kZSJ9&session_code=_HlSLWzXHN3yWXUwlkprzfX9z0oy_DYmpdiRnQ6mbZY
+[url] - [code-200] - https://byteverse-dev.byteprophecy.accenture.com/keycloak/resources/m43em/login/keycloak.v2/js/passwordVisibility.js
+https://byteverse-dev.byteprophecy.accenture.com/platform/api/auth/sign-in?redirectUri=https://byteverse-dev.byteprophecy.accenture.com/gen-ai
+https://byteverse-dev.byteprophecy.accenture.com/platform/api/auth/sign-out?redirect_uri=https://byteverse-dev.byteprophecy.accenture.com/gen-ai

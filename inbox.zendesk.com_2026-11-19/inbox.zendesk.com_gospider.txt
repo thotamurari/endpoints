@@ -1,0 +1,89 @@
+https://inbox.zendesk.com/children
+https://inbox.zendesk.com/groups
+https://inbox.zendesk.com/organizations
+https://inbox.zendesk.com/requests
+https://inbox.zendesk.com/registration
+https://inbox.zendesk.com/plans
+https://inbox.zendesk.com/accounts
+https://inbox.zendesk.com/account
+https://inbox.zendesk.com/proxy
+https://inbox.zendesk.com/rules
+https://inbox.zendesk.com/tags
+https://inbox.zendesk.com/ticket_fields
+https://inbox.zendesk.com/reports
+https://inbox.zendesk.com/search
+https://inbox.zendesk.com/slas
+https://inbox.zendesk.com/integrations
+https://inbox.zendesk.com/users
+https://inbox.zendesk.com/suspended_tickets
+https://inbox.zendesk.com/events
+https://inbox.zendesk.com/console
+https://inbox.zendesk.com/requests/*/satisfaction/
+https://inbox.zendesk.com/hc/activity
+https://inbox.zendesk.com/hc/change_language/
+https://inbox.zendesk.com/hc/communities/public/topics/*?*filter=
+https://inbox.zendesk.com/hc/communities/public/questions$
+https://inbox.zendesk.com/hc/communities/public/questions?*filter=
+https://inbox.zendesk.com/hc/communities/public/questions/unanswered
+https://inbox.zendesk.com/hc/*/signin
+https://inbox.zendesk.com/hc/requests/
+https://inbox.zendesk.com/hc/*/requests/
+https://inbox.zendesk.com/hc/*/requests/new
+https://inbox.zendesk.com/hc/*/search
+https://inbox.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://inbox.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://inbox.zendesk.com/access/normal
+https://inbox.zendesk.com/access/sso_bypass
+https://inbox.zendesk.com/access/unauthenticated
+https://inbox.zendesk.com/theming
+https://inbox.zendesk.com/knowledge
+https://inbox.zendesk.com/access/
+https://inbox.zendesk.com/auth/
+https://inbox.zendesk.com/cdn-cgi/
+https://inbox.zendesk.com/tickets
+https://inbox.zendesk.com
+https://inbox.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fz1legacy.zendesk.com&auth_origin=611218%2Cfalse%2Ctrue&brand_id=611218&locale=1&return_to=https%3A%2F%2Finbox.zendesk.com%2F&theme=hc
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finbox.zendesk.com%2Fusers&role=end_user
+https://inbox.zendesk.com/auth/v3/signin?role=end_user
+https://inbox.zendesk.com/agent/admin/ticket_fields
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finbox.zendesk.com%2Forganizations&role=end_user
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finbox.zendesk.com%2Ftags&role=end_user
+https://zendesk.okta.com/app/zendesk/exkpn0sfnDlibXnoa2p6/sso/saml?RelayState=https%3A%2F%2Finbox.zendesk.com%2Ftickets&brand_id=611218&SAMLRequest=fZFLT8MwEITv%2FRWW707iNH1ZTaqoFVKkghAFDtwsZ0Mj%2FChep7T99aiBSkUC%0Arrszmt1v5ouD0WQPHltnc8qjhC6KwRyl0TtRdmFrH%2BC9AwzkYLRF0S9y2nkr%0AnMQWhZUGUAQlNuXtWqRRInbeBaecpleW%2Fx0SEXxonaWkWuX0bPBsKOV4Mmqm%0ALKt5yjIYczabjlLWTKbJMJPQZDOgpELsoLIYpA05TZN0zDhnfPbIM8ETMUxf%0AKHm%2BfJdGCSXlJWzpLHYG%2FAb8vlXw9LDO6TaEHYo4PnENr1IdoxPYGvAtUs7E%0AUilAjM%2Fn0aJHJPp4X%2Fwmn8fXim%2Bid9JAtbp3ulVHUmrtPpYeZICcBt8BJTfO%0AGxn%2BpsUj3k%2FamjW9VICRrS7r2gMijYuv1J%2FVFYNP%0A
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finbox.zendesk.com%2Frules&role=end_user
+https://z1legacy.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finbox.zendesk.com%2Fsuspended_tickets&role=end_user
+https://inbox.zendesk.com/auth/v3/signin?brand_id=611218&return_to=https%3A%2F%2Finbox.zendesk.com%2Ftheming&role=end_user
+https://inbox.zendesk.com/hc
+https://inbox.zendesk.com/hc/favicon
+https://zendesk.okta.com/app/zendesk/exkpn0sfnDlibXnoa2p6/sso/saml?RelayState=https%3A%2F%2Finbox.zendesk.com%2Freports&brand_id=611218&SAMLRequest=fZFPT8JAEMXvfIrN3rfttoh0Q0saiAkJGgPqwdt2O0jj%2FsGdLQKf3lAl0US9%0AzryXN%2FN7k%2BnBaLIHj62zBeVRQqflYILS6J2ourC1K3jrAAM5GG1R9IuCdt4K%0AJ7FFYaUBFEGJdXW7FGmUiJ13wSmn6TfL%2Fw6JCD60zlKymBf0bPAsHzWZVJua%0AXY9HGRvWyZjlfKhYvWmuapXVaQ6ckgViBwuLQdpQ0DRJR4xzxvMHPhQ8EVn6%0ATMnT5bs0SiipLmEzZ7Ez4Nfg962Cx9WyoNsQdiji%2BMQ1vEh1jE5gG8DXSDkT%0AS6UAMT6fR8sekejjffmbfBJ%2FV3wRvZMGFvN7p1t1JJXW7n3mQQYoaPAdUHLj%0AvJHhb1o84v2kbdimlwowstVV03hApHH5mfqzunLwAQ%3D%3D%0A
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://inbox.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://inbox.zendesk.com/auth/v3/_next/
+https://inbox.zendesk.com/mfa/setup
+https://inbox.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://inbox.zendesk.com/mfa/manage
+https://inbox.zendesk.com/mfa
+https://inbox.zendesk.com/password/forgot
+https://inbox.zendesk.com/_error
+https://inbox.zendesk.com/error
+https://inbox.zendesk.com/password/set
+https://inbox.zendesk.com/tsv
+https://inbox.zendesk.com/signin
+https://inbox.zendesk.com/password/reset
+https://inbox.zendesk.com/application/json
+https://inbox.zendesk.com/register
+https://inbox.zendesk.com/access/token
+https://inbox.zendesk.com/_app
+https://inbox.zendesk.com/sso_bypass
+https://inbox.zendesk.com/static/chunks/
+https://inbox.zendesk.com/mfa/required

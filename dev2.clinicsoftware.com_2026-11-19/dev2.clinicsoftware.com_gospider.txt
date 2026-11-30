@@ -1,0 +1,24 @@
+https://dev2.clinicsoftware.com/business/client_login
+https://accounts.google.com/o/oauth2/auth?response_type=code&access_type=online&client_id=947612522277-c58cp5hnkhsf44so61i8stvmrchtalne.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fdev2.clinicsoftware.com%2Fbusiness%2Fclient_login%2Fgoogle_oauth2callback&state&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&approval_prompt=auto
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/pages/scripts/login-5.js
+
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery-slimscroll/jquery.slimscroll.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery-validation/js/additional-methods.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery-validation/js/additional-methods.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/scripts/app.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/bootstrap-switch/js/bootstrap-switch.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/backstretch/jquery.backstretch.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/scripts/app.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/select2/js/select2.full.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/js.cookie.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery-validation/js/jquery.validate.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/bootstrap/js/bootstrap.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery-validation/js/jquery.validate.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/bootstrap-switch/js/bootstrap-switch.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/backstretch/jquery.backstretch.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery.blockui.min.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/jquery-slimscroll/jquery.slimscroll.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/bootstrap/js/bootstrap.js
+[url] - [code-200] - https://dev2.clinicsoftware.com/static_b/assets/global/plugins/select2/js/select2.full.js
+https://dev2.clinicsoftware.com/static_b/assets/global/plugins/select2/js/i18n/

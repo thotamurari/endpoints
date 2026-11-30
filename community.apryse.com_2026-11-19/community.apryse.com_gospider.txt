@@ -1,0 +1,17 @@
+https://community.apryse.com
+https://community.apryse.com/
+https://community.apryse.com/admin/
+https://community.apryse.com/auth/
+https://community.apryse.com/assets/browser-update*.js
+https://community.apryse.com/email/
+https://community.apryse.com/session
+https://community.apryse.com/user-api-key
+https://community.apryse.com/*?api_key*
+https://community.apryse.com/*?*api_key*
+https://community.apryse.com/badges
+https://community.apryse.com/my
+https://community.apryse.com/search
+https://community.apryse.com/tag/*/l
+https://community.apryse.com/g
+https://community.apryse.com/t/*/*.rss
+https://community.apryse.com/c/*.rss

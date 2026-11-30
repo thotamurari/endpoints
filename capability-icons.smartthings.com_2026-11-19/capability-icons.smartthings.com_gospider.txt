@@ -1,0 +1,13 @@
+https://capability-icons.smartthings.com
+[url] - [code-200] - https://capability-icons.smartthings.com/js/capabilities.js
+
+[url] - [code-200] - https://capability-icons.smartthings.com/js/materialize.min.js
+[url] - [code-200] - https://capability-icons.smartthings.com/mapping.json
+https://capability-icons.smartthings.com/carbonMonoxide/detected
+https://capability-icons.smartthings.com/smoke/detected
+https://capability-icons.smartthings.com/mute/muted
+https://capability-icons.smartthings.com/smoke/clear
+https://capability-icons.smartthings.com/carbonMonoxide/clear
+https://capability-icons.smartthings.com/tamper/clear
+https://capability-icons.smartthings.com/tamper/detected
+https://capability-icons.smartthings.com/mute/unmuted

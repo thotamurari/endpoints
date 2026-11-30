@@ -1,0 +1,5 @@
+https://acc.fblocatielijst.amsterdam.nl
+https://acc.fblocatielijst.amsterdam.nl/locaties
+https://acc.fblocatielijst.amsterdam.nl/
+https://login.microsoftonline.com/72fca1b1-2c2e-4376-a445-294d80196804/oauth2/v2.0/authorize?response_type=code&scope=openid+e66d7064-87bc-46b8-afd0-a2508513b576%2F.default&client_id=e66d7064-87bc-46b8-afd0-a2508513b576&redirect_uri=https%3A%2F%2Facc.fblocatielijst.amsterdam.nl%2Foidc%2Fcallback%2F&state=yzbcHUfwEYjCkaXKw7EB8KHsTowDwmoI&prompt=select_account
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

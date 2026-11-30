@@ -1,0 +1,66 @@
+https://fr.zero.tilda.cc/tilda/form*
+https://fr.zero.tilda.cc/tilda/rec*
+https://fr.zero.tilda.cc/tilda/click*
+https://fr.zero.tilda.cc/tilda/scroll*
+https://fr.zero.tilda.cc/tilda/popup*
+https://fr.zero.tilda.cc/tilda/cart*
+https://fr.zero.tilda.cc/tilda/product*
+https://fr.zero.tilda.cc/tilda/event*
+https://fr.zero.tilda.cc/*_escaped_fragment_*
+https://fr.zero.tilda.cc/members/login*
+https://fr.zero.tilda.cc/members/signup*
+https://fr.zero.tilda.cc/
+https://fr.zero.tilda.cc/ru/
+https://fr.zero.tilda.cc/ru/templates/
+https://fr.zero.tilda.cc/templates
+https://fr.zero.tilda.cc
+[url] - [code-200] - https://cdn.weglot.com/weglot.js?api_key=wg_280a5b23c7cd274586e86358619f57b96&hide_switcher=true
+[url] - [code-200] - https://members.tildaapi.com/frontend/js/tilda-members-init.min.js?t=1795068050
+[url] - [code-200] - https://members.tildaapi.com/frontend/js/tilda-members-init.js?t=1795068050
+[url] - [code-200] - https://cdn.weglot.com/weglot.min.js?api_key=wg_280a5b23c7cd274586e86358619f57b96&hide_switcher=true
+[url] - [code-200] - https://neo.tildacdn.com/js/tilda-fallback-1.0.min.js
+[url] - [code-200] - https://neo.tildacdn.com/js/tilda-fallback-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-cc-proxy-utm-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/hammer.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-gallery-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-scale-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-langs-dropdown.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-polyfill-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-cards-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-1.2.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-scripts-3.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-langs-dropdown.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-popup-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-events-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-polyfill-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-gallery-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/ws/project73601/tilda-blocks-page17875256.min.js?t=1792742789
+[url] - [code-200] - https://static.tildacdn.com/js/hammer.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-slds-1.4.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-events-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-popup-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-lazyload-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-cc-langs-dropdown-core.min.js
+[url] - [code-200] - https://static.tildacdn.com/ws/project73601/tilda-blocks-page17875256.js?t=1792742789
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-cc-proxy-utm-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-animation-2.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-1.2.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-scripts-3.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-animation-2.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-animation-sbs-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/jquery-1.10.2.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-animation-sbs-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-scale-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-slds-1.4.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-cards-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-lazyload-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-cc-langs-dropdown-core.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-1.1.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-video-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/ws/project73601/tilda-blocks-page260348.min.js?t=1777116547
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-tooltip-1.1.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-animation-ext-1.0.min.js
+[url] - [code-200] - https://static.tildacdn.com/ws/project73601/tilda-blocks-page260348.js?t=1777116547
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-1.1.min.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-animation-ext-1.0.js
+[url] - [code-200] - https://static.tildacdn.com/js/tilda-zero-tooltip-1.1.js

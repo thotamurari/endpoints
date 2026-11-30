@@ -1,0 +1,78 @@
+https://apt.com.ar/
+https://apt.com.ar/wp-content/uploads/wc-logs/
+https://apt.com.ar/wp-content/uploads/woocommerce_transient_files/
+https://apt.com.ar/wp-content/uploads/woocommerce_uploads/
+https://apt.com.ar/*?add-to-cart=
+https://apt.com.ar/*?*add-to-cart=
+https://apt.com.ar/wp-admin/
+https://apt.com.ar/wp-admin/admin-ajax.php
+https://apt.com.ar
+https://apt.com.ar/wp-login.php?redirect_to=https%3A%2F%2Fapt.com.ar%2Fwp-admin%2F&reauth=1
+https://apt.com.ar/comments/feed/
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/vendor/react.js?ver=18.3.1.1
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/ajax-filter.js?ver=1794698022
+https://apt.com.ar/feed/
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/deprecated.min.js?ver=fe587bac92b7d0ef760e
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/bootstrap-select.min.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/tutor-lementor-addons-core.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/jquery-appear.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/deprecated.js?ver=fe587bac92b7d0ef760e
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+https://apt.com.ar/llms.txt
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/dependencies/counter-up/jquery.counterup.min.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/dependencies/isotope/isotope.pkgd.min.js?ver=7.1.4
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/ajax-cart-scripts.js?ver=2.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/isotop.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/vendor/react-jsx-runtime.min.js?ver=18.3.1
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/dependencies/waypoints/jquery.waypoints.min.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/tutor-common.js?ver=1794698022
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/post-like.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/main.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/has-elementor.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/html-entities.min.js?ver=a976ff3a0f00bc2999a3
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/date.js?ver=8173fc0fc12b7bb7eaf0
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/easypie.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+https://apt.com.ar/xmlrpc.php?rsd
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/sal.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/magnify-popup.min.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/jquery.style.switcher.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/instructor_review.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/dependencies/wow/js/wow.min.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/waypoint.min.js?ver=3.0.7
+
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/date.min.js?ver=8173fc0fc12b7bb7eaf0
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/jquery-one-page-nav.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/app.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/odometer.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/dependencies/parallaxie/parallaxie.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/html-entities.js?ver=a976ff3a0f00bc2999a3
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/bootstrap.min.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/text-type.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/paralax-scroll.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-admin/js/password-strength-meter.js?ver=7.1.4
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/rainbow-elements/assets/js/enrolled_course_ajax.js?ver=1
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/countdown.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/login.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://apt.com.ar/wp-content/themes/histudy/assets/js/vendor/wow.js?ver=3.0.7
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/wp-tooltip.js?ver=7.1.4
+[url] - [code-200] - https://apt.com.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+https://apt.com.ar/student-registration/?redirect_to=https://apt.com.ar/hello-world/
+[url] - [code-200] - https://apt.com.ar/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.5

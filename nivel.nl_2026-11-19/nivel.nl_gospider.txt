@@ -1,0 +1,73 @@
+https://nivel.nl/core/*.css$
+https://nivel.nl/core/*.css?
+https://nivel.nl/core/*.js$
+https://nivel.nl/core/*.js?
+https://nivel.nl/core/*.gif
+https://nivel.nl/core/*.jpg
+https://nivel.nl/core/*.jpeg
+https://nivel.nl/core/*.png
+https://nivel.nl/core/*.svg
+https://nivel.nl/profiles/*.css$
+https://nivel.nl/profiles/*.css?
+https://nivel.nl/profiles/*.js$
+https://nivel.nl/profiles/*.js?
+https://nivel.nl/profiles/*.gif
+https://nivel.nl/profiles/*.jpg
+https://nivel.nl/profiles/*.jpeg
+https://nivel.nl/profiles/*.png
+https://nivel.nl/profiles/*.svg
+https://nivel.nl/core/
+https://nivel.nl/profiles/
+https://nivel.nl/README.md
+https://nivel.nl/composer/Metapackage/README.txt
+https://nivel.nl/composer/Plugin/ProjectMessage/README.md
+https://nivel.nl/composer/Plugin/Scaffold/README.md
+https://nivel.nl/composer/Plugin/VendorHardening/README.txt
+https://nivel.nl/composer/Template/README.txt
+https://nivel.nl/modules/README.txt
+https://nivel.nl/sites/README.txt
+https://nivel.nl/themes/README.txt
+https://nivel.nl/admin/
+https://nivel.nl/comment/reply/
+https://nivel.nl/filter/tips
+https://nivel.nl/node/add/
+https://nivel.nl/search/
+https://nivel.nl/user/register
+https://nivel.nl/user/password
+https://nivel.nl/user/login
+https://nivel.nl/user/logout
+https://nivel.nl/media/oembed
+https://nivel.nl/*/media/oembed
+https://nivel.nl/index.php/admin/
+https://nivel.nl/index.php/comment/reply/
+https://nivel.nl/index.php/filter/tips
+https://nivel.nl/index.php/node/add/
+https://nivel.nl/index.php/search/
+https://nivel.nl/index.php/user/password
+https://nivel.nl/index.php/user/register
+https://nivel.nl/index.php/user/login
+https://nivel.nl/index.php/user/logout
+https://nivel.nl/index.php/media/oembed
+https://nivel.nl/index.php/*/media/oembed
+https://www.nivel.nl/nl
+https://www.nivel.nl/nl/user/password
+https://www.nivel.nl/nl/user/login
+https://www.nivel.nl/nl/search
+https://www.nivel.nl/nl/filter/tips
+https://www.nivel.nl/nl/over-het-nivel
+[url] - [code-200] - https://www.nivel.nl/modules/contrib/google_tag/js/gtag.js?topno8
+[url] - [code-200] - https://www.nivel.nl/modules/contrib/google_tag/js/gtm.js?topno8
+
+https://www.nivel.nl/nl/zorg-en-ziekte-in-cijfers/actuele-cijfers-ziekten-per-week
+https://www.nivel.nl/nieuws
+https://www.nivel.nl/nl/nieuws/longmonitor-2026-een-op-de-vier-mensen-met-een-longziekte-vermijdt-sociale-activiteiten
+https://www.nivel.nl/nl/onderzoeksprogrammas
+[url] - [code-200] - https://www.nivel.nl/sites/default/files/js/js_wZhGcecFBjOiSILpsPoM_0SREdKl8EmeUffMGJC_2d8.js?scope=header&delta=2&language=nl&theme=nivel&include=eJxdjlEOwyAMQy8E5UgogxSF0qSDwNbbr6uqStuPZT9ZlsOCkVSqhxCkRhJ2t5vmKqzI0SSRVNArJJcO-c8TZHj_wtXkZ8e6-4hbxQCK0c-dgx67zaUiDyi2hUqbNsM0sNxQ90KcLthpIbX56niGQQm-I25F7raRopWBtcBuBuGruVPPRx8nV1X5
+https://www.nivel.nl/onderzoeksagenda-2025-2027
+[url] - [code-200] - https://www.nivel.nl/sites/default/files/js/js_m4ZUG50HV5bgWJNseF2Nn-Dh99CMasZ5d1BI6Q2v6Vc.js?scope=footer&delta=0&language=nl&theme=nivel&include=eJxdjlEOwyAMQy8E5UgogxSF0qSDwNbbr6uqStuPZT9ZlsOCkVSqhxCkRhJ2t5vmKqzI0SSRVNArJJcO-c8TZHj_wtXkZ8e6-4hbxQCK0c-dgx67zaUiDyi2hUqbNsM0sNxQ90KcLthpIbX56niGQQm-I25F7raRopWBtcBuBuGruVPPRx8nV1X5
+https://www.nivel.nl/nl/nieuws/digitale-huisartsenzorg-steeds-meer-mogelijkheden-maar-nog-niet-optimaal-benut
+[url] - [code-200] - https://www.nivel.nl/modules/contrib/ckeditor_accordion/js/accordion.frontend.js?topno8
+[url] - [code-200] - https://www.nivel.nl/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://www.nivel.nl/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?topno8
+https://www.nivel.nl/nl/naar-alle-nivel-kennisproducten
+https://www.nivel.nl/en

@@ -1,0 +1,5 @@
+https://amethyst.dev.accenture.com
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.3.0/lib/msal-browser.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.3.0/lib/msal-browser.js
+[url] - [code-200] - https://statics.teams.cdn.office.net/sdk/v1.10.0/js/MicrosoftTeams.min.js
+[url] - [code-200] - https://statics.teams.cdn.office.net/sdk/v1.10.0/js/MicrosoftTeams.js

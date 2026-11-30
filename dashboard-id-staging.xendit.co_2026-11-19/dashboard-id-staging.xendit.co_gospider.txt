@@ -1,0 +1,60 @@
+https://dashboard-id-staging.xendit.co
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/static/js/index.ed7733e3.js
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/static/js/8119.56ef5d7c.js
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/serviceWorker.js
+https://dashboard-id-staging.xendit.co/manifest.json
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/remoteEntry.js
+
+https://dashboard-id-staging.xendit.co/jotai/utils
+https://dashboard-id-staging.xendit.co/text/javascript
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/__mf_require_base__.js
+https://dashboard-id-staging.xendit.co/text/css
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/logger.js
+[url] - [code-200] - https://dashboard-apps.xendit.co/checkout/remoteEntry.js
+https://dashboard-id-staging.xendit.co/
+https://dashboard-id-staging.xendit.co/react-syntax-highlighter/refractor-import
+[url] - [code-200] - https://dashboard-apps.xendit.co/xentreasury/remoteEntry.js
+https://dashboard-id-staging.xendit.co/Recurring
+https://dashboard-id-staging.xendit.co/i18nResources
+https://dashboard-id-staging.xendit.co/PaymentLinks
+https://dashboard-id-staging.xendit.co/PaymentLinksCreate
+https://dashboard-id-staging.xendit.co/Home
+[url] - [code-200] - https://dashboard-id-staging.xendit.co/gtm.js
+https://dashboard-id-staging.xendit.co/NexBusinessAccountOpened
+https://dashboard-id-staging.xendit.co/BusinessBankings
+https://dashboard-id-staging.xendit.co/ConsentPage
+https://dashboard-id-staging.xendit.co/MultiplePaymentLinkDetails
+https://dashboard-id-staging.xendit.co/Invoice
+https://dashboard-id-staging.xendit.co/RecurringDetails
+https://dashboard-id-staging.xendit.co/Settings
+https://dashboard-id-staging.xendit.co/ServiceAgreement
+https://dashboard-id-staging.xendit.co/i18n
+https://dashboard-id-staging.xendit.co/OnDemandDetails
+[url] - [code-200] - https://www.googletagmanager.com/gtm.js?id=GTM-T75L6CR
+https://dashboard-id-staging.xendit.co/AccountOpened
+https://dashboard-id-staging.xendit.co/Error
+https://dashboard-id-staging.xendit.co/InvoiceDetailsV2
+https://dashboard-id-staging.xendit.co/BatchPaymentLinks
+https://dashboard-id-staging.xendit.co/BatchPaymentLinkDetails
+https://dashboard-id-staging.xendit.co/api/v2/auth/authorize-otp-login
+https://dashboard-id-staging.xendit.co/application/json
+https://dashboard-id-staging.xendit.co/api/v2/user/mfa-app
+https://dashboard-id-staging.xendit.co/api/v2/users/2fa
+https://dashboard-id-staging.xendit.co/api/setup_mfa
+https://dashboard-id-staging.xendit.co/api/v2/accounts-platform/dashboard/users/registration
+https://dashboard-id-staging.xendit.co/api/auth/token/refresh
+https://dashboard-id-staging.xendit.co/api/auth/token
+https://dashboard-id-staging.xendit.co/api/businesses
+https://dashboard-id-staging.xendit.co/api/authorize_authenticator_login!
+https://dashboard-id-staging.xendit.co/flash/compiled/FontList.swf
+https://dashboard-id-staging.xendit.co/api/auth/email
+https://dashboard-id-staging.xendit.co/api/v2/auth/otp-login
+https://dashboard-id-staging.xendit.co/api/mfa_backup_code
+https://dashboard-id-staging.xendit.co/store/engagement/actions
+https://dashboard-id-staging.xendit.co/store/invoice/actions
+https://dashboard-id-staging.xendit.co/store/customInvoice/actions
+https://dashboard-id-staging.xendit.co/store/onDemand/actions
+https://dashboard-id-staging.xendit.co/store
+https://dashboard-id-staging.xendit.co/store/recurring/actions
+https://dashboard-id-staging.xendit.co/mfe-config

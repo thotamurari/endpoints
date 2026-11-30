@@ -1,0 +1,7 @@
+https://evergreenspa2.cionpd.accenture.com/sitemap.xml
+https://evergreenspa2.cionpd.accenture.com/robots.txt
+https://evergreenspa2.cionpd.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://evergreenspa2.cionpd.accenture.com/sitemap.xml matched!
+[ txt ] https://evergreenspa2.cionpd.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://evergreenspa2.cionpd.accenture.com/sitemap.xml

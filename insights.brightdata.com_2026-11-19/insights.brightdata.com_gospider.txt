@@ -1,0 +1,13 @@
+https://insights.brightdata.com
+https://insights.brightdata.com/assets/yandex-browser-manifest.json
+[url] - [code-200] - https://insights.brightdata.com/.webmcp/bridge.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/chart.js
+https://insights.brightdata.com/assets/manifest.webmanifest
+
+[url] - [code-200] - https://insights.brightdata.com/main.bundle.38cc68fe34d6781d26dd.js
+https://insights.brightdata.com/mcp
+https://insights.brightdata.com/application/json
+https://insights.brightdata.com/tools/list
+https://insights.brightdata.com/notifications/initialized
+https://insights.brightdata.com/text/event-stream
+https://insights.brightdata.com/tools/call

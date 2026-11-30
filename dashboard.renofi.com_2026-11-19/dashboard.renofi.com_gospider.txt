@@ -1,0 +1,17 @@
+https://dashboard.renofi.com
+https://dashboard.renofi.com/*
+[url] - [code-200] - https://dashboard.renofi.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+https://dashboard.renofi.com/manifest.json
+
+[url] - [code-200] - https://dashboard.renofi.com/assets/index-C79mDi4N.js
+https://dashboard.renofi.com/application/ecmascript
+https://dashboard.renofi.com/application/javascript
+https://dashboard.renofi.com/text/ecmascript
+https://dashboard.renofi.com/application/x-ecmascript
+https://dashboard.renofi.com/text/x-ecmascript
+https://dashboard.renofi.com/text/html
+https://dashboard.renofi.com/text/javascript
+https://dashboard.renofi.com/text/livescript
+https://dashboard.renofi.com/text/jscript
+https://dashboard.renofi.com/application/x-javascript
+https://dashboard.renofi.com/text/x-javascript

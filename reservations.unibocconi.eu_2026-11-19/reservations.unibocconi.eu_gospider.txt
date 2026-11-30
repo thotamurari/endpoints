@@ -1,0 +1,11 @@
+https://reservations.unibocconi.eu/v2/
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/js/user_public/inline_svg_loader.js?r=topajqen
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/themes/classic/templates.precompiled.js?r=topajqen
+https://reservations.unibocconi.eu/v2/sitemap
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/lib/require.js
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/lib/intl-tel-input/js/load-utils.js
+
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/themes/default/templates.precompiled.js?r=topajqen
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/translations.js?r=topajqen&v=188
+[url] - [code-200] - https://reservations.unibocconi.eu/v2/lib/intl-tel-input/js/utils.js?v=4
+https://reservations.unibocconi.eu/v2/client/get-ical/id/

@@ -1,0 +1,17 @@
+https://hub.mender.io/
+https://hub.mender.io/admin/
+https://hub.mender.io/auth/
+https://hub.mender.io/assets/js/browser-update*.js
+https://hub.mender.io/email/
+https://hub.mender.io/session
+https://hub.mender.io/user-api-key
+https://hub.mender.io/*?api_key*
+https://hub.mender.io/*?*api_key*
+https://hub.mender.io/badges
+https://hub.mender.io/my
+https://hub.mender.io/search
+https://hub.mender.io/tag/*/l
+https://hub.mender.io/g
+https://hub.mender.io/t/*/*.rss
+https://hub.mender.io/c/*.rss
+https://hub.mender.io

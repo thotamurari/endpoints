@@ -1,0 +1,23 @@
+https://accounts.autodesk.com
+https://accounts.autodesk.com/register
+https://accounts.autodesk.com/Authentication/LogOn
+[url] - [code-200] - https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/identity-base-compact.3.6.0.min.js
+[url] - [code-200] - https://ase-cdn.autodesk.com/adp/v3.36.0/js/@adsk/adp-web-analytics-sdk.min.js
+[url] - [code-200] - https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/client-resources.js
+[url] - [code-200] - https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/identity-ensighten.min.js
+[url] - [code-200] - https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/identity-landing.min.js
+https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/site.webmanifest
+
+https://cdn.accounts.autodesk.com/User/TrialSection
+https://accounts.autodesk.com/User/TrialSection
+https://cdn.accounts.autodesk.com/User/MyAccount
+[url] - [code-200] - https://ase-cdn.autodesk.com/adp/v3.36.0/js/@adsk/adp-web-analytics-sdk.js
+https://accounts.autodesk.com/User/MyAccount
+https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/text/xml
+https://accounts.autodesk.com/text/html
+https://accounts.autodesk.com/application/x-www-form-urlencoded
+https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/application/x-www-form-urlencoded
+https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/text/plain
+https://cdn.accounts.autodesk.com/content/identity/b7bcf83/z/Content/js/text/html
+https://accounts.autodesk.com/text/plain
+https://accounts.autodesk.com/text/xml

@@ -1,0 +1,5 @@
+https://pandadoc.okta.com/oauth2/v1/authorize?client_id=0oajr05wwoymjIcH91t7&redirect_uri=https%3A%2F%2Finside.pandadoc.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=9gAx3xPKLT9F51SETJ7WMdICgDgQ1i2KP%2FR%2F0otzxwrlBHU6CgKuYB7cEED3762tw9Im35x2i8eVfwViFmvodV%2Bm%2F91jlsEswVlscDLQk9JUW%2FEt10%2BQOwwKtM5XAFx%2BVFwFctjNN6J1sZkCw500KBTBCzN7urgJfCd%2FbIJdWKh2OP10jj8dyfbIhaKt84DGqf02VDWpqH%2FOxabr9qhfFmS2eZzYlLySlJWlXloj3yOM8SdgBg%3D%3D
+[url] - [code-200] - https://ok4static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok4static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok4static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok4static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

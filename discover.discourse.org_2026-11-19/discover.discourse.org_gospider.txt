@@ -1,0 +1,17 @@
+https://discover.discourse.org/
+https://discover.discourse.org/admin/
+https://discover.discourse.org/auth/
+https://discover.discourse.org/assets/js/browser-update*.js
+https://discover.discourse.org/email/
+https://discover.discourse.org/session
+https://discover.discourse.org/user-api-key
+https://discover.discourse.org/*?api_key*
+https://discover.discourse.org/*?*api_key*
+https://discover.discourse.org/badges
+https://discover.discourse.org/my
+https://discover.discourse.org/search
+https://discover.discourse.org/tag/*/l
+https://discover.discourse.org/g
+https://discover.discourse.org/t/*/*.rss
+https://discover.discourse.org/c/*.rss
+https://discover.discourse.org

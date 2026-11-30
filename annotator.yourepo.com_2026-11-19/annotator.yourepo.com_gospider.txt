@@ -1,0 +1,10 @@
+https://annotator.yourepo.com/
+https://annotator.yourepo.com/.well-known/
+https://annotator.yourepo.com/Release
+https://annotator.yourepo.com/cgi-bin
+https://annotator.yourepo.com/payment_endpoint
+https://annotator.yourepo.com/*.inc$
+https://annotator.yourepo.com/*.cgi
+https://annotator.yourepo.com/*.bz2$
+https://annotator.yourepo.com/*.deb$
+https://annotator.yourepo.com

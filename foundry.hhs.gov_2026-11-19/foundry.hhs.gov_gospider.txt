@@ -1,0 +1,6 @@
+https://foundry.hhs.gov/multipass/login/all?redirect-uri=%2Fworkspace
+https://foundry.hhs.gov/multipass/favicon
+[url] - [code-200] - https://foundry.hhs.gov/assets/static/multipass-login/6.558.3/default/asset/multipass-login-bundle/runtime.js
+
+[url] - [code-200] - https://foundry.hhs.gov/assets/static/multipass-login/6.558.3/default/asset/multipass-login-bundle/multipass-login.js
+https://foundry.hhs.gov/multipass/login/all

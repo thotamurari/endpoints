@@ -1,0 +1,89 @@
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2F
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/4909-472194aeb0cec234.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/app/layout-482c0da543153be2.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/9408-b414306ae4ba4ac2.js
+
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/6669-efd0c0ec6a2a5a03.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/app/auth/signin/page-c0b309bbc677e311.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/main-app-f3336e172256d2ab.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/1255-f5767ca0d1da046a.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/9924-4da969c4ac39b89a.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/8019-50e9cf14f009993b.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/2619-04bc32f026a0d946.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/_next/static/chunks/6856-9ac4338b9f95a557.js
+https://prod.dwa.aidms.accenture.com/_next/static/chunks/webpack-31c9c7dca4ec4bd7.js
+https://prod.dwa.aidms.accenture.com/auth/signin?logout=1
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftools
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fauth
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fagents%2Fnew
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fplayground
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fschedules
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fknowledge
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fworkflow
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fmodels
+https://prod.dwa.aidms.accenture.com/agents/
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fapprovals
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftext%2Fhtml
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fruns
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftext%2Fevent-stream
+https://prod.dwa.aidms.accenture.com/agent-runs/
+https://prod.dwa.aidms.accenture.com/api/auth/session
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fapplication%2Fx-www-form-urlencoded
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fnext-auth%2Fwebauthn
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fsignin
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fsignout
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ferror
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fapplication%2Fjson
+https://prod.dwa.aidms.accenture.com/deployments/
+https://prod.dwa.aidms.accenture.com/prompts/
+https://prod.dwa.aidms.accenture.com/playground/sessions/
+https://prod.dwa.aidms.accenture.com/versions/
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftext%2Fplain
+https://prod.dwa.aidms.accenture.com/files/
+https://prod.dwa.aidms.accenture.com/knowledge/
+https://prod.dwa.aidms.accenture.com/tools/
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fagents
+https://prod.dwa.aidms.accenture.com/auth/signin?env=&callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ffiles%3Fenv%3D
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fagents%2Fprotected
+https://prod.dwa.aidms.accenture.com/approvals/
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fresume
+https://prod.dwa.aidms.accenture.com/auth/signin?environment=&callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Frefresh%3Fenvironment%3D
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fsections
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fknowledge%2Fingest-status
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fagent-schedules
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fbff%2Fplayground%2Frun
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fcancel
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fdeploy
+https://prod.dwa.aidms.accenture.com/auth/signin?catalog_only=true&callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftools%3Fcatalog_only%3Dtrue
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fpreview-params
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ffiles
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ffiles%2Fsync
+https://prod.dwa.aidms.accenture.com/auth/signin?count=&callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fpreview%3Fcount%3D
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftoggle
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fagent-runs
+https://prod.dwa.aidms.accenture.com/sections/
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fplayground%2Fsessions
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fagents%2Fdeployments%2Fsummary
+https://prod.dwa.aidms.accenture.com/auth/signin?env=&callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fknowledge%2Fdomains%3Fenv%3D
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fusers%2Fme
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fversions
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Factivate
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Flatest
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fprompts
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fdecide
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fdeployments
+https://prod.dwa.aidms.accenture.com/agent-schedules/
+[url] - [code-200] - https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2F.well-known%2Fagent-card.json
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fknowledge%2Fpublish
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fstream
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ffont%2Fwoff2
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fauth%2Ffont%2Fwoff2
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fimage%2Fx-icon
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fauth%2Fimage%2Fx-icon
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fa%2Fi
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Fa%2Fb
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2Ftext%2Fx-component
+https://prod.dwa.aidms.accenture.com/auth/signin?callbackUrl=https%3A%2F%2Fprod.dwa.aidms.accenture.com%2F_not-found

@@ -1,0 +1,99 @@
+https://portal.eu.clearid.io/
+[url] - [code-200] - https://portal.eu.clearid.io/appsettings.js
+
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+https://portal.eu.clearid.io
+https://api.eu.clearid.io/scsync
+https://api.eu.clearid.io/audittrail
+https://scim.eu.clearid.io
+https://api.eu.clearid.io/mobilediscovery
+https://api.eu.clearid.io/search
+https://swaggest.eu.clearid.io
+https://api.eu.clearid.io/identity
+https://api.eu.clearid.io/watchlist
+https://api.eu.clearid.io/identitycardholderrelation
+https://scsyncservice.eu.clearid.io
+https://api.eu.clearid.io/sitevisitorpolicy
+https://api.eu.clearid.io/access
+https://api.eu.clearid.io/mobilegateway
+https://api.eu.clearid.io/identityrequest
+https://api.eu.clearid.io/bettersearch
+https://sts.eu.clearid.io
+https://api.eu.clearid.io/site
+https://api.eu.clearid.io/sitelocationrelation
+https://api.eu.clearid.io/externalsynchronization
+https://mobilests.eu.clearid.io
+https://regionalsts.eu.clearid.io
+https://api.eu.clearid.io/bettersync
+https://api.eu.clearid.io/account
+https://api.eu.clearid.io/dataaggregator
+https://api.eu.clearid.io/principal
+https://api.eu.clearid.io/accessreview
+https://api.eu.clearid.io/device
+https://api.eu.clearid.io/visitrequest
+https://api.eu.clearid.io/location
+https://discovery.eu.clearid.io
+https://api.eu.clearid.io/system
+https://api.eu.clearid.io/accessrequest
+https://api.eu.clearid.io/team
+https://api.eu.clearid.io/webhooks
+https://api.eu.clearid.io/globalcredential
+https://api.eu.clearid.io/rolepolicy
+https://api.eu.clearid.io/notification
+[url] - [code-200] - https://swaggest.eu.clearid.io/swagger-initializer.js
+[url] - [code-200] - https://swaggest.eu.clearid.io/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://portal.eu.clearid.io/assets/index-BIMpW-f5.js
+[url] - [code-200] - https://swaggest.eu.clearid.io/swagger-ui-bundle.js
+https://swaggest.eu.clearid.io/oauth2-redirect.html
+[url] - [code-200] - https://api.eu.clearid.io/team/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/sitelocationrelation/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/identitycardholderrelation/swagger/ICRS-v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/access/swagger/v3/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/mobilediscovery/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/notification/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/externalsynchronization/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/scsync/swagger/ScSync-v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/site/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/access/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/dataaggregator/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/identityrequest/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/bettersearch/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/principal/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/webhooks/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/location/swagger/v5/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/access/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/account/swagger/Account-v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/identity/swagger/Identity-v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/principal/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/sitevisitorpolicy/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/search/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/location/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/scsync/swagger/ScSync-v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/team/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/accessrequest/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/accessrequest/swagger/v3/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/visitrequest/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/externalsynchronization/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/identity/swagger/Identity-v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/system/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/team/swagger/v3/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/audittrail/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/globalcredential/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/visitrequest/swagger/v3/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/rolepolicy/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/location/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/watchlist/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/site/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/system/swagger/v2/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/location/swagger/v4/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/principal/swagger/v3/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/accessreview/swagger/v1/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/identity/swagger/Identity-v3/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/visitrequest/swagger/v5/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/identity/swagger/Identity-v4/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/visitrequest/swagger/v4/swagger.json
+[url] - [code-200] - https://api.eu.clearid.io/location/swagger/v3/swagger.json
+https://sts.eu.clearid.io/connect/token
+https://sts.eu.clearid.io/error?errorId=CfDJ8BvGeCQIlydKgISukoAGwtr7ZBhgqAUfkwmLNTib_KgYDNDQcVG_feFi-3k5ROEM76qaTMR9oNb1cyXpyn5tQzs4J-PKCJDhMLJTG6qydMAPwmS3nIuf5v8YzbEjw4DjYyHaST0ZL5b-l0Iu40L-VCYMTZsiPCcIqc_jNzQ9qF9PZyzqB2W0qA3N2oKXKstHnPbWitV39jR0xyPFLroRQN75SueiINcVkBNnhwPRVWKPXde-ss-Kec1tPPOlfgusomaMcYLaQNU328fGmEViP760lVgx_CEZlw3yjsQTWUPpuqisJKNLJV7BmYbnModIfm-fSPcR5G6YXGiAgrZF2dQ5Pa5bRwU-8d5rUi-tsEt2xmuU2HAITK0xEBMbWJayffJx554HSTrC5TdLpmawTcA
+[url] - [code-200] - https://sts.eu.clearid.io/theme.js?v=85wWXGVMRKakZ1g4IR6m8UadQwguE361jCsD94TIaIU
+https://sts.eu.clearid.io/logout

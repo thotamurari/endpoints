@@ -1,0 +1,5 @@
+https://sandbox.api.accredible.com/v1/credentials/*
+https://sandbox.api.accredible.com/v1/issuer/credentials/*
+https://sandbox.api.accredible.com/v1/issuer/groups/*
+https://sandbox.api.accredible.com/
+https://sandbox.api.accredible.com

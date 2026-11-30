@@ -1,0 +1,29 @@
+https://smartforms.geldmaat.nl
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js
+[url] - [code-200] - https://smartforms.geldmaat.nl/zpl.js?v=20260520barcode
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.js
+[url] - [code-200] - https://smartforms.geldmaat.nl/app.js?v=20260707-worker-agenda
+[url] - [code-200] - https://smartforms.geldmaat.nl/server-storage.js?v=20260524-flush
+
+https://smartforms.geldmaat.nl/api/storage
+https://smartforms.geldmaat.nl/api/session
+https://smartforms.geldmaat.nl/api/meta
+https://smartforms.geldmaat.nl/api/admin/customer-accounts
+https://smartforms.geldmaat.nl/api/admin/pakbon/dates
+https://smartforms.geldmaat.nl/api/staff/scan-pakbons
+https://smartforms.geldmaat.nl/api/customer/order-date-bounds
+https://smartforms.geldmaat.nl/api/admin/orders?limit=80
+https://smartforms.geldmaat.nl/api/customer/orders
+https://smartforms.geldmaat.nl/api/print-jobs
+https://smartforms.geldmaat.nl/api/admin/dashboard/summary
+https://smartforms.geldmaat.nl/api/print-jobs?limit=40
+https://smartforms.geldmaat.nl/api/admin/totals/dates
+https://smartforms.geldmaat.nl/api/admin/data/status
+https://smartforms.geldmaat.nl/api/staff/print-control
+https://smartforms.geldmaat.nl/api/admin/calendar/feed
+https://smartforms.geldmaat.nl/api/customer/orders?limit=40
+https://smartforms.geldmaat.nl/api/staff/label-products
+https://smartforms.geldmaat.nl/api/admin/daily-pakbon/test-schedule
+https://smartforms.geldmaat.nl/api/admin/print-queue-diagnostics
+https://smartforms.geldmaat.nl/api/print-jobs?limit=30
+https://smartforms.geldmaat.nl/api/customer/products

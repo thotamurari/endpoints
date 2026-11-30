@@ -1,0 +1,10 @@
+https://bugs.yourepo.com/
+https://bugs.yourepo.com/.well-known/
+https://bugs.yourepo.com/Release
+https://bugs.yourepo.com/cgi-bin
+https://bugs.yourepo.com/payment_endpoint
+https://bugs.yourepo.com/*.inc$
+https://bugs.yourepo.com/*.cgi
+https://bugs.yourepo.com/*.bz2$
+https://bugs.yourepo.com/*.deb$
+https://bugs.yourepo.com

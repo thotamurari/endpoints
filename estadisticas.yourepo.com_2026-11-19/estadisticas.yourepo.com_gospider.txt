@@ -1,0 +1,10 @@
+https://estadisticas.yourepo.com/
+https://estadisticas.yourepo.com/.well-known/
+https://estadisticas.yourepo.com/Release
+https://estadisticas.yourepo.com/cgi-bin
+https://estadisticas.yourepo.com/payment_endpoint
+https://estadisticas.yourepo.com/*.inc$
+https://estadisticas.yourepo.com/*.cgi
+https://estadisticas.yourepo.com/*.bz2$
+https://estadisticas.yourepo.com/*.deb$
+https://estadisticas.yourepo.com

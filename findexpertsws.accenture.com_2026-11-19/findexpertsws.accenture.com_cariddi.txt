@@ -1,0 +1,7 @@
+https://findexpertsws.accenture.com/robots.txt
+https://findexpertsws.accenture.com/sitemap.xml
+https://findexpertsws.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://findexpertsws.accenture.com/robots.txt matched!
+[ xml ] https://findexpertsws.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://findexpertsws.accenture.com/

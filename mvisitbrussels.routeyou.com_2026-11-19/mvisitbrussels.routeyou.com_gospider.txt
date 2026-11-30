@@ -1,0 +1,24 @@
+https://mvisitbrussels.routeyou.com
+[url] - [code-200] - https://mvisitbrussels.routeyou.com/js/min/nl/page-Ozs6.js
+https://mvisitbrussels.routeyou.com/manifest-mvisitbrussels.json
+https://mvisitbrussels.routeyou.com/
+https://mvisitbrussels.routeyou.com/routeplanner
+https://mvisitbrussels.routeyou.com/pois
+https://mvisitbrussels.routeyou.com/routes
+https://auth.routeyou.com/nl/authorize?client_id=M4fVfDqWT0iRsfty&response_type=code&state=Ml9VjMuVBsNpXFP5ZASi2zxHBvINRciu&scope=account%3Adetail+content%3Aread_all+content%3Awrite&redirect_uri=https%3A%2F%2Fmvisitbrussels.routeyou.com%2Fuser%2Flogincallback
+https://auth.routeyou.com/nl/authorize?client_id=M4fVfDqWT0iRsfty&response_type=code&state=REsEKJHIzRyN9Q1XVafFswgMdIJMzM91&scope=account%3Adetail+content%3Aread_all+content%3Awrite&redirect_uri=https%3A%2F%2Fmvisitbrussels.routeyou.com%2Fuser%2Flogincallback
+
+[url] - [code-200] - https://mvisitbrussels.routeyou.com/js/min/nl/route/planner-YSsn.js
+https://auth.routeyou.com/nl/authorize?client_id=M4fVfDqWT0iRsfty&response_type=code&state=y1Mb4cb_gNFmRK8CKr58lNWnOAM-uoDc&scope=account%3Adetail+content%3Aread_all+content%3Awrite&redirect_uri=https%3A%2F%2Fmvisitbrussels.routeyou.com%2Fuser%2Flogincallback
+[url] - [code-200] - https://mvisitbrussels.routeyou.com/service-worker.js
+[url] - [code-200] - https://mvisitbrussels.routeyou.com/js/min/nl/poi/search-CjDW.js
+https://mvisitbrussels.routeyou.com/user/ajax/refresh
+https://mvisitbrussels.routeyou.com/img/
+[url] - [code-200] - https://mvisitbrussels.routeyou.com/js/min/nl/route/search-uTJm.js
+https://auth.routeyou.com/nl/authorize?client_id=M4fVfDqWT0iRsfty&response_type=code&state=fGVd4HOMZhlJWrQ4Sn6-ZkdSa84b28Fk&scope=account%3Adetail+content%3Aread_all+content%3Awrite&redirect_uri=https%3A%2F%2Fmvisitbrussels.routeyou.com%2Fuser%2Flogincallback
+https://mvisitbrussels.routeyou.com/route/view
+https://mvisitbrussels.routeyou.com/user/offline
+[url] - [code-200] - https://plugin.routeyou.com/lib/d3/7.9.0/d3.min.js
+[url] - [code-200] - https://mvisitbrussels.routeyou.com/js/min/nl/user/offline-3qge.js
+[url] - [code-200] - https://plugin.routeyou.com/lib/maplibre-gl-js/3.3.1/maplibre-gl.js
+https://auth.routeyou.com/nl/authorize?client_id=M4fVfDqWT0iRsfty&response_type=code&state=x23XKjSnM-zeXU0NUjEAtFLK-z0Wtyrq&scope=account%3Adetail+content%3Aread_all+content%3Awrite&redirect_uri=https%3A%2F%2Fmvisitbrussels.routeyou.com%2Fuser%2Flogincallback

@@ -1,0 +1,16 @@
+https://devsamurai.atlassian.net/
+https://devsamurai.atlassian.net/wiki/
+https://devsamurai.atlassian.net/sr/
+https://devsamurai.atlassian.net/si/
+https://devsamurai.atlassian.net/charts
+https://devsamurai.atlassian.net/secure/ConfigureReport.jspa
+https://devsamurai.atlassian.net/secure/ConfigureReport!default.jspa
+https://devsamurai.atlassian.net/secure/admin/
+https://devsamurai.atlassian.net/l/cx/
+https://devsamurai.atlassian.net/login
+https://devsamurai.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdevsamurai.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9f9d41fd-c117-484c-91f8-6de41bfdbbce%26continue%3Dhttps%253A%252F%252Fdevsamurai.atlassian.net%252F&application=jira&orgId=e96aa8e7-1f6b-47cb-b4a7-0f65d90764e3
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9f9d41fd-c117-484c-91f8-6de41bfdbbce%26continue%3Dhttps%253A%252F%252Fdevsamurai.atlassian.net&application=jira&orgId=e96aa8e7-1f6b-47cb-b4a7-0f65d90764e3
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F9f9d41fd-c117-484c-91f8-6de41bfdbbce%26continue%3Dhttps%253A%252F%252Fdevsamurai.atlassian.net%252Fwiki%252F&application=confluence&orgId=e96aa8e7-1f6b-47cb-b4a7-0f65d90764e3
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F9f9d41fd-c117-484c-91f8-6de41bfdbbce%26continue%3Dhttps%253A%252F%252Fdevsamurai.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=e96aa8e7-1f6b-47cb-b4a7-0f65d90764e3

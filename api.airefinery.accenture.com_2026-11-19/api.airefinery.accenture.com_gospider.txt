@@ -1,0 +1,8 @@
+https://api.airefinery.accenture.com
+[url] - [code-200] - https://api.airefinery.accenture.com/js/app.js
+https://api.airefinery.accenture.com/manifest.json
+[url] - [code-200] - https://api.airefinery.accenture.com/js/chunk-vendors.js
+
+https://api.airefinery.accenture.com/api/v1/config
+https://api.airefinery.accenture.com/suites/:key
+https://api.airefinery.accenture.com/endpoints/:key

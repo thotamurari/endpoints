@@ -1,0 +1,24 @@
+https://billing.matillion.com
+[url] - [code-200] - https://billing.matillion.com/static/js/main.abe05368.js
+[url] - [code-200] - https://pages.matillion.com/js/forms2/js/forms2.min.js
+[url] - [code-200] - https://pages.matillion.com/js/forms2/js/forms2.js
+
+https://billing.matillion.com/react/jsx-runtime
+[url] - [code-200] - https://billing.matillion.com/static/js/federation-manifest.json
+https://billing.matillion.com/static/js/text/css
+https://billing.matillion.com/
+[url] - [code-200] - https://billing.matillion.com/bootstrap.js
+[url] - [code-200] - https://billing.matillion.com/static/js/bootstrap.js
+[url] - [code-200] - https://billing.matillion.com/static/js/mf-stats.json
+https://billing.matillion.com/static/js/text/javascript
+[url] - [code-200] - https://billing.matillion.com/logger.js
+[url] - [code-200] - https://billing.matillion.com/federation-manifest.json
+[url] - [code-200] - https://billing.matillion.com/mf-manifest.json
+https://billing.matillion.com/static/js/react-dom/client
+https://billing.matillion.com/text/css
+https://billing.matillion.com/static/js/react/jsx-runtime
+https://billing.matillion.com/react-dom/client
+[url] - [code-200] - https://billing.matillion.com/static/js/mf-manifest.json
+https://billing.matillion.com/text/javascript
+[url] - [code-200] - https://billing.matillion.com/mf-stats.json
+[url] - [code-200] - https://billing.matillion.com/static/js/logger.js

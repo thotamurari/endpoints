@@ -1,0 +1,30 @@
+https://teams.wire.com/
+https://teams.wire.com
+[url] - [code-200] - https://teams.wire.com/script/runtime.js?v=4.24.3
+[url] - [code-200] - https://teams.wire.com/config.js?v=4.24.3
+[url] - [code-200] - https://teams.wire.com/libs/wire/telemetry/embed.js
+
+[url] - [code-200] - https://teams.wire.com/script/script.js?v=4.24.3
+https://teams.wire.com/libs/wire/telemetry/application/x-www-form-urlencoded
+[url] - [code-200] - https://teams.wire.com/views/heatmap.js
+https://teams.wire.com/text/javascript
+https://teams.wire.com/feedback/nps
+https://teams.wire.com/o/sdk/content
+https://teams.wire.com/feedback/rating
+https://teams.wire.com/o/sdk
+https://teams.wire.com/o/feedback/multiple-widgets-by-id
+https://teams.wire.com/o/feedback/widget
+https://teams.wire.com/application/x-www-form-urlencoded
+https://teams.wire.com/libs/wire/telemetry/text/css
+https://teams.wire.com/libs/wire/telemetry/text/javascript
+https://teams.wire.com/o/surveys/rating/widget
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/countly_boomerang.js
+https://teams.wire.com/text/css
+https://teams.wire.com/o/surveys/survey/widget
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/boomerang.min.js
+https://teams.wire.com/o/surveys/nps/widget
+https://teams.wire.com/feedback?widget_id=
+https://teams.wire.com/feedback/survey
+https://teams.wire.com/me
+[url] - [code-200] - https://teams.wire.com/gtm.js
+[url] - [code-200] - https://teams.wire.com/views/gtm.js

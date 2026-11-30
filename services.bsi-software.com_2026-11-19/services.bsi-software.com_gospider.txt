@@ -1,0 +1,6 @@
+https://services.bsi-software.com/studio/public/c/
+https://services.bsi-software.com/studio/public/p/
+https://services.bsi-software.com/studio/public/cp/
+https://services.bsi-software.com/studio/public/wp/
+https://login.microsoftonline.com/26f00d3e-ed25-49d1-9174-20bfdd2a2564/oauth2/v2.0/authorize?max_age=43200&scope=openid%20profile%20offline_access&response_type=code&redirect_uri=https%3A%2F%2Fservices.bsi-software.com%2Fbsicrm%2Fcallback%2FAzureAdClient&state=ec28c20327&code_challenge_method=S256&nonce=qBvtJCoVI0cU1SBzK2WV90HK-VlIoki3wEj8fefTWcM&client_id=493f1078-0aa3-4d56-8ea5-cbe9abc74a6b&code_challenge=4oIa_UfGKIEnu97nOOmVCep_v229omF9uArYzwMmx5s&response_mode=form_post
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

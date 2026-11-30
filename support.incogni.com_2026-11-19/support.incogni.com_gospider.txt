@@ -1,0 +1,72 @@
+https://support.incogni.com/children
+https://support.incogni.com/groups
+https://support.incogni.com/organizations
+https://support.incogni.com/requests
+https://support.incogni.com/registration
+https://support.incogni.com/plans
+https://support.incogni.com/accounts
+https://support.incogni.com/account
+https://support.incogni.com/proxy
+https://support.incogni.com/rules
+https://support.incogni.com/tags
+https://support.incogni.com/ticket_fields
+https://support.incogni.com/reports
+https://support.incogni.com/search
+https://support.incogni.com/slas
+https://support.incogni.com/integrations
+https://support.incogni.com/users
+https://support.incogni.com/suspended_tickets
+https://support.incogni.com/events
+https://support.incogni.com/console
+https://support.incogni.com/requests/*/satisfaction/
+https://support.incogni.com/hc/activity
+https://support.incogni.com/hc/change_language/
+https://support.incogni.com/hc/communities/public/topics/*?*filter=
+https://support.incogni.com/hc/communities/public/questions$
+https://support.incogni.com/hc/communities/public/questions?*filter=
+https://support.incogni.com/hc/communities/public/questions/unanswered
+https://support.incogni.com/hc/*/signin
+https://support.incogni.com/hc/requests/
+https://support.incogni.com/hc/*/requests/
+https://support.incogni.com/hc/*/requests/new
+https://support.incogni.com/hc/*/search
+https://support.incogni.com/api/v2/help_center/*/articles/*/stats/view
+https://support.incogni.com/api/v2/help_center/community/posts/*/stats/view
+https://support.incogni.com/access/normal
+https://support.incogni.com/access/sso_bypass
+https://support.incogni.com/access/unauthenticated
+https://support.incogni.com/theming
+https://support.incogni.com/knowledge
+https://support.incogni.com/access/
+https://support.incogni.com/auth/
+https://support.incogni.com/cdn-cgi/
+https://support.incogni.com/tickets
+https://support.incogni.com
+https://support.incogni.com/auth/v3/signin?role=end_user
+https://support.incogni.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fsurfshark.zendesk.com&auth_origin=4504150186898%2Ctrue%2Ctrue&brand_id=4504150186898&locale=1&return_to=https%3A%2F%2Fsupport.incogni.com%2F&theme=hc
+https://support.incogni.com/agent/admin/ticket_fields
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Ftickets&role=agent
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Fsuspended_tickets&role=end_user
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.incogni.com/hc
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Forganizations&role=end_user
+https://support.incogni.com/hc/favicon
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.surfshark.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.incogni.com%2Fusers&role=end_user
+https://support.incogni.com/auth/v3/signin?brand_id=4504150186898&return_to=https%3A%2F%2Fsupport.incogni.com%2Ftheming&role=end_user
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.incogni.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

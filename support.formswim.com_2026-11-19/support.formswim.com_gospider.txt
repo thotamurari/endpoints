@@ -1,0 +1,70 @@
+https://support.formswim.com
+https://support.formswim.com/children
+https://support.formswim.com/groups
+https://support.formswim.com/organizations
+https://support.formswim.com/requests
+https://support.formswim.com/registration
+https://support.formswim.com/plans
+https://support.formswim.com/accounts
+https://support.formswim.com/account
+https://support.formswim.com/proxy
+https://support.formswim.com/rules
+https://support.formswim.com/tags
+https://support.formswim.com/ticket_fields
+https://support.formswim.com/reports
+https://support.formswim.com/search
+https://support.formswim.com/slas
+https://support.formswim.com/integrations
+https://support.formswim.com/users
+https://support.formswim.com/suspended_tickets
+https://support.formswim.com/events
+https://support.formswim.com/console
+https://support.formswim.com/requests/*/satisfaction/
+https://support.formswim.com/hc/activity
+https://support.formswim.com/hc/change_language/
+https://support.formswim.com/hc/communities/public/topics/*?*filter=
+https://support.formswim.com/hc/communities/public/questions$
+https://support.formswim.com/hc/communities/public/questions?*filter=
+https://support.formswim.com/hc/communities/public/questions/unanswered
+https://support.formswim.com/hc/*/signin
+https://support.formswim.com/hc/requests/
+https://support.formswim.com/hc/*/requests/
+https://support.formswim.com/hc/*/requests/new
+https://support.formswim.com/hc/*/search
+https://support.formswim.com/api/v2/help_center/*/articles/*/stats/view
+https://support.formswim.com/api/v2/help_center/community/posts/*/stats/view
+https://support.formswim.com/access/normal
+https://support.formswim.com/access/sso_bypass
+https://support.formswim.com/access/unauthenticated
+https://support.formswim.com/theming
+https://support.formswim.com/knowledge
+https://support.formswim.com/access/
+https://support.formswim.com/auth/
+https://support.formswim.com/cdn-cgi/
+https://support.formswim.com/tickets
+https://support.formswim.com/agent/admin/ticket_fields
+https://support.formswim.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fformswim.zendesk.com&auth_origin=360002147874%2Ctrue%2Ctrue&brand_id=360002147874&locale=1&return_to=https%3A%2F%2Fsupport.formswim.com%2F&theme=hc
+https://support.formswim.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.formswim.com%2Forganizations&role=end_user
+https://support.formswim.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.formswim.com%2Frules&role=end_user
+https://support.formswim.com/auth/v3/signin?brand_id=360002147874&return_to=https%3A%2F%2Fsupport.formswim.com%2Ftheming&role=end_user
+https://support.formswim.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.formswim.com%2Ftags&role=end_user
+https://support.formswim.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.formswim.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.formswim.com/auth/v3/signin?role=end_user
+https://support.formswim.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.formswim.com%2Fusers&role=end_user
+https://support.formswim.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.formswim.com/hc/favicon
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://support.formswim.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.formswim.com/auth/v3/_next/
+[url] - [code-200] - https://support.formswim.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js

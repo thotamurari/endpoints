@@ -1,0 +1,53 @@
+https://trade.fyers.in
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/posConv.min.js?v=2.1
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/broker.min.js?v=1.9
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/trade.js?v=5.3
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/fy_common.min.js?v=2.2
+[url] - [code-200] - https://trade.fyers.in/lib/popper/popper.min.js
+[url] - [code-200] - https://trade.fyers.in/lib/jquery-cookie/1.4.1/jquery.cookie.min.js
+[url] - [code-200] - https://assets.fyers.in/Lib/analytics/user-engagement.min.js
+[url] - [code-200] - https://trade.fyers.in/lib/jquery/3.1.1/jquery.min.js
+[url] - [code-200] - https://trade.fyers.in/Prod/1.2/fyers-widget.min.js?v=1.8
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/option-chain.min.js?v=1.1
+[url] - [code-200] - https://assets.fyers.in/tv_lib/v29.5.0_unmodified/charting_library.standalone.js
+[url] - [code-200] - https://assets.fyers.in/Lib/redux/redux.min.js
+[url] - [code-200] - https://trade.fyers.in/lib/tippy/tippy-bundle.umd.js
+
+[url] - [code-200] - https://assets.fyers.in/Lib/redux/redux-thunk.min.js
+[url] - [code-200] - https://trade.fyers.in/lib/jquery-ui/1.13.2/jquery-ui.min.js
+[url] - [code-200] - https://trade.fyers.in/static/js/option-chain/assets/js/moment.min.js
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/datafeed.min.js
+[url] - [code-200] - https://assets.fyers.in/Lib/hawkeye/hawkeye.js
+[url] - [code-200] - https://trade.fyers.in/static/js/loader/2.1/loader.min.js
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/fyers_common_modules.js?v=4.9
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/widgets_unminified.js?v=2.2
+[url] - [code-200] - https://assets.fyers.in/Lib/analytics/user-engagement.js
+[url] - [code-200] - https://trade.fyers.in/static/js/loader/2.1/loader.js
+[url] - [code-200] - https://assets.fyers.in/Lib/pako/pako.min.js
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/option-chain.js?v=1.1
+[url] - [code-200] - https://trade.fyers.in/lib/bootstrap/4/bootstrap4-toggle.min.js
+[url] - [code-200] - https://trade.fyers.in/lib/bootstrap/bootstrapV5/js/bootstrap.js
+[url] - [code-200] - https://trade.fyers.in/Prod/1.2/fyers-widget.js?v=1.8
+[url] - [code-200] - https://trade.fyers.in/Prod/1.2/logout.min.js?v=2.1
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/trade-common.js?v=4.2
+https://trade.fyers.in/fyers_logos/1/manifest.json
+[url] - [code-200] - https://trade.fyers.in/static/js/option-chain/assets/js/2.4/optiongreeklib.js
+[url] - [code-200] - https://trade.fyers.in/production/v1.1/orderWindow.min.js?v=3.1
+https://trade.fyers.in/popout_chart/index.html
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.js
+[url] - [code-200] - https://trade.fyers.in/popout_chart/3.2/fy_popout.min.js
+[url] - [code-200] - https://trade.fyers.in/lib/tvclib/1.20.0/charting_library.js
+[url] - [code-200] - https://www.google-analytics.com/analytics.js
+[url] - [code-200] - https://trade.fyers.in/static/js/hsweb/hslibo.js
+[url] - [code-200] - https://trade.fyers.in/popout_chart/customPopUp/customPopUp.min.js
+[url] - [code-200] - https://trade.fyers.in/static/js/datafeed/udf/10.20/polyfills.js
+[url] - [code-200] - https://trade.fyers.in/popout_chart/customPopUp/customPopUp.js
+[url] - [code-200] - https://trade.fyers.in/lib/jquery/1.12.4/jquery.min.js
+[url] - [code-200] - https://trade.fyers.in/static/js/common/5.0/fy_common.min.js
+[url] - [code-200] - https://trade.fyers.in/static/js/customIndicator/6.0/indicator_min.js
+[url] - [code-200] - https://trade.fyers.in/static/js/datafeed/udf/11.8/bundle.min.js
+[url] - [code-200] - https://assets.fyers.in/product-list.json
+https://trade.fyers.in/snapshot
+[url] - [code-200] - https://public.fyers.in/messages/public.json
+https://trade.fyers.in/v1/snapshot

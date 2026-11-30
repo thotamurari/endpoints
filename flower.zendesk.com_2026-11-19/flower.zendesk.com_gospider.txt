@@ -1,0 +1,108 @@
+https://flower.zendesk.com/children
+https://flower.zendesk.com/groups
+https://flower.zendesk.com/organizations
+https://flower.zendesk.com/requests
+https://flower.zendesk.com/registration
+https://flower.zendesk.com/plans
+https://flower.zendesk.com/accounts
+https://flower.zendesk.com/account
+https://flower.zendesk.com/proxy
+https://flower.zendesk.com/rules
+https://flower.zendesk.com/tags
+https://flower.zendesk.com/ticket_fields
+https://flower.zendesk.com/reports
+https://flower.zendesk.com/search
+https://flower.zendesk.com/slas
+https://flower.zendesk.com/integrations
+https://flower.zendesk.com/users
+https://flower.zendesk.com/suspended_tickets
+https://flower.zendesk.com/events
+https://flower.zendesk.com/console
+https://flower.zendesk.com/requests/*/satisfaction/
+https://flower.zendesk.com/hc/activity
+https://flower.zendesk.com/hc/change_language/
+https://flower.zendesk.com/hc/communities/public/topics/*?*filter=
+https://flower.zendesk.com/hc/communities/public/questions$
+https://flower.zendesk.com/hc/communities/public/questions?*filter=
+https://flower.zendesk.com/hc/communities/public/questions/unanswered
+https://flower.zendesk.com/hc/*/signin
+https://flower.zendesk.com/hc/requests/
+https://flower.zendesk.com/hc/*/requests/
+https://flower.zendesk.com/hc/*/requests/new
+https://flower.zendesk.com/hc/*/search
+https://flower.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://flower.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://flower.zendesk.com/access/normal
+https://flower.zendesk.com/access/sso_bypass
+https://flower.zendesk.com/access/unauthenticated
+https://flower.zendesk.com/theming
+https://flower.zendesk.com/knowledge
+https://flower.zendesk.com/access/
+https://flower.zendesk.com/auth/
+https://flower.zendesk.com/cdn-cgi/
+https://flower.zendesk.com/tickets
+https://flower.zendesk.com
+https://flower.zendesk.com/agent/admin/ticket_fields
+https://flower.zendesk.com/auth/v3/signin?role=end_user
+https://albus-rc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflower.zendesk.com%2Fsuspended_tickets&role=end_user
+https://flower.zendesk.com/auth/v3/signin?brand_id=360001538654&return_to=https%3A%2F%2Fflower.zendesk.com%2Ftheming&role=end_user
+https://albus-rc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflower.zendesk.com%2Ftags&role=end_user
+https://flower.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Falbus-rc.zendesk.com&auth_origin=360001538654%2Cfalse%2Ctrue&brand_id=360001538654&locale=67&return_to=https%3A%2F%2Fflower.zendesk.com%2F&theme=hc
+https://rollcake.okta.com/app/zendesk/exk20gvm65YXwkaYE357/sso/saml?RelayState=https%3A%2F%2Fflower.zendesk.com%2Ftickets&brand_id=360001538654&SAMLRequest=fZFLb8IwEITv%2FArLdydxRApYJCgCVYpEq4o%2BDr05ziKi%2BkG9NqX99RVpkeih%0AXHfn0%2BzOzBdHo8kBPPbOlpQnGV1UozlKo%2FeijmFnN%2FAeAQM5Gm1RDIuSRm%2BF%0Ak9ijsNIAiqDEY323FnmSib13wSmn6QVynZCI4EPvLCXNqqQnwDNQ206NJwWD%0Alks2BrVlbVtw1nE5zmczPplOJSUNYoTGYpA2lDTP8hvGOeOzJ85FUYgsf6Xk%0A5fxdnmSU1GezpbMYDfhH8IdewfNmXdJdCHsUaSp1G5F5lXyB7QDfEuVMKpUC%0AxPR0Hq2GiMRg76tr2Dy9VP4mey8NNKsHp3v1SWqt3cfSgwxQ0uAjUHLrvJHh%0A%2F9R4wodJ37HtIBVgZK%2FrrvOASNPqx%2FVvhdXoGw%3D%3D%0A
+https://albus-rc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflower.zendesk.com%2Frules&role=end_user
+https://albus-rc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflower.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://albus-rc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fflower.zendesk.com%2Forganizations&role=end_user
+https://rollcake.okta.com/app/zendesk/exk20gvm65YXwkaYE357/sso/saml?RelayState=https%3A%2F%2Fflower.zendesk.com%2Freports&brand_id=360001538654&SAMLRequest=fZFPT8JAEMXvfIrN3rftFtrChpY0EJMmaAyoB2%2FLdgyN%2Bwd3toh%2BekPVBA9y%0AnXm%2FvJn35ouT0eQIHjtnS8qjhC6q0Ryl0QdR92FvN%2FDWAwZyMtqiGBYl7b0V%0ATmKHwkoDKIIS2%2Fp2LdIoEQfvglNO0wvkOiERwYfOWUqaVUnPgGc85WMFMmcy%0Ah4JNcp6w3SybsGlWFEU2hSyZFpQ0iD00FoO0oaRpkuaMc8ZnD5yLLBPJ%2BJmS%0Ap9%2Fv0iihpP41WzqLvQG%2FBX%2FsFDxu1iXdh3BAEcdS73pkXkWfYFvA10g5E0ul%0AADE%2Bn0erISIx2PvqGjaPL5U%2Fyd5JA83q3ulOfZBaa%2Fe%2B9CADlDT4Hii5cd7I%0A8H9qPOLDpGvZyyAVYGSn67b1gEjj6tv1b4XV6As%3D%0A
+https://flower.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://flower.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://flower.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://flower.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://flower.zendesk.com/auth/v3/register?brand_id=360001538654&return_to=null&locale=ja
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://albus-rc.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://flower.zendesk.com/access/login
+https://flower.zendesk.com/mobile/redirect
+https://flower.zendesk.com/auth/v3/password/forgot
+[url] - [code-200] - https://flower.zendesk.com/api/v2/users/me.json
+https://flower.zendesk.com/auth/v3/_next/image
+https://flower.zendesk.com/auth/v3/signin
+https://flower.zendesk.com/auth/v3/api/v1/login/magic
+https://flower.zendesk.com/mobile/switcher?is_mobile=false
+https://flower.zendesk.com/
+https://flower.zendesk.com/_next/image
+https://flower.zendesk.com/404
+https://flower.zendesk.com/500
+https://flower.zendesk.com/#?
+[url] - [code-200] - https://flower.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://flower.zendesk.com/auth/v3/register

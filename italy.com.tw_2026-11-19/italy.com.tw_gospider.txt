@@ -1,0 +1,63 @@
+https://italy.com.tw/wp-admin/
+https://italy.com.tw/wp-admin/admin-ajax.php
+https://italy.com.tw/wp-login.php?redirect_to=https%3A%2F%2Fitaly.com.tw%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://italy.com.tw/wp-admin/js/user-profile.min.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/dist/i18n.js?ver=4ab02c8fd541b8cfb8952fe260d21f16
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/dist/i18n.min.js?ver=4ab02c8fd541b8cfb8952fe260d21f16
+[url] - [code-200] - https://italy.com.tw/wp-admin/js/password-strength-meter.min.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/jquery/jquery.js?ver=1.12.4-wp
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/wp-util.min.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/underscore.min.js?ver=1.8.3
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/underscore.js?ver=1.8.3
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/dist/vendor/wp-polyfill.js?ver=7.4.4
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://italy.com.tw/wp-admin/js/password-strength-meter.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://italy.com.tw/wp-admin/js/user-profile.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/wp-util.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=7.4.4
+https://italy.com.tw/wp-login.php?action=lostpassword
+https://italy.com.tw/
+https://italy.com.tw/wp-login.php
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/jquery/ui/position.min.js?ver=1.11.4
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/wpforms-lite/assets/js/integrations/elementor/frontend.min.js?ver=1.6.2.3
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/wp-embed.min.js?ver=5.5.24
+https://italy.com.tw/wp-includes/wlwmanifest.xml
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.8.1
+[url] - [code-200] - https://italy.com.tw/wp-content/themes/astra/assets/js/minified/style.min.js?ver=2.5.5
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/wpforms-lite/assets/js/integrations/elementor/frontend.js?ver=1.6.2.3
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor-pro/assets/js/frontend.js?ver=3.0.5
+[url] - [code-200] - https://italy.com.tw/wp-content/uploads/astra-addon/astra-addon-6a5f1e77cb6770-76313170.js?ver=2.6.4
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/swiper/swiper.js?ver=5.3.6
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=3.0.5
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/dialog/dialog.js?ver=4.8.1
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/share-link/share-link.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/url-shortify/lite/dist/scripts/url-shortify.js?ver=1.7.9.1
+https://italy.com.tw/xmlrpc.php?rsd
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.js?ver=3.0.5
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/js/frontend.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.js?ver=4.0.2
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.0.5
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-includes/js/wp-embed.js?ver=5.5.24
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/swiper/swiper.min.js?ver=5.3.6
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.0.11
+[url] - [code-200] - https://italy.com.tw/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.js?ver=3.0.11
+https://italy.com.tw/feed/
+https://italy.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fitaly.com.tw%2F&format=xml
+https://italy.com.tw/wp-json/
+https://italy.com.tw/wp-json/wp/v2/pages/1106
+https://italy.com.tw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fitaly.com.tw%2F
+https://italy.com.tw/parallel/
+https://italy.com.tw/comments/feed/
+https://italy.com.tw/2021%e5%b9%b410%e6%9c%88%e5%8f%b0%e7%81%a3%e6%9c%80%e6%8e%a8%e8%96%a6%e7%9a%84%e6%ad%90%e6%b4%b2%e9%80%b2%e5%8f%a3%e6%9c%8d%e9%a3%be%e6%89%b9%e7%99%bc%e5%85%ac%e5%8f%b8%e4%b8%80%e8%a6%bd%e8%a1%a8/
+https://italy.com.tw/2022%e5%b9%b410%e6%9c%88%e5%8f%b0%e7%81%a3%e6%9c%80%e6%8e%a8%e8%96%a6%e7%9a%84%e6%ad%90%e6%b4%b2%e9%80%b2%e5%8f%a3%e6%9c%8d%e9%a3%be%e6%89%b9%e7%99%bc%e5%85%ac%e5%8f%b8%e4%b8%80%e8%a6%bd%e8%a1%a8/
+https://italy.com.tw/lookbook/
+https://italy.com.tw/faq/
+https://italy.com.tw/2021s-s-cristina-durio/
+https://italy.com.tw/2020w-clips-more-lookbook/

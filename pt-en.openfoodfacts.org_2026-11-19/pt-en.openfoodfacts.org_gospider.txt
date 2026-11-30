@@ -1,0 +1,18 @@
+https://pt-en.openfoodfacts.org/api
+https://pt-en.openfoodfacts.org/cgi
+https://pt-en.openfoodfacts.org/facets
+https://pt-en.openfoodfacts.org/cgi/product_image.pl
+https://pt-en.openfoodfacts.org/cgi/opensearch.pl
+https://pt-en.openfoodfacts.org/
+https://pt-en.openfoodfacts.org
+https://pt-en.openfoodfacts.org/code-of-conduct
+https://pt-en.openfoodfacts.org/cgi/manifest.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+https://pt-en.openfoodfacts.org/contribute
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+https://pt-en.openfoodfacts.org/discover
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js

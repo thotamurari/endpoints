@@ -1,0 +1,16 @@
+https://admiral.atlassian.net/
+https://admiral.atlassian.net/wiki/
+https://admiral.atlassian.net/sr/
+https://admiral.atlassian.net/si/
+https://admiral.atlassian.net/charts
+https://admiral.atlassian.net/secure/ConfigureReport.jspa
+https://admiral.atlassian.net/secure/ConfigureReport!default.jspa
+https://admiral.atlassian.net/secure/admin/
+https://admiral.atlassian.net/l/cx/
+https://admiral.atlassian.net/login
+https://admiral.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fadmiral.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc38a62de-6157-4b7f-bd6b-fdd537f94e1e%26continue%3Dhttps%253A%252F%252Fadmiral.atlassian.net%252F&application=admin--jira-atlas-75650&orgId=7b172b24-54a4-4ad0-95f6-cef1a3200d6e
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc38a62de-6157-4b7f-bd6b-fdd537f94e1e%26continue%3Dhttps%253A%252F%252Fadmiral.atlassian.net&application=admin--jira-atlas-75650&orgId=7b172b24-54a4-4ad0-95f6-cef1a3200d6e
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fc38a62de-6157-4b7f-bd6b-fdd537f94e1e%26continue%3Dhttps%253A%252F%252Fadmiral.atlassian.net%252Fwiki%252F&application=admin--confluence-atlas-75650&orgId=7b172b24-54a4-4ad0-95f6-cef1a3200d6e
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc38a62de-6157-4b7f-bd6b-fdd537f94e1e%26continue%3Dhttps%253A%252F%252Fadmiral.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=admin--jira-atlas-75650&orgId=7b172b24-54a4-4ad0-95f6-cef1a3200d6e

@@ -1,0 +1,10 @@
+https://albert.yourepo.com/
+https://albert.yourepo.com/.well-known/
+https://albert.yourepo.com/Release
+https://albert.yourepo.com/cgi-bin
+https://albert.yourepo.com/payment_endpoint
+https://albert.yourepo.com/*.inc$
+https://albert.yourepo.com/*.cgi
+https://albert.yourepo.com/*.bz2$
+https://albert.yourepo.com/*.deb$
+https://albert.yourepo.com

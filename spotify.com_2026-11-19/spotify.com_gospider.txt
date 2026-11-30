@@ -1,0 +1,46 @@
+https://spotify.com/*/about-us/contact/contact-spotify-password/
+https://spotify.com/*/about-us/contact/contact-spotify-account/
+https://spotify.com/*/get-spotify/*
+https://spotify.com/*/xhr/*
+https://spotify.com/*/external/*
+https://spotify.com/*/legal/*?ets=
+https://spotify.com/*/legal/advertiser-terms-and-conditions/
+https://spotify.com/*/legal/gdpr-article-15-information/
+https://spotify.com/*/legal/spotify-controller-data-processing-terms/
+https://spotify.com/*/legal/podcast-api-terms/
+https://spotify.com/*/legal/distribution-api-terms/
+https://spotify.com/*/account/cls/*
+https://spotify.com/*/starbuckspartners
+https://spotify.com/starbuckspartners
+https://spotify.com/ppt/*?
+https://spotify.com/partner/*?
+https://open.spotify.com/
+https://www.spotify.com/us/partner/*/
+https://www.spotify.com/us/*/starbuckspartners/
+https://www.spotify.com/us/*/about-us/contact/contact-spotify-password/
+https://www.spotify.com/us/*/account/cls/*/
+https://www.spotify.com/us/*/legal/*/?ets=
+https://www.spotify.com/us/*/legal/distribution-api-terms/
+https://www.spotify.com/us/*/legal/podcast-api-terms/
+https://www.spotify.com/us/*/about-us/contact/contact-spotify-account/
+https://www.spotify.com/us/*/legal/gdpr-article-15-information/
+https://www.spotify.com/us/*/get-spotify/*/
+https://www.spotify.com/us/*/xhr/*/
+https://www.spotify.com/us/*/legal/spotify-controller-data-processing-terms/
+https://www.spotify.com/us/*/legal/advertiser-terms-and-conditions/
+https://partner-provisioning.spotify.com/starbucks/
+https://www.spotify.com/us/*/external/*/
+[url] - [code-200] - https://partner-provisioning.spotify.com/js/navigation.js
+[url] - [code-200] - https://partner-provisioning.spotify.com/js/cookies.js
+[url] - [code-200] - https://partner-provisioning.spotify.com/js/landing.js
+[url] - [code-200] - https://partner-provisioning.spotify.com/js/pkce.js
+[url] - [code-200] - https://partner-provisioning.spotify.com/js/shared.js
+[url] - [code-200] - https://partner-provisioning.spotify.com/js/lang.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js
+https://www.spotify.com/us/download/
+https://www.spotify.com/us/signup/
+https://open.spotify.com
+[url] - [code-200] - https://www-fallback.spotifycdn.com/_next/static/chunks/a6bb6cfc-1a98e4c919b290a2.js
+https://www.spotify.com/us/about-us/contact/
+[url] - [code-200] - https://www-fallback.spotifycdn.com/_next/static/EhSozc7GcZTpPEFqFULCs/_buildManifest.js

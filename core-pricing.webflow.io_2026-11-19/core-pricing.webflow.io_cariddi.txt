@@ -1,0 +1,7 @@
+https://core-pricing.webflow.io/robots.txt
+https://core-pricing.webflow.io/sitemap.xml
+https://core-pricing.webflow.io/
+[ Facebook Client ID ] fbq('init', '2888336614615160' in https://core-pricing.webflow.io/
+[ txt ] https://core-pricing.webflow.io/robots.txt matched!
+[ xml ] https://core-pricing.webflow.io/sitemap.xml matched!
+[ HTML comment ] <!-- This site was created in Webflow. https://webflow.com --> in https://core-pricing.webflow.io/

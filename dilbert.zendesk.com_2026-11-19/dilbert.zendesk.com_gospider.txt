@@ -1,0 +1,152 @@
+https://dilbert.zendesk.com/children
+https://dilbert.zendesk.com/groups
+https://dilbert.zendesk.com/organizations
+https://dilbert.zendesk.com/requests
+https://dilbert.zendesk.com/registration
+https://dilbert.zendesk.com/plans
+https://dilbert.zendesk.com/accounts
+https://dilbert.zendesk.com/account
+https://dilbert.zendesk.com/proxy
+https://dilbert.zendesk.com/rules
+https://dilbert.zendesk.com/tags
+https://dilbert.zendesk.com/ticket_fields
+https://dilbert.zendesk.com/reports
+https://dilbert.zendesk.com/search
+https://dilbert.zendesk.com/slas
+https://dilbert.zendesk.com/integrations
+https://dilbert.zendesk.com/users
+https://dilbert.zendesk.com/suspended_tickets
+https://dilbert.zendesk.com/events
+https://dilbert.zendesk.com/console
+https://dilbert.zendesk.com/requests/*/satisfaction/
+https://dilbert.zendesk.com/hc/activity
+https://dilbert.zendesk.com/hc/change_language/
+https://dilbert.zendesk.com/hc/communities/public/topics/*?*filter=
+https://dilbert.zendesk.com/hc/communities/public/questions$
+https://dilbert.zendesk.com/hc/communities/public/questions?*filter=
+https://dilbert.zendesk.com/hc/communities/public/questions/unanswered
+https://dilbert.zendesk.com/hc/*/signin
+https://dilbert.zendesk.com/hc/requests/
+https://dilbert.zendesk.com/hc/*/requests/
+https://dilbert.zendesk.com/hc/*/requests/new
+https://dilbert.zendesk.com/hc/*/search
+https://dilbert.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://dilbert.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://dilbert.zendesk.com/access/normal
+https://dilbert.zendesk.com/access/sso_bypass
+https://dilbert.zendesk.com/access/unauthenticated
+https://dilbert.zendesk.com/theming
+https://dilbert.zendesk.com/knowledge
+https://dilbert.zendesk.com/access/
+https://dilbert.zendesk.com/auth/
+https://dilbert.zendesk.com/cdn-cgi/
+https://dilbert.zendesk.com/tickets
+https://dilbert.zendesk.com
+https://dilbert.zendesk.com/agent/admin/ticket_fields
+https://dilbert.zendesk.com/auth/v3/signin?role=end_user
+https://dilbert.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Funiversaluclick.zendesk.com&auth_origin=360003992393%2Cfalse%2Ctrue&brand_id=360003992393&locale=1&return_to=https%3A%2F%2Fdilbert.zendesk.com%2F&theme=hc
+https://universaluclick.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdilbert.zendesk.com%2Ftags&role=end_user
+https://universaluclick.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdilbert.zendesk.com%2Fsuspended_tickets&role=end_user
+https://universaluclick.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdilbert.zendesk.com%2Frules&role=end_user
+https://dilbert.zendesk.com/auth/v3/signin?brand_id=360003992393&return_to=https%3A%2F%2Fdilbert.zendesk.com%2Ftheming&role=end_user
+https://universaluclick.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdilbert.zendesk.com%2Fusers&role=end_user
+https://universaluclick.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdilbert.zendesk.com%2Forganizations&role=end_user
+https://dilbert.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://dilbert.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+https://dilbert.zendesk.com/auth/v3/register?brand_id=360003992393&return_to=null&locale=en-us
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://dilbert.zendesk.com/auth/v3/password/forgot?brand_id=360003992393&return_to=null&locale=en-us
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://dilbert.zendesk.com/auth/v3/_next/
+https://dilbert.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://dilbert.zendesk.com/static/chunks/
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://universaluclick.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://dilbert.zendesk.com/sso_bypass
+https://dilbert.zendesk.com/tsv
+https://dilbert.zendesk.com/mfa/required
+https://dilbert.zendesk.com/mfa/manage
+https://dilbert.zendesk.com/password/forgot
+https://dilbert.zendesk.com/mfa
+https://dilbert.zendesk.com/_error
+https://dilbert.zendesk.com/mfa/setup
+https://dilbert.zendesk.com/register
+https://dilbert.zendesk.com/password/set
+https://dilbert.zendesk.com/error
+https://dilbert.zendesk.com/_app
+https://dilbert.zendesk.com/password/reset
+https://dilbert.zendesk.com/access/token
+https://dilbert.zendesk.com/signin
+https://dilbert.zendesk.com/auth/v3/_next/image
+https://dilbert.zendesk.com/application/json
+https://dilbert.zendesk.com/mobile/redirect
+https://dilbert.zendesk.com/auth/v3/api/v1/login/magic
+https://dilbert.zendesk.com/_next/static/immutable
+[url] - [code-200] - https://dilbert.zendesk.com/api/v2/users/me.json
+https://dilbert.zendesk.com/access/login
+https://dilbert.zendesk.com/auth/v3/signin
+https://dilbert.zendesk.com/auth/v3/password/forgot
+[url] - [code-200] - https://dilbert.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://dilbert.zendesk.com/mobile/switcher?is_mobile=false
+https://dilbert.zendesk.com/America/Chicago
+https://dilbert.zendesk.com/auth/v3/register
+https://dilbert.zendesk.com/auth/v3/api/v1/password/forgot
+https://dilbert.zendesk.com/password/validate_password
+https://dilbert.zendesk.com/a/b
+https://dilbert.zendesk.com/verification/details
+https://dilbert.zendesk.com/
+https://dilbert.zendesk.com/a/i
+https://dilbert.zendesk.com/YYYY/MM/DD
+https://dilbert.zendesk.com/YY/MM/DD
+https://dilbert.zendesk.com/_next/image
+https://dilbert.zendesk.com/_next/
+https://dilbert.zendesk.com/_next
+https://dilbert.zendesk.com/#?
+https://dilbert.zendesk.com/404
+https://dilbert.zendesk.com/text/partytown
+https://dilbert.zendesk.com/_next/data/
+https://dilbert.zendesk.com/api/
+https://dilbert.zendesk.com/:path*
+https://dilbert.zendesk.com/_global-error
+https://dilbert.zendesk.com/next/router
+https://dilbert.zendesk.com/_next/development/request-insights
+https://dilbert.zendesk.com/text/css
+https://dilbert.zendesk.com/index
+https://dilbert.zendesk.com/_not-found
+https://dilbert.zendesk.com/image/webp
+https://dilbert.zendesk.com/text/plain
+https://dilbert.zendesk.com/index/
+https://dilbert.zendesk.com/api
+https://dilbert.zendesk.com/500
+https://dilbert.zendesk.com/_document
+https://dilbert.zendesk.com/public/locales
+https://dilbert.zendesk.com/fantasy-land/reduce
+https://dilbert.zendesk.com/fantasy-land/equals
+https://dilbert.zendesk.com/i18next/PATH_KEY
+https://dilbert.zendesk.com/fantasy-land/map
+https://dilbert.zendesk.com/fantasy-land/filter

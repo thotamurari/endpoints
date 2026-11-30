@@ -1,0 +1,46 @@
+https://bankos-hub.accenture.com
+[url] - [code-200] - https://bankos-hub.accenture.com/portal-nav-modules.js
+[url] - [code-200] - https://bankos-hub.accenture.com/env-request-service.js
+[url] - [code-200] - https://bankos-hub.accenture.com/env-request-form.js
+[url] - [code-200] - https://bankos-hub.accenture.com/auth.js
+[url] - [code-200] - https://bankos-hub.accenture.com/hub-loading.js
+[url] - [code-200] - https://bankos-hub.accenture.com/config.js
+
+[url] - [code-200] - https://bankos-hub.accenture.com/portfolio-service.js
+[url] - [code-200] - https://bankos-hub.accenture.com/portal.app.js
+[url] - [code-200] - https://bankos-hub.accenture.com/hub-dom.js
+[url] - [code-200] - https://bankos-hub.accenture.com/portal-nav-access.js
+[url] - [code-200] - https://bankos-hub.accenture.com/hub-context-selector.js
+[url] - [code-200] - https://bankos-hub.accenture.com/hub-context.js
+https://bankos-hub.accenture.com/api/infra-request
+https://bankos-hub.accenture.com/application/octet-stream
+https://bankos-hub.accenture.com/api/infra-request/bootstrap
+https://bankos-hub.accenture.com/api/infra-request/attachments/presign
+https://bankos-hub.accenture.com/application/json
+https://bankos-hub.accenture.com/daily-demands.html
+https://bankos-hub.accenture.com/api/daily-demands/assignees
+https://bankos-hub.accenture.com/api/portfolio
+https://bankos-hub.accenture.com/dynatrace-dashboard.html
+https://bankos-hub.accenture.com/project-tracking.html
+https://bankos-hub.accenture.com/api/portfolio/summary
+https://bankos-hub.accenture.com/executive-overview.html
+https://bankos-hub.accenture.com/api/portfolio/admin/projects
+https://bankos-hub.accenture.com/api/daily-demands
+https://bankos-hub.accenture.com/api/portfolio/admin/isd
+https://bankos-hub.accenture.com/api/portfolio/project-tracking
+https://bankos-hub.accenture.com/auth/session
+https://bankos-hub.accenture.com/api/portfolio/clients
+https://bankos-hub.accenture.com/api/portfolio/project-overview
+https://bankos-hub.accenture.com/security-dashboard.html
+[url] - [code-200] - https://bankos-hub.accenture.com/executive-overview.app.js
+[url] - [code-200] - https://bankos-hub.accenture.com/portfolio-field-utils.js
+[url] - [code-200] - https://bankos-hub.accenture.com/portfolio-executive-helpers.js
+https://bankos-hub.accenture.com/engineering.html
+https://bankos-hub.accenture.com/api/portfolio/admin/access/catalog-keys
+https://bankos-hub.accenture.com/api/portfolio/admin/access/meta
+[url] - [code-200] - https://bankos-hub.accenture.com/portfolio-labels.js
+https://bankos-hub.accenture.com/cloud-cost-dashboard.html
+https://bankos-hub.accenture.com/project-overview.html
+https://bankos-hub.accenture.com/api/portfolio/admin/access/preview
+https://bankos-hub.accenture.com/api/portfolio/admin/isd/presign
+https://bankos-hub.accenture.com/index.html

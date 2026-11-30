@@ -1,0 +1,10 @@
+https://docs.avito.ru/
+https://docs.avito.ru/login
+[url] - [code-200] - https://docs.avito.ru/apps/announcementbanner/l10n/en.js?v=ccf36b1f-9
+https://docs.avito.ru/core/img/manifest.json
+[url] - [code-200] - https://docs.avito.ru/apps/customshareauth/js/customshareauth-main.js?v=ccf36b1f-9
+[url] - [code-200] - https://docs.avito.ru/dist/core-login.js?v=ccf36b1f-9
+
+[url] - [code-200] - https://docs.avito.ru/dist/core-main.js?v=ccf36b1f-9
+[url] - [code-200] - https://docs.avito.ru/dist/core-common.js?v=ccf36b1f-9
+https://docs.avito.ru/login/webauthn/start

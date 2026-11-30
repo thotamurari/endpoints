@@ -1,0 +1,6 @@
+https://apps.apple.com/WebObjects/*
+https://apps.apple.com/api/*
+https://apps.apple.com/includes/*
+https://apps.apple.com/v1/*
+https://apps.apple.com/*/search?*
+https://apps.apple.com/us/iphone/today

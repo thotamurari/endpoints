@@ -1,0 +1,27 @@
+https://ads.hopi.com.tr/landing
+https://ads.hopi.com.tr/api/
+https://ads.hopi.com.tr/dashboard
+https://ads.hopi.com.tr/admin
+https://ads.hopi.com.tr/campaigns
+https://ads.hopi.com.tr/audience
+https://ads.hopi.com.tr/creatives
+https://ads.hopi.com.tr/reports
+https://ads.hopi.com.tr/billing
+https://ads.hopi.com.tr/settings
+https://ads.hopi.com.tr/hopiAdsi
+https://ads.hopi.com.tr/login
+https://ads.hopi.com.tr/register
+https://ads.hopi.com.tr/forgot-password
+https://ads.hopi.com.tr/reset-password
+https://ads.hopi.com.tr/verify-email
+https://ads.hopi.com.tr/
+https://ads.hopi.com.tr
+https://ads.hopi.com.tr/llms.txt
+[url] - [code-200] - https://ads.hopi.com.tr/landing/js/config.js
+
+https://ads.hopi.com.tr/landing/site.webmanifest
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LcjOfEtAAAAAOv2VdY-U5l1uJd4ktkPBRuaHOeT
+[url] - [code-200] - https://ads.hopi.com.tr/landing/js/demo-form.js
+[url] - [code-200] - https://ads.hopi.com.tr/landing/js/main.js
+[url] - [code-200] - https://ads.hopi.com.tr/landing/js/consent.js
+[url] - [code-200] - https://ads.hopi.com.tr/landing/js/consent-config.js

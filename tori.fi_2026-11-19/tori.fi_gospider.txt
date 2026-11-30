@@ -1,0 +1,59 @@
+https://tori.fi/map/
+https://tori.fi/map*
+https://tori.fi/messages*
+https://tori.fi/recommerce-seller-b2c-api/
+https://tori.fi/profile*
+https://tori.fi/contact/*
+https://tori.fi/report/*
+https://tori.fi/*?sort=
+https://tori.fi/*&sort=
+https://tori.fi/my-page
+https://tori.fi/privacy$
+https://tori.fi/backoffice
+https://tori.fi/notifications$
+https://tori.fi/create-item
+https://tori.fi/my-items
+https://tori.fi/my-reviews
+https://tori.fi/saved-searches
+https://tori.fi/favorites
+https://tori.fi/favorite-frontend-api/*
+https://tori.fi/boost-login/boost-login/signin-aurora
+https://tori.fi/recommerce/buy/new
+https://www.tori.fi/
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fmy-reviews
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Frecommerce%2Fbuy%2Fnew
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fmy-page
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fmy-items
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Ffavorites
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fcontact%2F*
+https://www.tori.fi/map/
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fmessages*
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fsaved-searches
+[url] - [code-200] - https://www.tori.fi/auth/bundle/login-redirect-identity-sdk/main.js?cachebuster=27
+[url] - [code-200] - https://static.finncdn.no/_c/cookie-whitelist/v1.0.22/clean.min.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.min.js
+[url] - [code-200] - https://cdn.trackjs.com/agent/v3/latest/t.js
+[url] - [code-200] - https://static.finncdn.no/_c/polyfill/v2.0.0/polyfills.js
+[url] - [code-200] - https://log.medietall.no/analytics.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.js
+
+[url] - [code-200] - https://www.tori.fi/sourcepoint/anonymous.js
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.min.js
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.js
+https://www.tori.fi/auth/login
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fnotifications
+https://assets.tori.fi/pkg/broadcast-podlet/1.0.62/main.js
+https://www.tori.fi
+[url] - [code-200] - https://assets.tori.fi/pkg/@warp-ds/elements/~2/index.js
+https://assets.tori.fi/pkg/@warp-ds/elements/v2/index.js
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fcreate-item%2Fstart
+https://assets.tori.fi/pkg/topbar/1.0.437/header.js
+https://www.tori.fi/manifest.json
+https://www.tori.fi/auth/login?redirectUrl=https%3A%2F%2Fwww.tori.fi%2Fmessages
+https://www.tori.fi/yrityksille
+https://assets.tori.fi/pkg/map-podlet/1.0.848/index.js
+https://www.tori.fi/preference-sync
+https://tori.fi/preference-sync
+https://cmpv2.tori.fi
+[url] - [code-200] - https://static.pro.cmp.m10s.io/dist/retrieve.js
+[url] - [code-200] - https://static.pro.cmp.m10s.io/dist/index.js

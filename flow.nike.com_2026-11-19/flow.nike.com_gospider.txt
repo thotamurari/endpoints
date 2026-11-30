@@ -1,0 +1,49 @@
+https://flow.nike.com
+[url] - [code-200] - https://js-cdn.dynatrace.com/jstag/19343e753a3/bf78553yuh/1051753b52e58dc8_complete.js
+https://flow.nike.com/
+[url] - [code-200] - https://flow.nike.com/main.462af59a5a45504c.js
+[url] - [code-200] - https://flow.nike.com/1127.e3429687151af80c.js
+[url] - [code-200] - https://flow.nike.com/runtime.42049b8ebfde9e24.js
+
+https://flow.nike.com/application/json
+https://flow.nike.com/text/css
+https://flow.nike.com/v1/token
+https://flow.nike.com/react/jsx-runtime
+https://flow.nike.com/assumable-roles/v1
+https://flow.nike.com/clear-role/v1
+https://flow.nike.com/text/javascript
+[url] - [code-200] - https://flow.nike.com/federation-manifest.json
+[url] - [code-200] - https://flow.nike.com/assets/sharedWorkerTokenWorker.js
+https://flow.nike.com/assume-role/v1
+[url] - [code-200] - https://flow.nike.com/mf-stats.json
+https://flow.nike.com/assumed-role/v1
+[url] - [code-200] - https://flow.nike.com/bootstrap.js
+[url] - [code-200] - https://flow.nike.com/mf-manifest.json
+[url] - [code-200] - https://flow.nike.com/gtm.js
+https://flow.nike.com/font/woff2
+https://flow.nike.com/.well-known/openid-configuration
+https://flow.nike.com/idp/myaccount/emails
+https://flow.nike.com/application/x-www-form-urlencoded
+https://flow.nike.com/v1/revoke
+https://flow.nike.com/ie8-eventlistener/storage
+https://flow.nike.com/api/v1/sessions/me/lifecycle/refresh
+https://flow.nike.com/v1/logout
+https://flow.nike.com/api/v1/authn/introspect
+https://flow.nike.com/login/sessionCookieRedirect
+https://flow.nike.com/idp/myaccount/phones
+https://flow.nike.com/v1/authorize
+https://flow.nike.com/idp/myaccount/profile/schema
+https://flow.nike.com/application/octet-stream
+https://flow.nike.com/api/v1/authn/recovery/password
+https://flow.nike.com/oauth2
+https://flow.nike.com/idp/myaccount/profile
+https://flow.nike.com/api/v1/authn
+https://flow.nike.com/api/v1/authn/recovery/token
+https://flow.nike.com/multipart/form-data
+https://flow.nike.com/idp/myaccount/password
+https://flow.nike.com/v1/userinfo
+https://flow.nike.com/auth/services/devicefingerprint
+https://flow.nike.com/.well-known/webfinger
+https://flow.nike.com/api/v1/authn/recovery/unlock
+https://flow.nike.com/oauth2/
+https://flow.nike.com/api/v1/sessions/me

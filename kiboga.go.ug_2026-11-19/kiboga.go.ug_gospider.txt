@@ -1,0 +1,82 @@
+https://kiboga.go.ug/misc/*.css$
+https://kiboga.go.ug/misc/*.css?
+https://kiboga.go.ug/misc/*.js$
+https://kiboga.go.ug/misc/*.js?
+https://kiboga.go.ug/misc/*.gif
+https://kiboga.go.ug/misc/*.jpg
+https://kiboga.go.ug/misc/*.jpeg
+https://kiboga.go.ug/misc/*.png
+https://kiboga.go.ug/modules/*.css$
+https://kiboga.go.ug/modules/*.css?
+https://kiboga.go.ug/modules/*.js$
+https://kiboga.go.ug/modules/*.js?
+https://kiboga.go.ug/modules/*.gif
+https://kiboga.go.ug/modules/*.jpg
+https://kiboga.go.ug/modules/*.jpeg
+https://kiboga.go.ug/modules/*.png
+https://kiboga.go.ug/profiles/*.css$
+https://kiboga.go.ug/profiles/*.css?
+https://kiboga.go.ug/profiles/*.js$
+https://kiboga.go.ug/profiles/*.js?
+https://kiboga.go.ug/profiles/*.gif
+https://kiboga.go.ug/profiles/*.jpg
+https://kiboga.go.ug/profiles/*.jpeg
+https://kiboga.go.ug/profiles/*.png
+https://kiboga.go.ug/themes/*.css$
+https://kiboga.go.ug/themes/*.css?
+https://kiboga.go.ug/themes/*.js$
+https://kiboga.go.ug/themes/*.js?
+https://kiboga.go.ug/themes/*.gif
+https://kiboga.go.ug/themes/*.jpg
+https://kiboga.go.ug/themes/*.jpeg
+https://kiboga.go.ug/themes/*.png
+https://kiboga.go.ug/includes/
+https://kiboga.go.ug/misc/
+https://kiboga.go.ug/modules/
+https://kiboga.go.ug/profiles/
+https://kiboga.go.ug/scripts/
+https://kiboga.go.ug/themes/
+https://kiboga.go.ug/CHANGELOG.txt
+https://kiboga.go.ug/cron.php
+https://kiboga.go.ug/INSTALL.mysql.txt
+https://kiboga.go.ug/INSTALL.pgsql.txt
+https://kiboga.go.ug/INSTALL.sqlite.txt
+https://kiboga.go.ug/install.php
+https://kiboga.go.ug/INSTALL.txt
+https://kiboga.go.ug/LICENSE.txt
+https://kiboga.go.ug/MAINTAINERS.txt
+https://kiboga.go.ug/update.php
+https://kiboga.go.ug/UPGRADE.txt
+https://kiboga.go.ug/xmlrpc.php
+https://kiboga.go.ug/admin/
+https://kiboga.go.ug/comment/reply/
+https://kiboga.go.ug/filter/tips/
+https://kiboga.go.ug/node/add/
+https://kiboga.go.ug/search/
+https://kiboga.go.ug/user/register/
+https://kiboga.go.ug/user/password/
+https://kiboga.go.ug/user/login/
+https://kiboga.go.ug/user/logout/
+https://kiboga.go.ug/?q=admin/
+https://kiboga.go.ug/?q=comment/reply/
+https://kiboga.go.ug/?q=filter/tips/
+https://kiboga.go.ug/?q=node/add/
+https://kiboga.go.ug/?q=search/
+https://kiboga.go.ug/?q=user/password/
+https://kiboga.go.ug/?q=user/register/
+https://kiboga.go.ug/?q=user/login/
+https://kiboga.go.ug/?q=user/logout/
+[url] - [code-200] - https://kiboga.go.ug/misc/jquery.once.js?v=1.2
+https://kiboga.go.ug/search/node
+[url] - [code-200] - https://kiboga.go.ug/misc/drupal.js?0
+[url] - [code-200] - https://kiboga.go.ug/misc/jquery.js?v=1.4.4
+https://kiboga.go.ug
+https://kiboga.go.ug/
+[url] - [code-200] - https://kiboga.go.ug/misc/jquery-extend-3.4.0.js?v=1.4.4
+https://kiboga.go.ug/rss.xml
+https://kiboga.go.ug/dept/education
+https://kiboga.go.ug/lg/overview
+[url] - [code-200] - https://kiboga.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.12.4
+https://kiboga.go.ug/about-us
+[url] - [code-200] - https://kiboga.go.ug/sites/all/modules/admin_menu/admin_devel/admin_devel.js?s8u549
+[url] - [code-200] - https://kiboga.go.ug/misc/drupal.js?s8u549

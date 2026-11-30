@@ -1,0 +1,36 @@
+https://usertraining.momentum.accenture.com/
+https://usertraining.momentum.accenture.com
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/version-loader.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/envconf.js
+
+https://usertraining.momentum.accenture.com/application/javascript
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/react-dom.development.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/react.development.min.js
+https://usertraining.momentum.accenture.com/js/application/javascript
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/system.min.js
+https://usertraining.momentum.accenture.com/uive/build-version
+[url] - [code-200] - https://usertraining.momentum.accenture.com/app-root-config.js?v=
+https://usertraining.momentum.accenture.com/build-version
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/single-spa.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/amd.js
+https://usertraining.momentum.accenture.com/uiins/build-version
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/single-spa.min.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/react.development.js
+https://usertraining.momentum.accenture.com/uivd/build-version
+[url] - [code-200] - https://usertraining.momentum.accenture.com/app-bootstrap.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/system.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/amd.min.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/react-dom.development.min.js
+[url] - [code-200] - https://usertraining.momentum.accenture.com/js/import-map-overrides.js
+https://usertraining.momentum.accenture.com/js/image/x-icon
+https://usertraining.momentum.accenture.com/image/x-icon
+https://usertraining.momentum.accenture.com/js/text/javascript
+https://usertraining.momentum.accenture.com/text/javascript
+https://usertraining.momentum.accenture.com/text/css
+https://usertraining.momentum.accenture.com/js/text/css
+https://usertraining.momentum.accenture.com/js/MyComponent
+https://usertraining.momentum.accenture.com/MyComponent
+https://usertraining.momentum.accenture.com/js/scheduler/unstable_mock
+https://usertraining.momentum.accenture.com/react-dom/test-utils
+https://usertraining.momentum.accenture.com/scheduler/unstable_mock
+https://usertraining.momentum.accenture.com/js/react-dom/test-utils

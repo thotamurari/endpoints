@@ -1,0 +1,25 @@
+https://marketplace.cloud.ru
+https://marketplace.cloud.ru/manifest.json
+[url] - [code-200] - https://marketplace.cloud.ru/build/theme-init.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/dynamic-import-maps.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/dynamic-import-maps.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/amd.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/bootstrap-init.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/system.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/amd.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/named-register.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/named-exports.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/importmap.json
+
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/system.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/named-exports.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/systemjs/extras/named-register.js
+https://marketplace.cloud.ru/application/javascript
+https://marketplace.cloud.ru/build/libs/systemjs/application/javascript
+https://marketplace.cloud.ru/build/react-dom/client
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/react/react.production.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/react-dom/react-dom.production.min.js
+[url] - [code-200] - https://marketplace.cloud.ru/build/libs/single-spa/single-spa.min.js
+https://marketplace.cloud.ru/react-dom/client
+[url] - [code-200] - https://marketplace.cloud.ru/build/root-config.js?hash=52283e7b
+[url] - [code-200] - https://marketplace.cloud.ru/sources/runtime-components/cloudplatform-spa-runtime-components.js

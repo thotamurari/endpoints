@@ -1,0 +1,104 @@
+https://internet.zendesk.com/children
+https://internet.zendesk.com/groups
+https://internet.zendesk.com/organizations
+https://internet.zendesk.com/requests
+https://internet.zendesk.com/registration
+https://internet.zendesk.com/plans
+https://internet.zendesk.com/accounts
+https://internet.zendesk.com/account
+https://internet.zendesk.com/proxy
+https://internet.zendesk.com/rules
+https://internet.zendesk.com/tags
+https://internet.zendesk.com/ticket_fields
+https://internet.zendesk.com/reports
+https://internet.zendesk.com/search
+https://internet.zendesk.com/slas
+https://internet.zendesk.com/integrations
+https://internet.zendesk.com/users
+https://internet.zendesk.com/suspended_tickets
+https://internet.zendesk.com/events
+https://internet.zendesk.com/console
+https://internet.zendesk.com/requests/*/satisfaction/
+https://internet.zendesk.com/hc/activity
+https://internet.zendesk.com/hc/change_language/
+https://internet.zendesk.com/hc/communities/public/topics/*?*filter=
+https://internet.zendesk.com/hc/communities/public/questions$
+https://internet.zendesk.com/hc/communities/public/questions?*filter=
+https://internet.zendesk.com/hc/communities/public/questions/unanswered
+https://internet.zendesk.com/hc/*/signin
+https://internet.zendesk.com/hc/requests/
+https://internet.zendesk.com/hc/*/requests/
+https://internet.zendesk.com/hc/*/requests/new
+https://internet.zendesk.com/hc/*/search
+https://internet.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://internet.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://internet.zendesk.com/access/normal
+https://internet.zendesk.com/access/sso_bypass
+https://internet.zendesk.com/access/unauthenticated
+https://internet.zendesk.com/theming
+https://internet.zendesk.com/knowledge
+https://internet.zendesk.com/access/
+https://internet.zendesk.com/auth/
+https://internet.zendesk.com/cdn-cgi/
+https://internet.zendesk.com/tickets
+https://internet.zendesk.com/auth/v3/signin?brand_id=360000841551&role=end_user
+https://internet.zendesk.com/agent/admin/ticket_fields
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Fusers&role=end_user
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Ftags&role=end_user
+https://internet.zendesk.com/auth/v3/signin?role=end_user
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Freports&role=agent
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Fsuspended_tickets&role=end_user
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Frules&role=end_user
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Forganizations&role=end_user
+https://internet.zendesk.com/auth/v3/signin?brand_id=360000841551&return_to=https%3A%2F%2Finternet.zendesk.com%2Ftheming&role=end_user
+https://internet.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Finternet.zendesk.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://internet.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://internet.zendesk.com/hc
+https://internet.zendesk.com/auth/v3/register?brand_id=360000841551&return_to=null&locale=en-us
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://internet.zendesk.com/auth/v3/password/forgot?brand_id=360000841551&return_to=null&locale=en-us
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://internet.zendesk.com/auth/v3/_next/
+https://internet.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://internet.zendesk.com/static/chunks/
+https://internet.zendesk.com/mfa/manage
+https://internet.zendesk.com/_error
+https://internet.zendesk.com/mfa/setup
+https://internet.zendesk.com/error
+https://internet.zendesk.com/sso_bypass
+https://internet.zendesk.com/register
+https://internet.zendesk.com/mfa
+https://internet.zendesk.com/tsv
+https://internet.zendesk.com/password/reset
+https://internet.zendesk.com/mfa/required
+https://internet.zendesk.com/password/forgot
+https://internet.zendesk.com/password/set
+https://internet.zendesk.com/signin
+https://internet.zendesk.com/_next/static/immutable
+https://internet.zendesk.com/_app
+https://internet.zendesk.com/auth/v3/_next/image
+[url] - [code-200] - https://internet.zendesk.com/api/v2/users/me.json
+https://internet.zendesk.com/mobile/redirect
+https://internet.zendesk.com/auth/v3/signin
+https://internet.zendesk.com/auth/v3/api/v1/login/magic
+https://internet.zendesk.com/auth/v3/password/forgot?brand_id=360000841551&return_to=https%253A%252F%252Finternet.zendesk.com%252Ftickets%253Fbrand_id%253D360000841551&locale=en-us
+https://internet.zendesk.com/access/login
+https://internet.zendesk.com/application/json
+https://internet.zendesk.com/auth/v3/password/forgot?brand_id=360000841551&return_to=https%253A%252F%252Finternet.zendesk.com%252Freports%253Fbrand_id%253D360000841551&locale=en-us
+https://internet.zendesk.com/auth/v3/password/forgot
+https://internet.zendesk.com/Australia/Perth
+[url] - [code-200] - https://internet.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js

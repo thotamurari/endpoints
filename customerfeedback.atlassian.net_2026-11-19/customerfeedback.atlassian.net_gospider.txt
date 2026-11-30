@@ -1,0 +1,16 @@
+https://customerfeedback.atlassian.net/
+https://customerfeedback.atlassian.net/wiki/
+https://customerfeedback.atlassian.net/sr/
+https://customerfeedback.atlassian.net/si/
+https://customerfeedback.atlassian.net/charts
+https://customerfeedback.atlassian.net/secure/ConfigureReport.jspa
+https://customerfeedback.atlassian.net/secure/ConfigureReport!default.jspa
+https://customerfeedback.atlassian.net/secure/admin/
+https://customerfeedback.atlassian.net/l/cx/
+https://customerfeedback.atlassian.net/login
+https://customerfeedback.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcustomerfeedback.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F448e3b09-19f5-4d4f-adde-5076020ac077%26continue%3Dhttps%253A%252F%252Fcustomerfeedback.atlassian.net&application=jira&orgId=2346a038-3c8c-498b-a79b-e7847859868d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F448e3b09-19f5-4d4f-adde-5076020ac077%26continue%3Dhttps%253A%252F%252Fcustomerfeedback.atlassian.net%252Fwiki%252F&application=confluence&orgId=2346a038-3c8c-498b-a79b-e7847859868d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F448e3b09-19f5-4d4f-adde-5076020ac077%26continue%3Dhttps%253A%252F%252Fcustomerfeedback.atlassian.net%252F&application=jira&orgId=2346a038-3c8c-498b-a79b-e7847859868d
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F448e3b09-19f5-4d4f-adde-5076020ac077%26continue%3Dhttps%253A%252F%252Fcustomerfeedback.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=2346a038-3c8c-498b-a79b-e7847859868d

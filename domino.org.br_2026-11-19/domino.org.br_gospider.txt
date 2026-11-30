@@ -1,0 +1,70 @@
+https://domino.org.br/wp-admin/
+https://domino.org.br/wp-admin/admin-ajax.php
+https://domino.org.br
+https://domino.org.br/wp-login.php?redirect_to=https%3A%2F%2Fdomino.org.br%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+
+[url] - [code-200] - https://domino.org.br/wp-includes/js/wp-tooltip.js?ver=7.1.4
+https://domino.org.br/wp-login.php?action=lostpassword
+[url] - [code-200] - https://domino.org.br/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://domino.org.br/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://domino.org.br/wp-includes/js/wp-util.min.js?ver=7.1.4
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://domino.org.br/wp-admin/js/password-strength-meter.js?ver=7.1.4
+[url] - [code-200] - https://domino.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://domino.org.br/wp-admin/js/user-profile.js?ver=7.1.4
+[url] - [code-200] - https://domino.org.br/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://domino.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://domino.org.br/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://domino.org.br/wp-admin/js/password-strength-meter.min.js?ver=7.1.4
+[url] - [code-200] - https://domino.org.br/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+https://domino.org.br/
+[url] - [code-200] - https://domino.org.br/wp-includes/js/wp-util.js?ver=7.1.4
+[url] - [code-200] - https://domino.org.br/wp-admin/js/user-profile.min.js?ver=7.1.4
+[url] - [code-200] - https://domino.org.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://domino.org.br/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+https://domino.org.br/wp-login.php
+[url] - [code-200] - https://domino.org.br/wp-content/themes/hostinger-ai-theme/assets/js/front-scripts.min.js?ver=2.1.10
+[url] - [code-200] - https://domino.org.br/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://domino.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.3.6
+https://domino.org.br/feed/
+https://domino.org.br/comments/feed/
+https://domino.org.br/quem-somos/
+https://domino.org.br/torneios-e-calendario/
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2F&format=xml
+[url] - [code-200] - https://domino.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.3.6
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2F
+https://domino.org.br/contato/
+[url] - [code-200] - https://domino.org.br/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+https://domino.org.br/wp-json/
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=1bf28ded04f9f188bdcb
+[url] - [code-200] - https://domino.org.br/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+[url] - [code-200] - https://domino.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=4.3.6
+[url] - [code-200] - https://domino.org.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.3.6
+https://domino.org.br/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9
+https://domino.org.br/xmlrpc.php?rsd
+[url] - [code-200] - https://domino.org.br/wp-includes/js/dist/script-modules/block-library/navigation/view.js?ver=1bf28ded04f9f188bdcb
+https://domino.org.br/noticias/
+https://domino.org.br/wp-json/wp/v2/pages/9
+[url] - [code-200] - https://domino.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.3.6
+[url] - [code-200] - https://domino.org.br/wp-content/plugins/elementor/assets/js/frontend.js?ver=4.3.6
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Ftorneios-e-calendario%2F
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Fcontato%2F
+https://domino.org.br/wp-json/wp/v2/pages/11
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Ftorneios-e-calendario%2F&format=xml
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Fcontato%2F&format=xml
+https://domino.org.br/wp-json/wp/v2/pages/12
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Fquem-somos%2F&format=xml
+https://domino.org.br/wp-json/wp/v2/pages/13
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Fquem-somos%2F
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Fnoticias%2F
+https://domino.org.br/a-federacao-amazonense-de-domino-uma-historia-de-paixao-e-competicoes/
+https://domino.org.br/wp-json/wp/v2/pages/10
+https://domino.org.br/a-importancia-do-domino-na-cultura-amazonica/
+https://domino.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdomino.org.br%2Fnoticias%2F&format=xml

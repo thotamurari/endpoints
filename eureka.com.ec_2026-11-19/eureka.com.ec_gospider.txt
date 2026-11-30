@@ -1,0 +1,187 @@
+https://eureka.com.ec/*/modules/*.css
+https://eureka.com.ec/*/modules/*.js
+https://eureka.com.ec/*/modules/*.png
+https://eureka.com.ec/*/modules/*.jpg
+https://eureka.com.ec/js/jquery/*
+https://eureka.com.ec/*?order=
+https://eureka.com.ec/*?tag=
+https://eureka.com.ec/*?id_currency=
+https://eureka.com.ec/*?search_query=
+https://eureka.com.ec/*?back=
+https://eureka.com.ec/*?n=
+https://eureka.com.ec/*&order=
+https://eureka.com.ec/*&tag=
+https://eureka.com.ec/*&id_currency=
+https://eureka.com.ec/*&search_query=
+https://eureka.com.ec/*&back=
+https://eureka.com.ec/*&n=
+https://eureka.com.ec/*controller=addresses
+https://eureka.com.ec/*controller=address
+https://eureka.com.ec/*controller=authentication
+https://eureka.com.ec/*controller=cart
+https://eureka.com.ec/*controller=discount
+https://eureka.com.ec/*controller=footer
+https://eureka.com.ec/*controller=get-file
+https://eureka.com.ec/*controller=header
+https://eureka.com.ec/*controller=history
+https://eureka.com.ec/*controller=identity
+https://eureka.com.ec/*controller=images.inc
+https://eureka.com.ec/*controller=init
+https://eureka.com.ec/*controller=my-account
+https://eureka.com.ec/*controller=order
+https://eureka.com.ec/*controller=order-slip
+https://eureka.com.ec/*controller=order-detail
+https://eureka.com.ec/*controller=order-follow
+https://eureka.com.ec/*controller=order-return
+https://eureka.com.ec/*controller=order-confirmation
+https://eureka.com.ec/*controller=pagination
+https://eureka.com.ec/*controller=password
+https://eureka.com.ec/*controller=pdf-invoice
+https://eureka.com.ec/*controller=pdf-order-return
+https://eureka.com.ec/*controller=pdf-order-slip
+https://eureka.com.ec/*controller=product-sort
+https://eureka.com.ec/*controller=search
+https://eureka.com.ec/*controller=statistics
+https://eureka.com.ec/*controller=attachment
+https://eureka.com.ec/*controller=guest-tracking
+https://eureka.com.ec/app/
+https://eureka.com.ec/cache/
+https://eureka.com.ec/classes/
+https://eureka.com.ec/config/
+https://eureka.com.ec/controllers/
+https://eureka.com.ec/download/
+https://eureka.com.ec/js/
+https://eureka.com.ec/localization/
+https://eureka.com.ec/log/
+https://eureka.com.ec/mails/
+https://eureka.com.ec/modules/
+https://eureka.com.ec/override/
+https://eureka.com.ec/pdf/
+https://eureka.com.ec/src/
+https://eureka.com.ec/tools/
+https://eureka.com.ec/translations/
+https://eureka.com.ec/upload/
+https://eureka.com.ec/var/
+https://eureka.com.ec/vendor/
+https://eureka.com.ec/webservice/
+https://eureka.com.ec/es/app/
+https://eureka.com.ec/es/cache/
+https://eureka.com.ec/es/classes/
+https://eureka.com.ec/es/config/
+https://eureka.com.ec/es/controllers/
+https://eureka.com.ec/es/download/
+https://eureka.com.ec/es/js/
+https://eureka.com.ec/es/localization/
+https://eureka.com.ec/es/log/
+https://eureka.com.ec/es/mails/
+https://eureka.com.ec/es/modules/
+https://eureka.com.ec/es/override/
+https://eureka.com.ec/es/pdf/
+https://eureka.com.ec/es/src/
+https://eureka.com.ec/es/tools/
+https://eureka.com.ec/es/translations/
+https://eureka.com.ec/es/upload/
+https://eureka.com.ec/es/var/
+https://eureka.com.ec/es/vendor/
+https://eureka.com.ec/es/webservice/
+https://eureka.com.ec/*es/direccion
+https://eureka.com.ec/*es/direcciones
+https://eureka.com.ec/*es/iniciar-sesion
+https://eureka.com.ec/*es/carrito
+https://eureka.com.ec/*es/descuento
+https://eureka.com.ec/*es/seguimiento-pedido-invitado
+https://eureka.com.ec/*es/historial-compra
+https://eureka.com.ec/*es/datos-personales
+https://eureka.com.ec/*es/mi-cuenta
+https://eureka.com.ec/*es/pedido
+https://eureka.com.ec/*es/confirmacion-pedido
+https://eureka.com.ec/*es/seguimiento-pedido
+https://eureka.com.ec/*es/facturas-abono
+https://eureka.com.ec/%2Aes/recuperar-contrase%C3%B1a
+https://eureka.com.ec/*es/busqueda
+https://www.eureka.com.ec/
+https://www.eureka.com.ec/content/10-aplicacion-a-credito-eureka
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/adjuntos.js?v=1793978616
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?hl=es&render=6LeJpesZAAAAABtxWxWAKwVDX6xXASV12X_uRv_E
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/flatpickr/flatpickr.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/dialog/dialog.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_shipping/views/js/front.1.7.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/js/custom.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/registro-pasos.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/imagesloaded/imagesloaded.min.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/photoswipe/photoswipe.min.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/waypoints.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/js/frontend.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/shoppinglist/views/js/shoppinglist.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/quantitydiscountpro/views/js/qdp.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/swiper/swiper.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/ps_emailsubscription/views/js/ps_emailsubscription.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/dialogo-compat.js?v=1793812148
+https://www.eureka.com.ec/recuperar-contrase%C3%B1a
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_b2b//views/js/front.1.0.4.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtzoom/views/js/easy-zoom.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/ps_emailalerts/js/mailalerts.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtsearchbar/views/js/jquery.autocomplete.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/widgets/js/axps-widgets.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtsearchbar/views/js/front.min.js
+https://www.eureka.com.ec/clasica/iniciar-sesion?back=my-account
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtmegamenu/views/js/front.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/parroquias.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/address.1.0.2.js?v=1700835086
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/leaflet/leaflet.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/flatpickr/flatpickr.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/jquery-numerator/jquery-numerator.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/photoswipe/photoswipe-ui-default.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/avisos.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/js/frontend-modules.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtzoom/views/js/zoom.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtvariant/views/js/front.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtcaptcha/views/js/front.min.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/toastr.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/cargando.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/dialog/dialog.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/jquery.sticky-kit.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/js/frontend-modules.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/global.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtmegamenu/views/js/front.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/renta-condicional.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtcaptcha/views/js/front.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/js/theme_8.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/header-sticky.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/jquery-numerator/jquery-numerator.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtzoom/views/js/zoom.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/frontv1.8.js?v=1794513036
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/js/frontend.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/nrtvariant/views/js/front.js
+[url] - [code-200] - https://www.eureka.com.ec/themes/akira/assets/mod_js/jquery.tooltips.min.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/imagesloaded/imagesloaded.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/registro.js?v=1793978616
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/ubicacion.js?v=1793812148
+[url] - [code-200] - https://www.eureka.com.ec/themes/core.js
+[url] - [code-200] - https://www.eureka.com.ec/modules/eureka_functions/views/js/borrador-solicitud.js?v=1793978616
+https://www.eureka.com.ec/index.php?controller=registration
+https://www.eureka.com.ec/content/1-politicas-de-envio
+https://www.eureka.com.ec/clasica/iniciar-sesion
+https://www.eureka.com.ec/content/5-contactanos
+https://www.eureka.com.ec/clasica/iniciar-sesion?create_account=1
+https://www.eureka.com.ec/content/4-acerca-de-nosotros
+https://www.eureka.com.ec/clasica/iniciar-sesion?back=https%3A%2F%2Fwww.eureka.com.ec%2Fclasica%2Fmi-cuenta
+https://www.eureka.com.ec/contactenos
+https://www.eureka.com.ec/content/12-escoge-una-tienda
+https://www.eureka.com.ec/content/9-beneficios-eureka
+[url] - [code-200] - https://www.eureka.com.ec/modules/axoncreator/assets/lib/countdown/countdown.min.js
+https://www.eureka.com.ec/clasica/iniciar-sesion?back=https%3A%2F%2Fwww.eureka.com.ec%2Fclasica%2F
+https://www.eureka.com.ec/content/6-quieres-ser-proveedor
+https://www.eureka.com.ec/content/2-terminos-y-condiciones
+
+https://www.eureka.com.ec/iniciar-sesion?create_account=1
+https://www.eureka.com.ec/modules/eureka_shipping/views/js/index.php?fc=module&module=eureka_shipping&controller=ajax
+https://www.eureka.com.ec/index.php?fc=module&module=eureka_shipping&controller=ajax?fc=module&module=eureka_shipping&controller=ajax
+https://www.eureka.com.ec/modules/eureka_functions/views/js/index.php?fc=module&module=eureka_functions&controller=ajax&
+https://www.eureka.com.ec/index.php?fc=module&module=eureka_functions&controller=ajax?fc=module&module=eureka_functions&controller=ajax
+https://www.eureka.com.ec/modules/eureka_functions/views/js/index.php?fc=module&module=eureka_functions&controller=ajax?action=getLogin
+https://www.eureka.com.ec/index.php?fc=module&module=eureka_functions&controller=ajax&?fc=module&module=eureka_functions&controller=ajax
+https://www.eureka.com.ec/modules/eureka_functions/views/js/index.php?fc=module&module=eureka_functions&controller=ajax
+https://www.eureka.com.ec/index.php?fc=module&module=eureka_functions&controller=ajax?action=getLogin?fc=module&module=eureka_functions&controller=ajax%3Faction%3DgetLogin

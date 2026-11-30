@@ -1,0 +1,10 @@
+https://stats.yourepo.com/
+https://stats.yourepo.com/.well-known/
+https://stats.yourepo.com/Release
+https://stats.yourepo.com/cgi-bin
+https://stats.yourepo.com/payment_endpoint
+https://stats.yourepo.com/*.inc$
+https://stats.yourepo.com/*.cgi
+https://stats.yourepo.com/*.bz2$
+https://stats.yourepo.com/*.deb$
+https://stats.yourepo.com

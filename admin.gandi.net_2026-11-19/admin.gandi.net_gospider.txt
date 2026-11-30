@@ -1,0 +1,8 @@
+https://admin.gandi.net
+https://id.gandi.net/en/login?redirect=https%3A%2F%2Fid.gandi.net%2Fen%2Fauthorize%3Fclient_id%3D56a74aae-7f20-11e5-93d5-00163e60d80f%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fadmin.gandi.net%252Fdashboard%252Fapi%252Fv5%252Flogin%26state%3Dae290c7545
+[url] - [code-200] - https://id.gandi.net/assets/js/index.9cb57db6.js
+https://id.gandi.net/ja/login?redirect=https%3A%2F%2Fid.gandi.net%2Fen%2Fauthorize%3Fclient_id%3D56a74aae-7f20-11e5-93d5-00163e60d80f%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fadmin.gandi.net%252Fdashboard%252Fapi%252Fv5%252Flogin%26state%3Dae290c7545
+https://id.gandi.net/fr/login?redirect=https%3A%2F%2Fid.gandi.net%2Fen%2Fauthorize%3Fclient_id%3D56a74aae-7f20-11e5-93d5-00163e60d80f%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fadmin.gandi.net%252Fdashboard%252Fapi%252Fv5%252Flogin%26state%3Dae290c7545
+https://id.gandi.net/zh-hant/login?redirect=https%3A%2F%2Fid.gandi.net%2Fen%2Fauthorize%3Fclient_id%3D56a74aae-7f20-11e5-93d5-00163e60d80f%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fadmin.gandi.net%252Fdashboard%252Fapi%252Fv5%252Flogin%26state%3Dae290c7545
+https://id.gandi.net/es/login?redirect=https%3A%2F%2Fid.gandi.net%2Fen%2Fauthorize%3Fclient_id%3D56a74aae-7f20-11e5-93d5-00163e60d80f%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fadmin.gandi.net%252Fdashboard%252Fapi%252Fv5%252Flogin%26state%3Dae290c7545
+https://id.gandi.net/zh-hans/login?redirect=https%3A%2F%2Fid.gandi.net%2Fen%2Fauthorize%3Fclient_id%3D56a74aae-7f20-11e5-93d5-00163e60d80f%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fadmin.gandi.net%252Fdashboard%252Fapi%252Fv5%252Flogin%26state%3Dae290c7545

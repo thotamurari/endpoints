@@ -1,0 +1,221 @@
+https://checkout-studio.paystack.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/pstk-public-files
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/polyfills-legacy-DdYG0_zt.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/lazy-chunk-integrity-embvO8BK.js
+[url] - [code-200] - https://s3-eu-west-1.amazonaws.com/pstk-public-files/js/pusher.min.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/index-BkwfCc7i.js
+
+https://checkout-studio.paystack.com/assets/vendor-B51rt5zl.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/DirectDebitChannel-fFEwGP18.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PayWithTransferChannel-COChFyid.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/gsap-CSGdAkzD.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/MobileMoneyChannel-Bl7JA_PE.js
+https://checkout-studio.paystack.com/assets/sha384-AzAryO/qRu/bJmStNsHvmREEcVhtnsgIvMsnMmAZJZ4/I3B95QOkkkGvVvSIoSxh
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ScanToPayChannel-V2kvIQUV.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/vendor-B51rt5zl.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PayAttitudeChannel-CwFzKYtv.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/gsap-CSGdAkzD.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/OrangeCiChannel-DIBTT-kw.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/AirtelMobileChannel-R7-hiIhK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/BankChannel-Dw6FPVLz.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/useChinaUnionPayRedirect-BDXH_0ou.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/DirectDebitChannel-fFEwGP18.js
+https://checkout-studio.paystack.com/sha384-AzAryO/qRu/bJmStNsHvmREEcVhtnsgIvMsnMmAZJZ4/I3B95QOkkkGvVvSIoSxh
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/VisaQrChannel-BscQaqLC.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/MpesaTillChannel-b7bkRSbb.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/MpesaTillChannel-b7bkRSbb.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/open-link-icon-ChuccA3W.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/useDisplayAmount-C3qYZZTH.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/SectionDivider-rF5OXtx_.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ChargeInProgress-CoAtK7ts.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PaymentConfirmation-C4mSWJVn.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/OrangeCiChannel-DIBTT-kw.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/MtnCiChannel-DpPioYd0.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/MpesaInProgress-C3fbXYWd.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/mobileMoney-Rm6oGClz.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/MpesaChannel-BTgl9TPe.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/useDisplayAmount-C3qYZZTH.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/QrCode-Dv9aIt06.js
+https://checkout-studio.paystack.com/assets/sha384-LBuYvxrktVnByT/yFZHWk1GiYGsFP1FC0gPP6dWFk7nUkYaLRKzkvOdN1gnVRoBQ
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/copy-Z7VRY354.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/WaveCiChannel-bvo2zjjP.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/HowToPayGuide-Dq-ZYZJW.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/constants-BPbxTKUm.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PaymentConfirmation-C4mSWJVn.js
+https://checkout-studio.paystack.com/sha384-mKowGM/HmaGAV22NY6dNcvGfLsFSPiTw4GEDfC5IQzNPTW79uo4d/cWIYZJGe9Ih
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/chevron-down-D8ZTOKHp.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ChinaUnionPayChannel-CtebcQOQ.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/copy-Z7VRY354.js
+https://checkout-studio.paystack.com/sha384-LBuYvxrktVnByT/yFZHWk1GiYGsFP1FC0gPP6dWFk7nUkYaLRKzkvOdN1gnVRoBQ
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/MpesaChannel-BTgl9TPe.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ManagedAccount-Cpc-eonH.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/MtnCiChannel-DpPioYd0.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/MpesaInProgress-C3fbXYWd.js
+https://checkout-studio.paystack.com/sha384-P/h23C1dRGl4h006epGZQBsPeYXRjHWihdbYVQSEzeb9hYzV4fdBML9yLGBhtB27
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ChinaUnionPayChannel-CtebcQOQ.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/HowToPayGuide-Dq-ZYZJW.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/AirtelMobileChannel-R7-hiIhK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/mobile_money_ci-CnS8dpfa.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/mobile_money_ci-CnS8dpfa.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/CardChannel-BuGm4Jt0.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PayPalChannel-yMCDV6ZT.js
+https://checkout-studio.paystack.com/sha384-ympyBTVStUk8Qc7NHOxdJ23NEebC/vJUYm7seJEJsGibZQXFq7pPG1GpanJiAZor
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/open-link-icon-ChuccA3W.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PayAttitudeChannel-CwFzKYtv.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/InstructionsList-Z6k_ZVzL.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/constants-BPbxTKUm.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/mobileMoney-Rm6oGClz.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/QrCode-Dv9aIt06.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/useChinaUnionPayRedirect-BDXH_0ou.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/SnapScanQrChannel-BuSDXXsK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/chevron-down-D8ZTOKHp.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/CardChannel-BuGm4Jt0.js
+https://checkout-studio.paystack.com/assets/sha384-dCbTrdjCR8FWRnr1SNqAII7LdQH/EghSieg2hWd6UwN4z7FTQmUWNIymXeiFpEB9
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/SnapScanQrChannel-BuSDXXsK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/WaveCiChannel-bvo2zjjP.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/Shortcode-BIQLHrQt.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/VisaQrChannel-BscQaqLC.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ChargeInProgress-CoAtK7ts.js
+https://checkout-studio.paystack.com/assets/sha384-P/h23C1dRGl4h006epGZQBsPeYXRjHWihdbYVQSEzeb9hYzV4fdBML9yLGBhtB27
+https://checkout-studio.paystack.com/sha384-A8TQOSRaQ8IdbmVsdqH/t4iPPSEe4wX33gvp4Ox4RdrTP4YJPwBg/Brr3ZXxIoy1
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/MobileMoneyChannel-Bl7JA_PE.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ManagedAccount-Cpc-eonH.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/BankChannel-Dw6FPVLz.js
+https://checkout-studio.paystack.com/sha384-dCbTrdjCR8FWRnr1SNqAII7LdQH/EghSieg2hWd6UwN4z7FTQmUWNIymXeiFpEB9
+https://checkout-studio.paystack.com/assets/sha384-A8TQOSRaQ8IdbmVsdqH/t4iPPSEe4wX33gvp4Ox4RdrTP4YJPwBg/Brr3ZXxIoy1
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ScanToPayChannel-V2kvIQUV.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/UssdChannel-DcqolUi6.js
+https://checkout-studio.paystack.com/assets/sha384-mKowGM/HmaGAV22NY6dNcvGfLsFSPiTw4GEDfC5IQzNPTW79uo4d/cWIYZJGe9Ih
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/UssdChannel-DcqolUi6.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/OtpForm-DJzAKe-w.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/useWindowFocus-B4cR9StI.js
+https://checkout-studio.paystack.com/assets/sha384-ympyBTVStUk8Qc7NHOxdJ23NEebC/vJUYm7seJEJsGibZQXFq7pPG1GpanJiAZor
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/Shortcode-BIQLHrQt.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PayWithTransferChannel-COChFyid.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/SectionDivider-rF5OXtx_.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/OtpForm-DJzAKe-w.js
+https://checkout-studio.paystack.com/sha384-ARK1uFtw2Flssq82wIWbYBOwIjDAT22xLImx9kKZ3s0R6PLt2xiDw9Nmyt9/unFc
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/VaultChannel-Cr-Y9uj4.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/clipboard-CSI3VHoK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/gsap-CSGdAkzD.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/paymentChannel-Ca9wEscR.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ExchangeRateBanner-DBjEHbQ-.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ExchangeRateBanner-DBjEHbQ-.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/paymentChannel-Ca9wEscR.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ApplePayChannel-C9X8MsPE.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/qr-DQ9hHpHf.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/PaymentConfirmation.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/OtpInput-DEezjglx.js
+https://checkout-studio.paystack.com/sha384-KzB/JH/b6JPVTg39aFqpTKxax4Vzrbeo/gmQtvRUEliEkx6CnITaRx4usiAxwCv5
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/qr-DQ9hHpHf.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PayWithApplePay-DBk5R8Yl.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PayWithVault-DV0EQ2aN.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/ZapChannel-DYMDfKoW.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ZapChannel-DYMDfKoW.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/VaultChannel-Cr-Y9uj4.js
+[url] - [code-200] - https://checkout-studio.paystack.com/vendor-B51rt5zl.js
+https://checkout-studio.paystack.com/assets/sha384-O4SgHK6Pv1RonLxbprj9oJpPo3lI4CAsbXojNFMArhTiS9rP6o8jPof1/krE5FUt
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PayflexChannel-C_DuGM__.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PayPalChannel-yMCDV6ZT.js
+https://checkout-studio.paystack.com/sha384-Mm/cUq6R1iKUxlFKpoIArqzyKo0O2PMgAEdQssGUhet3JPRsUx7ewf71I9UiNuuQ
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/IBank-CtHYGlop.js
+[url] - [code-200] - https://checkout-studio.paystack.com/clipboard-CSI3VHoK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PayWithVault-DV0EQ2aN.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/CancelLink-NLpyNZcr.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/HowToPayGuide.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/OtpInput-DEezjglx.js
+[url] - [code-200] - https://checkout-studio.paystack.com/AnimatedWaitingScreen-DRQPYF09.js
+[url] - [code-200] - https://checkout-studio.paystack.com/PayWithApplePay-DBk5R8Yl.js
+https://checkout-studio.paystack.com/sha384-O4SgHK6Pv1RonLxbprj9oJpPo3lI4CAsbXojNFMArhTiS9rP6o8jPof1/krE5FUt
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/Redirect-Du9HJFWP.js
+https://checkout-studio.paystack.com/assets/assets/sha384-KzB/JH/b6JPVTg39aFqpTKxax4Vzrbeo/gmQtvRUEliEkx6CnITaRx4usiAxwCv5
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/orange-ci/MobileMoneyCodeForm.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/OPayChannel-BGd57lN-.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/AirtelMobileChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/PayWithTransferChannel.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/Redirect-Du9HJFWP.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/SectionDivider.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/PayflexChannel-C_DuGM__.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/useWindowFocus-B4cR9StI.js
+[url] - [code-200] - https://checkout-studio.paystack.com/SectionDivider-rF5OXtx_.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/QrCode.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/direct-debit/AccountsForm.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/index-BkwfCc7i.js
+[url] - [code-200] - https://checkout-studio.paystack.com/CancelLink-NLpyNZcr.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/clipboard-CSI3VHoK.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/IBank-CtHYGlop.js
+https://checkout-studio.paystack.com/assets/assets/image/x-icon
+https://checkout-studio.paystack.com/image/x-icon
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/DirectDebitChannel.vue
+https://checkout-studio.paystack.com/assets/assets/sha384-Mm/cUq6R1iKUxlFKpoIArqzyKo0O2PMgAEdQssGUhet3JPRsUx7ewf71I9UiNuuQ
+[url] - [code-200] - https://checkout-studio.paystack.com/paymentChannel-Ca9wEscR.js
+https://checkout-studio.paystack.com/assets/assets/text/html
+https://checkout-studio.paystack.com/assets/sha384-ARK1uFtw2Flssq82wIWbYBOwIjDAT22xLImx9kKZ3s0R6PLt2xiDw9Nmyt9/unFc
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/InstructionsList-Z6k_ZVzL.js
+[url] - [code-200] - https://checkout-studio.paystack.com/ExchangeRateBanner-DBjEHbQ-.js
+[url] - [code-200] - https://checkout-studio.paystack.com/copy-Z7VRY354.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/OPayChannel-BGd57lN-.js
+[url] - [code-200] - https://checkout-studio.paystack.com/mobileMoney-Rm6oGClz.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/orange-ci/OrangePaymentInstructions.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/ApplePayChannel-C9X8MsPE.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/Shortcode.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/useDisplayAmount-C3qYZZTH.js
+[url] - [code-200] - https://checkout-studio.paystack.com/QrCode-Dv9aIt06.js
+[url] - [code-200] - https://checkout-studio.paystack.com/constants-BPbxTKUm.js
+[url] - [code-200] - https://checkout-studio.paystack.com/mobile_money_ci-CnS8dpfa.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/AnimatedWaitingScreen-DRQPYF09.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/CancelLink-NLpyNZcr.js
+[url] - [code-200] - https://checkout-studio.paystack.com/ManagedAccount-Cpc-eonH.js
+[url] - [code-200] - https://checkout-studio.paystack.com/ChargeInProgress-CoAtK7ts.js
+[url] - [code-200] - https://checkout-studio.paystack.com/OtpForm-DJzAKe-w.js
+[url] - [code-200] - https://checkout-studio.paystack.com/InstructionsList-Z6k_ZVzL.js
+https://checkout-studio.paystack.com/text/html
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/OrangeCiChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/direct-debit/LoginForm.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/PayWithApplePay-DBk5R8Yl.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/ChinaUnionPayChannel.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/assets/AnimatedWaitingScreen-DRQPYF09.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/ExchangeRateBanner.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/PayWithApplePay.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/mobile-money/MobileMoneyProviderForm.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/mpesa/MpesaTillHowToPay.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/mobile-money/MobileMoneyProviderInProgress.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/mpesa/MpesaTillForm.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/MpesaTillChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/mpesa/MpesaInProgress.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/inputs/OtpInput.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/useChinaUnionPayRedirect-BDXH_0ou.js
+[url] - [code-200] - https://checkout-studio.paystack.com/MpesaInProgress-C3fbXYWd.js
+[url] - [code-200] - https://checkout-studio.paystack.com/assets/index-legacy-ZnlCqpC4.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/ApplePayChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/PayAttitudeChannel.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/open-link-icon-ChuccA3W.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/InstructionsList.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/HowToPayGuide-Dq-ZYZJW.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/payattitude/PayAttitudePhoneNumberInput.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/Tabs.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/payattitude/PayattitudeHowToPayGuide.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/SnapScanQrChannel.vue
+https://checkout-studio.paystack.com/text/plain
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/card/TransactionCurrencySwitcher.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/TabPanel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/mtn-ci/MtnPaymentInstructions.vue
+https://checkout-studio.paystack.com/assets/text/plain
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/MtnCiChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/payattitude/AuthenticatePayment.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/payattitude/PayattitudePhoneNumberForm.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/ChargeInProgress.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/qr-DQ9hHpHf.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/WaveCiChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/CancelLink.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/OPayChannel.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/PaymentConfirmation-C4mSWJVn.js
+[url] - [code-200] - https://checkout-studio.paystack.com/useWindowFocus-B4cR9StI.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/wave-ci/WavePaymentInstructions.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/Redirect-Du9HJFWP.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/VaultChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/auth/OtpForm.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/PayPalChannel.vue
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/channels/VisaQrChannel.vue
+[url] - [code-200] - https://checkout-studio.paystack.com/IBank-CtHYGlop.js
+https://checkout-studio.paystack.com/home/runner/work/checkout-ui-vue3/checkout-ui-vue3/src/components/checkout/vault/VaultLogin.vue

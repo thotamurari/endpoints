@@ -1,0 +1,131 @@
+https://crunch.zendesk.com/children
+https://crunch.zendesk.com/groups
+https://crunch.zendesk.com/organizations
+https://crunch.zendesk.com/requests
+https://crunch.zendesk.com/registration
+https://crunch.zendesk.com/plans
+https://crunch.zendesk.com/accounts
+https://crunch.zendesk.com/account
+https://crunch.zendesk.com/proxy
+https://crunch.zendesk.com/rules
+https://crunch.zendesk.com/tags
+https://crunch.zendesk.com/ticket_fields
+https://crunch.zendesk.com/reports
+https://crunch.zendesk.com/search
+https://crunch.zendesk.com/slas
+https://crunch.zendesk.com/integrations
+https://crunch.zendesk.com/users
+https://crunch.zendesk.com/suspended_tickets
+https://crunch.zendesk.com/events
+https://crunch.zendesk.com/console
+https://crunch.zendesk.com/requests/*/satisfaction/
+https://crunch.zendesk.com/hc/activity
+https://crunch.zendesk.com/hc/change_language/
+https://crunch.zendesk.com/hc/communities/public/topics/*?*filter=
+https://crunch.zendesk.com/hc/communities/public/questions$
+https://crunch.zendesk.com/hc/communities/public/questions?*filter=
+https://crunch.zendesk.com/hc/communities/public/questions/unanswered
+https://crunch.zendesk.com/hc/*/signin
+https://crunch.zendesk.com/hc/requests/
+https://crunch.zendesk.com/hc/*/requests/
+https://crunch.zendesk.com/hc/*/requests/new
+https://crunch.zendesk.com/hc/*/search
+https://crunch.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://crunch.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://crunch.zendesk.com/access/normal
+https://crunch.zendesk.com/access/sso_bypass
+https://crunch.zendesk.com/access/unauthenticated
+https://crunch.zendesk.com/theming
+https://crunch.zendesk.com/knowledge
+https://crunch.zendesk.com/access/
+https://crunch.zendesk.com/auth/
+https://crunch.zendesk.com/cdn-cgi/
+https://crunch.zendesk.com/tickets
+https://crunch.zendesk.com
+https://crunch.zendesk.com/agent/admin/ticket_fields
+https://crunch.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcrunch.zendesk.com&auth_origin=114094371352%2Cfalse%2Ctrue&brand_id=114094371352&locale=1&return_to=https%3A%2F%2Fcrunch.zendesk.com%2F&theme=hc
+https://help.crunch.io/auth/v3/signin?return_to=https%3A%2F%2Fcrunch.zendesk.com%2Frules&role=end_user
+https://help.crunch.io/auth/v3/signin?return_to=https%3A%2F%2Fcrunch.zendesk.com%2Fsuspended_tickets&role=end_user
+https://help.crunch.io/auth/v3/signin?return_to=https%3A%2F%2Fcrunch.zendesk.com%2Ftags&role=end_user
+https://help.crunch.io/auth/v3/signin?brand_id=114094371352&return_to=https%3A%2F%2Fcrunch.zendesk.com%2Ftheming&role=end_user
+https://help.crunch.io/auth/v3/signin?return_to=https%3A%2F%2Fcrunch.zendesk.com%2Forganizations&role=end_user
+https://help.crunch.io/auth/v3/signin?return_to=https%3A%2F%2Fcrunch.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://crunch.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://crunch.zendesk.com/hc
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://crunch.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://crunch.zendesk.com/_error
+https://crunch.zendesk.com/mfa
+https://crunch.zendesk.com/password/reset
+https://crunch.zendesk.com/mfa/manage
+https://crunch.zendesk.com/application/json
+https://crunch.zendesk.com/error
+https://crunch.zendesk.com/mfa/required
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://crunch.zendesk.com/_app
+https://crunch.zendesk.com/password/set
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://crunch.zendesk.com/tsv
+https://crunch.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://crunch.zendesk.com/signin
+https://crunch.zendesk.com/register
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.crunch.io/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://crunch.zendesk.com/access/token
+https://crunch.zendesk.com/mfa/setup
+https://crunch.zendesk.com/sso_bypass
+https://crunch.zendesk.com/auth/v3/_next/
+https://crunch.zendesk.com/password/forgot
+https://crunch.zendesk.com/static/chunks/
+https://crunch.zendesk.com/
+https://crunch.zendesk.com/a/i
+https://crunch.zendesk.com/YY/MM/DD
+https://crunch.zendesk.com/a/b
+https://crunch.zendesk.com/:path*
+https://crunch.zendesk.com/_document
+https://crunch.zendesk.com/404
+https://crunch.zendesk.com/index/
+https://crunch.zendesk.com/_next/development/request-insights
+https://crunch.zendesk.com/auth/v3/_next/image
+https://crunch.zendesk.com/text/partytown
+https://crunch.zendesk.com/YYYY/MM/DD
+https://crunch.zendesk.com/index
+https://crunch.zendesk.com/500
+https://crunch.zendesk.com/_not-found
+https://crunch.zendesk.com/_global-error
+https://crunch.zendesk.com/_next/data/
+https://crunch.zendesk.com/image/webp
+https://crunch.zendesk.com/_next/image
+https://crunch.zendesk.com/text/plain
+https://crunch.zendesk.com/next/router
+https://crunch.zendesk.com/_next/
+https://crunch.zendesk.com/text/css
+https://crunch.zendesk.com/api/
+https://crunch.zendesk.com/_next
+https://crunch.zendesk.com/api
+https://crunch.zendesk.com/#?
+https://crunch.zendesk.com/public/locales
+https://crunch.zendesk.com/fantasy-land/map
+https://crunch.zendesk.com/i18next/PATH_KEY
+https://crunch.zendesk.com/fantasy-land/filter
+https://crunch.zendesk.com/fantasy-land/reduce
+https://crunch.zendesk.com/fantasy-land/equals

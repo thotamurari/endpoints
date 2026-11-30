@@ -1,0 +1,36 @@
+https://lists.exim.org/
+https://lists.exim.org/lurker/splash/index.html
+[url] - [code-200] - https://lists.exim.org/lurker/ui/common.js
+https://lists.exim.org/lurker/splash/index.en.html
+https://lists.exim.org/lurker/list/exim-announce.en.html
+https://lists.exim.org/lurker/list/pcre-svn.en.html
+https://lists.exim.org/lurker/list/pcre-dev.en.html
+https://lists.exim.org/mailman3/postorius/lists/site-maintainers.lists.exim.org/
+https://lists.exim.org/mailman3/postorius/lists/exim-maintainers.lists.exim.org/
+https://lists.exim.org/lurker/list/exim-dev.en.html
+https://lists.exim.org/lurker/list/test.en.html
+https://lists.exim.org/lurker/list/exim-users-de.en.html
+https://lists.exim.org/lurker/list/exim-users.en.html
+https://lists.exim.org/mailman3/postorius/lists/exim-infrastructure.lists.exim.org/
+https://lists.exim.org/lurker/list/exim-cvs.en.html
+https://lists.exim.org/lurker/list/exim-mirrors.en.html
+[url] - [code-200] - https://lists.exim.org/mailman3/static/postorius/js/script.js
+https://lists.exim.org/mailman3/postorius/lists/
+https://lists.exim.org/mailman3/accounts/login/?next=/mailman3/postorius/lists/exim-infrastructure.lists.exim.org/
+https://lists.exim.org/mailman3/accounts/signup/?next=/mailman3/postorius/lists/exim-infrastructure.lists.exim.org/
+[url] - [code-200] - https://lists.exim.org/mailman3/static/django-mailman3/js/main.js
+[url] - [code-200] - https://lists.exim.org/mailman3/static/postorius/libs/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://lists.exim.org/mailman3/static/postorius/libs/popperjs/popper-v1.11.0.min.js
+[url] - [code-200] - https://lists.exim.org/mailman3/static/postorius/libs/bootstrap/js/bootstrap.min.js
+https://lists.exim.org/mailman3/accounts/login/?next=/mailman3/postorius/lists/exim-maintainers.lists.exim.org/
+https://lists.exim.org/mailman3/accounts/signup/?next=/mailman3/postorius/lists/exim-maintainers.lists.exim.org/
+[url] - [code-200] - https://lists.exim.org/mailman3/static/postorius/libs/jquery/jquery-3.6.0.js
+https://lists.exim.org/mailman3/accounts/signup/?next=/mailman3/postorius/lists/site-maintainers.lists.exim.org/
+https://lists.exim.org/mailman3/accounts/signup/?next=/mailman3/postorius/lists/
+https://lists.exim.org/mailman3/postorius/lists/exim-users.lists.exim.org/
+https://lists.exim.org/mailman3/accounts/login/?next=/mailman3/postorius/lists/site-maintainers.lists.exim.org/
+https://lists.exim.org/mailman3/postorius/lists/exim-announce.lists.exim.org/
+https://lists.exim.org/mailman3/postorius/lists/exim-cvs.lists.exim.org/
+https://lists.exim.org/mailman3/postorius/lists/exim-dev.lists.exim.org/
+https://lists.exim.org/mailman3/postorius/lists/exim-mirrors.lists.exim.org/
+https://lists.exim.org/mailman3/postorius/lists/exim-users-de.lists.exim.org/

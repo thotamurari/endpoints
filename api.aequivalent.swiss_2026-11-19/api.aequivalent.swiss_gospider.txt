@@ -1,0 +1,5 @@
+https://api.aequivalent.swiss
+[url] - [code-200] - https://api.aequivalent.swiss/static/drf-yasg/insQ.min.js
+[url] - [code-200] - https://api.aequivalent.swiss/static/drf-yasg/redoc-init.js
+[url] - [code-200] - https://api.aequivalent.swiss/static/drf-yasg/insQ.js
+[url] - [code-200] - https://api.aequivalent.swiss/static/drf-yasg/redoc/redoc.min.js

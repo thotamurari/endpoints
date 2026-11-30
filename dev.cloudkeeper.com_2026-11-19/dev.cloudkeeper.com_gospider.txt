@@ -1,0 +1,326 @@
+https://dev.cloudkeeper.com/core/*.css$
+https://dev.cloudkeeper.com/core/*.css?
+https://dev.cloudkeeper.com/core/*.js$
+https://dev.cloudkeeper.com/core/*.js?
+https://dev.cloudkeeper.com/core/*.gif
+https://dev.cloudkeeper.com/core/*.jpg
+https://dev.cloudkeeper.com/core/*.jpeg
+https://dev.cloudkeeper.com/core/*.png
+https://dev.cloudkeeper.com/core/*.svg
+https://dev.cloudkeeper.com/profiles/*.css$
+https://dev.cloudkeeper.com/profiles/*.css?
+https://dev.cloudkeeper.com/profiles/*.js$
+https://dev.cloudkeeper.com/profiles/*.js?
+https://dev.cloudkeeper.com/profiles/*.gif
+https://dev.cloudkeeper.com/profiles/*.jpg
+https://dev.cloudkeeper.com/profiles/*.jpeg
+https://dev.cloudkeeper.com/profiles/*.png
+https://dev.cloudkeeper.com/profiles/*.svg
+https://dev.cloudkeeper.com/core/
+https://dev.cloudkeeper.com/profiles/
+https://dev.cloudkeeper.com/README.md
+https://dev.cloudkeeper.com/composer/Metapackage/README.txt
+https://dev.cloudkeeper.com/composer/Plugin/ProjectMessage/README.md
+https://dev.cloudkeeper.com/composer/Plugin/Scaffold/README.md
+https://dev.cloudkeeper.com/composer/Plugin/VendorHardening/README.txt
+https://dev.cloudkeeper.com/composer/Template/README.txt
+https://dev.cloudkeeper.com/modules/README.txt
+https://dev.cloudkeeper.com/sites/README.txt
+https://dev.cloudkeeper.com/themes/README.txt
+https://dev.cloudkeeper.com/web.config
+https://dev.cloudkeeper.com/admin/
+https://dev.cloudkeeper.com/comment/reply/
+https://dev.cloudkeeper.com/filter/tips
+https://dev.cloudkeeper.com/node/add/
+https://dev.cloudkeeper.com/search/
+https://dev.cloudkeeper.com/user/register
+https://dev.cloudkeeper.com/user/password
+https://dev.cloudkeeper.com/user/login
+https://dev.cloudkeeper.com/user/logout
+https://dev.cloudkeeper.com/media/oembed
+https://dev.cloudkeeper.com/*/media/oembed
+https://dev.cloudkeeper.com/index.php/admin/
+https://dev.cloudkeeper.com/index.php/comment/reply/
+https://dev.cloudkeeper.com/index.php/filter/tips
+https://dev.cloudkeeper.com/index.php/node/add/
+https://dev.cloudkeeper.com/index.php/search/
+https://dev.cloudkeeper.com/index.php/user/password
+https://dev.cloudkeeper.com/index.php/user/register
+https://dev.cloudkeeper.com/index.php/user/login
+https://dev.cloudkeeper.com/index.php/user/logout
+https://dev.cloudkeeper.com/index.php/media/oembed
+https://dev.cloudkeeper.com/index.php/*/media/oembed
+https://dev.cloudkeeper.com/cloudkeeper-az
+https://dev.cloudkeeper.com/cloudkeeper-aws-edp-plus
+https://dev.cloudkeeper.com/cloudkeeper-auto
+https://dev.cloudkeeper.com/cloudkeeper-lens-aws
+https://dev.cloudkeeper.com/cloudkeeper-lens-azure
+https://dev.cloudkeeper.com/cloudkeeper-tuner
+https://dev.cloudkeeper.com/cloud-migration-planning-implementation
+https://dev.cloudkeeper.com/cloud-modernization
+https://dev.cloudkeeper.com/cloud-support
+https://dev.cloudkeeper.com/devops
+https://dev.cloudkeeper.com/cloud-architecture-services-cost-optimization-support
+https://dev.cloudkeeper.com/isv-accelerator-program
+https://dev.cloudkeeper.com/private-equity
+https://dev.cloudkeeper.com/aws-graviton
+https://dev.cloudkeeper.com/aws-map
+https://dev.cloudkeeper.com/insights/blog*
+https://dev.cloudkeeper.com/insights/whitepaper/*
+https://dev.cloudkeeper.com/insights/on-demand-webinar/*
+https://dev.cloudkeeper.com/interview/*
+https://dev.cloudkeeper.com/insights/blog
+https://dev.cloudkeeper.com/insights/whitepaper/
+https://dev.cloudkeeper.com/insights/on-demand-webinar/
+https://dev.cloudkeeper.com/interview
+https://dev.cloudkeeper.com/success-stories
+https://dev.cloudkeeper.com/success-stories/elocal
+https://dev.cloudkeeper.com/success-stories/mobikwik
+https://dev.cloudkeeper.com/success-stories/damstra
+https://dev.cloudkeeper.com/about-us
+https://dev.cloudkeeper.com/career
+https://dev.cloudkeeper.com/pricing
+https://dev.cloudkeeper.com/our-team
+https://dev.cloudkeeper.com/press-release
+https://dev.cloudkeeper.com/aws-partner
+https://dev.cloudkeeper.com/azure-partner
+https://dev.cloudkeeper.com/google-cloud-partner
+https://dev.cloudkeeper.com/contact-us
+https://dev.cloudkeeper.com/privacy-policy
+https://dev.cloudkeeper.com/responsible-disclosure
+https://dev.cloudkeeper.com/
+https://dev.cloudkeeper.com/partner-led-support
+https://dev.cloudkeeper.com/author/*
+https://dev.cloudkeeper.com/press-release/new-recognized-isg-its-strong-competencies-public-cloud
+https://dev.cloudkeeper.com/press-release/cloudkeeper-new-joins-finops-foundation-new-member-company
+https://dev.cloudkeeper.com/press-release/new-launches-ck-lenstm-aws-cost-management-platform-aws-marketplace
+https://dev.cloudkeeper.com/press-release/cloudkeeper-aws-finops-solution-aims-onboard-150-new-customers-2021-us
+https://dev.cloudkeeper.com/press-release/new-launches-cloudkeeper-reduces-aws-spends-15
+https://dev.cloudkeeper.com/press-release/cloudkeeper-ranks-top-5-partners-globally-well-architected-challenge-conducted-aws
+https://dev.cloudkeeper.com/press-release/cloudkeeper-ranks-in-Top-3-cloud-cost-management-providers-in-G2-winter-2023-grid
+https://dev.cloudkeeper.com/press-release/cloudkeeper-is-leader-in-g2-in-cloud-cost-management
+https://dev.cloudkeeper.com/press-release/cloudkeeper-launches-cloudkeeper-auto-ai-powered-ri-management-platform
+https://dev.cloudkeeper.com/press-release/cloudkeeper-achieves-first-spot-g2-summer-2023-gridr-report-recognized
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-named-key-player-idc-market-glance-finops-cloud-transparency
+https://dev.cloudkeeper.com/press-release/new-recognized-2023-gartnerr-magic-quadranttm-public-cloud-it-transformation-services
+https://dev.cloudkeeper.com/press-release/cloudkeeper-becomes-premier-member-finops-foundation
+https://dev.cloudkeeper.com/press-release/cloudkeeper-achieves-rank-1-g2-fall-2023-gridr-report-cloud-cost-management
+https://dev.cloudkeeper.com/press-release/new-recognized-product-challenger-under-3-categories-isg-provider-lens-report-aws
+https://dev.cloudkeeper.com/press-release/cloudkeeper-awarded-aws-apn-certification-distinction-achieving-100-aws
+https://dev.cloudkeeper.com/press-release/to-the-new-recognised-isg-2023-multi-public-cloud-services-provider-lens
+https://dev.cloudkeeper.com/press-release/cloudkeeper-completes-audit-aws-msp-program
+https://dev.cloudkeeper.com/press-release/cloudkeeper-acquires-wiseops-leading-full-service-cloud-cost-optimization-partner
+https://dev.cloudkeeper.com/press-release/cloudkeeper-recognized-cloud-cost-management-optimization-solutions-landscape
+https://dev.cloudkeeper.com/press-release/cloudkeeper-recognized-2024-aws-mppo-awards-aws-startup-team-india
+https://dev.cloudkeeper.com/press-release/cloudkeeper-launches-industry-first-automated-aws-usage-optimization-platform
+https://dev.cloudkeeper.com/press-release/cloudkeeper-earns-2025-great-place-to-work-certification
+https://dev.cloudkeeper.com/press-release/cloudkeeper-welcomes-kenneth-ziegler-senior-advisor-board-member
+https://dev.cloudkeeper.com/press-release/cloudkeeper-launches-30-day-challenge-help-businesses-slash-aws-costs
+https://dev.cloudkeeper.com/press-release/cloudkeeper-achieves-200m-revenue-50-year-over-year-growth-eyes-3x-surge-2027
+https://dev.cloudkeeper.com/press-release/cloudkeeper-expands-north-america-strengthens-leadership-accelerating-global-momentum
+https://dev.cloudkeeper.com/press-release/cloudkeeper-named-major-player-idc-marketscape-worldwide-finops-cloud-costs
+https://dev.cloudkeeper.com/newsroom/featured-articles/startups-chasing-growth-dont-let-cloud-waste-undermine-valuations
+https://dev.cloudkeeper.com/newsroom/featured-articles/high-tech-and-digital-native-businesses-need-strategic-approach-manage
+https://dev.cloudkeeper.com/newsroom/featured-articles/why-400-global-companies-trust-cloudkeepers-no-commitment-savings-model
+https://dev.cloudkeeper.com/newsroom/featured-articles/hidden-cloud-costs-draining-startup-budgets
+https://dev.cloudkeeper.com/newsroom/featured-articles/cloud-finops-evolves-state-finops-2024-report-shows-its-more-cost
+https://dev.cloudkeeper.com/newsroom/featured-articles/finops-paves-new-avenues-ease-economic-pressure-globally-prioritising
+https://dev.cloudkeeper.com/newsroom/featured-articles/how-tackle-impact-inflation-energy-costs-cloud-pricing
+https://dev.cloudkeeper.com/newsroom/featured-articles/six-trends-watch-out-cloud-cost-optimization-space-2025
+https://dev.cloudkeeper.com/newsroom/featured-articles/cloud-waste-cloud-efficiency-navigating-path-cost-optimization
+https://dev.cloudkeeper.com/newsroom/featured-articles/why-real-time-monitoring-critical-cloud-management-budget
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloudkeepers-million-dollar-cloud-cost-savings-strategy
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloud-costs-spiral-decentralized-access-fuels-uncontrolled-resource
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-once-again-named-leader-g2s-summer-2025-report-cloud-cost-management
+https://dev.cloudkeeper.com/newsroom/featured-articles/sustainable-cloud-computing-isnt-just-greener-its-cheaper
+https://dev.cloudkeeper.com/newsroom/featured-articles/unlock-hidden-cloud-savings-cloudkeepers-30-day-cloud-fitness-challenge
+https://dev.cloudkeeper.com/newsroom/featured-articles/burn-cloud-costs-not-cash-how-30-day-challenge-making-aws-leaner-2025
+https://dev.cloudkeeper.com/newsroom/featured-articles/why-automation-linchpin-cloud-cost-optimisation
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloud-cost-optimization-conversation-deepak-mittal-ceo-cloudkeeper
+https://dev.cloudkeeper.com/newsroom/featured-articles/dual-role-ai-cloud-cost-management-driving-demand-and-offering-solutions
+https://dev.cloudkeeper.com/newsroom/featured-articles/how-startups-can-keep-cloud-costs-wrecking-their-budget
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloud-cost-optimization-deepak-mittal-helm-cloudkeepers-global-journey
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-welcomes-sanjeev-mittal-chief-product-and-technology-officer
+https://dev.cloudkeeper.com/newsroom/featured-interviews/rethinking-cloud-cost-optimization-deepak-mittals-vision-developers
+https://dev.cloudkeeper.com/newsroom/featured-articles/beyond-automation-why-devops-transparency-real-enabler-scalable-cloud
+https://dev.cloudkeeper.com/newsroom/featured-interviews/deepak-mittal-making-global-finops-leader
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloudkeeper-driving-cloud-cost-optimisation-and-finops-maturity-across
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-named-leader-g2-fall-2025-only-partner-achieve-100-satisfaction
+https://dev.cloudkeeper.com/newsroom/featured-articles/ai-cloud-cost-saving-game-changer-or-overhyped
+https://dev.cloudkeeper.com/newsroom/featured-articles/future-finops-how-ai-making-cloud-cost-management-predictive-and
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-launches-industry-first-all-one-finops-suite-delivering
+https://dev.cloudkeeper.com/newsroom/featured-articles/cloud-profit-paradox-why-growing-faster-often-means-paying-more
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-named-major-contender-everest-group-finops-cost-management
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-appoints-gaurav-barman-chief-revenue-officer-cro-india
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-appoints-former-aws-and-google-cloud-leader-deepak-singh-senior
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-accelerates-global-momentum-2025-new-leadership-and-new-platform
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-earns-1-position-g2-winter-2026-report-cloud-cost-management
+https://dev.cloudkeeper.com/newsroom/featured-articles/how-optimize-cloud-costs-2026
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-launches-lensgpt-agentic-finops-consultant-combining-multiple-ai
+https://dev.cloudkeeper.com/newsroom/featured-interviews/how-startups-can-optimize-their-cloud-infrastructure-more-effectively
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-named-authorized-anthropic-reseller
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-certified-great-place-work-second-consecutive-year
+https://dev.cloudkeeper.com/newsroom/featured-articles/why-cloud-efficiency-will-matter-more-cloud-scale-next-phase-digital
+https://dev.cloudkeeper.com/newsroom/featured-articles/ai-workloads-are-shaping-finops-priorities-redefining-cloud-economics
+https://dev.cloudkeeper.com/newsroom/featured-articles/cloud-infrastructure-ai-era-managing-performance-without-compromising
+https://dev.cloudkeeper.com/newsroom/featured-articles/agentic-ai-finops-lensgpt-reimagining-cloud-cost-visibility-and
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-achieves-aws-ai-services-competency-reinforcing-its-role
+https://dev.cloudkeeper.com/newsroom/featured-articles/how-ai-powered-optimization-can-define-next-phase-cloud-and-ai-maturity
+https://dev.cloudkeeper.com/newsroom/featured-articles/why-cloud-efficiency-emerging-next-profit-lever-india-inc
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloudkeeper-drives-smarter-ai-adoption-finops-excellence-enterprises
+https://dev.cloudkeeper.com/newsroom/featured-articles/rethinking-cloud-cost-governance-age-ai
+https://dev.cloudkeeper.com/newsroom/featured-interviews/how-ai-closing-loop-between-cloud-visibility-insight-and-action
+https://dev.cloudkeeper.com/newsroom/featured-articles/hidden-cost-ai-adoption-why-most-enterprises-are-flying-blind-cloud
+https://dev.cloudkeeper.com/newsroom/featured-articles/real-infrastructure-challenge-behind-generative-ai-adoption
+https://dev.cloudkeeper.com/newsroom/featured-articles/cloud-bills-surge-cfos-are-stepping-drive-ai-led-decisions
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cleanliness-and-consistency-data-layer-most-important-thing-building
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-recognized-ai-cloud-optimization-leader-saas-inaugural-saastech
+https://dev.cloudkeeper.com/newsroom/featured-articles/new-cost-innovation-managing-ai-workloads-without-margin-erosion
+https://dev.cloudkeeper.com/newsroom/featured-articles/most-expensive-part-ai-might-not-be-model
+https://dev.cloudkeeper.com/newsroom/featured-interviews/cloudkeeper-combines-ai-powered-optimization-platforms-unlimited
+https://dev.cloudkeeper.com/newsroom/featured-articles/hidden-cost-ai-why-finops-becoming-critical-ai-driven-organizations
+https://dev.cloudkeeper.com/newsroom/featured-articles/managing-cost-intelligence-rethinking-cloud-economics-age-ai
+https://dev.cloudkeeper.com/newsroom/featured-interviews/shift-towards-outcome-driven-technology-economics
+https://dev.cloudkeeper.com/newsroom/featured-articles/t-he-future-belongs-companies-sell-results-not-just-technology
+https://dev.cloudkeeper.com/newsroom/featured-interviews/who-owns-cloud-waste-when-ai-flags-it
+https://dev.cloudkeeper.com/newsroom/press-release/cloudkeeper-accelerates-global-momentum-g2-fall-2026-rankings-reaches-1-asia
+https://dev.cloudkeeper.com/newsroom/press-release/new-and-cloudkeeper-appoint-somnath-adak-group-chief-financial-officer
+https://dev.cloudkeeper.com/newsroom/featured-articles/cloud-cost-optimization-business-outcomes-why-enterprises-are-demanding
+https://dev.cloudkeeper.com/insights/reports/whats-new-cloud-cost-optimization-2025
+https://dev.cloudkeeper.com/insights/reports/navigating-finops-landscape-comprehensive-market-analysis
+https://dev.cloudkeeper.com/insights/whitepaper/efficient-autoscaling-on-cloud
+https://dev.cloudkeeper.com/insights/whitepaper/best-practices-to-cut-down-your-AWS-spend-by-5-to-15-percent
+https://dev.cloudkeeper.com/insights/whitepaper/demystifying-aws-data-transfer-charges
+https://dev.cloudkeeper.com/insights/whitepaper/finops-challenges-remedies-ecosystem
+https://dev.cloudkeeper.com/insights/whitepaper/complete-guide-to-public-cloud-security
+https://dev.cloudkeeper.com/insights/whitepaper/unlocking-cost-benefits-aws-ecosystem
+https://dev.cloudkeeper.com/insights/whitepaper/optimize-cloud-with-right-aws-service
+https://dev.cloudkeeper.com/insights/whitepaper/unlock-the-ultimate-guide-to-finOps-strategy-implementation
+https://dev.cloudkeeper.com/insights/whitepaper/cloud-infrastructure-done-right-with-the-aws-well-architected-framework
+https://dev.cloudkeeper.com/insights/whitepaper/acing-cloud-optimization-by-choosing-the-right-services-pricing-best-practices
+https://dev.cloudkeeper.com/insights/whitepaper/finops-vendor-ecosystem-you-should-know-before-nailing-your-cloud-optimization-strategy
+https://dev.cloudkeeper.com/insights/whitepaper/maximize-benefits-aws-enterprise-discount-program-edp
+https://dev.cloudkeeper.com/insights/whitepaper/overcoming-challenges-in-ri-management-through-ai-driven-automated-solution
+https://dev.cloudkeeper.com/insights/whitepaper/maximizing-aws-cost-savings-with-serverless-architecture
+https://dev.cloudkeeper.com/insights/whitepaper/navigating-finops-landscape-comprehensive-market-analysis
+https://dev.cloudkeeper.com/insights/whitepaper/customized-smarter-approach-aws-well-architected-review
+https://dev.cloudkeeper.com/insights/whitepaper/complete-guide-cloud-cost-optimization
+https://dev.cloudkeeper.com/insights/whitepaper/5-reasons-why-comprehensive-cloud-partner-necessary
+https://dev.cloudkeeper.com/insights/whitepaper/4-pillars-cloud-cost-optimization
+https://dev.cloudkeeper.com/insights/whitepaper/practical-guide-aws-edp
+https://dev.cloudkeeper.com/insights/whitepaper/aws-fitness-plan-30-days-stronger-leaner-cloud
+https://dev.cloudkeeper.com/insights/whitepaper/unlocking-10-25-savings-kubernetes-without-slowing-innovation
+https://dev.cloudkeeper.com/insights/whitepaper/best-practices-slash-your-gcp-spend-20-instantly
+https://dev.cloudkeeper.com/insights/whitepaper/ai-driven-aws-commitment-management
+https://dev.cloudkeeper.com/insights/whitepaper/finops-ai-cost-playbook-ai-spend-ai-roi
+https://dev.cloudkeeper.com/insights/blog/finops-strategy
+https://dev.cloudkeeper.com/insights/blog/cloud-cost-optimization
+https://dev.cloudkeeper.com/insights/blog/devops
+https://dev.cloudkeeper.com/insights/blog/cloud-cost-analytics
+https://dev.cloudkeeper.com/insights/blog/aws-edp
+https://dev.cloudkeeper.com/insights/blog/aws-services
+https://dev.cloudkeeper.com/insights/blog/automation
+https://dev.cloudkeeper.com/insights/blog/ri-management
+https://dev.cloudkeeper.com/insights/blog/kubernetes
+https://dev.cloudkeeper.com/insights/blog/cloud-cost-management
+https://dev.cloudkeeper.com/insights/blog/google-cloud-services
+https://dev.cloudkeeper.com/insights/blog/gcp-cost-optimization
+https://dev.cloudkeeper.com/insights/blog/gcp-monitoring
+https://dev.cloudkeeper.com/insights/blog/azure-services
+https://dev.cloudkeeper.com/insights/blog/azure-cost-optimization
+https://dev.cloudkeeper.com/insights/blog/azure-monitoring
+https://dev.cloudkeeper.com/insights/blog/finops-ai
+https://dev.cloudkeeper.com/why-cloudkeeper
+https://dev.cloudkeeper.com/cloudkeeper-aws-ppa-plus
+https://dev.cloudkeeper.com/platform-suite
+https://dev.cloudkeeper.com/finops-for-ai
+https://dev.cloudkeeper.com/cloudkeeper-lens
+https://dev.cloudkeeper.com/cloudkeeper-lensgpt
+https://dev.cloudkeeper.com/whats-new
+https://dev.cloudkeeper.com/cloudkeeper-tuner-aws
+https://dev.cloudkeeper.com/cloudkeeper-tuner-gcp
+https://dev.cloudkeeper.com/cloudkeeper-tuner-azure
+https://dev.cloudkeeper.com/cloudkeeper-kubernetes-tuner
+https://dev.cloudkeeper.com/cloudkeeper-lens-gcp
+https://dev.cloudkeeper.com/cloudkeeper-commit
+https://dev.cloudkeeper.com/cloudkeeper-commit-azure
+https://dev.cloudkeeper.com/cloudkeeper-saas-isv
+https://dev.cloudkeeper.com/cloudkeeper-retail-ecommerce
+https://dev.cloudkeeper.com/cloudkeeper-fintech
+https://dev.cloudkeeper.com/cloudkeeper-healthcare
+https://dev.cloudkeeper.com/cloudkeeper-education
+https://dev.cloudkeeper.com/cloudkeeper-media-entertainment
+https://dev.cloudkeeper.com/rate-optimization
+https://dev.cloudkeeper.com/aws-ppa-contract-negotiation
+https://dev.cloudkeeper.com/cloud-unit-economics
+https://dev.cloudkeeper.com/cloud-analytics-and-reporting
+https://dev.cloudkeeper.com/generative-ai-launchpad
+https://dev.cloudkeeper.com/kubernetes-management-optimization
+https://dev.cloudkeeper.com/cloud-anomaly-detection
+https://dev.cloudkeeper.com/services/finops-consulting-and-support
+https://dev.cloudkeeper.com/aws-foundational-technical-review
+https://dev.cloudkeeper.com/forward-deployed-engineers
+https://dev.cloudkeeper.com/Solution-Architect-as-a-Service
+https://dev.cloudkeeper.com/workload-rightsizing-scheduling
+https://dev.cloudkeeper.com/cloud-security-compliance
+https://dev.cloudkeeper.com/services/aws-well-architected-review
+https://dev.cloudkeeper.com/google-cloud-architecture-framework-review
+https://dev.cloudkeeper.com/azure-well-architected-review
+https://dev.cloudkeeper.com/glossary
+https://dev.cloudkeeper.com/insights/on-demand-webinar
+https://dev.cloudkeeper.com/insights/whitepaper
+https://dev.cloudkeeper.com/insights/podcasts
+https://dev.cloudkeeper.com/insights/reports
+https://dev.cloudkeeper.com/newsroom
+https://dev.cloudkeeper.com
+[url] - [code-200] - https://cdn.lightsite.ai/v2.3.0/llm-delivery.js
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_Hpe5jrMuKXrV4HSTMApXJsNBxraAgcHUrTjxkwWKqy8.n7CTev4SFJI4iBevkVP7_Q9_PYOXgZTDzUKEBpq-j34.js?VersionId=cYOBbfkRMU1gxLgl_rdR5naf7GiPoeBO?v=10.2.4
+
+[url] - [code-200] - https://js.hsforms.net/forms/embed/v2.js
+[url] - [code-200] - https://bzrcdn.openai.com/sdk/oaiq.min.js
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_KRjtvzl6UujB23-j_sF6dqOcbqg2z8ej98A8RU9bGsg.DRuTVks7hteYdcsSep2Z5Osd_u8A37vveMn14q77Puk.js?VersionId=Wo0vc074NDu3HpE83hyDNXNglXPMCxcR?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_V1oRQ-kJlXBZaEklOtPUe_1t8-l0RS94HJ3gsqxKikc.Vc2Me8EbSv7lh9gPSXMM1xL3B_t67o-eZ1wczniV4F8.js?VersionId=kVdv_M7mqc9zexszxWm4xTYCnb8M98wM?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_WWh6WtUikzzunOS4d-IK7d8_jw_X_B4af3aYvHz0yNs.Gvygsf-GI_eXth9ApIdc-76nTPoC7sFv0lcbtezHVfU.js?VersionId=Omo0p.LlKLCCBTHXTbjffa0fxBtduibA?v=1
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/homepage.min.js?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/modules/contrib/google_tag/js/gtm.js?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_mjv4qhOv2_1-EQeYpZwvWqHcMokP3Cu36uHh9tRNXFY.FAfFU4Q65CHsu226sL9Grt2BFZm-5isyt2AmqPB1iUM.js?VersionId=.k8zwFifpodWDupgAiLdAi3xuSJ9dz1O?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_G8podNJjOsxKvo_RVe4-f79_ME43boCp5OhhwF87kOc.X_vRJ5JIe0N5Nyi8wTflD1Cfqvcdvwchj0NnWDZG4UU.js?VersionId=QRvop.uL2tEerSCww_.jbeDgxOGJoemy?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_w0iO3No0CsyHgJmryEbhwpkh5zx6m6dhvawBt4ufwyA.J7FAEkZ_x1gEonFT8CM88pwE6canXwrHsXRuKFe0ZkE.js?VersionId=CNrjAbynVEXA0ukDflx23DdCNy8QLwh8?v=1.0.1
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_dxIVcwvQ00owLGoUGPTfRYXU-T5rnj8Xi0cXfb3Kn58.TxBZByRVt_-pTPf1eJO11hamyfs9JWIxCDtza0je6hE.js?VersionId=_L3K6TkO0KP6ZV5k0VZtSixRqUm97jts?v=3.7.1
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_1woVuTYaOTc9db19BvtYERQ-r3zrWbaX8Iy9t_Z2qoM.Qz_OCFyFr5564HZFxGA_4RHtGZnGoL10TEYtr35jz-w.js?VersionId=A_BisFoeW2yukZZEikILT44dNKCUn_ab?v=4.2.0
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/homepage.js?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/modules/contrib/google_tag/js/gtag.js?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_nYFDseqr_uuxiuPgH_5lZrjYmb-Oj4jfjqmW98nJFug.Fd2Wd_VjRfyU0KtI9CYiHW9GXluotnucyRrxK9AoRZ8.js?VersionId=ksUltj_hvB7xFU5j3rMVKTc.Ku.A.8Hq?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_ezwJb8QjKN82W11Y2widYXtFt5DfOo-fgZxIg_9sAik.xfzUE4KRbraKw6-jVa-VNwN6c-fw-5gLdNONR_s-AvQ.js?VersionId=fAJ23N4pz2nc6YRlg7Ud1kiWX_UBSMYA?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_mFzUkjUxStqgHC8aG7xRbdL6fE1PCi6EiNgqsEIWhqc.LhFoCK-CpShbG_V2xGJSTrurkamUGNhRWwaqbltKv-s.js?VersionId=gCzDu0bv50af4KQlTbtvRJsU26eWVxFn?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/common.min.js?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_7kTjNEvPJ5UZL6uievkNOLQiB6EAp_EoWOtMIBg2ZvY.HyH0mq4tbdSIXKIjvVRG9foPboYyk99cY06upWb7Qz4.js?VersionId=kqXLwDykYJjVZxzZPBEW78uALQwWEwj2?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_WmhavmnC0K35xZ9vLX51qtRqFT74puvZXIMWnNUYpbM.bGko7igzOPt1fbNjFxV__Y-yagM9ivxwMUKe_n-eVg4.js?VersionId=nKnqKqHZTq9Nwn3oPpEU3spRm6kKnI1v?v=6.2.0
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/cloud_theme.min.js?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_Ts8eP3UOV6bTg9FM9mwPbDab2oaX92v-dSGt7DX-gvw.Z1VjcIT_sEPhM-eSKhLtstLeE6KsLFtRhlxwJsXK_ME.js?VersionId=T_IkpUwDeLO7HefdnxzDjd.ydjRW0kHz?v=4.3.0
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/slider.js?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_5lyEgtuYzFbknt789sXbvgY6WOEBhn68zCRaGR5wIJc.KsRNRtM38HiMIxZKpxGXJmfcxH5riZ_5ya6yulxb2iI.js?VersionId=wct5_PpnlFseBc6sp2JkVPyuJswKRmNI?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/typed.min.js?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/common.js?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_g7H1LRfFlzGfo1qSywv16rxKWHloq2EXhp4gJi28pWk.ebpGc_I4RHePJnr5trcr96pX0Ps69-yXQmzMef-yXd0.js?VersionId=P2bW0PaKsqiq5cQmyg9ezvFN5ZkqVZhY?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/scroll.pop.up.js?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_1EKQ7to5e4Xdgrq8yGoxxbhZ35z2oTcoU-qpiEb2hL0.8_8yuPtpJoVQxTK7olMxXuTIhtMbUWwTQIBfCjkfh8g.js?VersionId=lh8NLaPXrM78OoGAGZN1O3x46f_WffD8?v=1
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_wkGyEoELIaLqeNJyA5hhroPR4vKOKLIbuEPI_nwVBbM.d8Wlgw7VXWxm6fCsPTgWUztdiHc1sknMM2E4f967cGs.js?VersionId=aOHxQZh5__t4SFJO_gYGO.Ffa_rCDRPQ?v=6.x
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_RpLV1j1SEgkAOBNxIxvzKXRlefOlhPa03lpGt46bJEg.m0gAjcMlSORVvNykamQhVG7b7V3aLDRRZ0RhkZxVQw0.js?VersionId=xT1ENKglfysJW8t5MS3cXimmsrAtTTht?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_2a5uzePkA2BtPae5KzmKMV9HLBSo0x1UgTh6sl4_sW0.Yljq5lMjAEmaN-Xzgg4rURR9p74Q0OoTbTWN9EhT0a0.js?VersionId=EODGolz7Z3Ne1eomSOzZb8jEnK6EvejV?v=6.x
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_KlSkrw_Uj6oQM48se0nL6CJ1N7DWFdwkJW1ZemGSc9I.DWrDRYLNZqomkB9-rG-7UEWiufaMfbzZpW1j4XRXSw0.js?VersionId=8xsjNXJIuYQpsLynfeW35vLtt9iJoRpi?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_mG9Novafs4shjQCvsjDT57iw6KqBSH6_VcThC2xe9sA.LEVG7gkAlw4dycORLzyD3m7Oc3l-lR7BrJWJCKbPlCA.js?VersionId=vhiPzudziLOxZV1o0tX.B8zwkgUCwtwK?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_VFm6RA8tAHP3W4tZY0i4AgcNBaFQmp3haptHnkPITO8.15oydhxqUnOcXTHY-4tlNeLUvZSCr0r3wrxMY2MTbEg.js?VersionId=hjtjwr6eDXczWbE7koLT_pfojowYozvl?v=6.x
+[url] - [code-200] - https://dev.cloudkeeper.com/themes/cloud_theme/js/cloud_theme.js?v=10.2.4
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_pDn4i_Q6jigb9ggx6NlKMiRriOEKywqIitXbb2uOx0o.GDMhfZy9NRZpgCX-LZyZRjgKL_c3iC3ZSnhlR9VHJPc.js?VersionId=v5.NEQYa5Q6dM.xHI1D89xhGmIsqn0og?tnyt4c
+[url] - [code-200] - https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/js_AVWcavf_qoYoXO3ylpnF3UfRGrQ4mh5rbkbTqsTd9tE.Yf8FduMy_e17rgegKbsavPu0sbBV315lcJzokcE8W90.js?VersionId=X.ggR7whXlAksOaeiVQlCgSXyYLasCm_?v=10.2.4
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/application/json
+[url] - [code-200] - https://dev.cloudkeeper.com/modules/contrib/google_tag/js/gtm.js
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/text/xml
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/multipart/form-data
+[url] - [code-200] - https://js.hsforms.net/forms/v2.js
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/better_exposed_filters/auto_submit
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/my/url/path
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/application/x-www-form-urlencoded
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/text/plain
+https://dev.cloudkeeper.com/cms-assets/s3fs-public/js/optimized/text/html

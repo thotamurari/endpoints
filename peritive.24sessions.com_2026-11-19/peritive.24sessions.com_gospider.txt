@@ -1,0 +1,52 @@
+https://peritive.24sessions.com/
+https://peritive.24sessions.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-saas-config
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://peritive.24sessions.com/app/login?state=init
+[url] - [code-200] - https://peritive.24sessions.com/bundles/bazingajstranslation/js/translator.min.js?v=v1.109.1
+[url] - [code-200] - https://peritive.24sessions.com/compiled/js/browsers-supported.js?v=v1.109.1
+[url] - [code-200] - https://peritive.24sessions.com/compiled/js/booking_widget_meeting_types.js?v=v1.109.1
+
+https://peritive.24sessions.com/30-min-chat
+https://peritive.24sessions.com/quickchat
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeiOM4UAAAAAJVEqg-GmAa-58zT5mcxAsxA-Ivk
+[url] - [code-200] - https://peritive.24sessions.com/compiled/js/main.js?v=v1.109.1
+[url] - [code-200] - https://peritive.24sessions.com/compiled/js/auth-login.js?v=v1.109.1
+https://peritive.24sessions.com/unsupported
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-public
+https://peritive.24sessions.com/api/v1/
+[url] - [code-200] - https://peritive.24sessions.com/compiled/js/booking_widget_all_types.js?v=v1.109.1
+https://peritive.24sessions.com/instance/users/groups/
+https://peritive.24sessions.com/instance/users/
+https://peritive.24sessions.com/instance/meetings/recordings/audio/
+https://peritive.24sessions.com/instance/meetings/
+https://peritive.24sessions.com/compiled/js/instance/notifications/emails/templates/
+https://peritive.24sessions.com/instance/meetings/recordings/video/
+https://peritive.24sessions.com/relationships/roles/
+https://peritive.24sessions.com/instance/notifications/emails/templates/
+https://peritive.24sessions.com/compiled/js/instance/meetings/recordings/video/
+https://peritive.24sessions.com/relationships/notifications/emails/templates/
+https://peritive.24sessions.com/instance/meetings/meeting-progress/
+https://peritive.24sessions.com/compiled/js/instance/meetings/
+https://peritive.24sessions.com/instance/meeting-types/
+https://peritive.24sessions.com/compiled/js/instance/users/groups/
+https://peritive.24sessions.com/compiled/js/instance/users/
+https://peritive.24sessions.com/compiled/js/instance/meetings/meeting-progress/
+https://peritive.24sessions.com/instance/users/roles/
+https://peritive.24sessions.com/compiled/js/instance/meeting-types/
+https://peritive.24sessions.com/compiled/js/instance/meetings/recordings/audio/
+https://peritive.24sessions.com/compiled/js/instance/users/roles/
+https://peritive.24sessions.com/compiled/js/instance/goal-trackers/
+https://peritive.24sessions.com/instance/storage/disclaimer/
+https://peritive.24sessions.com/compiled/js/instance/users/license-types/
+https://peritive.24sessions.com/app/addons/saml/api/
+https://peritive.24sessions.com/compiled/js/instance/meetings/detailed/
+https://peritive.24sessions.com/instance/goal-trackers/
+https://peritive.24sessions.com/compiled/js/instance/storage/disclaimer/
+https://peritive.24sessions.com/instance/meetings/detailed/
+https://peritive.24sessions.com/instance/users/license-types/
+https://peritive.24sessions.com/api/v1/instance/live-now/
+https://peritive.24sessions.com/api/v1/instance/live-now/booking-form/
+https://peritive.24sessions.com/requests/
+https://peritive.24sessions.com/requests/bytoken/
+[url] - [code-200] - https://peritive.24sessions.com/public/libs/js/intl-tel-input-14.0.6/utils.js

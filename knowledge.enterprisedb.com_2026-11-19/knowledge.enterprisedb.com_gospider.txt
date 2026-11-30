@@ -1,0 +1,90 @@
+https://knowledge.enterprisedb.com/children
+https://knowledge.enterprisedb.com/groups
+https://knowledge.enterprisedb.com/organizations
+https://knowledge.enterprisedb.com/requests
+https://knowledge.enterprisedb.com/registration
+https://knowledge.enterprisedb.com/plans
+https://knowledge.enterprisedb.com/accounts
+https://knowledge.enterprisedb.com/account
+https://knowledge.enterprisedb.com/proxy
+https://knowledge.enterprisedb.com/rules
+https://knowledge.enterprisedb.com/tags
+https://knowledge.enterprisedb.com/ticket_fields
+https://knowledge.enterprisedb.com/reports
+https://knowledge.enterprisedb.com/search
+https://knowledge.enterprisedb.com/slas
+https://knowledge.enterprisedb.com/integrations
+https://knowledge.enterprisedb.com/users
+https://knowledge.enterprisedb.com/suspended_tickets
+https://knowledge.enterprisedb.com/events
+https://knowledge.enterprisedb.com/console
+https://knowledge.enterprisedb.com/requests/*/satisfaction/
+https://knowledge.enterprisedb.com/hc/activity
+https://knowledge.enterprisedb.com/hc/change_language/
+https://knowledge.enterprisedb.com/hc/communities/public/topics/*?*filter=
+https://knowledge.enterprisedb.com/hc/communities/public/questions$
+https://knowledge.enterprisedb.com/hc/communities/public/questions?*filter=
+https://knowledge.enterprisedb.com/hc/communities/public/questions/unanswered
+https://knowledge.enterprisedb.com/hc/*/signin
+https://knowledge.enterprisedb.com/hc/requests/
+https://knowledge.enterprisedb.com/hc/*/requests/
+https://knowledge.enterprisedb.com/hc/*/requests/new
+https://knowledge.enterprisedb.com/hc/*/search
+https://knowledge.enterprisedb.com/api/v2/help_center/*/articles/*/stats/view
+https://knowledge.enterprisedb.com/api/v2/help_center/community/posts/*/stats/view
+https://knowledge.enterprisedb.com/access/normal
+https://knowledge.enterprisedb.com/access/sso_bypass
+https://knowledge.enterprisedb.com/access/unauthenticated
+https://knowledge.enterprisedb.com/theming
+https://knowledge.enterprisedb.com/knowledge
+https://knowledge.enterprisedb.com/access/
+https://knowledge.enterprisedb.com/auth/
+https://knowledge.enterprisedb.com/cdn-cgi/
+https://knowledge.enterprisedb.com/tickets
+https://knowledge.enterprisedb.com
+https://knowledge.enterprisedb.com/agent/admin/ticket_fields
+https://edb.okta.com/app/zendesk/exkpq25gmqkktnpgw2p7/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Ftickets&brand_id=8065679341084&SAMLRequest=jZFLT8MwEITv%2FArLd%2BfZpMFqUkWtkCoVhFrgwM1xtmqEH8HrlMKvRw1UKgcQ%0A1939NLMzs%2FlRK3IAh501JY2DiM6rqxkKrXpeD35vNvA6AHpy1MogHxclHZzh%0AVmCH3AgNyL3k2%2Fp2zZMg4r2z3kqr6AXyNyEQwfnOGkpWy5KeAMdSEckcsoSl%0A0yJjk10zZU2UJSwqZJHmTZ5PipiSFeIAK4NeGF%2FSJEpyFscsvn6IM56kPJs8%0AU%2FJ0%2Fi4JIkrqs9jCGhw0uC24QyfhcbMu6d77HnkYgvHgetchtE2eFlHwAaYF%0AfAmk1aGQEhDDk01ajVHx0Yar%2FoPPwkviO%2Bk7oWG1vLeqk%2B%2BkVsq%2BLRwIDyX1%0AbgBKbqzTwv%2BeYhzE46Rr2W485aBFp%2Bq2dYBIw%2BpL9Wel1dUn%0A
+https://knowledge.enterprisedb.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fenterprisedb6380.zendesk.com&auth_origin=8065679341084%2Ctrue%2Ctrue&brand_id=8065679341084&locale=1&return_to=https%3A%2F%2Fknowledge.enterprisedb.com%2F&theme=hc
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Fsuspended_tickets&brand_id=8065679341084&SAMLRequest=jZHNTsMwEITvfYrI9yR2%2FlSsJlXUCilSQYgCB26uvVEjYjt4nVJ4etRApXIA%0Acd3dTzM7s1gedR8cwGFnTUlYRMmymi1Q6H7g9ej35h5eR0AfHHVvkE%2BLkozO%0AcCuwQ26EBuRe8m19s%2BFJRPngrLfS9uQC%2BZsQiOB8Zw0JmnVJToALs2w%2Bly1V%0AoRKShlkmWThP8zRUULCsbWlLdwUJGsQRGoNeGF%2BShCZFyFjIrh5YzpOU5%2Fkz%0ACZ7O3yURJUF9FltZg6MGtwV36CQ83m9Ksvd%2BQB7HYDy4wXUIalekcxp9gFGA%0AL5G0OhZSAmJ8skmqKSo%2B2XDVf%2FBFfEl8J30rNDTrO9t38j2o%2B96%2BrRwIDyXx%0AbgQSXFunhf89RRaxadKpsJ1OOWjR9bVSDhBJXH2p%2Fqy0mn0C%0A
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Ftags&brand_id=8065679341084&SAMLRequest=jZFPS8NAEMXv%2FRRh75tkkyY2S5MSWoRAFWnVg7ftZkqD%2ByfubGr100ujQj0o%0AXmfmx3vz3nxx0io4gsPOmpKwMCaLajJHoVXP68EfzAZeBkAfnLQyyMdFSQZn%0AuBXYITdCA3Iv%2Bba%2BWfMkjHnvrLfSKnKB%2FE0IRHC%2Bs4YEzaokZ8DRWZoLYFcZ%0A3e3Tgk6TJKciFpIWLYNC7mWWy5YEDeIAjUEvjC9JEic5ZYyy4p5lPEl5Nn0i%0AweP3d0kYk6D%2BFltag4MGtwV37CQ8bNYlOXjfI48iMB5c7zqEdpenszh8B9MC%0APofS6khICYjR2Sapxqj4aMNV%2F8Hn0SXxlfSt0NCs7qzq5FtQK2Vflw6Eh5J4%0ANwAJrq3Twv%2BeIgvZOOlauh9POWjRqbptHSCSqPpU%2FVlpNfkA%0A
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Frules&brand_id=8065679341084&SAMLRequest=jZHNTsMwEITvPIXle37sNm2xmlRRK6RKBaEWOHBz4o1qEdvB65TC06MGKpUD%0AiOvufprZmfniaFpyAI%2Fa2ZyyOKWL4mqO0rSdKPuwt1t47QEDOZrWohgWOe29%0AFU6iRmGlARShFrvydiN4nIrOu%2BBq19IL5G9CIoIP2llK1qucngAfSVll06ae%0ARopJHo2bMY8qplTUpFM%2Bk0pWnClK1og9rC0GaUNOeconEWMRu35gmeAjkWXP%0AlDydv%2BNxSkl5Fls6i70BvwN%2F0DU8bjc53YfQoUgSsAF85zWCqiajWRp%2FgFWA%0AL3HtTCLrGhCTk01aDFGJwYYv%2FoPPk0viO%2Bk7aWC9unetrt9J2bbubelBBshp%0A8D1QcuO8keH3FFnMholWUTOcCjBSt6VSHhBpUnyp%2Fqy0uPoE%0A
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com&brand_id=8065679341084&SAMLRequest=jZHNTsMwEITvfQrL9%2FzYaVpqNamiVkiRCkItcODmOotqEdvB65TC06MGKpUD%0AiOvufprZmfniaFpyAI%2Fa2YKyOKWLcjRHadpOVH3Y2w289oCBHE1rUQyLgvbe%0ACidRo7DSAIqgxLa6WQsep6LzLjjlWnqB%2FE1IRPBBO0tJvSroCfBRDrnMucyi%0AXEIWjcecRbLZqYhLOePTaTrlDCipEXuoLQZpQ0F5yicRYxGb3bNc8Ezk4ydK%0AHs%2Ff8TilpDqLLZ3F3oDfgj9oBQ%2BbdUH3IXQokgRsAN95jdDsJtlVGn%2BAbQBf%0AYuVMIpUCxORkk5ZDVGKw4cv%2F4PPkkvhO%2BlYaqFd3rtXqnVRt696WHmSAggbf%0AAyXXzhsZfk%2BRxWyY6CZ6Hk4FGKnbqmk8INKk%2FFL9WWk5%2BgQ%3D%0A
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Forganizations&brand_id=8065679341084&SAMLRequest=jZHNTsMwEITvfQrL9%2Fw4aQq1mlRRK6RIBaEWOHBznI1qEdvB65TC06MGKpUD%0AiOvufprZmcXyqDtyAIfKmpyyMKbLYrJAobuel4Pfmy28DoCeHHVnkI%2BLnA7O%0AcCtQITdCA3Iv%2Ba683fAkjHnvrLfSdvQC%2BZsQiOC8soaSap3TE%2BACOZP1jE1l%0AcNUkEEznaRLUbdYGWd1mQoo0mbctJRXiAJVBL4zPaRIns4CxgM0fWMaTlGfT%0AZ0qezt8lYUxJeRZbWYODBrcDd1ASHrebnO6975FHERgPrncKoaln6XUcfoBp%0AAF9CaXUkpATE6GSTFmNUfLThiv%2Fgi%2BiS%2BE76Tmio1ve2U%2FKdlF1n31YOhIec%0AejcAJTfWaeF%2FT5GFbJyoJmjHUw5aqK5sGgeINCq%2BVH9WWkw%2BAQ%3D%3D%0A
+https://edb.okta.com/app/zendesk/exkpq25gmqkktnpgw2p7/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Freports&brand_id=8065679341084&SAMLRequest=jZHNTsMwEITvfYrIdydxftrGalJFrZAiFYRa4MDNTTaqRWwHr1MKT48aqFQO%0AIK67%2B2lmZxbLk%2Bq8I1iURueE%2BSFZFpMFCtX1vBzcQW%2FhdQB03kl1Gvm4yMlg%0ANTcCJXItFCB3Nd%2BVtxse%2BSHvrXGmNh25Qv4mBCJYJ40mXrXOyRmwNG6zet42%0AMxqyZEaTdC%2BoiKcZjWbzeRvvk0wkEfEqxAEqjU5ol5MojKaUMcqyB5byKOZp%0A%2Bky8p8t3kR8Sr7yIrYzGQYHdgT3KGh63m5wcnOuRBwFoB7a3EqHZT%2BN56H%2BA%0AbgBf%2FNqoQNQ1IAZnm6QYo%2BKjDVv8B18E18R30ndCQbW%2BN52s372y68zbyoJw%0AkBNnByDejbFKuN9TZD4bJ7Kh7XjKQQnZlU1jAZEExZfqz0qLySc%3D%0A
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com%2Fusers&brand_id=8065679341084&SAMLRequest=jZFLT8MwEITv%2FRWW707iPEprNamiVkiVCkItcODmJBs1wo%2FgdUrh16MGkMoB%0AxHV3P83szGJ50oocwWFnTU55ENFlMVmg1KoX5eAPZgcvA6AnJ60MinGR08EZ%0AYSV2KIzUgMLXYl%2FebEUcRKJ31tvaKnqB%2FE1IRHC%2Bs4aSzTqnZ8AxSKI4gSRl%0AVTUDljbVjM2j5IrNk4ynbZtWcZtSskEcYGPQS%2BNzGkfxlHHO%2BPyeZyJORJY9%0AUfL4%2FV0cRJSU32Ira3DQ4Pbgjl0ND7ttTg%2Fe9yjCEIwH17sOoammySwK3sE0%0AgM9BbXUo6xoQw7NNWoxRidGGK%2F6DL8JL4ivpW6lhs76zqqvfSKmUfV05kB5y%0A6t0AlFxbp6X%2FPUUe8HHSNawdTwVo2amyaRwg0rD4VP1ZaTH5AA%3D%3D%0A
+https://auth.enterprisedb.com/app/zendesk/exkxb2qcixeBvxpL4357/sso/saml?RelayState=https%3A%2F%2Fknowledge.enterprisedb.com&brand_id=8065679341084&SAMLRequest=jZFPT8JAEMXvfIrN3rfdthTohpY0EJMmaAyoB29LO4TG%2FVN3toh%2BekOVBA8a%0ArzPzy3vz3nxx0oocwWFrTU6jgNNFMZqj1KoTZe8PZgOvPaAnJ60MimGR094Z%0AYSW2KIzUgMLXYlverkUccNE5621tFb1C%2FiYkIjjfWkNJtcrpGXAsaXazcR2n%0ALG6yhI3T6ZRJzmdMZrNoz8dJNkklJRViD5VBL43PaczjCYsiFmUPUSriRKTp%0AMyVPl%2B%2FigFNSXsSW1mCvwW3BHdsaHjfrnB6871CEIRgPrnMtQrObJDMefIBp%0AAF%2BC2upQ1jUghmebtBiiEoMNV%2FwHn4fXxHfSd1JDtbq3qq3fSamUfVs6kB5y%0A6l0PlNxYp6X%2FPcUoiIZJ27D9cCpAy1aVTeMAkYbFl%2BrPSovRJw%3D%3D%0A
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://knowledge.enterprisedb.com/auth/v3/_next/
+https://knowledge.enterprisedb.com/auth/v3/_next/static/chunks/static/chunks/
+https://knowledge.enterprisedb.com/static/chunks/
+https://knowledge.enterprisedb.com/tsv
+https://knowledge.enterprisedb.com/register
+https://knowledge.enterprisedb.com/_app
+https://knowledge.enterprisedb.com/mfa
+https://knowledge.enterprisedb.com/mfa/required
+https://knowledge.enterprisedb.com/password/reset
+https://knowledge.enterprisedb.com/error
+https://knowledge.enterprisedb.com/signin
+https://knowledge.enterprisedb.com/mfa/manage
+https://knowledge.enterprisedb.com/mfa/setup
+https://knowledge.enterprisedb.com/_error
+https://knowledge.enterprisedb.com/password/forgot
+https://knowledge.enterprisedb.com/password/set
+https://knowledge.enterprisedb.com/sso_bypass
+https://knowledge.enterprisedb.com/access/token
+https://knowledge.enterprisedb.com/application/json
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js

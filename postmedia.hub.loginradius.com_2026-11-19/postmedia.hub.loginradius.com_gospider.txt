@@ -1,0 +1,7 @@
+https://postmedia.hub.loginradius.com/auth.aspx
+https://postmedia.hub.loginradius.com/
+[url] - [code-200] - https://hosted-pages.lrinternal.com/Themes/Theme-2/auth/js/before-script.js?v=123
+[url] - [code-200] - https://cdn.lrcontent.com/hub/prod/v1/js/auth-common.js
+[url] - [code-200] - https://auth.lrcontent.com/v2/LoginRadiusV2.js
+[url] - [code-200] - https://auth.lrcontent.com/v2/lib/jquery-1.11.0.js
+[url] - [code-200] - https://auth.lrcontent.com/v2/lib/jquery-1.11.0.min.js

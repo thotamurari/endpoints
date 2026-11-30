@@ -1,0 +1,68 @@
+https://guide.luno.com/children
+https://guide.luno.com/groups
+https://guide.luno.com/organizations
+https://guide.luno.com/requests
+https://guide.luno.com/registration
+https://guide.luno.com/plans
+https://guide.luno.com/accounts
+https://guide.luno.com/account
+https://guide.luno.com/proxy
+https://guide.luno.com/rules
+https://guide.luno.com/tags
+https://guide.luno.com/ticket_fields
+https://guide.luno.com/reports
+https://guide.luno.com/search
+https://guide.luno.com/slas
+https://guide.luno.com/integrations
+https://guide.luno.com/users
+https://guide.luno.com/suspended_tickets
+https://guide.luno.com/events
+https://guide.luno.com/console
+https://guide.luno.com/requests/*/satisfaction/
+https://guide.luno.com/hc/activity
+https://guide.luno.com/hc/change_language/
+https://guide.luno.com/hc/communities/public/topics/*?*filter=
+https://guide.luno.com/hc/communities/public/questions$
+https://guide.luno.com/hc/communities/public/questions?*filter=
+https://guide.luno.com/hc/communities/public/questions/unanswered
+https://guide.luno.com/hc/*/signin
+https://guide.luno.com/hc/requests/
+https://guide.luno.com/hc/*/requests/
+https://guide.luno.com/hc/*/requests/new
+https://guide.luno.com/hc/*/search
+https://guide.luno.com/api/v2/help_center/*/articles/*/stats/view
+https://guide.luno.com/api/v2/help_center/community/posts/*/stats/view
+https://guide.luno.com/access/normal
+https://guide.luno.com/access/sso_bypass
+https://guide.luno.com/access/unauthenticated
+https://guide.luno.com/theming
+https://guide.luno.com/knowledge
+https://guide.luno.com/access/
+https://guide.luno.com/auth/
+https://guide.luno.com/cdn-cgi/
+https://guide.luno.com/tickets
+https://guide.luno.com
+https://guide.luno.com/agent/admin/ticket_fields
+https://luno.okta.com/app/zendesk/exkkselyr6a2iM72F357/sso/saml?RelayState=https%3A%2F%2Fguide.luno.com%2Freports&brand_id=7505534111389&SAMLRequest=fZFPT8JAEMXvfIrN3rftltbKhpY0EJMmaAyoB29LdwiN%2Bwd3toh%2BekOVBA94%0AnXm%2FvJn3prOj0eQAHjtnS8qjhM6q0RSl0XtR92FnV%2FDeAwZyNNqiGBYl7b0V%0ATmKHwkoDKEIr1vX9UqRRIvbeBdc6TS%2BQ%2FwmJCD50zlLSLEp6AjwrJre8SIoN%0A22ZFzrIsV0zmKmOguErTSZFvYExJg9hDYzFIG0qaJukN45zxyRMfiyQXefJK%0Aycv5uzRKKKnPZnNnsTfg1%2BAPXQvPq2VJdyHsUcSx7q2LvsAqwLeodSaWbQuI%0A8ek0Wg3xiMHaV9eQaXyp%2Bk30QRpoFo9Od%2B0nqbV2H3MPMkBJg%2B%2BBkjvnjQzX%0A0%2BIRHyadYttBKsDITtdKeUCkcfXj%2Bre6avQN%0A
+https://guide.luno.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fluno.zendesk.com&auth_origin=7505534111389%2Ctrue%2Ctrue&brand_id=7505534111389&locale=1176&return_to=https%3A%2F%2Fguide.luno.com%2F&theme=hc
+https://luno.okta.com/app/zendesk/exkkselyr6a2iM72F357/sso/saml?RelayState=https%3A%2F%2Fguide.luno.com%2Ftickets&brand_id=7505534111389&SAMLRequest=fZHNbsIwEITvPIXluxMnAQQWCYpAlSLRqoK2h96MvYio%2FqFeh9I%2BfUVaJHqg%0A1935NLszs%2FnJGnKEgK13Jc0STufVYIbSmoOou7h3a3jvACM5WeNQ9IuSdsEJ%0AL7FF4aQFFFGJTX2%2FEnnCxSH46JU39Ar5n5CIEGLrHSXNsqRnIDA%2BHY6HfFIw%0ANdEFG2ZKs0mxzVnOFZ9qPZps9Y6SBrGDxmGULpY05%2FmYZRnLpk9ZIfhIjPgr%0AJS%2BX7%2FKEU1JfzBbeYWchbCAcWwXP61VJ9zEeUKSp6ZxPvsBpwLdEeZtKpQAx%0APZ9Gqz4e0VuH6hYyS69Vv4k%2BSAvN8tGbVn2S2hj%2FsQggI5Q0hg4oufPByng7%0ArSzJ%2Bkmr2a6XCrCyNbXWARBpWv24%2Fq2uGnwD%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://guide.luno.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://guide.luno.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://guide.luno.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+https://guide.luno.com/auth/v3/_next/static/chunks/static/chunks/
+https://guide.luno.com/auth/v3/_next/
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js

@@ -1,0 +1,10 @@
+https://dev.crunchrapps.com/auth/realms/dev/protocol/openid-connect/auth?response_type=code&scope=openid&client_id=apache2&state=I9QuDSIdN5fQs62BRrkgcKEiddh5JyasjCPKItLuaVc&redirect_uri=https%3A%2F%2Fdev.crunchrapps.com%2Fredirect&nonce=3lMY0SxCskUqIXeKnpi3Hp-S6p05kfrfuqw1u5eEGDM&code_challenge=FvbaVXymxmlg0vEUOZ439LJLClRtACe1obEg4YxwHZk&code_challenge_method=S256
+https://dev.crunchrapps.com/
+[url] - [code-200] - https://dev.crunchrapps.com/auth/resources/4xdd2/login/crunchr/js/menu-button-links.js
+https://dev.crunchrapps.com/auth/realms/dev/login-actions/reset-credentials?client_id=apache2&tab_id=_VtfM5NRwxs&client_data=eyJydSI6Imh0dHBzOi8vZGV2LmNydW5jaHJhcHBzLmNvbS9yZWRpcmVjdCIsInJ0IjoiY29kZSIsInN0IjoiSTlRdURTSWRONWZRczYyQlJya2djS0VpZGRoNUp5YXNqQ1BLSXRMdWFWYyJ9
+https://dev.crunchrapps.com/auth/realms/dev/protocol/openid-connect/auth?response_type=code&scope=openid&client_id=apache2&state=xI_iP9yqWjMRy-CMTgI3bLPZRe8nSOG0mMJRD2ahSQE&redirect_uri=https%3A%2F%2Fdev.crunchrapps.com%2Fredirect&nonce=BsVsHIwOjtC78sN7DvLVUFTr04aSkWjs0T10RBz_ybo&code_challenge=2T7_iUWGf6R3HywkeippHuyGSD54uG4csF3iP-VLBzc&code_challenge_method=S256
+[url] - [code-200] - https://dev.crunchrapps.com/auth/resources/4xdd2/login/crunchr/js/intercom.js
+
+https://dev.crunchrapps.com/auth/realms/dev/protocol/openid-connect/auth?response_type=code&scope=openid&client_id=apache2&state=x6GLHfeneWDuwp3Tk1y0AWl3BSizC5pBONVl8FR_Y0s&redirect_uri=https%3A%2F%2Fdev.crunchrapps.com%2Fredirect&nonce=l-_d3aj9OSsalQDVxFHgoZuMp0XTDEJ_lSmJhCc1Eq8&code_challenge=wn3ke6QrL2TFzVvgAdI9H02yk7CT5N4NCWfLe22MtdE&code_challenge_method=S256
+https://dev.crunchrapps.com/auth/realms/dev/login-actions/reset-credentials?client_id=apache2&tab_id=tQHu9OrdEfY&client_data=eyJydSI6Imh0dHBzOi8vZGV2LmNydW5jaHJhcHBzLmNvbS9yZWRpcmVjdCIsInJ0IjoiY29kZSIsInN0IjoieElfaVA5eXFXak1SeS1DTVRnSTNiTFBaUmU4blNPRzBtTUpSRDJhaFNRRSJ9
+https://dev.crunchrapps.com/auth/realms/dev/login-actions/reset-credentials?client_id=apache2&tab_id=yQIiWTrOIJE&client_data=eyJydSI6Imh0dHBzOi8vZGV2LmNydW5jaHJhcHBzLmNvbS9yZWRpcmVjdCIsInJ0IjoiY29kZSIsInN0IjoieDZHTEhmZW5lV0R1d3AzVGsxeTBBV2wzQlNpekM1cEJPTlZsOEZSX1kwcyJ9

@@ -1,0 +1,17 @@
+https://mde-v1.accenture.com
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/env.gfm.js
+
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/keycloak/keycloak.min.js
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/scripts-eafe47f8e5.js
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/vendor1-94b27e343c.js
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/vendor2-06746c152a.js
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/vendor0-1688124228.js
+https://mde-v1.accenture.com/admin-ui/
+[url] - [code-200] - https://mde-v1.accenture.com/scripts/vendor3-163a61df65.js
+https://mde-v1.accenture.com/mpcs-ui/
+https://mde-v1.accenture.com/api/v1/cloud/config-manager/proxy/
+[url] - [code-200] - https://mde-v1.accenture.com/admin-ui/runtime-es2015.741493bfdc96c95b0c1f.js
+[url] - [code-200] - https://mde-v1.accenture.com/admin-ui/runtime-es5.741493bfdc96c95b0c1f.js
+[url] - [code-200] - https://mde-v1.accenture.com/admin-ui/polyfills-es2015.dc33b86b7776a61d4876.js
+[url] - [code-200] - https://mde-v1.accenture.com/admin-ui/main-es5.0bde7bf9e83a5953b2f2.js
+[url] - [code-200] - https://mde-v1.accenture.com/admin-ui/main-es2015.0bde7bf9e83a5953b2f2.js

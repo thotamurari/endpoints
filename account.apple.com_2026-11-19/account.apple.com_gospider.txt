@@ -1,0 +1,9 @@
+https://account.apple.com/account/
+https://account.apple.com/settings/
+https://account.apple.com/auth/
+https://account.apple.com
+[url] - [code-200] - https://appleid.cdn-apple.com/static/module-assets/common-header-67b1b149967a0e07.js
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/authService.8.0.2.min.js
+[url] - [code-200] - https://appleid.cdn-apple.com/static/module-assets/rolldown-runtime-epwkBrIx.js
+[url] - [code-200] - https://appleid.cdn-apple.com/static/module-assets/react-redux-kit-ruUOTAM2.js
+[url] - [code-200] - https://appleid.cdn-apple.com/static/module-assets/home-CfV8hXXc.js

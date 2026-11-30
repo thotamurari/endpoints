@@ -1,0 +1,6 @@
+https://en.world4you.com
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/dojo/1.13.0/dojo/dojo.js
+[url] - [code-200] - https://en.world4you.com/vendor/promise.js
+[url] - [code-200] - https://en.world4you.com/vendor/browser-es-module-loader/dist/browser-es-module-loader.js
+
+[url] - [code-200] - https://en.world4you.com/vendor/browser-es-module-loader/dist/babel-worker.js

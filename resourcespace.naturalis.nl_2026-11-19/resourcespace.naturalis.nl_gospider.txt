@@ -1,0 +1,50 @@
+https://resourcespace.naturalis.nl/login.php?url=%2F&auto=&nocookies=true
+https://resourcespace.naturalis.nl/css/css_override.php?k=&css_reload_key=6&noauth=1
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/jstree/jstree.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/js/responsive.js?css_reload_key=6
+https://resourcespace.naturalis.nl/manifest.json
+[url] - [code-200] - https://resourcespace.naturalis.nl/js/slideshow_big.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-StyledLayerControl-5-16-2019/src/styledLayerControl.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery-periodical-updater.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery.ui.touch-punch.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/js/global.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery.tshift.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/plugins/transform/lib/jcrop/js/jquery.Jcrop.min.js?css_reload_key=6
+https://resourcespace.naturalis.nl/pages/user_password.php
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-easyPrint-2.1.9/dist/bundle.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery.capslockstate.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/js/category_tree.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery-3.6.0.min.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-colormarkers-1.0.0/js/leaflet-color-markers.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/chartjs-adapter-date-fns.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/jQueryRotate/jQueryRotate.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/js/contactsheet.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-PouchDBCached-1.0.0/L.TileLayer.PouchDBCached.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-StyledLayerControl-5-16-2019/src/styledLayerControl.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery-ui-1.13.2.min.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/polyfills.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-shades-1.0.2/leaflet-shades.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-NavBar-1.0.1/src/Leaflet.NavBar.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/pouchdb-7.1.1/pouchdb-7.1.1.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/chartjs-4-4-0.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/lightbox/js/lightbox.min.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/js/ajax_collections.js?css_reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet/leaflet.js?6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/purify.min.js?reload_key=6
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/leaflet_plugins/leaflet-zoomslider-0.7.1/src/L.Control.Zoomslider.min.js
+
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/jquery.layout.js?css_reload_key=6
+https://resourcespace.naturalis.nl/pages/user_request.php
+https://resourcespace.naturalis.nl/login.php?url=%2Findex.php&auto=&nocookies=true
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/date-fns.js
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/js/uppy.js?6
+https://resourcespace.naturalis.nl/login.php?url=%2Fplugins%2Ftransform%2Fcss%2Fstyle-dark.php%3Fcss_reload_key%3D6&auto=&nocookies=true
+[url] - [code-200] - https://resourcespace.naturalis.nl/lib/tinymce/tinymce.min.js
+https://resourcespace.naturalis.nl/pages/ajax/contactsheet.php
+https://resourcespace.naturalis.nl/login.php?url=%2Fpages%2Fdownload.php%3Ftempfile%3Dcontactsheet_&auto=&nocookies=true
+https://resourcespace.naturalis.nl/login.php?url=%2Fpages%2Fcollections.php%3Fthumbs%3D&auto=&nocookies=true
+https://resourcespace.naturalis.nl/pages/ajax/collections.php
+https://resourcespace.naturalis.nl/pages/ajax/showhide_collection.php?action=
+https://resourcespace.naturalis.nl/login.php?url=%2Fcss%2Fcss_override.php%3Fk%3D%26css_reload_key%3D6%26noauth%3D&auto=&nocookies=true
+https://resourcespace.naturalis.nl/login.php?url=%2Fpages%2Fcollections.php%3Fcollection%3D&auto=&nocookies=true
+https://resourcespace.naturalis.nl/login.php?url=%2Fpages%2Fcollections.php&auto=&nocookies=true

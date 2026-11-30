@@ -1,0 +1,2 @@
+https://id.avantra.com/auth/realms/Support/protocol/openid-connect/auth?client_id=support-app&state=7ec45971-38ca-4cd2-8cf7-d1e5270f4bcd&redirect_uri=https%3A%2F%2Fhub.avantra.com%2F%3Fauth_callback%3D1&scope=openid&response_type=code
+[url] - [code-200] - https://id.avantra.com/auth/resources/9l6hv/login/avantra-after-upgrade-to-v26/js/passwordVisibility.js

@@ -1,0 +1,11 @@
+https://auth.mindbodyonline.com
+[url] - [code-200] - https://auth.mindbodyonline.com/Scripts/jquery.validate.unobtrusive.js
+[url] - [code-200] - https://auth.mindbodyonline.com/Scripts/jquery.unobtrusive-ajax.js
+[url] - [code-200] - https://auth.mindbodyonline.com/Scripts/modernizr-2.8.3.js
+
+[url] - [code-200] - https://auth.mindbodyonline.com/Scripts/jquery.validate.js
+https://auth.mindbodyonline.com/
+[url] - [code-200] - https://auth.mindbodyonline.com/Scripts/jquery-3.6.4.js
+https://auth.mindbodyonline.com/appintegration
+[url] - [code-200] - https://auth.mindbodyonline.com/Scripts/bootstrap.min.js
+https://auth.mindbodyonline.com/account/signin

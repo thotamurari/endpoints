@@ -1,0 +1,10 @@
+https://1003-eu-lqa-int.yourepo.com/
+https://1003-eu-lqa-int.yourepo.com/.well-known/
+https://1003-eu-lqa-int.yourepo.com/Release
+https://1003-eu-lqa-int.yourepo.com/cgi-bin
+https://1003-eu-lqa-int.yourepo.com/payment_endpoint
+https://1003-eu-lqa-int.yourepo.com/*.inc$
+https://1003-eu-lqa-int.yourepo.com/*.cgi
+https://1003-eu-lqa-int.yourepo.com/*.bz2$
+https://1003-eu-lqa-int.yourepo.com/*.deb$
+https://1003-eu-lqa-int.yourepo.com

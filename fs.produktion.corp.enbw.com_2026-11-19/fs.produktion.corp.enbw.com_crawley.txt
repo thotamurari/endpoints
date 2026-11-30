@@ -1,0 +1,9 @@
+https://fs.produktion.corp.enbw.com/
+https://d5cxcejge1ybj.cloudfront.net/20240614193835/css/bootstrap.min.css
+https://d5cxcejge1ybj.cloudfront.net/20240614193835/css/cognito-login.css
+https://sso.produktion.corp.enbw.com/ALL/20230525125428/assets/CSS/custom-css.css
+https://d5cxcejge1ybj.cloudfront.net/20240614193835/js/amazon-cognito-advanced-security-data.min.js
+https://sso.produktion.corp.enbw.com/ALL/20230525125428/assets/images/image.jpg
+https://fs.produktion.corp.enbw.com/login/oidc?client_id=10uo4cfbftrlf0eb9fqq0ps4pt&redirect_uri=https%3A%2F%2Ffs.produktion.corp.enbw.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=zlqbDSH0247VTK%2Ft4DpTxvOnmA%2BMvDy2sEJ5BO44IR3aSPBexZ3AJwLk1m6nnpj45Y1gR6PNEFB%2FD538LBaz013iEC2zKkuv%2Fr3hyTElrZCbx9TnuOayq7Vbnb3rQlq4BRfXqNIWEEACB04rwKx6HpYhQrWSqRYS7Ll7o0%2B%2FxHFG16WcGxJKAD4veo9rMnMGPcNdRc4Nni6tuK8RWibL1eEPeV%2FkgRAqjFbfmqAIK%2BSUYjxlCeUbjqvV
+https://fs.produktion.corp.enbw.com/login?client_id=10uo4cfbftrlf0eb9fqq0ps4pt&redirect_uri=https%3A%2F%2Ffs.produktion.corp.enbw.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=zlqbDSH0247VTK%2Ft4DpTxvOnmA%2BMvDy2sEJ5BO44IR3aSPBexZ3AJwLk1m6nnpj45Y1gR6PNEFB%2FD538LBaz013iEC2zKkuv%2Fr3hyTElrZCbx9TnuOayq7Vbnb3rQlq4BRfXqNIWEEACB04rwKx6HpYhQrWSqRYS7Ll7o0%2B%2FxHFG16WcGxJKAD4veo9rMnMGPcNdRc4Nni6tuK8RWibL1eEPeV%2FkgRAqjFbfmqAIK%2BSUYjxlCeUbjqvV
+https://fs.produktion.corp.enbw.com/forgotPassword?client_id=10uo4cfbftrlf0eb9fqq0ps4pt&redirect_uri=https%3A%2F%2Ffs.produktion.corp.enbw.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=zlqbDSH0247VTK%2Ft4DpTxvOnmA%2BMvDy2sEJ5BO44IR3aSPBexZ3AJwLk1m6nnpj45Y1gR6PNEFB%2FD538LBaz013iEC2zKkuv%2Fr3hyTElrZCbx9TnuOayq7Vbnb3rQlq4BRfXqNIWEEACB04rwKx6HpYhQrWSqRYS7Ll7o0%2B%2FxHFG16WcGxJKAD4veo9rMnMGPcNdRc4Nni6tuK8RWibL1eEPeV%2FkgRAqjFbfmqAIK%2BSUYjxlCeUbjqvV

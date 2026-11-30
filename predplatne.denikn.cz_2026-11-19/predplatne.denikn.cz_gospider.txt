@@ -1,0 +1,32 @@
+https://predplatne.denikn.cz/
+https://predplatne.denikn.cz/subscriptions/subscriptions/my*
+https://predplatne.denikn.cz/api-simple/*
+https://predplatne.denikn.cz/podcasts/podcasts/*
+https://predplatne.denikn.cz/novy-denik/podcasts/*
+https://predplatne.denikn.cz/2026-10?referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/novydenik/js/bootstrap.min.js
+http://predplatne.dennikn.sk/dvakratn?referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+https://predplatne.denikn.cz/dar-bez-predplatneho
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/trustpay-module/js/trustpayModal.min.js?v=20250605
+https://predplatne.denikn.cz/zlate?referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/internal-module/js/login.min.js
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/default/js/iframeResizer.contentWindow.min.js
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/internal-module/js/donation.min.js?v4
+https://predplatne.denikn.cz/ucitele25?medium=denikn&referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+https://predplatne.denikn.cz/studenti25?medium=denikn&referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+https://predplatne.denikn.cz/prorodice-2026-10?medium=denikn&referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+[url] - [code-200] - https://denikn.cz/wp-content/plugins/dn-ads-cz/build/cpex.js
+https://predplatne.denikn.cz/firmy-2026-03?medium=denikn&referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+https://predplatne.denikn.cz/dar-bez-predplatneho?referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.js
+https://predplatne.denikn.cz/users/users/settings
+https://predplatne.denikn.cz/sign/in/?back=7znb7
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/mailer/js/vue_3.4.21.global.prod.min.js
+https://predplatne.denikn.cz/vanoce26?referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+https://predplatne.denikn.cz/enkoareporter-2024-2?medium=denikn&referer=https%3A%2F%2Fpredplatne.denikn.cz%2F
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/application/js/nette-ajax/nette.ajax.js
+https://predplatne.denikn.cz/sign/in/
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/application/js/nette-forms/netteForms.js
+[url] - [code-200] - https://browser.sentry-cdn.com/7.15.0/bundle.min.js
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/novydenik/js/jquery/jquery-1.11.2.js
+[url] - [code-200] - https://predplatne.denikn.cz/layouts/internal-module/js/login_v2.min.js

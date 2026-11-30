@@ -1,0 +1,13 @@
+https://app.phrase.com/api/
+https://app.phrase.com/admin/
+https://app.phrase.com/accounts/
+https://app.phrase.com/settings/
+https://app.phrase.com/editor/
+https://app.phrase.com/account/login
+[url] - [code-200] - https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js
+https://app.phrase.com/account/login?language=en
+[url] - [code-200] - https://browser.sentry-cdn.com/10.50.0/bundle.js
+[url] - [code-200] - https://d4zl4nwhhirrn.cloudfront.net/assets/loadmaterialicons-99beff1f68aee5db3f6dae4bbf14522f9b5474e0e9d236acccec13e84280b9ce.js
+[url] - [code-200] - https://browser.sentry-cdn.com/10.50.0/bundle.min.js
+[url] - [code-200] - https://d4zl4nwhhirrn.cloudfront.net/assets/javascript-14c94456a8c4b8b78994dec4cc9d196dc7919e6628edbb55e551460f8fd96e92.js
+[url] - [code-200] - https://d4zl4nwhhirrn.cloudfront.net/assets/application-c3e2ca8e09fb60003fd3220459c7b58e5f0bd7396708a2c2ae5e6b70d69af8ed.js

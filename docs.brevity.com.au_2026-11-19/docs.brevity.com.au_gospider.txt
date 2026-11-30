@@ -1,0 +1,17 @@
+https://docs.brevity.com.au/Account/Login?ReturnUrl=%2F
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/SiteDataServices.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/xenon-api.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/xenon-custom.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/xenon-toggles.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/bootstrap.min.js
+
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/jquery-validate/jquery.validate.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/toastr/toastr.min.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/jquery-validate/jquery.validate.min.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/toastr/toastr.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/resizeable.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/TweenMax.min.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/jquery.min.js
+[url] - [code-200] - https://docs.brevity.com.au/Assets/js/joinable.js
+https://docs.brevity.com.au/Partials/UnAuthorized.html
+[url] - [code-200] - https://docs.brevity.com.au/assets/js/TweenMax.min.js

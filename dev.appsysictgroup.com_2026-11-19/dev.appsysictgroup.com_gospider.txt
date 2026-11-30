@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/38753ae5-bbbe-495c-8721-7eab00461314/oauth2/authorize?scope=&state=6c44c2fcb8bd12f588946a27e8c2773b&response_type=code&redirect_uri=https%3A%2F%2Fdev.appsysictgroup.com%2Fsocial-login%2Fauth%2Fcallback&client_id=e750a907-8a58-4f10-8052-da5df87887d3&prompt=select_account
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

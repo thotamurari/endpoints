@@ -1,0 +1,62 @@
+https://jimmymistry.com/
+https://jimmymistry.com/admin/
+https://jimmymistry.com/api/
+https://jimmymistry.com/app/
+https://jimmymistry.com/storage/
+https://jimmymistry.com/includes/
+https://jimmymistry.com/scripts/
+https://jimmymistry.com/securimage/
+https://jimmymistry.com/vendors/
+https://jimmymistry.com/node_modules/
+https://jimmymistry.com/build/
+https://jimmymistry.com/src/
+https://jimmymistry.com/_tracking/
+https://jimmymistry.com/blogs.json
+https://jimmymistry.com/press.json
+https://jimmymistry.com/*.log$
+https://jimmymistry.com/*.csv$
+https://www.jimmymistry.com/
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/vendors/head.panner.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/noframework.waypoints.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/noframework.waypoints.js
+[url] - [code-200] - https://www.jimmymistry.com/js/wow.min.js
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/home.min.js
+https://www.jimmymistry.com/my-business
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/vendors/video-background.min.js
+https://www.jimmymistry.com/moderator
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/main.min.js
+[url] - [code-200] - https://unpkg.com/@popperjs/core@2.11.8/dist/umd/popper.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.js
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/vendors/hover.min.js
+https://www.jimmymistry.com/connect
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.js
+[url] - [code-200] - https://unpkg.com/tippy.js@6.3.7/dist/tippy-bundle.umd.js
+https://www.jimmymistry.com/journey
+[url] - [code-200] - https://unpkg.com/@popperjs/core@2.11.8/dist/umd/popper.min.js
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/home.js
+[url] - [code-200] - https://unpkg.com/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/vendors/modernizr-custom.min.js
+https://www.jimmymistry.com/social-entrepreneur
+https://www.jimmymistry.com/speaker
+[url] - [code-200] - https://www.jimmymistry.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/vendors/lazysize.min.js
+https://www.jimmymistry.com/philanthropy
+https://www.jimmymistry.com/events/new-york-2026
+https://www.jimmymistry.com/developer
+https://www.jimmymistry.com/interview
+https://www.jimmymistry.com/hotelier
+https://www.jimmymistry.com/my-story
+https://www.jimmymistry.com/designer
+[url] - [code-200] - https://www.jimmymistry.com/assets/scripts/vendors/lax.min.js
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.js
+[url] - [code-200] - https://unpkg.com/swiper@14.3.0/swiper-bundle.min.js
+https://www.jimmymistry.com/blogs
+[url] - [code-200] - https://www.jimmymistry.com/js/anm.min.js
+https://www.jimmymistry.com/security
+https://www.jimmymistry.com/awards
+[url] - [code-200] - https://unpkg.com/swiper@14.3.0/swiper-bundle.js
+https://www.jimmymistry.com/press

@@ -1,0 +1,10 @@
+https://30e557c3.yourepo.com/
+https://30e557c3.yourepo.com/.well-known/
+https://30e557c3.yourepo.com/Release
+https://30e557c3.yourepo.com/cgi-bin
+https://30e557c3.yourepo.com/payment_endpoint
+https://30e557c3.yourepo.com/*.inc$
+https://30e557c3.yourepo.com/*.cgi
+https://30e557c3.yourepo.com/*.bz2$
+https://30e557c3.yourepo.com/*.deb$
+https://30e557c3.yourepo.com

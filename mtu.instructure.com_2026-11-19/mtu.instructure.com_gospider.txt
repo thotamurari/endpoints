@@ -1,0 +1,16 @@
+https://mtu.instructure.com/page_views/
+https://sso.mtu.edu/cas/login?service=https%3A%2F%2Fmtu.instructure.com%2Flogin%2Fcas
+https://mtu.instructure.com/login/canvas
+[url] - [code-200] - https://sso.mtu.edu/cas/themes/mtu/js/cas-7d6c66e47157cdd803e521acdd63586e.js
+[url] - [code-200] - https://sso.mtu.edu/cas/webjars/jquery/3.7.1/jquery.min-2c872dbe60f4ba70fb85356113d8b35e.js
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://sso.mtu.edu/cas/webjars/clientjs/0.2.1/dist/client.min-5b6a46b3fb2ab9307d013def98fd7289.js
+[url] - [code-200] - https://sso.mtu.edu/cas/webjars/datatables/2.3.2/js/dataTables-8e31487c41abe2938c55b5dcde42a604.js
+[url] - [code-200] - https://sso.mtu.edu/cas/webjars/material-components-web/14.0.0/dist/material-components-web.min-3c99031127092dd1984f2e3aa6aeed8b.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit&hl=en
+https://mtu.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/f716d96678d7972de602bf815a68da9f/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/New_York-c54723a191.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

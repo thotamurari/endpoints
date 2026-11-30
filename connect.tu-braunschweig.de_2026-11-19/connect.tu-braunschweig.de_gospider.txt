@@ -1,0 +1,12 @@
+https://connect.tu-braunschweig.de
+https://connect.tu-braunschweig.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces
+https://connect.tu-braunschweig.de/qisserver/pages/cs/sys/portal/subMenu.faces?navigationPosition=studiesOffered%2CmoduleDescriptions
+https://connect.tu-braunschweig.de/qisserver/manifest.json
+https://connect.tu-braunschweig.de/qisserver/javax.faces.resource/hisinone-generated-v1213737967-k531984098-part-0-h-2039660176.css.faces?ln=css/generated&v=f3d4ea1bae87d8e34400352fa5bccce5
+https://connect.tu-braunschweig.de/qisserver/javax.faces.resource/hisinone-generated-v1213737967-k531984098-part-1-h-2039660176.css.faces?ln=css/generated&v=f3d4ea1bae87d8e34400352fa5bccce5
+https://connect.tu-braunschweig.de/qisserver/pages/cs/sys/portal/subMenu.faces?navigationPosition=organisation%2ChisinoneFacilities
+https://connect.tu-braunschweig.de/qisserver/pages/startFlow.xhtml?_flowId=verification-flow
+https://connect.tu-braunschweig.de/qisserver/pages/cm/exa/curricula/moduleDescriptionSearch.xhtml?_flowId=searchElementsInModuleDescription-flow&navigationPosition=studiesOffered%2CmoduleDescriptions%2CsearchElementsInModuleDescription&recordRequest=true
+https://connect.tu-braunschweig.de/qisserver/pages/cm/exa/coursecatalog/showCourseCatalog.xhtml?_flowId=showCourseCatalog-flow&navigationPosition=studiesOffered%2CcourseoverviewShow&recordRequest=true
+https://connect.tu-braunschweig.de/qisserver/pages/cs/sys/portal/utilities/signLanguageHelp.faces?navigationPosition=link_signLanguageHelp&recordRequest=true
+https://connect.tu-braunschweig.de/qisserver/pages/plan/raeume.xhtml?_flowId=searchRoomReservationSchedule-flow&navigationPosition=organisation%2ChisinoneFacilities%2Chisinoneroomschedule&recordRequest=true

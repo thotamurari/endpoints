@@ -1,0 +1,13 @@
+https://account.gov2biz.com/Account/Login?ReturnUrl=%2F
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://account.gov2biz.com/js/jquery-3.7.1.js
+[url] - [code-200] - https://account.gov2biz.com/lib/jquery/jquery.js
+[url] - [code-200] - https://account.gov2biz.com/js/jquery-3.7.1.min.js
+[url] - [code-200] - https://account.gov2biz.com/js/PasswordBreach.js
+https://account.gov2biz.com/PublicUser/SignUp
+https://account.gov2biz.com/PublicUser/ForgotPasswordPageOne
+
+https://gov2biz.okta.com/oauth2/default/v1/authorize?client_id=0oa1zhw6yc70YuFOH1d8&redirect_uri=https%3A%2F%2Faccount.gov2biz.com%2Fsignin-oidc&response_type=code&scope=openid%20profile%20email&code_challenge=g_Fb4rfGmfNzDuqL0EQ5hjvSh4TNtZyDEKDqFnOeAOA&code_challenge_method=S256&response_mode=form_post&nonce=639306506362840000.MjlmMzM0MjYtOGNkYS00MDBjLWJjMjAtOThiMTQyNzBkYjIwNzJkY2IyNGMtOGFlYi00NTFlLTg0OTAtMjJmYjdhYmY4MjQw&state=CfDJ8HWYSF1RpgBGjpsF-0-6Xyb2ShJ2LrxEfJfDjIYME49TLCP2Y_wXES6QsrOIDXFDqjtZTX-PlBWOU4umMW-r-6YKKZI54-EjZjCOTFHLWcfTnisUBG1DzMKL_XXv9Lk9O88nuBy3KYTv_FIA1hcsH6AHUSDwxndOOWuxOLWdmc0-FaIfRtIej9NToemBFnT0JSFcSdNa3QKordlPtFIvbDJeoV0p9AQ2RWXjDQyMsM5DbCz7V4fLcOybNCCpbFsB21AaQ8BnhdjDwKZXoNvLBueTseVtGsYVoQRc9ianGA_PQ8AkoI7sFqAWfDR24zuJV3jHAt9RyZzOthjpzN-wyqFm-PFLnu-3RehqSlJXe7jZ0QHNM0fhT6oQGIJbE6I3E71HGXwrtgtk2840ZFOVoZ2Z9Nw1tDLVokGT7NSHsYDzHbK5VKGQC7ntDrCBc8-uyg&x-client-SKU=ID_NETSTANDARD2_0&x-client-ver=5.5.0.0
+[url] - [code-200] - https://account.gov2biz.com/lib/bootstrap/js/bootstrap.js
+https://account.gov2biz.com/Common/ShowMyLoginHistory
+https://account.gov2biz.com/Account/Login

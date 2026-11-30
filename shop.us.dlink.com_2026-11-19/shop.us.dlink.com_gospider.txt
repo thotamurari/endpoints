@@ -1,0 +1,152 @@
+https://shop.us.dlink.com/
+https://shop.us.dlink.com/products/account
+https://shop.us.dlink.com/products/orders
+https://shop.us.dlink.com/products/checkout
+https://shop.us.dlink.com/*/products/account
+https://shop.us.dlink.com/*/products/orders
+https://shop.us.dlink.com/*/products/checkout
+https://shop.us.dlink.com/collections/account
+https://shop.us.dlink.com/collections/orders
+https://shop.us.dlink.com/collections/checkout
+https://shop.us.dlink.com/*/collections/account
+https://shop.us.dlink.com/*/collections/orders
+https://shop.us.dlink.com/*/collections/checkout
+https://shop.us.dlink.com/pages/checkout
+https://shop.us.dlink.com/*/pages/checkout
+https://shop.us.dlink.com/blogs/*account
+https://shop.us.dlink.com/blogs/*orders
+https://shop.us.dlink.com/blogs/*checkout
+https://shop.us.dlink.com/*/blogs/*account
+https://shop.us.dlink.com/*/blogs/*orders
+https://shop.us.dlink.com/*/blogs/*checkout
+https://shop.us.dlink.com/admin
+https://shop.us.dlink.com/cart/
+https://shop.us.dlink.com/*/cart/
+https://shop.us.dlink.com/checkout
+https://shop.us.dlink.com/*/checkout
+https://shop.us.dlink.com/checkouts/
+https://shop.us.dlink.com/*/checkouts/
+https://shop.us.dlink.com/orders
+https://shop.us.dlink.com/*/orders
+https://shop.us.dlink.com/account/login
+https://shop.us.dlink.com/*/account/login
+https://shop.us.dlink.com/account
+https://shop.us.dlink.com/*/account
+https://shop.us.dlink.com/17072390208
+https://shop.us.dlink.com/cdn/wpm/*.js
+https://shop.us.dlink.com/services
+https://shop.us.dlink.com/sf_*
+https://shop.us.dlink.com/.well-known/shopify/monorail
+https://shop.us.dlink.com/cart.js
+https://shop.us.dlink.com/*/cart.js
+https://shop.us.dlink.com/recommendations/products
+https://shop.us.dlink.com/*/recommendations/products
+https://shop.us.dlink.com/collections/*sort_by*
+https://shop.us.dlink.com/*/collections/*sort_by*
+https://shop.us.dlink.com/collections/*+*
+https://shop.us.dlink.com/collections/*%2B*
+https://shop.us.dlink.com/collections/*%2b*
+https://shop.us.dlink.com/*/collections/*+*
+https://shop.us.dlink.com/*/collections/*%2B*
+https://shop.us.dlink.com/*/collections/*%2b*
+https://shop.us.dlink.com/collections/*filter*&*filter*
+https://shop.us.dlink.com/*/collections/*filter*&*filter*
+https://shop.us.dlink.com/blogs/*+*
+https://shop.us.dlink.com/blogs/*%2B*
+https://shop.us.dlink.com/blogs/*%2b*
+https://shop.us.dlink.com/*/blogs/*+*
+https://shop.us.dlink.com/*/blogs/*%2B*
+https://shop.us.dlink.com/*/blogs/*%2b*
+https://shop.us.dlink.com/*?*ls=*&ls=*
+https://shop.us.dlink.com/*?*ls%3*ls%3*
+https://shop.us.dlink.com/*?*oseid=*
+https://shop.us.dlink.com/*?*preview_theme_id=*
+https://shop.us.dlink.com/*?*preview_script_id=*
+https://shop.us.dlink.com/products/
+https://shop.us.dlink.com/*/products/
+https://shop.us.dlink.com/collections/
+https://shop.us.dlink.com/*/collections/
+https://shop.us.dlink.com/pages/
+https://shop.us.dlink.com/*/pages/
+https://shop.us.dlink.com/blogs/
+https://shop.us.dlink.com/*/blogs/
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=8257600&shop_id=17072390208
+https://shop.us.dlink.com/cdn/shop/t/52/assets/vendor.min.js?v=16920875778866565821781202356
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+https://shop.us.dlink.com/cdn/shop/t/52/assets/header.js?v=125599956766417126331781202319
+https://shop.us.dlink.com/.well-known/ucp
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/footer.js?v=8126219608918098731781202316
+https://shop.us.dlink.com/cdn/shop/t/52/assets/app.js?v=140890005839229813311781202299
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/extend.js?v=127529164848697442181781202313
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/cart-remove.js?v=18725509462910605721781202305
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/product.js?v=165123417150408469991781202341
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/cart.js?v=181524051870065332331781202306
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/cart-discounts.js?v=136401582106081901411781202304
+[url] - [code-200] - https://cdn.shopify.com/storefront/web-components/account.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f482-d4ec-7913-824b-c085fc318427/forms-2770/assets/shopify-forms-loader.js
+[url] - [code-200] - https://shop.us.dlink.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=8257600
+
+[url] - [code-200] - https://cdn.shopify.com/extensions/019d9c77-6a84-798e-86c3-a72ab39898db/dlink-shop-prod-11/assets/cloud-recording-var.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/slideshow.js?v=173410614410783440231781202350
+[url] - [code-200] - https://cdn.shopify.com/extensions/019d9c77-6a84-798e-86c3-a72ab39898db/dlink-shop-prod-11/assets/cloud-recording-cart.js
+https://shop.us.dlink.com/cart
+[url] - [code-200] - https://cdn.shopify.com/extensions/019d9c77-6a84-798e-86c3-a72ab39898db/dlink-shop-prod-11/assets/cloud-recording-cart-msg.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/instant-page.js?v=116087100843016214071781202322
+[url] - [code-200] - https://cdn.shopify.com/extensions/019d9c77-6a84-798e-86c3-a72ab39898db/dlink-shop-prod-11/assets/cloud-recording-cfg.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f3f1-cf4e-7650-a7a3-0154fe9d143e/judgeme-868/assets/loader.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/predictive-search.js?v=39296678119028973811781202337
+[url] - [code-200] - https://cdn.shopify.com/extensions/019d9c77-6a84-798e-86c3-a72ab39898db/dlink-shop-prod-11/assets/cloud-recording-class.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/back-to-top.js?v=47462413259229580571781202301
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/free-shipping.js?v=86056161497497741641781202317
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/scroll-shadow.js?v=134515646384607867161781202345
+https://shop.us.dlink.com/cart/add
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shop/t/52/assets/extend.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/2bff2525-legacy.DylPDTBB.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.-4NYCmO6.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.Bstf5jMp.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.B_HnVFTo.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/5d5cabdf-legacy.Cjgd5FfG.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.DCLcgI9-.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.CkD8jKU1.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.B5279uxj.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.hK5_HL50.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C006LZ0j.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.Dds03brn.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.DJEJ1Hcj.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.RKCxT5nr.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.DDKMvf0u.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.BP0P6gRk.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/2e90ff7a-legacy.BsTcXAvk.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/3ff26d79-legacy.CzVhnafz.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/071c0ba4-legacy.B57nGYQD.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.t3ZLRUVn.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.COhr9KGK.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/4ddb1a76-legacy.DXZ7xHBP.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/e4ba0749-legacy.CQAtZu-l.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.D2o-soJf.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/17324a0b-legacy.CPj_F7D-.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/842452fd-legacy.CxaQNNVJ.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/8b1d1f25-legacy.DUpSaLFY.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.CZbmQwaY.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.qq08iQko.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.CLd-Kx1V.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/c1e3be47-legacy.D2vqhCqM.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.BGyzLcQi.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://shop.us.dlink.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.DOkhNfxV.js
+[url] - [code-200] - https://sdk.helloextend.com/extend-sdk-client-shopify-addon/v1/extend-sdk-client-shopify-addon.js
+[url] - [code-200] - https://sdk.helloextend.com/extend-sdk-client-shopify-addon/v1/extend-sdk-client-shopify-addon.min.js
+[url] - [code-200] - https://sdk.helloextend.com/extend-sdk-client/v1/extend-sdk-client.js
+[url] - [code-200] - https://sdk.helloextend.com/extend-sdk-client/v1/extend-sdk-client.min.js

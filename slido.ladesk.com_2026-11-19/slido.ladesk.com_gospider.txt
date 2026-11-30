@@ -1,0 +1,23 @@
+https://slido.ladesk.com/agent/
+https://slido.ladesk.com/api/
+https://slido.ladesk.com/include/
+https://slido.ladesk.com/install/
+https://slido.ladesk.com/build/
+https://slido.ladesk.com/plugins/
+https://slido.ladesk.com/samples_tests/
+https://slido.ladesk.com
+[url] - [code-200] - https://code.jquery.com/jquery-3.2.1.min.js
+https://slido.ladesk.com/
+[url] - [code-200] - https://code.jquery.com/jquery-3.2.1.js
+[url] - [code-200] - https://slido.ladesk.com/static/webpack/liveagent-common-bundle/stringutils-1831e68dca994e2e0f88.esm.js
+https://slido.ladesk.com/index.php?type=css&v=5.70.3.20261113104659&c=1794865101&kbid=kb_defa
+[url] - [code-200] - https://slido.ladesk.com/static/webpack/liveagent-common-bundle/bundle-f89035f40d5b877e1138.esm.js
+https://slido.ladesk.com/login
+https://slido.ladesk.com/my_tickets
+[url] - [code-200] - https://slido.ladesk.com/agent/js/com.qualityunit.liveagent.AgentLogin.nocache.js?v=5.70.3.20261113104659
+[url] - [code-200] - https://slido.ladesk.com/static/webpack/liveagent-common-bundle/gadriver-74c5af447fa93e263d7d.esm.js
+[url] - [code-200] - https://slido.ladesk.com/js/com.qualityunit.liveagent.KbLogin.nocache.js?v=5.70.3.20261113104659
+https://sso-dbbfec7f.sso.duosecurity.com/oidc/DIPGQKV9WYWTD14Z5LIL/authorize?response_type=code&client_id=DIPGQKV9WYWTD14Z5LIL&scope=openid+email&state=eyJpbml0aWFsX2RvbWFpbiI6InNsaWRvLmxhZGVzay5jb20iLCJjc3JmX3Rva2VuIjoiNjM0OWUwMGYyOGUwMDA5MTkwMzE4Zjg4MTIzMTdhODYifQ%253D%253D&redirect_uri=https%3A%2F%2Fslido.ladesk.com%2Fpublic%2Flogin%2Fduo
+https://sso-dbbfec7f.sso.duosecurity.com/oidc/DIPGQKV9WYWTD14Z5LIL/authorize_complete?client_id=DIPGQKV9WYWTD14Z5LIL&response_type=code&scope=openid+email&state=eyJpbml0aWFsX2RvbWFpbiI6InNsaWRvLmxhZGVzay5jb20iLCJjc3JmX3Rva2VuIjoiNjM0OWUwMGYyOGUwMDA5MTkwMzE4Zjg4MTIzMTdhODYifQ%253D%253D&redirect_uri=https%3A%2F%2Fslido.ladesk.com%2Fpublic%2Flogin%2Fduo
+[url] - [code-200] - https://sso-dbbfec7f.sso.duosecurity.com/static/js/page/initial-redirect.js?v=6c6e7
+

@@ -1,0 +1,161 @@
+https://www.codechef.com/includes/*.js
+https://www.codechef.com/misc/*.js
+https://www.codechef.com/modules/*.js
+https://www.codechef.com/profiles/*.js
+https://www.codechef.com/scripts/*.js
+https://www.codechef.com/sites/*.js
+https://www.codechef.com/themes/*.js
+https://www.codechef.com/misc/*.css
+https://www.codechef.com/modules/*.css
+https://www.codechef.com/profiles/*.css
+https://www.codechef.com/scripts/*.css
+https://www.codechef.com/sites/*.css
+https://www.codechef.com/themes/*.css
+https://www.codechef.com/includes/*.png
+https://www.codechef.com/misc/*.png
+https://www.codechef.com/modules/*.png
+https://www.codechef.com/profiles/*.png
+https://www.codechef.com/scripts/*.png
+https://www.codechef.com/sites/*.png
+https://www.codechef.com/themes/*.png
+https://www.codechef.com/includes/*.jpg
+https://www.codechef.com/misc/*.jpg
+https://www.codechef.com/modules/*.jpg
+https://www.codechef.com/profiles/*.jpg
+https://www.codechef.com/scripts/*.jpg
+https://www.codechef.com/sites/*.jpg
+https://www.codechef.com/themes/*.jpg
+https://www.codechef.com/includes/*.jpeg
+https://www.codechef.com/misc/*.jpeg
+https://www.codechef.com/modules/*.jpeg
+https://www.codechef.com/profiles/*.jpeg
+https://www.codechef.com/scripts/*.jpeg
+https://www.codechef.com/sites/*.jpeg
+https://www.codechef.com/themes/*.jpeg
+https://www.codechef.com/includes/
+https://www.codechef.com/misc/
+https://www.codechef.com/modules/
+https://www.codechef.com/profiles/
+https://www.codechef.com/scripts/
+https://www.codechef.com/sites/
+https://www.codechef.com/themes/
+https://www.codechef.com/CHANGELOG.txt
+https://www.codechef.com/INSTALL.mysql.txt
+https://www.codechef.com/INSTALL.pgsql.txt
+https://www.codechef.com/install.php
+https://www.codechef.com/INSTALL.txt
+https://www.codechef.com/LICENSE.txt
+https://www.codechef.com/MAINTAINERS.txt
+https://www.codechef.com/update.php
+https://www.codechef.com/UPGRADE.txt
+https://www.codechef.com/admin
+https://www.codechef.com/comment/reply
+https://www.codechef.com/contact
+https://www.codechef.com/logout
+https://www.codechef.com/node/add
+https://www.codechef.com/search
+https://www.codechef.com/sets
+https://www.codechef.com/viewplaintext/*
+https://www.codechef.com/viewsolution/*
+https://www.codechef.com/recent/user
+https://www.codechef.com/rankings/*
+https://www.codechef.com/campus_chapter/*
+https://www.codechef.com/verify
+https://www.codechef.com/payments
+https://www.codechef.com/jobqueue
+https://www.codechef.com/moss/*
+https://www.codechef.com/lsh/*
+https://www.codechef.com/status/*
+https://www.codechef.com/problems/*
+https://www.codechef.com/tags/problems/*
+https://www.codechef.com/?q=admin
+https://www.codechef.com/?q=comment/reply
+https://www.codechef.com/?q=contact
+https://www.codechef.com/?q=logout
+https://www.codechef.com/?q=node/add
+https://www.codechef.com/?q=search
+https://www.codechef.com/?q=sets
+https://www.codechef.com/?q=todos
+https://www.codechef.com/?q=viewplaintext/*
+https://www.codechef.com/A
+https://www.codechef.com/B
+https://www.codechef.com/C
+https://www.codechef.com/D
+https://www.codechef.com/E
+https://www.codechef.com/F
+https://www.codechef.com/G
+https://www.codechef.com/H
+https://www.codechef.com/I
+https://www.codechef.com/J
+https://www.codechef.com/K
+https://www.codechef.com/L
+https://www.codechef.com/M
+https://www.codechef.com/N
+https://www.codechef.com/O
+https://www.codechef.com/P
+https://www.codechef.com/Q
+https://www.codechef.com/R
+https://www.codechef.com/S
+https://www.codechef.com/T
+https://www.codechef.com/U
+https://www.codechef.com/V
+https://www.codechef.com/W
+https://www.codechef.com/X
+https://www.codechef.com/Y
+https://www.codechef.com/Z
+https://www.codechef.com
+https://www.codechef.com/college-program
+https://www.codechef.com/
+[url] - [code-200] - https://www.codechef.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+https://www.codechef.com/build/react2/assets/__commonjsHelpers__-BosuxZz1.js
+[url] - [code-200] - https://www.codechef.com/sites/all/themes/mallow/src/js/cookies.js?v=85c15e68fefb83260af7eb66813136cd
+https://www.codechef.com/build/react2/assets/vendor-sweetalert2-CokzRhbv.js
+
+[url] - [code-200] - https://www.codechef.com/build/react2/assets/index-FMZ9yCBI.js
+https://www.codechef.com/api/user/cookie_consent
+[url] - [code-200] - https://www.codechef.com/misc/jquery.growl.js
+https://www.codechef.com/practice
+https://www.codechef.com/roadmap/python-dsa
+https://www.codechef.com/learn
+https://www.codechef.com/roadmap/html
+https://www.codechef.com/roadmap/machine-learning-using-python
+https://www.codechef.com/roadmap/python-development
+https://www.codechef.com/roadmap/react-developer
+https://www.codechef.com/react-online-compiler
+https://www.codechef.com/roadmap/data-structures-and-algorithms
+[url] - [code-200] - https://www.codechef.com/misc/drupal.js?H
+https://www.codechef.com/roadmap/java-development
+https://www.codechef.com/roadmap/full-stack-development
+https://www.codechef.com/javascript-online-compiler
+https://www.codechef.com/contactus
+https://www.codechef.com/python-online-compiler
+[url] - [code-200] - https://www.codechef.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+https://www.codechef.com/pro
+[url] - [code-200] - https://www.codechef.com/em/libs/common/common.js?v=3ec7dbe3b190245a56c991eb83b099c5?H
+[url] - [code-200] - https://www.codechef.com/sites/all/modules/codechef_common_functions/js/codechefGenericModal.js?H
+https://www.codechef.com/aboutus
+[url] - [code-200] - https://www.codechef.com/sites/all/modules/codechef_common_functions/codechef_common_functions.js?v=ef0245c919ba241863a3521f0d068a40?H
+https://www.codechef.com/c-online-compiler
+https://www.codechef.com/roadmap/cpp-dsa
+https://www.codechef.com/privacy-policy
+https://www.codechef.com/roadmap/data-analysis-using-python
+https://www.codechef.com/html-online-compiler
+https://www.codechef.com/roadmap/cpp-development
+[url] - [code-200] - https://www.codechef.com/misc/jquery.js?H
+https://www.codechef.com/roadmap/become-5-star
+https://www.codechef.com/roadmap/sql
+https://www.codechef.com/blogs
+[url] - [code-200] - https://www.codechef.com/misc/jquery-popup-overlay/popupoverlay.js?H
+https://www.codechef.com/roadmap/c-dsa
+https://www.codechef.com/sql-online-compiler
+https://www.codechef.com/java-online-compiler
+[url] - [code-200] - https://www.codechef.com/sites/all/modules/codechef_common_functions/js/localStorage.js?H
+[url] - [code-200] - https://www.codechef.com/em/libs/cryptojs/aes.js?H
+[url] - [code-200] - https://www.codechef.com/sites/all/modules/codechef_alerts/codechef_alerts.js?v=e4d0e04e7288c13d5006f3fb80a52934?H
+[url] - [code-200] - https://www.codechef.com/sites/all/modules/codechef_common_functions/js/keybinding.js?H
+https://www.codechef.com/terms
+https://www.codechef.com/cpp-online-compiler
+https://www.codechef.com/roadmaps
+https://www.codechef.com/ide
+https://www.codechef.com/faq
+[aws-s3] - shared.s3.amazonaws.com

@@ -1,0 +1,17 @@
+https://community.getpostman.com/
+https://community.getpostman.com/admin/
+https://community.getpostman.com/auth/
+https://community.getpostman.com/assets/js/browser-update*.js
+https://community.getpostman.com/email/
+https://community.getpostman.com/session
+https://community.getpostman.com/user-api-key
+https://community.getpostman.com/*?api_key*
+https://community.getpostman.com/*?*api_key*
+https://community.getpostman.com/badges
+https://community.getpostman.com/my
+https://community.getpostman.com/search
+https://community.getpostman.com/tag/*/l
+https://community.getpostman.com/g
+https://community.getpostman.com/t/*/*.rss
+https://community.getpostman.com/c/*.rss
+https://community.getpostman.com

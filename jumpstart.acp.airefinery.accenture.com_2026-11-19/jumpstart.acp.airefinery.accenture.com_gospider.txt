@@ -1,0 +1,62 @@
+https://jumpstart.acp.airefinery.accenture.com
+https://jumpstart.acp.airefinery.accenture.com/assets/vendor-routing-BVYley7b.js
+https://jumpstart.acp.airefinery.accenture.com/assets/vendor-state-CBg-VC_Y.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/index-QRQLGA4L.js
+https://jumpstart.acp.airefinery.accenture.com/assets/vendor-ui-DhaWgCVK.js
+https://jumpstart.acp.airefinery.accenture.com/assets/vendor-utils-Car7LJIJ.js
+https://jumpstart.acp.airefinery.accenture.com/assets/vendor-charts-CeYdkuFn.js
+
+https://jumpstart.acp.airefinery.accenture.com/api/field-mappings
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/WelcomePage-0-V20dJj.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/useWorkflow-BG_iocZo.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/AcpSchemaPage-BkongKvh.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/TransformPage-yHdH-Ozr.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/SchemaPage-DZ4Nnm1E.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/SummaryPage-1_AiNEa5.js
+https://jumpstart.acp.airefinery.accenture.com/summary
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/index-aRLesLC-.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/NotFoundPage-DBKb8eXE.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/tabs-CTkw2Egy.js
+https://jumpstart.acp.airefinery.accenture.com/assets/persist/PERSIST
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/MappingPage-jTw6CUNj.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/workflow-layout-D93VTA3C.js
+https://jumpstart.acp.airefinery.accenture.com/assets/schema/fetchSourceData
+https://jumpstart.acp.airefinery.accenture.com/api/transform/enrichment-report
+https://jumpstart.acp.airefinery.accenture.com/not-found
+https://jumpstart.acp.airefinery.accenture.com/schema/fetchMultiTableData
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/sql-generator-DR-PV65t.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/ReviewPage-BpQsiZ_9.js
+https://jumpstart.acp.airefinery.accenture.com/assets/schema/fetchMultiTableData
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/agent-process-WVZ3PwbV.js
+https://jumpstart.acp.airefinery.accenture.com/assets/application/json
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/scroll-area-BAG2K4v3.js
+https://jumpstart.acp.airefinery.accenture.com/transform
+https://jumpstart.acp.airefinery.accenture.com/schema/fetchSourceData
+https://jumpstart.acp.airefinery.accenture.com/api/products
+https://jumpstart.acp.airefinery.accenture.com/welcome
+https://jumpstart.acp.airefinery.accenture.com/acp/fetchACPFields
+https://jumpstart.acp.airefinery.accenture.com/data/source_product_data.csv
+https://jumpstart.acp.airefinery.accenture.com/acp-schema
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/schemaSelector-BWV12GrK.js
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/label-Buh4REru.js
+https://jumpstart.acp.airefinery.accenture.com/schema
+[url] - [code-200] - https://jumpstart.acp.airefinery.accenture.com/assets/workflow-4jq3mDig.js
+https://jumpstart.acp.airefinery.accenture.com/api/transform/results
+https://jumpstart.acp.airefinery.accenture.com/persist/PERSIST
+https://jumpstart.acp.airefinery.accenture.com/api/media
+https://jumpstart.acp.airefinery.accenture.com/review
+https://jumpstart.acp.airefinery.accenture.com/assets/acp/fetchACPFields
+https://jumpstart.acp.airefinery.accenture.com/application/json
+https://jumpstart.acp.airefinery.accenture.com/mapping
+https://jumpstart.acp.airefinery.accenture.com/api/skus
+https://jumpstart.acp.airefinery.accenture.com/socket.io/?EIO=3&transport=websocket
+https://jumpstart.acp.airefinery.accenture.com/api/acp-schema-static
+https://jumpstart.acp.airefinery.accenture.com/api/source-schema
+https://jumpstart.acp.airefinery.accenture.com/api/summary/metrics
+https://jumpstart.acp.airefinery.accenture.com/api/summary/top-findings
+https://jumpstart.acp.airefinery.accenture.com/api/summary/export
+https://jumpstart.acp.airefinery.accenture.com/api/summary/download-mapped-database
+https://jumpstart.acp.airefinery.accenture.com/api/snapshot/latest-rules
+https://jumpstart.acp.airefinery.accenture.com/api/acp-schema
+https://jumpstart.acp.airefinery.accenture.com/api/summary/trend-data
+https://jumpstart.acp.airefinery.accenture.com/Skip/TODO

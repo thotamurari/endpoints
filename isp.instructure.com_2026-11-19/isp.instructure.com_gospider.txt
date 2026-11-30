@@ -1,0 +1,9 @@
+https://isp.instructure.com/page_views/
+https://isp.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Bogota-6f573d3c1b.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit&hl=en
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/9b50584bf0affa6b1d800ac1240b3845/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

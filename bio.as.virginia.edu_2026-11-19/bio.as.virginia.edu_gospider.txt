@@ -1,0 +1,89 @@
+https://bio.as.virginia.edu/core/*.css$
+https://bio.as.virginia.edu/core/*.css?
+https://bio.as.virginia.edu/core/*.js$
+https://bio.as.virginia.edu/core/*.js?
+https://bio.as.virginia.edu/core/*.avif
+https://bio.as.virginia.edu/core/*.gif
+https://bio.as.virginia.edu/core/*.jpg
+https://bio.as.virginia.edu/core/*.jpeg
+https://bio.as.virginia.edu/core/*.png
+https://bio.as.virginia.edu/core/*.svg
+https://bio.as.virginia.edu/core/*.webp
+https://bio.as.virginia.edu/profiles/*.css$
+https://bio.as.virginia.edu/profiles/*.css?
+https://bio.as.virginia.edu/profiles/*.js$
+https://bio.as.virginia.edu/profiles/*.js?
+https://bio.as.virginia.edu/profiles/*.avif
+https://bio.as.virginia.edu/profiles/*.gif
+https://bio.as.virginia.edu/profiles/*.jpg
+https://bio.as.virginia.edu/profiles/*.jpeg
+https://bio.as.virginia.edu/profiles/*.png
+https://bio.as.virginia.edu/profiles/*.svg
+https://bio.as.virginia.edu/profiles/*.webp
+https://bio.as.virginia.edu/core/
+https://bio.as.virginia.edu/profiles/
+https://bio.as.virginia.edu/README.md
+https://bio.as.virginia.edu/composer/Metapackage/README.txt
+https://bio.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://bio.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://bio.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://bio.as.virginia.edu/composer/Template/README.txt
+https://bio.as.virginia.edu/modules/README.txt
+https://bio.as.virginia.edu/sites/README.txt
+https://bio.as.virginia.edu/themes/README.txt
+https://bio.as.virginia.edu/admin/
+https://bio.as.virginia.edu/comment/reply/
+https://bio.as.virginia.edu/filter/tips
+https://bio.as.virginia.edu/node/add/
+https://bio.as.virginia.edu/search/
+https://bio.as.virginia.edu/search?
+https://bio.as.virginia.edu/user/register
+https://bio.as.virginia.edu/user/password
+https://bio.as.virginia.edu/user/login
+https://bio.as.virginia.edu/user/logout
+https://bio.as.virginia.edu/media/oembed
+https://bio.as.virginia.edu/*/media/oembed
+https://bio.as.virginia.edu/index.php/admin/
+https://bio.as.virginia.edu/index.php/comment/reply/
+https://bio.as.virginia.edu/index.php/filter/tips
+https://bio.as.virginia.edu/index.php/node/add/
+https://bio.as.virginia.edu/index.php/search/
+https://bio.as.virginia.edu/index.php/search?
+https://bio.as.virginia.edu/index.php/user/password
+https://bio.as.virginia.edu/index.php/user/register
+https://bio.as.virginia.edu/index.php/user/login
+https://bio.as.virginia.edu/index.php/user/logout
+https://bio.as.virginia.edu/index.php/media/oembed
+https://bio.as.virginia.edu/index.php/*/media/oembed
+https://bio.as.virginia.edu
+https://bio.as.virginia.edu/index.php/user/login?destination=/index.php/node/add
+https://bio.as.virginia.edu/user/login?destination=/admin
+https://bio.as.virginia.edu/user/login?destination=/user/register
+https://bio.as.virginia.edu/user/login?destination=/node/add
+https://bio.as.virginia.edu/index.php/user/login?destination=/index.php/admin
+https://bio.as.virginia.edu/search/node
+https://bio.as.virginia.edu/index.php/user/login?destination=/index.php/user/register
+https://bio.as.virginia.edu/
+[url] - [code-200] - https://bio.as.virginia.edu/core/themes/claro/js/ajax.js?tonvj3
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://bio.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://bio.as.virginia.edu/sites/uva-as-biology/files/asset_injector/js/programs_temp-60ea21dcc9ae8a756f25fa75103556ef.js?tonvj3
+[url] - [code-200] - https://bio.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?tonvj3
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/themes/claro/js/messages.js?tonvj3
+[url] - [code-200] - https://bio.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?tonvj3
+[url] - [code-200] - https://bio.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?tonvj3
+[url] - [code-200] - https://bio.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://bio.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://bio.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://bio.as.virginia.edu/modules/contrib/google_tag/js/gtm.js
+[url] - [code-200] - https://bio.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0

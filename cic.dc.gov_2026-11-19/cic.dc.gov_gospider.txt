@@ -1,0 +1,88 @@
+https://cic.dc.gov/core/*.css$
+https://cic.dc.gov/core/*.css?
+https://cic.dc.gov/core/*.js$
+https://cic.dc.gov/core/*.js?
+https://cic.dc.gov/core/*.gif
+https://cic.dc.gov/core/*.jpg
+https://cic.dc.gov/core/*.jpeg
+https://cic.dc.gov/core/*.png
+https://cic.dc.gov/core/*.svg
+https://cic.dc.gov/profiles/*.css$
+https://cic.dc.gov/profiles/*.css?
+https://cic.dc.gov/profiles/*.js$
+https://cic.dc.gov/profiles/*.js?
+https://cic.dc.gov/profiles/*.gif
+https://cic.dc.gov/profiles/*.jpg
+https://cic.dc.gov/profiles/*.jpeg
+https://cic.dc.gov/profiles/*.png
+https://cic.dc.gov/profiles/*.svg
+https://cic.dc.gov/core/
+https://cic.dc.gov/profiles/
+https://cic.dc.gov/README.md
+https://cic.dc.gov/composer/Metapackage/README.txt
+https://cic.dc.gov/composer/Plugin/ProjectMessage/README.md
+https://cic.dc.gov/composer/Plugin/Scaffold/README.md
+https://cic.dc.gov/composer/Plugin/VendorHardening/README.txt
+https://cic.dc.gov/composer/Template/README.txt
+https://cic.dc.gov/modules/README.txt
+https://cic.dc.gov/sites/README.txt
+https://cic.dc.gov/themes/README.txt
+https://cic.dc.gov/web.config
+https://cic.dc.gov/admin/
+https://cic.dc.gov/comment/reply/
+https://cic.dc.gov/filter/tips
+https://cic.dc.gov/node/add/
+https://cic.dc.gov/search/
+https://cic.dc.gov/user/register
+https://cic.dc.gov/user/password
+https://cic.dc.gov/user/login
+https://cic.dc.gov/user/logout
+https://cic.dc.gov/media/oembed
+https://cic.dc.gov/*/media/oembed
+https://cic.dc.gov/index.php/admin/
+https://cic.dc.gov/index.php/comment/reply/
+https://cic.dc.gov/index.php/filter/tips
+https://cic.dc.gov/index.php/node/add/
+https://cic.dc.gov/index.php/search/
+https://cic.dc.gov/index.php/user/password
+https://cic.dc.gov/index.php/user/register
+https://cic.dc.gov/index.php/user/login
+https://cic.dc.gov/index.php/user/logout
+https://cic.dc.gov/index.php/media/oembed
+https://cic.dc.gov/index.php/*/media/oembed
+https://cic.dc.gov
+https://cic.dc.gov/
+https://cic.dc.gov/page/inspected-facilities
+[url] - [code-200] - https://cic.dc.gov/sites/default/files/js/js_eCPqXOKUK3IgjXQO4CrCKNJIA8bLhJlDOfujl_J0to0.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10_PyU9KzNEtTi7KLCgp1ilJrSiJL0otzqxK1Udi60EoAL5xF6M
+https://cic.dc.gov/page/cic-reports-information
+[url] - [code-200] - https://cic.dc.gov/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+https://cic.dc.gov/district-resources
+https://cic.dc.gov/page/cic-bulletin
+[url] - [code-200] - https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit
+https://cic.dc.gov/page/archives-cic
+https://cic.dc.gov/events?field_audience_tid=All&field_date_time_rep_end_value=&field_date_time_rep_value=2026-09-01&field_police_service_area_tid=All&field_topic_tid=All&field_ward_tid=All&keys=&sort_by=field_date_time_rep_value&sort_order=ASC&type=All
+https://cic.dc.gov/page/cic-info-sheets
+[url] - [code-200] - https://cdn1.readspeaker.com/script/6295/webReader/webReader.js?pids=wr
+[url] - [code-200] - https://cic.dc.gov/modules/contrib/seckit/js/seckit.document_write.js
+https://cic.dc.gov/page/open-government-and-foia-cic
+https://cic.dc.gov/page/about-dc-corrections-information-council
+https://cic.dc.gov/biographies
+[url] - [code-200] - https://cic.dc.gov/core/assets/vendor/jquery/jquery.min.js
+https://cic.dc.gov/page/cic-events
+https://cic.dc.gov/page/annual-reports-cic
+https://cic.dc.gov/page/cic-thematic-reports
+https://cic.dc.gov/page/staff-biographies
+[url] - [code-200] - https://cic.dc.gov/sites/default/files/js/js_DFxVhRUNBEmOCfVO6FRANrBESyi4ep7hA98i0sXWGrQ.js?scope=footer&delta=2&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10-qKM7JTEkt0klBEU7PyU9KzNEtTi7KLCgp1ikszUzOLklMKtaHswDsPBwD
+https://cic.dc.gov/page/helpful-links-cic
+https://cic.dc.gov/page/cic-meetings-events
+https://cic.dc.gov/node/1243796
+https://cic.dc.gov/page/inspection-reports
+https://cic.dc.gov/page/cic-public-testimony
+https://cic.dc.gov/page/usp-hazelton-report-21826
+https://cic.dc.gov/quicktabs/nojs/agency_responsive_featured_news_/3
+[url] - [code-200] - https://cic.dc.gov/sites/default/files/js/js_MBSPPP3z1gYYtUJHQpcxIzisJXKOp7A5MQWu3B5Hytw.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10-qKM7JTEkt0klBEU7PyU9KzNEtTi7KLCgp1ikszUzOLklMKtaHswDsPBwD
+https://cic.dc.gov/quicktabs/nojs/agency_responsive_featured_news_/0
+https://cic.dc.gov/quicktabs/nojs/agency_responsive_featured_news_/1
+https://cic.dc.gov/page/doc-annual-reports-0
+https://cic.dc.gov/quicktabs/nojs/agency_responsive_featured_news_/4

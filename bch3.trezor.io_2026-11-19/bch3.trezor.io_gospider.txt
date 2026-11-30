@@ -1,0 +1,23 @@
+https://bch3.trezor.io
+https://bch3.trezor.io/
+https://bch3.trezor.io?secondary=IDR&use_secondary=true
+https://bch3.trezor.io/blocks
+https://bch3.trezor.io?secondary=UAH&use_secondary=true
+https://bch3.trezor.io/sendtx
+https://bch3.trezor.io?secondary=TWD&use_secondary=true
+https://bch3.trezor.io?secondary=AUD&use_secondary=true
+https://bch3.trezor.io?secondary=NZD&use_secondary=true
+https://bch3.trezor.io?secondary=MXN&use_secondary=true
+[url] - [code-200] - https://bch3.trezor.io/static/js/main.min.5.js
+https://bch3.trezor.io?secondary=SGD&use_secondary=true
+[url] - [code-200] - https://bch3.trezor.io/static/js/bootstrap.bundle.5.2.2.min.js
+https://bch3.trezor.io/block/977977
+https://bch3.trezor.io?secondary=BMD&use_secondary=true
+https://bch3.trezor.io?secondary=RUB&use_secondary=true
+https://bch3.trezor.io?secondary=TRY&use_secondary=true
+https://bch3.trezor.io?secondary=CLP&use_secondary=true
+https://bch3.trezor.io?secondary=KWD&use_secondary=true
+https://bch3.trezor.io?secondary=BHD&use_secondary=true
+https://bch3.trezor.io?secondary=PHP&use_secondary=true
+https://bch3.trezor.io/?secondary=PHP&use_secondary=true
+https://bch3.trezor.io/sendtx?secondary=AED&use_secondary=true

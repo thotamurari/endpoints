@@ -1,0 +1,56 @@
+https://research.alpha-sense.com/
+https://research.alpha-sense.com
+[url] - [code-200] - https://research.alpha-sense.com/theme-config.js
+https://research.alpha-sense.com/site.webmanifest
+[url] - [code-200] - https://research.alpha-sense.com/shell.9b4a167d12c7a768.js
+[url] - [code-200] - https://research.alpha-sense.com/mf-runtime.2.9.2.95f96a58700f.js
+
+https://research.alpha-sense.com/text/css
+https://research.alpha-sense.com/text/javascript
+https://research.alpha-sense.com/auth/tokenRefresh
+https://research.alpha-sense.com/v1/authentication-methods/
+https://research.alpha-sense.com/services/i/auth-ws
+https://research.alpha-sense.com/me/
+https://research.alpha-sense.com/application/json
+https://research.alpha-sense.com/idp
+https://research.alpha-sense.com/authorize?
+https://research.alpha-sense.com/v1/factors
+https://research.alpha-sense.com/v1/connected-accounts/complete
+https://research.alpha-sense.com/v1/authentication-methods
+https://research.alpha-sense.com/mfa/challenge
+https://research.alpha-sense.com/oauth/token
+https://research.alpha-sense.com/?
+https://research.alpha-sense.com/otp/challenge
+[url] - [code-200] - https://research.alpha-sense.com/apps/logging.json
+https://research.alpha-sense.com/verify
+https://research.alpha-sense.com/application/jwt
+https://research.alpha-sense.com/v2/logout
+https://research.alpha-sense.com/api
+https://research.alpha-sense.com/oauth/revoke
+https://research.alpha-sense.com/idp/profile/Logout?
+https://research.alpha-sense.com/v2/logout?
+https://research.alpha-sense.com/AS/messageQueue
+https://research.alpha-sense.com/auth0/login-redirect
+[url] - [code-200] - https://research.alpha-sense.com/apps/features.json
+https://research.alpha-sense.com/application/x-www-form-urlencoded
+https://research.alpha-sense.com/embedded/
+https://research.alpha-sense.com/auth/forceLogout
+https://research.alpha-sense.com/services/i/graphql-router
+[url] - [code-200] - https://research.alpha-sense.com/fetchWorker.js
+https://research.alpha-sense.com/mfa/authenticators
+https://research.alpha-sense.com/excel-plugin
+https://research.alpha-sense.com/auth0/logout
+https://research.alpha-sense.com/apps
+https://research.alpha-sense.com/auth/login
+https://research.alpha-sense.com/auth/logout
+https://research.alpha-sense.com/application/javascript
+[url] - [code-200] - https://research.alpha-sense.com/apps/versions.json
+https://research.alpha-sense.com/passkey/register
+https://research.alpha-sense.com/mfa/associate
+https://research.alpha-sense.com/dbconnections/signup
+https://research.alpha-sense.com/v1/connected-accounts/connect
+https://research.alpha-sense.com/passkey/challenge
+https://research.alpha-sense.com/passwordless/start
+https://research.alpha-sense.com/dbconnections/change_password
+https://research.alpha-sense.com/mfa/authenticators/
+[url] - [code-200] - https://research.alpha-sense.com/apps/config.json

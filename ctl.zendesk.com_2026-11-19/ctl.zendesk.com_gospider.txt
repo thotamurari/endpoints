@@ -1,0 +1,73 @@
+https://ctl.zendesk.com/children
+https://ctl.zendesk.com/groups
+https://ctl.zendesk.com/organizations
+https://ctl.zendesk.com/requests
+https://ctl.zendesk.com/registration
+https://ctl.zendesk.com/plans
+https://ctl.zendesk.com/accounts
+https://ctl.zendesk.com/account
+https://ctl.zendesk.com/proxy
+https://ctl.zendesk.com/rules
+https://ctl.zendesk.com/tags
+https://ctl.zendesk.com/ticket_fields
+https://ctl.zendesk.com/reports
+https://ctl.zendesk.com/search
+https://ctl.zendesk.com/slas
+https://ctl.zendesk.com/integrations
+https://ctl.zendesk.com/users
+https://ctl.zendesk.com/suspended_tickets
+https://ctl.zendesk.com/events
+https://ctl.zendesk.com/console
+https://ctl.zendesk.com/requests/*/satisfaction/
+https://ctl.zendesk.com/hc/activity
+https://ctl.zendesk.com/hc/change_language/
+https://ctl.zendesk.com/hc/communities/public/topics/*?*filter=
+https://ctl.zendesk.com/hc/communities/public/questions$
+https://ctl.zendesk.com/hc/communities/public/questions?*filter=
+https://ctl.zendesk.com/hc/communities/public/questions/unanswered
+https://ctl.zendesk.com/hc/*/signin
+https://ctl.zendesk.com/hc/requests/
+https://ctl.zendesk.com/hc/*/requests/
+https://ctl.zendesk.com/hc/*/requests/new
+https://ctl.zendesk.com/hc/*/search
+https://ctl.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://ctl.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://ctl.zendesk.com/access/normal
+https://ctl.zendesk.com/access/sso_bypass
+https://ctl.zendesk.com/access/unauthenticated
+https://ctl.zendesk.com/theming
+https://ctl.zendesk.com/knowledge
+https://ctl.zendesk.com/access/
+https://ctl.zendesk.com/auth/
+https://ctl.zendesk.com/cdn-cgi/
+https://ctl.zendesk.com/tickets
+https://ctl.zendesk.com
+https://ctl.zendesk.com/agent/admin/ticket_fields
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Fsuspended_tickets&role=end_user
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Frules&role=end_user
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Forganizations&role=end_user
+https://help.itresponsibly.com/auth/v3/signin?brand_id=1632468&return_to=https%3A%2F%2Fctl.zendesk.com%2Ftheming&role=end_user
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Freports&role=agent
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Ftags&role=end_user
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://help.itresponsibly.com/auth/v3/signin?return_to=https%3A%2F%2Fctl.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://ctl.zendesk.com/hc
+https://ctl.zendesk.com/hc/favicon
+https://help.itresponsibly.com/auth/v3/password/forgot?brand_id=1632468&return_to=https%253A%252F%252Fctl.zendesk.com%252Ftickets%253Fbrand_id%253D1632468&locale=en-us
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://help.itresponsibly.com/auth/v3/password/forgot?brand_id=1632468&return_to=https%253A%252F%252Fctl.zendesk.com%252Freports%253Fbrand_id%253D1632468&locale=en-us
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.itresponsibly.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js

@@ -1,0 +1,76 @@
+https://success.rewardgateway.com/children
+https://success.rewardgateway.com/groups
+https://success.rewardgateway.com/organizations
+https://success.rewardgateway.com/requests
+https://success.rewardgateway.com/registration
+https://success.rewardgateway.com/plans
+https://success.rewardgateway.com/accounts
+https://success.rewardgateway.com/account
+https://success.rewardgateway.com/proxy
+https://success.rewardgateway.com/rules
+https://success.rewardgateway.com/tags
+https://success.rewardgateway.com/ticket_fields
+https://success.rewardgateway.com/reports
+https://success.rewardgateway.com/search
+https://success.rewardgateway.com/slas
+https://success.rewardgateway.com/integrations
+https://success.rewardgateway.com/users
+https://success.rewardgateway.com/suspended_tickets
+https://success.rewardgateway.com/events
+https://success.rewardgateway.com/console
+https://success.rewardgateway.com/requests/*/satisfaction/
+https://success.rewardgateway.com/hc/activity
+https://success.rewardgateway.com/hc/change_language/
+https://success.rewardgateway.com/hc/communities/public/topics/*?*filter=
+https://success.rewardgateway.com/hc/communities/public/questions$
+https://success.rewardgateway.com/hc/communities/public/questions?*filter=
+https://success.rewardgateway.com/hc/communities/public/questions/unanswered
+https://success.rewardgateway.com/hc/*/signin
+https://success.rewardgateway.com/hc/requests/
+https://success.rewardgateway.com/hc/*/requests/
+https://success.rewardgateway.com/hc/*/requests/new
+https://success.rewardgateway.com/hc/*/search
+https://success.rewardgateway.com/api/v2/help_center/*/articles/*/stats/view
+https://success.rewardgateway.com/api/v2/help_center/community/posts/*/stats/view
+https://success.rewardgateway.com/access/normal
+https://success.rewardgateway.com/access/sso_bypass
+https://success.rewardgateway.com/access/unauthenticated
+https://success.rewardgateway.com/theming
+https://success.rewardgateway.com/knowledge
+https://success.rewardgateway.com/access/
+https://success.rewardgateway.com/auth/
+https://success.rewardgateway.com/cdn-cgi/
+https://success.rewardgateway.com/tickets
+https://success.rewardgateway.com/hc/en-us
+https://success.rewardgateway.com/agent/admin/ticket_fields
+https://success.rewardgateway.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Frewardgateway.zendesk.com&auth_origin=360003635913%2Ctrue%2Ctrue&brand_id=360003635913&locale=1&return_to=https%3A%2F%2Fsuccess.rewardgateway.com%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://success.rewardgateway.com/hc/theming_assets/9048647/360003635913/script.js?digest=39131439237149
+https://success.rewardgateway.com/hc/en-us/categories/25999531343133-Accessibility
+https://success.rewardgateway.com/hc/theming_assets/01HZM4G7R85FR9XP3J3K4Z0YTY
+https://success.rewardgateway.com/hc/es
+https://success.rewardgateway.com/hc/en-us/categories/17442173144861-BenefitsFlow
+https://success.rewardgateway.com/hc/en-us/categories/17442410732061-Employee-Files
+https://success.rewardgateway.com/hc/en-us/categories/34858307699869-Engage-App
+https://success.rewardgateway.com/hc/it
+https://success.rewardgateway.com/hc/en-us/categories/33946677449885-Insights-Hub
+https://success.rewardgateway.com/hc/theming_assets/01J1Q5GPT8FXWAD857Z60DC5CC
+https://success.rewardgateway.com/hc/en-us/categories/17480602412317-IT-Integrations
+https://success.rewardgateway.com/hc/en-us/categories/21491949546781-Wellbeing-App
+https://success.rewardgateway.com/hc/en-us/articles/20612259387293-Admin-Portal-Reward-Manager-Client-Roles-in-Reward-Manager
+https://success.rewardgateway.com/hc/fr
+https://success.rewardgateway.com/hc/en-us/categories/17441901418525-Reward-Marketplace
+https://success.rewardgateway.com/hc/en-us/requests/new
+https://success.rewardgateway.com/hc/en-us/categories/17442539390365-Platform-Administration
+https://success.rewardgateway.com/hc/en-us/categories/17441694665501-SmartHub
+https://success.rewardgateway.com/hc/en-us/categories/21154276349085-Connect-App
+https://success.rewardgateway.com/hc/en-us/categories/17445894029597-Employee-Communication
+https://success.rewardgateway.com/hc/en-us/categories/17442091889821-Wellbeing-Centre
+[url] - [code-200] - https://code.jquery.com/jquery-3.5.1.min.js
+https://success.rewardgateway.com/hc/en-us/categories/17441743474333-Discounts
+https://success.rewardgateway.com/hc/en-us/categories/21709639834525-Processes-Guides-and-Documentation
+https://success.rewardgateway.com/hc/en-us/categories/17441854080285-Reward-Recognition
+[url] - [code-200] - https://static.zdassets.com/hc/assets/en-us.5357a97777d7f77bdf0a.js
+https://success.rewardgateway.com/hc/en-us/categories/17442328147485-Total-Reward-Statement

@@ -1,0 +1,45 @@
+https://tv.kpn.com/
+https://tv.kpn.com/*
+https://tv.kpn.com/CONTENT/DETAIL*
+https://tv.kpn.com/details/*
+https://tv.kpn.com/play/*
+https://tv.kpn.com/zoekresultaten*
+https://tv.kpn.com
+[url] - [code-200] - https://tv.kpn.com/unsupported-browser/check.js
+
+[url] - [code-200] - https://tv.kpn.com/empclient.js
+[url] - [code-200] - https://tv.kpn.com/empclient.min.js
+[url] - [code-200] - https://tv.kpn.com/config.js
+[url] - [code-200] - https://tv.kpn.com/platform.js
+[url] - [code-200] - https://tv.kpn.com/platform.min.js
+[url] - [code-200] - https://tv.kpn.com/shaka/shaka-player.ui.js
+[url] - [code-200] - https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1
+[url] - [code-200] - https://tv.kpn.com/app.js
+https://tv.kpn.com/manifest.webmanifest
+[url] - [code-200] - https://deploy.mopinion.com/js/pastease.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.0.1/mqttws31.js
+https://tv.kpn.com/text/javascript
+https://tv.kpn.com/unsupported-browser
+[url] - [code-200] - https://tv.kpn.com/Node.js
+https://tv.kpn.com/ringo/engine
+[url] - [code-200] - https://tv.kpn.com/NW.js
+https://tv.kpn.com/application/x-www-form-urlencoded
+https://tv.kpn.com/metaInformation/serviceName
+https://tv.kpn.com/session/originatingServer/manifest
+https://tv.kpn.com/session/contentType
+https://tv.kpn.com/session/sessionClose
+https://tv.kpn.com/session/firstFrameDisplayed
+https://tv.kpn.com/session/abrProfileBitrate
+https://tv.kpn.com/session/bufferingEnded
+https://tv.kpn.com/session/originatingServer/segment
+https://tv.kpn.com/empclient/apiUsageError
+https://tv.kpn.com/session/sessionOpen
+https://tv.kpn.com/empclient/viewstateIgnored
+https://tv.kpn.com/system/generic
+https://tv.kpn.com/session/cdn
+https://tv.kpn.com/network/mobileCellInfo
+https://tv.kpn.com/session/contentTitle
+https://tv.kpn.com/network/connectionType
+https://tv.kpn.com/session/sessionUri
+https://tv.kpn.com/session/viewstate
+https://tv.kpn.com/metaInformation/userAccountId

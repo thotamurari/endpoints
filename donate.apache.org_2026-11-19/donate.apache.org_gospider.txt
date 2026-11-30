@@ -1,0 +1,21 @@
+https://donate.apache.org/
+https://donate.apache.org
+[aws-s3] - hopsie.s3.amazonaws.com
+[aws-s3] - //s3.amazonaws.com/hopsie-admin-pro
+[url] - [code-200] - https://d2wy8f7a9ursnm.cloudfront.net/v5.2/bugsnag.min.js
+[url] - [code-200] - https://d2wy8f7a9ursnm.cloudfront.net/v5.2/bugsnag.js
+https://donate.apache.org/login
+[url] - [code-200] - https://donate.apache.org/assets/new_application-e4f36d95a98817a61487572f61749f0aab4bfb93bc447d9361f7f2d863e44c84.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?version=4.8.0&features=default%2Ces5%2Ces6%2Ces7
+https://donate.apache.org/48ff
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js?version=4.8.0&features=default%2Ces5%2Ces6%2Ces7
+https://donate.apache.org/forgot-password
+[url] - [code-200] - https://donate.apache.org/assets/legacy/modernizr-4acdf69dfb61855f7bf52c0e8df714b19a8d07185726649e16d0669659008db5.js
+https://donate.apache.org/donors/confirmation/new
+[url] - [code-200] - https://donate.apache.org/assets/application-1084655fd6fb36e7cbb57c9027f187cc5838b0573a05cad1bff0761e1b5ee8d6.js
+https://donate.apache.org/register
+
+https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fintent%2Fpost%3Furl%3Dhttps%253A%252F%252Fdonate.apache.org%252F48ff%26text%3D&mode=login
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LdjtzglAAAAADwIHq0dKy17MctRHoKoq-Zxby22
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fshare_channel%2F%3Ftype%3Dreshare%26link%3Dhttps%253A%252F%252Fdonate.apache.org%252F48ff%26app_id%3D966242223397117%26source_surface%3Dexternal_reshare%26display%26hashtag
+https://donate.apache.org/ajax/spam_donors

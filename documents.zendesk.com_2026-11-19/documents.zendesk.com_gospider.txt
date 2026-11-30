@@ -1,0 +1,143 @@
+https://documents.zendesk.com/children
+https://documents.zendesk.com/groups
+https://documents.zendesk.com/organizations
+https://documents.zendesk.com/requests
+https://documents.zendesk.com/registration
+https://documents.zendesk.com/plans
+https://documents.zendesk.com/accounts
+https://documents.zendesk.com/account
+https://documents.zendesk.com/proxy
+https://documents.zendesk.com/rules
+https://documents.zendesk.com/tags
+https://documents.zendesk.com/ticket_fields
+https://documents.zendesk.com/reports
+https://documents.zendesk.com/search
+https://documents.zendesk.com/slas
+https://documents.zendesk.com/integrations
+https://documents.zendesk.com/users
+https://documents.zendesk.com/suspended_tickets
+https://documents.zendesk.com/events
+https://documents.zendesk.com/console
+https://documents.zendesk.com/requests/*/satisfaction/
+https://documents.zendesk.com/hc/activity
+https://documents.zendesk.com/hc/change_language/
+https://documents.zendesk.com/hc/communities/public/topics/*?*filter=
+https://documents.zendesk.com/hc/communities/public/questions$
+https://documents.zendesk.com/hc/communities/public/questions?*filter=
+https://documents.zendesk.com/hc/communities/public/questions/unanswered
+https://documents.zendesk.com/hc/*/signin
+https://documents.zendesk.com/hc/requests/
+https://documents.zendesk.com/hc/*/requests/
+https://documents.zendesk.com/hc/*/requests/new
+https://documents.zendesk.com/hc/*/search
+https://documents.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://documents.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://documents.zendesk.com/access/normal
+https://documents.zendesk.com/access/sso_bypass
+https://documents.zendesk.com/access/unauthenticated
+https://documents.zendesk.com/theming
+https://documents.zendesk.com/knowledge
+https://documents.zendesk.com/access/
+https://documents.zendesk.com/auth/
+https://documents.zendesk.com/cdn-cgi/
+https://documents.zendesk.com/tickets
+https://documents.zendesk.com
+https://documents.softwareidm.com/auth/v3/signin?brand_id=360004491994&return_to=https%3A%2F%2Fdocuments.zendesk.com%2Ftheming&role=end_user
+https://documents.zendesk.com/agent/admin/ticket_fields
+https://support.softwareidm.com/auth/v3/signin?return_to=https%3A%2F%2Fdocuments.zendesk.com%2Ftags&role=end_user
+https://support.softwareidm.com/auth/v3/signin?return_to=https%3A%2F%2Fdocuments.zendesk.com%2Forganizations&role=end_user
+https://support.softwareidm.com/auth/v3/signin?return_to=https%3A%2F%2Fdocuments.zendesk.com%2Fsuspended_tickets&role=end_user
+https://documents.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fidentitypanel.zendesk.com&auth_origin=360004491994%2Cfalse%2Ctrue&brand_id=360004491994&locale=1&return_to=https%3A%2F%2Fdocuments.zendesk.com%2F&theme=hc
+https://support.softwareidm.com/auth/v3/signin?return_to=https%3A%2F%2Fdocuments.zendesk.com%2Frules&role=end_user
+https://support.softwareidm.com/auth/v3/signin?return_to=https%3A%2F%2Fdocuments.zendesk.com%2Fusers&role=end_user
+https://documents.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://documents.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://documents.softwareidm.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.softwareidm.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+
+[url] - [code-200] - https://documents.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://documents.zendesk.com/_error
+https://documents.zendesk.com/tsv
+https://documents.zendesk.com/password/set
+https://documents.zendesk.com/mfa
+https://documents.zendesk.com/application/json
+https://documents.zendesk.com/static/chunks/
+https://documents.zendesk.com/register
+https://documents.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://documents.zendesk.com/error
+https://documents.zendesk.com/password/reset
+https://documents.zendesk.com/_app
+https://documents.zendesk.com/sso_bypass
+https://documents.zendesk.com/access/token
+https://documents.zendesk.com/mfa/manage
+https://documents.zendesk.com/signin
+https://documents.zendesk.com/mfa/setup
+https://documents.zendesk.com/auth/v3/_next/
+https://documents.zendesk.com/mfa/required
+https://documents.zendesk.com/password/forgot
+https://documents.zendesk.com/YY/MM/DD
+https://documents.zendesk.com/
+https://documents.zendesk.com/a/b
+https://documents.zendesk.com/YYYY/MM/DD
+https://documents.zendesk.com/api/
+https://documents.zendesk.com/a/i
+https://documents.zendesk.com/404
+https://documents.zendesk.com/_next/development/request-insights
+https://documents.zendesk.com/image/webp
+https://documents.zendesk.com/text/partytown
+https://documents.zendesk.com/_not-found
+https://documents.zendesk.com/api
+https://documents.zendesk.com/_global-error
+https://documents.zendesk.com/500
+https://documents.zendesk.com/_next/image
+https://documents.zendesk.com/next/router
+https://documents.zendesk.com/text/css
+https://documents.zendesk.com/index
+https://documents.zendesk.com/_next
+https://documents.zendesk.com/:path*
+https://documents.zendesk.com/_document
+https://documents.zendesk.com/auth/v3/_next/image
+https://documents.zendesk.com/_next/
+https://documents.zendesk.com/_next/data/
+https://documents.zendesk.com/index/
+https://documents.zendesk.com/text/plain
+https://documents.zendesk.com/#?
+https://documents.zendesk.com/fantasy-land/equals
+https://documents.zendesk.com/fantasy-land/reduce
+https://documents.zendesk.com/public/locales
+https://documents.zendesk.com/fantasy-land/map
+https://documents.zendesk.com/i18next/PATH_KEY
+https://documents.zendesk.com/fantasy-land/filter

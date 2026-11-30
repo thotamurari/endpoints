@@ -1,0 +1,39 @@
+https://reports.wacker.com/robots.txt$
+https://reports.wacker.com/*/llms.txt$
+https://reports.wacker.com/*.txt$
+https://reports.wacker.com/*.json$
+https://reports.wacker.com
+https://reports.wacker.com/2013/ar/servicepages/welcome.html
+[url] - [code-200] - https://reports.wacker.com/layout/js/online-report.eu.js
+
+https://reports.wacker.com/2012/ar/servicepages/welcome.html
+https://reports.wacker.com/2019/annual-report/
+https://reports.wacker.com/2011/ar/servicepages/welcome.html
+https://reports.wacker.com/2014/annual-report/servicepages/welcome.html
+https://reports.wacker.com/2018/annual-report/
+https://reports.wacker.com/2016/sustainability-report/
+https://reports.wacker.com/2014/sustainability-report/
+https://reports.wacker.com/2022/annual-report/
+[url] - [code-200] - https://reports.wacker.com/layout/js/modernizr.js
+https://reports.wacker.com/2016/annual-report/
+https://reports.wacker.com/2025/annual-report/
+https://reports.wacker.com/2009/ar/servicepages/welcome.html
+[url] - [code-200] - https://reports.wacker.com/layout/js/mobile.js
+https://reports.wacker.com/2010/sr/servicepages/welcome.html
+https://reports.wacker.com/2010/ar/servicepages/welcome.html
+https://reports.wacker.com/2021/annual-report/
+https://reports.wacker.com/2018/sustainability-report/
+https://reports.wacker.com/2023/annual-report/
+https://reports.wacker.com/2024/annual-report/
+https://reports.wacker.com/2012/sr/servicepages/welcome.html
+https://reports.wacker.com/2015/annual-report/
+https://reports.wacker.com/2008/sr/preface.html
+https://reports.wacker.com/2014/annual-report/
+https://reports.wacker.com/
+https://reports.wacker.com/2008/ar/servicepages/welcome.html
+https://reports.wacker.com/2020/annual-report/
+https://reports.wacker.com/2017/annual-report/
+[url] - [code-200] - https://reports.wacker.com/layout/js/nxr.js
+https://reports.wacker.com/2020/sustainability-report/
+[url] - [code-200] - https://reports.wacker.com/2009/ar/layout/js_nexxar.js
+https://reports.wacker.com/2009/ar/servicepages/sitemap.html

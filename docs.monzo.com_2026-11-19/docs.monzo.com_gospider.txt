@@ -1,0 +1,8 @@
+https://docs.monzo.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/mondo-image-uploads
+[aws-s3] - mondo-image-uploads.s3.amazonaws.com
+https://docs.monzo.com/open-banking/
+[url] - [code-200] - https://docs.monzo.com/javascripts/all_nosearch-ab27a9d7.js
+
+https://docs.monzo.com/
+[url] - [code-200] - https://docs.monzo.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js

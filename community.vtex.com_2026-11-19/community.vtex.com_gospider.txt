@@ -1,0 +1,17 @@
+https://community.vtex.com/
+https://community.vtex.com/admin/
+https://community.vtex.com/auth/
+https://community.vtex.com/assets/js/browser-update*.js
+https://community.vtex.com/email/
+https://community.vtex.com/session
+https://community.vtex.com/user-api-key
+https://community.vtex.com/*?api_key*
+https://community.vtex.com/*?*api_key*
+https://community.vtex.com/badges
+https://community.vtex.com/my
+https://community.vtex.com/search
+https://community.vtex.com/tag/*/l
+https://community.vtex.com/g
+https://community.vtex.com/t/*/*.rss
+https://community.vtex.com/c/*.rss
+https://community.vtex.com

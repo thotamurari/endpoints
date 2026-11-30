@@ -1,0 +1,44 @@
+https://coin.zerodha.com/
+https://coin.zerodha.com
+[url] - [code-200] - https://coin.zerodha.com/static/js/app.10a4b7bb.js
+[url] - [code-200] - https://coin.zerodha.com/static/js/chunk-vendors.8c67fe88.js
+[url] - [code-200] - https://rb.zerodha.com/api/script.js
+
+https://coin.zerodha.com/account/disabled
+https://coin.zerodha.com/api/mf/statements/elss/%7Belss_key%7D
+https://coin.zerodha.com/dashboard/nps/contributions
+https://coin.zerodha.com/mobile/mf/funds
+https://coin.zerodha.com/api/kite/bulletins
+https://coin.zerodha.com/api/mf/gtt/%7Bgtt_id%7D
+https://coin.zerodha.com/nps/scheme/:schemeCode
+https://coin.zerodha.com/api/watchlist
+https://coin.zerodha.com/api/mf/holdings/xirr/portfolio
+https://coin.zerodha.com/api/watchlist/%7Bwatchlist_id%7D
+https://coin.zerodha.com/fd
+https://coin.zerodha.com/mf/compare
+https://coin.zerodha.com/mf/fund/:fundID
+https://coin.zerodha.com/api/mf/holdings
+https://coin.zerodha.com/mobile/mf/holdings/:fundID
+https://coin.zerodha.com/mf/invest
+https://coin.zerodha.com/mf/fund/:fundID/:fundName
+https://coin.zerodha.com/mobile/mf/nfos/:isin?
+https://coin.zerodha.com/mobile/mf/funds/:fundID/:fundName
+https://coin.zerodha.com/mobile/mf/funds/:fundID
+https://coin.zerodha.com/dashboard/mf
+https://coin.zerodha.com/api/mf/swp
+https://coin.zerodha.com/dashboard/nps/profile
+https://coin.zerodha.com/insurance
+https://coin.zerodha.com/dashboard/insurance
+https://coin.zerodha.com/dashboard/nps/portfolio
+https://coin.zerodha.com/api/mf/holdings/%7Bisin%7D
+https://coin.zerodha.com/api/mf/sips/%7Bsip_id%7D
+https://coin.zerodha.com/mobile/mandates
+https://coin.zerodha.com/api/mf/swp/%7Bswp_id%7D
+https://coin.zerodha.com/api/mf/holdings/xirr/%7Bisin%7D
+https://coin.zerodha.com/api/watchlist/%7Bwatchlist_id%7D/%7Bitem_id%7D
+https://coin.zerodha.com/text/css
+https://coin.zerodha.com/api/profile
+https://coin.zerodha.com/api/mf/sips/%7Bsip_id%7D?cease_code={cease_code}&remarks={remarks}
+https://coin.zerodha.com/dashboard/nps
+[url] - [code-200] - https://player.vimeo.com/api/player.js
+[url] - [code-200] - https://imasdk.googleapis.com/js/sdkloader/ima3.js

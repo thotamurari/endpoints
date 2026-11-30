@@ -1,0 +1,15 @@
+https://magnis-airflow.qa.accenture.com/
+https://magnis-airflow.qa.accenture.com/login/?next=https%3A%2F%2Fmagnis-airflow.qa.accenture.com%2Fhome
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/dist/bootstrap3-typeahead.min.js
+https://magnis-airflow.qa.accenture.com/login/
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/jquery-latest.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/ab_actions.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/ab.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/bootstrap.min.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/select2/select2.min.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/ab_filters.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/appbuilder/js/bootstrap-datepicker/bootstrap-datepicker.min.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/dist/main.6f9728400381098372e3.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/dist/bootstrap-datetimepicker.min.js
+[url] - [code-200] - https://magnis-airflow.qa.accenture.com/static/dist/moment.0fcb6b41ff6a87cf079e.js
+

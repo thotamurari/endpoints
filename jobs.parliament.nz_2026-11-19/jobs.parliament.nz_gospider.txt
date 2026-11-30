@@ -1,0 +1,11 @@
+https://jobs.parliament.nz
+[url] - [code-200] - https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js
+[url] - [code-200] - https://jobs.parliament.nz/Scripts/scriptLoader.js
+
+[url] - [code-200] - https://staticcdn.co.nz/embed/embed.js
+[url] - [code-200] - https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js
+https://jobs.parliament.nz/
+https://jobs.parliament.nz/site.webmanifest
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://jobs.parliament.nz/_framework/blazor.web.js
+[url] - [code-200] - https://jobs.parliament.nz/_framework/dotnet.js

@@ -1,0 +1,5 @@
+https://documents.smartsheet.com
+[url] - [code-200] - https://webappassets.smartsheet.com/document-builder/vendor/systemjs@6.8.3/system.js
+[url] - [code-200] - https://webappassets.smartsheet.com/document-builder/vendor/systemjs@6.8.3/extras/amd.js
+[url] - [code-200] - https://webappassets.smartsheet.com/document-builder/vendor/systemjs@6.8.3/import-map-overrides.js
+[url] - [code-200] - https://webappassets.smartsheet.com/document-builder/vendor/regenerator-runtime@0.13.7/runtime.min.js

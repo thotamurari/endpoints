@@ -1,0 +1,11 @@
+https://app3.jivosite.com/
+https://app3.jivosite.com
+[url] - [code-200] - https://app3.jivosite.com/config_override.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app3.jivosite.com/runtime.bundle.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app3.jivosite.com/app.bundle.js?v=deploy-1.15.47.4_1794490848877
+
+[url] - [code-200] - https://app3.jivosite.com/loader_libs.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app3.jivosite.com/loader.bundle.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app3.jivosite.com/vendors.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app3.jivosite.com/shared_libs.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app3.jivosite.com/async_libs.js?v=deploy-1.15.47.4_1794490848877

@@ -1,0 +1,17 @@
+https://newdeepknowledge.accenture.com/
+https://newdeepknowledge.accenture.com/login
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/additional-methods.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.js
+[url] - [code-200] - https://code.jquery.com/ui/1.13.2/jquery-ui.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/summernote/0.8.20/summernote-lite.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/additional-methods.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/summernote/0.8.20/summernote-lite.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.js
+[url] - [code-200] - https://newdeepknowledge.accenture.com/js/jquery.min.js
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=55426051-04db-487d-8c8c-7606f5f0e3f2&response_type=code&redirect_uri=https%3A%2F%2Fnewdeepknowledge.accenture.com%2Fhome%2Fcallback&response_mode=query&scope=User.read+openid+profile
+[url] - [code-200] - https://newdeepknowledge.accenture.com/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://code.jquery.com/ui/1.13.2/jquery-ui.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+

@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=79f473cb-bf44-436e-8391-791b8df51365&scope=224a4641-bd1b-48ca-9ee7-e34b1531b2f0%2Fmyl.newit.access&response_type=code&redirect_uri=https%3A%2F%2Fsaleslearningondemand.accenture.com%2F&nonce=gadjkahdjad&state=772b1b016cbc5686215a752d31ffca0ceed34661510d0dde7c6d4858a99305fc
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,10 @@
+https://australia.yourepo.com/
+https://australia.yourepo.com/.well-known/
+https://australia.yourepo.com/Release
+https://australia.yourepo.com/cgi-bin
+https://australia.yourepo.com/payment_endpoint
+https://australia.yourepo.com/*.inc$
+https://australia.yourepo.com/*.cgi
+https://australia.yourepo.com/*.bz2$
+https://australia.yourepo.com/*.deb$
+https://australia.yourepo.com

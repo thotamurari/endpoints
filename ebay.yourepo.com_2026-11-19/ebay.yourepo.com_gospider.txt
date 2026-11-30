@@ -1,0 +1,10 @@
+https://ebay.yourepo.com/
+https://ebay.yourepo.com/.well-known/
+https://ebay.yourepo.com/Release
+https://ebay.yourepo.com/cgi-bin
+https://ebay.yourepo.com/payment_endpoint
+https://ebay.yourepo.com/*.inc$
+https://ebay.yourepo.com/*.cgi
+https://ebay.yourepo.com/*.bz2$
+https://ebay.yourepo.com/*.deb$
+https://ebay.yourepo.com

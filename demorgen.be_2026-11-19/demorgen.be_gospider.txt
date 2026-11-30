@@ -1,0 +1,17 @@
+https://demorgen.be
+https://demorgen.be/
+https://demorgen.be/zoeken/$
+https://demorgen.be/*?otag*
+https://demorgen.be/*?abo_type*
+https://demorgen.be/*?URL_referrer*
+https://demorgen.be/auth/
+https://demorgen.be/temptation/
+https://demorgen.be/*utm_campaign=shared_earned*
+https://demorgen.be/*redirectUri=*
+https://demorgen.be/api/_next-api*
+https://demorgen.be/_next/data/*
+https://demorgen.be/zoeken/
+https://demorgen.be/search
+https://demorgen.be/tag/*?page=
+https://demorgen.be/*?parentSlug=*
+https://demorgen.be/web/urlpatterns

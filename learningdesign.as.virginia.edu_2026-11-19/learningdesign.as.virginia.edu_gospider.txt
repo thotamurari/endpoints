@@ -1,0 +1,102 @@
+https://learningdesign.as.virginia.edu
+https://learningdesign.as.virginia.edu/core/*.css$
+https://learningdesign.as.virginia.edu/core/*.css?
+https://learningdesign.as.virginia.edu/core/*.js$
+https://learningdesign.as.virginia.edu/core/*.js?
+https://learningdesign.as.virginia.edu/core/*.avif
+https://learningdesign.as.virginia.edu/core/*.gif
+https://learningdesign.as.virginia.edu/core/*.jpg
+https://learningdesign.as.virginia.edu/core/*.jpeg
+https://learningdesign.as.virginia.edu/core/*.png
+https://learningdesign.as.virginia.edu/core/*.svg
+https://learningdesign.as.virginia.edu/core/*.webp
+https://learningdesign.as.virginia.edu/profiles/*.css$
+https://learningdesign.as.virginia.edu/profiles/*.css?
+https://learningdesign.as.virginia.edu/profiles/*.js$
+https://learningdesign.as.virginia.edu/profiles/*.js?
+https://learningdesign.as.virginia.edu/profiles/*.avif
+https://learningdesign.as.virginia.edu/profiles/*.gif
+https://learningdesign.as.virginia.edu/profiles/*.jpg
+https://learningdesign.as.virginia.edu/profiles/*.jpeg
+https://learningdesign.as.virginia.edu/profiles/*.png
+https://learningdesign.as.virginia.edu/profiles/*.svg
+https://learningdesign.as.virginia.edu/profiles/*.webp
+https://learningdesign.as.virginia.edu/core/
+https://learningdesign.as.virginia.edu/profiles/
+https://learningdesign.as.virginia.edu/README.md
+https://learningdesign.as.virginia.edu/composer/Metapackage/README.txt
+https://learningdesign.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://learningdesign.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://learningdesign.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://learningdesign.as.virginia.edu/composer/Template/README.txt
+https://learningdesign.as.virginia.edu/modules/README.txt
+https://learningdesign.as.virginia.edu/sites/README.txt
+https://learningdesign.as.virginia.edu/themes/README.txt
+https://learningdesign.as.virginia.edu/admin/
+https://learningdesign.as.virginia.edu/comment/reply/
+https://learningdesign.as.virginia.edu/filter/tips
+https://learningdesign.as.virginia.edu/node/add/
+https://learningdesign.as.virginia.edu/search/
+https://learningdesign.as.virginia.edu/search?
+https://learningdesign.as.virginia.edu/user/register
+https://learningdesign.as.virginia.edu/user/password
+https://learningdesign.as.virginia.edu/user/login
+https://learningdesign.as.virginia.edu/user/logout
+https://learningdesign.as.virginia.edu/media/oembed
+https://learningdesign.as.virginia.edu/*/media/oembed
+https://learningdesign.as.virginia.edu/index.php/admin/
+https://learningdesign.as.virginia.edu/index.php/comment/reply/
+https://learningdesign.as.virginia.edu/index.php/filter/tips
+https://learningdesign.as.virginia.edu/index.php/node/add/
+https://learningdesign.as.virginia.edu/index.php/search/
+https://learningdesign.as.virginia.edu/index.php/search?
+https://learningdesign.as.virginia.edu/index.php/user/password
+https://learningdesign.as.virginia.edu/index.php/user/register
+https://learningdesign.as.virginia.edu/index.php/user/login
+https://learningdesign.as.virginia.edu/index.php/user/logout
+https://learningdesign.as.virginia.edu/index.php/media/oembed
+https://learningdesign.as.virginia.edu/index.php/*/media/oembed
+https://learningdesign.as.virginia.edu/
+https://learningdesign.as.virginia.edu/news
+https://learningdesign.as.virginia.edu/workshops
+https://learningdesign.as.virginia.edu/search/node
+https://learningdesign.as.virginia.edu/our-team
+https://learningdesign.as.virginia.edu/consultation-form
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+https://learningdesign.as.virginia.edu/news/academic-integrity-age-ai
+https://learningdesign.as.virginia.edu/getting-started-digital-accessibility-my-courses-workshops
+https://learningdesign.as.virginia.edu/ask-accessibility-question
+https://learningdesign.as.virginia.edu/tools
+[url] - [code-200] - https://learningdesign.as.virginia.edu/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?toly6e
+https://learningdesign.as.virginia.edu/collaborate
+[url] - [code-200] - https://learningdesign.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly6e
+
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/progress.js?v=11.4.11
+https://learningdesign.as.virginia.edu/teaching-learning
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+https://learningdesign.as.virginia.edu/news/request-departmental-session-uvacanvas-weekly-modules-template
+https://learningdesign.as.virginia.edu/news/advancing-teaching-learning-through-faculty-led-innovation-lti-project-showcase
+https://learningdesign.as.virginia.edu/how-we-work
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+https://learningdesign.as.virginia.edu/grants
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+https://learningdesign.as.virginia.edu/canvas-weekly-module-template
+https://learningdesign.as.virginia.edu/news/fostering-ai-literacy-students-and-ourselves-fall-2025
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://learningdesign.as.virginia.edu/modules/contrib/ckeditor_accordion/js/accordion.frontend.js?toly6e
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://learningdesign.as.virginia.edu/themes/custom/ldt/js/main.js?v=1.x
+https://learningdesign.as.virginia.edu/what-we-do
+[url] - [code-200] - https://learningdesign.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly6e
+https://learningdesign.as.virginia.edu/resources
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+https://learningdesign.as.virginia.edu/spaces
+[url] - [code-200] - https://learningdesign.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly6e
+https://learningdesign.as.virginia.edu/equipment-and-space-reservation-menu
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://learningdesign.as.virginia.edu/modules/contrib/google_tag/js/gtm.js
+[url] - [code-200] - https://learningdesign.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0

@@ -1,0 +1,23 @@
+https://calendar.synology.com/
+https://calendar.synology.com
+[url] - [code-200] - https://calendar.synology.com/webman/entry/dist/dsm.entry.bundle.js?v=1780907689
+[url] - [code-200] - https://calendar.synology.com/webman/unsupported-browsers/dist/bundle.js?v=1780907689
+
+[url] - [code-200] - https://calendar.synology.com/scripts/noise/noise-c.js?v=1774883074
+[url] - [code-200] - https://calendar.synology.com/scripts/synocredential.js/synocredential.min.js?v=1773131207
+[url] - [code-200] - https://calendar.synology.com/scripts/noise/constants.js?v=1774883074
+[url] - [code-200] - https://calendar.synology.com/scripts/noise/index.js?v=1774883074
+[url] - [code-200] - https://calendar.synology.com/synoSDSjslib/dist/sds.bundle.js?v=1778121282
+[url] - [code-200] - https://calendar.synology.com/webman/sds/dist/dsm.sds.bundle.js?v=1780907689
+[url] - [code-200] - https://calendar.synology.com/synoSDSjslib/dist/vendor.bundle.js?v=1778121282
+[url] - [code-200] - https://calendar.synology.com/webman/desktop/dist/dsm.desktop.bundle.js?v=1780907689
+[url] - [code-200] - https://calendar.synology.com/webman/sds/dist/dsm.common.bundle.js?v=1780907689
+[url] - [code-200] - https://calendar.synology.com/webman/login/dist/dsm.login-standalone.bundle.js?v=1780907689
+[url] - [code-200] - https://calendar.synology.com/scripts/synowebapi.js/synowebapi.min.js?v=1675322301
+[url] - [code-200] - https://calendar.synology.com/scripts/babel-polyfill/polyfill.js?v=1774883074
+[url] - [code-200] - https://calendar.synology.com/scripts/noise/sodium.js?v=1774883074
+https://calendar.synology.com/webman/pingpong.cgi?action=cors
+https://calendar.synology.com/scripts/synocredential.js/webapi/entry.cgi?api=SYNO.API.Auth
+https://calendar.synology.com/webapi/entry.cgi?api=SYNO.API.Auth
+https://calendar.synology.com/webapi/auth.cgi
+https://calendar.synology.com/scripts/synowebapi.js/webapi/auth.cgi

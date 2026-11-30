@@ -1,0 +1,37 @@
+https://preprod.momentum.accenture.com/
+https://preprod.momentum.accenture.com
+[url] - [code-200] - https://preprod.momentum.accenture.com/envconf.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/version-loader.js
+
+https://preprod.momentum.accenture.com/application/javascript
+[url] - [code-200] - https://preprod.momentum.accenture.com/app-bootstrap.js
+https://preprod.momentum.accenture.com/js/application/javascript
+https://preprod.momentum.accenture.com/uiins/build-version
+https://preprod.momentum.accenture.com/uiinscs/build-version
+https://preprod.momentum.accenture.com/build-version
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/react.development.min.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/single-spa.min.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/react-dom.development.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/import-map-overrides.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/single-spa.js
+https://preprod.momentum.accenture.com/uivd/build-version
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/amd.min.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/app-root-config.js?v=
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/amd.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/react.development.js
+https://preprod.momentum.accenture.com/uive/build-version
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/system.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/react-dom.development.min.js
+[url] - [code-200] - https://preprod.momentum.accenture.com/js/system.min.js
+https://preprod.momentum.accenture.com/js/text/javascript
+https://preprod.momentum.accenture.com/text/css
+https://preprod.momentum.accenture.com/text/javascript
+https://preprod.momentum.accenture.com/js/image/x-icon
+https://preprod.momentum.accenture.com/image/x-icon
+https://preprod.momentum.accenture.com/js/text/css
+https://preprod.momentum.accenture.com/MyComponent
+https://preprod.momentum.accenture.com/js/MyComponent
+https://preprod.momentum.accenture.com/scheduler/unstable_mock
+https://preprod.momentum.accenture.com/js/scheduler/unstable_mock
+https://preprod.momentum.accenture.com/react-dom/test-utils
+https://preprod.momentum.accenture.com/js/react-dom/test-utils

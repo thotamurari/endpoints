@@ -1,0 +1,73 @@
+https://global.zendesk.com
+https://global.zendesk.com/children
+https://global.zendesk.com/groups
+https://global.zendesk.com/organizations
+https://global.zendesk.com/requests
+https://global.zendesk.com/registration
+https://global.zendesk.com/plans
+https://global.zendesk.com/accounts
+https://global.zendesk.com/account
+https://global.zendesk.com/proxy
+https://global.zendesk.com/rules
+https://global.zendesk.com/tags
+https://global.zendesk.com/ticket_fields
+https://global.zendesk.com/reports
+https://global.zendesk.com/search
+https://global.zendesk.com/slas
+https://global.zendesk.com/integrations
+https://global.zendesk.com/users
+https://global.zendesk.com/suspended_tickets
+https://global.zendesk.com/events
+https://global.zendesk.com/console
+https://global.zendesk.com/requests/*/satisfaction/
+https://global.zendesk.com/hc/activity
+https://global.zendesk.com/hc/change_language/
+https://global.zendesk.com/hc/communities/public/topics/*?*filter=
+https://global.zendesk.com/hc/communities/public/questions$
+https://global.zendesk.com/hc/communities/public/questions?*filter=
+https://global.zendesk.com/hc/communities/public/questions/unanswered
+https://global.zendesk.com/hc/*/signin
+https://global.zendesk.com/hc/requests/
+https://global.zendesk.com/hc/*/requests/
+https://global.zendesk.com/hc/*/requests/new
+https://global.zendesk.com/hc/*/search
+https://global.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://global.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://global.zendesk.com/access/normal
+https://global.zendesk.com/access/sso_bypass
+https://global.zendesk.com/access/unauthenticated
+https://global.zendesk.com/theming
+https://global.zendesk.com/knowledge
+https://global.zendesk.com/access/
+https://global.zendesk.com/auth/
+https://global.zendesk.com/cdn-cgi/
+https://global.zendesk.com/tickets
+https://global.zendesk.com/agent/admin/ticket_fields
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Ftickets&role=agent
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Forganizations&role=end_user
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Fsuspended_tickets&role=end_user
+https://support.global.de/auth/v3/signin?brand_id=50211&return_to=https%3A%2F%2Fglobal.zendesk.com%2Ftheming&role=end_user
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Freports&role=agent
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Frules&role=end_user
+https://global.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://global.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.global.de/auth/v3/signin?return_to=https%3A%2F%2Fglobal.zendesk.com%2Fusers&role=end_user
+https://support.global.de/auth/v3/password/forgot?brand_id=50211&return_to=https%253A%252F%252Fglobal.zendesk.com%252Ftickets%253Fbrand_id%253D50211&locale=de
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://support.global.de/auth/v3/password/forgot?brand_id=50211&return_to=https%253A%252F%252Fglobal.zendesk.com%252Freports%253Fbrand_id%253D50211&locale=de
+[url] - [code-200] - https://support.global.de/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js

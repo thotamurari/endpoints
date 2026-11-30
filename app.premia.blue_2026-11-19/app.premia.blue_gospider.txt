@@ -1,0 +1,24 @@
+https://app.premia.blue
+[url] - [code-200] - https://app.premia.blue/_next/static/chunks/pages/index-a1e0852805bd22e9.js
+[url] - [code-200] - https://app.premia.blue/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+https://app.premia.blue/manifest.json
+[url] - [code-200] - https://app.premia.blue/_next/static/chunks/framework-d6b15d8b3dd1dcdb.js
+[url] - [code-200] - https://app.premia.blue/_next/static/chunks/webpack-b8117356f5d11865.js
+[url] - [code-200] - https://app.premia.blue/_next/static/tKf0Km9vME5pe7JV-kCp6/_ssgManifest.js
+[url] - [code-200] - https://app.premia.blue/_next/static/chunks/main-1ecde3fb9e65cb3f.js
+[url] - [code-200] - https://app.premia.blue/_next/static/tKf0Km9vME5pe7JV-kCp6/_buildManifest.js
+
+https://app.premia.blue/_next/static/chunks/static/chunks/
+https://app.premia.blue/vxPremia
+https://app.premia.blue/_next/
+https://app.premia.blue/static/chunks/
+https://app.premia.blue/premiaDev
+[url] - [code-200] - https://vercel.live/_next-live/feedback/feedback.js
+https://app.premia.blue/pools/[id]
+https://app.premia.blue/portfolio
+https://app.premia.blue/pools
+https://app.premia.blue/profile
+https://app.premia.blue/vaults/[id]
+https://app.premia.blue/api/amberdata/:path*
+https://app.premia.blue/vaults
+[url] - [code-200] - https://app.premia.blue/_next/static/chunks/pages/vxPremia-b40a3a94b76fa906.js

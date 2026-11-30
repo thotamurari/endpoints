@@ -1,0 +1,18 @@
+https://forum.agilemd.com/
+https://forum.agilemd.com/admin/
+https://forum.agilemd.com/auth/
+https://forum.agilemd.com/assets/js/browser-update*.js
+https://forum.agilemd.com/email/
+https://forum.agilemd.com/session
+https://forum.agilemd.com/user-api-key
+https://forum.agilemd.com/*?api_key*
+https://forum.agilemd.com/*?*api_key*
+https://forum.agilemd.com/badges
+https://forum.agilemd.com/my
+https://forum.agilemd.com/search
+https://forum.agilemd.com/tag/*/l
+https://forum.agilemd.com/g
+https://forum.agilemd.com/t/*/*.rss
+https://forum.agilemd.com/c/*.rss
+https://forum.agilemd.com/auth/saml
+[url] - [code-200] - https://forum.agilemd.com/plugins/discourse-saml/javascripts/submit-form-on-load.js

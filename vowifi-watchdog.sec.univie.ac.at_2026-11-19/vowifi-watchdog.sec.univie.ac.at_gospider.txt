@@ -1,0 +1,25 @@
+https://vowifi-watchdog.sec.univie.ac.at
+https://vowifi-watchdog.sec.univie.ac.at/api/
+https://vowifi-watchdog.sec.univie.ac.at/
+https://vowifi-watchdog.sec.univie.ac.at/map/
+https://vowifi-watchdog.sec.univie.ac.at/table/
+https://vowifi-watchdog.sec.univie.ac.at/history/
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/takeout.js
+
+https://vowifi-watchdog.sec.univie.ac.at/contact/
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/theme.js
+https://vowifi-watchdog.sec.univie.ac.at/fingerprinting/
+https://vowifi-watchdog.sec.univie.ac.at/collisions/
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/map.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/table.js
+https://vowifi-watchdog.sec.univie.ac.at/api/v1/takeout/csv
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/history.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/vendor/maplibre/maplibre-gl-5.19.0.js
+https://vowifi-watchdog.sec.univie.ac.at/api/v1/takeout/sql
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/collisions.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/js/fingerprinting.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/vendor/ag-grid/ag-grid-community-35.2.1.min.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/vendor/d3/d3-7.9.0.min.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/vendor/echarts/echarts-5.6.0.min.js
+[url] - [code-200] - https://vowifi-watchdog.sec.univie.ac.at/static/data/fingerprints.json
+[url] - [code-200] - https://basemaps.cartocdn.com/gl/positron-gl-style/style.json

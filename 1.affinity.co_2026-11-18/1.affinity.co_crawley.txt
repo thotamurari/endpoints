@@ -1,0 +1,13 @@
+https://1.affinity.co/
+https://assets.affinity.co/img/favicon/light.png
+https://assets.affinity.co/img/favicon/dark.png
+https://assets.affinity.co/css/auth2/oauth-login-options.ff6321f919621931.css
+{\"redirect_uri\":\"https://login.affinity.co/auth/oauth-global-redirect\",\"response_type\":\"code\",\"client_id\":\"global-oauth\"}
+https://1.affinity.co/auth/oauth2
+https://assets.affinity.co/js/auth2/oauth-login-options.0ff6d58882fd201a.js
+https://web-sdk.aptrinsic.com/api/aptrinsic.js
+https://1.affinity.co/img/misc/404.svg
+https://assets.affinity.co/css/404.6477a4c7bacb231a.css
+https://1.affinity.co/404
+https://assets.affinity.co/js/404-runtime.63df5fdf0ee8a559.js
+https://assets.affinity.co/js/404.f261fee17d0a511e.js

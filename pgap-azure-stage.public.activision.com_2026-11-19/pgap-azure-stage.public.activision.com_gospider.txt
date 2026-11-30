@@ -1,0 +1,4 @@
+https://pgap-azure-stage.public.activision.com/
+https://login.microsoftonline.com/a2dbd6e2-d1ba-41e3-a741-3cfa01fca4c7/oauth2/v2.0/authorize?approval_prompt=force&client_id=27c223b3-7b10-4f88-8ebf-e9f340f419f6&redirect_uri=https%3A%2F%2Fpgap-azure-stage.public.activision.com%2Foauth2%2Fcallback&response_type=code&scope=openid+profile+email+offline_access&state=ry7bDVHubbVfMbMGur99pTqadQrqeqkqRH4twYx-7OA%3A%2F
+https://login.microsoftonline.com/a2dbd6e2-d1ba-41e3-a741-3cfa01fca4c7/oauth2/v2.0/authorize?approval_prompt=force&client_id=27c223b3-7b10-4f88-8ebf-e9f340f419f6&redirect_uri=https%3A%2F%2Fpgap-azure-stage.public.activision.com%2Foauth2%2Fcallback&response_type=code&scope=openid+profile+email+offline_access&state=D3rrFuEcV5hqg4LpW0tP-LJ34Ko7VdddQeFPTb6w9VU%3A%2F
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

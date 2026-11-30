@@ -1,0 +1,10 @@
+https://imagine.yourepo.com/
+https://imagine.yourepo.com/.well-known/
+https://imagine.yourepo.com/Release
+https://imagine.yourepo.com/cgi-bin
+https://imagine.yourepo.com/payment_endpoint
+https://imagine.yourepo.com/*.inc$
+https://imagine.yourepo.com/*.cgi
+https://imagine.yourepo.com/*.bz2$
+https://imagine.yourepo.com/*.deb$
+https://imagine.yourepo.com

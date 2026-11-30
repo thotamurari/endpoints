@@ -1,0 +1,7 @@
+https://bolt-wordpress.bolt.earth/wp-admin/
+https://bolt-wordpress.bolt.earth/wp-admin/admin-ajax.php
+https://login.microsoftonline.com/38cb47ac-2bbf-436d-a973-3336374b629c/oauth2/v2.0/authorize?approval_prompt=force&client_id=a3af76a5-9283-46ed-a927-91ff961a6c8c&redirect_uri=https%3A%2F%2Fbolt-wordpress.bolt.earth%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=HU62Lv1rQrIN3QCrd4s43u3ULfGQhgoK1zlH2d168Do%3A%2F
+https://login.microsoftonline.com/38cb47ac-2bbf-436d-a973-3336374b629c/oauth2/v2.0/authorize?approval_prompt=force&client_id=a3af76a5-9283-46ed-a927-91ff961a6c8c&redirect_uri=https%3A%2F%2Fbolt-wordpress.bolt.earth%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=KwTunpONiBEQ49u_XDm3ExcGhMOvyZvj5pBAPGTBB6U%3A%2F
+https://login.microsoftonline.com/38cb47ac-2bbf-436d-a973-3336374b629c/oauth2/v2.0/authorize?approval_prompt=force&client_id=a3af76a5-9283-46ed-a927-91ff961a6c8c&redirect_uri=https%3A%2F%2Fbolt-wordpress.bolt.earth%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=VtWjCn7V9jXxRPbfgnw4M-n-_8c36ZmJstP_U0zuY4c%3A%2F
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

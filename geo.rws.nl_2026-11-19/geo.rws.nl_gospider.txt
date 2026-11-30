@@ -1,0 +1,15 @@
+https://geo.rws.nl/services/ogc/*/j_spring_security_check
+https://geo.rws.nl/services/ogc/*/web/wicket/bookmarkable/org.geoserver.web.GeoServerLoginPage
+https://geo.rws.nl/services/ogc/*?*request=GetFeature
+https://geo.rws.nl/services/ogc/*?*REQUEST=GetFeature
+https://geo.rws.nl/services/ogc/*?*request=GetCoverage
+https://geo.rws.nl/services/ogc/*?*REQUEST=GetCoverage
+https://geo.rws.nl/*/ogc/*/collections/*/items
+https://geo.rws.nl/services/ogc/*/rest
+https://geo.rws.nl/dataregister/*/catalog.signin
+https://geo.rws.nl/dataregister/srv/*/formatters/zip?
+https://geo.rws.nl/dataregister/srv/*/formatters/xsl-view?*output=pdf
+https://geo.rws.nl/dataregister/srv/*/formatters/xml_view
+https://geo.rws.nl/dataregister-publicatie
+https://geo.rws.nl/
+https://geo.rws.nl

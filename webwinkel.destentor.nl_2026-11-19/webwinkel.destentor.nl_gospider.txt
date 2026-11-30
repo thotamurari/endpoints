@@ -1,0 +1,91 @@
+https://webwinkel.destentor.nl/
+https://webwinkel.destentor.nl/products/account
+https://webwinkel.destentor.nl/products/orders
+https://webwinkel.destentor.nl/products/checkout
+https://webwinkel.destentor.nl/*/products/account
+https://webwinkel.destentor.nl/*/products/orders
+https://webwinkel.destentor.nl/*/products/checkout
+https://webwinkel.destentor.nl/collections/account
+https://webwinkel.destentor.nl/collections/orders
+https://webwinkel.destentor.nl/collections/checkout
+https://webwinkel.destentor.nl/*/collections/account
+https://webwinkel.destentor.nl/*/collections/orders
+https://webwinkel.destentor.nl/*/collections/checkout
+https://webwinkel.destentor.nl/pages/checkout
+https://webwinkel.destentor.nl/*/pages/checkout
+https://webwinkel.destentor.nl/blogs/*account
+https://webwinkel.destentor.nl/blogs/*orders
+https://webwinkel.destentor.nl/blogs/*checkout
+https://webwinkel.destentor.nl/*/blogs/*account
+https://webwinkel.destentor.nl/*/blogs/*orders
+https://webwinkel.destentor.nl/*/blogs/*checkout
+https://webwinkel.destentor.nl/admin
+https://webwinkel.destentor.nl/cart/
+https://webwinkel.destentor.nl/*/cart/
+https://webwinkel.destentor.nl/checkout
+https://webwinkel.destentor.nl/*/checkout
+https://webwinkel.destentor.nl/checkouts/
+https://webwinkel.destentor.nl/*/checkouts/
+https://webwinkel.destentor.nl/orders
+https://webwinkel.destentor.nl/*/orders
+https://webwinkel.destentor.nl/account/login
+https://webwinkel.destentor.nl/*/account/login
+https://webwinkel.destentor.nl/account
+https://webwinkel.destentor.nl/*/account
+https://webwinkel.destentor.nl/100917510473
+https://webwinkel.destentor.nl/cdn/wpm/*.js
+https://webwinkel.destentor.nl/services
+https://webwinkel.destentor.nl/sf_*
+https://webwinkel.destentor.nl/.well-known/shopify/monorail
+https://webwinkel.destentor.nl/cart.js
+https://webwinkel.destentor.nl/*/cart.js
+https://webwinkel.destentor.nl/recommendations/products
+https://webwinkel.destentor.nl/*/recommendations/products
+https://webwinkel.destentor.nl/collections/*sort_by*
+https://webwinkel.destentor.nl/*/collections/*sort_by*
+https://webwinkel.destentor.nl/collections/*+*
+https://webwinkel.destentor.nl/collections/*%2B*
+https://webwinkel.destentor.nl/collections/*%2b*
+https://webwinkel.destentor.nl/*/collections/*+*
+https://webwinkel.destentor.nl/*/collections/*%2B*
+https://webwinkel.destentor.nl/*/collections/*%2b*
+https://webwinkel.destentor.nl/collections/*filter*&*filter*
+https://webwinkel.destentor.nl/*/collections/*filter*&*filter*
+https://webwinkel.destentor.nl/blogs/*+*
+https://webwinkel.destentor.nl/blogs/*%2B*
+https://webwinkel.destentor.nl/blogs/*%2b*
+https://webwinkel.destentor.nl/*/blogs/*+*
+https://webwinkel.destentor.nl/*/blogs/*%2B*
+https://webwinkel.destentor.nl/*/blogs/*%2b*
+https://webwinkel.destentor.nl/*?*ls=*&ls=*
+https://webwinkel.destentor.nl/*?*ls%3*ls%3*
+https://webwinkel.destentor.nl/*?*oseid=*
+https://webwinkel.destentor.nl/*?*preview_theme_id=*
+https://webwinkel.destentor.nl/*?*preview_script_id=*
+https://webwinkel.destentor.nl/products/
+https://webwinkel.destentor.nl/*/products/
+https://webwinkel.destentor.nl/collections/
+https://webwinkel.destentor.nl/*/collections/
+https://webwinkel.destentor.nl/pages/
+https://webwinkel.destentor.nl/*/pages/
+https://webwinkel.destentor.nl/blogs/
+https://webwinkel.destentor.nl/*/blogs/
+https://webwinkel.destentor.nl/.well-known/ucp
+https://webwinkel.destentor.nl/cart
+[url] - [code-200] - https://webwinkel.destentor.nl/checkouts/internal/preloads.js?locale=nl-NL
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.nl.esm.js
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/localization.js?v=165830939209485909551778001690
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/nf-sso-append-klaviyo-id.min.js?v=53686710594893862621792338395
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/theme.js?v=49833631371821815251793193433
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/nf-sso.min.js?v=16110255977580173361793608107
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/nf-sso.js?v=16110255977580173361793608107
+
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://myprivacy-static.dpgmedia.net/consent.js
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/vendor.js?v=171999034329291802321782579454
+[url] - [code-200] - https://webwinkel.destentor.nl/cdn/shop/t/2/assets/main.js?v=20674947452351374361793608106
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/QXwsSY/klaviyo.js?company_id=QXwsSY

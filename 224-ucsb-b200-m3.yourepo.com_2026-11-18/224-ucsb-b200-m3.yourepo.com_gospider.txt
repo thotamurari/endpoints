@@ -1,0 +1,10 @@
+https://224-ucsb-b200-m3.yourepo.com/
+https://224-ucsb-b200-m3.yourepo.com/.well-known/
+https://224-ucsb-b200-m3.yourepo.com/Release
+https://224-ucsb-b200-m3.yourepo.com/cgi-bin
+https://224-ucsb-b200-m3.yourepo.com/payment_endpoint
+https://224-ucsb-b200-m3.yourepo.com/*.inc$
+https://224-ucsb-b200-m3.yourepo.com/*.cgi
+https://224-ucsb-b200-m3.yourepo.com/*.bz2$
+https://224-ucsb-b200-m3.yourepo.com/*.deb$
+https://224-ucsb-b200-m3.yourepo.com

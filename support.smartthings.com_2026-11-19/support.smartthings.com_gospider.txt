@@ -1,0 +1,101 @@
+https://support.smartthings.com/children
+https://support.smartthings.com/groups
+https://support.smartthings.com/organizations
+https://support.smartthings.com/requests
+https://support.smartthings.com/registration
+https://support.smartthings.com/plans
+https://support.smartthings.com/accounts
+https://support.smartthings.com/account
+https://support.smartthings.com/proxy
+https://support.smartthings.com/rules
+https://support.smartthings.com/tags
+https://support.smartthings.com/ticket_fields
+https://support.smartthings.com/reports
+https://support.smartthings.com/search
+https://support.smartthings.com/slas
+https://support.smartthings.com/integrations
+https://support.smartthings.com/users
+https://support.smartthings.com/suspended_tickets
+https://support.smartthings.com/events
+https://support.smartthings.com/console
+https://support.smartthings.com/requests/*/satisfaction/
+https://support.smartthings.com/hc/activity
+https://support.smartthings.com/hc/change_language/
+https://support.smartthings.com/hc/communities/public/topics/*?*filter=
+https://support.smartthings.com/hc/communities/public/questions$
+https://support.smartthings.com/hc/communities/public/questions?*filter=
+https://support.smartthings.com/hc/communities/public/questions/unanswered
+https://support.smartthings.com/hc/*/signin
+https://support.smartthings.com/hc/requests/
+https://support.smartthings.com/hc/*/requests/
+https://support.smartthings.com/hc/*/requests/new
+https://support.smartthings.com/hc/*/search
+https://support.smartthings.com/api/v2/help_center/*/articles/*/stats/view
+https://support.smartthings.com/api/v2/help_center/community/posts/*/stats/view
+https://support.smartthings.com/access/normal
+https://support.smartthings.com/access/sso_bypass
+https://support.smartthings.com/access/unauthenticated
+https://support.smartthings.com/theming
+https://support.smartthings.com/knowledge
+https://support.smartthings.com/access/
+https://support.smartthings.com/auth/
+https://support.smartthings.com/cdn-cgi/
+https://support.smartthings.com/tickets
+https://support.smartthings.com
+https://support.smartthings.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.smartthings.com%2Frules&role=end_user
+https://support.smartthings.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.smartthings.com%2Fusers&role=end_user
+https://support.smartthings.com/agent/admin/ticket_fields
+https://support.smartthings.com/auth/v3/signin?role=end_user
+https://support.smartthings.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.smartthings.com%2Ftags&role=end_user
+https://support.smartthings.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fsmartthings.zendesk.com&auth_origin=383634%2Ctrue%2Ctrue&brand_id=383634&locale=1&return_to=https%3A%2F%2Fsupport.smartthings.com%2F&theme=hc
+https://smartthings.okta.com/app/zendesk/exkgd5ka6s9dfJr1t0x7/sso/saml?RelayState=https%3A%2F%2Fsupport.smartthings.com%2Ftickets&brand_id=383634&SAMLRequest=fZFPT8JAEMXvfIrN3rftVgS6oSUNxIQEjQH14G3dnUrj%2FsGdLaKf3lAlwQNe%0AZ94v782b6exgDdlDwNa7kvIko7NqMEVpzU7UXdy6Nbx3gJEcrHEo%2BkVJu%2BCE%0Al9iicNICiqjEpr5diTzJxC746JU39Az5n5CIEGLrHSXLRUmPQGAKJi%2FXKr9i%0AWo%2BGbCi1ZgUfNwzkSE%2BaYqyasaJkidjB0mGULpY0z%2FIR45zx4oEXYjgRWf5M%0AydPpujzJKKlPZnPvsLMQNhD2rYLH9aqk2xh3KNIUrQwxblv3iskXOA34lihv%0AU6kUIKbHhLTqWxJ9glBdIKbpuei31ztpYbm496ZVn6Q2xn%2FMA8gIJY2hA0pu%0AfLAyXu6MJ7yftJo1vVSAla2ptQ6ASNPqx%2FXvA6vBNw%3D%3D%0A
+https://smartthings.okta.com/app/zendesk/exkgd5ka6s9dfJr1t0x7/sso/saml?RelayState=https%3A%2F%2Fsupport.smartthings.com%2Freports&brand_id=383634&SAMLRequest=fZFLT8MwEITv%2FRWW785LUdpYTaqoFVKkglALHLg5zkIt%2FChepxR%2BPWqgUjmU%0A6%2B58mtnZ%2BeJoNDmAR%2BVsRdMooYt6Mkdh9J43Q9jZDbwPgIEcjbbIx0VFB2%2B5%0AE6iQW2EAeZB829yueRYlfO9dcNJpeoH8TwhE8EE5S0m7qugJ8KwruzLL84KV%0AhexYDh0wMS16VuT5rIRp3iV9R0mLOEBrMQgbKpolWcHSlKXlQ1ryfMaT7JmS%0Ap%2FN1WZRQ0pzNls7iYMBvwR%2BUhMfNuqK7EPbI4xiN8CHslH3F6AtsD%2FgWSWdi%0AISUgxqeEtB5b4mMCX18h5vGl6LfXO2GgXd07reQnabR2H0sPIkBFgx%2BAkhvn%0AjQjXO0ujdJyonr2MUg5GKN30vQdEGtc%2Frn8fWE%2B%2BAQ%3D%3D%0A
+https://support.smartthings.com/hc/favicon
+https://support.smartthings.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.smartthings.com%2Forganizations&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.smartthings.com/auth/v3/signin?brand_id=383634&return_to=https%3A%2F%2Fsupport.smartthings.com%2Ftheming&role=end_user
+https://support.smartthings.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.smartthings.com%2Fsuspended_tickets&role=end_user
+https://support.smartthings.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://support.smartthings.com/auth/v3/register?brand_id=383634&return_to=null&locale=en-us
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+https://support.smartthings.com/auth/v3/password/forgot?brand_id=383634&return_to=null&locale=en-us
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://support.smartthings.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.smartthings.com/auth/v3/_next/
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://support.smartthings.com/api/v2/users/me.json
+https://support.smartthings.com/access/login
+https://support.smartthings.com/mobile/redirect
+https://support.smartthings.com/auth/v3/password/forgot
+https://support.smartthings.com/auth/v3/_next/image
+https://support.smartthings.com/auth/v3/api/v1/login/magic
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://support.smartthings.com/auth/v3/signin
+[url] - [code-200] - https://support.smartthings.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+https://support.smartthings.com/mobile/switcher?is_mobile=false
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://support.smartthings.com/
+https://support.smartthings.com/auth/v3/register
+https://support.smartthings.com/password/validate_password
+https://support.smartthings.com/auth/v3/api/v1/password/forgot
+https://support.smartthings.com/404
+https://support.smartthings.com/#?
+https://support.smartthings.com/_next/image
+https://support.smartthings.com/500
+https://smartthings.okta.com/app/zendesk/exkgd5ka6s9dfJr1t0x7/sso/saml?RelayState=https%3A%2F%2Fsupport.smartthings.com%2Ftickets&brand_id=383634&SAMLRequest=fZFLT8MwEITv%2FRWW707ipE%2BrSRW1QqpUEGqBAzfX2VILP4rXKYVfjxpAKody%0A3Z1PMzs7nZ2sIUcIqL0rKU8yOqt6U5TWHETdxr1bw1sLGMnJGoeiW5S0DU54%0AiRqFkxZQRCU29e1K5EkmDsFHr7yhF8j%2FhESEELV3lCwXJT0Dge2KwWCkRkM2%0AHss%2B66ttwyajgrNmW0Ahd1IWsqFkidjC0mGULpY0z%2FIh45zxyQOfiEFfFNkz%0AJU%2B%2F1%2BVJRkn9azb3DlsLYQPhqBU8rlcl3cd4QJGmaGWIca%2FdCyaf4BrA10R5%0Am0qlADE9J6RV15LoEoTqCjFNL0U%2Fvd5JC8vFvTdafZDaGP8%2BDyAjlDSGFii5%0A8cHKeL0znvBuohu266QCrNSmbpoAiDStvl3%2FPrDqfQE%3D%0A
+https://smartthings.okta.com/app/zendesk/exkgd5ka6s9dfJr1t0x7/sso/saml?RelayState=https%3A%2F%2Fsupport.smartthings.com%2Freports&brand_id=383634&SAMLRequest=fZFLT8MwEITv%2FRWR73k4dQuxmlRRK6RIBaEWOHBznIVa%2BFG8Tin8etRApXIo%0A1935NLOzs%2FnB6GgPHpWzJaFJRubVaIbC6B2v%2B7C1a3jvAUN0MNoiHxYl6b3l%0ATqBCboUB5EHyTX274nmS8Z13wUmnyRnyPyEQwQflLImaZUmOgI%2BLMcsZu27j%0AVlxBzKayjUUhsngs2YQKylibT0jUIPbQWAzChpLkWT6NKY1p8UALPmF8nD%2BT%0A6Ol0XZ5kJKpPZgtnsTfgN%2BD3SsLjelWSbQg75GmKRvgQtsq%2BYvIFtgN8S6Qz%0AqZASENNjQlINLfEhga8uELP0XPTb650w0CzvnVbyM6q1dh8LDyJASYLvgUQ3%0AzhsRLndGEzpMVBe%2FDFIORihdd50HRJJWP65%2FH1iNvgE%3D%0A

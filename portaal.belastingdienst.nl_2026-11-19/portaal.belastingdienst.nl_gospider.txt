@@ -1,0 +1,2 @@
+https://mijn.belastingdienst.nl/mga/sps/mbd-authbridge/saml20/logininitial?RequestBinding=HTTPPost&ResponseBinding=HTTPArtifact&TAM_OP=login&Target=https%3A%2F%2Fmijn.belastingdienst.nl%2Fgtm_sso_mas_idp%3Fgtmatoken%3D1kVZKjOao.0At_UVF%26gtmasecret%3D0Mq9gdHGH%26Target%3Dhttps%253A%252F%252Fportaal.belastingdienst.nl%252F
+[url] - [code-200] - https://mijn.belastingdienst.nl/mga/sps/static/bd_saml20.js

@@ -1,0 +1,137 @@
+https://elearn.zendesk.com/children
+https://elearn.zendesk.com/groups
+https://elearn.zendesk.com/organizations
+https://elearn.zendesk.com/requests
+https://elearn.zendesk.com/registration
+https://elearn.zendesk.com/plans
+https://elearn.zendesk.com/accounts
+https://elearn.zendesk.com/account
+https://elearn.zendesk.com/proxy
+https://elearn.zendesk.com/rules
+https://elearn.zendesk.com/tags
+https://elearn.zendesk.com/ticket_fields
+https://elearn.zendesk.com/reports
+https://elearn.zendesk.com/search
+https://elearn.zendesk.com/slas
+https://elearn.zendesk.com/integrations
+https://elearn.zendesk.com/users
+https://elearn.zendesk.com/suspended_tickets
+https://elearn.zendesk.com/events
+https://elearn.zendesk.com/console
+https://elearn.zendesk.com/requests/*/satisfaction/
+https://elearn.zendesk.com/hc/activity
+https://elearn.zendesk.com/hc/change_language/
+https://elearn.zendesk.com/hc/communities/public/topics/*?*filter=
+https://elearn.zendesk.com/hc/communities/public/questions$
+https://elearn.zendesk.com/hc/communities/public/questions?*filter=
+https://elearn.zendesk.com/hc/communities/public/questions/unanswered
+https://elearn.zendesk.com/hc/*/signin
+https://elearn.zendesk.com/hc/requests/
+https://elearn.zendesk.com/hc/*/requests/
+https://elearn.zendesk.com/hc/*/requests/new
+https://elearn.zendesk.com/hc/*/search
+https://elearn.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://elearn.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://elearn.zendesk.com/access/normal
+https://elearn.zendesk.com/access/sso_bypass
+https://elearn.zendesk.com/access/unauthenticated
+https://elearn.zendesk.com/theming
+https://elearn.zendesk.com/knowledge
+https://elearn.zendesk.com/access/
+https://elearn.zendesk.com/auth/
+https://elearn.zendesk.com/cdn-cgi/
+https://elearn.zendesk.com/tickets
+https://elearn.zendesk.com/auth/v3/signin?brand_id=1222826&role=end_user
+https://elearn.zendesk.com/auth/v3/signin?role=end_user
+https://elearn.zendesk.com/agent/admin/ticket_fields
+https://elearn.zendesk.com/auth/v3/signin?brand_id=1222826&return_to=https%3A%2F%2Felearn.zendesk.com%2Ftheming&role=end_user
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Fsuspended_tickets&role=end_user
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Ftags&role=end_user
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Fusers&role=end_user
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Ftickets&role=agent
+https://elearn.zendesk.com/hc
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://elearn.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Felearn.zendesk.com%2Forganizations&role=end_user
+https://elearn.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://elearn.zendesk.com/auth/v3/password/forgot?brand_id=1222826&return_to=null&locale=en-us
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://elearn.zendesk.com/password/set
+https://elearn.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://elearn.zendesk.com/register
+https://elearn.zendesk.com/password/forgot
+https://elearn.zendesk.com/mfa/manage
+https://elearn.zendesk.com/error
+https://elearn.zendesk.com/_error
+https://elearn.zendesk.com/tsv
+https://elearn.zendesk.com/password/reset
+https://elearn.zendesk.com/mfa/setup
+https://elearn.zendesk.com/mfa
+https://elearn.zendesk.com/static/chunks/
+https://elearn.zendesk.com/_app
+https://elearn.zendesk.com/signin
+https://elearn.zendesk.com/mfa/required
+https://elearn.zendesk.com/sso_bypass
+https://elearn.zendesk.com/auth/v3/_next/
+https://elearn.zendesk.com/auth/v3/_next/image
+https://elearn.zendesk.com/_next/static/immutable
+[url] - [code-200] - https://elearn.zendesk.com/api/v2/users/me.json
+https://elearn.zendesk.com/mobile/redirect
+https://elearn.zendesk.com/access/login
+https://elearn.zendesk.com/auth/v3/password/forgot?brand_id=1222826&return_to=https%253A%252F%252Felearn.zendesk.com%252Freports%253Fbrand_id%253D1222826&locale=en-us
+https://elearn.zendesk.com/auth/v3/password/forgot?brand_id=1222826&return_to=https%253A%252F%252Felearn.zendesk.com%252Ftickets%253Fbrand_id%253D1222826&locale=en-us
+https://elearn.zendesk.com/auth/v3/api/v1/login/magic
+https://elearn.zendesk.com/auth/v3/signin
+https://elearn.zendesk.com/auth/v3/password/forgot
+https://elearn.zendesk.com/application/json
+https://elearn.zendesk.com/America/Los_Angeles
+[url] - [code-200] - https://elearn.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://elearn.zendesk.com/auth/v3/register
+https://elearn.zendesk.com/auth/v3/api/v1/password/forgot
+https://elearn.zendesk.com/verification/details
+https://elearn.zendesk.com/password/validate_password
+https://elearn.zendesk.com/YY/MM/DD
+https://elearn.zendesk.com/a/b
+https://elearn.zendesk.com/YYYY/MM/DD
+https://elearn.zendesk.com/a/i
+https://elearn.zendesk.com/500
+https://elearn.zendesk.com/404
+https://elearn.zendesk.com/:path*
+https://elearn.zendesk.com/_next/image
+https://elearn.zendesk.com/_next/data/
+https://elearn.zendesk.com/index/
+https://elearn.zendesk.com/text/plain
+https://elearn.zendesk.com/index
+https://elearn.zendesk.com/_next/development/request-insights
+https://elearn.zendesk.com/next/router
+https://elearn.zendesk.com/_next/
+https://elearn.zendesk.com/_global-error
+https://elearn.zendesk.com/api
+https://elearn.zendesk.com/text/partytown
+https://elearn.zendesk.com/_not-found
+https://elearn.zendesk.com/text/css
+https://elearn.zendesk.com/api/
+https://elearn.zendesk.com/image/webp
+https://elearn.zendesk.com/_document
+https://elearn.zendesk.com/_next
+https://elearn.zendesk.com/fantasy-land/reduce
+https://elearn.zendesk.com/i18next/PATH_KEY
+https://elearn.zendesk.com/fantasy-land/equals
+https://elearn.zendesk.com/fantasy-land/filter
+https://elearn.zendesk.com/fantasy-land/map
+https://elearn.zendesk.com/public/locales

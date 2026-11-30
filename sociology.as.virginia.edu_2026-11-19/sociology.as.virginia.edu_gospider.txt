@@ -1,0 +1,70 @@
+https://sociology.as.virginia.edu/core/*.css$
+https://sociology.as.virginia.edu/core/*.css?
+https://sociology.as.virginia.edu/core/*.js$
+https://sociology.as.virginia.edu/core/*.js?
+https://sociology.as.virginia.edu/core/*.avif
+https://sociology.as.virginia.edu/core/*.gif
+https://sociology.as.virginia.edu/core/*.jpg
+https://sociology.as.virginia.edu/core/*.jpeg
+https://sociology.as.virginia.edu/core/*.png
+https://sociology.as.virginia.edu/core/*.svg
+https://sociology.as.virginia.edu/core/*.webp
+https://sociology.as.virginia.edu/profiles/*.css$
+https://sociology.as.virginia.edu/profiles/*.css?
+https://sociology.as.virginia.edu/profiles/*.js$
+https://sociology.as.virginia.edu/profiles/*.js?
+https://sociology.as.virginia.edu/profiles/*.avif
+https://sociology.as.virginia.edu/profiles/*.gif
+https://sociology.as.virginia.edu/profiles/*.jpg
+https://sociology.as.virginia.edu/profiles/*.jpeg
+https://sociology.as.virginia.edu/profiles/*.png
+https://sociology.as.virginia.edu/profiles/*.svg
+https://sociology.as.virginia.edu/profiles/*.webp
+https://sociology.as.virginia.edu/core/
+https://sociology.as.virginia.edu/profiles/
+https://sociology.as.virginia.edu/README.md
+https://sociology.as.virginia.edu/composer/Metapackage/README.txt
+https://sociology.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://sociology.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://sociology.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://sociology.as.virginia.edu/composer/Template/README.txt
+https://sociology.as.virginia.edu/modules/README.txt
+https://sociology.as.virginia.edu/sites/README.txt
+https://sociology.as.virginia.edu/themes/README.txt
+https://sociology.as.virginia.edu/admin/
+https://sociology.as.virginia.edu/comment/reply/
+https://sociology.as.virginia.edu/filter/tips
+https://sociology.as.virginia.edu/node/add/
+https://sociology.as.virginia.edu/search/
+https://sociology.as.virginia.edu/search?
+https://sociology.as.virginia.edu/user/register
+https://sociology.as.virginia.edu/user/password
+https://sociology.as.virginia.edu/user/login
+https://sociology.as.virginia.edu/user/logout
+https://sociology.as.virginia.edu/media/oembed
+https://sociology.as.virginia.edu/*/media/oembed
+https://sociology.as.virginia.edu/index.php/admin/
+https://sociology.as.virginia.edu/index.php/comment/reply/
+https://sociology.as.virginia.edu/index.php/filter/tips
+https://sociology.as.virginia.edu/index.php/node/add/
+https://sociology.as.virginia.edu/index.php/search/
+https://sociology.as.virginia.edu/index.php/search?
+https://sociology.as.virginia.edu/index.php/user/password
+https://sociology.as.virginia.edu/index.php/user/register
+https://sociology.as.virginia.edu/index.php/user/login
+https://sociology.as.virginia.edu/index.php/user/logout
+https://sociology.as.virginia.edu/index.php/media/oembed
+https://sociology.as.virginia.edu/index.php/*/media/oembed
+https://sociology.as.virginia.edu
+https://sociology.as.virginia.edu/
+[url] - [code-200] - https://sociology.as.virginia.edu/core/themes/claro/js/messages.js?toly8t
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://sociology.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://sociology.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://sociology.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0

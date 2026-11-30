@@ -1,0 +1,16 @@
+https://login-je.mimecast.com/*?ru=*
+https://login-je.mimecast.com/*&ru=*
+https://login-je.mimecast.com/*?key=*
+https://login-je.mimecast.com/*&key=*
+https://login-je.mimecast.com/u/login/?gta=apps
+https://login-je.mimecast.com/u/errors/404.jsp
+[url] - [code-200] - https://login-je.mimecast.com/u/main-HSF4FULL.js
+https://login-je.mimecast.com/u/
+https://login-je.mimecast.com/u/chunk-I6WHJHEN.js
+https://login-je.mimecast.com/u/chunk-SES3DTBP.js
+[url] - [code-200] - https://login-je.mimecast.com/u/polyfills-DLYCBFQT.js
+https://login-je.mimecast.com/u/chunk-5PB6DAZN.js
+https://login-je.mimecast.com/u/chunk-L7YJ26XK.js
+https://login-je.mimecast.com/u/chunk-PDWPU4ZG.js
+https://login-je.mimecast.com/u/chunk-5PT2LH2G.js
+

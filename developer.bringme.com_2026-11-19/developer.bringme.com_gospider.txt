@@ -1,0 +1,24 @@
+/product
+/api-details
+/reset-password
+/signup
+/signup-oauth
+/signin
+/500
+/change-password
+/profile
+/apis
+/confirm-password
+/api-changelog
+/api-overview
+/products
+/tutorial
+/reports
+/
+/404
+/quick-start-guide
+https://developer.bringme.com
+https://developer.bringme.com/api-overview
+https://developer.bringme.com/quick-start-guide
+https://developer.bringme.com/
+[url] - [code-200] - https://developer.bringme.com/scripts/theme.js

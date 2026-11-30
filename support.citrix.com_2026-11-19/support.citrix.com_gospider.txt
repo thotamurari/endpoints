@@ -1,0 +1,8 @@
+https://support.citrix.com/external/article/
+https://support.citrix.com
+https://support.citrix.com/manifest.webmanifest
+[url] - [code-200] - https://support.citrix.com/runtime.4fb6ad1666f143e8.js
+https://support.citrix.com/
+[url] - [code-200] - https://support.citrix.com/scripts.85734264e865bbc9.js
+[url] - [code-200] - https://support.citrix.com/polyfills.7d128a45da195cea.js
+[url] - [code-200] - https://support.citrix.com/main.b0a756fddf1f5329.js

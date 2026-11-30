@@ -1,0 +1,112 @@
+https://int-tickets.23andme.com/children
+https://int-tickets.23andme.com/groups
+https://int-tickets.23andme.com/organizations
+https://int-tickets.23andme.com/requests
+https://int-tickets.23andme.com/registration
+https://int-tickets.23andme.com/plans
+https://int-tickets.23andme.com/accounts
+https://int-tickets.23andme.com/account
+https://int-tickets.23andme.com/proxy
+https://int-tickets.23andme.com/rules
+https://int-tickets.23andme.com/tags
+https://int-tickets.23andme.com/ticket_fields
+https://int-tickets.23andme.com/reports
+https://int-tickets.23andme.com/search
+https://int-tickets.23andme.com/slas
+https://int-tickets.23andme.com/integrations
+https://int-tickets.23andme.com/users
+https://int-tickets.23andme.com/suspended_tickets
+https://int-tickets.23andme.com/events
+https://int-tickets.23andme.com/console
+https://int-tickets.23andme.com/requests/*/satisfaction/
+https://int-tickets.23andme.com/hc/activity
+https://int-tickets.23andme.com/hc/change_language/
+https://int-tickets.23andme.com/hc/communities/public/topics/*?*filter=
+https://int-tickets.23andme.com/hc/communities/public/questions$
+https://int-tickets.23andme.com/hc/communities/public/questions?*filter=
+https://int-tickets.23andme.com/hc/communities/public/questions/unanswered
+https://int-tickets.23andme.com/hc/*/signin
+https://int-tickets.23andme.com/hc/requests/
+https://int-tickets.23andme.com/hc/*/requests/
+https://int-tickets.23andme.com/hc/*/requests/new
+https://int-tickets.23andme.com/hc/*/search
+https://int-tickets.23andme.com/api/v2/help_center/*/articles/*/stats/view
+https://int-tickets.23andme.com/api/v2/help_center/community/posts/*/stats/view
+https://int-tickets.23andme.com/access/normal
+https://int-tickets.23andme.com/access/sso_bypass
+https://int-tickets.23andme.com/access/unauthenticated
+https://int-tickets.23andme.com/theming
+https://int-tickets.23andme.com/knowledge
+https://int-tickets.23andme.com/access/
+https://int-tickets.23andme.com/auth/
+https://int-tickets.23andme.com/cdn-cgi/
+https://int-tickets.23andme.com/tickets
+https://int-tickets.23andme.com
+https://int-tickets.23andme.com/agent/admin/ticket_fields
+https://23andme.okta.com/app/zendesk/exk1kvx2inEIaBOMQ0x7/sso/saml?RelayState=https%3A%2F%2Fint-tickets.23andme.com%2Ftickets&brand_id=694618&SAMLRequest=fZFPT8JAEMXvfIrN3rftlhbshpY0EJMmaAyoB2%2FLdgyN%2Bwd3toh%2BekOVBBP1%0AOvNe3szvzeZHo8kBPHbOlpRHCZ1XoxlKo%2Fei7sPOruG1BwzkaLRFMSxK2nsr%0AnMQOhZUGUAQlNvXNSqRRIvbeBaecpheW%2Fx0SEXzonKWkWZb0ZPDsapzKAqZT%0AlhWQsSzLtmybZ8DkOMm3EtRE5gUlDWIPjcUgbShpmqQTxjnjxT3PBJ%2BKJH%2Bi%0A5PH8XRollNTnsIWz2BvwG%2FCHTsHDelXSXQh7FHGcjqVtDUQfYFvAl0g5E0ul%0AADE%2BXUergZAY0n31i3oWXwq%2Bed5KA83yzulOvZNaa%2Fe28CADlDT4Hii5dt7I%0A8DcrHvFh0rXseZAKMLLTddt6QKRx9ZX6s7hq9Ak%3D%0A
+https://int-tickets.23andme.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2F23andme.zendesk.com&auth_origin=694618%2Ctrue%2Ctrue&brand_id=694618&locale=1&return_to=https%3A%2F%2Fint-tickets.23andme.com%2F&theme=hc
+https://23andme.okta.com/app/zendesk/exk1kvx2inEIaBOMQ0x7/sso/saml?RelayState=https%3A%2F%2Fint-tickets.23andme.com%2Freports&brand_id=694618&SAMLRequest=fZFPT8JAEMXvfIpm79vutlhgQ0saiEkTNAbUg7e1Ow2N%2Bwd3toh%2BekOVBBP1%0AOvNe3szvzRdHo6MDeOycLQiPGVmUozlKo%2Fei6sPObuC1BwzR0WiLYlgUpPdW%0AOIkdCisNoAiN2FY3a5HGTOy9C65xmlxY%2FndIRPChc5ZE9aogJ4OnWcaZUjKn%0AjEFLx63K6XSWMTqdykk%2BVa1Mn2ckqhF7qC0GaUNBUpbmlHPKZ%2Fd8LPhEsKsn%0AEj2ev0tjRqLqHLZ0FnsDfgv%2B0DXwsFkXZBfCHkWSpJm0ykD8AVYBvsSNM4ls%0AGkBMTteRciAkhnRf%2FqKeJ5eCb5630kC9unO6a96jSmv3tvQgAxQk%2BB5IdO28%0AkeFvVjzmw6RTtB2kAozsdKWUB0SSlF%2BpP4srR58%3D%0A
+https://int-tickets.23andme.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://int-tickets.23andme.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://int-tickets.23andme.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+https://int-tickets.23andme.com/auth/v3/_next/static/chunks/static/chunks/
+https://int-tickets.23andme.com/auth/v3/_next/
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://int-tickets.23andme.com/sso_bypass
+https://int-tickets.23andme.com/static/chunks/
+https://int-tickets.23andme.com/mfa/required
+https://int-tickets.23andme.com/password/forgot
+https://int-tickets.23andme.com/_error
+https://int-tickets.23andme.com/error
+https://int-tickets.23andme.com/mfa/manage
+https://int-tickets.23andme.com/tsv
+https://int-tickets.23andme.com/mfa/setup
+https://int-tickets.23andme.com/password/reset
+https://int-tickets.23andme.com/signin
+https://int-tickets.23andme.com/password/set
+https://int-tickets.23andme.com/access/token
+https://int-tickets.23andme.com/_app
+https://int-tickets.23andme.com/register
+https://int-tickets.23andme.com/mfa
+https://int-tickets.23andme.com/application/json
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+https://int-tickets.23andme.com/YY/MM/DD
+https://int-tickets.23andme.com/YYYY/MM/DD
+https://int-tickets.23andme.com/a/i
+https://int-tickets.23andme.com/a/b
+https://int-tickets.23andme.com/
+https://int-tickets.23andme.com/auth/v3/_next/image
+https://int-tickets.23andme.com/_next/image
+https://int-tickets.23andme.com/:path*
+https://int-tickets.23andme.com/api/
+https://int-tickets.23andme.com/_next/data/
+https://int-tickets.23andme.com/_document
+https://int-tickets.23andme.com/_next/development/request-insights
+https://int-tickets.23andme.com/text/plain
+https://int-tickets.23andme.com/404
+https://int-tickets.23andme.com/_next
+https://int-tickets.23andme.com/_not-found
+https://int-tickets.23andme.com/index
+https://int-tickets.23andme.com/500
+https://int-tickets.23andme.com/api
+https://int-tickets.23andme.com/text/css
+https://int-tickets.23andme.com/image/webp
+https://int-tickets.23andme.com/next/router
+https://int-tickets.23andme.com/_next/
+https://int-tickets.23andme.com/index/
+https://int-tickets.23andme.com/text/partytown
+https://int-tickets.23andme.com/#?
+https://int-tickets.23andme.com/_global-error

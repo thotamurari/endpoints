@@ -1,0 +1,7 @@
+https://cas.cclearning.accenture.com/cas/login?service=https%3A%2F%2Ffundacionaccenture-portal.cclearning.accenture.com%2Fportal-webapp%2Fj_spring_cas_security_check
+[url] - [code-200] - https://cas.cclearning.accenture.com/cas/js/custom-63dd40a49197131d92472a1288f662f6.js?5.3.0-RELEASE
+[url] - [code-200] - https://cas.cclearning.accenture.com/cas/webjars/bootstrap/5.3.8/js/bootstrap.bundle.js
+[url] - [code-200] - https://cas.cclearning.accenture.com/cas/js/cas-ed460297ab84314ed66d4fe3e62d98bb.js?5.3.0-RELEASE
+[url] - [code-200] - https://cas.cclearning.accenture.com/cas/js/material-b55ff53584b5e775934a54f8a5dd3ba8.js?5.3.0-RELEASE
+[url] - [code-200] - https://cas.cclearning.accenture.com/cas/webjars/jquery/3.7.1/jquery.min-2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://cas.cclearning.accenture.com/cas/webjars/material-components-web/14.0.0/dist/material-components-web.min-3c99031127092dd1984f2e3aa6aeed8b.js

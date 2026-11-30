@@ -1,0 +1,47 @@
+https://zoeken.bigregister.nl/favicon.ico
+https://zoeken.bigregister.nl/styles-V4Q55DR7.css
+https://zoeken.bigregister.nl/polyfills-LVNOU2XZ.js
+https://zoeken.bigregister.nl/main-MFKXZ5YW.js
+https://statistiek.rijksoverheid.nl/
+https://zoeken.bigregister.nl/media/RO-SansWebText-Regular-YSTGYQPU.woff
+https://zoeken.bigregister.nl/media/RO-SansWebText-Bold-OUC6U53A.woff
+https://zoeken.bigregister.nl/media/RO-SerifWeb-Regular-4RF4ECRP.woff
+https://zoeken.bigregister.nl/media/chevron-down-X2Q6LOHS.svg
+https://zoeken.bigregister.nl/media/minus-LMJPAE4E.svg
+https://zoeken.bigregister.nl/media/generic-icons-Y24FVGO7.svg
+https://zoeken.bigregister.nl/media/exclamation-black-A6H7QEKF.svg
+https://zoeken.bigregister.nl/media/mainNav-KLLXJ7YI.svg
+https://zoeken.bigregister.nl/media/search-G7R3BKNO.png
+https://zoeken.bigregister.nl/media/breadcrumb-chevron-JYQAWYXL.svg
+https://zoeken.bigregister.nl/media/chevron-arrow-down-MEAVJ7L5.svg
+https://zoeken.bigregister.nl/media/chevron-arrow-up-KXTOYOLG.svg
+https://zoeken.bigregister.nl/media/inline-Q2FR6M4R.png
+https://zoeken.bigregister.nl/media/icon-pdf-7MEE6PTF.png
+https://zoeken.bigregister.nl/media/icon-text-NFN5O5MM.png
+https://zoeken.bigregister.nl/media/icon-image-AV7YJZ5C.png
+https://zoeken.bigregister.nl/media/trash-RB2KILS2.svg
+https://zoeken.bigregister.nl/media/information-symbol-SVQCT5G2.svg
+https://zoeken.bigregister.nl/media/correct-symbol-NF2PKZGW.svg
+https://zoeken.bigregister.nl/media/exclamation-FKUCMDQU.svg
+https://zoeken.bigregister.nl/media/icon-calendar-ZEPHYV2T.svg
+https://zoeken.bigregister.nl/media/open-folder-73ORXAJA.svg
+https://zoeken.bigregister.nl/media/file-text-o-LTUP2KDN.svg
+https://zoeken.bigregister.nl/media/envelope-o-LU5YA3EV.svg
+https://zoeken.bigregister.nl/media/credit-card-PPQKHQBI.svg
+https://zoeken.bigregister.nl/media/print-MS4SXNPY.svg
+https://zoeken.bigregister.nl/media/edit-CD7BCDZC.svg
+https://zoeken.bigregister.nl/media/sort-PEGZJZOF.svg
+https://zoeken.bigregister.nl/media/sort-desc-P6VZOELW.svg
+https://zoeken.bigregister.nl/media/sort-asc-L3XV3MPW.svg
+https://zoeken.bigregister.nl/media/eye-RZSHQDVN.svg
+https://zoeken.bigregister.nl/media/repeat-CBDTXOFS.svg
+https://zoeken.bigregister.nl/media/linkblue-sprite-icons-xl-1.3-MFDWYH7D.png
+https://zoeken.bigregister.nl/media/sprite-carrousel-toggle-44JLAMMR.png
+https://zoeken.bigregister.nl/media/ro-icons-1.5-6KFFNDZ2.woff
+https://zoeken.bigregister.nl/media/link-EGIOMI5R.svg
+http-server .\\dist\\tea -P http://big-app-webservice.dev.local
+http-server .\\dist\\search -P http://big-app-webservice.dev.local
+http-server .\\dist\\ssp -P http://big-app-webservice.dev.local
+https://angular.dev/best-practices/security#preventing-cross-site-scripting-xss
+http://www.w3.org/2000/svg
+http://www.w3.org/1998/Math/MathML

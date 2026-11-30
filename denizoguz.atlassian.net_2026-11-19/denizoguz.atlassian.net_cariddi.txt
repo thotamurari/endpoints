@@ -1,0 +1,5 @@
+https://denizoguz.atlassian.net/sitemap.xml
+https://denizoguz.atlassian.net/
+https://denizoguz.atlassian.net/robots.txt
+[ continue - OpenRedir SSRF ]  in https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F0b69861c-4609-4552-9420-2c9aea310167%26continue%3Dhttps%253A%252F%252Fthestarware.atlassian.net%252F&application=jira&orgId=8b3609f1-b61c-4f70-b114-2b9b7a6d9692
+[ txt ] https://denizoguz.atlassian.net/robots.txt matched!

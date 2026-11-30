@@ -1,0 +1,16 @@
+https://app.jivosite.com/
+https://app.jivosite.com
+[url] - [code-200] - https://app.jivosite.com/runtime.bundle.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/config_override.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/loader.bundle.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/app.bundle.js?v=deploy-1.15.47.4_1794490848877
+
+[url] - [code-200] - https://app.jivosite.com/loader_libs.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/vendors.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/shared_libs.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/common.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/async_libs.js?v=deploy-1.15.47.4_1794490848877
+[url] - [code-200] - https://app.jivosite.com/jui.js?v=deploy-1.15.47.4_1794490848877
+https://app.jivosite.com/locale/
+https://app.jivosite.com/MM/DD/YYYY
+https://app.jivosite.com/DD/MM/YYYY

@@ -1,0 +1,10 @@
+https://hederacon.hedera.com
+[aws-s3] - //s3.amazonaws.com/bizzabo-public-website
+https://hederacon.hedera.com/
+[url] - [code-200] - https://eum.instana.io/eum.min.js
+https://hederacon.hedera.com/settings/ticket
+[url] - [code-200] - https://eum.instana.io/eum.js
+[url] - [code-200] - https://cdn-static.bizzabo.com/webattendee/2a567ba/scripts/dist/AppRouterInMigrationToReact.f78612a3d531221d43a4d88dd94255d5.js
+[url] - [code-200] - https://cdn-static.bizzabo.com/webattendee/2a567ba/scripts/dist/EditRegistrationView.74961bef2882e1c6dc3ff6b849aa63bf.js
+[url] - [code-200] - https://cdn-static.bizzabo.com/webattendee/2a567ba/scripts/dist/commons1.ca58d73ea9a4aea70648fd5b9f0dcd31.js
+[url] - [code-200] - https://cdn-static.bizzabo.com/webattendee/2a567ba/scripts/dist/commons2.f0d3a8e30499136e10566655eea796bc.js

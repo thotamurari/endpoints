@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/dac9cb4d-b1eb-4dc8-818c-40bee8c92e75/oauth2/v2.0/authorize?approval_prompt=force&client_id=12d7118e-02bf-455a-bbe0-9b268b128f83&redirect_uri=https%3A%2F%2Fcloud.rosemanlabs.com%2Foauth2%2Fcallback&response_type=code&scope=openid&state=sO1THeNvOBbTTOTtOUw-d18Xo_IshoBsg0L1OF5B0Z0%3A%2F
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

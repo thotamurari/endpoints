@@ -1,0 +1,40 @@
+https://dasa-staging.accenture.com
+https://dasa-staging.accenture.com/
+[url] - [code-200] - https://dasa-staging.accenture.com/backbone/libs/systemjs/system.js
+[url] - [code-200] - https://dasa-staging.accenture.com/manifest.json
+
+[url] - [code-200] - https://dasa-staging.accenture.com/backbone/libs/systemjs/extras/amd.js
+[url] - [code-200] - https://dasa-staging.accenture.com/backbone/libs/systemjs/extras/use-default.js
+[url] - [code-200] - https://dasa-staging.accenture.com/main.bundle.js
+[url] - [code-200] - https://dasa-staging.accenture.com/backbone-single-spa-config.bundle.js
+https://dasa-staging.accenture.com/z
+https://dasa-staging.accenture.com/application/javascript
+[url] - [code-200] - https://dasa-staging.accenture.com/backbone-app.bundle.js
+https://dasa-staging.accenture.com/backbone/libs/systemjs/application/javascript
+[url] - [code-200] - https://dasa-staging.accenture.com/dasa/layout/dasa-layout.umd.js
+[url] - [code-200] - https://dasa-staging.accenture.com/dasa/assistants/dasa-assistants.umd.js
+https://dasa-staging.accenture.com/multipart/form-data
+https://dasa-staging.accenture.com/thenables
+https://dasa-staging.accenture.com/nodeback
+https://dasa-staging.accenture.com/synchronous_inspection
+https://dasa-staging.accenture.com/async
+https://dasa-staging.accenture.com/promise
+https://dasa-staging.accenture.com/method
+https://dasa-staging.accenture.com/direct_resolve
+https://dasa-staging.accenture.com/promise_array
+https://dasa-staging.accenture.com/catch_filter
+https://dasa-staging.accenture.com/root/config
+https://dasa-staging.accenture.com/debuggability
+https://dasa-staging.accenture.com/context
+https://dasa-staging.accenture.com/es5
+https://dasa-staging.accenture.com/bind
+https://dasa-staging.accenture.com/cancel
+https://dasa-staging.accenture.com/application/x-www-form-urlencoded
+https://dasa-staging.accenture.com/join
+https://dasa-staging.accenture.com/schedule
+https://dasa-staging.accenture.com/application/json
+https://dasa-staging.accenture.com/finally
+https://dasa-staging.accenture.com/errors
+https://dasa-staging.accenture.com/util
+https://dasa-staging.accenture.com/queue
+https://dasa-staging.accenture.com/src/backbone

@@ -1,0 +1,102 @@
+https://git.wur.nl/
+https://git.wur.nl/autocomplete/users
+https://git.wur.nl/autocomplete/projects
+https://git.wur.nl/search
+https://git.wur.nl/admin
+https://git.wur.nl/profile
+https://git.wur.nl/dashboard
+https://git.wur.nl/users
+https://git.wur.nl/api/v*
+https://git.wur.nl/help
+https://git.wur.nl/s/
+https://git.wur.nl/-/profile
+https://git.wur.nl/-/profile/
+https://git.wur.nl/-/user_settings/
+https://git.wur.nl/-/ide/
+https://git.wur.nl/-/experiment
+https://git.wur.nl/users/sign_in
+https://git.wur.nl/users/sign_up
+https://git.wur.nl/users/*/snippets
+https://git.wur.nl/*/new
+https://git.wur.nl/*/edit
+https://git.wur.nl/*/raw
+https://git.wur.nl/*/realtime_changes
+https://git.wur.nl/groups/*/-/analytics
+https://git.wur.nl/groups/*/-/analytics/
+https://git.wur.nl/groups/*/-/insights/
+https://git.wur.nl/groups/*/-/issues_analytics
+https://git.wur.nl/groups/*/-/contribution_analytics
+https://git.wur.nl/groups/*/-/group_members
+https://git.wur.nl/groups/*/-/saml/
+https://git.wur.nl/groups/*/-/saml_group_links
+https://git.wur.nl/groups/*/-/settings/
+https://git.wur.nl/groups/*/-/billings
+https://git.wur.nl/groups/*/-/hooks
+https://git.wur.nl/groups/*/-/projects
+https://git.wur.nl/*/*.git$
+https://git.wur.nl/*/*.git/*
+https://git.wur.nl/*/archive/
+https://git.wur.nl/*/repository/archive*
+https://git.wur.nl/*/activity
+https://git.wur.nl/*/-/project_members
+https://git.wur.nl/*/-/blame/
+https://git.wur.nl/*/-/branches
+https://git.wur.nl/*/-/commits/
+https://git.wur.nl/*/-/commit
+https://git.wur.nl/*/commit/*.patch
+https://git.wur.nl/*/commit/*.diff
+https://git.wur.nl/*/-/compare/
+https://git.wur.nl/*/-/network/
+https://git.wur.nl/*/path_locks
+https://git.wur.nl/*/merge_requests/*.patch
+https://git.wur.nl/*/merge_requests/*.diff
+https://git.wur.nl/*/merge_requests/*/diffs
+https://git.wur.nl/*/services
+https://git.wur.nl/*/uploads/
+https://git.wur.nl/*/-/import
+https://git.wur.nl/*/-/requirements_management/
+https://git.wur.nl/*/-/pipelines
+https://git.wur.nl/*/-/pipeline_schedules
+https://git.wur.nl/*/-/jobs
+https://git.wur.nl/*/-/ci/
+https://git.wur.nl/*/-/quality/
+https://git.wur.nl/*/-/licenses
+https://git.wur.nl/*/-/security/
+https://git.wur.nl/*/-/dependencies
+https://git.wur.nl/*/-/audit_events
+https://git.wur.nl/*/-/on_demand_scans
+https://git.wur.nl/*/-/feature_flags
+https://git.wur.nl/*/-/ml/
+https://git.wur.nl/*/-/environments
+https://git.wur.nl/*/-/clusters
+https://git.wur.nl/*/-/terraform
+https://git.wur.nl/*/-/terraform_module_registry
+https://git.wur.nl/*/-/*/configuration
+https://git.wur.nl/*/-/error_tracking
+https://git.wur.nl/*/-/metrics
+https://git.wur.nl/*/-/alert_management
+https://git.wur.nl/*/-/incidents
+https://git.wur.nl/*/-/oncall_schedules
+https://git.wur.nl/*/-/escalation_policies
+https://git.wur.nl/*/-/*/service_desk
+https://git.wur.nl/*/-/analytics
+https://git.wur.nl/*/-/analytics/
+https://git.wur.nl/*/-/value_stream_analytics
+https://git.wur.nl/*/-/graphs/
+https://git.wur.nl/*/insights/
+https://git.wur.nl/*/-/pipelines/
+https://git.wur.nl/*/-/settings/
+https://git.wur.nl/*/-/hooks
+https://git.wur.nl/*/-/usage_quotas
+https://git.wur.nl/search/opensearch.xml
+https://git.wur.nl/explore
+[url] - [code-200] - https://git.wur.nl/assets/webpack/0dcf7166.63feabc4.chunk.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/commons-pages.dashboard.home-pages.organizations.artifact_registry.index-pages.organizations.artifac-0ec6a7be.60fec4aa.chunk.js
+https://git.wur.nl/-/manifest.json
+[url] - [code-200] - https://git.wur.nl/assets/webpack/runtime.d6a16f3d.bundle.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.groups.index-pages.admin.projects.index-pages.admi-81888dbb.a15b3e72.chunk.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/tracker.eea7cc16.chunk.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/pages.sessions.new.f3782296.chunk.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/commons-pages.dashboard.home-super_sidebar.8bfd0fec.chunk.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/commons-pages.admin.sessions-pages.groups.omniauth_callbacks-pages.ldap.omniauth_callbacks-pages.omn-aac29e51.6d8edb82.chunk.js
+[url] - [code-200] - https://git.wur.nl/assets/webpack/super_sidebar.1172bffd.chunk.js

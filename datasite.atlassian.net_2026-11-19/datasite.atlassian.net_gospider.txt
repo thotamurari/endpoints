@@ -1,0 +1,16 @@
+https://datasite.atlassian.net/
+https://datasite.atlassian.net/wiki/
+https://datasite.atlassian.net/sr/
+https://datasite.atlassian.net/si/
+https://datasite.atlassian.net/charts
+https://datasite.atlassian.net/secure/ConfigureReport.jspa
+https://datasite.atlassian.net/secure/ConfigureReport!default.jspa
+https://datasite.atlassian.net/secure/admin/
+https://datasite.atlassian.net/l/cx/
+https://datasite.atlassian.net/login
+https://datasite.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fddf53b29-2bb3-469c-8f54-c029a616248d%26continue%3Dhttps%253A%252F%252Fdatasite.atlassian.net%252F&application=jira&orgId=f3458da3-73a1-4007-a287-82d5e7abd602
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdatasite.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fddf53b29-2bb3-469c-8f54-c029a616248d%26continue%3Dhttps%253A%252F%252Fdatasite.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=f3458da3-73a1-4007-a287-82d5e7abd602
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fddf53b29-2bb3-469c-8f54-c029a616248d%26continue%3Dhttps%253A%252F%252Fdatasite.atlassian.net%252Fwiki%252F&application=confluence&orgId=f3458da3-73a1-4007-a287-82d5e7abd602
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fddf53b29-2bb3-469c-8f54-c029a616248d%26continue%3Dhttps%253A%252F%252Fdatasite.atlassian.net&application=jira&orgId=f3458da3-73a1-4007-a287-82d5e7abd602

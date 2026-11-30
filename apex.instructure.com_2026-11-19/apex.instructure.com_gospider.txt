@@ -1,0 +1,10 @@
+https://apex.instructure.com/page_views/
+https://apex.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit&hl=en
+https://apex.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Chicago-7bd45e9e15.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/492f0f242c495b33e9a60061d92e43e0/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

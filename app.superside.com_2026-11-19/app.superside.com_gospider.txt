@@ -1,0 +1,24 @@
+https://app.superside.com/
+https://app.superside.com/account/
+https://app.superside.com/projects
+https://app.superside.com/project
+https://app.superside.com/my-profile
+https://app.superside.com/start/*
+https://app.superside.com/order-wizard/*
+https://app.superside.com/brand-assets
+https://app.superside.com/*.css
+https://app.superside.com/*.js
+https://app.superside.com
+[url] - [code-200] - https://rum-static.pingdom.net/pa-5ad9fb7146534f0007000744.js
+[url] - [code-200] - https://cdn-prod.superside.com/apps/dashboard/4af5b728/main.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/superloop/f651afc9/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/microfairy/5e181ad5/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/activation/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/subscription/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/briefing/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/editor/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/assets/81ac3722/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/projectMgmt/b7ddafb3/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/staffing/d3832bc7/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/customModels/ab158154/remoteEntry.js
+[url] - [code-200] - https://cdn-prod.superside.com/microfronts/fms/b7ddafb3/remoteEntry.js

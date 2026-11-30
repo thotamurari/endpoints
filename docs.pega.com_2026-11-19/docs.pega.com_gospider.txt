@@ -1,0 +1,24 @@
+https://docs.pega.com/admin/*
+https://docs.pega.com/auth/page/*
+https://docs.pega.com/search/*
+https://docs.pega.com/search?q=*
+https://docs.pega.com/?title=*
+https://docs.pega.com/?context=*
+https://docs.pega.com/exports/pdf/status/*
+https://docs.pega.com/bundle/glossary/page/*
+https://docs.pega.com/csh?*
+https://docs.pega.com
+https://docs.pega.com/auth/login
+https://docs.pega.com/
+https://docs.pega.com/bundle/using-this-site/page/using-this-site/content/overview.html
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/accessibility.70fba4cc1c514bebf613.js
+https://docs.pega.com/bundle
+https://docs.pega.com/bundle/archive/page/archive/topics/archive-directory.html
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/home-page.5368074dbe562b93e94d.js
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/vendor.f686b1b016b111abb660.js
+https://docs.pega.com/search
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/admin-page.f3eb73b2f2341f02581c.js
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/bundle-topic-selector-page.3eb492a82715d4744772.js
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/search-page.71e1d6ee5de903b0ef4d.js
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/login-page.2c3aa64e3252835f4c9f.js
+[url] - [code-200] - https://cdn.zoominsoftware.io/pega/public/bundle-page.203b24ef9d040958254d.js

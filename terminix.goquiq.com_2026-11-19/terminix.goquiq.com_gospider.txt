@@ -1,0 +1,7 @@
+https://terminix.goquiq.com/
+https://terminix.okta.com/oauth2/v1/authorize?state=%7B%22antiForgeryToken%22%3A%227376226f-b5cd-4bd9-8a73-7101687f3a8b%22%2C%22originalUrl%22%3A%22https%3A%2F%2Fterminix.goquiq.com%2F%22%2C%22proxiedUsername%22%3Anull%2C%22redirectTo%22%3Anull%2C%22tenant%22%3A%22terminix%22%7D&scope=openid+email+profile&redirect_uri=https%3A%2F%2Fterminix.goquiq.com%2Fidp%2Fcallback%2Fokta&client_id=0oamztwyjzceRnAge5d7&response_type=code
+https://terminix.okta.com/oauth2/v1/authorize?state=%7B%22antiForgeryToken%22%3A%22b8cbc9af-4054-454f-b055-ff22e29bae00%22%2C%22originalUrl%22%3A%22https%3A%2F%2Fterminix.goquiq.com%2F%22%2C%22proxiedUsername%22%3Anull%2C%22redirectTo%22%3Anull%2C%22tenant%22%3A%22terminix%22%7D&scope=openid+email+profile&redirect_uri=https%3A%2F%2Fterminix.goquiq.com%2Fidp%2Fcallback%2Fokta&client_id=0oamztwyjzceRnAge5d7&response_type=code
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

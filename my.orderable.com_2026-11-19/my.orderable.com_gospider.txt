@@ -1,0 +1,53 @@
+https://my.orderable.com/wp-content/uploads/wc-logs/
+https://my.orderable.com/wp-content/uploads/woocommerce_transient_files/
+https://my.orderable.com/wp-content/uploads/woocommerce_uploads/
+https://my.orderable.com/*?add-to-cart=
+https://my.orderable.com/*?*add-to-cart=
+https://my.orderable.com/wp/wp-admin/
+https://my.orderable.com/wp/wp-admin/admin-ajax.php
+https://my.orderable.com
+[url] - [code-200] - https://cdn-cookieyes.com/client_data/30d9da7df0ffafab7522e6bf2ebecf29/script.js
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce-avatax/assets/js/frontend/wc-avatax-frontend.js?ver=3.9.2
+https://my.orderable.com/wp/wp-login.php?action=register
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/account-i18n.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.js?ver=1.0.9-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/affiliate-wp/assets/js/tracking.min.js?ver=2.29.0
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/metorik-helper/assets/js/metorik.min.js?ver=2.0.10
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.2.1
+https://my.orderable.com/wp/xmlrpc.php?rsd
+https://my.orderable.com/
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/jquery-cookie/jquery.cookie.min.js?ver=1.4.1-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.2.1
+https://my.orderable.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmy.orderable.com%2F
+https://my.orderable.com/wp-json/wp/v2/pages/2533
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/affiliate-wp/assets/js/tracking.js?ver=2.29.0
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/jquery-cookie/jquery.cookie.js?ver=1.4.1-wc.11.2.1
+https://my.orderable.com/feed/
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js?ver=1.0.9-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/account-i18n.min.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.2.1
+[url] - [code-200] - https://my.orderable.com/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce-software-license/js/functions.js?ver=7.1.5
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/affiliate-wp/assets/js/affiliate-signup-widget.min.js?ver=2.29.0
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.2.1
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.2.1
+https://my.orderable.com/affiliate-area/
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/affiliate-wp/assets/js/affiliate-signup-widget.js?ver=2.29.0
+https://my.orderable.com/lost-password/
+
+https://my.orderable.com/support/
+[url] - [code-200] - https://my.orderable.com/wp-content/plugins/woocommerce-avatax/assets/js/frontend/wc-avatax-frontend.min.js?ver=3.9.2
+https://my.orderable.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmy.orderable.com%2F&format=xml
+[url] - [code-200] - https://my.orderable.com/wp-content/themes/kadence/assets/js/navigation.min.js?ver=1.6.0
+https://my.orderable.com/wp-json/
+https://my.orderable.com/terms-and-conditions/

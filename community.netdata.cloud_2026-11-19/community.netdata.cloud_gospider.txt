@@ -1,0 +1,17 @@
+https://community.netdata.cloud/
+https://community.netdata.cloud/admin/
+https://community.netdata.cloud/auth/
+https://community.netdata.cloud/assets/js/browser-update*.js
+https://community.netdata.cloud/email/
+https://community.netdata.cloud/session
+https://community.netdata.cloud/user-api-key
+https://community.netdata.cloud/*?api_key*
+https://community.netdata.cloud/*?*api_key*
+https://community.netdata.cloud/badges
+https://community.netdata.cloud/my
+https://community.netdata.cloud/search
+https://community.netdata.cloud/tag/*/l
+https://community.netdata.cloud/g
+https://community.netdata.cloud/t/*/*.rss
+https://community.netdata.cloud/c/*.rss
+https://community.netdata.cloud

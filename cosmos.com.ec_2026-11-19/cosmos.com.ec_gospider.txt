@@ -1,0 +1,100 @@
+https://cosmos.com.ec/
+https://cosmos.com.ec/products/account
+https://cosmos.com.ec/products/orders
+https://cosmos.com.ec/products/checkout
+https://cosmos.com.ec/*/products/account
+https://cosmos.com.ec/*/products/orders
+https://cosmos.com.ec/*/products/checkout
+https://cosmos.com.ec/collections/account
+https://cosmos.com.ec/collections/orders
+https://cosmos.com.ec/collections/checkout
+https://cosmos.com.ec/*/collections/account
+https://cosmos.com.ec/*/collections/orders
+https://cosmos.com.ec/*/collections/checkout
+https://cosmos.com.ec/pages/checkout
+https://cosmos.com.ec/*/pages/checkout
+https://cosmos.com.ec/blogs/*account
+https://cosmos.com.ec/blogs/*orders
+https://cosmos.com.ec/blogs/*checkout
+https://cosmos.com.ec/*/blogs/*account
+https://cosmos.com.ec/*/blogs/*orders
+https://cosmos.com.ec/*/blogs/*checkout
+https://cosmos.com.ec/admin
+https://cosmos.com.ec/cart/
+https://cosmos.com.ec/*/cart/
+https://cosmos.com.ec/checkout
+https://cosmos.com.ec/*/checkout
+https://cosmos.com.ec/checkouts/
+https://cosmos.com.ec/*/checkouts/
+https://cosmos.com.ec/orders
+https://cosmos.com.ec/*/orders
+https://cosmos.com.ec/account/login
+https://cosmos.com.ec/*/account/login
+https://cosmos.com.ec/account
+https://cosmos.com.ec/*/account
+https://cosmos.com.ec/71558332646
+https://cosmos.com.ec/cdn/wpm/*.js
+https://cosmos.com.ec/services
+https://cosmos.com.ec/sf_*
+https://cosmos.com.ec/.well-known/shopify/monorail
+https://cosmos.com.ec/cart.js
+https://cosmos.com.ec/*/cart.js
+https://cosmos.com.ec/recommendations/products
+https://cosmos.com.ec/*/recommendations/products
+https://cosmos.com.ec/collections/*sort_by*
+https://cosmos.com.ec/*/collections/*sort_by*
+https://cosmos.com.ec/collections/*+*
+https://cosmos.com.ec/collections/*%2B*
+https://cosmos.com.ec/collections/*%2b*
+https://cosmos.com.ec/*/collections/*+*
+https://cosmos.com.ec/*/collections/*%2B*
+https://cosmos.com.ec/*/collections/*%2b*
+https://cosmos.com.ec/collections/*filter*&*filter*
+https://cosmos.com.ec/*/collections/*filter*&*filter*
+https://cosmos.com.ec/blogs/*+*
+https://cosmos.com.ec/blogs/*%2B*
+https://cosmos.com.ec/blogs/*%2b*
+https://cosmos.com.ec/*/blogs/*+*
+https://cosmos.com.ec/*/blogs/*%2B*
+https://cosmos.com.ec/*/blogs/*%2b*
+https://cosmos.com.ec/*?*ls=*&ls=*
+https://cosmos.com.ec/*?*ls%3*ls%3*
+https://cosmos.com.ec/*?*oseid=*
+https://cosmos.com.ec/*?*preview_theme_id=*
+https://cosmos.com.ec/*?*preview_script_id=*
+https://cosmos.com.ec/products/
+https://cosmos.com.ec/*/products/
+https://cosmos.com.ec/collections/
+https://cosmos.com.ec/*/collections/
+https://cosmos.com.ec/pages/
+https://cosmos.com.ec/*/pages/
+https://cosmos.com.ec/blogs/
+https://cosmos.com.ec/*/blogs/
+https://www.cosmos.com.ec/
+https://www.cosmos.com.ec/cart
+https://www.cosmos.com.ec/cart.js
+https://www.cosmos.com.ec/.well-known/ucp
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/details-disclosure.js?v=13653116266235556501790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/search-form.js?v=133129549252120666541790775030
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.es.esm.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://www.cosmos.com.ec/checkouts/internal/preloads.js?locale=es-EC
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/compiled_assets/scripts.js?v=90487813905515327061790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/cart.js?v=168995049558366113891790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/pubsub.js?v=25310214064522200911790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/constants.js?v=132983761750457495441790775030
+
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/global.js?v=7301445359237545521790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/details-modal.js?v=25581673532751508451790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/animations.js?v=88693664871331136111790775030
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eeb0-7032-7494-8c9c-49f2d11ea9e1/kaching-subscriptions-340/assets/kaching-subscriptions-block.js
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/cart-notification.js?v=133508293167896966491790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shopifycloud/portable-wallets/latest/portable-wallets.es.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1d8eb-6f9e-7232-ac74-268eb2000235/whatsapp-abandoned-cart-1-23/assets/carthike.js
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/quantity-popover.js?v=987015268078116491790775030
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a15a2d-ca14-7e87-8982-643d4ea05452/variant-options-product-options-475/assets/best_custom_product_options.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eeb0-7032-7494-8c9c-49f2d11ea9e1/kaching-subscriptions-340/assets/kaching-subscriptions.js
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/predictive-search.js?v=57209189334897115771790775030
+[url] - [code-200] - https://www.cosmos.com.ec/cdn/shop/t/11/assets/cart-drawer.js?v=169981311261118214701790775030

@@ -1,0 +1,10 @@
+https://qa.accenture.com
+[url] - [code-200] - https://datadogrum-sdk.accenture.com/datadog_rum_sdk.js
+https://qa.accenture.com/
+[url] - [code-200] - https://qa.accenture.com/main.js
+[url] - [code-200] - https://qa.accenture.com/assets/planqmark.js
+[url] - [code-200] - https://qa.accenture.com/polyfills.js
+[url] - [code-200] - https://qa.accenture.com/styles.js
+[url] - [code-200] - https://qa.accenture.com/scripts.js
+
+https://qa.accenture.com/zone-flags.ts

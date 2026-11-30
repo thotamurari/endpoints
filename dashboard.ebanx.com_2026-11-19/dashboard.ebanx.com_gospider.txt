@@ -1,0 +1,12 @@
+https://dashboard.ebanx.com
+https://dashboard.ebanx.com/users/password/new
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/packs/js/runtime-1e5ecbedb883506fdede.js
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/assets/clarity-6ab409761283551851193b91a6b2739d4c7688f5fd1507d32bbf29d5bbf5b7f8.js
+https://dashboard.ebanx.com/users/oauth?provider=okta
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/assets/jquery_require-0c96389efb76ed078b3591b032decf005c7a09a910714f8d910a85736dc3cff0.js
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/packs/js/antibot-a049f2e365f5c54069c5.js
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/packs/js/tailwind-ccac65507211c4070b35.js
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/assets/hotjar-8eefd1ded93d6aad09d887e86ed631f095ca21e42e4b9475d6d96f2d6b7f89ff.js
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/assets/antibot_token-e3399dadf5141858bcc54b97a9dd4a2e221703431730a77e90435ecafdd562ce.js
+[url] - [code-200] - https://cdn-everest-cross-border.ebanx.com/assets/self_service-d2c8975df571d91f90a05985da2a200e0b31a564a77f1d35f00c19f951b318cc.js
+https://dashboard.ebanx.com/

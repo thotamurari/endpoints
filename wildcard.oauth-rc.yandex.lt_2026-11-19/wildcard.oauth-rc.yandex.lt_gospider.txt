@@ -1,0 +1,15 @@
+https://wildcard.oauth-rc.yandex.lt/authorize%20
+https://wildcard.oauth-rc.yandex.lt/token%20
+https://wildcard.oauth-rc.yandex.lt/client
+https://wildcard.oauth-rc.yandex.lt/verification_code%20
+https://passport-rc.yandex.lt/pwl-yandex?retpath=https%3A%2F%2Fwildcard.oauth-rc.yandex.lt%2F&noreturn=1&origin=oauth&cause=auth&process_uuid=86442cd3-a29a-416f-9d78-a1f853bd8c25
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom-and-polyfills.min.js
+[url] - [code-200] - https://yastatic.net/s3/frontend/jslibs/jquery/3.7.1/jquery-3.7.1.min.js
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom-and-polyfills.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/oauth/v1.81.1/js/error.client.react.ru.js
+https://passport-rc.yandex.lt/pwl-yandex?retpath=https%3A%2F%2Fwildcard.oauth-rc.yandex.lt%2Fclient%2Fnew%2Fid&noreturn=1&origin=oauth&cause=auth&process_uuid=e5b22965-90bd-4147-a0ae-8af087d01af6
+[url] - [code-200] - https://yastatic.net/s3/passport-static/oauth/v1.81.1/js/error.client.ru.js
+https://passport-rc.yandex.lt/pwl-yandex?retpath=https%3A%2F%2Fwildcard.oauth-rc.yandex.lt%2F&noreturn=1&origin=oauth&cause=auth&process_uuid=42d74af6-5ae0-4e26-857e-0b1d98da847b
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/18fcab8bdf2b3fcf0607.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/baccf8521ce8e88b31b6.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/b6ee347d5475b76d3c2a.js

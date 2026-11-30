@@ -1,0 +1,17 @@
+https://gov.uniswap.org/
+https://gov.uniswap.org/admin/
+https://gov.uniswap.org/auth/
+https://gov.uniswap.org/assets/js/browser-update*.js
+https://gov.uniswap.org/email/
+https://gov.uniswap.org/session
+https://gov.uniswap.org/user-api-key
+https://gov.uniswap.org/*?api_key*
+https://gov.uniswap.org/*?*api_key*
+https://gov.uniswap.org/badges
+https://gov.uniswap.org/my
+https://gov.uniswap.org/search
+https://gov.uniswap.org/tag/*/l
+https://gov.uniswap.org/g
+https://gov.uniswap.org/t/*/*.rss
+https://gov.uniswap.org/c/*.rss
+https://gov.uniswap.org

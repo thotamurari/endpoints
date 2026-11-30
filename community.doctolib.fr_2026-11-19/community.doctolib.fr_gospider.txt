@@ -1,0 +1,52 @@
+https://community.doctolib.fr/
+https://community.doctolib.fr/admin/
+https://community.doctolib.fr/auth/
+https://community.doctolib.fr/assets/js/browser-update*.js
+https://community.doctolib.fr/email/
+https://community.doctolib.fr/session
+https://community.doctolib.fr/user-api-key
+https://community.doctolib.fr/*?api_key*
+https://community.doctolib.fr/*?*api_key*
+https://community.doctolib.fr/badges
+https://community.doctolib.fr/my
+https://community.doctolib.fr/search
+https://community.doctolib.fr/tag/*/l
+https://community.doctolib.fr/g
+https://community.doctolib.fr/t/*/*.rss
+https://community.doctolib.fr/c/*.rss
+https://community.doctolib.fr
+[url] - [code-200] - https://europe1.discourse-cdn.com/doctolib/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://europe1.discourse-cdn.com/doctolib/assets/br/browser-update-91688f13.js
+https://community.doctolib.fr/opensearch.xml
+https://community.doctolib.fr/latest.md
+https://community.doctolib.fr/manifest.webmanifest
+[url] - [code-200] - https://europe1.discourse-cdn.com/doctolib/assets/br/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/e97408dd8859de2730656ce6d5012c2e1c8ce045.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/078e44d5b00cd29b1fc825f170d61310d83665c5.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/c41a7ff1ea1a9a6f698234219566209e37162fb5.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/c5ef2f918d4abf9bdedd8cd7d141c71de9551318.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/b1473ef7b962188377c07c871a7e62e07da21d19.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/367a09d165fec4f28e5d838e1ea9db576c0ec205.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/3e0b8e9e46ff1a4728aa3a08567fa2cf12864ecf.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/e628c2b2adf80fcb42a2a57c235b8bb5ce577f31.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/ee5b578e264c1bb62fba6263e607629d907d424f.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/be402162b81fcd680525a6e3b98338549e7cbf81.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/extra-locales/f792b42d6c8e15d360c6df06c18b9ccfd8c67f53/fr/mf.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/3e5ba0b6f3c62600d60f04216821166a2465437d.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/afbbef38ddd674afe8e7e1e5bf3258325b27db5f.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/c8d57ce804b2e561d7e7d377a71ffc5594838d40.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/626b0088c59641d798aabf1b428288fb6a9616fc.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/026aab4f40f1f338876582bf19da3465bae07f71.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/d4a3eeed9c8a1dd2bbce7233b2ec449ac0b6742f.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/06e006e46243612e4e6e6fdd15d6c80ab652315a.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/9cae9a59f7d9c4e8c6f987351f6fde037ad11f97.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://europe1.discourse-cdn.com/doctolib/assets/br/discourse-obyiexgk.digested.js
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/0721ae31dc101af29c50b62c88e78aa49d22da39.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/extra-locales/4f77fbd157556f97e0790d11550c6bd48c953295/fr/overrides.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/588207e3fce2c67807d38e822569b338aa762db1.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/39b0e4f121e3f8cb6dca611119c03d55b4f95b1a.js?__ws=community.doctolib.fr
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/theme-javascripts/8f6ea383c14b1ba1dca31241df99199098066d45.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/63b61bbfd970ff1b147fe3ef3cb7b535a7bfd05f.js?__ws=community.doctolib.fr
+https://dub1.discourse-cdn.com/doctolib/theme-javascripts/482173a263312163559fe28c187ea323812329c3.js?__ws=community.doctolib.fr
+
+[url] - [code-200] - https://dub1.discourse-cdn.com/doctolib/extra-locales/ccc9b201cb94d4371feb4ecfd2bc17ac6bd22283/fr/main.js

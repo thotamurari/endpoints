@@ -1,0 +1,45 @@
+https://cms.cmmiinstitute.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/authy-form-helpers/2.3/form.authy.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/authy-form-helpers/2.3/form.authy.js
+[url] - [code-200] - https://cmmiwebstorage.blob.core.windows.net/design/bundle.2.1.11.js
+[url] - [code-200] - https://cms.cmmiinstitute.com/main.c633075f17cf1b9fb989.js
+[url] - [code-200] - https://cms.cmmiinstitute.com/657.10c5afe2944b75ec6fbb.js
+
+https://cms.cmmiinstitute.com/admin/courses/billing
+https://cms.cmmiinstitute.com/admin/import/errors/
+https://cms.cmmiinstitute.com/admin/courses/:courseId/students/create
+https://cms.cmmiinstitute.com/admin/courses/dashboard
+https://cms.cmmiinstitute.com/students/enrollment/:token
+https://cms.cmmiinstitute.com/admin/courses
+https://cms.cmmiinstitute.com/Instructor/Partner
+https://cms.cmmiinstitute.com/admin/students/search
+https://cms.cmmiinstitute.com/admin/courses/create/:courseId
+https://cms.cmmiinstitute.com/student
+https://cms.cmmiinstitute.com/admin/students/completeStudentPrerequisites
+https://cms.cmmiinstitute.com/admin/billing/course-types
+https://cms.cmmiinstitute.com/student/courses/
+https://cms.cmmiinstitute.com/admin/courses/:courseId/edit
+https://cms.cmmiinstitute.com/instructor/courses/:courseId/edit
+https://cms.cmmiinstitute.com/admin/courses/:courseId/students/upload
+https://cms.cmmiinstitute.com/api/saml/logout
+https://cms.cmmiinstitute.com/admin
+https://cms.cmmiinstitute.com/student/courses/dashboard
+https://cms.cmmiinstitute.com/admin/courses/
+https://cms.cmmiinstitute.com/instructor/courses/dashboard
+https://cms.cmmiinstitute.com/instructor/courses/:courseId/students/upload
+https://cms.cmmiinstitute.com/instructor/courses/create
+https://cms.cmmiinstitute.com/admin/courses/create
+https://cms.cmmiinstitute.com/admin/courses/:courseId/students/add
+https://cms.cmmiinstitute.com/admin/courses/errors
+https://cms.cmmiinstitute.com/instructor/students/search
+https://cms.cmmiinstitute.com/students/preferredCultureCode
+https://cms.cmmiinstitute.com/instructor/courses/:courseId/students/create
+https://cms.cmmiinstitute.com/instructor
+https://cms.cmmiinstitute.com/api/saml/login
+https://cms.cmmiinstitute.com/student/courses
+https://cms.cmmiinstitute.com/instructor/courses/create/:courseId
+https://cms.cmmiinstitute.com/instructor/courses/student-search
+https://cms.cmmiinstitute.com/admin/courses/student-search
+https://cms.cmmiinstitute.com/instructor/courses
+https://cms.cmmiinstitute.com/
+https://cms.cmmiinstitute.com/?

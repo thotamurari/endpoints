@@ -1,0 +1,16 @@
+https://eurekanetwork.atlassian.net/
+https://eurekanetwork.atlassian.net/wiki/
+https://eurekanetwork.atlassian.net/sr/
+https://eurekanetwork.atlassian.net/si/
+https://eurekanetwork.atlassian.net/charts
+https://eurekanetwork.atlassian.net/secure/ConfigureReport.jspa
+https://eurekanetwork.atlassian.net/secure/ConfigureReport!default.jspa
+https://eurekanetwork.atlassian.net/secure/admin/
+https://eurekanetwork.atlassian.net/l/cx/
+https://eurekanetwork.atlassian.net/login
+https://eurekanetwork.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F5999efdd-0253-401d-8995-c7310f0cf757%26continue%3Dhttps%253A%252F%252Feurekanetwork.atlassian.net&application=jira&orgId=8777cdbb-2480-123b-6778-a5032d2ad585
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F5999efdd-0253-401d-8995-c7310f0cf757%26continue%3Dhttps%253A%252F%252Feurekanetwork.atlassian.net%252F&application=jira&orgId=8777cdbb-2480-123b-6778-a5032d2ad585
+https://id.atlassian.com/logout?continue=https%3A%2F%2Feurekanetwork.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F5999efdd-0253-401d-8995-c7310f0cf757%26continue%3Dhttps%253A%252F%252Feurekanetwork.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=8777cdbb-2480-123b-6778-a5032d2ad585
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F5999efdd-0253-401d-8995-c7310f0cf757%26continue%3Dhttps%253A%252F%252Feurekanetwork.atlassian.net%252Fwiki%252F&application=confluence&orgId=8777cdbb-2480-123b-6778-a5032d2ad585

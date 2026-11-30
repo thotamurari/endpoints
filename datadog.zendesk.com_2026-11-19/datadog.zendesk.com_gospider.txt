@@ -1,0 +1,101 @@
+https://datadog.zendesk.com/children
+https://datadog.zendesk.com/groups
+https://datadog.zendesk.com/organizations
+https://datadog.zendesk.com/requests
+https://datadog.zendesk.com/registration
+https://datadog.zendesk.com/plans
+https://datadog.zendesk.com/accounts
+https://datadog.zendesk.com/account
+https://datadog.zendesk.com/proxy
+https://datadog.zendesk.com/rules
+https://datadog.zendesk.com/tags
+https://datadog.zendesk.com/ticket_fields
+https://datadog.zendesk.com/reports
+https://datadog.zendesk.com/search
+https://datadog.zendesk.com/slas
+https://datadog.zendesk.com/integrations
+https://datadog.zendesk.com/users
+https://datadog.zendesk.com/suspended_tickets
+https://datadog.zendesk.com/events
+https://datadog.zendesk.com/console
+https://datadog.zendesk.com/requests/*/satisfaction/
+https://datadog.zendesk.com/hc/activity
+https://datadog.zendesk.com/hc/change_language/
+https://datadog.zendesk.com/hc/communities/public/topics/*?*filter=
+https://datadog.zendesk.com/hc/communities/public/questions$
+https://datadog.zendesk.com/hc/communities/public/questions?*filter=
+https://datadog.zendesk.com/hc/communities/public/questions/unanswered
+https://datadog.zendesk.com/hc/*/signin
+https://datadog.zendesk.com/hc/requests/
+https://datadog.zendesk.com/hc/*/requests/
+https://datadog.zendesk.com/hc/*/requests/new
+https://datadog.zendesk.com/hc/*/search
+https://datadog.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://datadog.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://datadog.zendesk.com/access/normal
+https://datadog.zendesk.com/access/sso_bypass
+https://datadog.zendesk.com/access/unauthenticated
+https://datadog.zendesk.com/theming
+https://datadog.zendesk.com/knowledge
+https://datadog.zendesk.com/access/
+https://datadog.zendesk.com/auth/
+https://datadog.zendesk.com/cdn-cgi/
+https://datadog.zendesk.com/tickets
+https://datadog.zendesk.com
+https://help.datadoghq.com/auth/v3/signin?return_to=https%3A%2F%2Fdatadog.zendesk.com%2Fusers&role=end_user
+https://datadog.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdatadog.zendesk.com&auth_origin=284865%2Cfalse%2Ctrue&brand_id=284865&locale=1&return_to=https%3A%2F%2Fdatadog.zendesk.com%2F&theme=hc
+https://datadog.zendesk.com/agent/admin/ticket_fields
+https://help.datadoghq.com/auth/v3/signin?return_to=https%3A%2F%2Fdatadog.zendesk.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://help.datadoghq.com/auth/v3/signin?return_to=https%3A%2F%2Fdatadog.zendesk.com%2Frules&role=end_user
+https://datadog.zendesk.com/hc/favicon
+https://help.datadoghq.com/auth/v3/signin?return_to=https%3A%2F%2Fdatadog.zendesk.com%2Forganizations&role=end_user
+https://help.datadoghq.com/auth/v3/signin?brand_id=284865&return_to=https%3A%2F%2Fdatadog.zendesk.com%2Ftheming&role=end_user
+https://help.datadoghq.com/auth/v3/signin?return_to=https%3A%2F%2Fdatadog.zendesk.com%2Ftags&role=end_user
+https://datadog.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://datadog.zendesk.com/reports%26brand_id%3D284865%26idpid%3DC0147pk0i%26SAMLRequest%3DfZFPT8JAEMXvfIrN3rftViywoSUNxIQEjQH14G3cjtK4f3Bni%252BinN1ZJMFGv%250AM%252B/lzfzedHawhu0xUOtdyWWS8Vk1mBJYs1N1F7dujS8dUmQHaxypflHyLjjl%250AgVpSDiySilpt6suVypNM7YKPXnvDTyz/O4AIQ2y942y5KPmnIYiRljjKm0YM%250AQY/FEPJMgISxyOBhXEBxNpHFhLMlUYdLRxFcLHme5YWQUsjJTTZS57ka5vec%250A3R2/y5OMs/oYNveOOothg2Hfarxdr0q%252BjXFHKk0biND4p%252BQdXYP0nGhvU9Aa%250AidLP63jVE1J9eqh%252BUU/TU8E3zyuwuFxce9PqN1Yb41/nASFiyWPokLMLHyzE%250Av1nJRPaTthGPvVShhdbUTROQiKfVV%252BrP4qrBBw%253D%253D%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://datadog.zendesk.com/reports%26brand_id%3D284865%26idpid%3DC0147pk0i%26SAMLRequest%3DfZFPT8JAEMXvfIrN3rftViywoSUNxIQEjQH14G3cjtK4f3Bni%252BinN1ZJMFGv%250AM%252B/lzfzedHawhu0xUOtdyWWS8Vk1mBJYs1N1F7dujS8dUmQHaxypflHyLjjl%250AgVpSDiySilpt6suVypNM7YKPXnvDTyz/O4AIQ2y942y5KPmnIYiRljjKm0YM%250AQY/FEPJMgISxyOBhXEBxNpHFhLMlUYdLRxFcLHme5YWQUsjJTTZS57ka5vec%250A3R2/y5OMs/oYNveOOothg2Hfarxdr0q%252BjXFHKk0biND4p%252BQdXYP0nGhvU9Aa%250AidLP63jVE1J9eqh%252BUU/TU8E3zyuwuFxce9PqN1Yb41/nASFiyWPokLMLHyzE%250Av1nJRPaTthGPvVShhdbUTROQiKfVV%252BrP4qrBBw%253D%253D%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1240774491:1795074762655272
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://datadog.zendesk.com/tickets%26brand_id%3D284865%26idpid%3DC0147pk0i%26SAMLRequest%3DfZFbTwIxEIXf%252BRVN37uXcnMbdskGYkKCxoD64FtpB9nYC3a6iP56wyoJJurr%250AzDk5M9%252BZTI/WkAMEbLwraZ5kdFr1Jiit2Yu6jTu3gtcWMJKjNQ5FtyhpG5zw%250AEhsUTlpAEZVY1zdLwZNM7IOPXnlDLyz/OyQihNh4R8liXtKTIbD%252B%252BGrTl1Ky%250AzZZv2UAVQ1ZAplnR16OiKEZysOGULBBbWDiM0sWS8oyPWJ6zvLjPxmLIxYA/%250AUfJ4/o4nGSX1OWzmHbYWwhrCoVHwsFqWdBfjHkWaahml9s/JBzgN%252BJIob1Op%250AFCCmp%252Bto1RESXXqoflFP0kvBN89baWExv/OmUe%252BkNsa/zQLICCWNoQVKrn2w%250AMv7NKk/ybtJotu2kAqxsTK11AESaVl%252BpP4urep8%253D%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://datadog.zendesk.com/tickets%26brand_id%3D284865%26idpid%3DC0147pk0i%26SAMLRequest%3DfZFbTwIxEIXf%252BRVN37uXcnMbdskGYkKCxoD64FtpB9nYC3a6iP56wyoJJurr%250AzDk5M9%252BZTI/WkAMEbLwraZ5kdFr1Jiit2Yu6jTu3gtcWMJKjNQ5FtyhpG5zw%250AEhsUTlpAEZVY1zdLwZNM7IOPXnlDLyz/OyQihNh4R8liXtKTIbD%252B%252BGrTl1Ky%250AzZZv2UAVQ1ZAplnR16OiKEZysOGULBBbWDiM0sWS8oyPWJ6zvLjPxmLIxYA/%250AUfJ4/o4nGSX1OWzmHbYWwhrCoVHwsFqWdBfjHkWaahml9s/JBzgN%252BJIob1Op%250AFCCmp%252Bto1RESXXqoflFP0kvBN89baWExv/OmUe%252BkNsa/zQLICCWNoQVKrn2w%250AMv7NKk/ybtJotu2kAqxsTK11AESaVl%252BpP4urep8%253D%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1375984262:1795074762675193
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://datadog.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://datadog.zendesk.com/_error
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://datadog.zendesk.com/mfa/manage
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://datadog.zendesk.com/error
+https://datadog.zendesk.com/mfa/setup
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://datadog.zendesk.com/signin
+https://datadog.zendesk.com/password/set
+https://datadog.zendesk.com/tsv
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://datadog.zendesk.com/password/reset
+https://datadog.zendesk.com/register
+https://datadog.zendesk.com/mfa/required
+https://datadog.zendesk.com/sso_bypass
+https://datadog.zendesk.com/application/json
+https://datadog.zendesk.com/_app
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://datadog.zendesk.com/password/forgot
+https://datadog.zendesk.com/mfa
+https://datadog.zendesk.com/auth/v3/_next/
+https://datadog.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://datadog.zendesk.com/access/token
+https://datadog.zendesk.com/static/chunks/
+[url] - [code-200] - https://help.datadoghq.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://datadog.zendesk.com%26brand_id%3D284865%26idpid%3DC0147pk0i%26SAMLRequest%3DfZHNTsMwEITvfYrIdydxaCixmlRRK6RIBaEWOHBz7C2N8E/xOqXw9KiBSkUC%250Arrszmt1vprOD0dEePHbOloTFKZlVoykKo3e87sPWruC1BwzRwWiLfFiUpPeW%250AO4EdcisMIA%252BSr%252BubJc/ilO%252B8C046Tc4s/zsEIvjQOUuiZlGSo8FTUVwxNRE5%250AzVvG6Fi0E1qoTUsvWilVKsdX47wgUYPYQ2MxCBtKkqXZJWWMsuI%252BnfA84zl7%250AItHj6bssTklUn8LmzmJvwK/B7zsJD6tlSbYh7JAniRJBKPccf4BVgC%252BxdCYR%250AUgJicryOVAMhPqT76hf1NDkXfPO8FQaaxZ3TnXyPaq3d29yDCFCS4Hsg0bXz%250ARoS/WbGYDZNO0c0g5WBEp2ulPCCSpPpK/VlcNfoE%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://datadog.zendesk.com%26brand_id%3D284865%26idpid%3DC0147pk0i%26SAMLRequest%3DfZHNTsMwEITvfYrIdydxaCixmlRRK6RIBaEWOHBz7C2N8E/xOqXw9KiBSkUC%250Arrszmt1vprOD0dEePHbOloTFKZlVoykKo3e87sPWruC1BwzRwWiLfFiUpPeW%250AO4EdcisMIA%252BSr%252BubJc/ilO%252B8C046Tc4s/zsEIvjQOUuiZlGSo8FTUVwxNRE5%250AzVvG6Fi0E1qoTUsvWilVKsdX47wgUYPYQ2MxCBtKkqXZJWWMsuI%252BnfA84zl7%250AItHj6bssTklUn8LmzmJvwK/B7zsJD6tlSbYh7JAniRJBKPccf4BVgC%252BxdCYR%250AUgJicryOVAMhPqT76hf1NDkXfPO8FQaaxZ3TnXyPaq3d29yDCFCS4Hsg0bXz%250ARoS/WbGYDZNO0c0g5WBEp2ulPCCSpPpK/VlcNfoE%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-969823622:1795074773160501

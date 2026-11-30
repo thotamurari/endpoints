@@ -1,0 +1,38 @@
+https://developers.swiggy.com
+https://developers.swiggy.com/_next/static/chunks/webpack-086113fa366852a9.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/layout-bfdf5ac8b37f27dc.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/2213-b99d01613d48f5b0.js
+
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/9115-49e02cc655777fbe.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/1663-7a366da014e0bed6.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/main-app-ab655342a516ef85.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/c7879cf7-d98f5cbae54136f5.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/5331-a1d63ef141c10280.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/page-c2a71edb1974c291.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/9085-1611d2626905c237.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/201-0d8b26256f714940.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/6976-94e4fb6bce7614db.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/8707-94bdd7a25187cfe4.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/5158-2b6ff5a6ca21e590.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://developers.swiggy.com/api/auth/me
+https://developers.swiggy.com/api/public-config
+https://developers.swiggy.com/login
+https://developers.swiggy.com/_next/image
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/(auth)/login/page-92c7cae3d99aa448.js
+https://developers.swiggy.com/api/v1/subcategories
+https://developers.swiggy.com/admin/category-management
+https://developers.swiggy.com/support
+https://developers.swiggy.com/admin/api-management
+https://developers.swiggy.com/admin/mock-server
+https://developers.swiggy.com/api/v1/categories
+https://developers.swiggy.com/categories
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/support/page-bff0ec12697b714e.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/admin/category-management/page-f83cf81590bceda4.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/admin/api-management/page-9dda9631f94655b1.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/admin/mock-server/page-c6936a130e7968cb.js
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/app/categories/page-ceb87a011e015d54.js
+https://developers.swiggy.com/
+[url] - [code-200] - https://developers.swiggy.com/_next/static/chunks/5364-639eb395397cc0d1.js
+https://developers.swiggy.com/_next/
+https://developers.swiggy.com/api/v1/mock-servers?limit=1000

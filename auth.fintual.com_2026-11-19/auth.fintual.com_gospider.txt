@@ -1,0 +1,18 @@
+https://auth.fintual.com
+[url] - [code-200] - https://auth.fintual.com/assets/index-CQlJBMPK.js
+https://auth.fintual.com/assets/fintual-ui-EIHzPz5p.js
+https://auth.fintual.com/assets/react-vendor-labSKdyf.js
+
+https://auth.fintual.com/authorize-challenge
+https://auth.fintual.com/sign-in
+https://auth.fintual.com/application/x-www-form-urlencoded
+[url] - [code-200] - https://auth.fintual.com/fintual-ui-EIHzPz5p.js
+[url] - [code-200] - https://auth.fintual.com/react-vendor-labSKdyf.js
+https://auth.fintual.com/sign-up/verification_code
+https://auth.fintual.com/authorize/passkey-sign-in
+https://auth.fintual.com/sign-up/alias
+https://auth.fintual.com/sign-up/email
+https://auth.fintual.com/assets/application/x-www-form-urlencoded
+https://auth.fintual.com/authorize/sign-in
+https://auth.fintual.com/sign-up/password
+https://auth.fintual.com/authorize/step-up

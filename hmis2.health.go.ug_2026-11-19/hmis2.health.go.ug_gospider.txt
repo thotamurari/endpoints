@@ -1,0 +1,6 @@
+https://hmis2.health.go.ug/dhis-web-commons/security/login.action
+[url] - [code-200] - https://hmis2.health.go.ug/dhis-web-commons/security/login.js
+https://hmis2.health.go.ug/api/files/style/external
+
+[url] - [code-200] - https://hmis2.health.go.ug/dhis-web-commons/javascripts/jQuery/jquery.min.js
+https://hmis2.health.go.ug/dhis-web-commons/security/loginStrings.action?keyApplication=Y&loc=

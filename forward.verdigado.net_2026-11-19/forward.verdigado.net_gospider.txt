@@ -1,0 +1,27 @@
+https://forward.verdigado.net
+https://forward.verdigado.net/postmaster.html
+https://forward.verdigado.net/admin
+https://forward.verdigado.net/admin/users/login.php
+[url] - [code-200] - https://forward.verdigado.net/public/js/redirect-domain.js
+
+https://forward.verdigado.net/mail/
+https://forward.verdigado.net/domains.txt
+https://forward.verdigado.net/index.html
+https://forward.verdigado.net/admin/users/main.php
+https://forward.verdigado.net/admin/users/password-recover.php
+[url] - [code-200] - https://forward.verdigado.net/admin/css/bootstrap-3.4.1-dist/js/bootstrap.min.js
+[url] - [code-200] - https://forward.verdigado.net/admin/css/bootstrap-3.4.1-dist/js/bootstrap-datetimepicker.min.js
+[url] - [code-200] - https://forward.verdigado.net/admin/jquery-3.7.0.min.js
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/program/js/common.js?s=1794220749
+[url] - [code-200] - https://forward.verdigado.net/admin/css/bootstrap-3.4.1-dist/js/bootstrap.js
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/skins/elastic/ui.min.js?s=1794220749
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/skins/elastic/deps/bootstrap.bundle.min.js?s=1794220755
+[url] - [code-200] - https://forward.verdigado.net/admin/css/bootstrap-3.4.1-dist/js/moment-with-locales.min.js
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/plugins/jqueryui/js/i18n/datepicker-de.js?s=1794220749
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/program/js/jquery.min.js?s=1794220753
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/skins/elastic/ui.js?s=1794220749
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/program/js/common.min.js?s=1794220749
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/program/js/app.min.js?s=1794220749
+https://forward.verdigado.net/mail/?_task=login&_action=oauth
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/program/js/app.js?s=1794220749
+[url] - [code-200] - https://forward.verdigado.net/mail/static.php/plugins/jqueryui/js/jquery-ui.min.js?s=1794220749

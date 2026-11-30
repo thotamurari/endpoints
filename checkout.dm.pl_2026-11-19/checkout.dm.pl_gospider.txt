@@ -1,0 +1,26 @@
+https://checkout.dm.pl
+https://checkout.dm.pl/callback
+https://checkout.dm.pl/logout
+https://checkout.dm.pl/
+[url] - [code-200] - https://assets.dm.de/composing/2026.1118.4589/js/composing-dm.min.js
+[url] - [code-200] - https://checkout.dm.pl/scripts/head.js
+[url] - [code-200] - https://assets.dm.de/om/consent-ui/2026.914.214/js/consent-ui.min.js
+[url] - [code-200] - https://assets.dm.de/retail-media/0.20261104.43025/js/retail-media-checkout.min.js
+[url] - [code-200] - https://checkout.dm.pl/scripts/main.js
+[url] - [code-200] - https://assets.dm.de/web-performance/2026.1104.4273/js/web-performance.min.js
+
+[url] - [code-200] - https://assets.dm.de/storefinder/2026.1117.138987/storePersistence.min.js
+[url] - [code-200] - https://assets.dm.de/content-ui/1.2282.0/content-basic.min.js
+[url] - [code-200] - https://assets.dm.de/storefinder/2026.1117.138987/storefinderInitializer.min.js
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?render=6LfqJy0sAAAAAP_XsW1Oo9ZQIPPa6V8R3F_7sQqg
+[url] - [code-200] - https://assets.dm.de/design-system/16.4.0/design-system_dm.min.js
+[url] - [code-200] - https://assets.dm.de/design-system/16.4.0/design-system_globals.min.js
+[url] - [code-200] - https://assets.dm.de/om/api/2026.1118.8900/om-api.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-api.min.js
+[url] - [code-200] - https://assets.dm.de/product/2026.1117.1085/product-checkout.min.js
+[url] - [code-200] - https://geowidget.inpost.pl/inpost-geowidget.js
+[url] - [code-200] - https://assets.dm.de/js-libraries/2026.1115.4485/js/libraries-dm.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-callback.min.js
+[url] - [code-200] - https://checkout.dm.pl/service-worker.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-logout.min.js
+[url] - [code-200] - https://assets.dm.de/checkoutnext/2026.1118.45389/checkoutNext.js

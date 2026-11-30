@@ -1,0 +1,124 @@
+https://calcite.zendesk.com/children
+https://calcite.zendesk.com/groups
+https://calcite.zendesk.com/organizations
+https://calcite.zendesk.com/requests
+https://calcite.zendesk.com/registration
+https://calcite.zendesk.com/plans
+https://calcite.zendesk.com/accounts
+https://calcite.zendesk.com/account
+https://calcite.zendesk.com/proxy
+https://calcite.zendesk.com/rules
+https://calcite.zendesk.com/tags
+https://calcite.zendesk.com/ticket_fields
+https://calcite.zendesk.com/reports
+https://calcite.zendesk.com/search
+https://calcite.zendesk.com/slas
+https://calcite.zendesk.com/integrations
+https://calcite.zendesk.com/users
+https://calcite.zendesk.com/suspended_tickets
+https://calcite.zendesk.com/events
+https://calcite.zendesk.com/console
+https://calcite.zendesk.com/requests/*/satisfaction/
+https://calcite.zendesk.com/hc/activity
+https://calcite.zendesk.com/hc/change_language/
+https://calcite.zendesk.com/hc/communities/public/topics/*?*filter=
+https://calcite.zendesk.com/hc/communities/public/questions$
+https://calcite.zendesk.com/hc/communities/public/questions?*filter=
+https://calcite.zendesk.com/hc/communities/public/questions/unanswered
+https://calcite.zendesk.com/hc/*/signin
+https://calcite.zendesk.com/hc/requests/
+https://calcite.zendesk.com/hc/*/requests/
+https://calcite.zendesk.com/hc/*/requests/new
+https://calcite.zendesk.com/hc/*/search
+https://calcite.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://calcite.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://calcite.zendesk.com/access/normal
+https://calcite.zendesk.com/access/sso_bypass
+https://calcite.zendesk.com/access/unauthenticated
+https://calcite.zendesk.com/theming
+https://calcite.zendesk.com/knowledge
+https://calcite.zendesk.com/access/
+https://calcite.zendesk.com/auth/
+https://calcite.zendesk.com/cdn-cgi/
+https://calcite.zendesk.com/tickets
+https://calcite.zendesk.com
+https://calcite.zendesk.com/agent/admin/ticket_fields
+https://calcite.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcalcite.zendesk.com&auth_origin=360007178673%2Cfalse%2Ctrue&brand_id=360007178673&locale=1&return_to=https%3A%2F%2Fcalcite.zendesk.com%2F&theme=hc
+https://idmsac.apple.com/IDMSWebAuth/SAMLLogin?CertVersion=v2026A&RelayState=https%3A%2F%2Fcalcite.zendesk.com%2Ftickets&brand_id=360007178673&SAMLRequest=fZFPT8JAEMXvfIrN3rfdLi3ChpY0EBMSNAbUg7d1O4TG%2FYM7W0Q%2FvaFKgge5%0Azrxf3sx709nRGnKAgK13Jc0STmfVYIrKmr2su7hza3jvACM5WuNQ9ouSdsFJ%0Ar7BF6ZQFlFHLTX23kiLhch989NobeoFcJxQihNh6R8lyUdITENiNEM14lBds%0APCk4y3mu2QQawbIhF8PmdZvDllOyROxg6TAqF0squBixLGPZ5JEXUowlL14o%0AeT5%2FJxJOSX02m3uHnYWwgXBoNTytVyXdxbhHmaZaGd1GSL7ANYBvifY2VVoD%0AYnq6jlZ9QrJ3D9UVappeCn9zvVcWlosHb1r9SWpj%2FMc8gIpQ0hg6oOTWB6vi%0A%2F5llSdZP2oZte6kEq1pTN00ARJpWP65%2FC6wG3w%3D%3D%0A
+https://calcite.zendesk.com/hc/favicon
+https://idmsac.apple.com/IDMSWebAuth/SAMLLogin?CertVersion=v2026A&RelayState=https%3A%2F%2Fcalcite.zendesk.com%2Freports&brand_id=360007178673&SAMLRequest=fZFLb8IwEITv%2FArLdydxRKBYJCgCVYpEq4o%2BDr05ziKs%2BkG9DqX99RVpkeih%0AXHfn0%2BzOzBdHa8gBAmrvSsqTjC6q0RylNXtR93HnNvDeA0ZytMahGBYl7YMT%0AXqJG4aQFFFGJx%2FpuLfIkE%2Fvgo1fe0AvkOiERIUTtHSXNqqQnILDtRGazVs5Y%0A0bYdG%2FOiYzPeFqxQUz4Zj9WUS05Jg9hD4zBKF0uaZ%2FmEcc747CkrRH4jsuKV%0Akpfzd3mSUVKfzZbeYW8hPEI4aAXPm3VJdzHuUaSpkkbpCMkXuA7wLVHeplIp%0AQExP19FqSEgM7qG6Qs3TS%2BFvrvfSQrN68EarT1Ib4z%2BWAWSEksbQAyW3PlgZ%0A%2F8%2BMJ3yY6I5tB6kAK7Wpuy4AIk2rH9e%2FBVajbw%3D%3D%0A
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://static.zdassets.com/auth/4c5ed517b4440c31232f791bf88ce05cefa76719/v2/host-without-iframe.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/asyncStylesheets.js
+https://calcite.zendesk.com/hc
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/spin/spin.js
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/acplugin/acClient.min.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://calcite.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/Appjavascripts/FDC/dcutil_2_2.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/acplugin/signin_boot.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/acplugin/acplugin.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/acplugin/acpluginOnLoad.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/fdc.js
+[url] - [code-200] - https://idmsac.apple.com/IDMSWebAuth/static/22Oct2026/views/static/js/spin/spin_boot.js
+https://calcite.zendesk.com/_error
+https://calcite.zendesk.com/mfa/manage
+https://calcite.zendesk.com/signin
+https://calcite.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://calcite.zendesk.com/_app
+https://calcite.zendesk.com/mfa/required
+https://calcite.zendesk.com/mfa
+https://calcite.zendesk.com/auth/v3/_next/
+https://calcite.zendesk.com/error
+https://calcite.zendesk.com/access/token
+https://calcite.zendesk.com/application/json
+https://calcite.zendesk.com/password/forgot
+https://calcite.zendesk.com/mfa/setup
+https://calcite.zendesk.com/password/set
+https://calcite.zendesk.com/tsv
+https://calcite.zendesk.com/sso_bypass
+https://calcite.zendesk.com/password/reset
+https://calcite.zendesk.com/register
+https://calcite.zendesk.com/static/chunks/
+https://calcite.zendesk.com/
+https://calcite.zendesk.com/a/i
+https://calcite.zendesk.com/a/b
+https://calcite.zendesk.com/text/partytown
+https://calcite.zendesk.com/auth/v3/_next/image
+https://calcite.zendesk.com/404
+https://calcite.zendesk.com/text/css
+https://calcite.zendesk.com/YY/MM/DD
+https://calcite.zendesk.com/_document
+https://calcite.zendesk.com/#?
+https://calcite.zendesk.com/api/
+https://calcite.zendesk.com/api
+https://calcite.zendesk.com/YYYY/MM/DD
+https://calcite.zendesk.com/index/
+https://calcite.zendesk.com/text/plain
+https://calcite.zendesk.com/_next/data/
+https://calcite.zendesk.com/:path*
+https://calcite.zendesk.com/_next/image
+https://calcite.zendesk.com/image/webp
+https://calcite.zendesk.com/_not-found
+https://calcite.zendesk.com/next/router
+https://calcite.zendesk.com/_next/
+https://calcite.zendesk.com/index
+https://calcite.zendesk.com/_next/development/request-insights
+https://calcite.zendesk.com/fantasy-land/filter
+https://calcite.zendesk.com/500
+https://calcite.zendesk.com/i18next/PATH_KEY
+https://calcite.zendesk.com/_next
+https://calcite.zendesk.com/public/locales
+https://calcite.zendesk.com/_global-error
+https://calcite.zendesk.com/fantasy-land/equals
+https://calcite.zendesk.com/fantasy-land/reduce
+https://calcite.zendesk.com/fantasy-land/map

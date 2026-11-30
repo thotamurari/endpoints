@@ -1,0 +1,15 @@
+https://badges.parchment.com/api/version
+https://badges.parchment.com/badgebook/
+https://badges.parchment.com/lti/dynamic-registration/
+https://badges.parchment.com/auth/login
+https://badges.parchment.com/auth/forgot-password
+https://badges.parchment.com/auth/signup
+https://badges.parchment.com/public/
+https://badges.parchment.com
+[url] - [code-200] - https://badges.parchment.com/runtime.6cbd6a13f435c37d.js
+https://badges.parchment.com/
+[url] - [code-200] - https://badges.parchment.com/polyfills.aa01d0c4693ae676.js
+https://badges.parchment.com/metadata/manifest.json
+[url] - [code-200] - https://badges.parchment.com/unsupported-browser-warning.js
+[url] - [code-200] - https://badges.parchment.com/main.c62c0448814ce9c3.js
+

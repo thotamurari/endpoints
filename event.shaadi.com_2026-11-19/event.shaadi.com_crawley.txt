@@ -1,0 +1,9 @@
+https://event.shaadi.com/static/favicon.ico
+https://event.shaadi.com/build/bundle.css
+https://event.shaadi.com/build/bundle.js
+https://event.shaadi.com/static/bg-on-phone-for-male.svg
+https://event.shaadi.com/static/bg-on-phone-for-male-lg.svg
+https://event.shaadi.com/static/bg-on-phone-for-female.svg
+https://event.shaadi.com/static/bg-on-phone-for-female-lg.svg
+http://www.w3.org/2000/svg
+crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported

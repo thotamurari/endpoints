@@ -1,0 +1,14 @@
+https://contact.scaleway.com/
+https://contact.scaleway.com/?*un=*&pw=*
+https://contact.scaleway.com/?*pw=*&un=*
+https://contact.scaleway.com/secur/frontdoor.jsp?*sid=*
+https://contact.scaleway.com/secur/contentDoor?*sid=*
+https://contact.scaleway.com/secur/myDomainDoor?*sid=*
+https://contact.scaleway.com/secur/LoginInterstitial.apexp
+https://contact.scaleway.com/secur/login_portal.jsp?*pw=*
+https://contact.scaleway.com/sserv/login.jsp?*pw=*
+https://contact.scaleway.com/login.jsp?*pw=*
+https://contact.scaleway.com/login/login.jsp?*pw=*
+https://contact.scaleway.com/secur/login_page.jsp?*pw=*
+https://contact.scaleway.com/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://contact.scaleway.com

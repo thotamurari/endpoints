@@ -1,0 +1,70 @@
+https://careers.snb.ch/applybutton/
+https://careers.snb.ch/talentcommunity/
+https://careers.snb.ch/mobile/talentcommunity/
+https://careers.snb.ch/emailsubscribe/
+https://careers.snb.ch/email/image/
+https://careers.snb.ch/services/
+https://careers.snb.ch/preapply/
+https://careers.snb.ch/error
+https://careers.snb.ch/unsubscribe/
+https://careers.snb.ch/reset/
+https://careers.snb.ch/job/Muehledorf-Informaticienneinformaticien-support-BE-Adresse/1395930433/
+https://careers.snb.ch/job/Ottikon-%28Gossau%29-Ing%C3%A9nieur-e-syst%C3%A8me-R%C3%A9seaux-ZH-Adresse/1451819333/
+https://careers.snb.ch/job/Ottikon-%28Gossau%29-Wirtschaftsinformatikerin-Wirtschaftsinformatiker-ZH-Adresse/1454822633/
+https://careers.snb.ch/job/Ottikon-%28Gossau%29-Junior-System-Engineer-ZH-Adresse/1403805133/
+https://careers.snb.ch/job/Ottikon-%28Gossau%29-Ing%C3%A9nieur-e-syst%C3%A8me-junior-ZH-Adresse/1403805233/
+https://careers.snb.ch/job/Muehledorf-InformatikerinInformatiker-im-Support-Bereich-BE-Adresse/1395930333/
+https://careers.snb.ch/job/Ottikon-%28Gossau%29-Informaticienneinformaticien-de-gestion-ZH-Adresse/1454822733/
+https://careers.snb.ch/job/Muehledorf-Responsable-Circulation-du-num%C3%A9raire-BE-Adresse/1370377533/
+https://careers.snb.ch/job/Muehledorf-MitarbeiterinMitarbeiter-Logistik-Kasse-West-BE-Adresse/1448393333/
+https://careers.snb.ch/job/Muehledorf-Collaborateur%28trice%29-logistique-Caisse-Ouest-BE-Adresse/1448393233/
+https://careers.snb.ch/job/Ottikon-%28Gossau%29-System-Engineer-Netzwerk-ZH-Adresse/1451819233/
+https://careers.snb.ch/job/Muehledorf-LeiterinLeiter-Analyse-und-Weiterentwicklung-Bargeldmarkt-BE-Adresse/1370377433/
+https://careers.snb.ch
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/j2w.fallbacks.js
+
+https://careers.snb.ch/?locale=de_DE
+[url] - [code-200] - https://careers.snb.ch/platform/js/localized/strings_de_DE.js?h=2fd162d1
+https://careers.snb.ch/?locale=fr_FR
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.cookiemanager.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/bootstrap/3.4.8_NES/js/bootstrap.js
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.user.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/js/search/search.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.employee.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.tc.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.cookiemanagershared.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/j2w.bootstrap.collapse.js
+[url] - [code-200] - https://careers.snb.ch/platform/bootstrap/3.4.8_NES/js/lib/dompurify/purify.min.js
+[url] - [code-200] - https://careers.snb.ch/js/override.js?locale=de_DE&i=584923099
+[url] - [code-200] - https://careers.snb.ch/platform/csb/js/accessible.slick.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/js/override.js?locale=de_DE&i=1716321676
+[url] - [code-200] - https://careers.snb.ch/platform/js/jquery/jquery.placeholder.2.0.7.min.js
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.core.min.js?h=2fd162d1
+[url] - [code-200] - https://careers.snb.ch/platform/js/jquery/jquery.lightbox_me.js
+https://careers.snb.ch/content/Spontanbewerbungen/?locale=de_DE
+[url] - [code-200] - https://careers.snb.ch/js/override.js?locale=de_DE&i=1163651945
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/j2w.bootstrap.dropdown.js
+[url] - [code-200] - https://careers.snb.ch/js/override.js?locale=de_DE&i=123097192
+[url] - [code-200] - https://careers.snb.ch/platform/bootstrap/3.4.8_NES/js/bootstrap.min.js
+[url] - [code-200] - https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js
+[url] - [code-200] - https://careers.snb.ch/platform/js/j2w/min/j2w.agent.min.js?h=2fd162d1
+https://careers.snb.ch/search/
+https://careers.snb.ch/emailsubscribe/?locale=fr_FR
+https://careers.snb.ch/applybutton/?locale=fr_FR
+[url] - [code-200] - https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js
+https://careers.snb.ch/error?locale=en_US
+https://careers.snb.ch/emailsubscribe/?locale=de_DE
+[url] - [code-200] - https://careers.snb.ch/errorpage/?errortype=404
+[url] - [code-200] - https://careers.snb.ch/platform/js/jquery/js.cookie-2.2.1.min.js
+https://careers.snb.ch/applybutton/?locale=de_DE
+https://careers.snb.ch/unsubscribe/?locale=en_US
+https://careers.snb.ch/unsubscribe/?locale=de_DE
+https://careers.snb.ch/emailsubscribe/?locale=en_US
+https://careers.snb.ch/services/samlIdp/rmkIntiatedLogout
+https://careers.snb.ch/
+https://careers.snb.ch/content/Agenturen/?locale=de_DE
+https://careers.snb.ch/errorpage/?errortype=404
+https://careers.snb.ch/unsubscribe/?locale=fr_FR
+https://careers.snb.ch/content/Job-Mail/?locale=de_DE
+https://careers.snb.ch/error?locale=fr_FR
+https://careers.snb.ch/error?locale=de_DE

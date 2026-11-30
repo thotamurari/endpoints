@@ -1,0 +1,16 @@
+https://cenveo.atlassian.net/
+https://cenveo.atlassian.net/wiki/
+https://cenveo.atlassian.net/sr/
+https://cenveo.atlassian.net/si/
+https://cenveo.atlassian.net/charts
+https://cenveo.atlassian.net/secure/ConfigureReport.jspa
+https://cenveo.atlassian.net/secure/ConfigureReport!default.jspa
+https://cenveo.atlassian.net/secure/admin/
+https://cenveo.atlassian.net/l/cx/
+https://cenveo.atlassian.net/login
+https://cenveo.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcenveo.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Ffa4dd625-fdfe-4444-bab9-838dae572db3%26continue%3Dhttps%253A%252F%252Fcenveo.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=2373996c-9d78-4dc4-9a57-c3d742c5ac3b
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Ffa4dd625-fdfe-4444-bab9-838dae572db3%26continue%3Dhttps%253A%252F%252Fcenveo.atlassian.net&application=jira&orgId=2373996c-9d78-4dc4-9a57-c3d742c5ac3b
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Ffa4dd625-fdfe-4444-bab9-838dae572db3%26continue%3Dhttps%253A%252F%252Fcenveo.atlassian.net%252Fwiki%252F&application=confluence&orgId=2373996c-9d78-4dc4-9a57-c3d742c5ac3b
+https://cenveo.atlassian.net/jira/projects

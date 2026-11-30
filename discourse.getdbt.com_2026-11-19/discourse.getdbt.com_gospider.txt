@@ -1,0 +1,33 @@
+https://discourse.getdbt.com/
+https://discourse.getdbt.com/admin/
+https://discourse.getdbt.com/auth/
+https://discourse.getdbt.com/assets/js/browser-update*.js
+https://discourse.getdbt.com/email/
+https://discourse.getdbt.com/session
+https://discourse.getdbt.com/user-api-key
+https://discourse.getdbt.com/*?api_key*
+https://discourse.getdbt.com/*?*api_key*
+https://discourse.getdbt.com/badges
+https://discourse.getdbt.com/my
+https://discourse.getdbt.com/search
+https://discourse.getdbt.com/tag/*/l
+https://discourse.getdbt.com/g
+https://discourse.getdbt.com/t/*/*.rss
+https://discourse.getdbt.com/c/*.rss
+https://discourse.getdbt.com
+https://discourse.getdbt.com/latest.md
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/js/google-tag-manager-bcfc67c4.js
+[url] - [code-200] - https://discourse.getdbt.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://sea2.discourse-cdn.com/flex020/extra-locales/579b9f9f3035ff0e7bfc30655775bd2f474fc6ff/en/overrides.js?__ws=discourse.getdbt.com
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/flex020/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=discourse.getdbt.com
+https://discourse.getdbt.com/manifest.webmanifest
+https://discourse.getdbt.com/opensearch.xml
+https://sea2.discourse-cdn.com/flex020/theme-javascripts/9028855b084da754b226427b22f9905f1160b33b.js?__ws=discourse.getdbt.com
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/flex020/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+
+https://discourse.getdbt.com/u/
+[url] - [code-200] - https://us1.discourse-cdn.com/flex020/assets/js/discourse-b5l4rtm2.digested.js
+https://discourse.getdbt.com/u

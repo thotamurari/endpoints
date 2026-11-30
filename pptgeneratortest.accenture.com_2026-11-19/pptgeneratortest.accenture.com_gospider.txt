@@ -1,0 +1,13 @@
+https://pptgeneratortest.accenture.com
+https://pptgeneratortest.accenture.com/portal
+[url] - [code-200] - https://pptgeneratortest.accenture.com/polyfills.94e2e2ab84b3c4bd.js
+[url] - [code-200] - https://pptgeneratortest.accenture.com/runtime.45b3e439305f509a.js
+[url] - [code-200] - https://pptgeneratortest.accenture.com/assets/toolkit/scripts/toolkit.js
+[url] - [code-200] - https://pptgeneratortest.accenture.com/scripts.8e6ab761a340fef6.js
+[url] - [code-200] - https://pptgeneratortest.accenture.com/main.3f1e9e1c0301dabe.js
+
+https://pptgeneratortest.accenture.com/text/plain
+https://pptgeneratortest.accenture.com/text/xml
+https://pptgeneratortest.accenture.com/application/x-www-form-urlencoded
+https://pptgeneratortest.accenture.com/application/json
+https://pptgeneratortest.accenture.com/text/html

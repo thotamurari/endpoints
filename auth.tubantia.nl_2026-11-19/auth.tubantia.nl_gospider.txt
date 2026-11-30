@@ -1,0 +1,23 @@
+https://auth.tubantia.nl/register/submitRegistration*
+https://auth.tubantia.nl/home/register*
+https://auth.tubantia.nl/register
+https://auth.tubantia.nl/member
+https://auth.tubantia.nl/member/*
+https://auth.tubantia.nl/admin
+https://auth.tubantia.nl/admin/*
+https://auth.tubantia.nl/consumer
+https://auth.tubantia.nl/consumer/*
+https://auth.tubantia.nl/publisher
+https://auth.tubantia.nl/publisher/*
+https://auth.tubantia.nl/id/api/v1/identity/userinfo
+https://auth.tubantia.nl
+[url] - [code-200] - https://auth.tubantia.nl/js/bootstrap-modern.min.js
+https://auth.tubantia.nl/manifest.json
+[url] - [code-200] - https://auth.tubantia.nl/js/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://auth.tubantia.nl/js/jquery/jquery-3.6.0.js
+[url] - [code-200] - https://auth.tubantia.nl/js/mother-modern-2.0.js?v=17.34.2
+[url] - [code-200] - https://auth.tubantia.nl/js/jquery-postmessage.min.js
+[url] - [code-200] - https://auth.tubantia.nl/js/captcha-utils.js
+
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=
+https://auth.tubantia.nl/js/ZeroClipboard.swf

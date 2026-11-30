@@ -1,0 +1,56 @@
+https://tectum.io/calendar/action*
+https://tectum.io/events/action*
+https://tectum.io/*.css
+https://tectum.io/*.js
+https://tectum.io/*?
+https://tectum.io/main-page-new/
+https://tectum.io/main-page-new
+https://tectum.io/main-page-test/
+https://tectum.io/test/
+https://tectum.io
+https://tectum.io/xmlrpc.php?rsd
+https://tectum.io/xmlrpc.php
+https://tectum.io/wp-content/themes/tectum_theme/assets/img/favicon/site.webmanifest
+http://wallet.tectum.io/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.js
+[url] - [code-200] - https://tectum.io/wp-content/themes/tectum_theme/js/blogajax.js?ver=1789588242
+https://tectum.io/softnote-wallet-app/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/keen-slider@6.8.5/keen-slider.js
+[url] - [code-200] - https://cdn.gtranslate.net/widgets/latest/dwf.js?ver=7.1.5
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+https://explorer.tectum.io/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.js
+
+https://explorer.tectum.io
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/assets/js/smooth_scroll.js?ver=2.0.84
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/keen-slider@6.8.5/keen-slider.min.js
+https://tectum.io/tectum-blog/
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.min.js?ver=2.2.1
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.min.js?ver=1.9.2
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.84-1780672360
+[url] - [code-200] - https://tectum.io/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.js
+[url] - [code-200] - https://tectum.io/wp-content/themes/tectum_theme/js/forms.js?ver=1789588242
+[url] - [code-200] - https://tectum.io/wp-content/plugins/add-to-any/addtoany.min.js?ver=1.1
+[url] - [code-200] - https://tectum.io/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js
+https://wallet.tectum.io/en/dashboard?show=wc-b
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.js?ver=1.9.2
+[url] - [code-200] - https://tectum.io/wp-content/plugins/email-subscribers/lite/public/js/email-subscribers-public.js?ver=5.9.25
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/assets/js/smooth_scroll.min.js?ver=2.0.84
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/assets/js/front.js?ver=2.0.84-1780672360
+[url] - [code-200] - https://tectum.io/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.js?ver=2.2.1
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://tectum.io/wp-content/themes/tectum_theme/js/custom.js?ver=1789588242
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.js
+https://explorer.tectum.io/manifest.json
+https://tectum.io/
+https://tectum.io/tectum-blockchain-white-paper/
+[url] - [code-200] - https://explorer.tectum.io/assets/index-CpFFL0XN.js
+https://tectum.io/wp-json/
+https://tectum.io/about/
+https://tectum.io/wallet/
+https://tectum.io/tectum-light-node/
+https://tectum.io/tectum-cash-token/
+https://tectum.io/tectum-token/
+https://tectum.io/tectum-blockchain/

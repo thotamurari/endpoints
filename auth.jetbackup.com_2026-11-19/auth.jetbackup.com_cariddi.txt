@@ -1,0 +1,5 @@
+https://auth.jetbackup.com/robots.txt
+https://auth.jetbackup.com/sitemap.xml
+https://auth.jetbackup.com/
+[ xml ] https://auth.jetbackup.com/sitemap.xml matched!
+[ txt ] https://auth.jetbackup.com/robots.txt matched!

@@ -1,0 +1,10 @@
+https://aai-changemgmtapi.yourepo.com/
+https://aai-changemgmtapi.yourepo.com/.well-known/
+https://aai-changemgmtapi.yourepo.com/Release
+https://aai-changemgmtapi.yourepo.com/cgi-bin
+https://aai-changemgmtapi.yourepo.com/payment_endpoint
+https://aai-changemgmtapi.yourepo.com/*.inc$
+https://aai-changemgmtapi.yourepo.com/*.cgi
+https://aai-changemgmtapi.yourepo.com/*.bz2$
+https://aai-changemgmtapi.yourepo.com/*.deb$
+https://aai-changemgmtapi.yourepo.com

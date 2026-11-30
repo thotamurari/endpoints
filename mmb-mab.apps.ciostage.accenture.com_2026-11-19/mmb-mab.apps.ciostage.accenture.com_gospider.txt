@@ -1,0 +1,7 @@
+https://mmb-mab.apps.ciostage.accenture.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bluebird/3.7.2/bluebird.min.js
+[url] - [code-200] - https://statics.teams.cdn.office.net/sdk/v1.10.0/js/MicrosoftTeams.js
+[url] - [code-200] - https://alcdn.msftauth.net/lib/1.4.2/js/msal.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bluebird/3.7.2/bluebird.js
+[url] - [code-200] - https://statics.teams.cdn.office.net/sdk/v1.10.0/js/MicrosoftTeams.min.js
+[url] - [code-200] - https://alcdn.msftauth.net/lib/1.4.2/js/msal.min.js

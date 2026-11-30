@@ -1,0 +1,70 @@
+https://guns.zendesk.com/children
+https://guns.zendesk.com/groups
+https://guns.zendesk.com/organizations
+https://guns.zendesk.com/requests
+https://guns.zendesk.com/registration
+https://guns.zendesk.com/plans
+https://guns.zendesk.com/accounts
+https://guns.zendesk.com/account
+https://guns.zendesk.com/proxy
+https://guns.zendesk.com/rules
+https://guns.zendesk.com/tags
+https://guns.zendesk.com/ticket_fields
+https://guns.zendesk.com/reports
+https://guns.zendesk.com/search
+https://guns.zendesk.com/slas
+https://guns.zendesk.com/integrations
+https://guns.zendesk.com/users
+https://guns.zendesk.com/suspended_tickets
+https://guns.zendesk.com/events
+https://guns.zendesk.com/console
+https://guns.zendesk.com/requests/*/satisfaction/
+https://guns.zendesk.com/hc/activity
+https://guns.zendesk.com/hc/change_language/
+https://guns.zendesk.com/hc/communities/public/topics/*?*filter=
+https://guns.zendesk.com/hc/communities/public/questions$
+https://guns.zendesk.com/hc/communities/public/questions?*filter=
+https://guns.zendesk.com/hc/communities/public/questions/unanswered
+https://guns.zendesk.com/hc/*/signin
+https://guns.zendesk.com/hc/requests/
+https://guns.zendesk.com/hc/*/requests/
+https://guns.zendesk.com/hc/*/requests/new
+https://guns.zendesk.com/hc/*/search
+https://guns.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://guns.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://guns.zendesk.com/access/normal
+https://guns.zendesk.com/access/sso_bypass
+https://guns.zendesk.com/access/unauthenticated
+https://guns.zendesk.com/theming
+https://guns.zendesk.com/knowledge
+https://guns.zendesk.com/access/
+https://guns.zendesk.com/auth/
+https://guns.zendesk.com/cdn-cgi/
+https://guns.zendesk.com/tickets
+https://guns.zendesk.com
+https://guns.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fguns.zendesk.com%2Fsuspended_tickets&role=end_user
+https://guns.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fguns.zendesk.com%2Forganizations&role=end_user
+https://guns.zendesk.com/auth/v3/signin?brand_id=360000051953&return_to=https%3A%2F%2Fguns.zendesk.com%2Ftheming&role=end_user
+https://guns.zendesk.com/auth/v3/signin?role=end_user
+https://guns.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fguns.zendesk.com%2Ftags&role=end_user
+https://guns.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fguns.zendesk.com&auth_origin=360000051953%2Cfalse%2Ctrue&brand_id=360000051953&locale=1&return_to=https%3A%2F%2Fguns.zendesk.com%2F&theme=hc
+https://guns.zendesk.com/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://guns.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fguns.zendesk.com%2Frules&role=end_user
+https://guns.zendesk.com/hc
+https://guns.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fguns.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://guns.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://guns.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://guns.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://guns.zendesk.com/auth/v3/_next/

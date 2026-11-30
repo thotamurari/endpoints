@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/a84d1ea4-463e-440e-b502-4fbef1c1e535/oauth2/v2.0/authorize?scope=openid%20profile%20offline_access&response_type=code&redirect_uri=https%3A%2F%2Fmy.bsi-software.com%2Fe%2Fl%2Fhome%2Fauth&state=fbb1f4b73c&code_challenge_method=S256&nonce=R_Pm4-rSeKV6YVFIwPAU2o5CAVz8tQbyUfqEC_AecCY&client_id=23349143-0b66-499c-96d4-b6c9291dbe4e&code_challenge=8O5Dkx_lAPIObUQlO1HaThymKbZAJFz4v18PggXUc2E&response_mode=query
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

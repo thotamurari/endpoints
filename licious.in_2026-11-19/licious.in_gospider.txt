@@ -1,0 +1,44 @@
+https://licious.in/api/*
+https://licious.in/checkout?view=*
+https://licious.in/profile?view=*
+https://licious.in/myrewards/*
+https://licious.in/orders/*
+https://licious.in/review-ratings/*
+https://licious.in/order-history
+https://licious.in/tempblog
+https://www.licious.in:443/
+https://www.licious.in:443/profile?view=*
+https://www.licious.in:443/review-ratings/*
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-2e7ea141-7ac3f63ef313f227.js
+https://www.licious.in:443/_next/static/chunks/webpack-22ac8d94717e2c07.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-26976a17-eca4c157af9078e9.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-3e126d66-700b2b3191967c97.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-1f389510-dd586ba612d82469.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-dbb7f0e6-1de3607f1c6920c4.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-4c2e2999-358a89822fa97a25.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-89545983-b4e7a584d7d3250a.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-e3786338-f0b590118b39e163.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-017397ff-ea58db5029d7576b.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-cbd62044-c25cc49c222eeee5.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-827ff2ca-d3cecfe7d0a48f9d.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-5e3f8126-331487497dd6df27.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-1d54e4e8-650aaa1dd66b2e6e.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-aacc2dbb-30c08ce62fed0baf.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-415f3169-d53796ea70783061.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-419b7fcd-c12e725c01e5a347.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-c5c6856a-2660e1faa026cac9.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-2c345851-afa7c6c550859556.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-86789006-b8e7b9f09aa64b6c.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-a161703b-419ad187d1f533ac.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-b3d41abc-5f6cc51ae4445f37.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-8e8eaf0f-35721ea2fc65a47e.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-67546b01-359234501e8e61fd.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-fa3b980b-279c6e2940124789.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-fefad938-6ff58ed59593450c.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-fa70753b-4ac6c44565092637.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-0fbe0e3f-30cd012cddc40a9b.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-bc050c32-0cc4125f83b42d91.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-7f507b04-ec42f435035fa2ad.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-fa891bfe-3ba60fb78baedf5a.js
+[url] - [code-200] - https://www.licious.in:443/_next/static/chunks/commons-0d0741b2-6fae3cadddbdd07f.js

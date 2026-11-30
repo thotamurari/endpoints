@@ -1,0 +1,1 @@
+https://b2cgpprod.b2clogin.com/b2cgpprod.onmicrosoft.com/b2c_1a_gp_signin_oidc/oauth2/v2.0/authorize?response_type=code&client_id=2f540860-61c8-4350-a09e-f92caa34a19b&scope=offline_access%20openid%202f540860-61c8-4350-a09e-f92caa34a19b&nonce=N6afec8c253b65&response_mode=form_post&state=FSzX6ix5MDhFGSK&redirect_uri=https%3A%2F%2Fedu.accenture.com%2Fauth%2Foidc%2F

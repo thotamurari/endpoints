@@ -1,0 +1,37 @@
+https://support.runonflux.io/
+https://support.runonflux.io/support/search
+https://support.runonflux.io/support/tickets/
+https://support.runonflux.io/support/login
+https://support.runonflux.io/support/login-verification
+https://support.runonflux.io/login/normal/
+https://support.runonflux.io/helpdesk/attachments
+https://support.runonflux.io/helpdesk/
+https://support.runonflux.io/public/tickets/
+https://support.runonflux.io/*/hit$
+https://support.runonflux.io/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://support.runonflux.io/support/solutions
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/integrations.js
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/locales/en.js
+https://support.runonflux.io/support/tickets/new
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/nonce.js
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/marketplace.js
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/head.js
+https://support.runonflux.io/support/solutions/151000128245
+https://support.runonflux.io/support/solutions/151000218423
+https://support.runonflux.io/support/solutions/151000075105
+
+https://support.runonflux.io/support/search/solutions
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/bottom.js
+https://support.runonflux.io/support/solutions/articles/151000041933-add-fractus-storage-in-proxmox
+https://support.runonflux.io/support/solutions/articles/151000021293-flux-node-network-setup
+https://support.runonflux.io/support/solutions/articles/151000020524-common-flux-node-diagnostic-commands
+https://support.runonflux.io/support/solutions/articles/151000020722-flux-node-install-guides
+https://support.runonflux.io/support/search/solutions?term=
+https://support.runonflux.io/sso/facebook
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+https://runonflux-org.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Frunonflux.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsupport.runonflux.io
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://support.runonflux.io/assets/cdn/portal/scripts/search.js

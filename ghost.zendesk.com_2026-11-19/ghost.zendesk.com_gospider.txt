@@ -1,0 +1,96 @@
+https://ghost.zendesk.com/children
+https://ghost.zendesk.com/groups
+https://ghost.zendesk.com/organizations
+https://ghost.zendesk.com/requests
+https://ghost.zendesk.com/registration
+https://ghost.zendesk.com/plans
+https://ghost.zendesk.com/accounts
+https://ghost.zendesk.com/account
+https://ghost.zendesk.com/proxy
+https://ghost.zendesk.com/rules
+https://ghost.zendesk.com/tags
+https://ghost.zendesk.com/ticket_fields
+https://ghost.zendesk.com/reports
+https://ghost.zendesk.com/search
+https://ghost.zendesk.com/slas
+https://ghost.zendesk.com/integrations
+https://ghost.zendesk.com/users
+https://ghost.zendesk.com/suspended_tickets
+https://ghost.zendesk.com/events
+https://ghost.zendesk.com/console
+https://ghost.zendesk.com/requests/*/satisfaction/
+https://ghost.zendesk.com/hc/activity
+https://ghost.zendesk.com/hc/change_language/
+https://ghost.zendesk.com/hc/communities/public/topics/*?*filter=
+https://ghost.zendesk.com/hc/communities/public/questions$
+https://ghost.zendesk.com/hc/communities/public/questions?*filter=
+https://ghost.zendesk.com/hc/communities/public/questions/unanswered
+https://ghost.zendesk.com/hc/*/signin
+https://ghost.zendesk.com/hc/requests/
+https://ghost.zendesk.com/hc/*/requests/
+https://ghost.zendesk.com/hc/*/requests/new
+https://ghost.zendesk.com/hc/*/search
+https://ghost.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://ghost.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://ghost.zendesk.com/access/normal
+https://ghost.zendesk.com/access/sso_bypass
+https://ghost.zendesk.com/access/unauthenticated
+https://ghost.zendesk.com/theming
+https://ghost.zendesk.com/knowledge
+https://ghost.zendesk.com/access/
+https://ghost.zendesk.com/auth/
+https://ghost.zendesk.com/cdn-cgi/
+https://ghost.zendesk.com/tickets
+https://ghost.zendesk.com
+https://ghost.zendesk.com/agent/admin/ticket_fields
+https://ghost.zendesk.com/auth/v3/signin?role=end_user
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Forganizations&role=end_user
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Fsuspended_tickets&role=end_user
+https://ghost.zendesk.com/auth/v3/signin?brand_id=360000001529&return_to=https%3A%2F%2Fghost.zendesk.com%2Ftheming&role=end_user
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Ftickets&role=agent
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Freports&role=agent
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Frules&role=end_user
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Fusers&role=end_user
+https://help.hawesandcurtis.com/auth/v3/signin?return_to=https%3A%2F%2Fghost.zendesk.com%2Ftags&role=end_user
+https://ghost.zendesk.com/hc/favicon
+https://ghost.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.hawesandcurtis.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://ghost.zendesk.com/access/request_oauth?profile=facebook&brand_id=360000001529
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://ghost.zendesk.com/auth/v3/register?brand_id=360000001529&return_to=null&locale=en-us
+https://ghost.zendesk.com/auth/v3/password/forgot?brand_id=360000001529&return_to=null&locale=en-us
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://ghost.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://ghost.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://ghost.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://ghost.zendesk.com/api/v2/users/me.json
+https://ghost.zendesk.com/mobile/redirect
+https://ghost.zendesk.com/access/login
+https://ghost.zendesk.com/auth/v3/api/v1/login/magic
+https://ghost.zendesk.com/auth/v3/password/forgot
+https://ghost.zendesk.com/auth/v3/_next/image
+https://ghost.zendesk.com/auth/v3/signin

@@ -1,0 +1,17 @@
+https://community.make.com/
+https://community.make.com/admin/
+https://community.make.com/auth/
+https://community.make.com/assets/js/browser-update*.js
+https://community.make.com/email/
+https://community.make.com/session
+https://community.make.com/user-api-key
+https://community.make.com/*?api_key*
+https://community.make.com/*?*api_key*
+https://community.make.com/badges
+https://community.make.com/my
+https://community.make.com/search
+https://community.make.com/tag/*/l
+https://community.make.com/g
+https://community.make.com/t/*/*.rss
+https://community.make.com/c/*.rss
+https://community.make.com

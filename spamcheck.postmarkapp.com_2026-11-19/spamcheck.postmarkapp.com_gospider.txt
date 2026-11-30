@@ -1,0 +1,13 @@
+https://spamcheck.postmarkapp.com
+[aws-s3] - postmark-asset.s3.amazonaws.com
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.6.3/jquery.js
+[url] - [code-200] - https://spamcheck.postmarkapp.com/javascripts/cufon-yui.js
+https://spamcheck.postmarkapp.com:443/doc/
+[url] - [code-200] - https://spamcheck.postmarkapp.com/javascripts/global.js
+
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.6.3/jquery.min.js
+[url] - [code-200] - https://spamcheck.postmarkapp.com/javascripts/rockwell.font.js
+[url] - [code-200] - https://spamcheck.postmarkapp.com:443/javascripts/cufon-yui.js
+https://spamcheck.postmarkapp.com:443/
+[url] - [code-200] - https://spamcheck.postmarkapp.com:443/javascripts/rockwell.font.js
+[url] - [code-200] - https://spamcheck.postmarkapp.com:443/javascripts/global.js

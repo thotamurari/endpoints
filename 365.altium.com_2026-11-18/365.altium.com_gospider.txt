@@ -1,0 +1,5 @@
+https://365.altium.com/files/
+https://365.altium.com/oauth/
+https://auth.altium.com/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallback%3fauthzId%3dDCF29CDA37D75DFD14ABD847B137E6C4A2D38EBCA659BF35920A0BE2AE7D66E4_1795046241%26client_id%3d04189187-35DF-4C54-8941-A6FAB52CEE9B%26redirect_uri%3dhttps%253a%252f%252f365.altium.com%252faltiumidentity%252foauthcallback
+https://auth.altium.com/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallback%3fauthzId%3dAFE2083DDF0828BC685BF66E2A38D838E1302D91D0B99D36817C17A1E66434CC_1795046242%26client_id%3d04189187-35DF-4C54-8941-A6FAB52CEE9B%26redirect_uri%3dhttps%253a%252f%252f365.altium.com%252faltiumidentity%252foauthcallback
+[url] - [code-200] - https://auth.altium.com/auth-module.js?ver=20261030131706

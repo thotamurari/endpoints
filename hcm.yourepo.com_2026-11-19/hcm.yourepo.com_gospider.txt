@@ -1,0 +1,10 @@
+https://hcm.yourepo.com/
+https://hcm.yourepo.com/.well-known/
+https://hcm.yourepo.com/Release
+https://hcm.yourepo.com/cgi-bin
+https://hcm.yourepo.com/payment_endpoint
+https://hcm.yourepo.com/*.inc$
+https://hcm.yourepo.com/*.cgi
+https://hcm.yourepo.com/*.bz2$
+https://hcm.yourepo.com/*.deb$
+https://hcm.yourepo.com

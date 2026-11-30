@@ -1,0 +1,16 @@
+https://finance.yandex.ru/$
+https://finance.yandex.ru/documents$
+https://finance.yandex.ru/
+https://finance.yandex.ru
+[url] - [code-200] - https://yastatic.net/s3/yandex-fin/ofp/_/static/logger.c6b2467f.js
+[url] - [code-200] - https://yastatic.net/s3/yandex-fin/ofp/_/static/chunks/a733e16f.js
+[url] - [code-200] - https://yastatic.net/s3/yandex-fin/ofp/_/static/chunks/b66c03d4.js
+[url] - [code-200] - https://yastatic.net/s3/yandex-fin/ofp/_/static/main.dbbf1fbe.js
+[url] - [code-200] - https://yastatic.net/s3/yandex-fin/ofp/_/static/rum.e6616498.js
+https://passport.yandex.ru/auth/?retpath=https%3A%2F%2Ffinance.yandex.ru%2Faccount%2Floans%3Famount%3D300000%26term%3D60&origin=ofp&noreturn=1
+https://passport.yandex.ru/auth/?retpath=https%3A%2F%2Ffinance.yandex.ru%2Faccount%2Floans&origin=ofp&noreturn=1
+https://finance.yandex.ru/documents
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/37a525f5d09ac080d687.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/b6ee347d5475b76d3c2a.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/baccf8521ce8e88b31b6.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/166168da3e8e80bb42a4.js

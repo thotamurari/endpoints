@@ -1,0 +1,16 @@
+https://cspanorg.atlassian.net/
+https://cspanorg.atlassian.net/wiki/
+https://cspanorg.atlassian.net/sr/
+https://cspanorg.atlassian.net/si/
+https://cspanorg.atlassian.net/charts
+https://cspanorg.atlassian.net/secure/ConfigureReport.jspa
+https://cspanorg.atlassian.net/secure/ConfigureReport!default.jspa
+https://cspanorg.atlassian.net/secure/admin/
+https://cspanorg.atlassian.net/l/cx/
+https://cspanorg.atlassian.net/login
+https://cspanorg.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F6c02c28f-ada6-4735-9248-de977b50ee1a%26continue%3Dhttps%253A%252F%252Fcspanorg.atlassian.net%252F&application=jira&orgId=77c68462-f3d6-473c-b7a5-7742fd477ddd
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F6c02c28f-ada6-4735-9248-de977b50ee1a%26continue%3Dhttps%253A%252F%252Fcspanorg.atlassian.net%252Fwiki%252F&application=confluence&orgId=77c68462-f3d6-473c-b7a5-7742fd477ddd
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcspanorg.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F6c02c28f-ada6-4735-9248-de977b50ee1a%26continue%3Dhttps%253A%252F%252Fcspanorg.atlassian.net&application=jira&orgId=77c68462-f3d6-473c-b7a5-7742fd477ddd
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F6c02c28f-ada6-4735-9248-de977b50ee1a%26continue%3Dhttps%253A%252F%252Fcspanorg.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=77c68462-f3d6-473c-b7a5-7742fd477ddd

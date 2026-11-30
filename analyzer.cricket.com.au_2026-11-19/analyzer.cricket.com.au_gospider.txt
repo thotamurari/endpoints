@@ -1,0 +1,37 @@
+https://analyzer.cricket.com.au/
+https://analyzer.cricket.com.au/Public/SignIn?ReturnUrl=%2F
+https://analyzer.cricket.com.au/Public/Privacy
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/Public/SignIn.js?v=y0-7Nnvfj_Qf8s1sb-sB0nG1Ou2pCAMXKBtBde18Hb0
+
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Helpers/bootstrap-button-no-conflict-for-jqueryui.js?v=6b3a-a6C6XWDNkhMR6r2M2RBSFOoJeSSDuHy-k4wDZs
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/ajax-setup-anti-forgery-token.js?v=K8rgsL_oRnLq6W8lHFyJSCUgrlD6dKNVAUfu8niNP7w
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/color-mode.js?v=zWaANaEsu6IXEnnQR1IIykrzHPoSiZBvtDesU7rK2bI
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/bootstrap/5.3.8/dist/js/bootstrap.bundle.js?v=5P1JGBOIxI7FBAvT_mb1fCnI5n_NhQKzNUuW7Hq0fMc
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/jquery/4.0.0/dist/jquery.min.js?v=OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/bootstrap/5.3.8/dist/js/bootstrap.bundle.min.js?v=5P1JGBOIxI7FBAvT_mb1fCnI5n_NhQKzNUuW7Hq0fMc
+https://analyzer.cricket.com.au/api/MobileAuthenticationService/ResetWithErrors
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/jquery-ui-touch-punch/0.2.3/jquery.ui.touch-punch.js?v=AAhU14J4Gv8bFupUUcHaPQfvrdNauRHMt-S4UVcaJb0
+https://analyzer.cricket.com.au/Public/SignIn?handler=SignInWithExternalIdentityProvider
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/Public/Privacy.js?v=PPYkD1Nsc1DMZg6zCscod6OIH0RMQ1FDPIDXa8zyRqU
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/jquery-ui/1.14.2/dist/jquery-ui.min.js?v=mblSWfbYzaq_f-4akyMhE6XELCou4jbkgPv-JQPER2M
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/polyfill.js?v=XG0CFS6DKqsYTxQbLk8xbJ45IvL7zIjYcH-tBAk3l1o
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/Logging.js?v=WZnPpC03nnDj7AsgJrrjcO5MwkdRS25r0WSGcUvTMFc
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Pages/devextreme-license.js?v=oWlkNXUm_sJ_shwDMkLaJQ9q7N_nYUC2aKcCUR3Ue7I
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/jquery-ui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js?v=AAhU14J4Gv8bFupUUcHaPQfvrdNauRHMt-S4UVcaJb0
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/jquery-ui/1.14.2/dist/jquery-ui.js?v=mblSWfbYzaq_f-4akyMhE6XELCou4jbkgPv-JQPER2M
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/public-privacy.js?v=Z7fS016DKF39FXe20ldMTGlt24gn2QG0rkIDUZm0Ps8
+https://analyzer.cricket.com.au/Public/SignOut
+https://analyzer.cricket.com.au/api/Fatal/LogError
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Generated/Controllers/legal-agreement-controller.js?v=HYTK3O9NPxe8FYKbPhVs0mtRn2xkMbDt2iap8gXqDD8
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Helpers/fairplay-general.js?v=iWTY8L6D5YJIZX8pud5B1CfpmsKHuCXKyzd4aINQ9d4
+https://analyzer.cricket.com.au/api/LegalAgreement/Get
+[url] - [code-200] - https://analyzer.cricket.com.au/lib/devextreme/26.1.6/dist/js/dx.all.js?v=-4QCnfivhoDihYBQoM0CBjEBOfvpoStpGLkwJcXUboA
+https://analyzer.cricket.com.au/api/LegalAgreement/ExecutePrivacyAction
+https://analyzer.cricket.com.au/application/json
+https://analyzer.cricket.com.au/api/LegalAgreement/Cancel
+[url] - [code-200] - https://analyzer.cricket.com.au/js/Components/Helpers/common-utils.js?v=Sa4z2WNMK9FAstOyF8_9W1brjNOJqOVCf5Po5dRQmZc
+https://analyzer.cricket.com.au/api/LegalAgreement/Accept
+https://analyzer.cricket.com.au/text/html
+https://analyzer.cricket.com.au/application/x-www-form-urlencoded
+https://analyzer.cricket.com.au/text/plain
+https://analyzer.cricket.com.au/text/xml

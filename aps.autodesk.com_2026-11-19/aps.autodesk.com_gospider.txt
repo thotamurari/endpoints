@@ -1,0 +1,77 @@
+https://aps.autodesk.com/core/*.css$
+https://aps.autodesk.com/core/*.css?
+https://aps.autodesk.com/core/*.js$
+https://aps.autodesk.com/core/*.js?
+https://aps.autodesk.com/core/*.gif
+https://aps.autodesk.com/core/*.jpg
+https://aps.autodesk.com/core/*.jpeg
+https://aps.autodesk.com/core/*.png
+https://aps.autodesk.com/core/*.svg
+https://aps.autodesk.com/profiles/*.css$
+https://aps.autodesk.com/profiles/*.css?
+https://aps.autodesk.com/profiles/*.js$
+https://aps.autodesk.com/profiles/*.js?
+https://aps.autodesk.com/profiles/*.gif
+https://aps.autodesk.com/profiles/*.jpg
+https://aps.autodesk.com/profiles/*.jpeg
+https://aps.autodesk.com/profiles/*.png
+https://aps.autodesk.com/profiles/*.svg
+https://aps.autodesk.com/core/
+https://aps.autodesk.com/profiles/
+https://aps.autodesk.com/README.md
+https://aps.autodesk.com/composer/Metapackage/README.txt
+https://aps.autodesk.com/composer/Plugin/ProjectMessage/README.md
+https://aps.autodesk.com/composer/Plugin/Scaffold/README.md
+https://aps.autodesk.com/composer/Plugin/VendorHardening/README.txt
+https://aps.autodesk.com/composer/Template/README.txt
+https://aps.autodesk.com/modules/README.txt
+https://aps.autodesk.com/sites/README.txt
+https://aps.autodesk.com/themes/README.txt
+https://aps.autodesk.com/web.config
+https://aps.autodesk.com/admin/
+https://aps.autodesk.com/comment/reply/
+https://aps.autodesk.com/filter/tips
+https://aps.autodesk.com/node/add/
+https://aps.autodesk.com/search/
+https://aps.autodesk.com/user/register
+https://aps.autodesk.com/user/password
+https://aps.autodesk.com/user/login
+https://aps.autodesk.com/user/logout
+https://aps.autodesk.com/media/oembed
+https://aps.autodesk.com/*/media/oembed
+https://aps.autodesk.com/index.php/admin/
+https://aps.autodesk.com/index.php/comment/reply/
+https://aps.autodesk.com/index.php/filter/tips
+https://aps.autodesk.com/index.php/node/add/
+https://aps.autodesk.com/index.php/search/
+https://aps.autodesk.com/index.php/user/password
+https://aps.autodesk.com/index.php/user/register
+https://aps.autodesk.com/index.php/user/login
+https://aps.autodesk.com/index.php/user/logout
+https://aps.autodesk.com/index.php/media/oembed
+https://aps.autodesk.com/index.php/*/media/oembed
+https://aps.autodesk.com
+https://aps.autodesk.com/
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_bF2yBobvzopaNrXnVWPIjKwX7FOhKJblr3MTTiXXdy4.js?scope=footer&delta=4&language=en&theme=forge&include=eJxdi0EKwzAMBD-Uxk8KIlrHamzJ2Mqhv48hPpQcFoZhh5jdSH-BJqyxmfqyG6Or1AoPf7wmOVIe829forUDwRMKJl8qUcCfSx6x8fiPvlRTqM9kK9ROuIVsO-WXayjmuAGSODst
+https://aps.autodesk.com/llms.txt
+https://aps.autodesk.com/developer/documentation
+[url] - [code-200] - https://swc.autodesk.com/web-aem/marketoForm/marketoForm.js
+[url] - [code-200] - https://aps.autodesk.com/static/scripts/app/documentation_v2.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_O2_Ez9ZIPrgqz-H_7Bp4JRWFjUQl3oWZOLayeGYP9cs.js?scope=footer&delta=2&language=en&theme=forge&include=eJxNjFEKAzEIRC-0mxxpsdVsLFkNagq9fYW20I-BxzDzADEU5FXhC6WZSmx3RXLhOSnqH5fOZx-ZeHhujCramjBKwG2QkU8V5ydtTe2kGp2uHy_hxoT74k9xYLrSfeWFJPwNvzI2Jg
+[url] - [code-200] - https://swc.autodesk.com/pharmacopeia/svg/v0/icons.json
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_GenMfX5xzknEUrxmgYxHQbw07MU4_PBPBDNjfCkH4SM.js?scope=footer&delta=0&language=en&theme=forge&include=eJxdi0EKwzAMBD-Uxk8KIlrHamzJ2Mqhv48hPpQcFoZhh5jdSH-BJqyxmfqyG6Or1AoPf7wmOVIe829forUDwRMKJl8qUcCfSx6x8fiPvlRTqM9kK9ROuIVsO-WXayjmuAGSODst
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_GenMfX5xzknEUrxmgYxHQbw07MU4_PBPBDNjfCkH4SM.js?scope=footer&delta=0&language=en&theme=forge&include=eJxNjFEKAzEIRC-0mxxpsdVsLFkNagq9fYW20I-BxzDzADEU5FXhC6WZSmx3RXLhOSnqH5fOZx-ZeHhujCramjBKwG2QkU8V5ydtTe2kGp2uHy_hxoT74k9xYLrSfeWFJPwNvzI2Jg
+https://aps.autodesk.com/get-help
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_CAYon7fUb22MK-NEblk56Y50mf9mHQI_rcIQBXsSJvM.js?scope=footer&delta=9&language=en&theme=forge&include=eJxdi0EKwzAMBD-Uxk8KIlrHamzJ2Mqhv48hPpQcFoZhh5jdSH-BJqyxmfqyG6Or1AoPf7wmOVIe829forUDwRMKJl8qUcCfSx6x8fiPvlRTqM9kK9ROuIVsO-WXayjmuAGSODst
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.js
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_bF2yBobvzopaNrXnVWPIjKwX7FOhKJblr3MTTiXXdy4.js?scope=footer&delta=4&language=en&theme=forge&include=eJxNjFEKAzEIRC-0mxxpsdVsLFkNagq9fYW20I-BxzDzADEU5FXhC6WZSmx3RXLhOSnqH5fOZx-ZeHhujCramjBKwG2QkU8V5ydtTe2kGp2uHy_hxoT74k9xYLrSfeWFJPwNvzI2Jg
+[url] - [code-200] - https://aps.autodesk.com/static/adskf.common.entry.js
+[url] - [code-200] - https://aps.autodesk.com/sites/default/files/js/js_IltdeqWYrCQ4M8LG-k523_0ZMbMf73jJZ8JF_jv35LA.js?scope=footer&delta=2&language=en&theme=forge&include=eJxdi0EKwzAMBD-Uxk8KIlrHamzJ2Mqhv48hPpQcFoZhh5jdSH-BJqyxmfqyG6Or1AoPf7wmOVIe829forUDwRMKJl8qUcCfSx6x8fiPvlRTqM9kK9ROuIVsO-WXayjmuAGSODst
+https://aps.autodesk.com/hubs
+
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js
+[url] - [code-200] - https://aps.autodesk.com/static/adskf.common.entry.5438a061ec21.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.js
+[url] - [code-200] - https://aps.autodesk.com/static/1.0.0.20261118005956/adskf.runtime.bundle.js

@@ -1,0 +1,6 @@
+https://dev.zemanta.com
+https://dev.zemanta.com/one/api/
+[aws-s3] - //s3.amazonaws.com/one-static.zemanta.com
+[aws-s3] - z1-rest-reports.s3.amazonaws.com
+[url] - [code-200] - https://dev.zemanta.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+

@@ -1,0 +1,8 @@
+https://delivery.api.replicant.com/sitemap.xml
+https://delivery.api.replicant.com/robots.txt
+https://delivery.api.replicant.com/
+https://delivery.api.replicant.com/manifest.json
+[ txt ] https://delivery.api.replicant.com/robots.txt matched!
+[ xml ] https://delivery.api.replicant.com/sitemap.xml matched!
+[ json ] https://delivery.api.replicant.com/manifest.json matched!
+[ IPv4 address ] 026.11.19.1 in https://delivery.api.replicant.com/

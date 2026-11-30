@@ -1,0 +1,7 @@
+https://galliotemplate.webflow.io
+[aws-s3] - //s3.amazonaws.com/webflow-prod-assets
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js
+[url] - [code-200] - https://daks2k3a4ib2z.cloudfront.net/0globals/modernizr-2.7.1.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.js
+[url] - [code-200] - https://daks2k3a4ib2z.cloudfront.net/530e2aa37d58f31d3100015e/js/webflow.57f4ffb2a.js

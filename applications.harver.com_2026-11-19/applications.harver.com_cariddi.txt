@@ -1,0 +1,10 @@
+https://applications.harver.com/robots.txt
+https://applications.harver.com/
+https://applications.harver.com/sitemap.xml
+https://applications.harver.com/application-management-client.js
+https://applications.harver.com/favicon.ico
+https://applications.harver.com/main.js
+[ xml ] https://applications.harver.com/sitemap.xml matched!
+[ txt ] https://applications.harver.com/robots.txt matched!
+[ js ] https://applications.harver.com/application-management-client.js matched!
+[ js ] https://applications.harver.com/main.js matched!

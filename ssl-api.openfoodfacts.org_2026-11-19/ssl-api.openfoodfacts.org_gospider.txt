@@ -1,0 +1,30 @@
+https://ssl-api.openfoodfacts.org/api
+https://ssl-api.openfoodfacts.org/cgi
+https://ssl-api.openfoodfacts.org/facets
+https://ssl-api.openfoodfacts.org/cgi/product_image.pl
+https://ssl-api.openfoodfacts.org/cgi/opensearch.pl
+https://ssl-api.openfoodfacts.org/
+https://ssl-api.openfoodfacts.org
+https://ssl-api.openfoodfacts.org/cgi/manifest.pl
+https://ssl-api.openfoodfacts.org/discover
+https://ssl-api.openfoodfacts.org/open-food-facts-mobile-app?utm_source=off&utm_medium=web&utm_campaign=pro_platform_install_the_app_to_add_products_en
+https://ssl-api.openfoodfacts.org/cgi/product.pl?type=search_or_add&action=display
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+https://ssl-api.openfoodfacts.org/98493
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+https://ssl-api.openfoodfacts.org/contribute
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+https://ssl-api.openfoodfacts.org/cgi/search.pl
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js

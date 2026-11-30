@@ -1,0 +1,115 @@
+https://moscow.mofa.go.ug/
+https://moscow.mofa.go.ug/core/*.css$
+https://moscow.mofa.go.ug/core/*.css?
+https://moscow.mofa.go.ug/core/*.js$
+https://moscow.mofa.go.ug/core/*.js?
+https://moscow.mofa.go.ug/core/*.gif
+https://moscow.mofa.go.ug/core/*.jpg
+https://moscow.mofa.go.ug/core/*.jpeg
+https://moscow.mofa.go.ug/core/*.png
+https://moscow.mofa.go.ug/core/*.svg
+https://moscow.mofa.go.ug/profiles/*.css$
+https://moscow.mofa.go.ug/profiles/*.css?
+https://moscow.mofa.go.ug/profiles/*.js$
+https://moscow.mofa.go.ug/profiles/*.js?
+https://moscow.mofa.go.ug/profiles/*.gif
+https://moscow.mofa.go.ug/profiles/*.jpg
+https://moscow.mofa.go.ug/profiles/*.jpeg
+https://moscow.mofa.go.ug/profiles/*.png
+https://moscow.mofa.go.ug/profiles/*.svg
+https://moscow.mofa.go.ug/core/
+https://moscow.mofa.go.ug/profiles/
+https://moscow.mofa.go.ug/README.md
+https://moscow.mofa.go.ug/composer/Metapackage/README.txt
+https://moscow.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://moscow.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://moscow.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://moscow.mofa.go.ug/composer/Template/README.txt
+https://moscow.mofa.go.ug/modules/README.txt
+https://moscow.mofa.go.ug/sites/README.txt
+https://moscow.mofa.go.ug/themes/README.txt
+https://moscow.mofa.go.ug/web.config
+https://moscow.mofa.go.ug/admin/
+https://moscow.mofa.go.ug/comment/reply/
+https://moscow.mofa.go.ug/filter/tips
+https://moscow.mofa.go.ug/node/add/
+https://moscow.mofa.go.ug/search/
+https://moscow.mofa.go.ug/user/register
+https://moscow.mofa.go.ug/user/password
+https://moscow.mofa.go.ug/user/login
+https://moscow.mofa.go.ug/user/logout
+https://moscow.mofa.go.ug/media/oembed
+https://moscow.mofa.go.ug/*/media/oembed
+https://moscow.mofa.go.ug/index.php/admin/
+https://moscow.mofa.go.ug/index.php/comment/reply/
+https://moscow.mofa.go.ug/index.php/filter/tips
+https://moscow.mofa.go.ug/index.php/node/add/
+https://moscow.mofa.go.ug/index.php/search/
+https://moscow.mofa.go.ug/index.php/user/password
+https://moscow.mofa.go.ug/index.php/user/register
+https://moscow.mofa.go.ug/index.php/user/login
+https://moscow.mofa.go.ug/index.php/user/logout
+https://moscow.mofa.go.ug/index.php/media/oembed
+https://moscow.mofa.go.ug/index.php/*/media/oembed
+https://moscow.mofa.go.ug
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.2.9
+
+[url] - [code-200] - https://moscow.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://moscow.mofa.go.ug/core/misc/drupal.js?v=10.2.9
+https://moscow.mofa.go.ug/index.php/
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js,qv=10.2.9.pagespeed.jm.Ou08sOrADp.js
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/core/misc/drupal.init.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/extlink/js/extlink.js?v=10.2.9
+https://moscow.mofa.go.ug/search/node
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+https://moscow.mofa.go.ug/index.php/search/node
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.js?v=10.2.9
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+https://moscow.mofa.go.ug/services/diplomatic-notes
+https://moscow.mofa.go.ug/mofa
+https://moscow.mofa.go.ug/political-leadership
+https://moscow.mofa.go.ug/basic-page/former-ambassadors-and-heads-mission
+https://moscow.mofa.go.ug/photo-gallery
+https://moscow.mofa.go.ug/opportunities/scholarships
+https://moscow.mofa.go.ug/index.php/article/uganda-celebrates-cultural-achievement-afrofest-moscow-2026
+https://moscow.mofa.go.ug/service/mobilization-diaspora-improving-image-uganda
+https://moscow.mofa.go.ug/opportunities
+https://moscow.mofa.go.ug/basic-page/about-embassy
+https://moscow.mofa.go.ug/node/1
+https://moscow.mofa.go.ug/service/history-and-political-situation
+https://moscow.mofa.go.ug/services/investment-compendium
+[url] - [code-200] - https://moscow.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.2.9

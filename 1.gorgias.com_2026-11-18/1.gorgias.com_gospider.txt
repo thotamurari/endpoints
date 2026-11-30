@@ -1,0 +1,19 @@
+https://1.gorgias.com/
+https://1.gorgias.com/idp/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DAu7RqErCirNQPRJYIw0G&fresh=true
+https://1.gorgias.com/idp/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DBLvnukDmu1OtrDmaXFPh&fresh=true
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://js.sentry-cdn.com/eeeff82944b99c08698bbdfbf225250d.min.js
+https://1.gorgias.com/idp/sso/google/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DAu7RqErCirNQPRJYIw0G
+https://1.gorgias.com/idp/confirm
+https://1.gorgias.com/idp/sso/office/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DBLvnukDmu1OtrDmaXFPh
+[url] - [code-200] - https://gorgias-assets.gorgias.io/static/public/vendor/jquery-3.7.0.min.js
+https://1.gorgias.com/idp/sso/google/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DBLvnukDmu1OtrDmaXFPh
+https://1.gorgias.com/idp/forgot?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DAu7RqErCirNQPRJYIw0G
+https://1.gorgias.com/idp/sso/office/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DAu7RqErCirNQPRJYIw0G
+[url] - [code-200] - https://gorgias-assets.gorgias.io/static/public/vendor/jquery-1.4.1.cookie.min.js
+[url] - [code-200] - https://js.sentry-cdn.com/eeeff82944b99c08698bbdfbf225250d.js
+https://1.gorgias.com/idp/forgot?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252F1.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DBLvnukDmu1OtrDmaXFPh
+https://1.gorgias.com/idp/login
+https://1.gorgias.com/idp/sso/office/login
+https://1.gorgias.com/idp/sso/google/login
+https://1.gorgias.com/idp/forgot

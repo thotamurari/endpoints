@@ -1,0 +1,4 @@
+https://api.emburse.com/static/app/base/
+https://api.emburse.com/*
+https://api.emburse.com/t/
+https://api.emburse.com/transactions/

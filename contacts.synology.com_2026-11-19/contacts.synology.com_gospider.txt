@@ -1,0 +1,37 @@
+https://contacts.synology.com/
+https://contacts.synology.com
+[url] - [code-200] - https://contacts.synology.com/webman/entry/dist/dsm.entry.bundle.js?v=1780907689
+[url] - [code-200] - https://contacts.synology.com/scripts/noise/constants.js?v=1774883074
+[url] - [code-200] - https://contacts.synology.com/scripts/vuex/vuex.js?v=1664290698
+[url] - [code-200] - https://contacts.synology.com/scripts/babel-polyfill/polyfill.js?v=1774883074
+[url] - [code-200] - https://contacts.synology.com/synoSDSjslib/dist/sds.bundle.js?v=1778121282
+[url] - [code-200] - https://contacts.synology.com/webman/login/dist/dsm.login.bundle.js?v=1780907689
+[url] - [code-200] - https://contacts.synology.com/scripts/synocredential.js/synocredential.min.js?v=1773131207
+[url] - [code-200] - https://contacts.synology.com/webman/sds/dist/dsm.common.bundle.js?v=1780907689
+[url] - [code-200] - https://contacts.synology.com/scripts/vue-router/vue-router.js?v=1667901351
+[url] - [code-200] - https://contacts.synology.com/scripts/vue-router/vue-router.min.js?v=1667901351
+[url] - [code-200] - https://contacts.synology.com/scripts/noise/noise-c.js?v=1774883074
+[url] - [code-200] - https://contacts.synology.com/scripts/noise/index.js?v=1774883074
+[url] - [code-200] - https://contacts.synology.com/webman/taskbar/dist/dsm.taskbar.bundle.js?v=1780907689
+[url] - [code-200] - https://contacts.synology.com/scripts/vue/vue.min.js?v=1689132810
+[url] - [code-200] - https://contacts.synology.com/scripts/synowebapi.js/synowebapi.min.js?v=1675322301
+[url] - [code-200] - https://contacts.synology.com/webman/desktop/dist/dsm.desktop.bundle.js?v=1780907689
+[url] - [code-200] - https://contacts.synology.com/webman/sds/dist/dsm.sds.bundle.js?v=1780907689
+[url] - [code-200] - https://contacts.synology.com/webman/unsupported-browsers/dist/bundle.js?v=1780907689
+
+[url] - [code-200] - https://contacts.synology.com/synoSDSjslib/dist/vendor.bundle.js?v=1778121282
+[url] - [code-200] - https://contacts.synology.com/scripts/vuex/vuex.min.js?v=1664290698
+[url] - [code-200] - https://contacts.synology.com/scripts/noise/sodium.js?v=1774883074
+[url] - [code-200] - https://contacts.synology.com/scripts/vue/vue.js?v=1689132810
+[url] - [code-200] - https://contacts.synology.com/scripts/syno-vue-components/syno-vue-components.min.js?v=1775801461
+https://contacts.synology.com/webman/pingpong.cgi?action=cors
+https://contacts.synology.com/scripts/synocredential.js/webapi/entry.cgi?api=SYNO.API.Auth
+https://contacts.synology.com/webapi/entry.cgi?api=SYNO.API.Auth
+https://contacts.synology.com/webman/login/dist/
+https://contacts.synology.com/webman/login/dist/webapi/entry.cgi
+https://contacts.synology.com/webapi/entry.cgi
+https://contacts.synology.com/scripts/synowebapi.js/webapi/auth.cgi
+https://contacts.synology.com/webman/sds/dist/webapi/entry.cgi?api=SYNO.Core.Desktop.Defs&version=1&method=getjs
+https://contacts.synology.com/webapi/auth.cgi
+https://contacts.synology.com/webman/sds/dist/webapi/entry.cgi
+https://contacts.synology.com/webapi/entry.cgi?api=SYNO.Core.Desktop.Defs&version=1&method=getjs

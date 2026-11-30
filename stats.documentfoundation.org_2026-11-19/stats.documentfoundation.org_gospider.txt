@@ -1,0 +1,8 @@
+https://stats.documentfoundation.org/downloads
+[url] - [code-200] - https://stats.documentfoundation.org/js/tdf.js
+[url] - [code-200] - https://stats.documentfoundation.org/js/bootstrap.min.js
+[url] - [code-200] - https://stats.documentfoundation.org/js/Chart.min.js
+[url] - [code-200] - https://stats.documentfoundation.org/js/chartjs-adapter-moment.min.js
+
+[url] - [code-200] - https://stats.documentfoundation.org/js/moment.min.js
+[url] - [code-200] - https://stats.documentfoundation.org/js/jquery.min.js

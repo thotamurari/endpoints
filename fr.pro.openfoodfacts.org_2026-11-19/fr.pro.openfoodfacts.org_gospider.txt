@@ -1,0 +1,57 @@
+https://fr.pro.openfoodfacts.org/api
+https://fr.pro.openfoodfacts.org/cgi
+https://fr.pro.openfoodfacts.org/facets
+https://fr.pro.openfoodfacts.org/cgi/product_image.pl
+https://fr.pro.openfoodfacts.org/cgi/opensearch.pl
+https://fr.pro.openfoodfacts.org/
+https://fr.pro.openfoodfacts.org
+https://fr.pro.openfoodfacts.org/cgi/product.pl?type=search_or_add&action=display
+https://fr.pro.openfoodfacts.org/cgi/manifest.pl
+https://fr.pro.openfoodfacts.org/cgi/top_translators.pl
+https://fr.pro.openfoodfacts.org/presse
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Findex-pro
+https://fr.pro.openfoodfacts.org/cgi/search.pl?graph=1
+https://fr.pro.openfoodfacts.org/qui-sommes-nous
+https://fr.pro.openfoodfacts.org/code-de-conduite
+https://fr.pro.openfoodfacts.org/mentions-legales
+https://fr.pro.openfoodfacts.org/cgi/import_file_upload.pl
+https://fr.pro.openfoodfacts.org/cgi/import_photos_upload.pl
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2F
+https://fr.pro.openfoodfacts.org/cgi/export_products.pl
+https://fr.pro.openfoodfacts.org/index-pro
+https://fr.pro.openfoodfacts.org/privacy
+https://fr.pro.openfoodfacts.org/partenaires
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/jquery.cookie.js
+https://fr.pro.openfoodfacts.org/cgi/search.pl
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/scrollNav.js
+https://fr.pro.openfoodfacts.org/open-food-facts-vision-mission-values-and-programs
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/jquery-ui.js
+https://fr.pro.openfoodfacts.org/cgi/remove_products.pl
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/jquery.js
+https://fr.pro.openfoodfacts.org/conditions-d-utilisation
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/matomo-events.js
+https://fr.pro.openfoodfacts.org/data
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/stikelem.js
+https://fr.pro.openfoodfacts.org/faq
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fcgi%2Ftop_translators.pl
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/dist/papaparse.js
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org
+[url] - [code-200] - https://static.pro.openfoodfacts.org/js/datatables.min.js
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fcode-of-conduct
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Flegal
+https://fr.pro.openfoodfacts.org/donors
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fwho-we-are
+https://fr.pro.openfoodfacts.org/open-food-facts-and-the-nutriscore
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fqui-sommes-nous
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fopen-food-facts-vision-mission-values-and-programs
+https://fr.pro.openfoodfacts.org/follow-open-food-facts
+https://fr.pro.openfoodfacts.org/application-mobile-open-food-facts??
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fterms-of-use
+https://fr.pro.openfoodfacts.org/cgi/oidc_signin.pl?return_url=https%3A%2F%2Ffr.pro.openfoodfacts.org%2Fprivacy

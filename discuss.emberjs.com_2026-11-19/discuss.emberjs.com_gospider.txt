@@ -1,0 +1,36 @@
+https://discuss.emberjs.com/
+https://discuss.emberjs.com/admin/
+https://discuss.emberjs.com/auth/
+https://discuss.emberjs.com/assets/js/browser-update*.js
+https://discuss.emberjs.com/email/
+https://discuss.emberjs.com/session
+https://discuss.emberjs.com/user-api-key
+https://discuss.emberjs.com/*?api_key*
+https://discuss.emberjs.com/*?*api_key*
+https://discuss.emberjs.com/badges
+https://discuss.emberjs.com/my
+https://discuss.emberjs.com/search
+https://discuss.emberjs.com/tag/*/l
+https://discuss.emberjs.com/g
+https://discuss.emberjs.com/t/*/*.rss
+https://discuss.emberjs.com/c/*.rss
+https://discuss.emberjs.com
+https://discuss.emberjs.com/opensearch.xml
+[url] - [code-200] - https://discuss.emberjs.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://discuss.emberjs.com/manifest.webmanifest
+[url] - [code-200] - https://us1.discourse-cdn.com/flex019/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://sea1.discourse-cdn.com/flex019/theme-javascripts/6ecd3667ac3697ca2b987c10ff2939ea61d4e009.js?__ws=discuss.emberjs.com
+https://sea1.discourse-cdn.com/flex019/theme-javascripts/fe1379a1140d9b501fb1a531245c902df653fd34.js?__ws=discuss.emberjs.com
+[url] - [code-200] - https://us1.discourse-cdn.com/flex019/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://us1.discourse-cdn.com/flex019/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://sea1.discourse-cdn.com/flex019/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+[url] - [code-200] - https://sea1.discourse-cdn.com/flex019/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=discuss.emberjs.com
+https://sea1.discourse-cdn.com/flex019/theme-javascripts/a50054b02d18390e8720026d25619b373febc20f.js?__ws=discuss.emberjs.com
+
+https://discuss.emberjs.com/u/
+[url] - [code-200] - https://us1.discourse-cdn.com/flex019/assets/js/discourse-b5l4rtm2.digested.js
+https://discuss.emberjs.com/latest?no_definitions=true&page=1
+https://discuss.emberjs.com/latest.md
+https://discuss.emberjs.com/latest.rss
+https://discuss.emberjs.com/posts.rss
+https://discuss.emberjs.com/u

@@ -1,0 +1,10 @@
+https://forum.intercom.com/*/members/*
+https://forum.intercom.com/*?userid=*
+https://forum.intercom.com/*&userid=*
+https://forum.intercom.com/*?sort=*
+https://forum.intercom.com/*&sort=*
+https://forum.intercom.com/*?search_type=tag*
+https://forum.intercom.com/*&search_type=tag*
+https://forum.intercom.com/*search?q=*
+https://forum.intercom.com/*postid=*
+https://forum.intercom.com

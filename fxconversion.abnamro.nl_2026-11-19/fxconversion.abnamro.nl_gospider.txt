@@ -1,0 +1,15 @@
+https://fxconversion.abnamro.nl
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/index-D4ymONlV.js
+
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/Overview-B0-RshoT.js
+https://fxconversion.abnamro.nl/api/v1/fxtrade/request-quote
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/Summary-Kqf6jVD7.js
+https://fxconversion.abnamro.nl/api/v1/fxtrade/execute-trade
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/NotFound-DZnzs-Va.js
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/useMediaQuery-BHwUvAsG.js
+https://www.abnamro.nl/sso//as/authorization.oauth2?client_id=FXSpotconversion&redirect_uri=https%3A%2F%2Ffxconversion.abnamro.nl%2Fauth%2Fsso&response_type=code&scope=openid%20oidc%3Acustomer%3Amsecuser%3Aattributes%20oidc%3Acustomer%3Amsecusersession%20oidc%3Amsec%3Auserattributes%20oidc%3Acustomer%3Amsecuser%3Atoken&code_challenge=QJCSOIxjA5DL9GQfMWOt7e2Z0DMWxfjoSOXkHXEZToc&code_challenge_method=S256&response_mode=form_post&nonce=639306875389016679.NzZhMmJlYjItN2JjNy00ZmE5LTgxMWItOTBmODFiZmM0NTg4ZjI3Y2ViNGUtNjBkNS00N2M3LWJhZjgtN2U0ZmM3MDNiN2M2&state=CfDJ8O88wHOaGuBOueo-c-OnbLxEDD52ktT2YPcMH3QMsG2cOyK2JCPmiJDj6GTbbv-U0gNbjjgg9H0V4aDeJjVYFpUYBpGRfCu32h3xxUTzFJeI1wjvxksQ0U9nFBcVPi-HDcy-5AuaicY_bEbQBiuz9bRbfAQUDwivC6HT1jr1Utd3G06xEX80wH3aggwh2EBA-pQgsxNZhrrBDbdGdr80aPoTurk_h1TY1xZ_cMh7K5KFTqEfcwWdK-a30sF4cqzGU51NeoXhj-bR6WApcdF0tu8HloxcpuDNkYt2HAeBwiJjEEWjEwHlIRTPCVQKAt8UC2DYQ_4lZo15gMa64P2JHGGyPlvmlomFK80yuf7mSRQRFy2DS37hyaW6RDoyGOkIc-1rcAbV50MMLh2LFwGDjcc&x-client-SKU=ID_NETSTANDARD2_0&x-client-ver=6.10.0.0
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/AccountSelection-BzCAIhMr.js
+https://fxconversion.abnamro.nl/api/v1/fxtrade/calculate-conversion
+https://fxconversion.abnamro.nl/api/v1/fxtrade/allowed-accounts
+[url] - [code-200] - https://fxconversion.abnamro.nl/assets/useRequestQuoteMutation-CBahT5y9.js
+https://www.abnamro.nl/sso//as/authorization.oauth2?client_id=FXSpotconversion&redirect_uri=https%3A%2F%2Ffxconversion.abnamro.nl%2Fauth%2Fsso&response_type=code&scope=openid%20oidc%3Acustomer%3Amsecuser%3Aattributes%20oidc%3Acustomer%3Amsecusersession%20oidc%3Amsec%3Auserattributes%20oidc%3Acustomer%3Amsecuser%3Atoken&code_challenge=LmxdHEPVks9yXj7l2xVaRsEoRRdLvdNeKIp0jfJtUfs&code_challenge_method=S256&response_mode=form_post&nonce=639306875388779018.ZDg3YmYxNzYtYTk0Yy00YWExLTg0YTEtMmJiNjhjMzJiY2FlYWNlMWVjNjEtNzMzOS00NDc5LWEwYTYtMWRjZDg1OTkxMGUw&state=CfDJ8O88wHOaGuBOueo-c-OnbLyBHDunZkQI797t5AFsoYPci5POUmtxQRX8Yeh3p8yTjh_bNuqo7tHQ-Qb8Y45fLsZbMM8cKgJI-DP5rTxE5o4ksjWasTYO71eb06MgFNIbk3KtIS1VDhNXKWmQibc2NW82ShP0tAuX4NMtS__CoVM3ux0zO9O-_8djN33Fxskwsv8tYNo4U75vZrfv9bBxpD7pbRvVOUlLymF9Xw-HxuYd8zU-Zzl1D41pBwV6cueZSUlLGOXJxTfB7dGjBWvNT6WusAG3NxnNnM_zEAxe3Flo9Nm8__GSEZMsKoKXfHXldZ654dPciDVf6Zt765K66IaE1eNWvaVxjPzpGymw9NCA468b8GkYDeOKNHAn5xR_7g&x-client-SKU=ID_NETSTANDARD2_0&x-client-ver=6.10.0.0

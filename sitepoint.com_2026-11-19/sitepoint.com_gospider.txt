@@ -1,0 +1,74 @@
+https://sitepoint.com/ads.txt
+https://sitepoint.com/premium/admin/
+https://sitepoint.com/premium/cert/
+https://sitepoint.com/premium/search/
+https://sitepoint.com/*.json
+https://sitepoint.com/*.php
+https://sitepoint.com/*.srt
+https://sitepoint.com/examples/
+https://sitepoint.com/*/community/*?api_key*
+https://sitepoint.com/*/community/admin/
+https://sitepoint.com/*/community/assets/browser-update*.js
+https://sitepoint.com/*/community/auth/
+https://sitepoint.com/*/community/badges/
+https://sitepoint.com/*/community/c/*.rss
+https://sitepoint.com/*/community/email/
+https://sitepoint.com/*/community/groups/
+https://sitepoint.com/*/community/my
+https://sitepoint.com/*/community/search
+https://sitepoint.com/*/community/session/
+https://sitepoint.com/*/community/t/*/*.rss
+https://sitepoint.com/*/community/tag/*/l*
+https://sitepoint.com/*/community/tags
+https://sitepoint.com/*/community/u/
+https://sitepoint.com/*/community/user-api-key/
+https://sitepoint.com/*/community/users/
+https://sitepoint.com/*/clkg/*
+https://sitepoint.com/*/clkn/*
+https://sitepoint.com/*?*no_definitions*=*
+https://sitepoint.com/*?*no_subcategories*=*
+https://sitepoint.com/*?TB_iframe*=*
+https://sitepoint.com/*?gp*
+https://sitepoint.com/*?period*=*
+https://sitepoint.com/*?q*=*
+https://sitepoint.com/*?replytocom*=*
+https://sitepoint.com/*?time*=*
+https://sitepoint.com/*?topic*=*
+https://sitepoint.com/*/forums/
+https://sitepoint.com/*/premium/
+https://sitepoint.com/
+https://www.sitepoint.com/
+https://www.sitepoint.com/ads.txt
+https://www.sitepoint.com/premium/search/
+https://www.sitepoint.com/premium/privacy-policy/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/VjkkyxUXsGw7ScFMMaqpF/_ssgManifest.js
+https://jobs.sitepoint.com/
+[url] - [code-200] - https://script.tapfiliate.com/tapfiliate.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/2388-273fe0a4a63a1dcd.js
+https://www.sitepoint.com/premium/legals/
+https://www.sitepoint.com/premium/sign-in/
+https://www.sitepoint.com/premium/library/
+https://www.sitepoint.com/premium-for-teams/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/VjkkyxUXsGw7ScFMMaqpF/_buildManifest.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/pages/search-188f9a402c9a5e23.js
+https://www.sitepoint.com/partnerships/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/framework-2645a99191cfc5e9.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/5916-de5883960ed9cf4b.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/8232-29a4a5f887691109.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/9513-9a7e7406138d2654.js
+https://www.sitepoint.com/premium/pricing/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/webpack-ace08a9798d6463f.js
+https://www.sitepoint.com/premium/library/paths/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/main-c648b7b1b60f81e4.js
+https://www.sitepoint.com/write-for-us/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js
+https://www.sitepoint.com/premium/pricing/?ref_source=sitepoint&unlock=true&ref_medium=hp-footer
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/789-0b771d87e7b9170f.js
+https://www.sitepoint.com/save-on-saas/
+https://www.sitepoint.com/about-us/
+https://www.sitepoint.com/newsletters/
+https://www.sitepoint.com/contact-us/
+https://www.sitepoint.com/sitepoint.rss
+https://www.sitepoint.com/community/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/pages/_app-1e93ded9f2593c2c.js
+

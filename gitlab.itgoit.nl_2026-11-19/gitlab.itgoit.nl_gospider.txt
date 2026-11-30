@@ -1,0 +1,110 @@
+https://gitlab.itgoit.nl/
+https://gitlab.itgoit.nl/autocomplete/users
+https://gitlab.itgoit.nl/autocomplete/projects
+https://gitlab.itgoit.nl/search
+https://gitlab.itgoit.nl/admin
+https://gitlab.itgoit.nl/profile
+https://gitlab.itgoit.nl/dashboard
+https://gitlab.itgoit.nl/users
+https://gitlab.itgoit.nl/api/v*
+https://gitlab.itgoit.nl/help
+https://gitlab.itgoit.nl/s/
+https://gitlab.itgoit.nl/-/profile
+https://gitlab.itgoit.nl/-/profile/
+https://gitlab.itgoit.nl/-/user_settings/
+https://gitlab.itgoit.nl/-/ide/
+https://gitlab.itgoit.nl/-/experiment
+https://gitlab.itgoit.nl/users/sign_in
+https://gitlab.itgoit.nl/users/sign_up
+https://gitlab.itgoit.nl/users/*/snippets
+https://gitlab.itgoit.nl/*/new
+https://gitlab.itgoit.nl/*/edit
+https://gitlab.itgoit.nl/*/raw
+https://gitlab.itgoit.nl/*/realtime_changes
+https://gitlab.itgoit.nl/groups/*/-/analytics
+https://gitlab.itgoit.nl/groups/*/-/analytics/
+https://gitlab.itgoit.nl/groups/*/-/insights/
+https://gitlab.itgoit.nl/groups/*/-/issues_analytics
+https://gitlab.itgoit.nl/groups/*/-/contribution_analytics
+https://gitlab.itgoit.nl/groups/*/-/group_members
+https://gitlab.itgoit.nl/groups/*/-/saml/
+https://gitlab.itgoit.nl/groups/*/-/saml_group_links
+https://gitlab.itgoit.nl/groups/*/-/settings/
+https://gitlab.itgoit.nl/groups/*/-/billings
+https://gitlab.itgoit.nl/groups/*/-/hooks
+https://gitlab.itgoit.nl/groups/*/-/projects
+https://gitlab.itgoit.nl/*/*.git$
+https://gitlab.itgoit.nl/*/*.git/*
+https://gitlab.itgoit.nl/*/archive/
+https://gitlab.itgoit.nl/*/repository/archive*
+https://gitlab.itgoit.nl/*/activity
+https://gitlab.itgoit.nl/*/-/project_members
+https://gitlab.itgoit.nl/*/-/blame/
+https://gitlab.itgoit.nl/*/-/branches
+https://gitlab.itgoit.nl/*/-/commits/
+https://gitlab.itgoit.nl/*/-/commit
+https://gitlab.itgoit.nl/*/commit/*.patch
+https://gitlab.itgoit.nl/*/commit/*.diff
+https://gitlab.itgoit.nl/*/-/compare/
+https://gitlab.itgoit.nl/*/-/network/
+https://gitlab.itgoit.nl/*/path_locks
+https://gitlab.itgoit.nl/*/merge_requests/*.patch
+https://gitlab.itgoit.nl/*/merge_requests/*.diff
+https://gitlab.itgoit.nl/*/merge_requests/*/diffs
+https://gitlab.itgoit.nl/*/services
+https://gitlab.itgoit.nl/*/uploads/
+https://gitlab.itgoit.nl/*/-/import
+https://gitlab.itgoit.nl/*/-/requirements_management/
+https://gitlab.itgoit.nl/*/-/pipelines
+https://gitlab.itgoit.nl/*/-/pipeline_schedules
+https://gitlab.itgoit.nl/*/-/jobs
+https://gitlab.itgoit.nl/*/-/ci/
+https://gitlab.itgoit.nl/*/-/quality/
+https://gitlab.itgoit.nl/*/-/licenses
+https://gitlab.itgoit.nl/*/-/security/
+https://gitlab.itgoit.nl/*/-/dependencies
+https://gitlab.itgoit.nl/*/-/audit_events
+https://gitlab.itgoit.nl/*/-/on_demand_scans
+https://gitlab.itgoit.nl/*/-/feature_flags
+https://gitlab.itgoit.nl/*/-/ml/
+https://gitlab.itgoit.nl/*/-/environments
+https://gitlab.itgoit.nl/*/-/clusters
+https://gitlab.itgoit.nl/*/-/terraform
+https://gitlab.itgoit.nl/*/-/terraform_module_registry
+https://gitlab.itgoit.nl/*/-/*/configuration
+https://gitlab.itgoit.nl/*/-/error_tracking
+https://gitlab.itgoit.nl/*/-/metrics
+https://gitlab.itgoit.nl/*/-/alert_management
+https://gitlab.itgoit.nl/*/-/incidents
+https://gitlab.itgoit.nl/*/-/oncall_schedules
+https://gitlab.itgoit.nl/*/-/escalation_policies
+https://gitlab.itgoit.nl/*/-/*/service_desk
+https://gitlab.itgoit.nl/*/-/analytics
+https://gitlab.itgoit.nl/*/-/analytics/
+https://gitlab.itgoit.nl/*/-/value_stream_analytics
+https://gitlab.itgoit.nl/*/-/graphs/
+https://gitlab.itgoit.nl/*/insights/
+https://gitlab.itgoit.nl/*/-/pipelines/
+https://gitlab.itgoit.nl/*/-/settings/
+https://gitlab.itgoit.nl/*/-/hooks
+https://gitlab.itgoit.nl/*/-/usage_quotas
+https://gitlab.itgoit.nl/-/manifest.json
+https://gitlab.itgoit.nl/search/opensearch.xml
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-b344e337.050faeee.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--b635524d.b3338b4b.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-f8003152.f196957a.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/runtime.ea79027a.bundle.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-super_sidebar-super_sidebar.vue3.e38d27a4.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/pages.sessions.new.1980aed2.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.e1736b7d.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.service_accounts-p-03200518.ed8822a6.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.search.show-super_sidebar.e41625fd.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.registrations.new-pages.sessions.new.e2ddcfe6.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://gitlab.itgoit.nl/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js

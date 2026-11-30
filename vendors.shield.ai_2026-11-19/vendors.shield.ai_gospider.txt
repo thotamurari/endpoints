@@ -1,0 +1,6 @@
+https://vendors.shield.ai/multipass/automatic-login?realm=598cf5dd-1fe2-4166-a3fc-f31b71679049&collector_type=saml&redirect-uri=%2Fworkspace
+https://vendors.shield.ai/multipass/favicon
+https://vendors.shield.ai/multipass/automatic-login?realm=598cf5dd-1fe2-4166-a3fc-f31b71679049&collector_type=saml
+[url] - [code-200] - https://vendors.shield.ai/assets/static/multipass-login/6.559.7/default/asset/multipass-login-bundle/runtime.js
+[url] - [code-200] - https://vendors.shield.ai/assets/static/multipass-login/6.559.7/default/asset/multipass-login-bundle/multipass-login.js
+

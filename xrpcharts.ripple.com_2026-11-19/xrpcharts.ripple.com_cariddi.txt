@@ -1,0 +1,5 @@
+https://xrpcharts.ripple.com/robots.txt
+https://xrpcharts.ripple.com/
+https://xrpcharts.ripple.com/sitemap.xml
+[ txt ] https://livenet.xrpl.org:443/robots.txt matched!
+[ xml ] https://livenet.xrpl.org:443/sitemap.xml matched!

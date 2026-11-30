@@ -1,0 +1,9 @@
+https://id-prod.fusionauth.io
+https://id-prod.fusionauth.io/images/manifest.json
+[url] - [code-200] - https://id-prod.fusionauth.io/js/oauth2/LocaleSelect.js?version=1.69.3
+https://id-prod.fusionauth.io/admin/theme
+[url] - [code-200] - https://id-prod.fusionauth.io/js/Util.js?version=1.69.3
+https://id-prod.fusionauth.io/admin/
+https://id-prod.fusionauth.io/admin
+[url] - [code-200] - https://id-prod.fusionauth.io/js/prime-min-1.7.0.js?version=1.69.3
+

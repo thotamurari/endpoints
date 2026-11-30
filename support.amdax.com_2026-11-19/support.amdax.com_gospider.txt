@@ -1,0 +1,62 @@
+https://support.amdax.com/children
+https://support.amdax.com/groups
+https://support.amdax.com/organizations
+https://support.amdax.com/requests
+https://support.amdax.com/registration
+https://support.amdax.com/plans
+https://support.amdax.com/accounts
+https://support.amdax.com/account
+https://support.amdax.com/proxy
+https://support.amdax.com/rules
+https://support.amdax.com/tags
+https://support.amdax.com/ticket_fields
+https://support.amdax.com/reports
+https://support.amdax.com/search
+https://support.amdax.com/slas
+https://support.amdax.com/integrations
+https://support.amdax.com/users
+https://support.amdax.com/suspended_tickets
+https://support.amdax.com/events
+https://support.amdax.com/console
+https://support.amdax.com/requests/*/satisfaction/
+https://support.amdax.com/hc/activity
+https://support.amdax.com/hc/change_language/
+https://support.amdax.com/hc/communities/public/topics/*?*filter=
+https://support.amdax.com/hc/communities/public/questions$
+https://support.amdax.com/hc/communities/public/questions?*filter=
+https://support.amdax.com/hc/communities/public/questions/unanswered
+https://support.amdax.com/hc/*/signin
+https://support.amdax.com/hc/requests/
+https://support.amdax.com/hc/*/requests/
+https://support.amdax.com/hc/*/requests/new
+https://support.amdax.com/hc/*/search
+https://support.amdax.com/api/v2/help_center/*/articles/*/stats/view
+https://support.amdax.com/api/v2/help_center/community/posts/*/stats/view
+https://support.amdax.com/access/normal
+https://support.amdax.com/access/sso_bypass
+https://support.amdax.com/access/unauthenticated
+https://support.amdax.com/theming
+https://support.amdax.com/knowledge
+https://support.amdax.com/access/
+https://support.amdax.com/auth/
+https://support.amdax.com/cdn-cgi/
+https://support.amdax.com/tickets
+https://support.amdax.com
+https://support.amdax.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Famdaxhelp.zendesk.com&auth_origin=17589338896541%2Ctrue%2Ctrue&brand_id=17589338896541&locale=1005&return_to=https%3A%2F%2Fsupport.amdax.com%2F&theme=hc
+https://support.amdax.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Ftickets&brand_id=17589338896541&SAMLRequest=fZFLT8MwEITv%2FRWR707iEFpqNamiVkiRCkLlceDm2Bs1wo%2FgdUrh16MGKpUD%0Ave7Op9mdWSwPRkd78Ng5WxAWp2RZThYojO55NYSd3cL7ABiig9EW%2BbgoyOAt%0AdwI75FYYQB4kf6zuNjyLU957F5x0mpwhlwmBCD50zpKoXhfkCHgKqmnaeSrp%0AFOaK5rJNqchFQ69vmlmuZnmbZ4JENeIAtcUgbChIlmZTyhhl8yc25znj2dUr%0AiV5O32VxSqLqZLZyFgcD%2FhH8vpPwvN0UZBdCjzxJhFHisAPdx19gFeBbLJ1J%0AhJSAmBzvI%2BWYER%2F9fXmRWyTn0t9s74WBev3gdCc%2Fo0pr97HyIAIUJPgBSHTr%0AvBHh%2F9xYzMZJp2g7SjkY0elKKQ%2BIJCl%2FXP%2BWWE6%2BAQ%3D%3D%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Forganizations&brand_id=17589338896541&SAMLRequest=fZFPT8JAEMXvfIpm7213W0TZ0JIGYkKCxoh68DZ0p6Fx%2F9SdLaKf3lAlwYNc%0AZ94vb%2Ba92fxgdLRHT62zBRMJZ%2FNyNCMwupNVH3b2Ed97pBAdjLYkh0XBem%2Bl%0AA2pJWjBIMtRyU92tZZZw2XkXXO00O0MuE0CEPrTOsmi1LNgR8HGeT7aZEBAD%0ABxWPOW9iGN%2FweKvUVaOmkKvmmkUroh5XlgLYULCMZ5NYiFhMn8RUjoXM8lcW%0AvZy%2ByxLOoupktnCWeoN%2Bg37f1vj8uC7YLoSOZJqCUXDYoe6SL7QK6S2pnUmh%0ArpEoPd7HyiEjOfj78iI3S8%2Blv9neg8HV8sHptv6MKq3dx8IjBCxY8D2y6NZ5%0AA%2BH%2F3EQihkmr4maQSjTQ6kopj0QsLX9c%2F5ZYjr4B%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Ftheming&brand_id=17589338896541&SAMLRequest=fZHNbsIwEITvPIXlu5M4BBQsEhSBKkWiVQVtD70ZZxFR%2FZN6HUr79BVpkeih%0AXHfn0%2BzOzBcno8kRPLbOFpRHCV2UozlKoztR9eFgN%2FDeAwZyMtqiGBYF7b0V%0ATmKLwkoDKIIS2%2Bp%2BLdIoEZ13wSmn6RVym5CI4EPrLCX1qqBnwDM5VbzJ1ZiB%0A4oplSkm2y%2FiMKTlpdpM8z6fjPSU1Yg%2B1xSBtKGiapFPGOeOzJz4TGRdp9krJ%0Ay%2BW7NEooqS5mS2exN%2BC34I%2BtgufNuqCHEDoUcSxNI08H0F30BbYBfIuUM7FU%0AChDj8320HDISg78vb3Lz%2BFr6m%2B2DNFCvHp1u1SeptHYfSw8yQEGD74GSO%2BeN%0ADP%2FnxiM%2BTNqG7QepACNbXTWNB0Qalz%2Buf0ssR98%3D%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Fsuspended_tickets&brand_id=17589338896541&SAMLRequest=fZFLT8MwEITv%2FRWR707iJH3EalJFrZAiFYRa4MDNOBs1wo%2FgdUrh16MGkMqB%0AXnfn0%2BzOLFcnrYIjOOysKQgLY7IqJ0sUWvW8GvzB7OBtAPTBSSuDfFwUZHCG%0AW4EdciM0IPeS76vbLU%2FCmPfOeiutIhfIdUIggvOdNSSoNwU5A45meSral2lG%0ARStbms2bnC4Ws4zGizxLEzZdzNuUBDXiALVBL4wvSBInM8oYZfkDy3nGeJI%2B%0Ak%2BDp97skjElQ%2FZqtrcFBg9uDO3YSHnfbghy875FHkdCNOB1A9eEnmAbwNZRW%0AR0JKQIzO95FyzIiP%2Fq68yi2jS%2BlPtndCQ725t6qTH0GllH1fOxAeCuLdACS4%0AsU4L%2F39uLGTjpGtoO0o5aNGpqmkcIJKo%2FHb9W2I5%2BQI%3D%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Freports&brand_id=17589338896541&SAMLRequest=fZHNTsMwEITvfYrIdyexm9DGalJFrZAiFYRa4MDNchY1wj%2FB65TC06MGKpUD%0Ave7Op9mdWSyPRkcH8Ng5WxIWp2RZTRYoje5FPYS93cL7ABiio9EWxbgoyeCt%0AcBI7FFYaQBGU2NV3G8HjVPTeBaecJhfIdUIigg%2BdsyRq1iU5AZ5ms9k044rT%0AQs0lzfI8p7JgjMoU0ryVvJ3NGYkaxAEai0HaUBKe8hvKGGXFIytExgSfvpDo%0A%2Bfwdj1MS1WezlbM4GPA78IdOwdN2U5J9CD2KJJGmlcc96D7%2BAtsCvsXKmUQq%0ABYjJ6T5SjRmJ0d9XV7lFcin9zfZeGmjWD0536jOqtXYfKw8yQEmCH4BEt84b%0AGf7PjcVsnHQtfR2lAozsdN22HhBJUv24%2Fi2xmnwD%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com&brand_id=17589338896541&SAMLRequest=fZFLT8MwEITv%2FRWW73k4VCmxmlRRK6RIBaEWOHBz7Y0a4UfwOqXw61EDlcqB%0AXnfn0%2BzOzBdHo8kBPHbOlpTFKV1UkzkKo3teD2FvN%2FA%2BAAZyNNoiHxclHbzl%0ATmCH3AoDyIPk2%2Fp%2BzbM45b13wUmn6QVynRCI4EPnLCXNqqQnwEf5bscKlqmI%0AtbPbaKrSItopgGiWKdEKmbdpm1PSIA7QWAzChpJmaZZHjEWseGIFnzKe3bxS%0A8nL%2BLotTSuqz2dJZHAz4LfhDJ%2BF5sy7pPoQeeZIIo8RxD7qPv8AqwLdYOpMI%0AKQExOd1HqzEjPvr76io3Ty6lv9k%2BCAPN6tHpTn6SWmv3sfQgApQ0%2BAEouXPe%0AiPB%2Fbixm46RTUTtKORjR6VopD4g0qX5c%2F5ZYTb4B%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Ftags&brand_id=17589338896541&SAMLRequest=fZHNbsIwEITvPEXku5PYBFAsEhSBKkWiVQVtD70ZZxFR%2FZN6HUr79BVpkeih%0AXHfn0%2BzOzBcno6MjeGydLQiLU7IoR3OURnei6sPBbuC9BwzRyWiLYlgUpPdW%0AOIktCisNoAhKbKv7teBxKjrvglNOkyvkNiERwYfWWRLVq4KcAU8nkxnPZ2lG%0AYcxzmqVsSmXWZDTPpsBnuz3bqYxENWIPtcUgbSgIT%2FmUMkZZ%2FsRykTHBx68k%0Aerl8x%2BOURNXFbOks9gb8FvyxVfC8WRfkEEKHIkmkaeTpALqLv8A2gG%2BxciaR%0ASgFicr6PlENGYvD35U1unlxLf7N9kAbq1aPTrfqMKq3dx9KDDFCQ4Hsg0Z3z%0ARob%2Fc2MxGyZtQ%2FeDVICRra6axgMiScof178llqNv%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com&brand_id=17589338896541&SAMLRequest=fZFLb8IwEITv%2FArLdyexoYhYJCgCVYpEq4o%2BDr0ZZxFR%2FUi9DqX99RVpkeih%0AXHfn0%2BzOzBdHa8gBArbeFZQnGV2UozkqazpZ9XHvNvDeA0ZytMahHBYF7YOT%0AXmGL0ikLKKOWj9XdWookk13w0Wtv6AVynVCIEGLrHSX1qqAnIDChBWxhK9g0%0Am03ZJFcNm4GYsd0kh2zMxTa7EZTUiD3UDqNysaAiE1PGOeP5E8%2FlhEsxfqXk%0A5fydSDJKqrPZ0jvsLYRHCIdWw%2FNmXdB9jB3KNFW2Ucc9mC75AtcAviXa21Rp%0ADYjp6T5aDhnJwT%2BUV7l5ein9zfZeWahXD960%2BpNUxviPZQAVoaAx9EDJrQ9W%0Axf9z4wkfJm3DdoNUglWtqZomACJNyx%2FXvyWWo28%3D%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Fusers&brand_id=17589338896541&SAMLRequest=fZHNbsIwEITvPIXlu5M4RYFYJCgCVYpEqwpoD70ZZxFR%2FZN6HUr79BVpkeih%0AXHfn0%2BzOzOYno8kRPLbOFpRHCZ2XoxlKoztR9eFg1%2FDeAwZyMtqiGBYF7b0V%0ATmKLwkoDKIISm%2BphJdIoEZ13wSmn6RVym5CI4EPrLCX1sqBnwDOYTtIUkoxN%0AYS%2FZeKLGLFd7xWQz2XHI8ixJdpTUiD3UFoO0oaBpkmaMc8bzLc%2FFmIv07pWS%0Al8t3aZRQUl3MFs5ib8BvwB9bBc%2FrVUEPIXQo4liaRp4OoLvoC2wD%2BBYpZ2Kp%0AFCDG5%2FtoOWQkBn9f3uRm8bX0N9tHaaBePjndqk9Sae0%2BFh5kgIIG3wMl984b%0AGf7PjUd8mLQN2w9SAUa2umoaD4g0Ln9c%2F5ZYjr4B%0A
+https://login.microsoftonline.com/757b80c5-5722-463d-9cf2-631665d9415c/saml2?RelayState=https%3A%2F%2Fsupport.amdax.com%2Frules&brand_id=17589338896541&SAMLRequest=fZHNTsMwEITvfQrLdyd2mjbEalJFrZAiFYRa4MDNSrZqhH%2BC1ymFp0cNVIID%0Ave7Op9mdWSxPRpMjeOycLaiIOF2WkwUqo3tZDeFgt%2FA2AAZyMtqiHBcFHbyV%0ATmGH0ioDKEMjd9XdRiYRl713wTVO01%2FIdUIhgg%2Bds5TU64KeAc9ENrvZ73nG%0AUq5mLM0AWC7EnPGpSGd5Ns%2FTNKekRhygthiUDQVNeDJnQjCRP4pcpkIm0xdK%0Ani%2FfJRGnpLqYrZzFwYDfgT92DTxtNwU9hNCjjGNlWnU6gO6jT7At4GvUOBOr%0ApgHE%2BHwfLceM5Ojvy6vcIv4t%2Fcn2Xhmo1w9Od80HqbR27ysPKkBBgx%2BAklvn%0AjQr%2F5yYiMU66lu1HqQSjOl21rQdEGpffrn9LLCdf%0A
+[url] - [code-200] - https://support.amdax.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.amdax.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.amdax.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.amdax.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.amdax.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.amdax.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js

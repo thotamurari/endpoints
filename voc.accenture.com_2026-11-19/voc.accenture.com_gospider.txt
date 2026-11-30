@@ -1,0 +1,1 @@
+https://login.apps.accenture.com/realms/shinyproxy-realm/protocol/openid-connect/auth?response_type=code&client_id=mrlytics&redirect_uri=https%3A%2F%2Fvoc.accenture.com%2Fsso%2Flogin&state=1ff53044-7796-4f4e-8e8a-b81eb56bdddf&login=true&scope=openid

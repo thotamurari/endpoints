@@ -1,0 +1,24 @@
+https://btcpay.foundationdevices.com/login?ReturnUrl=%2F
+[url] - [code-200] - https://btcpay.foundationdevices.com/main/datetime.js?v=lZILxQaYWOisuhPn-9CfnnzU5-NVz2FCMFtFXmpV_YU
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/vue-qrcode/vue-qrcode.min.js?v=w3m3jzig-TuRAZb5vtFjxBCSr20kcMR3OjfDdk1h0u4
+[url] - [code-200] - https://btcpay.foundationdevices.com/js/theme-switch.js?v=FD4J-7Hw_Q1BpQRNQrv3VMtgBJy9_rjJOQLjWsV03dQ
+[url] - [code-200] - https://btcpay.foundationdevices.com/js/webauthn/helpers.js?v=Yr8GRiXDUEceLUtNg0Bu4STsz5qFjt_jthzHTcIrU44
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/jquery-validate/jquery.validate.js?v=rV2mESVTvXURrqZN0Y0jzveXQyFIFC12ZCTJAN2RnQo
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/moment/moment.js?v=4iQZ6BVL4qNKlQ27TExEhBN1HFPvAvAMbFavKKosSWQ
+https://btcpay.foundationdevices.com/login/forgot-password
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/jquery/jquery.min.js?v=_xUj-3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej_m4
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/jquery-validate-unobtrusive/jquery.validate.unobtrusive.js?v=LmzdY-Okp130SCZsjbN6_WkFEOESflnda1b5AJNnw6Y
+[url] - [code-200] - https://btcpay.foundationdevices.com/main/utils.js?v=oJJNhjdmou7eBtuIBIC9rdRGhWtqtTEJBAcOHhjikgQ
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/flatpickr/flatpickr.js?v=8JjFd2_SowFyDnEwKGCXnvEUEMOYRuk9wPYg-ghhTwo
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/bootstrap/bootstrap.bundle.min.js?v=CDOy6cOibCWEdsRiZuaHf8dSGGJRYuBGC-mjoJimHGw
+https://btcpay.foundationdevices.com/login?ReturnUrl=%2Fdocs
+[url] - [code-200] - https://btcpay.foundationdevices.com/js/copy-to-clipboard.js?v=i-shqJSeF9yyz4cu2XFM-obWvF1WFAVPJQjR70lJyiY
+[url] - [code-200] - https://btcpay.foundationdevices.com/main/site.js?v=0GUtC3KA36z7mjM7KlVSjwc5TPKbYMBN9Sl4-3WN8Y4
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/moment/moment.min.js?v=4iQZ6BVL4qNKlQ27TExEhBN1HFPvAvAMbFavKKosSWQ
+
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/ur-registry/urlib.min.js?v=F4lH0bBVjCtmrIm4bTrpc2bUshNZ_t9IHzwKaTSV5d4
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/vuejs/vue.min.js?v=RQP_FOA6ovPWyB3RlJeIqCW_T_fi6VDpso1V6bVQY_I
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/vue-qrcode-reader/VueQrcodeReader.umd.min.js?v=tLvbbP5X0Zb6BrM9accU4AANqx4av9TgFKaFwQ9p108
+[url] - [code-200] - https://btcpay.foundationdevices.com/vendor/jquery/jquery.js?v=_xUj-3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej_m4
+https://btcpay.foundationdevices.com/login
+[url] - [code-200] - https://btcpay.foundationdevices.com/main/site.js

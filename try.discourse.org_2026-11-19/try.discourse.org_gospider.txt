@@ -1,0 +1,19 @@
+https://try.discourse.org/
+https://try.discourse.org/uploads/*
+https://try.discourse.org
+[url] - [code-200] - https://global.discourse-cdn.com/try/assets/js/browser-update-91688f13.js
+https://try.discourse.org/opensearch.xml
+[url] - [code-200] - https://sea1.discourse-cdn.com/try/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=try.discourse.org
+https://try.discourse.org/latest.rss
+https://try.discourse.org/manifest.webmanifest
+https://sea1.discourse-cdn.com/try/theme-javascripts/dc8e0fd79bfdf46a19d4f4518641b1a323d1de86.js?__ws=try.discourse.org
+[url] - [code-200] - https://global.discourse-cdn.com/try/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://sea1.discourse-cdn.com/try/theme-javascripts/59a1f894fd7061ac434794842f4572015178daa4.js?__ws=try.discourse.org
+[url] - [code-200] - https://try.discourse.org/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://sea1.discourse-cdn.com/try/extra-locales/7041ad6c9ea5abf5693050faa62592065eebeacf/en/overrides.js?__ws=try.discourse.org
+[url] - [code-200] - https://sea1.discourse-cdn.com/try/theme-javascripts/5f7ea291bd7a34bc754eacf2f2e3c7423d261662.js?__ws=try.discourse.org
+[url] - [code-200] - https://global.discourse-cdn.com/try/assets/js/browser-detect-47cf9e6d.js
+https://try.discourse.org/posts.rss
+[url] - [code-200] - https://sea1.discourse-cdn.com/try/extra-locales/a11840d2aa5402abbf3716c3b2fc80b28f50394e/en/main.js
+https://sea1.discourse-cdn.com/try/theme-javascripts/b89163e829a9d12ace8145715489ec99f4505003.js?__ws=try.discourse.org
+https://try.discourse.org/latest.md

@@ -1,0 +1,10 @@
+https://jrun.yourepo.com/
+https://jrun.yourepo.com/.well-known/
+https://jrun.yourepo.com/Release
+https://jrun.yourepo.com/cgi-bin
+https://jrun.yourepo.com/payment_endpoint
+https://jrun.yourepo.com/*.inc$
+https://jrun.yourepo.com/*.cgi
+https://jrun.yourepo.com/*.bz2$
+https://jrun.yourepo.com/*.deb$
+https://jrun.yourepo.com

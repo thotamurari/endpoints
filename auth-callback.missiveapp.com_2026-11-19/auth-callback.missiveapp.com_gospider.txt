@@ -1,0 +1,5 @@
+https://auth-callback.missiveapp.com
+https://auth-callback.missiveapp.com/manifest.json
+[url] - [code-200] - https://mail.missiveapp.com/dist/preboot-747734ace78e15710005.js
+[url] - [code-200] - https://mail.missiveapp.com/dist/manifest-3e675a18d5d2b9d4332c4910b28ae631.js
+[url] - [code-200] - https://mail.missiveapp.com/dist/application-6d1a731ae9d5888b2691.js

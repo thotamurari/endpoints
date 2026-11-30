@@ -1,0 +1,37 @@
+https://education.bmwgroup.com/admin/
+https://education.bmwgroup.com
+https://education.bmwgroup.com/identity/login/?ReturnUrl=%2Fadmin%2F
+[url] - [code-200] - https://unpkg.com/friendly-challenge@0.9.5/widget.module.min.js
+[url] - [code-200] - https://unpkg.com/friendly-challenge@0.9.5/widget.js
+[url] - [code-200] - https://education.bmwgroup.com/js/blazor-extension.js?v=0
+[url] - [code-200] - https://education.bmwgroup.com/js/themes.js?v=0
+[url] - [code-200] - https://education.bmwgroup.com/js/site.js?v=0
+https://education.bmwgroup.com/
+[url] - [code-200] - https://education.bmwgroup.com/_framework/blazor.web.js
+[url] - [code-200] - https://education.bmwgroup.com/js/logincfd.js?v=0
+[url] - [code-200] - https://unpkg.com/friendly-challenge@0.9.5/widget.min.js
+[url] - [code-200] - https://unpkg.com/friendly-challenge@0.9.5/widget.module.js
+[url] - [code-200] - https://education.bmwgroup.com/js/wbt.js?v=0
+
+[url] - [code-200] - https://education.bmwgroup.com/intlTelInput/intlTelInput.min.js
+[url] - [code-200] - https://education.bmwgroup.com/_content/Telerik.UI.for.Blazor/js/telerik-blazor.js
+[url] - [code-200] - https://education.bmwgroup.com/intlTelInput/utils.js
+[url] - [code-200] - https://education.bmwgroup.com/_framework/dotnet.js
+https://education.bmwgroup.com/_blazor/initializers
+https://education.bmwgroup.com/_blazor/disconnect
+https://education.bmwgroup.com/text/html
+https://education.bmwgroup.com/application/json
+https://education.bmwgroup.com/_framework/image/png
+https://education.bmwgroup.com/negotiate
+[url] - [code-200] - https://education.bmwgroup.com/intlTelInput/intlTelInput.js
+https://education.bmwgroup.com/_framework/text/javascript
+https://education.bmwgroup.com/image/x-icon
+https://education.bmwgroup.com/image/png
+https://education.bmwgroup.com/_framework/image/x-icon
+[url] - [code-200] - https://education.bmwgroup.com/dotnet.js
+https://education.bmwgroup.com/multipart/form-data
+https://education.bmwgroup.com/negotiate?
+https://education.bmwgroup.com/js/application/json
+https://education.bmwgroup.com/application/octet-stream
+https://education.bmwgroup.com/text/javascript
+https://education.bmwgroup.com/bl-root

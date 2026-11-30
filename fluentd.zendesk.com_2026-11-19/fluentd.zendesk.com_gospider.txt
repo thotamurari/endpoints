@@ -1,0 +1,135 @@
+https://fluentd.zendesk.com/children
+https://fluentd.zendesk.com/groups
+https://fluentd.zendesk.com/organizations
+https://fluentd.zendesk.com/requests
+https://fluentd.zendesk.com/registration
+https://fluentd.zendesk.com/plans
+https://fluentd.zendesk.com/accounts
+https://fluentd.zendesk.com/account
+https://fluentd.zendesk.com/proxy
+https://fluentd.zendesk.com/rules
+https://fluentd.zendesk.com/tags
+https://fluentd.zendesk.com/ticket_fields
+https://fluentd.zendesk.com/reports
+https://fluentd.zendesk.com/search
+https://fluentd.zendesk.com/slas
+https://fluentd.zendesk.com/integrations
+https://fluentd.zendesk.com/users
+https://fluentd.zendesk.com/suspended_tickets
+https://fluentd.zendesk.com/events
+https://fluentd.zendesk.com/console
+https://fluentd.zendesk.com/requests/*/satisfaction/
+https://fluentd.zendesk.com/hc/activity
+https://fluentd.zendesk.com/hc/change_language/
+https://fluentd.zendesk.com/hc/communities/public/topics/*?*filter=
+https://fluentd.zendesk.com/hc/communities/public/questions$
+https://fluentd.zendesk.com/hc/communities/public/questions?*filter=
+https://fluentd.zendesk.com/hc/communities/public/questions/unanswered
+https://fluentd.zendesk.com/hc/*/signin
+https://fluentd.zendesk.com/hc/requests/
+https://fluentd.zendesk.com/hc/*/requests/
+https://fluentd.zendesk.com/hc/*/requests/new
+https://fluentd.zendesk.com/hc/*/search
+https://fluentd.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://fluentd.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://fluentd.zendesk.com/access/normal
+https://fluentd.zendesk.com/access/sso_bypass
+https://fluentd.zendesk.com/access/unauthenticated
+https://fluentd.zendesk.com/theming
+https://fluentd.zendesk.com/knowledge
+https://fluentd.zendesk.com/access/
+https://fluentd.zendesk.com/auth/
+https://fluentd.zendesk.com/cdn-cgi/
+https://fluentd.zendesk.com/tickets
+https://fluentd.zendesk.com
+https://fluentd.zendesk.com/agent/admin/ticket_fields
+https://fluentd.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Ftreasuredata.zendesk.com&auth_origin=658988%2Cfalse%2Ctrue&brand_id=658988&locale=1&return_to=https%3A%2F%2Ffluentd.zendesk.com%2F&theme=hc
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26locale_id%3D1%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%252Ftheming%26timestamp%3D1795089125
+https://help.support.treasure.ai/auth/v3/signin?return_to=https%3A%2F%2Ffluentd.zendesk.com%2Ftickets&role=agent
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%252Fusers%26timestamp%3D1795089124
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%252Ftags%26timestamp%3D1795089125
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%252Fsuspended_tickets%26timestamp%3D1795089124
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%252Frules%26timestamp%3D1795089124
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26locale_id%3D1%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%26timestamp%3D1795089125
+https://help.support.treasure.ai/auth/v3/signin?return_to=https%3A%2F%2Ffluentd.zendesk.com%2Freports&role=agent
+https://console.us01.treasuredata.com/fluentd/sign_in?locale=en&redirect_to_path=%2Fzendesk%2Fsso%3Fbrand_id%3D658988%26return_to%3Dhttps%253A%252F%252Ffluentd.zendesk.com%252Forganizations%26timestamp%3D1795089124
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://fluentd.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://fluentd.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://console.us01.treasuredata.com/assets/application-361c3796dfe8dbbca32778b2f85e5ad4d340d0bbb5a94f34bd135d2dbf324a0b.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://fluentd.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://fluentd.zendesk.com/application/json
+https://fluentd.zendesk.com/access/token
+https://fluentd.zendesk.com/sso_bypass
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.support.treasure.ai/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://fluentd.zendesk.com/_error
+https://fluentd.zendesk.com/error
+https://fluentd.zendesk.com/mfa/manage
+https://fluentd.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://fluentd.zendesk.com/password/forgot
+https://fluentd.zendesk.com/signin
+https://fluentd.zendesk.com/mfa
+https://fluentd.zendesk.com/_app
+https://fluentd.zendesk.com/mfa/required
+https://fluentd.zendesk.com/tsv
+https://fluentd.zendesk.com/password/reset
+https://fluentd.zendesk.com/password/set
+https://fluentd.zendesk.com/register
+https://fluentd.zendesk.com/static/chunks/
+https://fluentd.zendesk.com/auth/v3/_next/
+https://fluentd.zendesk.com/mfa/setup
+https://fluentd.zendesk.com/
+https://fluentd.zendesk.com/a/b
+https://fluentd.zendesk.com/a/i
+https://fluentd.zendesk.com/YY/MM/DD
+https://fluentd.zendesk.com/_next/image
+https://fluentd.zendesk.com/auth/v3/_next/image
+https://fluentd.zendesk.com/:path*
+https://fluentd.zendesk.com/_next/
+https://fluentd.zendesk.com/500
+https://fluentd.zendesk.com/text/css
+https://fluentd.zendesk.com/_global-error
+https://fluentd.zendesk.com/YYYY/MM/DD
+https://fluentd.zendesk.com/text/partytown
+https://fluentd.zendesk.com/index
+https://fluentd.zendesk.com/#?
+https://fluentd.zendesk.com/text/plain
+https://fluentd.zendesk.com/_not-found
+https://fluentd.zendesk.com/api
+https://fluentd.zendesk.com/_next/development/request-insights
+https://fluentd.zendesk.com/404
+https://fluentd.zendesk.com/image/webp
+https://fluentd.zendesk.com/_next
+https://fluentd.zendesk.com/next/router
+https://fluentd.zendesk.com/index/
+https://fluentd.zendesk.com/api/
+https://fluentd.zendesk.com/_document
+https://fluentd.zendesk.com/_next/data/
+https://fluentd.zendesk.com/fantasy-land/reduce
+https://fluentd.zendesk.com/public/locales
+https://fluentd.zendesk.com/fantasy-land/filter
+https://fluentd.zendesk.com/fantasy-land/map
+https://fluentd.zendesk.com/i18next/PATH_KEY
+https://fluentd.zendesk.com/fantasy-land/equals

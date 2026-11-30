@@ -1,0 +1,115 @@
+https://brainhealth.dc.gov/core/*.css$
+https://brainhealth.dc.gov/core/*.css?
+https://brainhealth.dc.gov/core/*.js$
+https://brainhealth.dc.gov/core/*.js?
+https://brainhealth.dc.gov/core/*.gif
+https://brainhealth.dc.gov/core/*.jpg
+https://brainhealth.dc.gov/core/*.jpeg
+https://brainhealth.dc.gov/core/*.png
+https://brainhealth.dc.gov/core/*.svg
+https://brainhealth.dc.gov/profiles/*.css$
+https://brainhealth.dc.gov/profiles/*.css?
+https://brainhealth.dc.gov/profiles/*.js$
+https://brainhealth.dc.gov/profiles/*.js?
+https://brainhealth.dc.gov/profiles/*.gif
+https://brainhealth.dc.gov/profiles/*.jpg
+https://brainhealth.dc.gov/profiles/*.jpeg
+https://brainhealth.dc.gov/profiles/*.png
+https://brainhealth.dc.gov/profiles/*.svg
+https://brainhealth.dc.gov/core/
+https://brainhealth.dc.gov/profiles/
+https://brainhealth.dc.gov/README.md
+https://brainhealth.dc.gov/composer/Metapackage/README.txt
+https://brainhealth.dc.gov/composer/Plugin/ProjectMessage/README.md
+https://brainhealth.dc.gov/composer/Plugin/Scaffold/README.md
+https://brainhealth.dc.gov/composer/Plugin/VendorHardening/README.txt
+https://brainhealth.dc.gov/composer/Template/README.txt
+https://brainhealth.dc.gov/modules/README.txt
+https://brainhealth.dc.gov/sites/README.txt
+https://brainhealth.dc.gov/themes/README.txt
+https://brainhealth.dc.gov/web.config
+https://brainhealth.dc.gov/admin/
+https://brainhealth.dc.gov/comment/reply/
+https://brainhealth.dc.gov/filter/tips
+https://brainhealth.dc.gov/node/add/
+https://brainhealth.dc.gov/search/
+https://brainhealth.dc.gov/user/register
+https://brainhealth.dc.gov/user/password
+https://brainhealth.dc.gov/user/login
+https://brainhealth.dc.gov/user/logout
+https://brainhealth.dc.gov/media/oembed
+https://brainhealth.dc.gov/*/media/oembed
+https://brainhealth.dc.gov/index.php/admin/
+https://brainhealth.dc.gov/index.php/comment/reply/
+https://brainhealth.dc.gov/index.php/filter/tips
+https://brainhealth.dc.gov/index.php/node/add/
+https://brainhealth.dc.gov/index.php/search/
+https://brainhealth.dc.gov/index.php/user/password
+https://brainhealth.dc.gov/index.php/user/register
+https://brainhealth.dc.gov/index.php/user/login
+https://brainhealth.dc.gov/index.php/user/logout
+https://brainhealth.dc.gov/index.php/media/oembed
+https://brainhealth.dc.gov/index.php/*/media/oembed
+https://brainhealth.dc.gov
+https://brainhealth.dc.gov/
+https://brainhealth.dc.gov/page/who-we-are
+https://brainhealth.dc.gov/page/types-dementia
+https://brainhealth.dc.gov/events?type=All&field_date_time_value{{ value }}{{ date }}=now&field_date_time_value2{{ value }}{{ date }}=&=Search
+[url] - [code-200] - https://brainhealth.dc.gov/modules/contrib/seckit/js/seckit.document_write.js
+https://brainhealth.dc.gov/page/risk-factors%C2%A0and-preventative-care
+[url] - [code-200] - https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit
+https://brainhealth.dc.gov/page/learning-center-for-patients-caregivers
+https://brainhealth.dc.gov/page/learning-center
+https://brainhealth.dc.gov/page/social-determinants-health-and-dementia
+https://brainhealth.dc.gov/page/risk-factors-and-preventative-care
+[url] - [code-200] - https://brainhealth.dc.gov/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+https://brainhealth.dc.gov/page/services-resources
+[url] - [code-200] - https://siteimproveanalytics.com/js/siteanalyze_6002505.js
+https://brainhealth.dc.gov/page/dementia-data-and-report
+https://brainhealth.dc.gov/page/caregivers-for-ADRD
+https://brainhealth.dc.gov/page/learning-center-health-care-professionals
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbrainhealth.dc.gov%2Fhomepage&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://brainhealth.dc.gov/page/learning-center-becoming-dementia-friendly
+https://brainhealth.dc.gov/sites/default/files/dc/sites/brainhealth/publication/attachments/Alzheimer%27s%20Disease%20and%20Dementia%20-%20What%20to%20know_One%20pager%201.pdf
+https://brainhealth.dc.gov/page/brain-health-and-cognitive-aging
+[url] - [code-200] - https://brainhealth.dc.gov/sites/default/files/js/js_hRmO4UnxG86alMFLxtmWEV8VQvxh5EiZhJarNPSI6gA.js?scope=footer&delta=0&language=en&theme=dc_campaigns&include=eJxLSY5PTswtSMxMzyvWT6oozslMSS3SSUEWTc_JT0rM0S1OLsosKClGlcsvz0lOLMovLU7NAQA8Ux0k
+[url] - [code-200] - https://brainhealth.dc.gov/core/assets/vendor/jquery/jquery.js
+[url] - [code-200] - https://cdn1.readspeaker.com/script/6295/webReader/webReader.js?pids=wr
+[url] - [code-200] - https://brainhealth.dc.gov/core/assets/vendor/jquery/jquery.min.js
+https://learning.brainhealth.dc.gov/
+[url] - [code-200] - https://brainhealth.dc.gov/sites/default/files/js/js_sb1nYlqptlSiTf0Wye5y918L3k8lO89p0in_3sjgSLc.js?scope=footer&delta=0&language=en&theme=dc_campaigns&include=eJxLSY5PTswtSMxMzyvWT8_JT0rM0S1OLsosKCkGAJPrCq8
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbrainhealth.dc.gov%2Ffilter%2Ftips&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbrainhealth.dc.gov%2Fuser%2Flogin&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=%23markup=https%3A%2F%2Fbrainhealth.dc.gov%2Fuser%2Fpassword&%23cache%5Bcontexts%5D%5B0%5D=route&%23cache%5Bcontexts%5D%5B1%5D=url.site&%23cache%5Bmax-age%5D=-1
+https://learning.brainhealth.dc.gov/group/florida-department-healths-dental-program
+[url] - [code-200] - https://kit.fontawesome.com/a38c5c05f8.js
+https://learning.brainhealth.dc.gov/og
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__AK-CL86gnIqwE9tzw-7GchyFRsasNF--XZ-i8xZPTig__rQaVI3heYo2BXUV133Ia4mgKj3R-xkDs52mhHfLT3rY__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+https://learning.brainhealth.dc.gov/content/frequently-asked-questions
+https://www.linkedin.com/shareArticle?mini=true&url=https%3A//learning.brainhealth.dc.gov/node/660&title=Brain%20Health&summary=This%20is%20the%20learning%20Group%20for%20DC%20Brain%20Health&source=Learning%20Horizons
+https://learning.brainhealth.dc.gov/course-catalog-cards
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__xC17uPrEs8wMMqdKJXo8oW46WzSw1NY_8XgrRRMYpSw__21EobuWJXch9F4B0EGNozR8WhZyxFTK_MEkGx8rioZk__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__hyRHEhqrusypk0FhKRA6kR2uClAXimd6pBt-16kr1Sg__jRi7rcTadljW98SqEba2aAE5BBlRVuyvxJhbfLzu3x4__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__GfRzbIO6VJ5UvXInirwKNGhuiSBoV7Q2-BarnwSB6xg__rFvI742fTngLQYYa0A-5OQY31VP84KnhbZvhJwCXE5w__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+https://learning.brainhealth.dc.gov/courses
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__Hb4P6zBByLaIBZA0hfMrut0a2b-f-vAlXzMXjYdGQPQ__JUwkRQTcSkg_MiZ0I9sxHxpLfPlxAgrvizBOIyOJwxQ__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+[url] - [code-200] - https://learning.brainhealth.dc.gov/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+https://learning.brainhealth.dc.gov/user/register?destination=node/660
+https://learning.brainhealth.dc.gov/user/login?destination=node/660
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__-kvGcXFGWOaU7VpBvvU02ZjXrh74aVMBI8zWEAJByXE__7UycUSDIuB6lhk7Uq-4cbRUz0B4-w8Ee93Q1v03yjyQ__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fintent%2Fpost%3Furl%3Dhttps%253A%252F%252Flearning.brainhealth.dc.gov%252Fnode%252F660%26text%3DBrain%2BHealth&mode=login
+https://learning.brainhealth.dc.gov
+[url] - [code-200] - https://learning.brainhealth.dc.gov/sites/default/files/advagg_js/js__bioOAIAtGKh54p1E5luQ96V2m6brdUxkvHA9TeksM00__u3DxI-y_lXuvF2tqhtdqHcrGw3t7pQfFlgxrVV02cXw__SSle0NRE9d9HGWHLfDYe3xEbnpv-_fviYBL1bs2WW2A.js
+https://learning.brainhealth.dc.gov/contact-us
+https://learning.brainhealth.dc.gov/forward?path=node/660
+https://www.learninghorizons.com/learning.brainhealth.dc.gov/content/administrative-staff-members-0
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fshare_channel%2F%3Ftype%3Dreshare%26link%3Dhttps%253A%252F%252Flearning.brainhealth.dc.gov%252Fnode%252F660%26app_id%3D966242223397117%26source_surface%3Dexternal_reshare%26display%26hashtag
+https://www.learninghorizons.com/learning.brainhealth.dc.gov/content/other-staff-members-0
+https://learning.brainhealth.dc.gov/content/collaborative-dementia-care-multidisciplinary-approach%E2%80%8B
+https://learning.brainhealth.dc.gov/content/protecting-rights-individuals-dementia%E2%80%8B
+https://www.learninghorizons.com/learning.brainhealth.dc.gov/content/direct-service-staff-members-0
+https://learning.brainhealth.dc.gov/content/compassionate-dementia-care%E2%80%8B-building-strong-relationships
+https://learning.brainhealth.dc.gov/content/understanding-dementia-comprehensive-overview%E2%80%8B
+https://learning.brainhealth.dc.gov/content/building-high-performing-dementia-care-team%E2%80%8B
+https://learning.brainhealth.dc.gov/content/empowering-caregivers%E2%80%8B-accessing-essential-resources%E2%80%8B

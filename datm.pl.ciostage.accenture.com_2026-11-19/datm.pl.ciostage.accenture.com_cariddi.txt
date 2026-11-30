@@ -1,0 +1,7 @@
+https://datm.pl.ciostage.accenture.com/robots.txt
+https://datm.pl.ciostage.accenture.com/sitemap.xml
+https://datm.pl.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://datm.pl.ciostage.accenture.com/sitemap.xml matched!
+[ txt ] https://datm.pl.ciostage.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://datm.pl.ciostage.accenture.com/sitemap.xml

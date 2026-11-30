@@ -1,0 +1,37 @@
+https://www.ebill.ch/bin
+https://www.ebill.ch/*/shared/component/
+https://www.ebill.ch/dam
+https://www.ebill.ch/en
+https://www.ebill.ch/de
+https://www.ebill.ch/fr
+https://www.ebill.ch/it
+https://www.ebill.ch/en/home.html
+https://www.ebill.ch/de/home.html
+https://www.ebill.ch/fr/home.html
+https://www.ebill.ch/it/home.html
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/saas-aem-module/clientlibs/clientlib-base.min.ACSHASH0c2477f459617676a9c5b0115e5ccff3.js
+https://www.ebill.ch/en/home/private/features.html
+https://www.ebill.ch/en/home/business/faq.html
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/ihcc/components/list/base/clientlibs.min.ACSHASHec41fdbd67682f2adfd7b624b88a5cf1.js
+https://www.ebill.ch/en/home/about/news/support-givingtuesday-with-ebill-donations.html
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/ihcc/components/content/videoplayer/scripts.min.ACSHASH0113ed1d113b5e95549a0829f1199daa.js
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/ihcc/libs/clientlibs-sixheadlibs.min.ACSHASHba7cb77914e2d05315779040e8f76119.js
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/saas-aem-module/clientlibs/clientlib-dependencies.min.ACSHASHd41d8cd98f00b204e9800998ecf8427e.js
+
+https://www.ebill.ch/en/home/legal/privacy-statement.html
+https://www.ebill.ch/en/home/activate-ebill.html
+https://www.ebill.ch/en/home/private/what-is-ebill.html
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/webcms-commons/components/generic_slider/clientlibs.min.ACSHASH8f84ae7fd1aaa4d001f708b78ad48802.js
+https://www.ebill.ch/en/home/about/about-us.html
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/ihcc/libs/clientlibs-tinyslider.min.ACSHASH9e7cf95e45c1c6140c02cf08028fc7ac.js
+https://www.ebill.ch/en/home/about/news.html
+https://www.ebill.ch/en/home/private/invoice-issuers-at-a-glance.html
+https://www.ebill.ch/en/home/legal/cookie-policy.html
+https://www.ebill.ch/en/home/partner/financial-institutions.html
+[url] - [code-200] - https://www.ebill.ch/etc.clientlibs/webcms-commons/components/commons/clientlibs/endless-scroller.min.ACSHASHc9cc8c6f7a6f838631de5c83101592b3.js
+https://www.ebill.ch/en/home/about/news/ebill-makes-everyday-payments-easier.html
+https://www.ebill.ch/en/home/about/news/ebill-breaks-the-4-million-mark.html
+https://www.ebill.ch/en/home/business/send-invoices.html
+https://www.ebill.ch/en/home/partner/software-partners.html
+https://www.ebill.ch/en/home/legal/terms-of-use.html

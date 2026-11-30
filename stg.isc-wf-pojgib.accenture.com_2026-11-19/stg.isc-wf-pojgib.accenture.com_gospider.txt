@@ -1,0 +1,4 @@
+https://stg.isc-wf-pojgib.accenture.com/
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?response_type=code&client_id=2ef6e0c5-7e97-479c-ae6c-c68810d1b1fd&scope=openid%20profile%20offline_access&state=8FVQkLy3ABv7Kv8E6apsxzJcBo27vrTisxcK91DWpVo%3D&redirect_uri=https://stg.isc-wf-pojgib.accenture.com/login/oauth2/code/&nonce=eMFLZsZFieZ3hFO__FULZtiqyRGgq0TyZ4iprLZ55B0
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?response_type=code&client_id=2ef6e0c5-7e97-479c-ae6c-c68810d1b1fd&scope=openid%20profile%20offline_access&state=9iGCyXX0EOEv6YYWzYtcgyKcdVbW4a56_kL0OJhVF5E%3D&redirect_uri=https://stg.isc-wf-pojgib.accenture.com/login/oauth2/code/&nonce=qwRbgqy7mIZIVRHHLXCvVwjSxQKGQgzQLIRaLh2D0X8
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,14 @@
+https://artemis.com.ar/robots.txt
+https://artemis.com.ar/
+https://artemis.com.ar/sitemap.xml
+https://artemis.com.ar/img/alarma-dsc.jpg
+https://artemis.com.ar/index.php
+https://artemis.com.ar/img/camara-dahua.jpg
+https://artemis.com.ar/img/cerradura-control.jpg
+https://artemis.com.ar/img/servicio-tecnico.jpg
+[ php ] https://artemis.com.ar/index.php matched!
+[ HTML comment ] <!-- Servidor Local: img/alarma-dsc.jpg --> in https://artemis.com.ar/
+[ HTML comment ] <!-- Servidor Local: img/camara-dahua.jpg --> in https://artemis.com.ar/
+[ HTML comment ] <!-- Servidor Local: img/cerradura-control.jpg --> in https://artemis.com.ar/
+[ HTML comment ] <!-- Servidor Local: img/servicio-tecnico.jpg --> in https://artemis.com.ar/
+[ HTML comment ] <!-- Modal Formulario --> in https://artemis.com.ar/

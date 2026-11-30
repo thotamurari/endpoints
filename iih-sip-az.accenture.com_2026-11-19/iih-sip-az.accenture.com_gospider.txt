@@ -1,0 +1,35 @@
+https://iih-sip-az.accenture.com
+https://iih-sip-az.accenture.com/
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/main.js
+
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/intl_locale-data_jsonp_en__js.js?v=e220fcf4
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/react.js?v=80a24043
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/utils/history.js
+https://iih-sip-az.accenture.com/containers/App
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/react_jsx-runtime.js?v=80a24043
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/react-dom_client.js?v=b539c300
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/reapop.js?v=7dc468eb
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/react-intl.js?v=ff64db9c
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/msalConfig.js
+https://iih-sip-az.accenture.com/i18n
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/configureStore.js
+https://iih-sip-az.accenture.com/src/containers/App
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/@azure_msal-browser.js?v=3e2e27ce
+https://iih-sip-az.accenture.com/src/i18n
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/intl.js?v=57f7fe40
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/react-redux.js?v=dd6a6712
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/containers/App/index.js
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/@azure_msal-react.js?v=bda42986
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/chunk-ZKK54X6N.js?v=ce369fa9
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/chunk-AHTXG5XU.js?v=ce369fa9
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/react-router-dom.js?v=14c7fdf1
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/history.js?v=86007820
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/react-dom/client.js
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/chunk-AS2TLWUA.js?v=ce369fa9
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/chunk-AQPNE6L5.js?v=ce369fa9
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/chunk-MQGQPRSX.js?v=ce369fa9
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/rootSaga.js
+[url] - [code-200] - https://iih-sip-az.accenture.com/src/rootReducer.js
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/chunk-IKKZGLYB.js?v=ce369fa9
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/redux-saga.js?v=d217eb65
+[url] - [code-200] - https://iih-sip-az.accenture.com/node_modules/.vite/deps/@reduxjs_toolkit.js?v=a5bac17b

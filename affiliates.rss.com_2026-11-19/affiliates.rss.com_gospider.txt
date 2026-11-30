@@ -1,0 +1,6 @@
+https://affiliates.rss.com/login
+https://affiliates.rss.com/password/new
+https://affiliates.rss.com/confirmation/new
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=recaptchaLoaded&render=explicit
+https://affiliates.rss.com/terms
+[url] - [code-200] - https://cdn.getrewardful.com/vite/assets/application-DSEkZykR.js

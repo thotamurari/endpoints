@@ -1,0 +1,8 @@
+https://www.airmeet.com/
+https://www.airmeet.com/event/session?t=*
+https://www.airmeet.com/e/session?t=*
+https://www.airmeet.com/event/*?code=*
+https://www.airmeet.com/e/*?code=*
+https://www.airmeet.com/emails/*/unsubscribe?token=*
+https://www.airmeet.com
+[url] - [code-200] - https://assets.airmeet.com/1794910425042/static/js/main.e3f2ae45.chunk.js

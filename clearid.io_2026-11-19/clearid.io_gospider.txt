@@ -1,0 +1,104 @@
+https://portal.clearid.io/
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+[url] - [code-200] - https://portal.clearid.io/appsettings.js
+
+https://portal.clearid.io
+https://mobilests.clearid.io
+https://swaggest.clearid.io
+https://api.clearid.io/team
+https://mobilests-us.clearid.io
+https://scim.clearid.io
+https://api.clearid.io/accessrequest
+https://api.clearid.io/account
+https://api.clearid.io/globalcredential
+https://api.clearid.io/mobilegateway
+https://api.clearid.io/identitycardholderrelation
+https://api.clearid.io/rolepolicy
+https://mobilests-eu.clearid.io
+https://scsyncservice.clearid.io
+https://api.clearid.io/principal
+https://api.clearid.io/search
+https://api.clearid.io/site
+https://sts.clearid.io
+https://scsyncservice-us.clearid.io
+https://api.clearid.io/bettersync
+https://api.clearid.io/scsync
+https://api.clearid.io/externalsynchronization
+https://api.clearid.io/sitevisitorpolicy
+https://api.clearid.io/accessreview
+https://api.clearid.io/visitrequest
+https://regionalsts.clearid.io
+https://regionalsts-us.clearid.io
+https://mobilests-au.clearid.io
+https://discovery.clearid.io
+https://api.clearid.io/bettersearch
+https://api.clearid.io/mobilediscovery
+https://api.clearid.io/access
+https://api.clearid.io/system
+https://api.clearid.io/device
+https://api.clearid.io/webhooks
+https://api.clearid.io/identity
+https://api.clearid.io/identityrequest
+https://mobilests-ca.clearid.io
+https://api.clearid.io/dataaggregator
+https://go.clearid.io/
+https://mobilests-asia.clearid.io
+https://api.clearid.io/watchlist
+https://api.clearid.io/audittrail
+https://api.clearid.io/location
+https://api.clearid.io/sitelocationrelation
+https://api.clearid.io/notification
+[url] - [code-200] - https://swaggest.clearid.io/swagger-initializer.js
+[url] - [code-200] - https://swaggest.clearid.io/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://swaggest.clearid.io/swagger-ui-bundle.js
+https://swaggest.clearid.io/oauth2-redirect.html
+[url] - [code-200] - https://api.clearid.io/watchlist/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/access/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/account/swagger/Account-v1/swagger.json
+[url] - [code-200] - https://portal.clearid.io/assets/index-BIMpW-f5.js
+[url] - [code-200] - https://api.clearid.io/access/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/access/swagger/v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/accessrequest/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/identity/swagger/Identity-v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/accessrequest/swagger/v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/mobilediscovery/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/identity/swagger/Identity-v4/swagger.json
+[url] - [code-200] - https://api.clearid.io/identityrequest/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/identitycardholderrelation/swagger/ICRS-v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/audittrail/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/accessreview/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/system/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/sitelocationrelation/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/location/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/search/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/rolepolicy/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/location/swagger/v5/swagger.json
+[url] - [code-200] - https://api.clearid.io/principal/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/identity/swagger/Identity-v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/location/swagger/v4/swagger.json
+[url] - [code-200] - https://api.clearid.io/notification/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/bettersearch/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/dataaggregator/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/identity/swagger/Identity-v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/webhooks/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/visitrequest/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/scsync/swagger/ScSync-v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/visitrequest/swagger/v4/swagger.json
+[url] - [code-200] - https://api.clearid.io/visitrequest/swagger/v5/swagger.json
+[url] - [code-200] - https://api.clearid.io/sitevisitorpolicy/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/principal/swagger/v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/principal/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/externalsynchronization/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/team/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/team/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/visitrequest/swagger/v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/scsync/swagger/ScSync-v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/externalsynchronization/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/location/swagger/v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/team/swagger/v3/swagger.json
+[url] - [code-200] - https://api.clearid.io/site/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/location/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/globalcredential/swagger/v1/swagger.json
+[url] - [code-200] - https://api.clearid.io/system/swagger/v2/swagger.json
+[url] - [code-200] - https://api.clearid.io/site/swagger/v1/swagger.json
+https://sts.clearid.io/connect/token

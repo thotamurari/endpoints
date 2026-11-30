@@ -1,0 +1,122 @@
+https://gifts.tidepool.org/
+https://gifts.tidepool.org/products/account
+https://gifts.tidepool.org/products/orders
+https://gifts.tidepool.org/products/checkout
+https://gifts.tidepool.org/*/products/account
+https://gifts.tidepool.org/*/products/orders
+https://gifts.tidepool.org/*/products/checkout
+https://gifts.tidepool.org/collections/account
+https://gifts.tidepool.org/collections/orders
+https://gifts.tidepool.org/collections/checkout
+https://gifts.tidepool.org/*/collections/account
+https://gifts.tidepool.org/*/collections/orders
+https://gifts.tidepool.org/*/collections/checkout
+https://gifts.tidepool.org/pages/checkout
+https://gifts.tidepool.org/*/pages/checkout
+https://gifts.tidepool.org/blogs/*account
+https://gifts.tidepool.org/blogs/*orders
+https://gifts.tidepool.org/blogs/*checkout
+https://gifts.tidepool.org/*/blogs/*account
+https://gifts.tidepool.org/*/blogs/*orders
+https://gifts.tidepool.org/*/blogs/*checkout
+https://gifts.tidepool.org/admin
+https://gifts.tidepool.org/cart/
+https://gifts.tidepool.org/*/cart/
+https://gifts.tidepool.org/checkout
+https://gifts.tidepool.org/*/checkout
+https://gifts.tidepool.org/checkouts/
+https://gifts.tidepool.org/*/checkouts/
+https://gifts.tidepool.org/orders
+https://gifts.tidepool.org/*/orders
+https://gifts.tidepool.org/account/login
+https://gifts.tidepool.org/*/account/login
+https://gifts.tidepool.org/account
+https://gifts.tidepool.org/*/account
+https://gifts.tidepool.org/4520214599
+https://gifts.tidepool.org/cdn/wpm/*.js
+https://gifts.tidepool.org/services
+https://gifts.tidepool.org/sf_*
+https://gifts.tidepool.org/.well-known/shopify/monorail
+https://gifts.tidepool.org/cart.js
+https://gifts.tidepool.org/*/cart.js
+https://gifts.tidepool.org/recommendations/products
+https://gifts.tidepool.org/*/recommendations/products
+https://gifts.tidepool.org/collections/*sort_by*
+https://gifts.tidepool.org/*/collections/*sort_by*
+https://gifts.tidepool.org/collections/*+*
+https://gifts.tidepool.org/collections/*%2B*
+https://gifts.tidepool.org/collections/*%2b*
+https://gifts.tidepool.org/*/collections/*+*
+https://gifts.tidepool.org/*/collections/*%2B*
+https://gifts.tidepool.org/*/collections/*%2b*
+https://gifts.tidepool.org/collections/*filter*&*filter*
+https://gifts.tidepool.org/*/collections/*filter*&*filter*
+https://gifts.tidepool.org/blogs/*+*
+https://gifts.tidepool.org/blogs/*%2B*
+https://gifts.tidepool.org/blogs/*%2b*
+https://gifts.tidepool.org/*/blogs/*+*
+https://gifts.tidepool.org/*/blogs/*%2B*
+https://gifts.tidepool.org/*/blogs/*%2b*
+https://gifts.tidepool.org/*?*ls=*&ls=*
+https://gifts.tidepool.org/*?*ls%3*ls%3*
+https://gifts.tidepool.org/*?*oseid=*
+https://gifts.tidepool.org/*?*preview_theme_id=*
+https://gifts.tidepool.org/*?*preview_script_id=*
+https://gifts.tidepool.org/products/
+https://gifts.tidepool.org/*/products/
+https://gifts.tidepool.org/collections/
+https://gifts.tidepool.org/*/collections/
+https://gifts.tidepool.org/pages/
+https://gifts.tidepool.org/*/pages/
+https://gifts.tidepool.org/blogs/
+https://gifts.tidepool.org/*/blogs/
+https://gifts.tidepool.org
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&shop_id=4520214599
+https://gifts.tidepool.org/cart
+https://gifts.tidepool.org/.well-known/ucp
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shop/t/2/assets/theme.js?v=95886553944319579881549468163
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shop/t/2/assets/modernizr.min.js?v=44044439420609591321549468158
+https://gifts.tidepool.org/collections/t-shirts
+https://gifts.tidepool.org/customer_authentication/redirect?locale=en&region_country=US
+https://gifts.tidepool.org/collections/infants-youth
+https://gifts.tidepool.org/collections/all-products
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shop/t/2/assets/lazysizes.min.js?v=71745035489482760341549468158
+https://gifts.tidepool.org/collections/hoodies
+[url] - [code-200] - https://gifts.tidepool.org/checkouts/internal/preloads.js?locale=en-US
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+https://gifts.tidepool.org/search
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shop/t/2/assets/jquery-1.11.0.min.js?v=32460426840832490021549468158
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://gifts.tidepool.org/collections/all
+
+https://gifts.tidepool.org/products/tidepool-t-tank-top
+https://gifts.tidepool.org/products/35-donation-long-sleeve-tidepool-t-shirt-thank-you
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/storefront/assets/themes_support/option_selection-b017cd28.js
+https://gifts.tidepool.org/products/tidepool-t-infant-onesie
+https://gifts.tidepool.org/products/30-donation-tidepool-t-unisex-shirt-thank-you
+https://gifts.tidepool.org/products/55-donation-tidepool-embroidered-hoodie-thank-you
+https://gifts.tidepool.org/products/25-donation-tidepool-t-youth-shirt-thank-you-1
+https://gifts.tidepool.org/products/dad-hat
+https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fshare_channel%2F%3Ftype%3Dreshare%26link%3Dhttps%253A%252F%252Fgifts.tidepool.org%26app_id%3D966242223397117%26source_surface%3Dexternal_reshare%26display%26hashtag
+https://gifts.tidepool.org/products/50-donation-tidepool-lightweight-unisex-hoodie-thank-you
+https://gifts.tidepool.org/products/25-donation-tidepool-t-kids-shirt-thank-you-1
+https://twitter.com/share?text=Example%20Item%20Title&url=https://gifts.tidepool.org
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DKlBiMH9.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.CcqQ4wXR.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.DwDget8a.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.DbTXgsUn.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.CQ-0-A02.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.D4yjCGxE.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.Ddf9My6a.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/53e8828a-legacy.BD8ffwAP.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BlA5q2iI.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.7jIsX8gS.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.Dr7ZBkFl.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.DfxanZ0r.js
+[url] - [code-200] - https://gifts.tidepool.org/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.fd42xxex.js

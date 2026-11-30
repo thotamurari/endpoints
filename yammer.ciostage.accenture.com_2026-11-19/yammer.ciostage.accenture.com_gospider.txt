@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?response_type=id_token&redirect_uri=https%3A%2F%2Fyammer.ciostage.accenture.com%2F.auth%2Flogin%2Faad%2Fcallback&client_id=5b897c82-6f3c-45cb-8606-dbb9ca260b3f&scope=openid+profile+email&response_mode=form_post&nonce=e3ae4d88574f429ebe54fc86c88c25c4_20261119223319&state=redir%3D%252F
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

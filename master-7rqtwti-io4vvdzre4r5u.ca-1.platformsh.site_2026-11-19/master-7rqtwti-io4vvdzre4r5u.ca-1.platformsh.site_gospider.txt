@@ -1,0 +1,27 @@
+https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/
+https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/user/login
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/drupalSettingsLoader.js?v=11.4.10
+
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/modules/contrib/ckeditor5_youtube/js/vendor/lite-youtube.js?topjxx
+https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/user/password
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/message.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/dist/js/init.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/dist/js/sticky.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/dist/js/accent.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.dom.umd.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.core.umd.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/touchevents-test.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/displace.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/drupal.init.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/drupal.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/themes/claro/js/messages.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/dist/js/messages.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/modules/contrib/ckeditor_responsive_table/js/tabledInit.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/themes/contrib/gin/dist/js/tooltip.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/debounce.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/misc/announce.js?v=11.4.10
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/modules/contrib/ckeditor_responsive_table/vendor/tabled/js/tabled.min.js?topjxx
+[url] - [code-200] - https://master-7rqtwti-io4vvdzre4r5u.ca-1.platformsh.site/core/assets/vendor/jquery/jquery.js?v=4.0.0

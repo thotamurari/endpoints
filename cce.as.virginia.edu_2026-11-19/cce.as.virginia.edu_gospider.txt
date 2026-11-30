@@ -1,0 +1,116 @@
+https://cce.as.virginia.edu/core/*.css$
+https://cce.as.virginia.edu/core/*.css?
+https://cce.as.virginia.edu/core/*.js$
+https://cce.as.virginia.edu/core/*.js?
+https://cce.as.virginia.edu/core/*.avif
+https://cce.as.virginia.edu/core/*.gif
+https://cce.as.virginia.edu/core/*.jpg
+https://cce.as.virginia.edu/core/*.jpeg
+https://cce.as.virginia.edu/core/*.png
+https://cce.as.virginia.edu/core/*.svg
+https://cce.as.virginia.edu/core/*.webp
+https://cce.as.virginia.edu/profiles/*.css$
+https://cce.as.virginia.edu/profiles/*.css?
+https://cce.as.virginia.edu/profiles/*.js$
+https://cce.as.virginia.edu/profiles/*.js?
+https://cce.as.virginia.edu/profiles/*.avif
+https://cce.as.virginia.edu/profiles/*.gif
+https://cce.as.virginia.edu/profiles/*.jpg
+https://cce.as.virginia.edu/profiles/*.jpeg
+https://cce.as.virginia.edu/profiles/*.png
+https://cce.as.virginia.edu/profiles/*.svg
+https://cce.as.virginia.edu/profiles/*.webp
+https://cce.as.virginia.edu/core/
+https://cce.as.virginia.edu/profiles/
+https://cce.as.virginia.edu/README.md
+https://cce.as.virginia.edu/composer/Metapackage/README.txt
+https://cce.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://cce.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://cce.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://cce.as.virginia.edu/composer/Template/README.txt
+https://cce.as.virginia.edu/modules/README.txt
+https://cce.as.virginia.edu/sites/README.txt
+https://cce.as.virginia.edu/themes/README.txt
+https://cce.as.virginia.edu/admin/
+https://cce.as.virginia.edu/comment/reply/
+https://cce.as.virginia.edu/filter/tips
+https://cce.as.virginia.edu/node/add/
+https://cce.as.virginia.edu/search/
+https://cce.as.virginia.edu/search?
+https://cce.as.virginia.edu/user/register
+https://cce.as.virginia.edu/user/password
+https://cce.as.virginia.edu/user/login
+https://cce.as.virginia.edu/user/logout
+https://cce.as.virginia.edu/media/oembed
+https://cce.as.virginia.edu/*/media/oembed
+https://cce.as.virginia.edu/index.php/admin/
+https://cce.as.virginia.edu/index.php/comment/reply/
+https://cce.as.virginia.edu/index.php/filter/tips
+https://cce.as.virginia.edu/index.php/node/add/
+https://cce.as.virginia.edu/index.php/search/
+https://cce.as.virginia.edu/index.php/search?
+https://cce.as.virginia.edu/index.php/user/password
+https://cce.as.virginia.edu/index.php/user/register
+https://cce.as.virginia.edu/index.php/user/login
+https://cce.as.virginia.edu/index.php/user/logout
+https://cce.as.virginia.edu/index.php/media/oembed
+https://cce.as.virginia.edu/index.php/*/media/oembed
+https://cce.as.virginia.edu
+https://cce.as.virginia.edu/
+https://cce.as.virginia.edu/events-and-highlights
+https://cce.as.virginia.edu/classes
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/themes/custom/global_theme/lib/js/accordion-submenu.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+
+[url] - [code-200] - https://cce.as.virginia.edu/themes/custom/global_theme/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?tolxwq
+[url] - [code-200] - https://cce.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?tolxwq
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/position.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://cce.as.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://cce.as.virginia.edu/themes/custom/global_theme/lib/js/eyebrow-search.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?tolxwq
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?tolxwq
+https://cce.as.virginia.edu/people
+[url] - [code-200] - https://cce.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+[url] - [code-200] - https://cce.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://cce.as.virginia.edu/modules/contrib/google_tag/js/gtm.js
+https://cce.as.virginia.edu/past-cce-classes
+[url] - [code-200] - https://cce.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0

@@ -1,0 +1,22 @@
+https://drive.mount10.ch/
+https://drive.mount10.ch/login
+[url] - [code-200] - https://drive.mount10.ch/dist/core-login.js?v=90f81198-16
+https://drive.mount10.ch/apps/theming/icon?v=a5dc6a2e
+https://drive.mount10.ch/apps/theming_customcss/styles?v=1764759469385
+https://drive.mount10.ch/apps/theming/favicon?v=a5dc6a2e
+https://drive.mount10.ch/core/img/manifest.json
+[url] - [code-200] - https://drive.mount10.ch/dist/core-main.js?v=90f81198-16
+
+[url] - [code-200] - https://drive.mount10.ch/dist/core-common.js?v=90f81198-16
+https://drive.mount10.ch/login/webauthn/start
+https://drive.mount10.ch/login/webauthn/finish
+https://drive.mount10.ch/lostpassword/email
+https://drive.mount10.ch/contactsmenu/teams
+https://drive.mount10.ch/csrftoken
+https://drive.mount10.ch/login?redirect_url={url}
+https://drive.mount10.ch/settings/apps/social/contacts
+https://drive.mount10.ch/settings/apps
+https://drive.mount10.ch/contactsmenu/contacts
+https://drive.mount10.ch/apps/files
+https://drive.mount10.ch/settings/personal/authtokens
+https://drive.mount10.ch/logout

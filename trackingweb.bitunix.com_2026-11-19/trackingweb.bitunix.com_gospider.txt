@@ -1,0 +1,15 @@
+https://trackingweb.bitunix.com/_nuxt/
+https://trackingweb.bitunix.com/assets/
+https://trackingweb.bitunix.com/api/locales/
+https://trackingweb.bitunix.com/web/bitunix-assets/*
+https://trackingweb.bitunix.com/api/
+https://trackingweb.bitunix.com/*/account
+https://trackingweb.bitunix.com/account
+https://trackingweb.bitunix.com/__cache__/
+https://trackingweb.bitunix.com/*?*utm_
+https://trackingweb.bitunix.com/*?*ref=
+https://trackingweb.bitunix.com/*?*source=
+https://trackingweb.bitunix.com/*?*vipCode=
+https://trackingweb.bitunix.com/*?*inviteCode=
+https://trackingweb.bitunix.com/?s=*
+https://trackingweb.bitunix.com

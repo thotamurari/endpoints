@@ -1,0 +1,120 @@
+https://eager-blond-boar.rmq5.cloudamqp.com/
+https://eager-blond-boar.rmq5.cloudamqp.com/js/ejs-1.0.min.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/jquery-3.5.1.min.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/jquery.flot-0.8.1.min.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/jquery.flot-0.8.1.time.min.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/sammy-0.7.6.min.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/json2-2016.10.28.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/base64.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/global.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/main.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/prefs.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/formatters.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/charts.js
+https://eager-blond-boar.rmq5.cloudamqp.com/js/oidc-oauth/bootstrap.js
+https://eager-blond-boar.rmq5.cloudamqp.com/css/light.css
+https://eager-blond-boar.rmq5.cloudamqp.com/css/dark.css
+https://eager-blond-boar.rmq5.cloudamqp.com/css/main.css
+https://eager-blond-boar.rmq5.cloudamqp.com/favicon.ico
+https://eager-blond-boar.rmq5.cloudamqp.com/js/theme-switcher.js
+https://eager-blond-boar.rmq5.cloudamqp.com/img/bg-binary.png
+https://eager-blond-boar.rmq5.cloudamqp.com/img/collapse.png
+https://eager-blond-boar.rmq5.cloudamqp.com/img/expand.png
+https://eager-blond-boar.rmq5.cloudamqp.com/img/auto.svg
+https://eager-blond-boar.rmq5.cloudamqp.com/img/dark.svg
+https://eager-blond-boar.rmq5.cloudamqp.com/img/light.svg
+If messages to this exchange cannot otherwise be routed, send them to the alternate exchange named here.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/ae.html">alternate-exchange</a>" argument.)
+How long a message published to a queue can live before it is discarded (milliseconds).<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/ttl.html#per-queue-message-ttl">x-message-ttl</a>" argument.)
+If a consumer does not ack its delivery for more than the <a href="https://www.rabbitmq.com/consumers.html#acknowledgement-timeout">timeout value</a> (30 minutes by default), its channel will be closed with a <code>PRECONDITION_FAILED</code> channel exception.
+How long a queue can be unused for before it is automatically deleted (milliseconds).<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/ttl.html#queue-ttl">x-expires</a>" argument.)
+How many (ready) messages a queue can contain before it starts to drop them from its head.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/maxlength.html">x-max-length</a>" argument.)
+Total body size for ready messages a queue can contain before it starts to drop them from its head.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/maxlength.html">x-max-length-bytes</a>" argument.)
+Optional name of an exchange to which messages will be republished if they are rejected or expire.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/dlx.html">x-dead-letter-exchange</a>" argument.)
+Optional replacement routing key to use when a message is dead-lettered. If this is not set, the message\'s original routing key will be used.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/dlx.html">x-dead-letter-routing-key</a>" argument.)
+If set, makes sure only one consumer at a time consumes from the queue and fails over to another registered consumer in case the active one is cancelled or dies.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/consumers.html#single-active-consumer">x-single-active-consumer</a>" argument.)
+Maximum number of priority levels for the queue to support; if not set, the queue will not support message priorities.<br/>(Sets the "<a target="_blank" href="https://rabbitmq.com/priority.html">x-max-priority</a>" argument.)
+Sets the <a target="_blank" href="https://www.rabbitmq.com/maxlength.html#overflow-behaviour">queue overflow behaviour</a>. This determines what happens to messages when the maximum length of a queue is reached. Valid values are <code>drop-head</code>, <code>reject-publish</code> or <code>reject-publish-dlx</code>. The quorum queue type only supports <code>drop-head</code> and <code>reject-publish</code>.
+Deprecated: please use `queue-leader-locator` instead. <a target="_blank" href="https://www.rabbitmq.com/docs/clustering#replica-placement">Controls which node the queue will be running on.</a>
+Channel guarantee mode. Can be one of the following, or neither:<br/> \
+      <dl> \
+        <dt><abbr title="Confirm">C</abbr> &ndash; <a target="_blank" href="https://www.rabbitmq.com/confirms.html">confirm</a></dt> \
+        <dd>Channel will send streaming publish confirmations.</dd> \
+        <dt><abbr title="Transactional">T</abbr> &ndash; <a target="_blank" href="https://www.rabbitmq.com/amqp-0-9-1-reference.html#class.tx">transactional</a></dt> \
+        <dd>Channel is transactional.</dd> \
+      </dl>
+<p>File descriptor count and limit, as reported by the operating \
+      system. The count includes network sockets and file handles.</p> \
+      <p>To optimize disk access RabbitMQ uses as many file descriptors as \
+      needed, so the limit must be high enough for safe operation.</p> \
+      <p>To change the limit on Unix / Linux, use "ulimit -n". To change \
+      the limit on Windows, set the ERL_MAX_PORTS environment variable</p> \
+      <p>To report used file handles on Windows, handle.exe from \
+      sysinternals must be installed in your path. You can download it \
+      <a target="_blank" href="https://technet.microsoft.com/en-us/sysinternals/bb896655">here</a>.</p>
+<p>The <a target="_blank" href="https://www.rabbitmq.com/memory.html#memsup">memory \
+      alarm</a> for this node has gone off. It will block \
+      incoming network traffic until the memory usage drops below \
+      the watermark.</p>\
+      <p>Note that the pale line in this case indicates the high watermark \
+      in relation to how much memory is used in total. </p>
+The <a target="_blank" href="https://www.rabbitmq.com/memory.html#diskfreesup">disk \
+      free space alarm</a> for this node has gone off. It will block \
+      incoming network traffic until the amount of free space exceeds \
+      the limit.
+Comma-separated list of tags to apply to the user. Currently \
+       <a target="_blank" href="https://www.rabbitmq.com/management.html#permissions">supported \
+       by the management plugin</a>: \
+        <dt>management</dt> \
+        <dd> \
+          User can access the management plugin \
+        </dd> \
+        <dt>policymaker</dt> \
+          User can access the management plugin and manage policies and \
+          parameters for the vhosts they have access to. \
+        <dt>monitoring</dt> \
+          User can access the management plugin and see all connections and \
+          channels as well as node-related information. \
+        <dt>administrator</dt> \
+          User can do everything monitoring can do, manage users, \
+          vhosts and permissions, close other user\'s connections, and manage \
+          policies and parameters for all vhosts. \
+      </dl> \
+      <p> \
+        Note that you can set any tag here; the links for the above four \
+        tags are just for convenience. \
+      </p>
+There is no <a target="_blank" href="https://www.rabbitmq.com/memory.html#diskfreesup">disk space low watermark</a> set. RabbitMQ will not take any action to avoid running out of disk space.
+<p>Note that the memory details shown here are only updated on request - they could be too expensive to calculate every few seconds on a busy server.</p><p><a target="_blank" href="https://www.rabbitmq.com/memory-use.html">Read more</a> on memory use.</p>
+<p>The setting <code>vm_memory_calculation_strategy</code> defines which of the below memory values is used to check if the memory usage reaches the watermark or paging to disk is required.</p><p><a target="_blank" href="https://www.rabbitmq.com/memory-use.html">Read more</a> on memory use.</p>
+<p>This value can be calculated using different strategies, see the <code>vm_memory_calculation_strategy</code> configuration setting.</p><p><a target="_blank" href="https://www.rabbitmq.com/memory-use.html">Read more</a> on memory use.</p>
+In order to monitor the number of file descriptors in use on Windows, RabbitMQ needs the <a href="https://technet.microsoft.com/en-us/sysinternals/bb896655" target="_blank">handle.exe command line tool from Microsoft</a>. Download it and place it in the path (e.g. in C:\Windows).
+Whether the consumer is active or not, i.e. whether the consumer can get messages from the queue. \
+    When single active consumer is enabled for the queue, only one consumer at a time is active. \
+    When single active consumer is disabled for the queue, consumers are active by default. \
+    For a quorum queue, a consumer can be inactive because its owning node is suspected down. <br/><br/> \
+    (<a href="https://www.rabbitmq.com/consumers.html#active-consumer" target="_blank">Documentation</a>)
+<a href="https://www.rabbitmq.com/consumers.html">AMQP 0-9-1 consumers</a> belong to a channel, \
+    and <a href="https://www.rabbitmq.com/stream.html">stream consumers</a> belong to a stream connection.
+Rate at which per-message persister operations take place on this node. See \
+     <a href="https://www.rabbitmq.com/persistence-conf.html" target="_blank">here</a> \
+     for more information on the persister. \
+      <dl>\
+        <dt>QI Journal</dt>\
+        <dd>Rate at which message information (publishes, deliveries and \
+            acknowledgements) is written to queue index journals.</dd>\
+        <dt>Store Read</dt>\
+        <dd>Rate at which messages are read from the message store.</dd>\
+        <dt>Store Write</dt>\
+        <dd>Rate at which messages are written to the message store.</dd>\
+Rate at which whole-file persister operations take place on this node. See \
+        <dt>QI Read</dt>\
+        <dd>Rate at which queue index segment files are read.</dd>\
+        <dt>QI Write</dt>\
+        <dd>Rate at which queue index segment files are written. </dd>\
+Name of the client application as sent from client to RabbitMQ in the "container-id" field of the AMQP 1.0 <a target="_blank" href="https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-transport-v1.0-os.html#type-open">open</a> frame.
+<a target="_blank" href="https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-transport-v1.0-os.html#section-links">Links</a> where the client is the sender/publisher and RabbitMQ is the receiver of messages.
+<a target="_blank" href="https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-transport-v1.0-os.html#section-links">Links</a> where the client is the receiver/consumer and RabbitMQ is the sender of messages.
+The "address" field of the link <a target="_blank" href="https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-messaging-v1.0-os.html#type-target">target</a>.
+The "address" field of the link <a target="_blank" href="https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-messaging-v1.0-os.html#type-source">source</a>.
+<a target="_blank" href="https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-transport-v1.0-os.html#type-sender-settle-mode">Sender Settle Mode</a>
+https://eager-blond-boar.rmq5.cloudamqp.com/nodes

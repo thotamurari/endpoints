@@ -1,0 +1,106 @@
+https://drf-gitlab.cea.fr/
+https://drf-gitlab.cea.fr/autocomplete/users
+https://drf-gitlab.cea.fr/autocomplete/projects
+https://drf-gitlab.cea.fr/search
+https://drf-gitlab.cea.fr/admin
+https://drf-gitlab.cea.fr/profile
+https://drf-gitlab.cea.fr/dashboard
+https://drf-gitlab.cea.fr/users
+https://drf-gitlab.cea.fr/api/v*
+https://drf-gitlab.cea.fr/help
+https://drf-gitlab.cea.fr/s/
+https://drf-gitlab.cea.fr/-/profile
+https://drf-gitlab.cea.fr/-/profile/
+https://drf-gitlab.cea.fr/-/user_settings/
+https://drf-gitlab.cea.fr/-/ide/
+https://drf-gitlab.cea.fr/-/experiment
+https://drf-gitlab.cea.fr/users/sign_in
+https://drf-gitlab.cea.fr/users/sign_up
+https://drf-gitlab.cea.fr/users/*/snippets
+https://drf-gitlab.cea.fr/*/new
+https://drf-gitlab.cea.fr/*/edit
+https://drf-gitlab.cea.fr/*/raw
+https://drf-gitlab.cea.fr/*/realtime_changes
+https://drf-gitlab.cea.fr/groups/*/-/analytics
+https://drf-gitlab.cea.fr/groups/*/-/analytics/
+https://drf-gitlab.cea.fr/groups/*/-/insights/
+https://drf-gitlab.cea.fr/groups/*/-/issues_analytics
+https://drf-gitlab.cea.fr/groups/*/-/contribution_analytics
+https://drf-gitlab.cea.fr/groups/*/-/group_members
+https://drf-gitlab.cea.fr/groups/*/-/saml/
+https://drf-gitlab.cea.fr/groups/*/-/saml_group_links
+https://drf-gitlab.cea.fr/groups/*/-/settings/
+https://drf-gitlab.cea.fr/groups/*/-/billings
+https://drf-gitlab.cea.fr/groups/*/-/hooks
+https://drf-gitlab.cea.fr/groups/*/-/projects
+https://drf-gitlab.cea.fr/*/*.git$
+https://drf-gitlab.cea.fr/*/*.git/*
+https://drf-gitlab.cea.fr/*/archive/
+https://drf-gitlab.cea.fr/*/repository/archive*
+https://drf-gitlab.cea.fr/*/activity
+https://drf-gitlab.cea.fr/*/-/project_members
+https://drf-gitlab.cea.fr/*/-/blame/
+https://drf-gitlab.cea.fr/*/-/branches
+https://drf-gitlab.cea.fr/*/-/commits/
+https://drf-gitlab.cea.fr/*/-/commit
+https://drf-gitlab.cea.fr/*/commit/*.patch
+https://drf-gitlab.cea.fr/*/commit/*.diff
+https://drf-gitlab.cea.fr/*/-/compare/
+https://drf-gitlab.cea.fr/*/-/network/
+https://drf-gitlab.cea.fr/*/path_locks
+https://drf-gitlab.cea.fr/*/merge_requests/*.patch
+https://drf-gitlab.cea.fr/*/merge_requests/*.diff
+https://drf-gitlab.cea.fr/*/merge_requests/*/diffs
+https://drf-gitlab.cea.fr/*/services
+https://drf-gitlab.cea.fr/*/uploads/
+https://drf-gitlab.cea.fr/*/-/import
+https://drf-gitlab.cea.fr/*/-/requirements_management/
+https://drf-gitlab.cea.fr/*/-/pipelines
+https://drf-gitlab.cea.fr/*/-/pipeline_schedules
+https://drf-gitlab.cea.fr/*/-/jobs
+https://drf-gitlab.cea.fr/*/-/ci/
+https://drf-gitlab.cea.fr/*/-/quality/
+https://drf-gitlab.cea.fr/*/-/licenses
+https://drf-gitlab.cea.fr/*/-/security/
+https://drf-gitlab.cea.fr/*/-/dependencies
+https://drf-gitlab.cea.fr/*/-/audit_events
+https://drf-gitlab.cea.fr/*/-/on_demand_scans
+https://drf-gitlab.cea.fr/*/-/feature_flags
+https://drf-gitlab.cea.fr/*/-/ml/
+https://drf-gitlab.cea.fr/*/-/environments
+https://drf-gitlab.cea.fr/*/-/clusters
+https://drf-gitlab.cea.fr/*/-/terraform
+https://drf-gitlab.cea.fr/*/-/terraform_module_registry
+https://drf-gitlab.cea.fr/*/-/*/configuration
+https://drf-gitlab.cea.fr/*/-/error_tracking
+https://drf-gitlab.cea.fr/*/-/metrics
+https://drf-gitlab.cea.fr/*/-/alert_management
+https://drf-gitlab.cea.fr/*/-/incidents
+https://drf-gitlab.cea.fr/*/-/oncall_schedules
+https://drf-gitlab.cea.fr/*/-/escalation_policies
+https://drf-gitlab.cea.fr/*/-/*/service_desk
+https://drf-gitlab.cea.fr/*/-/analytics
+https://drf-gitlab.cea.fr/*/-/analytics/
+https://drf-gitlab.cea.fr/*/-/value_stream_analytics
+https://drf-gitlab.cea.fr/*/-/graphs/
+https://drf-gitlab.cea.fr/*/insights/
+https://drf-gitlab.cea.fr/*/-/pipelines/
+https://drf-gitlab.cea.fr/*/-/settings/
+https://drf-gitlab.cea.fr/*/-/hooks
+https://drf-gitlab.cea.fr/*/-/usage_quotas
+https://drf-gitlab.cea.fr/search/opensearch.xml
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.search.show-super_sidebar.052f515d.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.registrations.new-pages.sessions.new.bd757b99.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--1ccd7d89.8deea551.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/runtime.d768783b.bundle.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.sessions.new-pages.users-pages.users.show-62bbbb3c.ec8c904f.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.snippets.show-super_sidebar.af1f9ecd.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-55dde355.128a952b.chunk.js
+https://drf-gitlab.cea.fr/-/manifest.json
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-c78a0679.f4864b25.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/pages.sessions.new.afc2eff0.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.706284b3.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://drf-gitlab.cea.fr/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.db04dd7a.chunk.js
+

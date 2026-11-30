@@ -1,0 +1,4 @@
+https://accounts.spotify.com/.well-known/
+https://accounts.spotify.com/*/login
+https://accounts.spotify.com/
+https://accounts.spotify.com

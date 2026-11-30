@@ -1,0 +1,38 @@
+https://explorer.tectum.io
+https://explorer.tectum.io/manifest.json
+[url] - [code-200] - https://explorer.tectum.io/assets/index-CpFFL0XN.js
+
+https://explorer.tectum.io/assets/application/json
+https://explorer.tectum.io/application/json
+https://explorer.tectum.io/currency
+https://explorer.tectum.io/softnote/:serialNumber
+https://explorer.tectum.io/:key
+https://explorer.tectum.io/assets/text/plain
+https://explorer.tectum.io/assets/video/webm
+https://explorer.tectum.io/application/x-www-form-urlencoded
+https://explorer.tectum.io/softnote
+https://explorer.tectum.io/assets/text/csv
+https://explorer.tectum.io/explorer/transactions/custom
+https://explorer.tectum.io/explorer/transactions
+https://explorer.tectum.io/video/mp4
+https://explorer.tectum.io/explorer/statistics/all
+[url] - [code-200] - https://explorer.tectum.io/assets/qr-scanner-worker.min-D85Z9gVD.js
+https://explorer.tectum.io/video/webm
+https://explorer.tectum.io/:key/transaction/:hash
+https://explorer.tectum.io/text/plain
+https://explorer.tectum.io/explorer/search
+https://explorer.tectum.io/explorer/address
+https://explorer.tectum.io/explorer/statistics/softnote
+https://explorer.tectum.io/explorer/events
+https://api.explorer.tectum.io
+https://explorer.tectum.io/explorer/transaction
+https://explorer.tectum.io/assets/application/x-www-form-urlencoded
+https://explorer.tectum.io/text/csv
+https://explorer.tectum.io/:key/address/:address
+[url] - [code-200] - https://explorer.tectum.io/qr-scanner-worker.min-D85Z9gVD.js
+https://explorer.tectum.io/explorer/statistics
+https://explorer.tectum.io/assets/video/mp4
+https://explorer.tectum.io/search
+https://explorer.tectum.io/image/png
+https://explorer.tectum.io/assets/application/javascript
+https://explorer.tectum.io/application/javascript

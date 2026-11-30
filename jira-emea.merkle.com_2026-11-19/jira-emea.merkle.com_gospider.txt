@@ -1,0 +1,165 @@
+https://jira-emea.merkle.com/sr/
+https://jira-emea.merkle.com/si/
+https://jira-emea.merkle.com/charts
+https://jira-emea.merkle.com/secure/ConfigureReport.jspa
+https://jira-emea.merkle.com/secure/ConfigureReport!default.jspa
+https://jira-emea.merkle.com/secure/attachmentzip/
+https://jira-emea.merkle.com/secure/AboutPage.jspa
+https://jira-emea.merkle.com/secure/JiraCreditsPage!default.jspa
+https://jira-emea.merkle.com/secure/credits/AroundTheWorld!default.jspa
+https://jira-emea.merkle.com/secure/ViewKeyboardShortcuts!default.jspa
+https://jira-emea.merkle.com/secure/ViewProfile.jspa
+https://jira-emea.merkle.com/login.jsp
+https://jira-emea.merkle.com
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fsecure%2Fattachmentzip
+[url] - [code-200] - https://jira-emea.merkle.com/s/-5navam/10030027/kvp59v/5.1.31/_/download/resources/com.atlassian.plugins.authentication.atlassian-authentication-plugin:save-fragment/js.cookie.js
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js?plugins.jquery.migrate.not.load=false
+
+https://jira-emea.merkle.com/secure/MyJiraHome.jspa
+https://jira-emea.merkle.com/secure/Dashboard.jspa
+https://jira-emea.merkle.com/osd.jsp
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+[url] - [code-200] - https://jira-emea.merkle.com/s/4783147636f745c9d79357ca77ee10ce-CDN/-5navam/10030027/kvp59v/4d2e9d4215a0acc85dc23fd6169259a4/_/download/contextbatch/js/atl.general,jira.global,jira.general,-_super/batch.js?_v=063fd5b&agile_global_admin_condition=true&assets-chaperone-condition-assets-imports-global-view-chaperone-sync-key=true&content-type=text%2Fjavascript&feature-flag-condition-assets.imports.global.view=true&feature-flag-condition-assets.imports.global.view.chaperone=true&i18n-function-namespace-disabled=false&jag=true&locale=en-GB&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira-emea.merkle.com/s/547bee80b8c6c465d2d322f0091bc67e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:group-pickers/jira.webresources:group-pickers.js?i18n-function-namespace-disabled=false&locale=en-GB
+[url] - [code-200] - https://jira-emea.merkle.com/s/c47b5bc52e8d07ad1b891137ffb9b9a6-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:autocomplete/jira.webresources:autocomplete.js?i18n-function-namespace-disabled=false&locale=en-GB
+[url] - [code-200] - https://jira-emea.merkle.com/s/8aa863b65c09cbe269d5999e523d71e0-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira.webresources:group-label-lozenge.js?locale=en-GB
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+[url] - [code-200] - https://jira-emea.merkle.com/s/c47b5bc52e8d07ad1b891137ffb9b9a6-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:calendar-lib/jira.webresources:calendar-lib.js?i18n-function-namespace-disabled=false&locale=en-GB
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+https://jira-emea.merkle.com/secure/AboutPage.jspa/secure/AboutPage.jspa
+https://jira-emea.merkle.com/login.jsp?os_destination=%2Fsecure%2Fcredits%2FAroundTheWorld%21default.jspa
+[url] - [code-200] - https://jira-emea.merkle.com/s/c47b5bc52e8d07ad1b891137ffb9b9a6-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira.webresources:jira-project-issuetype-fields.js?i18n-function-namespace-disabled=false&locale=en-GB
+[url] - [code-200] - https://jira-emea.merkle.com/s/727aa428b724931b78c56c577969b888-CDN/-5navam/10030027/kvp59v/57a6971f64b180859e2b642fd896717c/_/download/contextbatch/js/atl.global,-_super/batch.js?i18n-function-namespace-disabled=false&locale=en-GB&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:groupbrowser/jira.webresources:groupbrowser.js
+[url] - [code-200] - https://jira-emea.merkle.com/s/547bee80b8c6c465d2d322f0091bc67e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:jira-fields/jira.webresources:jira-fields.js?i18n-function-namespace-disabled=false&locale=en-GB
+[url] - [code-200] - https://jira-emea.merkle.com/s/c47b5bc52e8d07ad1b891137ffb9b9a6-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:searchers-options/jira.webresources:searchers-options.js?i18n-function-namespace-disabled=false&locale=en-GB
+https://jira-emea.merkle.com/login.jsp?os_destination=%2Fsecure%2FJiraCreditsPage%21default.jspa
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:calendar/jira.webresources:calendar.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/resource-phase-checkpoint/hitCheckpoints.js
+[url] - [code-200] - https://jira-emea.merkle.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5navam/10030027/kvp59v/1.0/_/download/batch/jira.webresources:auto-theme-handler/jira.webresources:auto-theme-handler.js
+https://jira-emea.merkle.com/secure/CreateIssue!default.jspa
+[url] - [code-200] - https://jira-emea.merkle.com/s/d992ba71e38e967371ab538b5228d64d-CDN/-5navam/10030027/kvp59v/49b10758df759547ad0d1b1fc28c091a/_/download/contextbatch/js/_super,-jira.webresources:resource-phase-checkpoint-init/batch.js?i18n-function-namespace-disabled=false&locale=en-GB&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira-emea.merkle.com/s/4783147636f745c9d79357ca77ee10ce-CDN/-5navam/10030027/kvp59v/4d2e9d4215a0acc85dc23fd6169259a4/_/download/contextbatch/js/atl.general,jira.global,jira.general,-_super/batch.js?_v=063fd5b&agile_global_admin_condition=true&assets-chaperone-condition-assets-imports-global-view-chaperone-sync-key=true&feature-flag-condition-assets.imports.global.view=true&feature-flag-condition-assets.imports.global.view.chaperone=true&i18n-function-namespace-disabled=false&jag=true&locale=en-GB&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/admin/group-browser/group-browser.js
+[url] - [code-200] - https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fac.js
+https://jira-emea.merkle.com/includes/jira/admin/group-browser/group-label-lozenge.soy
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/init/init-group-pickers-webresource.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/lib/calendar/Calendar-amd.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fs
+[url] - [code-200] - https://jira-emea.merkle.com/includes/lib/calendar/lang/calendar-en.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/common/autoThemeHandler.js
+https://jira-emea.merkle.com/includes/jira/field/templates/groupPickerUtil.soy
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/initMultiGroupPickers.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/eventDeferrer/eventDeferrer.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/groupPickerUtil.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/lib/calendar/Calendar-localisation-moment.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/lib/calendar/Calendar-layerable.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/admin/group-browser/group-label-lozenge.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Ftext%2Fhtml
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Flibs%2Fcalendar
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/admin/admin-flags.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/init/init-jira-project-issuetype-fields-webresource.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/initSingleGroupPickers.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Finit-multi-group-pickers
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fadmin%2Fgroup-browser%2Fgroup-label-lozenge
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fwrm%2Fcontext-path
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/ProjectIssueTypeSelect.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Flayer%2Finline-layer
+https://jira-emea.merkle.com/includes/jira/admin/admin-flags.soy
+[url] - [code-200] - https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fresource-phase-checkpoint%2Finit.js
+[url] - [code-200] - https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fpage%2Fviewissue%2Fmanual-triggers-support.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Finit-single-group-pickers
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Flayer%2Flayer-interactions
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fwrm%2Fdata
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Fproject-issue-type-select
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fevents%2Freasons
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fskate
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fcodebarrel%2Fmanual-triggers-support
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Flist%2Fgroup-descriptor
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Fselect%2Fsingle-select
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Flibs%2Fcalendar-layerable-mixin
+https://jira-emea.merkle.com/rest/api/2/version
+[url] - [code-200] - https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Fresource-phase-checkpoint%2Fresource-phase-checkpoint%2Finit.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Flib%2Fclass
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fissue
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Finit-project-pickers
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fwrm%2Frequire
+https://jira-emea.merkle.com/rest/api/latest/customFields/
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Fselect%2Fmulti-select
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fflag
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Flogger
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fevents
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fevents%2Ftypes
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/searchers/componentPickerOptions.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/searchers/versionPickerOptions.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Fgroup-picker-util
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fapplication%2Fjson
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fsearchers%2Felement%2Fcomponent-picker-options
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/initProjectIssueTypeSelect.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/field/initProjectPickers.js
+https://jira-emea.merkle.com/rest/api/2/priority/page
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/searchers/commonPickersConfig.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Flist%2Fitem-descriptor
+https://jira-emea.merkle.com/secure/popups/GroupPickerBrowser.jspa?
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/searchers/priorityPickerOptions.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fsearchers%2Felement%2Fcommon-pickers-config
+[url] - [code-200] - https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fpage%2Fviewissue%2Fmanual-triggers-init.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/dropdown/Dropdown.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/autocomplete/IssueAutoComplete.js
+https://jira-emea.merkle.com/rest/api/2/groups/picker
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/autocomplete/UserAutoComplete.js
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/autocomplete/RESTAutoComplete.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fsearchers%2Felement%2Fversion-picker-options
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/searchers/commonPickersUtils.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fsearchers%2Felement%2Fpriority-picker-options
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fsearchers%2Felement%2Fcommon-pickers-utils
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Fselect%2Fscrollable-single-select
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Fselect%2Fsuggestion-collection-model
+https://jira-emea.merkle.com/rest/api/2/issue/picker
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Finit-project-issue-type-select
+https://jira-emea.merkle.com/rest/api/2/component/page
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/searchers/multiSelectCustomFieldPickerOptions.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fformatter
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fcalendar%2Flocalisation-moment
+https://jira-emea.merkle.com/rest/api/1.0/users/picker
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Foptions
+https://jira-emea.merkle.com/secure/popups/IssuePicker.jspa?
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fajs%2Fajax%2Fsmart-ajax
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fmoment
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fautocomplete%2Frest-autocomplete
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fbrowser
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/autocomplete/AutoComplete.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fautocomplete%2Fissue-autocomplete
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Fadmin%2Fgroup-browser%2Fjira%2Fadmin%2Fgroup-browser%2Fgroup-label-lozenge
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Finit%2Fjira%2Ffield%2Finit-multi-group-pickers
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Ftop-same-origin-window
+https://jira-emea.merkle.com/secure/popups/UserPickerBrowser.jspa?
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fdata%2Fparse-options-from-fieldset
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Fissue-picker
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fsearchers%2Felement%2Fmulti-select-custom-field-picker-options
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fobjects
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Flib%2Fcalendar%2Fjira%2Fmoment
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Ffield%2Fcreate-user-picker-popup-trigger
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Fajs%2Flist%2Fitem-descriptor
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Fajs%2Fselect%2Fsuggestion-collection-model
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Fkey-code
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fdropdown
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Finit%2Fjira%2Ffield%2Finit-single-group-pickers
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fdialog%2Fdialog
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Flib%2Fcalendar%2Fjira%2Fcalendar%2Flocalisation-moment
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Flib%2Fcalendar%2Fjira%2Flibs%2Fcalendar
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Futil%2Fevents
+[url] - [code-200] - https://jira-emea.merkle.com/includes/jira/autocomplete/initAutoCompleteFields.js
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fautocomplete%2Fuser-autocomplete
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Flib%2Fcalendar%2Fjira%2Futil%2Fevents
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Fadmin%2Fgroup-browser%2Fjira%2Fskate
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Fadmin%2Fjira%2Fflag
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Fsearchers%2Fjira%2Fsearchers%2Felement%2Fcomponent-picker-options
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Flib%2Fcalendar%2Fjira%2Fajs%2Flayer%2Finline-layer
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Futil%2Fevents%2Freasons
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Ffield%2Fgroup-picker-util
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Ffield%2Finit-multi-group-pickers
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Fautocomplete%2Fautocomplete
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Fjira%2Ffield%2Fjira%2Fajs%2Fselect%2Fsingle-select
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fjira%2Futil%2Felements
+https://jira-emea.merkle.com/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fjira-emea.merkle.com%2Fincludes%2Flib%2Fcalendar%2Fjira%2Fajs%2Flayer%2Flayer-interactions

@@ -1,0 +1,18 @@
+https://platform.dynata.com
+https://platform.dynata.com/manifest.json
+[url] - [code-200] - https://platform.dynata.com/configData.js
+
+[url] - [code-200] - https://platform.dynata.com/static/js/main.8a476f14.chunk.js
+[url] - [code-200] - https://platform.dynata.com/static/js/2.e6732258.chunk.js
+https://platform.dynata.com/teams/:teamId
+https://platform.dynata.com/users/
+https://platform.dynata.com/teams/
+https://platform.dynata.com/auth/realms/pe/protocol/openid-connect/auth
+https://platform.dynata.com/auth/realms/pe/protocol/openid-connect/logout
+https://platform.dynata.com/users
+https://platform.dynata.com/users/:userId
+https://platform.dynata.com/auth/realms/pe/account/password
+https://platform.dynata.com/callback
+https://platform.dynata.com/settings
+https://platform.dynata.com/teams
+https://platform.dynata.com/unauthorized

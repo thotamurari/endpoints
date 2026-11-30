@@ -1,0 +1,25 @@
+https://synopsformarketing-stage.accenture.com/
+https://synopsformarketing-stage.accenture.com
+https://synopsformarketing-stage.accenture.com/cxl-dev2/
+https://synopsformarketing-stage.accenture.com/cxl-stg/
+https://synopsformarketing-stage.accenture.com/cxl-qa2/
+https://synopsformarketing-stage.accenture.com/cxl-qa3/
+https://synopsformarketing-stage.accenture.com/cxl-hotfix/
+https://synopsformarketing-stage.accenture.com/cxl-dev4/
+https://synopsformarketing-stage.accenture.com/cxl-dev1/
+https://synopsformarketing-stage.accenture.com/cxl-qa4/
+https://synopsformarketing-stage.accenture.com/cxl-qa1/
+https://synopsformarketing-stage.accenture.com/cxl-dev3/
+https://synopsformarketing-stage.accenture.com/cxl-sec/
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-dev2/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-dev4/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-stg/config/env.keys.js
+
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-qa2/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-hotfix/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-qa3/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-qa1/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-qa4/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-dev3/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-dev1/config/env.keys.js
+[url] - [code-200] - https://synopsformarketing-stage.accenture.com/cxl-sec/config/env.keys.js

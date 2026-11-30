@@ -1,0 +1,61 @@
+https://content.freshworks.com
+[url] - [code-200] - https://content.freshworks.com/_next/static/feaVSx7oqEAtikfC48naZ/_ssgManifest.js
+[url] - [code-200] - https://content.freshworks.com/external/hammer/hammer.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/feaVSx7oqEAtikfC48naZ/_buildManifest.js
+
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/webpack-f2654029d997a2c5.js
+[url] - [code-200] - https://browser.sentry-cdn.com/8.13.0/bundle.tracing.replay.min.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/pages/index-fed3d9ca75a64932.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/framework-34c2c0424fa2c81d.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://content.freshworks.com/external/tinymce/tinymce.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.js
+[url] - [code-200] - https://content.freshworks.com/external/pubnub.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.7.1.min.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/main-98654481bf9d1d30.js
+[url] - [code-200] - https://content.freshworks.com/external/typewriter/core.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/pages/_app-94c54c5c7f813210.js
+[url] - [code-200] - https://browser.sentry-cdn.com/8.13.0/bundle.tracing.replay.js
+https://content.freshworks.com/health
+https://content.freshworks.com/deal-room/[id]/assets/external/a/[asset]
+https://content.freshworks.com/deal-room/[id]/assets/all/a/[asset]
+https://content.freshworks.com/collections/[id]/resources/a/[asset]
+https://content.freshworks.com/resources/[id]/assets
+https://content.freshworks.com/deal-room/[id]/action-plan
+https://content.freshworks.com/resources/[id]/collections
+https://content.freshworks.com/collections/[id]/s/[section]/a/[asset]
+https://content.freshworks.com/deal-room/[id]/assets/external
+https://content.freshworks.com/deal-room/[id]/a/[asset]
+https://content.freshworks.com/collections/[id]/resources
+https://content.freshworks.com/collections/[id]/activity
+https://content.freshworks.com/collections/[id]
+https://content.freshworks.com/deal-room/[id]/s/[section]/a/[asset]
+https://content.freshworks.com/deal-room/[id]/sections/[section]
+https://content.freshworks.com/deal-room/[id]/assets/s/[section]/a/[asset]
+https://content.freshworks.com/deal-room/[id]/assets/internal/sections/[section]
+https://content.freshworks.com/static/chunks/
+https://content.freshworks.com/collections/[id]/collaborators
+https://content.freshworks.com/_next/
+https://content.freshworks.com/collections/[id]/sections/[section]
+https://content.freshworks.com/deal-room/[id]/people/internal
+https://content.freshworks.com/collections/[id]/resources/external
+https://content.freshworks.com/collections/[id]/a/[asset]
+https://content.freshworks.com/collections/[id]/overview
+https://content.freshworks.com/deal-room/[id]/people/external
+https://content.freshworks.com/collections/[id]/resources/sections/[section]
+https://content.freshworks.com/deal-room/[id]/overview
+https://content.freshworks.com/assets/[id]/docusign/signing-complete
+https://content.freshworks.com/_next/static/chunks/static/chunks/
+https://content.freshworks.com/deal-room/[id]/assets/internal
+https://content.freshworks.com/deal-room/[id]/assets/a/[asset]
+https://content.freshworks.com/deal-room/[id]/engage
+https://content.freshworks.com/deal-room/[id]/assets/internal/sections/[section]/a/[asset]
+https://content.freshworks.com/deal-room/[id]/assets/internal/a/[asset]
+https://content.freshworks.com/collections/[id]/resources/s/[section]/a/[asset]
+https://content.freshworks.com/deal-room/[id]/engage/[chatId]
+https://content.freshworks.com/deal-room/[id]
+https://content.freshworks.com/assets/[id]
+https://content.freshworks.com/deal-room/[id]/assets/all
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/pages/health-970aede56f81ab53.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/pages/deal-room/%5Bid%5D/assets/internal/sections/%5Bsection%5D-ebd57366a163f94b.js
+[url] - [code-200] - https://content.freshworks.com/_next/static/chunks/pages/collections/%5Bid%5D/resources/a/%5Basset%5D-72eecc90ffbd066d.js

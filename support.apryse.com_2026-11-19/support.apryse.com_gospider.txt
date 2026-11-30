@@ -1,0 +1,45 @@
+https://support.apryse.com/
+https://support.apryse.com/support/search
+https://support.apryse.com/support/tickets/
+https://support.apryse.com/support/login
+https://support.apryse.com/support/login-verification
+https://support.apryse.com/login/normal/
+https://support.apryse.com/helpdesk/attachments
+https://support.apryse.com/helpdesk/
+https://support.apryse.com/public/tickets/
+https://support.apryse.com/*/hit$
+https://support.apryse.com/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://apryse.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fpdftron.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsupport.apryse.com
+https://support.apryse.com/sso/facebook
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/redactor-eef0d60809765e5c12fb5df79e77faec248cc5f349dbeb7e46f29345562d4462.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/i18n/portal/en-29627a12b788171ce22b27ff0d75f59ed16b93ed0d25d8ff8cc1050d1ebb377b.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+https://support.apryse.com/support/tickets/new
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/portal_bottom-5bc9667becba2b259696f850e3bbe649b1b627d23bd811e24c63c4781e70efbc.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/portal_head_v2-42db32fda0d580ef2a2696d2a5027d91fc5799709f745764cc90fe00971eae55.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/prism-96c3735a6ff19327135da540127d6909048554034f47dd1901366ba2f1c038e9.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/livechat_collision-12040366f63f412231932f3b61fc48acaae3fef59b4bbdbcae7595bdcdda5726.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/livechat_initializer-44d207437932ba51d4d1a45802d0f64317144fae10eba07e70da14a118688b1f.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+https://support.apryse.com/support/solutions
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/soundmanager-b98510421ba599d0c17e6203a52ff6a99888fc1a1e1cf53d23b40ffc97da4df6.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+[url] - [code-200] - https://dash.freshworks.com/us-login/static/js/main.34291b1f.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1976032281%3A1795116620124815&access_type=online&client_id=367378856688.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Flogin.freshdesk.com%2Fauth%2Fgoogle_login%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=portal_domain%253Dsupport.apryse.com%2526identifier%253DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkb21haW4iOiJzdXBwb3J0LmFwcnlzZS5jb20iLCJpYXQiOjE3OTUxMTY2MTYyODF9.Z7fKTeD7RJXd-EBCk-8cd75qqxHH4SNcOAdfpa0wmpM%2526at%253DS1pYM20rV3F4cDE2VXIzSWhjWnlUbWN4dHVzdnUyUUx5K1EwUzVIclcrVT0%3D%0A%2526referer_path%253D%2Flogin%2Fnormal%2F&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAO2dD_Y3KcUmtJi_QJaykPjUc3fPAmofyo8o-G6SWM1t9D9iAMz1XsOdoltsJfZP-uq0v9HogGIE2w7U-SD-jfHAjMzTu8WGJqEM8byghSNf-k3WiNfDpGQK1eguqB5XXZgR3CyYMtEx45bYNxM7PXUC0BqldYE72N2rFPLoDh2h1DUPfHYi43dQGdBp7nWJja6MGEFilAJwPGuffSCpH-TC44rE3aLPNFAAAv8j5UE5Fkx1ycJJRIafPgB4mFxszGqp__-E8BXGUvibBBCP-xSPIJTWhZNC_-GvnQm5qldu5ThnAtWebx4KZ1BK0n51F9NklqRSUVy5m_UIqPK6Y73PC6-SepPO8P5F_EiT5TIp2GADC4yXdhAMz2C695e1OlkoZ49T0U_3IAP9JPiZOjjNuTwxwSkcuYa7FNW36jADHV6BU07Uq8O3Zg4Ja7rF99HeoFJ%26flowName%3DGeneralOAuthFlow%26as%3DS-1976032281%253A1795116620124815%26client_id%3D367378856688.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Flogin.freshdesk.com&rart=ANgoxcc-FUUYOZq9bdnC0diQFY_0caamhzZGvrl77OrIWnOnhVZ6ZUcGKXiUdW7wQvZJkbx0USNpBlPx0N1HfTOOeGlzu0BANtfUliod8zRywDVNrniad8g
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/frameworks-c88a824bbb2bde9ff8a5cdeb9805a21b3b81f0389c8cab84f8ad7b0ae1c087c9.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/prism-96c3735a6ff19327135da540127d6909048554034f47dd1901366ba2f1c038e9.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/redactor-eef0d60809765e5c12fb5df79e77faec248cc5f349dbeb7e46f29345562d4462.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/portal_head_v2-42db32fda0d580ef2a2696d2a5027d91fc5799709f745764cc90fe00971eae55.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/portal_bottom-5bc9667becba2b259696f850e3bbe649b1b627d23bd811e24c63c4781e70efbc.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/i18n/portal/en-29627a12b788171ce22b27ff0d75f59ed16b93ed0d25d8ff8cc1050d1ebb377b.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/redactor-eef0d60809765e5c12fb5df79e77faec248cc5f349dbeb7e46f29345562d4462.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/prism-96c3735a6ff19327135da540127d6909048554034f47dd1901366ba2f1c038e9.js

@@ -1,0 +1,18 @@
+https://dashboard.weglot.com/login
+[url] - [code-200] - https://dashboard.weglot.com/build/dashboard-register.8e4d4719.js
+https://dashboard.weglot.com/register
+[url] - [code-200] - https://dashboard.weglot.com/build/3508.60ae8575.js
+[url] - [code-200] - https://dashboard.weglot.com/build/star-rating-svg.e615cf49.js
+https://dashboard.weglot.com/build/images/favicons/manifest.json
+[url] - [code-200] - https://dashboard.weglot.com/build/7421.7cfb66a4.js
+[url] - [code-200] - https://dashboard.weglot.com/build/app.448a0cf7.js
+https://dashboard.weglot.com/forgot-password
+[url] - [code-200] - https://dashboard.weglot.com/build/9336.8add094c.js
+[url] - [code-200] - https://dashboard.weglot.com/build/runtime.1699f895.js
+[url] - [code-200] - https://dashboard.weglot.com/build/8563.b8e133b7.js
+https://api.workos.com/sso/authorize?provider=GoogleOAuth&redirect_uri=https%3A%2F%2Fdashboard.weglot.com%2Flogin%2Fcallback&response_type=code&client_id=client_01G8B8TR6C4J55212F562WDZVR
+
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://dashboard.weglot.com/build/4692.fe7fc37e.js
+[url] - [code-200] - https://dashboard.weglot.com/build/9705.cc6305ef.js
+[url] - [code-200] - https://dashboard.weglot.com/build/password-validator.712c0507.js

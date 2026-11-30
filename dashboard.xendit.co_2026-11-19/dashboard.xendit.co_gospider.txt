@@ -1,0 +1,60 @@
+https://dashboard.xendit.co
+https://dashboard.xendit.co/manifest.json
+[url] - [code-200] - https://dashboard.xendit.co/serviceWorker.js
+[url] - [code-200] - https://dashboard.xendit.co/static/js/8119.56ef5d7c.js
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+[url] - [code-200] - https://dashboard.xendit.co/remoteEntry.js
+[url] - [code-200] - https://dashboard.xendit.co/static/js/index.ed7733e3.js
+
+https://dashboard.xendit.co/jotai/utils
+[url] - [code-200] - https://dashboard.xendit.co/__mf_require_base__.js
+https://dashboard.xendit.co/text/css
+[url] - [code-200] - https://dashboard.xendit.co/logger.js
+https://dashboard.xendit.co/text/javascript
+https://dashboard.xendit.co/
+[url] - [code-200] - https://dashboard-apps.xendit.co/xentreasury/remoteEntry.js
+[url] - [code-200] - https://dashboard-apps.xendit.co/checkout/remoteEntry.js
+https://dashboard.xendit.co/i18nResources
+https://dashboard.xendit.co/MultiplePaymentLinkDetails
+https://dashboard.xendit.co/ConsentPage
+https://dashboard.xendit.co/react-syntax-highlighter/refractor-import
+https://dashboard.xendit.co/BusinessBankings
+[url] - [code-200] - https://dashboard.xendit.co/gtm.js
+https://dashboard.xendit.co/PaymentLinks
+https://dashboard.xendit.co/i18n
+https://dashboard.xendit.co/Invoice
+https://dashboard.xendit.co/AccountOpened
+https://dashboard.xendit.co/ServiceAgreement
+https://dashboard.xendit.co/PaymentLinksCreate
+https://dashboard.xendit.co/NexBusinessAccountOpened
+https://dashboard.xendit.co/RecurringDetails
+[url] - [code-200] - https://www.googletagmanager.com/gtm.js?id=GTM-T75L6CR
+https://dashboard.xendit.co/InvoiceDetailsV2
+https://dashboard.xendit.co/OnDemandDetails
+https://dashboard.xendit.co/Home
+https://dashboard.xendit.co/BatchPaymentLinkDetails
+https://dashboard.xendit.co/Recurring
+https://dashboard.xendit.co/BatchPaymentLinks
+https://dashboard.xendit.co/Error
+https://dashboard.xendit.co/Settings
+https://dashboard.xendit.co/api/auth/token/refresh
+https://dashboard.xendit.co/application/json
+https://dashboard.xendit.co/flash/compiled/FontList.swf
+https://dashboard.xendit.co/api/v2/user/mfa-app
+https://dashboard.xendit.co/api/businesses
+https://dashboard.xendit.co/api/auth/token
+https://dashboard.xendit.co/api/mfa_backup_code
+https://dashboard.xendit.co/api/v2/accounts-platform/dashboard/users/registration
+https://dashboard.xendit.co/api/v2/auth/otp-login
+https://dashboard.xendit.co/api/v2/auth/authorize-otp-login
+https://dashboard.xendit.co/api/auth/email
+https://dashboard.xendit.co/api/v2/users/2fa
+https://dashboard.xendit.co/api/authorize_authenticator_login!
+https://dashboard.xendit.co/api/setup_mfa
+https://dashboard.xendit.co/store/recurring/actions
+https://dashboard.xendit.co/store/customInvoice/actions
+https://dashboard.xendit.co/store/engagement/actions
+https://dashboard.xendit.co/store
+https://dashboard.xendit.co/mfe-config
+https://dashboard.xendit.co/store/invoice/actions
+https://dashboard.xendit.co/store/onDemand/actions

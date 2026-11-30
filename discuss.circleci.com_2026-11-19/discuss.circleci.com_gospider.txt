@@ -1,0 +1,50 @@
+https://discuss.circleci.com/
+https://discuss.circleci.com/admin/
+https://discuss.circleci.com/auth/
+https://discuss.circleci.com/assets/js/browser-update*.js
+https://discuss.circleci.com/email/
+https://discuss.circleci.com/session
+https://discuss.circleci.com/user-api-key
+https://discuss.circleci.com/*?api_key*
+https://discuss.circleci.com/*?*api_key*
+https://discuss.circleci.com/badges
+https://discuss.circleci.com/my
+https://discuss.circleci.com/search
+https://discuss.circleci.com/tag/*/l
+https://discuss.circleci.com/g
+https://discuss.circleci.com/t/*/*.rss
+https://discuss.circleci.com/c/*.rss
+https://discuss.circleci.com
+https://sea2.discourse-cdn.com/circleci/theme-javascripts/d5ad85b2135a5c411e41632c03963ad299f3c22b.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://discuss.circleci.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/theme-javascripts/cd964d6d7ddf329afe621fabdc038ef56b7ab542.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://global.discourse-cdn.com/circleci/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://global.discourse-cdn.com/circleci/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://global.discourse-cdn.com/circleci/assets/js/google-universal-analytics-v4-43cb071f.js
+https://sea2.discourse-cdn.com/circleci/theme-javascripts/b48c62028fc9a90e967b093d7dd6de3ba5225bb7.js?__ws=discuss.circleci.com
+https://discuss.circleci.com/manifest.webmanifest
+https://discuss.circleci.com/opensearch.xml
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/theme-javascripts/0cf5e2542da1f0c705f29e986b6803fc58c659ef.js?__ws=discuss.circleci.com
+
+https://sea2.discourse-cdn.com/circleci/theme-javascripts/340a1f5346ee974315a19a7bd755469127064545.js?__ws=discuss.circleci.com
+https://sea2.discourse-cdn.com/circleci/theme-javascripts/631424976fdcd048510396bc89942d05050e75be.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/theme-javascripts/1e6187a85b8ec4a61787a413fa3f32969afdbfad.js?__ws=discuss.circleci.com
+https://sea2.discourse-cdn.com/circleci/theme-javascripts/bcd8181fc43de6c232173671fc0873073d850558.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://global.discourse-cdn.com/circleci/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/theme-javascripts/a05a4f35af4a43f71142dd7e52e0b46f702fa078.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/theme-javascripts/be402162b81fcd680525a6e3b98338549e7cbf81.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/extra-locales/373de95e586c5b1b48cc37ec0094f4e36487d51c/en/overrides.js?__ws=discuss.circleci.com
+https://sea2.discourse-cdn.com/circleci/theme-javascripts/c186683f5ee2a88db9e850f1f98f97873161289b.js?__ws=discuss.circleci.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/theme-javascripts/db64c0e9aec00d2be20fd182fd1be71a40f3daa5.js?__ws=discuss.circleci.com
+https://discuss.circleci.com/u?order=post_count&period=monthly
+[url] - [code-200] - https://sea2.discourse-cdn.com/circleci/extra-locales/4987b2364a964f6f111b65a26d528932f0483ac9/en/main.js
+https://discuss.circleci.com/latest?max_posts=1
+[url] - [code-200] - https://widget.kapa.ai/kapa-widget.bundle.js
+https://discuss.circleci.com/latest?no_definitions=true&page=1
+https://discuss.circleci.com/u/
+https://discuss.circleci.com/latest.md
+https://discuss.circleci.com/latest.rss
+https://discuss.circleci.com/posts.rss
+[url] - [code-200] - https://global.discourse-cdn.com/circleci/assets/js/discourse-b5l4rtm2.digested.js
+[aws-s3] - circle-macos-docs.s3.amazonaws.com

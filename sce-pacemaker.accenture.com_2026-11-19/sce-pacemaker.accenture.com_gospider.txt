@@ -1,0 +1,31 @@
+https://sce-pacemaker.accenture.com
+[url] - [code-200] - https://sce-pacemaker.accenture.com/msal-browser.min.js?v=1
+[url] - [code-200] - https://sce-pacemaker.accenture.com/auth-config.js?v=5
+[url] - [code-200] - https://sce-pacemaker.accenture.com/nav.js?v=7
+
+[url] - [code-200] - https://sce-pacemaker.accenture.com/auth.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/app.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/api.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/recaps.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/admin.js
+https://sce-pacemaker.accenture.com/acessos
+https://sce-pacemaker.accenture.com/demandas
+https://sce-pacemaker.accenture.com/application/octet-stream
+[url] - [code-200] - https://sce-pacemaker.accenture.com/palette.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/list.js
+https://sce-pacemaker.accenture.com/application/json
+https://sce-pacemaker.accenture.com/recaps
+[url] - [code-200] - https://sce-pacemaker.accenture.com/state.js
+https://sce-pacemaker.accenture.com/api
+[url] - [code-200] - https://sce-pacemaker.accenture.com/panel.js
+https://sce-pacemaker.accenture.com/me
+https://sce-pacemaker.accenture.com/America/Sao_Paulo
+[url] - [code-200] - https://sce-pacemaker.accenture.com/format.js
+https://sce-pacemaker.accenture.com/referencias
+[url] - [code-200] - https://sce-pacemaker.accenture.com/charts.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/nova-demanda.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/lembrete.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/propostas-logic.js
+[url] - [code-200] - https://sce-pacemaker.accenture.com/history.js
+https://sce-pacemaker.accenture.com/devicecode
+https://sce-pacemaker.accenture.com/token

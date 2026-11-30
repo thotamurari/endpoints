@@ -1,0 +1,70 @@
+https://kb.7shifts.com/children
+https://kb.7shifts.com/groups
+https://kb.7shifts.com/organizations
+https://kb.7shifts.com/requests
+https://kb.7shifts.com/registration
+https://kb.7shifts.com/plans
+https://kb.7shifts.com/accounts
+https://kb.7shifts.com/account
+https://kb.7shifts.com/proxy
+https://kb.7shifts.com/rules
+https://kb.7shifts.com/tags
+https://kb.7shifts.com/ticket_fields
+https://kb.7shifts.com/reports
+https://kb.7shifts.com/search
+https://kb.7shifts.com/slas
+https://kb.7shifts.com/integrations
+https://kb.7shifts.com/users
+https://kb.7shifts.com/suspended_tickets
+https://kb.7shifts.com/events
+https://kb.7shifts.com/console
+https://kb.7shifts.com/requests/*/satisfaction/
+https://kb.7shifts.com/hc/activity
+https://kb.7shifts.com/hc/change_language/
+https://kb.7shifts.com/hc/communities/public/topics/*?*filter=
+https://kb.7shifts.com/hc/communities/public/questions$
+https://kb.7shifts.com/hc/communities/public/questions?*filter=
+https://kb.7shifts.com/hc/communities/public/questions/unanswered
+https://kb.7shifts.com/hc/*/signin
+https://kb.7shifts.com/hc/requests/
+https://kb.7shifts.com/hc/*/requests/
+https://kb.7shifts.com/hc/*/requests/new
+https://kb.7shifts.com/hc/*/search
+https://kb.7shifts.com/api/v2/help_center/*/articles/*/stats/view
+https://kb.7shifts.com/api/v2/help_center/community/posts/*/stats/view
+https://kb.7shifts.com/access/normal
+https://kb.7shifts.com/access/sso_bypass
+https://kb.7shifts.com/access/unauthenticated
+https://kb.7shifts.com/theming
+https://kb.7shifts.com/knowledge
+https://kb.7shifts.com/access/
+https://kb.7shifts.com/auth/
+https://kb.7shifts.com/cdn-cgi/
+https://kb.7shifts.com/tickets
+https://kb.7shifts.com
+https://kb.7shifts.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2F7shiftshelp.zendesk.com&auth_origin=360002309873%2Ctrue%2Ctrue&brand_id=360002309873&locale=1&return_to=https%3A%2F%2Fkb.7shifts.com%2F&theme=hc
+https://kb.7shifts.com/auth/v3/signin?return_to=https%3A%2F%2Fkb.7shifts.com%2Frules&role=end_user
+https://kb.7shifts.com/auth/v3/signin?return_to=https%3A%2F%2Fkb.7shifts.com%2Fsuspended_tickets&role=end_user
+https://kb.7shifts.com/auth/v3/signin?role=end_user
+https://kb.7shifts.com/auth/v3/signin?return_to=https%3A%2F%2Fkb.7shifts.com%2Ftags&role=end_user
+https://kb.7shifts.com/agent/admin/ticket_fields
+https://kb.7shifts.com/auth/v3/signin?return_to=https%3A%2F%2Fkb.7shifts.com%2Forganizations&role=end_user
+https://kb.7shifts.com/hc/favicon
+https://kb.7shifts.com/auth/v3/signin?return_to=https%3A%2F%2Fkb.7shifts.com%2Fusers&role=end_user
+https://kb.7shifts.com/auth/v3/signin?brand_id=360002309873&return_to=https%3A%2F%2Fkb.7shifts.com%2Ftheming&role=end_user
+https://kb.7shifts.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://kb.7shifts.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+https://kb.7shifts.com/auth/v3/_next/
+https://kb.7shifts.com/auth/v3/_next/static/chunks/static/chunks/

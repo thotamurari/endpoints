@@ -1,0 +1,23 @@
+https://100.surecloud.com/
+https://100.surecloud.com/login/home
+[url] - [code-200] - https://100.surecloud.com/login/runtime.4c26ed0e14b9976d.js
+[url] - [code-200] - https://100.surecloud.com/login/polyfills.485623452f523505.js
+https://100.surecloud.com/login/
+[url] - [code-200] - https://100.surecloud.com/login/assets/shared-scripts/entry-url-handler.js
+[url] - [code-200] - https://100.surecloud.com/login/jquery-bundle.0449ef2484a0e2c7.js
+[url] - [code-200] - https://100.surecloud.com/login/main.ed7452115126f210.js
+
+https://100.surecloud.com/login/text/xml
+https://100.surecloud.com/login/application/x-www-form-urlencoded
+https://100.surecloud.com/login/mm/dd/yy
+https://100.surecloud.com/login/text/html
+https://100.surecloud.com/login/text/plain
+https://100.surecloud.com/login/application/json
+https://100.surecloud.com/core
+https://100.surecloud.com/login
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/enterprise.js?render=explicit&hl=
+[url] - [code-200] - https://100.surecloud.com/login/jwks.json
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?hl=
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/friendly-challenge@0.9.12/widget.js
+https://100.surecloud.com/login/restful/v1/forms/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/friendly-challenge@0.9.12/widget.min.js

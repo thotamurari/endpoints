@@ -1,0 +1,38 @@
+https://signup.kr.riotgames.com
+https://signup.kr.riotgames.com/manifest.json
+[url] - [code-200] - https://signup.kr.riotgames.com/static/js/main.b2bf6db8.chunk.js
+[url] - [code-200] - https://signup.kr.riotgames.com/static/js/2.7160403b.chunk.js
+[url] - [code-200] - https://lolstatic-a.akamaihd.net/lib/jquery/2.1.3/jquery.min.js
+[url] - [code-200] - https://lolstatic-a.akamaihd.net/lib/jquery/2.1.3/jquery.js
+[url] - [code-200] - https://cmp.osano.com/16BZ95S4qp9Kl2gUA/909cef0e-23e9-4d1e-9524-ba975cf65f7a/osano.js
+
+https://signup.kr.riotgames.com/healup/complete
+https://signup.kr.riotgames.com/signup/v1/account/token
+https://signup.kr.riotgames.com/u14/usage
+https://signup.kr.riotgames.com/signup/v1/account/
+https://signup.kr.riotgames.com/static/js/u14/privacy
+https://signup.kr.riotgames.com/selfauth/v1/identity/
+https://signup.kr.riotgames.com/u14/privacy
+https://signup.kr.riotgames.com/promotion/complete
+https://signup.kr.riotgames.com/auth
+https://signup.kr.riotgames.com/restrictions
+https://signup.kr.riotgames.com/u18/privacy
+https://signup.kr.riotgames.com/promotion/v1/token
+https://signup.kr.riotgames.com/signup/v1/account
+https://signup.kr.riotgames.com/u18/usage
+https://signup.kr.riotgames.com/static/js/u14/usage
+https://signup.kr.riotgames.com/pi
+https://signup.kr.riotgames.com/username
+https://signup.kr.riotgames.com/healup
+https://signup.kr.riotgames.com/parent/token/
+https://signup.kr.riotgames.com/signup/v1/account/email/code
+https://signup.kr.riotgames.com/static/js/u18/privacy
+https://signup.kr.riotgames.com/signup/complete
+https://signup.kr.riotgames.com/signup/v1/account/token/
+https://signup.kr.riotgames.com/usage
+https://signup.kr.riotgames.com/signup/v1/social/account
+https://signup.kr.riotgames.com/static/js/u18/usage
+https://signup.kr.riotgames.com/auth?result={}&csrf=
+https://signup.kr.riotgames.com/privacy
+https://signup.kr.riotgames.com/healup/v1/token
+https://signup.kr.riotgames.com/signup/v1/games

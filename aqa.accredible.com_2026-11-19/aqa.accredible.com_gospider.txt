@@ -1,0 +1,12 @@
+https://aqa.accredible.com
+https://aqa.accredible.com/
+[url] - [code-200] - https://aqa.accredible.com/assets/js/prerender-flags.js
+[url] - [code-200] - https://aqa.accredible.com/polyfills.9c23ed3020d0fe58.js
+[url] - [code-200] - https://aqa.accredible.com/assets/js/google-api-config.js
+[url] - [code-200] - https://aqa.accredible.com/assets/js/unsupported-browser.js
+
+[url] - [code-200] - https://apis.google.com/js/platform.js
+[url] - [code-200] - https://aqa.accredible.com/scripts.e8614ac818c6a7c3.js
+[url] - [code-200] - https://aqa.accredible.com/runtime.441afc5955f296cd.js
+https://aqa.accredible.com/assets/static/unsupported-browser.html
+[url] - [code-200] - https://aqa.accredible.com/main.1ca0e6b2281304f1.js

@@ -1,0 +1,43 @@
+https://advertising.adobe.com/solutions/inplay/integration
+https://advertising.adobe.com/signup/
+https://advertising.adobe.com/api/
+https://advertising.adobe.com/blog/page/
+https://advertising.adobe.com/company/blog/page/
+https://advertising.adobe.com/marketing/usa_today/usa_today/in-stream2.html
+https://advertising.adobe.com/auth/login
+[url] - [code-200] - https://advertising.adobe.com/static/js/lib/jquery/jquery-migrate-1.4.1.min.js?1a45fb0bfae94c5812ac62066125b693b987366c
+[url] - [code-200] - https://advertising.adobe.com/static/js/typekit.js?1a45fb0bfae94c5812ac62066125b693b987366c
+[url] - [code-200] - https://advertising.adobe.com/static/js/lib/jquery/jquery-1.12.4.min.js?1a45fb0bfae94c5812ac62066125b693b987366c
+https://advertising.adobe.com/forgot_password
+[url] - [code-200] - https://advertising.adobe.com/static/js/auth-login/auth-login.js?1a45fb0bfae94c5812ac62066125b693b987366c
+https://advertising.adobe.com/solutions/playtime/overview
+
+https://auth.services.adobe.com/en_US/deeplink.html?deeplink=ssofirst&callback=https%3A%2F%2Fims-na1.adobelogin.com%2Fims%2Fadobeid%2Ftubemogulwww%2FAdobeID%2Fcode%3Fredirect_uri%3Dhttps%253A%252F%252Fadvertising.adobe.com%252Fadcloud%252Fdsp%252Fcampaigns%26code_challenge_method%3Dplain%26use_ms_for_expiry%3Dtrue&client_id=tubemogulwww&scope=AdobeID%2Cadditional_info.projectedProductContext%2Cadditional_info.roles%2Csession%2Cread_organizations%2Copenid&relay=b270ba4d-7254-42a9-99e1-3e94d702cae0&locale=en_US&flow_type=code&idp_flow_type=login&s_p=google%2Cfacebook%2Capple%2Cmicrosoft%2Cline%2Ckakao&response_type=code&code_challenge_method=plain&redirect_uri=https%3A%2F%2Fadvertising.adobe.com%2Fadcloud%2Fdsp%2Fcampaigns&use_ms_for_expiry=true
+https://advertising.adobe.com/solutions/playtime/brandpoint
+https://advertising.adobe.com/solutions/playtime/private_exchange
+[url] - [code-200] - https://advertising.adobe.com/static/js/rebrand_2011_03/tmSiteMap.js
+https://advertising.adobe.com/research/case_studies
+https://advertising.adobe.com/company/careers
+https://advertising.adobe.com/solutions/playtime/targeting
+https://advertising.adobe.com/company/contact
+https://advertising.adobe.com/research/insights
+https://advertising.adobe.com/company/blog
+https://advertising.adobe.com/solutions/oneload/overview
+https://advertising.adobe.com/company/video_highlights
+[url] - [code-200] - https://advertising.adobe.com/static/js/rebrand_2011_03/tmTopMenu.js
+https://advertising.adobe.com/solutions/playtime/reporting
+https://advertising.adobe.com/solutions/playtime/partners
+https://advertising.adobe.com/company/media
+https://advertising.adobe.com/company/about_us
+https://advertising.adobe.com/solutions/playtime/brand_safety
+https://advertising.adobe.com/solutions/playtime/media_buying
+https://advertising.adobe.com/company/team
+https://advertising.adobe.com/solutions/playtime/ad_formats
+https://advertising.adobe.com/research/reports
+[url] - [code-200] - https://advertising.adobe.com/static/js/rebrand_2011_03/jquery.tm.dropdown.js
+https://advertising.adobe.com/playtime/placements
+https://advertising.adobe.com/application/x-www-form-urlencoded
+[url] - [code-200] - https://auth.services.adobe.com/assets/polyfills-legacy-Bzte-0eb.js
+[url] - [code-200] - https://auth.services.adobe.com/assets/deeplink-BDJqdfzG.js
+[url] - [code-200] - https://auth.services.adobe.com/assets/adobe-ims-aep-launch-code/launch-f0788dd6.min.js
+[url] - [code-200] - https://auth.services.adobe.com/assets/polyfills-rFzHfnAy.js

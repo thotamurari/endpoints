@@ -1,0 +1,12 @@
+https://csp.nepa.com
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/oidc-client/1.11.5/oidc-client.slim.min.js
+[url] - [code-200] - https://csp.nepa.com/dist/app.8f63dd4c1586b419149c.min.js
+[url] - [code-200] - https://csp.nepa.com/dist/vendor.ce709686958cec02b987.min.js
+https://csp.nepa.com/site.webmanifest
+[url] - [code-200] - https://csp.nepa.com/dist/oidc-polyfills.4f5a52bf08cb3f94eb1f.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/oidc-client/1.11.5/oidc-client.slim.js
+
+https://csp.nepa.com/text/javascript
+https://csp.nepa.com/
+https://csp.nepa.com/dist/text/javascript
+https://csp.nepa.com/a/b

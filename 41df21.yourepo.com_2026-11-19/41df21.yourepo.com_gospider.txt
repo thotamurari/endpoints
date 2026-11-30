@@ -1,0 +1,10 @@
+https://41df21.yourepo.com/
+https://41df21.yourepo.com/.well-known/
+https://41df21.yourepo.com/Release
+https://41df21.yourepo.com/cgi-bin
+https://41df21.yourepo.com/payment_endpoint
+https://41df21.yourepo.com/*.inc$
+https://41df21.yourepo.com/*.cgi
+https://41df21.yourepo.com/*.bz2$
+https://41df21.yourepo.com/*.deb$
+https://41df21.yourepo.com

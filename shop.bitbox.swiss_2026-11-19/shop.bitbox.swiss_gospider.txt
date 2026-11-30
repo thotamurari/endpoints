@@ -1,0 +1,20 @@
+https://shop.bitbox.swiss
+https://shop.bitbox.swiss/*/account/
+https://shop.bitbox.swiss/dashboard/
+https://shop.bitbox.swiss/checkout/
+https://shop.bitbox.swiss/en/checkout/
+https://shop.bitbox.swiss/de/checkout/
+https://shop.bitbox.swiss/es/checkout/
+https://shop.bitbox.swiss/it/checkout/
+[url] - [code-200] - https://bitbox.swiss/js/config.js
+https://shop.bitbox.swiss/fr/checkout/
+https://shop.bitbox.swiss/en/checkout/business-status/
+[url] - [code-200] - https://bitbox.swiss/js/cookie-monster.js
+https://shop.bitbox.swiss/es/checkout/business-status/
+https://shop.bitbox.swiss/it/checkout/business-status/
+https://shop.bitbox.swiss/de/checkout/business-status/
+https://shop.bitbox.swiss/it/
+[url] - [code-200] - https://shop.bitbox.swiss/static/assets/storefront.e72b719ff45e5ad5273a.js
+https://shop.bitbox.swiss/es/
+https://shop.bitbox.swiss/en/
+https://shop.bitbox.swiss/de/

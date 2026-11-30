@@ -1,0 +1,12 @@
+https://auth.tubantia.nl/consumer
+https://auth.tubantia.nl/consumer/%2A
+https://auth.tubantia.nl/publisher
+https://auth.tubantia.nl/publisher/%2A
+https://auth.tubantia.nl/home/register%2A
+https://auth.tubantia.nl/register
+https://auth.tubantia.nl/member
+https://auth.tubantia.nl/admin
+https://auth.tubantia.nl/id/api/v1/identity/userinfo
+https://auth.tubantia.nl/register/submitRegistration%2A
+https://auth.tubantia.nl/member/%2A
+https://auth.tubantia.nl/admin/%2A

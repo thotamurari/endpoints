@@ -1,0 +1,13 @@
+https://vyxal.pythonanywhere.com
+[url] - [code-200] - https://vyxal.pythonanywhere.com/static/keyboard.js
+[url] - [code-200] - https://kit.fontawesome.com/a38835a39e.js
+
+[url] - [code-200] - https://unpkg.com/htm@3.1.1/dist/htm.umd.js
+[url] - [code-200] - https://vyxal.github.io/Vylight/mode-vyxal.js
+[url] - [code-200] - https://vyxal.pythonanywhere.com/static/parsed_yaml.js
+[url] - [code-200] - https://vyxal.pythonanywhere.com/static/main.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/codemirror@5.62.0/lib/codemirror.min.js
+[url] - [code-200] - https://vyxal.pythonanywhere.com/static/vyncode.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/codemirror@5.62.0/lib/codemirror.js
+https://vyxal.pythonanywhere.com/kill
+https://vyxal.pythonanywhere.com/execute

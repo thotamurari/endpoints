@@ -1,0 +1,12 @@
+https://im.centraalbeheer.nl
+https://im.centraalbeheer.nl/auth/zakelijk/inloggen
+[url] - [code-200] - https://im.centraalbeheer.nl/assets/scripts/client/static/directives.min.js?v=639292057960000000
+[url] - [code-200] - https://im.centraalbeheer.nl/assets/scripts/client/static/polyfills.min.js?v=639292057960000000
+https://im.centraalbeheer.nl/
+[url] - [code-200] - https://im.centraalbeheer.nl/assets/session-refresh/js/sessionrefresh.js
+
+[url] - [code-200] - https://im.centraalbeheer.nl/assets/js/main.js?v=639292057960000000
+https://im.centraalbeheer.nl/auth
+https://im.centraalbeheer.nl/api/AuthSession/Refresh
+[url] - [code-200] - https://im.centraalbeheer.nl/assets/scripts/client/apps/inloggen/browser/main-24DOHAUJ.js
+[url] - [code-200] - https://im.centraalbeheer.nl/assets/scripts/client/apps/inloggen/browser/polyfills-7SWZNXZZ.js

@@ -1,0 +1,10 @@
+https://community.pagerduty.com/*/members/*
+https://community.pagerduty.com/*?userid=*
+https://community.pagerduty.com/*&userid=*
+https://community.pagerduty.com/*?sort=*
+https://community.pagerduty.com/*&sort=*
+https://community.pagerduty.com/*?search_type=tag*
+https://community.pagerduty.com/*&search_type=tag*
+https://community.pagerduty.com/*search?q=*
+https://community.pagerduty.com/*postid=*
+https://community.pagerduty.com

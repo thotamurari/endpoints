@@ -1,0 +1,66 @@
+https://help.drivethrurpg.com/children
+https://help.drivethrurpg.com/groups
+https://help.drivethrurpg.com/organizations
+https://help.drivethrurpg.com/requests
+https://help.drivethrurpg.com/registration
+https://help.drivethrurpg.com/plans
+https://help.drivethrurpg.com/accounts
+https://help.drivethrurpg.com/account
+https://help.drivethrurpg.com/proxy
+https://help.drivethrurpg.com/rules
+https://help.drivethrurpg.com/tags
+https://help.drivethrurpg.com/ticket_fields
+https://help.drivethrurpg.com/reports
+https://help.drivethrurpg.com/search
+https://help.drivethrurpg.com/slas
+https://help.drivethrurpg.com/integrations
+https://help.drivethrurpg.com/users
+https://help.drivethrurpg.com/suspended_tickets
+https://help.drivethrurpg.com/events
+https://help.drivethrurpg.com/console
+https://help.drivethrurpg.com/requests/*/satisfaction/
+https://help.drivethrurpg.com/hc/activity
+https://help.drivethrurpg.com/hc/change_language/
+https://help.drivethrurpg.com/hc/communities/public/topics/*?*filter=
+https://help.drivethrurpg.com/hc/communities/public/questions$
+https://help.drivethrurpg.com/hc/communities/public/questions?*filter=
+https://help.drivethrurpg.com/hc/communities/public/questions/unanswered
+https://help.drivethrurpg.com/hc/*/signin
+https://help.drivethrurpg.com/hc/requests/
+https://help.drivethrurpg.com/hc/*/requests/
+https://help.drivethrurpg.com/hc/*/requests/new
+https://help.drivethrurpg.com/hc/*/search
+https://help.drivethrurpg.com/api/v2/help_center/*/articles/*/stats/view
+https://help.drivethrurpg.com/api/v2/help_center/community/posts/*/stats/view
+https://help.drivethrurpg.com/access/normal
+https://help.drivethrurpg.com/access/sso_bypass
+https://help.drivethrurpg.com/access/unauthenticated
+https://help.drivethrurpg.com/theming
+https://help.drivethrurpg.com/knowledge
+https://help.drivethrurpg.com/access/
+https://help.drivethrurpg.com/auth/
+https://help.drivethrurpg.com/cdn-cgi/
+https://help.drivethrurpg.com/tickets
+https://help.drivethrurpg.com
+https://help.drivethrurpg.com/agent/admin/ticket_fields
+https://help.drivethrurpg.com/auth/v3/signin?role=end_user
+https://help.drivethrurpg.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Frules&role=end_user
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Ftickets&role=agent
+https://help.drivethrurpg.com/auth/v3/signin?brand_id=10015612001047&return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Ftheming&role=end_user
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Fusers&role=end_user
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Freports&role=agent
+https://help.drivethrurpg.com/hc
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Forganizations&role=end_user
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Fsuspended_tickets&role=end_user
+https://help.roll20.net/auth/v3/signin?return_to=https%3A%2F%2Fhelp.drivethrurpg.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://help.drivethrurpg.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://help.drivethrurpg.com/auth/v3/register?brand_id=10015612001047&return_to=null&locale=en-us
+[url] - [code-200] - https://help.drivethrurpg.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.drivethrurpg.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.drivethrurpg.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.drivethrurpg.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.drivethrurpg.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js

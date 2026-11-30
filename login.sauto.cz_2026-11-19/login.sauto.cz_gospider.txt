@@ -1,0 +1,19 @@
+https://login.sauto.cz
+[url] - [code-200] - https://login.sauto.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://login.sauto.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+
+https://login.sauto.cz/logout
+https://login.sauto.cz/resident-key
+https://login.sauto.cz/tfa
+https://login.sauto.cz/refresh-secure
+https://login.seznam.cz/?serviceId=ucet&returnURL=https%3A%2F%2Flogin.sauto.cz%2Fsecure
+https://login.seznam.cz/?serviceId=ucet&returnURL=https%3A%2F%2Flogin.sauto.cz%2Freauth
+https://login.sauto.cz/recover
+[url] - [code-200] - https://gacz.hit.gemius.pl/xgemius.js
+https://login.sauto.cz/gdpr-delete
+https://login.sauto.cz/?idp-error=mismatch
+[url] - [code-200] - https://login.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://login.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+https://login.seznam.cz/?service=ucet&return_url=https%3A%2F%2Flogin.sauto.cz%2Freauth
+https://login.seznam.cz/?service=ucet&return_url=https%3A%2F%2Flogin.sauto.cz%2Fsecure

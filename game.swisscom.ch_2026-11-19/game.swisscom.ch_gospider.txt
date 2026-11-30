@@ -1,0 +1,11 @@
+https://game.swisscom.ch
+[url] - [code-200] - https://scom.dimaster.io/templates/web/js/master.js?23
+[url] - [code-200] - https://game.swisscom.ch/cp/js/jquery.min.js
+[url] - [code-200] - https://sdx.scsstatic.ch/v3.15.0/js/webcomponents/webcomponents/webcomponents.esm.js
+[url] - [code-200] - https://sdx.scsstatic.ch/v3.15.0/js/sdx.min.js
+[url] - [code-200] - https://sdx.scsstatic.ch/v3.15.0/js/sdx.js
+
+https://game.swisscom.ch/application/x-www-form-urlencoded
+https://game.swisscom.ch/text/plain
+https://game.swisscom.ch/text/xml
+https://game.swisscom.ch/text/html

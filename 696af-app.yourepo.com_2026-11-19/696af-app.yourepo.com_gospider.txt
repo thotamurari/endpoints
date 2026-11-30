@@ -1,0 +1,10 @@
+https://696af-app.yourepo.com/
+https://696af-app.yourepo.com/.well-known/
+https://696af-app.yourepo.com/Release
+https://696af-app.yourepo.com/cgi-bin
+https://696af-app.yourepo.com/payment_endpoint
+https://696af-app.yourepo.com/*.inc$
+https://696af-app.yourepo.com/*.cgi
+https://696af-app.yourepo.com/*.bz2$
+https://696af-app.yourepo.com/*.deb$
+https://696af-app.yourepo.com

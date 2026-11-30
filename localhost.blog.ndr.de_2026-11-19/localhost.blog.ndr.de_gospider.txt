@@ -1,0 +1,10 @@
+https://localhost.blog.ndr.de
+https://localhost.blog.ndr.de/n-joy/appmedien
+https://localhost.blog.ndr.de/*ut*.xml
+https://localhost.blog.ndr.de/*podcast5654.xml
+https://localhost.blog.ndr.de/*.json
+https://localhost.blog.ndr.de/ratgeber/*?filter=
+https://localhost.blog.ndr.de/*~ardplayer.html
+https://localhost.blog.ndr.de/*.m3u8
+https://localhost.blog.ndr.de/public/teletext/
+https://localhost.blog.ndr.de/

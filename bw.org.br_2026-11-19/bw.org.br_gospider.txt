@@ -1,0 +1,53 @@
+https://bw.org.br
+https://bw.org.br/wp-content/uploads/wc-logs/
+https://bw.org.br/wp-content/uploads/woocommerce_transient_files/
+https://bw.org.br/wp-content/uploads/woocommerce_uploads/
+https://bw.org.br/*?add-to-cart=
+https://bw.org.br/*?*add-to-cart=
+https://bw.org.br/wp-admin/
+https://bw.org.br/wp-admin/admin-ajax.php
+https://bw.org.br/wp-login.php?redirect_to=https%3A%2F%2Fbw.org.br%2Fwp-admin%2F&reauth=1
+https://bw.org.br/feed/
+https://bw.org.br/comments/feed/
+https://bw.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbw.org.br%2F&format=xml
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://bw.org.br/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+https://bw.org.br/wp-json/wp/v2/pages/79
+[url] - [code-200] - https://bw.org.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.js?ver=2.7.2-wc.11.3.0
+https://bw.org.br/adote-uma-crianca/
+https://bw.org.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbw.org.br%2F
+[url] - [code-200] - https://bw.org.br/wp-includes/js/wp-util.min.js?ver=7.1.4
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.js?ver=11.3.0
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/theme.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.min.js?ver=11.3.0
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+https://bw.org.br/parceiros/
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.1
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+[url] - [code-200] - https://bw.org.br/wp-includes/js/wp-util.js?ver=7.1.4
+[url] - [code-200] - https://bw.org.br/wp-includes/js/underscore.js?ver=1.13.8
+https://bw.org.br/xmlrpc.php?rsd
+[url] - [code-200] - https://bw.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.1
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=11.3.0
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+https://bw.org.br/
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/vendors/magnific-popup.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/ow-lightbox.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.4.1
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/drop-down-search.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://bw.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/drop-down-mobile-menu.min.js?ver=4.2.8
+https://bw.org.br/apoio/
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/vendors/flickity.pkgd.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/ow-slider.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/pro-elements/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1
+[url] - [code-200] - https://bw.org.br/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1-wc.11.3.0
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/wp-plugins/woocommerce/woo-custom-features.min.js?ver=4.2.8
+[url] - [code-200] - https://bw.org.br/wp-content/themes/oceanwp/assets/js/scroll-top.min.js?ver=4.2.8

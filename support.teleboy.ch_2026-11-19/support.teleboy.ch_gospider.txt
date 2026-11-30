@@ -1,0 +1,39 @@
+https://support.teleboy.ch/
+https://support.teleboy.ch/support/search
+https://support.teleboy.ch/support/tickets/
+https://support.teleboy.ch/support/login
+https://support.teleboy.ch/support/login-verification
+https://support.teleboy.ch/de/support/search
+https://support.teleboy.ch/de/support/tickets/
+https://support.teleboy.ch/de/support/login
+https://support.teleboy.ch/de/support/login-verification
+https://support.teleboy.ch/en/support/search
+https://support.teleboy.ch/en/support/tickets/
+https://support.teleboy.ch/en/support/login
+https://support.teleboy.ch/en/support/login-verification
+https://support.teleboy.ch/fr/support/search
+https://support.teleboy.ch/fr/support/tickets/
+https://support.teleboy.ch/fr/support/login
+https://support.teleboy.ch/fr/support/login-verification
+https://support.teleboy.ch/it/support/search
+https://support.teleboy.ch/it/support/tickets/
+https://support.teleboy.ch/it/support/login
+https://support.teleboy.ch/it/support/login-verification
+https://support.teleboy.ch/login/normal/
+https://support.teleboy.ch/helpdesk/attachments
+https://support.teleboy.ch/helpdesk/
+https://support.teleboy.ch/public/tickets/
+https://support.teleboy.ch/*/hit$
+https://support.teleboy.ch/de/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://teleboy.freshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fteleboy.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsupport.teleboy.ch
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/lang/de-249b90e767ca789f085d1b55e074ebf184867f7913ab9f960c5a5590fa4687bd.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/i18n/de-d5723f3637f4a86af88667ae7b89f43d1e42cd2cd62f630a20fdef9cb9d28ea7.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+https://support.teleboy.ch/de/support/tickets/new
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js

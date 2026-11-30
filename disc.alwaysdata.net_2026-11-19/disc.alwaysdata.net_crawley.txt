@@ -1,0 +1,16 @@
+https://disc.alwaysdata.net/static/css/style.css
+https://disc.alwaysdata.net/docs
+https://disc.alwaysdata.net/redoc
+https://disc.alwaysdata.net/dashboard/status
+https://disc.alwaysdata.net/static/js/app.js
+https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css
+https://fastapi.tiangolo.com/img/favicon.png
+https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js
+https://disc.alwaysdata.net/openapi.json
+https://disc.alwaysdata.net/docs/oauth2-redirect
+https://disc.alwaysdata.net/dashboard/proxy-stats
+https://disc.alwaysdata.net/dashboard/providers
+https://disc.alwaysdata.net/v1/models
+https://disc.alwaysdata.net/v1/chat/completions
+https://fonts.googleapis.com/css?family=Montserrat:300,400,700|Roboto:300,400,700
+https://cdn.jsdelivr.net/npm/redoc@2/bundles/redoc.standalone.js

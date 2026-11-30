@@ -1,0 +1,11 @@
+https://demisto.pagerduty.com/
+https://demisto.pagerduty.com/private
+https://demisto.pagerduty.com/stylesheets/error.css
+https://pd-static-assets.pagerduty.com/errors/404-bg.png
+https://pd-static-assets.pagerduty.com/errors/scroll-bg.png
+https://identity.pagerduty.com/global/assets/css/main.css
+https://identity.pagerduty.com/global/assets/css/pd-theme-v2.css
+https://identity.pagerduty.com/global/assets/images/favicon.png
+https://identity.pagerduty.com/global/assets/images/favicon-touch.png
+https://pd-static-assets.pagerduty.com/logos/black.svg
+https://identity.pagerduty.com/oauth/authorize?acr=PagerDutyGlobalLogin&serviceProviderId=token-service&resumePath=%2Fglobal%2Foauth%2Fauthorize&state=R_eXlJAsmKR0fAOZg4THZ2elhQncUFClhw&client_id=PagerDutyLogin

@@ -1,0 +1,50 @@
+https://community.smartthings.com/
+https://community.smartthings.com/admin/
+https://community.smartthings.com/auth/
+https://community.smartthings.com/assets/js/browser-update*.js
+https://community.smartthings.com/email/
+https://community.smartthings.com/session
+https://community.smartthings.com/user-api-key
+https://community.smartthings.com/*?api_key*
+https://community.smartthings.com/*?*api_key*
+https://community.smartthings.com/badges
+https://community.smartthings.com/my
+https://community.smartthings.com/search
+https://community.smartthings.com/tag/*/l
+https://community.smartthings.com/g
+https://community.smartthings.com/t/*/*.rss
+https://community.smartthings.com/c/*.rss
+https://community.smartthings.com
+[url] - [code-200] - https://global.discourse-cdn.com/smartthings/assets/plugins/footnote_extra-95ffab71.js
+https://community.smartthings.com/manifest.webmanifest
+[url] - [code-200] - https://yyz2.discourse-cdn.com/smartthings/theme-javascripts/df28db54bb9ba6c6ba39e83811edb5d1de45a2f9.js?__ws=community.smartthings.com
+https://community.smartthings.com/opensearch.xml
+[url] - [code-200] - https://yyz2.discourse-cdn.com/smartthings/theme-javascripts/9654cdec715b84a31375c6debd328c8795bbd470.js?__ws=community.smartthings.com
+[url] - [code-200] - https://global.discourse-cdn.com/smartthings/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://yyz2.discourse-cdn.com/smartthings/extra-locales/e8f0db35ec8f01330a11cd46b22a76941370001d/en/main.js
+[url] - [code-200] - https://global.discourse-cdn.com/smartthings/assets/js/google-universal-analytics-v4-43cb071f.js
+[url] - [code-200] - https://yyz2.discourse-cdn.com/smartthings/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.smartthings.com
+[url] - [code-200] - https://global.discourse-cdn.com/smartthings/assets/js/browser-detect-47cf9e6d.js
+https://yyz2.discourse-cdn.com/smartthings/theme-javascripts/36322293efa75febea982a58a71f67447da72df7.js?__ws=community.smartthings.com
+https://yyz2.discourse-cdn.com/smartthings/theme-javascripts/57ad5498dbe8d3d1b67554b405e2da5cb0fde741.js?__ws=community.smartthings.com
+https://yyz2.discourse-cdn.com/smartthings/theme-javascripts/592c0ccc01792c07d7e9b97cd7916b185242023f.js?__ws=community.smartthings.com
+[url] - [code-200] - https://yyz2.discourse-cdn.com/smartthings/extra-locales/0cc576550263a84f9ae9cc21eb4a573d51311fba/en/overrides.js?__ws=community.smartthings.com
+
+[url] - [code-200] - https://global.discourse-cdn.com/smartthings/assets/js/discourse-obyiexgk.digested.js
+https://community.smartthings.com/latest?no_definitions=true&page=1
+https://community.smartthings.com/latest.rss
+https://community.smartthings.com/latest.md
+https://community.smartthings.com/u/
+https://community.smartthings.com/posts.rss
+https://community.smartthings.com/latest.md?page=1
+https://community.smartthings.com/latest?no_definitions=true
+https://community.smartthings.com/latest?no_definitions=true&page=2
+https://community.smartthings.com/u
+https://community.smartthings.com/latest?page=1
+https://community.smartthings.com/latest
+https://community.smartthings.com/latest.md?page=2
+https://community.smartthings.com/latest?no_definitions=true&page=3
+https://community.smartthings.com/latest?page=2
+https://community.smartthings.com/latest?page=3
+https://community.smartthings.com/latest?no_definitions=true&page=4
+https://community.smartthings.com/latest.md?page=3

@@ -1,0 +1,12 @@
+https://app.v.tencent.com
+https://app.v.tencent.com/manifest.json
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/resources/js/beacon_web4515.min.js
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/vs/3.222.409-156/js/h5handler.204b8460.js
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/resources/sensorsdata.min.js
+[url] - [code-200] - https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.js?_bid=3977
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/vs/3.222.409-156/js/vendor.6dc13d38.js
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/vs/3.222.409-156/js/tdesign.8a915dd5.js
+[url] - [code-200] - https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.min.js?_bid=3977
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/vs/3.222.409-156/js/applib.734a5d8b.js
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/vs/3.222.409-156/js/submodules.3dedb117.js
+[url] - [code-200] - https://vs-cdn.tencent-cloud.com/vs/3.222.409-156/js/app.6e6f0a45.js

@@ -1,0 +1,4 @@
+https://pgap.activision.com/
+https://login.microsoftonline.com/a2dbd6e2-d1ba-41e3-a741-3cfa01fca4c7/oauth2/v2.0/authorize?approval_prompt=force&client_id=85d08c98-8742-493c-80c0-05adc3514212&redirect_uri=https%3A%2F%2Fpgap.activision.com%2Foauth2%2Fcallback&response_type=code&scope=openid+profile+email+offline_access&state=PVj42oLTKqGMSBeFZvZOQX4_egcXgXXpvN_Sf8Qvuyo%3A%2F
+https://login.microsoftonline.com/a2dbd6e2-d1ba-41e3-a741-3cfa01fca4c7/oauth2/v2.0/authorize?approval_prompt=force&client_id=85d08c98-8742-493c-80c0-05adc3514212&redirect_uri=https%3A%2F%2Fpgap.activision.com%2Foauth2%2Fcallback&response_type=code&scope=openid+profile+email+offline_access&state=vRFb7qonFN88nRvptlFwZDHDr-_-TjearB7ybmlLzpA%3A%2F
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

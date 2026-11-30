@@ -1,0 +1,179 @@
+https://qubole.com/wp-admin/
+https://qubole.com/*.js$
+https://qubole.com/*.css$
+https://qubole.com/wp-content/uploads/wp-import-export-lite/
+https://www.qubole.com/
+https://www.qubole.com/wp-login.php?redirect_to=https%3A%2F%2Fqubole.com%2Fwp-admin%2F&reauth=1
+https://www.qubole.com/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/wp-util.js?ver=6.8.13
+[url] - [code-200] - https://www.qubole.com/wp-content/mu-plugins/force-strong-passwords/force-zxcvbn.min.js?ver=1.8.0
+[url] - [code-200] - https://www.qubole.com/wp-admin/js/password-strength-meter.min.js?ver=6.8.13
+[url] - [code-200] - https://www.qubole.com/wp-admin/js/user-profile.js?ver=6.8.13
+[url] - [code-200] - https://www.qubole.com/wp-admin/js/user-profile.min.js?ver=6.8.13
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/a11y.min.js?ver=3156534cc54473497e14
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.qubole.com/wp-content/mu-plugins/force-strong-passwords/force-zxcvbn.js?ver=1.8.0
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/wp-util.min.js?ver=6.8.13
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://www.qubole.com/wp-admin/js/password-strength-meter.js?ver=6.8.13
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/underscore.js?ver=1.13.7
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/a11y.js?ver=3156534cc54473497e14
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/dom-ready.js?ver=f77871ff7694fffea381
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/underscore.min.js?ver=1.13.7
+[url] - [code-200] - https://www.qubole.com/wp-content/mu-plugins/force-strong-passwords/js-admin.js?ver=1.8.0
+
+[url] - [code-200] - https://www.qubole.com/wp-content/mu-plugins/force-strong-passwords/js-admin.min.js?ver=1.8.0
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/hooks.js?ver=4d63a3d491d11ffd8ac6
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/dist/i18n.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://www.qubole.com/wp-login.php
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.qubole.com/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+https://www.qubole.com/?page_id=10599
+https://www.qubole.com/blog/data-platforms-2017-adds-speakers-from-expedia-autodesk-oracle-microsoft-google-and-amazon-web-services
+https://www.qubole.com/blog/qubole-university-launches-badge-program
+https://www.qubole.com/blog/how-to-optimize-costs-in-a-changing-world
+https://www.qubole.com/blog/connecting-jupyter-remote-qubole-spark-cluster-aws-ms-azure-oracle-bmc
+https://www.qubole.com/blog/the-dawn-of-next-gen-data-operations-embracing-apache-spark-3-3
+https://www.qubole.com/blog/create-cost-efficient-data-pipelines-without-breaking-the-bank
+https://www.qubole.com/blog/2024-data-lake-trends-and-best-practices
+https://www.qubole.com/blog/presto-ad-hoc-analytics
+https://www.qubole.com/blog/presto-cluster-autoscaling
+https://www.qubole.com/blog/cost-savings-big-data-processing
+https://www.qubole.com/blog/how-workload-aware-autoscaling-technologies-can-benefit-your-business
+https://www.qubole.com/blog/hive-on-qubole-runs-4x-faster-than-hive-on-alternative-platforms
+https://www.qubole.com/blog/how-can-patents-be-beneficial-for-your-organization
+https://www.qubole.com/blog/the-future-of-data-science-and-machine-learning-at-enterprise-scale
+https://www.qubole.com/blog/understand-the-key-differences-between-a-data-lake-and-a-data-warehouse
+https://www.qubole.com/blog/can-cloud-big-data-analytics-scale-as-quickly-and-efficiently-as-java-or-virtual-machines
+https://www.qubole.com/blog/how-aws-spot-blocks-can-reserve-spot-instances-in-qds
+https://www.qubole.com/blog/data-lake-and-data-warehouse-synergy
+https://www.qubole.com/blog/spark-packages-how-to-manage-them
+https://www.qubole.com/blog/data-discovery-tools-qubole-workbench
+https://www.qubole.com/blog/data-lake-vs-data-warehouse-a-modern-data-strategy-debate
+https://www.qubole.com/blog/leverage-aws-spot-instances-while-mitigating-risk
+https://www.qubole.com/blog/five-data-lake-trends-to-watch-out-for-in-2021
+https://www.qubole.com/blog/qviz-qubole-visualization-framework-for-jupyter-based-notebooks
+https://www.qubole.com/blog/how-organizations-can-benefit-from-third-party-data
+https://www.qubole.com/blog/is-data-lake-and-data-warehouse-convergence-a-reality
+https://www.qubole.com/blog/the-data-lake-summit-day-2-recap
+https://www.qubole.com/blog/the-data-lake-summit-day-1-recap
+https://www.qubole.com/blog/data-lake-summit-preview-take-a-deep-dive-into-the-future-of-analytics
+https://www.qubole.com/blog/architecting-data-lakes-for-scale-and-speed-the-data-lake-summit-speaker-lineup
+https://www.qubole.com/blog/data-lake-tco-optimization-the-data-lake-summit-speaker-lineup
+https://www.qubole.com/blog/part-2-tuning-the-data-ingestion-process
+https://www.qubole.com/blog/data-lakes-and-data-warehouses-the-data-lake-summit-speaker-lineup
+https://www.qubole.com/blog/data-lakes-for-artificial-intelligence-and-machine-learning-the-data-lake-summit-speaker-lineup
+https://www.qubole.com/blog/enhanced-network-security-with-aws-privatelink-on-qubole
+https://www.qubole.com/blog/part-1-ingestion-into-the-data-lake
+https://www.qubole.com/blog/10-reasons-to-attend-the-data-lake-virtual-summit
+https://www.qubole.com/blog/why-do-you-need-a-data-lake
+https://www.qubole.com/blog/importance-of-a-modern-cloud-data-lake-platform-in-todays-uncertain-market
+https://www.qubole.com/blog/part-3-transactions-on-the-data-lake
+https://www.qubole.com/blog/announcing-keynotes-for-the-data-lake-summit
+https://www.qubole.com/blog/announcing-the-data-lake-virtual-summit-2020
+https://www.qubole.com/blog/enabling-spark-sql-merge-via-optimized-acid-data-source-v0-6-0
+https://www.qubole.com/blog/introducing-apache-spark-3-0-on-qubole
+https://www.qubole.com/blog/data-lake-and-data-warehouse-collision-or-synergies
+https://www.qubole.com/blog/qubole-launches-pipelines-service-to-democratize-streaming-analytics
+https://www.qubole.com/blog/apache-airflow-concepts-dag-scheduling-and-variables
+https://www.qubole.com/blog/introducing-capacity-reservation-for-application-master-to-increase-workload-reliability-despite-spot-interruptions
+https://www.qubole.com/blog/integration-of-rstudio-qubole-platform-come-together-at-your-fingertips-qubole
+https://www.qubole.com/blog/presto-on-qubole-is-2-6x-faster-than-competition
+https://www.qubole.com/blog/terraforming-the-open-data-lake
+https://www.qubole.com/blog/logan-a-data-driven-log-analyzer-for-easy-navigation-of-apache-spark-logs
+https://www.qubole.com/blog/columnar-format-in-data-lakes-for-dummies
+https://www.qubole.com/blog/spot-block-vs-spot-instance-vs-on-demand-which-has-the-greater-cloudonomic-benefit-for-cloud-data-lakes
+https://www.qubole.com/blog/say-no-to-snowflake-tax
+https://www.qubole.com/blog/introducing-qubole-release-59
+https://www.qubole.com/blog/rails-why-upgrading-matters-part-2
+https://www.qubole.com/blog/lower-time-to-insight-the-elusive-streaming-data-processing-goal
+https://www.qubole.com/blog/ruby-on-rails-why-upgrading-matters-part-1
+https://www.qubole.com/blog/new-enhancements-for-qubole-notebooks
+https://www.qubole.com/blog/qubole-cost-explorer
+https://www.qubole.com/blog/how-to-optimize-spark-applications-for-performance-using-qubole-sparklens
+https://www.qubole.com/blog/cloud-data-lakes-four-must-have-tco-capabilities
+https://www.qubole.com/blog/data-warehouses-vs-data-lakes
+https://www.qubole.com/blog/spark-cluster-optimization-for-cost-reliability-and-performance
+https://www.qubole.com/blog/a-message-to-our-customers-partners-from-qubole-ceo-ashish-thusoo
+https://www.qubole.com/blog/maximizing-spot-utilization-by-leveraging-qubole-heterogeneous-clusters
+https://www.qubole.com/blog/how-to-install-apache-airflow-to-run-different-executors
+https://www.qubole.com/blog/spot-interruption-handling-with-presto-on-qubole-save-60-on-cost
+https://www.qubole.com/blog/using-resource-groups-to-dynamically-size-presto-clusters-on-qubole
+https://www.qubole.com/blog/qubole-enhances-presto-cluster-monitoring-with-datadog
+https://www.qubole.com/blog/data-lake-essentials-part-3-data-catalog-and-data-mining
+https://www.qubole.com/blog/cloud-data-lakes-best-practices
+https://www.qubole.com/blog/apache-airflow-tutorial-etl-elt-workflow-orchestration-made-easy
+https://www.qubole.com/blog/data-lake-essentials-part-2-file-formats-compression-and-security
+https://www.qubole.com/blog/data-lake-essentials-part-1-storage-and-data-processing
+https://www.qubole.com/blog/apache-spark-benchmark-for-autoscaling-qubole-versus-competition
+https://www.qubole.com/blog/streamlining-operations-of-machine-learning-models
+https://www.qubole.com/blog/apache-sqoop-1-4-7-9-reasons-why-you-need-it
+https://www.qubole.com/blog/analytics-and-ml-simplified-with-jupyter-notebooks-and-apache-spark
+https://www.qubole.com/blog/per-bucket-configuration-support-in-presto
+https://www.qubole.com/blog/optimized-upscaling-for-managing-workloads-in-cloud
+https://www.qubole.com/blog/qubole-the-super-powers-of-support
+https://www.qubole.com/blog/addressing-regulatory-gdpr-and-ccpa-frameworks-with-qubole-and-apache-ranger
+https://www.qubole.com/blog/practical-guide-to-financial-governance-of-data-lake-initiatives
+https://www.qubole.com/blog/introducing-qubole-release-57
+https://www.qubole.com/blog/calculating-30-billion-speed-estimates-a-week-with-apache-spark-on-qubole
+https://www.qubole.com/blog/hive-on-qubole-runs-4x-faster-than-alternatives
+https://www.qubole.com/blog/scaling-tez-application-using-application-timeline-server-v1-5
+https://www.qubole.com/blog/qubole-open-sources-multi-engine-support-for-updates-and-deletes-in-data-lakes
+https://www.qubole.com/blog/announcing-general-availability-of-qubole-on-google-cloud
+https://www.qubole.com/blog/introducing-hive-3-1-1-in-qubole
+https://www.qubole.com/blog/announcing-presto-summit-india-on-september-05-2019
+https://www.qubole.com/blog/data-governance-for-sparksql
+https://www.qubole.com/blog/predictive-analytics-2019-cricket-world-cup
+https://www.qubole.com/blog/presto-optimizes-aggregations-over-distinct-values
+https://www.qubole.com/blog/amazon-s3-select-integration
+https://www.qubole.com/blog/presto-rubix-scheduler-improves-cache-reads
+https://www.qubole.com/blog/how-data-science-teams-can-succeed-at-ml
+https://www.qubole.com/blog/data-lakes-vs-data-warehouses
+https://www.qubole.com/blog/increase-scalability-of-hiveserver2
+https://www.qubole.com/blog/airflow-on-anaconda-with-qubole
+https://www.qubole.com/blog/avoid-rogue-queries-with-presto-strict-mode
+https://www.qubole.com/blog/using-notebooks-to-predict-future-sales
+https://www.qubole.com/blog/model-deployment-sagemaker-mleap-qubole
+https://www.qubole.com/blog/recover-partitions-performance-spark-on-qubole
+https://www.qubole.com/blog/qubole-now-supports-glue-data-catalog
+https://www.qubole.com/blog/build-and-extract-value-from-a-data-lake
+https://www.qubole.com/blog/required-workers-in-presto-on-qubole
+https://www.qubole.com/blog/honestbee-parsing-event-logs-with-spark
+https://www.qubole.com/blog/adtech-company-journey-to-higher-performing-campaigns
+https://www.qubole.com/blog/nauto-ai-powered-platform-relies-on-qubole
+https://www.qubole.com/blog/sentiment-analysis-with-spark-on-qubole
+https://www.qubole.com/blog/reports-for-notebooks-and-dashboards
+https://www.qubole.com/blog/managing-costs-with-financial-governance
+https://www.qubole.com/blog/technical-overview-of-qubole-on-gcp
+https://www.qubole.com/blog/advertising-company-processes-10-billion-events-on-presto
+https://www.qubole.com/blog/ibotta-builds-self-service-data-lake
+https://www.qubole.com/blog/spot-nodes-in-presto-on-qubole
+https://www.qubole.com/blog/kinesis-connector-for-structured-streaming
+https://www.qubole.com/blog/data-lake-with-self-service-analytics
+https://www.qubole.com/blog/why-qubole-is-a-high-performer
+https://www.qubole.com/blog/5-reasons-to-move-data-science-to-the-cloud
+https://www.qubole.com/blog/configure-leverage-resource-groups-in-presto
+https://www.qubole.com/blog/structured-streaming-with-direct-write-checkpointing
+https://www.qubole.com/blog/qubole-google-deliver-unified-user-experience
+https://www.qubole.com/blog/presto-on-qubole-with-presto-server-boostrap
+https://www.qubole.com/blog/introducing-role-based-access-control-in-apache-airflow
+https://www.qubole.com/blog/simplifying-user-access-in-presto-with-file-based-authentication
+https://www.qubole.com/blog/using-query-conversions-to-track-historical-results-with-qubole-presto
+https://www.qubole.com/blog/dstreams-vs-dataframes-two-flavors-of-spark-streaming
+https://www.qubole.com/blog/qubole-enhances-spark-performance-with-dynamic-filtering-a-sql-join-optimization
+https://www.qubole.com/blog/increase-apache-spark-performance-with-rubix-distributed-cache
+https://www.qubole.com/blog/how-expedia-group-came-to-invest-in-enterprise-data-science-at-scale
+https://www.qubole.com/blog/whats-new-with-airflow-on-qubole-dag-explorer-and-more
+https://www.qubole.com/blog/direct-writes-to-increase-spark-performance
+https://www.qubole.com/blog/intel-vs-amd-comparing-instance-types-big-data-workloads
+https://www.qubole.com/blog/qubole-receives-iso-27001-certification
+https://www.qubole.com/blog/amazon-managed-streaming-for-kafka
+https://www.qubole.com/blog/introducing-sparklens-report
+https://www.qubole.com/blog/multi-region-implementation-with-qubole-professional-services

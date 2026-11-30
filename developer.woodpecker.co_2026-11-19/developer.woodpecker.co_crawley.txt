@@ -1,0 +1,8 @@
+https://developer.woodpecker.co/img/favicon.ico
+https://developers.woodpecker.co/
+\n<div id="__docusaurus-base-url-issue-banner" style="border: thick solid red; background-color: rgb(255, 230, 179); margin: 20px; padding: 20px; font-size: 20px;">\n   <p style="font-weight: bold; font-size: 30px;">Your Docusaurus site did not load properly.</p>\n   <p>A very common reason is a wrong site <a href="https://docusaurus.io/docs/docusaurus.config.js/#baseUrl" style="font-weight: bold;">baseUrl configuration</a>.</p>\n   <p>Current configured baseUrl = <span style="font-weight: bold; color: red;">/</span>  (default value)</p>\n   <p>We suggest trying baseUrl = <span id="__docusaurus-base-url-issue-banner-suggestion-container" style="font-weight: bold; color: green;"></span></p>\n</div>\n
+https://developer.woodpecker.co/
+https://developer.woodpecker.co/opensearch.xml
+https://developer.woodpecker.co/assets/css/styles.6b8a34b2.css
+https://developer.woodpecker.co/assets/js/runtime~main.11f9a0c8.js
+https://developer.woodpecker.co/assets/js/main.b732f19f.js

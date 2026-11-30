@@ -1,0 +1,117 @@
+https://developers.short.io/
+https://developers.short.io/*/api-next
+https://developers.short.io/cdn-cgi/
+https://developers.short.io/edit/
+https://developers.short.io/*/edit/
+https://developers.short.io/suggested-edits/
+https://developers.short.io/login
+https://developers.short.io/logout
+https://developers.short.io/docs/adding-a-domain
+https://developers.short.io/docs/archiving-a-short-url
+https://developers.short.io/docs/creating-a-short-link-from-browser-address-bar
+https://developers.short.io/docs/creating-an-api-key
+https://developers.short.io/docs/creating-short-links-from-javascript
+https://developers.short.io/docs/creating-your-first-short-link
+https://developers.short.io/docs/deleting-a-short-url
+https://developers.short.io/docs/get-links-info-by-original-url
+https://developers.short.io/docs/getting-a-link-info
+https://developers.short.io/docs/getting-a-list-of-links
+https://developers.short.io/docs/high-volume-short-link-creation
+https://developers.short.io/docs/unarchiving-a-short-url
+https://developers.short.io/docs/updating-an-existing-short-url
+https://developers.short.io/docs/using-the-ttl-parameter
+https://developers.short.io/docs/how-to-conversion-to-shortio
+https://developers.short.io/reference/get_api-domains
+https://developers.short.io/reference/get_domains-domainid
+https://developers.short.io/reference/post_domains-settings-domainid
+https://developers.short.io/reference/post_domains
+https://developers.short.io/reference/delete_links-delete-bulk
+https://developers.short.io/reference/delete_links-link-id
+https://developers.short.io/reference/delete_links-permissions-domainid-linkid-userid
+https://developers.short.io/reference/get_links-permissions-domainid-linkid
+https://developers.short.io/reference/get_links-tweetbot
+https://developers.short.io/reference/post_links-archive-bulk
+https://developers.short.io/reference/post_links-archive
+https://developers.short.io/reference/post_links-bulk
+https://developers.short.io/reference/post_links-linkid
+https://developers.short.io/reference/post_links-permissions-domainid-linkid-userid
+https://developers.short.io/reference/post_links-public
+https://developers.short.io/reference/post_links-qr-bulk
+https://developers.short.io/reference/post_links-qr-linkidstring
+https://developers.short.io/reference/post_links-unarchive-bulk
+https://developers.short.io/reference/post_links-unarchive
+https://developers.short.io/reference/post_links
+https://developers.short.io/reference/post_tags-bulk
+https://developers.short.io/reference/put_links-opengraph-domainid-linkid
+https://developers.short.io/reference/get_api-links
+https://developers.short.io/reference/get_links-by-original-url
+https://developers.short.io/reference/get_links-expand
+https://developers.short.io/reference/get_links-folders-domainid-folderid
+https://developers.short.io/reference/get_links-folders-domainid
+https://developers.short.io/reference/get_links-linkid
+https://developers.short.io/reference/get_links-multiple-by-url
+https://developers.short.io/reference/get_links-opengraph-domainid-linkid
+https://developers.short.io/reference/post_links-folders
+https://developers.short.io/reference/delete_link-country-linkid-country
+https://developers.short.io/reference/delete_link-region-linkid-country-region
+https://developers.short.io/reference/get_link-country-linkid
+https://developers.short.io/reference/get_link-region-linkid
+https://developers.short.io/reference/get_link-region-list-country
+https://developers.short.io/reference/post_link-country-bulk-linkid
+https://developers.short.io/reference/post_link-country-linkid
+https://developers.short.io/reference/post_link-region-bulk-linkid
+https://developers.short.io/reference/post_link-region-linkid
+https://developers.short.io/reference/deletedomaindomainidstatistics
+https://developers.short.io/reference/getdomaindomainid
+https://developers.short.io/reference/getdomaindomainidlink_clicks
+https://developers.short.io/reference/getdomaindomainidpaths
+https://developers.short.io/reference/postdomaindomainid
+https://developers.short.io/reference/postdomaindomainidby_interval
+https://developers.short.io/reference/postdomaindomainidlast_clicks
+https://developers.short.io/reference/postdomaindomainidlink_clicks
+https://developers.short.io/reference/postdomaindomainidtop_by_interval
+https://developers.short.io/reference/postdomaindomainidtop
+https://developers.short.io/reference/getlinklinkid
+https://developers.short.io/reference/postlinklinkid
+https://developers.short.io/reference/postlinklinkidby_interval
+https://developers.short.io/reference/postlinklinkidtop
+https://developers.short.io/changelog
+https://developers.short.io/changelog/breaking-change-deprecation-of-id-property-in-the-link-create-endpoint
+https://developers.short.io/changelog/link-endpoints-with-old-numeric-identifiers-require-domain-id-parameter
+https://developers.short.io/changelog/new-api-reference
+https://developers.short.io/changelog/new-minor-statistics-update
+https://developers.short.io/changelog/new-validation-enforcements
+https://developers.short.io/changelog/please-update-your-shortcm-endpoints-to-shortio-alternatives
+https://developers.short.io/changelog/qr-code-endpoint-now-has-a-restriction-of-size-100
+https://developers.short.io/changelog/rate-limit-fixed
+https://developers.short.io/changelog/tls-11-deprecation
+https://developers.short.io/changelog/top-column-endpoint-supports-filtering
+https://developers.short.io/changelog/tzoffset-parameter-deprecation-for-statistics-endpoint
+https://developers.short.io
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/3047.22e481c9026091497d62.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/7017.266fc79d3accc94fe3de.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/4011.d2ceb69bbc3750244e38.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/6269.f3954c88743f2fb50305.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/4039.ae5c17c1468d33d37a06.js
+[url] - [code-200] - https://cdn.readme.io/public/js/cash-dom.min.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/779.c8a9a3c2b1c4a32c581c.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/8490.d566d3ed10d893441290.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/3061.21a7a3e342588e0098fe.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/Containers-EndUserContainer.1b0a959e82f2b5194133.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/8813.4389afec0ecc4c37d0e8.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/7649.891d48f0b92db85f5b29.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/Header.94da55662b8a4434bd60.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/7153.4bd18f129f30f53cd42f.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/8824.d020ce76fc166e37c055.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/RMDXISH.da936971676ea1d93b49.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/6146.e152ef367d03c3ae5132.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/readme-markdown.5ea18c8855f8f4ae6be0.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/5863.2876c5c770b1f8ba8481.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/4148.4532452ea91ce345ea11.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/routes-SuperHub-Routes.41736cfaaca386e42580.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/Footer.e20b6b7eef501b4dde42.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/routes-SuperHub.1b823b0c272b0e66d881.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/7073.01da1bdd4bce8a065f8b.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/Home.ebbbcce38da54f81626e.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/9977.a6b508add4a9dc4a5081.js
+[url] - [code-200] - https://cdn.readme.io/public/hub/web/main.14f241e0cef28135d84d.js

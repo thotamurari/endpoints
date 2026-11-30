@@ -1,0 +1,92 @@
+https://ffsoporte.garena.com/children
+https://ffsoporte.garena.com/groups
+https://ffsoporte.garena.com/organizations
+https://ffsoporte.garena.com/requests
+https://ffsoporte.garena.com/registration
+https://ffsoporte.garena.com/plans
+https://ffsoporte.garena.com/accounts
+https://ffsoporte.garena.com/account
+https://ffsoporte.garena.com/proxy
+https://ffsoporte.garena.com/rules
+https://ffsoporte.garena.com/tags
+https://ffsoporte.garena.com/ticket_fields
+https://ffsoporte.garena.com/reports
+https://ffsoporte.garena.com/search
+https://ffsoporte.garena.com/slas
+https://ffsoporte.garena.com/integrations
+https://ffsoporte.garena.com/users
+https://ffsoporte.garena.com/suspended_tickets
+https://ffsoporte.garena.com/events
+https://ffsoporte.garena.com/console
+https://ffsoporte.garena.com/requests/*/satisfaction/
+https://ffsoporte.garena.com/hc/activity
+https://ffsoporte.garena.com/hc/change_language/
+https://ffsoporte.garena.com/hc/communities/public/topics/*?*filter=
+https://ffsoporte.garena.com/hc/communities/public/questions$
+https://ffsoporte.garena.com/hc/communities/public/questions?*filter=
+https://ffsoporte.garena.com/hc/communities/public/questions/unanswered
+https://ffsoporte.garena.com/hc/*/signin
+https://ffsoporte.garena.com/hc/requests/
+https://ffsoporte.garena.com/hc/*/requests/
+https://ffsoporte.garena.com/hc/*/requests/new
+https://ffsoporte.garena.com/hc/*/search
+https://ffsoporte.garena.com/api/v2/help_center/*/articles/*/stats/view
+https://ffsoporte.garena.com/api/v2/help_center/community/posts/*/stats/view
+https://ffsoporte.garena.com/access/normal
+https://ffsoporte.garena.com/access/sso_bypass
+https://ffsoporte.garena.com/access/unauthenticated
+https://ffsoporte.garena.com/theming
+https://ffsoporte.garena.com/knowledge
+https://ffsoporte.garena.com/access/
+https://ffsoporte.garena.com/auth/
+https://ffsoporte.garena.com/cdn-cgi/
+https://ffsoporte.garena.com/tickets
+https://ffsoporte.garena.com
+https://ffsoporte.garena.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgarenasoporte.zendesk.com&auth_origin=360002627252%2Ctrue%2Ctrue&brand_id=360002627252&locale=1&return_to=https%3A%2F%2Fffsoporte.garena.com%2F&theme=hc
+https://zdauth.garena.com/?brand_id=360002627252&return_to=https%3A%2F%2Fffsoporte.garena.com%2Fusers&timestamp=1795088369
+https://soporte.garena.com/auth/v3/signin?return_to=https%3A%2F%2Fffsoporte.garena.com%2Ftickets&role=agent
+https://soporte.garena.com/auth/v3/signin?return_to=https%3A%2F%2Fffsoporte.garena.com%2Freports&role=agent
+https://ffsoporte.garena.com/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/auth/3f373335f38f5eda19fb6075b34f31e2af63cddb/v2/host-without-iframe.js
+https://zdauth.garena.com/?brand_id=360002627252&return_to=https%3A%2F%2Fffsoporte.garena.com%2Frules&timestamp=1795088369
+https://ffsoporte.garena.com/hc/favicon
+https://zdauth.garena.com/?brand_id=360002627252&return_to=https%3A%2F%2Fffsoporte.garena.com%2Ftags&timestamp=1795088368
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://zdauth.garena.com/?brand_id=360002627252&return_to=https%3A%2F%2Fffsoporte.garena.com%2Fsuspended_tickets&timestamp=1795088369
+https://zdauth.garena.com/?brand_id=360002627252&return_to=https%3A%2F%2Fffsoporte.garena.com%2Forganizations&timestamp=1795088369
+https://zdauth.garena.com/?brand_id=360002627252&locale_id=1&return_to=https%3A%2F%2Fffsoporte.garena.com&timestamp=1795088369
+https://ffsoporte.garena.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://zdauth.garena.com/?brand_id=360002627252&locale_id=1&return_to=https%3A%2F%2Fffsoporte.garena.com%2Ftheming&timestamp=1795088370
+[url] - [code-200] - https://gst-static.garenanow.com/common/zendesk_auth/assets/index.77e81d33.js
+[url] - [code-200] - https://gst-static.garenanow.com/common/zendesk_auth/assets/polyfills-legacy.a1aca178.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://ffsoporte.garena.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://ffsoporte.garena.com/auth/v3/_next/
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://ffsoporte.garena.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://ffsoporte.garena.com/
+https://ffsoporte.garena.com/_next/image
+https://ffsoporte.garena.com/auth/v3/_next/image
+https://ffsoporte.garena.com/404
+https://ffsoporte.garena.com/#?
+https://ffsoporte.garena.com/500

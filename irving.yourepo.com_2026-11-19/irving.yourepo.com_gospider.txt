@@ -1,0 +1,10 @@
+https://irving.yourepo.com/
+https://irving.yourepo.com/.well-known/
+https://irving.yourepo.com/Release
+https://irving.yourepo.com/cgi-bin
+https://irving.yourepo.com/payment_endpoint
+https://irving.yourepo.com/*.inc$
+https://irving.yourepo.com/*.cgi
+https://irving.yourepo.com/*.bz2$
+https://irving.yourepo.com/*.deb$
+https://irving.yourepo.com

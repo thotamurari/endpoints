@@ -1,0 +1,5 @@
+https://dev-cdn-automation.accenture.com/robots.txt
+https://dev-cdn-automation.accenture.com/
+https://dev-cdn-automation.accenture.com/sitemap.xml
+[ xml ] https://dev-cdn-automation.accenture.com/sitemap.xml matched!
+[ txt ] https://dev-cdn-automation.accenture.com/robots.txt matched!

@@ -1,0 +1,109 @@
+https://skullcandy.com/
+https://skullcandy.com/products/account
+https://skullcandy.com/products/orders
+https://skullcandy.com/products/checkout
+https://skullcandy.com/*/products/account
+https://skullcandy.com/*/products/orders
+https://skullcandy.com/*/products/checkout
+https://skullcandy.com/collections/account
+https://skullcandy.com/collections/orders
+https://skullcandy.com/collections/checkout
+https://skullcandy.com/*/collections/account
+https://skullcandy.com/*/collections/orders
+https://skullcandy.com/*/collections/checkout
+https://skullcandy.com/pages/checkout
+https://skullcandy.com/*/pages/checkout
+https://skullcandy.com/blogs/*account
+https://skullcandy.com/blogs/*orders
+https://skullcandy.com/blogs/*checkout
+https://skullcandy.com/*/blogs/*account
+https://skullcandy.com/*/blogs/*orders
+https://skullcandy.com/*/blogs/*checkout
+https://skullcandy.com/admin
+https://skullcandy.com/cart/
+https://skullcandy.com/*/cart/
+https://skullcandy.com/checkout
+https://skullcandy.com/*/checkout
+https://skullcandy.com/checkouts/
+https://skullcandy.com/*/checkouts/
+https://skullcandy.com/orders
+https://skullcandy.com/*/orders
+https://skullcandy.com/account/login
+https://skullcandy.com/*/account/login
+https://skullcandy.com/account
+https://skullcandy.com/*/account
+https://skullcandy.com/63551143993
+https://skullcandy.com/cdn/wpm/*.js
+https://skullcandy.com/services
+https://skullcandy.com/sf_*
+https://skullcandy.com/.well-known/shopify/monorail
+https://skullcandy.com/cart.js
+https://skullcandy.com/*/cart.js
+https://skullcandy.com/recommendations/products
+https://skullcandy.com/*/recommendations/products
+https://skullcandy.com/collections/*+*
+https://skullcandy.com/collections/*%2B*
+https://skullcandy.com/collections/*%2b*
+https://skullcandy.com/*/collections/*+*
+https://skullcandy.com/*/collections/*%2B*
+https://skullcandy.com/*/collections/*%2b*
+https://skullcandy.com/collections/*filter*&*filter*
+https://skullcandy.com/*/collections/*filter*&*filter*
+https://skullcandy.com/blogs/*+*
+https://skullcandy.com/blogs/*%2B*
+https://skullcandy.com/blogs/*%2b*
+https://skullcandy.com/*/blogs/*+*
+https://skullcandy.com/*/blogs/*%2B*
+https://skullcandy.com/*/blogs/*%2b*
+https://skullcandy.com/*?*ls=*&ls=*
+https://skullcandy.com/*?*ls%3*ls%3*
+https://skullcandy.com/*?*oseid=*
+https://skullcandy.com/*?*preview_theme_id=*
+https://skullcandy.com/*?*preview_script_id=*
+https://skullcandy.com/products/
+https://skullcandy.com/*/products/
+https://skullcandy.com/collections/
+https://skullcandy.com/*/collections/
+https://skullcandy.com/pages/
+https://skullcandy.com/*/pages/
+https://skullcandy.com/blogs/
+https://skullcandy.com/*/blogs/
+https://www.skullcandy.com/cart.js
+https://www.skullcandy.com/cart
+https://www.skullcandy.com/cdn/shop/t/3/assets/details-disclosure.js?v=153497636716254413831705514000
+https://www.skullcandy.com/cdn/shop/t/3/assets/bootstrap.bundle.min.js?v=92064110504411036791705514002
+https://www.skullcandy.com/cdn/shop/t/3/assets/cart-drawer.js?v=44260131999403604181705514001
+https://www.skullcandy.com/.well-known/ucp
+[url] - [code-200] - https://www.skullcandy.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3839426617&shop_id=63551143993
+https://contact.skullcandy.com
+https://www.skullcandy.com/cdn/shop/t/3/assets/glider.min.js?v=153530777498893493901705514000
+https://www.skullcandy.com/cdn/shop/t/3/assets/cart-notification.js?v=31179948596492670111705514002
+https://www.skullcandy.com/cdn/shop/t/3/assets/flickity.min.js?v=114460508543641870001706223525
+[url] - [code-200] - https://ottawa.getmulberry.com/app/adapter.js
+https://www.skullcandy.com/cdn/shop/t/3/assets/details-modal.js?v=4511761896672669691705514000
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/assets/cart-drawer-cross-sell.js?v=6515714620795506451793031267
+[url] - [code-200] - https://www.skullcandy.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+https://www.skullcandy.com/cdn/shop/t/3/assets/global.js?v=55818760957082152171789037679
+[url] - [code-200] - https://www.skullcandy.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/assets/bundle-integrity.js?v=98699246643007800311792529617
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/compiled_assets/scripts.js?v=42135481134324340681793388653
+[url] - [code-200] - https://chat-cdn.vipdesk.com/ai/client/skullcandy/chat.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/assets/cart.js?v=2071339959692534291793909610
+[url] - [code-200] - https://www.skullcandy.com/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=3839426617
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/assets/mulberry.js?v=133562521952405800661791558367
+[url] - [code-200] - https://js.adsrvr.org/up_loader.1.1.0.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1a058-4018-72e9-a1a4-3d156b9369b4/back-in-stock-77/assets/preorder-product-page-updater.js
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/assets/cart-drawer-v2.js?v=107108986793950052521793811102
+[url] - [code-200] - https://www.skullcandy.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f477-c626-79b6-a294-22de6bd6cb61/orbe-geolocation-522/assets/orbe.min.js
+[url] - [code-200] - https://www.skullcandy.com/cdn/shop/t/3/assets/predictive-search.js?v=31278710863581584031705514000
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.js
+[url] - [code-200] - https://cdn-loyalty.yotpo.com/loader/Wz3yVFHte9i9flc6mEhjFw.js?shop=www.skullcandy.com
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f3eb-4a75-73d7-b24d-5eef300bf385/gdpr-backpack-969/assets/consentmo_cookie_consent.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/Q58vDd/klaviyo.js?company_id=Q58vDd
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f477-c626-79b6-a294-22de6bd6cb61/orbe-geolocation-522/assets/orbe.js

@@ -1,0 +1,54 @@
+https://app.getvero.com/
+https://app.getvero.com/unsubscribe*
+https://app.getvero.com/preview*
+https://app.getvero.com/view/*
+https://app.getvero.com/email/*
+https://app.getvero.com/login
+https://www.getvero.com/
+https://www.getvero.com/login
+https://www.getvero.com/about
+https://www.getvero.com/privacy
+https://www.getvero.com/faq
+https://www.getvero.com/users/sign_up
+https://www.getvero.com/users/password/new
+https://auth.getvero.com/?client_id=client_01JN60YNX3476WYCFXSADCZ064&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&state=f603c5fd5fb63788188333badf3ce0018ab38bee73e5bc16&authorization_session_id=01M7RY0E19KZ5HVKBEPZWVA0J4
+https://auth.getvero.com/?client_id=client_01JN60YNX3476WYCFXSADCZ064&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&state=0aed888dc951fdc7c376cdff5e33f0d70e00ead2dbb79a7b&authorization_session_id=01M7RY0FFQPKSXTY5E8VQTJV56
+https://auth.getvero.com/?client_id=client_01JN60YNX3476WYCFXSADCZ064&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&state=1f8c0e81921ce15612f7745319817012749af60f5d815494&authorization_session_id=01M7RY0FMQ9J9XJ6NCW0GMVGRB
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/webpack-325f804fcb897f40.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+https://auth.getvero.com/api/login?provider=GoogleOAuth&state=f603c5fd5fb63788188333badf3ce0018ab38bee73e5bc16&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&client_id=client_01JN60YNX3476WYCFXSADCZ064&source=signin&authorization_session_id=01M7RY0E19KZ5HVKBEPZWVA0J4&signals_id=01M7RY0ENM7EW2DAEE28QCF1EA
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/app/global-error-7e16318bf58b3f7a.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+https://auth.getvero.com/sign-up?state=f603c5fd5fb63788188333badf3ce0018ab38bee73e5bc16&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&authorization_session_id=01M7RY0E19KZ5HVKBEPZWVA0J4
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/app/(main)/(root)/(sign-in)/page-eca4de9da6a24355.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/3b4342e0-a8394dfe1d6802cc.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/5450-cb627bb9c42ae093.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/app/error-c9a22a1c0f382ebf.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/56-efed82144415577d.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/6452-5fdcd382ca3a126a.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/340-72f3c0f7818b4593.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/5850-83b5733b4a7031a1.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/6386-8a438cb894c139b7.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/7317-7d75258c3dcd1224.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/2625-5a474142c38f220e.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/372-8d053e7bd1c82009.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/9344-6521b17da7eed366.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/4898-26b831816fa3c7f6.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/main-app-de7061f71fba1dce.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/app/(main)/(root)/(sign-in)/layout-d9795db637152bc8.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/1886-c84e5885379be0f4.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/9183-b95117ffdaddde66.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/5455-3213a4cb95cb9140.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/8358-e136119955b37f83.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/5287-5c3319422554fede.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/6562-abe28b5ccbfc7fa7.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/1582-3a8a1cd6f7e23ee6.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+https://auth.getvero.com/sign-up?state=1f8c0e81921ce15612f7745319817012749af60f5d815494&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&authorization_session_id=01M7RY0FMQ9J9XJ6NCW0GMVGRB
+https://auth.getvero.com/api/login?provider=GoogleOAuth&state=1f8c0e81921ce15612f7745319817012749af60f5d815494&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&client_id=client_01JN60YNX3476WYCFXSADCZ064&source=signin&authorization_session_id=01M7RY0FMQ9J9XJ6NCW0GMVGRB&signals_id=01M7RY0G2FJE3ZWP2PMFZ7S88Q
+https://auth.getvero.com/api/login?provider=GoogleOAuth&state=0aed888dc951fdc7c376cdff5e33f0d70e00ead2dbb79a7b&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&client_id=client_01JN60YNX3476WYCFXSADCZ064&source=signin&authorization_session_id=01M7RY0FFQPKSXTY5E8VQTJV56&signals_id=01M7RY0FRWK8ZYHNZ0D96TNQB2
+https://auth.getvero.com/sign-up?state=0aed888dc951fdc7c376cdff5e33f0d70e00ead2dbb79a7b&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&authorization_session_id=01M7RY0FFQPKSXTY5E8VQTJV56
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/app/(main)/(root)/sign-up/layout-16cfa1343234ac90.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/app/(main)/(root)/sign-up/page-4474fa412b478a0b.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+https://auth.getvero.com/api/login?provider=GoogleOAuth&state=f603c5fd5fb63788188333badf3ce0018ab38bee73e5bc16&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&client_id=client_01JN60YNX3476WYCFXSADCZ064&source=signup&authorization_session_id=01M7RY0E19KZ5HVKBEPZWVA0J4&signals_id=01M7RY0M7MAQQ9ZK3RCQPC7N15
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/2842-93d740de4b352a8c.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+[url] - [code-200] - https://auth.getvero.com/apps/hosted-authkit/production/_next/static/chunks/8531-ad74e0421505c5dc.js?dpl=hosted-authkit-c138361f715993f0c74543d334bf23e9b7ec10e8-44112321827
+https://auth.getvero.com/?state=f603c5fd5fb63788188333badf3ce0018ab38bee73e5bc16&redirect_uri=https%3A%2F%2Fapp.getvero.com%2Fauth%2Fworkos%2Fcallback&authorization_session_id=01M7RY0E19KZ5HVKBEPZWVA0J4

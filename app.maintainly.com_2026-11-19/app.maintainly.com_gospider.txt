@@ -1,0 +1,13 @@
+https://app.maintainly.com/
+https://app.maintainly.com
+https://app.maintainly.com/login
+https://app.maintainly.com/forgot-password
+https://app.maintainly.com/register
+https://app.maintainly.com/manifest.json
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.js
+https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=106a360e-34c7-4093-89a4-5912f7eefa3c&redirect_uri=https%3A%2F%2Fapp.maintainly.com%2Fauth%2Fmicrosoft%2Fcallback&scope=openid+profile+User.Read&response_type=code&state=y55iDZDUfr9ZztFi1I5yRxP8Y6PZpIcPF0NJtlMu
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1158330552%3A1795059696285454&client_id=610273749749-b22fvtp2s29p1o3q3ks72i0n94j785em.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fapp.maintainly.com%2Fauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=Lb0yDHhUiTTcpYVc0aRlqtP0RK1mGXGgbpaUzFCZ&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMdJLnWW6vfonGVHmE5WpR17OsXSZbsNfizDmTc_eD52Re9znDbfq20VPELboJG-3RDuGvEPINbjM1Z8Xw8VP0HsZxLBdnC82fYSEAbf1APePLfZUlBN0nrf8Ca28Y8VRHZPsAs9TejMOe5lCY7piUQv7CTXcg1ng6FY2Hr00nBRPwxv9YhfBQNBrP3RJQJ-n0pyPClTimzuix2K6gbcEnKf6MDd2o_7Nogn5KuunRpVT5PfI-AHTau8HpMixj3VqrnM3dCi10U2_x4uqb-FCLCCq3t6cD2RywqJ9n-7mnIWQ7ZMGivRaUUrYZdT54zGXfDZ6R5VI_F9AhdF-HezWNSicmiMYsKeO35byTutgY7_y4f9dDY9LlGngEiPNR0LsuEBEmebNUS9WPZxw_yT6o07GQYRtLsyztOWFvxzZdHzCeMjCb2is3h-kkxCMsds_ywRD1GSYCaBDavUHrLcnmyiaNOKw%26flowName%3DGeneralOAuthFlow%26as%3DS1158330552%253A1795059696285454%26client_id%3D610273749749-b22fvtp2s29p1o3q3ks72i0n94j785em.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fapp.maintainly.com&rart=ANgoxcdg2iIN4pm2sokZ9rLrjiCmUyFfd8RI0ZuquXR6FS6Z_4S1tBuygulOzhKO4GKqyacw_qSL_QeLjUwg9-c-ijNNVR6fxwCZO7amx8IN-RWc_XhQ6_k
+[url] - [code-200] - https://app.maintainly.com/legacy/js/jstz.js?id=8e756c27f7dccdc07a11f596f56f4d07
+
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

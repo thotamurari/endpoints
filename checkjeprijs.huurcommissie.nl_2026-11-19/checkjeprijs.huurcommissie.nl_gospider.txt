@@ -1,0 +1,15 @@
+https://checkjeprijs.huurcommissie.nl/fileadmin/website/notimportant/
+https://checkjeprijs.huurcommissie.nl/t3lib/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Nothing%20to%20see%20here
+https://checkjeprijs.huurcommissie.nl/typo3/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Nothing%20to%20see%20here
+https://checkjeprijs.huurcommissie.nl/typo3conf/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Nothing%20to%20see%20here
+https://checkjeprijs.huurcommissie.nl/typo3temp/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Nothing%20to%20see%20here
+https://checkjeprijs.huurcommissie.nl/*?id=*                                   #%20Disable%20non-realurl
+https://checkjeprijs.huurcommissie.nl/%2A&type=98%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Disable%20print%20pages
+https://checkjeprijs.huurcommissie.nl/404%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Disable%20404%20page
+https://checkjeprijs.huurcommissie.nl/*.html?&L
+https://checkjeprijs.huurcommissie.nl/*?L
+https://checkjeprijs.huurcommissie.nl/fileadmin/templates/
+https://checkjeprijs.huurcommissie.nl/fileadmin/data/or_files/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Disable%20scanning%20of%20pdf%20files
+https://checkjeprijs.huurcommissie.nl/typo3temp/assets/compressed/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Compressed%20CSS%20and%20JS%20files
+https://checkjeprijs.huurcommissie.nl/typo3conf/ext/sitepackage/Resources/Public/%20#%20public%20files%20like%20images
+https://checkjeprijs.huurcommissie.nl

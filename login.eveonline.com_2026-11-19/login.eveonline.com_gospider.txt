@@ -1,0 +1,5 @@
+https://login.eveonline.com/
+https://login.eveonline.com/account/logon?ReturnUrl=%2F
+https://login.eveonline.com/account/external?provider=Steam&returnUrl=%2F&intellectualProperty=EVE
+[url] - [code-200] - https://sso-assets.eveonline.com/dist/lib-BKwMjlp5.prod.js
+https://login.eveonline.com/account/external?provider=EpicGames&returnUrl=%2F&intellectualProperty=EVE

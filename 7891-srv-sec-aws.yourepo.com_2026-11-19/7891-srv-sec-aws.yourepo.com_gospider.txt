@@ -1,0 +1,10 @@
+https://7891-srv-sec-aws.yourepo.com/
+https://7891-srv-sec-aws.yourepo.com/.well-known/
+https://7891-srv-sec-aws.yourepo.com/Release
+https://7891-srv-sec-aws.yourepo.com/cgi-bin
+https://7891-srv-sec-aws.yourepo.com/payment_endpoint
+https://7891-srv-sec-aws.yourepo.com/*.inc$
+https://7891-srv-sec-aws.yourepo.com/*.cgi
+https://7891-srv-sec-aws.yourepo.com/*.bz2$
+https://7891-srv-sec-aws.yourepo.com/*.deb$
+https://7891-srv-sec-aws.yourepo.com

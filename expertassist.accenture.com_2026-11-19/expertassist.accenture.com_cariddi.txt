@@ -1,0 +1,7 @@
+https://expertassist.accenture.com/robots.txt
+https://expertassist.accenture.com/
+https://expertassist.accenture.com/sitemap.xml
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://expertassist.accenture.com/sitemap.xml matched!
+[ txt ] https://expertassist.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://expertassist.accenture.com/robots.txt

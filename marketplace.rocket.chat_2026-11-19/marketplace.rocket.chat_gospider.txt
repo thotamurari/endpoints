@@ -1,0 +1,17 @@
+https://marketplace.rocket.chat
+https://marketplace.rocket.chat/manifest.json
+[url] - [code-200] - https://marketplace.rocket.chat/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+[url] - [code-200] - https://marketplace.rocket.chat/static/js/main.b8890dda.chunk.js
+
+https://marketplace.rocket.chat/application/javascript
+[url] - [code-200] - https://marketplace.rocket.chat/static/js/2.6e3d6214.chunk.js
+https://marketplace.rocket.chat/application/ecmascript
+https://marketplace.rocket.chat/text/html
+https://marketplace.rocket.chat/application/x-ecmascript
+https://marketplace.rocket.chat/text/x-ecmascript
+https://marketplace.rocket.chat/text/jscript
+https://marketplace.rocket.chat/text/ecmascript
+https://marketplace.rocket.chat/text/javascript
+https://marketplace.rocket.chat/application/x-javascript
+https://marketplace.rocket.chat/text/livescript
+https://marketplace.rocket.chat/text/x-javascript

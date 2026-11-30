@@ -1,0 +1,36 @@
+https://developers.kayak.com/
+https://developers.kayak.com/hotels-search-api
+https://developers.kayak.com/static-data-feeds-api
+https://developers.kayak.com/compareto-ads-api
+https://developers.kayak.com/inline-ads-api
+https://developers.kayak.com/cars-search-api
+https://developers.kayak.com/flights-search-api
+https://developers.kayak.com/flights-price-insights-api
+https://developers.kayak.com/autocomplete-api
+https://developers.kayak.com/sitemap.xml
+https://developers.kayak.com
+[url] - [code-200] - https://developers.kayak.com/assets/index-ssr-CTtMXPeh.js
+https://developers.kayak.com/getting-started
+
+https://developers.kayak.com/raml/hapi_affiliate_datafeed_v4.raml
+https://developers.kayak.com/raml/kapi_affiliate_cars_v8.raml
+https://developers.kayak.com/raml/iris_ads_inline_v1.raml
+[url] - [code-200] - https://developers.kayak.com/json/reporting_v2.json
+[url] - [code-200] - https://developers.kayak.com/json/hapi_affiliate_datafeed_v4.json
+https://developers.kayak.com/raml/iris_ads_compareto_v1.raml
+[url] - [code-200] - https://developers.kayak.com/json/iris_affiliate_flights_v1.json
+[url] - [code-200] - https://developers.kayak.com/json/iris_affiliate_flights_price_insights_v1.json
+[url] - [code-200] - https://developers.kayak.com/json/iris_ads_inline_v1.json
+[url] - [code-200] - https://developers.kayak.com/json/hapi_affiliate.json
+https://developers.kayak.com/raml/kapi_affiliate_flights_v8.raml
+[url] - [code-200] - https://developers.kayak.com/json/kapi_affiliate_flights_v8.json
+https://developers.kayak.com/raml/iris_affiliate_cars_v1.raml
+https://developers.kayak.com/raml/iris_affiliate_flights_v1.raml
+[url] - [code-200] - https://developers.kayak.com/json/kapi_affiliate_cars_v8.json
+[url] - [code-200] - https://developers.kayak.com/json/iris_ads_compareto_v1.json
+[url] - [code-200] - https://developers.kayak.com/json/marvel_affiliate_autocomplete_v1.json
+[url] - [code-200] - https://developers.kayak.com/json/iris_affiliate_cars_v1.json
+https://developers.kayak.com/raml/hapi_affiliate.raml
+https://developers.kayak.com/raml/reporting_v2.raml
+https://developers.kayak.com/raml/marvel_affiliate_autocomplete_v1.raml
+https://developers.kayak.com/raml/iris_affiliate_flights_price_insights_v1.raml

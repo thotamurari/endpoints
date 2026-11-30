@@ -1,0 +1,16 @@
+https://eda.yandex.by/restaurant/preview/
+https://eda.yandex.by/checkout/
+https://eda.yandex.by/checkout/*
+https://eda.yandex.by/internal/
+https://eda.yandex.by/internal/*
+https://eda.yandex.by/cart/
+https://eda.yandex.by/blank/
+https://eda.yandex.by/tracking/
+https://eda.yandex.by/success/
+https://eda.yandex.by/frontend-*
+https://eda.yandex.by/promo/skidki
+https://eda.yandex.by/
+https://eda.yandex.by
+https://eda.yandex.by/site.webmanifest?v=3
+[url] - [code-200] - https://yastatic.net/s3/eda-front/www/assets/buildid/eats.desktop-ee41a537ad73f402925a.js
+[url] - [code-200] - https://yastatic.net/s3/eda-front/www/assets/buildid/eats.vendors-7ee5d0a886b2824e0821.js

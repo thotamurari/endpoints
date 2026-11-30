@@ -1,0 +1,40 @@
+https://xexon.postaffiliatepro.com/api/
+https://xexon.postaffiliatepro.com/accounts/default1/
+https://xexon.postaffiliatepro.com/accounts/
+https://xexon.postaffiliatepro.com/affiliates/js/
+https://xexon.postaffiliatepro.com/include/
+https://xexon.postaffiliatepro.com/install/
+https://xexon.postaffiliatepro.com/plugins/
+https://xexon.postaffiliatepro.com/merchants/js/
+https://xexon.postaffiliatepro.com/samples_tests/
+https://xexon.postaffiliatepro.com
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php
+https://xexon.postaffiliatepro.com/samples_tests/sale_tracking_docu.php
+https://xexon.postaffiliatepro.com/samples_tests/cookie_info.php
+https://xexon.postaffiliatepro.com/samples_tests/banners_linking.php
+https://xexon.postaffiliatepro.com/samples_tests/signup_html.php
+https://xexon.postaffiliatepro.com/samples_tests/banners_sample.php
+https://xexon.postaffiliatepro.com/samples_tests/sale_tracking_normal.php
+[url] - [code-200] - https://xexon.postaffiliatepro.com/themes/signup/Trace/trace.js
+https://xexon.postaffiliatepro.com/affiliates/privacy-policy.php
+https://xexon.postaffiliatepro.com/affiliates/terms-conditions.php
+[url] - [code-200] - https://xexon.postaffiliatepro.com/scripts/trackjs.js
+https://xexon.postaffiliatepro.com/samples_tests/banners_subid.php
+https://xexon.postaffiliatepro.com/affiliates/login.php
+https://xexon.postaffiliatepro.com/affiliates/signup.php
+
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110002
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=mychannel2
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=testchnl
+https://xexon.postaffiliatepro.com/scripts/click.php?a_aid=testaff&a_bid=11110001
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110004
+https://xexon.postaffiliatepro.com/samples_tests/reftestaff/11110001.html
+https://xexon.postaffiliatepro.com/scripts/trackjs.php
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&data1=somedata&data2=even_more_data
+https://xexon.postaffiliatepro.com/scripts/track.php
+https://xexon.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001
+https://xexon.postaffiliatepro.com/scripts/get_affinfo.php
+https://xexon.postaffiliatepro.com/scripts/salejs.php
+https://xexon.postaffiliatepro.com/scripts/clickjs.php
+[url] - [code-200] - https://xexon.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.SignupApplication.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://xexon.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.AffiliateLoginModule.nocache.js?ver=5.16.16.0

@@ -1,0 +1,6 @@
+https://gerrit.libreoffice.org/
+https://gerrit.libreoffice.org
+[url] - [code-200] - https://gerrit.libreoffice.org/bower_components/webcomponentsjs/webcomponents-loader.js
+
+https://gerrit.libreoffice.org/manifest.webmanifest
+[url] - [code-200] - https://gerrit.libreoffice.org/elements/gr-app.js

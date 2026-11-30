@@ -1,0 +1,14 @@
+https://git.moodle.org/*?p=*;a=commit*
+https://git.moodle.org/*?p=*;a=tree*
+https://git.moodle.org/*?p=*;a=snapshot*
+https://git.moodle.org/*?p=*;a=blob*
+https://git.moodle.org/*?p=*;a=blame*
+https://git.moodle.org/*?p=*;a=history*
+https://git.moodle.org/*?*a=search*
+https://git.moodle.org/*?*a=commit*
+https://git.moodle.org/*?*a=tree*
+https://git.moodle.org/*?*a=snapshot*
+https://git.moodle.org/*?*a=blob*
+https://git.moodle.org/*?*a=blame*
+https://git.moodle.org/*?*a=history*
+https://git.moodle.org

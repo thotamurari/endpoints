@@ -1,0 +1,80 @@
+https://archives.zendesk.com/children
+https://archives.zendesk.com/groups
+https://archives.zendesk.com/organizations
+https://archives.zendesk.com/requests
+https://archives.zendesk.com/registration
+https://archives.zendesk.com/plans
+https://archives.zendesk.com/accounts
+https://archives.zendesk.com/account
+https://archives.zendesk.com/proxy
+https://archives.zendesk.com/rules
+https://archives.zendesk.com/tags
+https://archives.zendesk.com/ticket_fields
+https://archives.zendesk.com/reports
+https://archives.zendesk.com/search
+https://archives.zendesk.com/slas
+https://archives.zendesk.com/integrations
+https://archives.zendesk.com/users
+https://archives.zendesk.com/suspended_tickets
+https://archives.zendesk.com/events
+https://archives.zendesk.com/console
+https://archives.zendesk.com/requests/*/satisfaction/
+https://archives.zendesk.com/hc/activity
+https://archives.zendesk.com/hc/change_language/
+https://archives.zendesk.com/hc/communities/public/topics/*?*filter=
+https://archives.zendesk.com/hc/communities/public/questions$
+https://archives.zendesk.com/hc/communities/public/questions?*filter=
+https://archives.zendesk.com/hc/communities/public/questions/unanswered
+https://archives.zendesk.com/hc/*/signin
+https://archives.zendesk.com/hc/requests/
+https://archives.zendesk.com/hc/*/requests/
+https://archives.zendesk.com/hc/*/requests/new
+https://archives.zendesk.com/hc/*/search
+https://archives.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://archives.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://archives.zendesk.com/access/normal
+https://archives.zendesk.com/access/sso_bypass
+https://archives.zendesk.com/access/unauthenticated
+https://archives.zendesk.com/theming
+https://archives.zendesk.com/knowledge
+https://archives.zendesk.com/access/
+https://archives.zendesk.com/auth/
+https://archives.zendesk.com/cdn-cgi/
+https://archives.zendesk.com/tickets
+https://archives.zendesk.com
+https://archives.zendesk.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/0ff0fe29-bb2e-4793-9c8a-8e3970d83edf/saml2?RelayState=https%3A%2F%2Farchives.zendesk.com%2Ftickets&brand_id=5177549862543&SAMLRequest=hZHBTsMwEETv%2FQrL9yR2CKGxmlRRK6RIBaEWOHBz7a0aEdvF65SWr0cNVCoH%0A4Lo7TzM7O5keTEf24LF1tqQ8ZnRajSYoTbcTdR%2B2dglvPWAgB9NZFMOipL23%0AwklsUVhpAEVQYlXfLUQaM7HzLjjlOnqB%2FE1IRPChdZaSZl7SE%2BCjjWI3xXrM%0AolwVWZStr3m0zjMd6TwtuOYyy65SShrEHhqLQdpQ0pSlecR5xItHlgnGBBu%2F%0AUPJ8vi6NGSX12WzmLPYG%2FAr8vlXwtFyUdBvCDkWS4FFbOCoZtq5rVfwBVgO%2B%0AxsqZRCoFiMkpJK2GosQQwlf%2Fw5PkUv%2Fd8r000MwfTtojqbvOvc88yAAlDb4H%0ASm6dNzL83iCP%2BTBpdbQZpAKMbLtaaw%2BINKm%2BXH%2B%2Bsxp9Ag%3D%3D%0A
+https://archives.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fsydneycatholic.zendesk.com&auth_origin=5177549862543%2Cfalse%2Ctrue&brand_id=5177549862543&locale=1277&return_to=https%3A%2F%2Farchives.zendesk.com%2F&theme=hc
+https://helpdesk.sydneycatholic.org/auth/v3/signin?return_to=https%3A%2F%2Farchives.zendesk.com%2Fsuspended_tickets&role=end_user
+https://login.microsoftonline.com/0ff0fe29-bb2e-4793-9c8a-8e3970d83edf/saml2?RelayState=https%3A%2F%2Farchives.zendesk.com%2Freports&brand_id=5177549862543&SAMLRequest=hZFPT8JAEMXvfIrN3rfdNrWUDS1pICZN0BhQD96W7RAa9w%2FubBH89IYqCR7U%0A68z75b15M50djSYH8Ng5W9Ik4nRWjaYojd6Lug87u4K3HjCQo9EWxbAoae%2Bt%0AcBI7FFYaQBGUWNd3S5FGXOy9C045Ta%2BQvwmJCD50zlLSLEp6BjzLVCHHRbFl%0ARQsTloHasE2RKJbnMh9nNzIrJoqSBrGHxmKQNpQ05WnOkoQlk0eeCc4FL14o%0Aeb5cl0ackvpiNncWewN%2BDf7QKXhaLUu6C2GPIo7x1Fo4KRl2Tncq%2BgDbAr5G%0AyplYKgWI8TkkrYaixBDCV%2F%2FD0%2Fha%2F93yvTTQLB7O2hOptXbvcw8yQEmD74GS%0AW%2BeNDL83mETJMOlath2kAozsdN22HhBpXH25%2FnxnNfoE%0A
+https://helpdesk.sydneycatholic.org/auth/v3/signin?return_to=https%3A%2F%2Farchives.zendesk.com%2Frules&role=end_user
+https://helpdesk.sydneycatholic.org/auth/v3/signin?return_to=https%3A%2F%2Farchives.zendesk.com%2Fusers&role=end_user
+https://helpdesk.sydneycatholic.org/auth/v3/signin?return_to=https%3A%2F%2Farchives.zendesk.com%2Forganizations&role=end_user
+https://archives.zendesk.com/hc/favicon
+https://archives.sydneycatholic.org/auth/v3/signin?brand_id=5177549862543&return_to=https%3A%2F%2Farchives.zendesk.com%2Ftheming&role=end_user
+https://helpdesk.sydneycatholic.org/auth/v3/signin?return_to=https%3A%2F%2Farchives.zendesk.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/66c727c077c7cff92f1061c76db85974224bd49c/v2/host-without-iframe.js
+https://archives.zendesk.com/hc
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://archives.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://archives.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://archives.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://helpdesk.sydneycatholic.org/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js

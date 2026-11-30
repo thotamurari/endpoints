@@ -1,0 +1,43 @@
+https://quiz.flo.health/
+https://quiz.flo.health/.well-known/
+https://quiz.flo.health
+[url] - [code-200] - https://quiz.flo.health/_next/static/ZwyXSapOw0Frwz6bU-tEW/_ssgManifest.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/main-1770a9eebb57fde6.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/pages/index-28d4e0796ddc5db8.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/framework-bc0509e8e959dd3c.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/webpack-2ec2fad2ee723df3.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/53415-d6af96d154b51d8a.js
+[url] - [code-200] - https://quiz.flo.health/_next/static/ZwyXSapOw0Frwz6bU-tEW/_buildManifest.js
+
+[url] - [code-200] - https://quiz.flo.health/_next/static/chunks/pages/_app-d7d46a4368eb328e.js
+[url] - [code-200] - https://web.cmp.usercentrics.eu/ui/loader.js
+https://quiz.flo.health/:nextInternalLocale/api/metrics
+https://quiz.flo.health/en/:path*
+https://quiz.flo.health/tr-TR/:path*
+https://quiz.flo.health/vi-VN/:path*
+https://quiz.flo.health/adcreative/v-3
+https://quiz.flo.health/pl-PL/:path*
+https://quiz.flo.health/fr-FR/:path*
+https://quiz.flo.health/es-ES/:path*
+https://quiz.flo.health/th-TH/:path*
+https://quiz.flo.health/de-DE/:path*
+https://quiz.flo.health/pt-BR/:path*
+https://quiz.flo.health/dlo/[[...slug]]
+https://quiz.flo.health/sv-SE/:path*
+https://quiz.flo.health/adcreative/v-5
+https://quiz.flo.health/blitz/v-1
+https://quiz.flo.health/billing/virtual-clinic
+https://quiz.flo.health/blitz/v-2
+https://quiz.flo.health/it-IT/:path*
+https://quiz.flo.health/nb-NO/:path*
+https://quiz.flo.health/billing
+https://quiz.flo.health/appstore-lp_v1
+https://quiz.flo.health/integration/[provider]
+https://quiz.flo.health/integration/error
+https://quiz.flo.health/download
+https://quiz.flo.health/02c/v-2
+https://quiz.flo.health/loader/v-2
+https://quiz.flo.health/appstore-lp_v2
+https://quiz.flo.health/billing/mobile
+https://quiz.flo.health/cancellation

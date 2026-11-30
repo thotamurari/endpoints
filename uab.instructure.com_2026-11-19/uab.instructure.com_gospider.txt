@@ -1,0 +1,14 @@
+https://uab.instructure.com/page_views/
+https://padlock.idm.uab.edu/cas/login?service=https%3A%2F%2Fuab.instructure.com%2Flogin%2Fcas
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/headjs/1.0.3/head.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js
+[url] - [code-200] - https://padlock.idm.uab.edu/cas/static/js/cas.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/headjs/1.0.3/head.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/zxcvbn/4.3.0/zxcvbn.js

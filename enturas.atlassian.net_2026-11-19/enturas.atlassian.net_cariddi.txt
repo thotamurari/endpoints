@@ -1,0 +1,5 @@
+https://enturas.atlassian.net/robots.txt
+https://enturas.atlassian.net/sitemap.xml
+https://enturas.atlassian.net/
+[ continue - OpenRedir SSRF ]  in https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fec9f556f-d3a6-4171-a0df-65d622953a4f%26continue%3Dhttps%253A%252F%252Fentur.atlassian.net%252F&application=admin--jira-atlas-75650&orgId=b418ce46-5503-4547-9e8a-882dacb6b722
+[ txt ] https://enturas.atlassian.net/robots.txt matched!

@@ -1,0 +1,9 @@
+https://ict.bite.lv/auth/managers/sign_in
+https://ict.bite.lv/auth/managers/sign_in?locale=en
+https://ict.bite.lv/auth/managers/unlock/new?locale=lv
+https://ict.bite.lv/auth/managers/password/new?locale=lv
+[url] - [code-200] - https://ict.bite.lv/assets/public-bc73e230.js
+https://ict.bite.lv/auth/managers/sign_in?locale=lv
+https://ict.bite.lv/auth/managers/unlock/new?locale=en
+https://ict.bite.lv/auth/managers/password/new?locale=en
+

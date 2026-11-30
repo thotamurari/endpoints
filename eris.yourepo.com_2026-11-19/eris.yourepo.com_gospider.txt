@@ -1,0 +1,10 @@
+https://eris.yourepo.com/
+https://eris.yourepo.com/.well-known/
+https://eris.yourepo.com/Release
+https://eris.yourepo.com/cgi-bin
+https://eris.yourepo.com/payment_endpoint
+https://eris.yourepo.com/*.inc$
+https://eris.yourepo.com/*.cgi
+https://eris.yourepo.com/*.bz2$
+https://eris.yourepo.com/*.deb$
+https://eris.yourepo.com

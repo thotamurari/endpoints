@@ -1,0 +1,16 @@
+https://a11y-internal.atlassian.net/
+https://a11y-internal.atlassian.net/wiki/
+https://a11y-internal.atlassian.net/sr/
+https://a11y-internal.atlassian.net/si/
+https://a11y-internal.atlassian.net/charts
+https://a11y-internal.atlassian.net/secure/ConfigureReport.jspa
+https://a11y-internal.atlassian.net/secure/ConfigureReport!default.jspa
+https://a11y-internal.atlassian.net/secure/admin/
+https://a11y-internal.atlassian.net/l/cx/
+https://a11y-internal.atlassian.net/login
+https://a11y-internal.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe106efa8-64b7-4905-9d98-934816157131%26continue%3Dhttps%253A%252F%252Fa11y-internal.atlassian.net%252F&application=jira&orgId=ce72c2ff-ee88-4911-aa92-342daef67583
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe106efa8-64b7-4905-9d98-934816157131%26continue%3Dhttps%253A%252F%252Fa11y-internal.atlassian.net&application=jira&orgId=ce72c2ff-ee88-4911-aa92-342daef67583
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fa11y-internal.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fe106efa8-64b7-4905-9d98-934816157131%26continue%3Dhttps%253A%252F%252Fa11y-internal.atlassian.net%252Fwiki%252F&application=confluence&orgId=ce72c2ff-ee88-4911-aa92-342daef67583
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe106efa8-64b7-4905-9d98-934816157131%26continue%3Dhttps%253A%252F%252Fa11y-internal.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=ce72c2ff-ee88-4911-aa92-342daef67583

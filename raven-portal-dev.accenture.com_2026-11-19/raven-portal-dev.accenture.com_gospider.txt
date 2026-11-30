@@ -1,0 +1,12 @@
+https://raven-portal-dev.accenture.com
+[url] - [code-200] - https://raven-portal-dev.accenture.com/polyfills.0d525f2bb198aba41a1e.js
+[url] - [code-200] - https://raven-portal-dev.accenture.com/runtime.0753d6eed98a604866b8.js
+[url] - [code-200] - https://raven-portal-dev.accenture.com/scripts.0ba5e01b3cda200e1fd4.js
+https://raven-portal-dev.accenture.com/
+[url] - [code-200] - https://cdn.botframework.com/botframework-webchat/4.12.0/webchat.js
+[url] - [code-200] - https://raven-portal-dev.accenture.com/main.ad644c7dcd757441e5c1.js
+
+https://raven-portal-dev.accenture.com/application/x-www-form-urlencoded
+https://raven-portal-dev.accenture.com/text/html
+https://raven-portal-dev.accenture.com/text/plain
+https://raven-portal-dev.accenture.com/text/xml

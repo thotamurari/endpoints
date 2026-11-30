@@ -1,0 +1,20 @@
+https://exbo.net/
+https://exbo.net/about
+https://exbo.net/contacts
+https://exbo.net/payment/*
+https://exbo.net/payment
+https://exbo.net/user
+https://exbo.net/googleProtect
+https://exbo.net/emailProtect
+https://exbo.net/auth/password/reset
+https://exbo.net/email/change/verify/prev
+https://exbo.net/email/change/verify/new
+https://exbo.net/social/link/*
+https://exbo.net/social/login/*
+https://exbo.net/register/verify
+https://exbo.net/oauth/authorize
+https://exbo.net/social/launcherLogin/*
+https://exbo.net/launcher/compromised
+https://exbo.net
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=vueRecaptchaApiLoaded&render=explicit
+https://exbo.net/front_exbo/build/assets/app.c650801f.js

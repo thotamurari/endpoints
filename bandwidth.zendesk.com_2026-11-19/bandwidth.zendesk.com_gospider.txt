@@ -1,0 +1,72 @@
+https://bandwidth.zendesk.com/auth/v3/signin?brand_id=114095039213&role=end_user
+https://bandwidth.zendesk.com/children
+https://bandwidth.zendesk.com/groups
+https://bandwidth.zendesk.com/organizations
+https://bandwidth.zendesk.com/requests
+https://bandwidth.zendesk.com/registration
+https://bandwidth.zendesk.com/plans
+https://bandwidth.zendesk.com/accounts
+https://bandwidth.zendesk.com/account
+https://bandwidth.zendesk.com/proxy
+https://bandwidth.zendesk.com/rules
+https://bandwidth.zendesk.com/tags
+https://bandwidth.zendesk.com/ticket_fields
+https://bandwidth.zendesk.com/reports
+https://bandwidth.zendesk.com/search
+https://bandwidth.zendesk.com/slas
+https://bandwidth.zendesk.com/integrations
+https://bandwidth.zendesk.com/users
+https://bandwidth.zendesk.com/suspended_tickets
+https://bandwidth.zendesk.com/events
+https://bandwidth.zendesk.com/console
+https://bandwidth.zendesk.com/requests/*/satisfaction/
+https://bandwidth.zendesk.com/hc/activity
+https://bandwidth.zendesk.com/hc/change_language/
+https://bandwidth.zendesk.com/hc/communities/public/topics/*?*filter=
+https://bandwidth.zendesk.com/hc/communities/public/questions$
+https://bandwidth.zendesk.com/hc/communities/public/questions?*filter=
+https://bandwidth.zendesk.com/hc/communities/public/questions/unanswered
+https://bandwidth.zendesk.com/hc/*/signin
+https://bandwidth.zendesk.com/hc/requests/
+https://bandwidth.zendesk.com/hc/*/requests/
+https://bandwidth.zendesk.com/hc/*/requests/new
+https://bandwidth.zendesk.com/hc/*/search
+https://bandwidth.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://bandwidth.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://bandwidth.zendesk.com/access/normal
+https://bandwidth.zendesk.com/access/sso_bypass
+https://bandwidth.zendesk.com/access/unauthenticated
+https://bandwidth.zendesk.com/theming
+https://bandwidth.zendesk.com/knowledge
+https://bandwidth.zendesk.com/access/
+https://bandwidth.zendesk.com/auth/
+https://bandwidth.zendesk.com/cdn-cgi/
+https://bandwidth.zendesk.com/tickets
+https://bandwidth.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbandwidth.zendesk.com%2Fsuspended_tickets&role=end_user
+https://bandwidth.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbandwidth.zendesk.com%2Forganizations&role=end_user
+https://bandwidth.zendesk.com/agent/admin/ticket_fields
+https://bandwidth.zendesk.com/auth/v3/signin?role=end_user
+https://bandwidth.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbandwidth.zendesk.com%2Ftags&role=end_user
+https://bandwidth.okta.com/app/zendesk/exk1dg24vh60ebhUq1d8/sso/saml?RelayState=https%3A%2F%2Fbandwidth.zendesk.com%2Ftickets&brand_id=114095039213&SAMLRequest=fZFLb8IwEITv%2FArL9zwcEqJYJCgCVYpEq4o%2BDr258VZY9YN6HaD99RVpkeih%0AXHfn0%2BzOzBdHo8kePCpna8rilC6ayRyF0TveDmFrN%2FAxAAZyNNoiHxc1Hbzl%0ATqBCboUB5KHnD%2B3tmmdxynfeBdc7TS%2BQ64RABB%2BUs5R0q5qeAB%2BV%2BazKRFFG%0AEgqI8jLNomoqiwhKYPks7SuQFSUd4gCdxSBsqGmWZrOIsYhVj2nOp4ynxQsl%0Az%2BfvsjilpD2bLZ3FwYB%2FAL9XPTxt1jXdhrBDniSvwsqDkmEbf4GVgO9x70wi%0A%2Bh4Qk9N9tBkz4qO%2Fb65y8%2BRS%2BpvtnTDQre6dVv0nabV2h6UHEaCmwQ9AyY3z%0ARoT%2Fc2MxGydKRm%2BjlIMRSrdSekCkSfPj%2BrfEZvIN%0A
+https://bandwidth.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbandwidth.zendesk.com%2Fusers&role=end_user
+https://bandwidth.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbandwidth.zendesk.com&auth_origin=114095039213%2Cfalse%2Ctrue&brand_id=114095039213&locale=1&return_to=https%3A%2F%2Fbandwidth.zendesk.com%2F&theme=hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://bandwidth.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbandwidth.zendesk.com%2Frules&role=end_user
+https://bandwidth.zendesk.com/auth/v3/signin?brand_id=114095039213&return_to=https%3A%2F%2Fbandwidth.zendesk.com%2Ftheming&role=end_user
+https://bandwidth.okta.com/app/zendesk/exk1dg24vh60ebhUq1d8/sso/saml?RelayState=https%3A%2F%2Fbandwidth.zendesk.com%2Freports&brand_id=114095039213&SAMLRequest=fZHBTsMwEETv%2FQrLdydxGhqwmlRRK6RIBSEKHLgZe6taxHbxOm3h61EDlcqB%0AXnfnaXZnprOD7cgOAhrvKsqTjM7q0RSl7bai6ePGPcJHDxjJwXYOxbCoaB%2Bc%0A8BINCictoIhKrJq7pciTTGyDj175jp4hlwmJCCEa7yhpFxU9AoGpdTkplQLG%0A12rCirwAds2BM57l5fgq06XOC0paxB5ah1G6WNE8yyeMc8ZvnrJCjLnIildK%0AXk7f5UlGSXMym3uHvYWwgrAzCp4flxXdxLhFkaZv0um90XGTfIHTgO%2BJ8jaV%0ASgFieryP1kNGYvAP9UVump5Lf7O9lxbaxYPvjPokTdf5%2FTyAjFDRGHqg5NYH%0AK%2BP%2FufGEDxOj2XqQCrDSdI3WARBpWv%2B4%2Fi2xHn0D%0A
+[url] - [code-200] - https://static.zdassets.com/auth/66c727c077c7cff92f1061c76db85974224bd49c/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://bandwidth.zendesk.com/auth/v3/password/forgot?brand_id=114095039213&return_to=null&locale=en-us
+https://bandwidth.okta.com/app/zendesk/exk1dg24vh60ebhUq1d8/sso/saml?RelayState=https%3A%2F%2Fbandwidth.zendesk.com&brand_id=114095039213&SAMLRequest=fZHBTsMwEETv%2FQrLdydxSKJiNamiVkiRCkItcOBm7I0aEdvF67SFr0cNVCoH%0Aet2dp9mdmc2Ppid78Ng5W1IeJXReTWYoTb8T9RC2dg0fA2AgR9NbFOOipIO3%0AwknsUFhpAEVQYlPfr0QaJWLnXXDK9fQCuU5IRPChc5aSZlnSE%2BBZytu8aIuW%0Aac5zlk2nnE2lTplqi1vIeMbzIqekQRygsRikDSVNk7RgnDN%2B%2B5Rk4oaLZPpK%0Aycv5uzRKKKnPZgtncTDgN%2BD3nYLn9aqk2xB2KOL4TVp96HTYRl9gNeB7pJyJ%0ApVKAGJ%2Fuo9WYkRj9fXWVm8WX0t9sH6SBZvno%2Bk59krrv3WHhQQYoafADUHLn%0AvJHh%2F9x4xMdJp1k7SgUY2fW11h4QaVz9uP4tsZp8Aw%3D%3D%0A
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://bandwidth.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+

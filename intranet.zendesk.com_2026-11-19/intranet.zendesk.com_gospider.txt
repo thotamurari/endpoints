@@ -1,0 +1,74 @@
+https://intranet.zendesk.com
+https://intranet.zendesk.com/children
+https://intranet.zendesk.com/groups
+https://intranet.zendesk.com/organizations
+https://intranet.zendesk.com/requests
+https://intranet.zendesk.com/registration
+https://intranet.zendesk.com/plans
+https://intranet.zendesk.com/accounts
+https://intranet.zendesk.com/account
+https://intranet.zendesk.com/proxy
+https://intranet.zendesk.com/rules
+https://intranet.zendesk.com/tags
+https://intranet.zendesk.com/ticket_fields
+https://intranet.zendesk.com/reports
+https://intranet.zendesk.com/search
+https://intranet.zendesk.com/slas
+https://intranet.zendesk.com/integrations
+https://intranet.zendesk.com/users
+https://intranet.zendesk.com/suspended_tickets
+https://intranet.zendesk.com/events
+https://intranet.zendesk.com/console
+https://intranet.zendesk.com/requests/*/satisfaction/
+https://intranet.zendesk.com/hc/activity
+https://intranet.zendesk.com/hc/change_language/
+https://intranet.zendesk.com/hc/communities/public/topics/*?*filter=
+https://intranet.zendesk.com/hc/communities/public/questions$
+https://intranet.zendesk.com/hc/communities/public/questions?*filter=
+https://intranet.zendesk.com/hc/communities/public/questions/unanswered
+https://intranet.zendesk.com/hc/*/signin
+https://intranet.zendesk.com/hc/requests/
+https://intranet.zendesk.com/hc/*/requests/
+https://intranet.zendesk.com/hc/*/requests/new
+https://intranet.zendesk.com/hc/*/search
+https://intranet.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://intranet.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://intranet.zendesk.com/access/normal
+https://intranet.zendesk.com/access/sso_bypass
+https://intranet.zendesk.com/access/unauthenticated
+https://intranet.zendesk.com/theming
+https://intranet.zendesk.com/knowledge
+https://intranet.zendesk.com/access/
+https://intranet.zendesk.com/auth/
+https://intranet.zendesk.com/cdn-cgi/
+https://intranet.zendesk.com/tickets
+https://intranet.zendesk.com/agent/admin/ticket_fields
+https://cloudbeds.okta.com/app/zendesk/exkxy5aawk964hoqj357/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Ftickets&brand_id=320507&SAMLRequest=fZFPTwIxEMXvfIqm9%2B5u6yLSsEs2EBMSNEbUg7fSDmFj%2F2Cni%2BinN6ySYKJe%0AZ97Lm%2Fm9yfTgLNlDxDb4ivKsoNN6MEHl7E42Xdr6e3jtABM5OOtR9ouKdtHL%0AoLBF6ZUDlEnLVXOzlCIr5C6GFHSw9Mzyv0MhQkxt8JQs5hU9GiIbjkAorUfs%0AihfASrEes%2FFIrJkyBsDosuQboGSB2MHCY1I%2BVVQU4pJxzvj4gZfyQshi%2BEzJ%0A0%2Bk7kRWUNKewWfDYOYgriPtWw%2BP9sqLblHYo81zb0Jk1GMw%2BwBvAl0wHlyut%0AATE%2F3kfrnpHs82P9q36Sn0u%2Bmd4qB4v5XbCtfieNteFtFkElqGiKHVByHaJT%0A6W9ePOP9pDVs00slONXaxpgIiDSvv1J%2FllcPPgE%3D%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Ftags&brand_id=320507&SAMLRequest=fZFLT8MwEITv%2FRWR787DaUtrNamiVkiRCkItcODm2Bs1wo%2FidUrh16MGkIoE%0AXHdnNLvfLJYno6MjeOycLUgWp2RZjhYojD7wqg97u4WXHjBEJ6Mt8mFRkN5b%0A7gR2yK0wgDxIvqtuNpzFKT94F5x0mlxY%2FncIRPChc5ZE9bogZ4OnzSxN27xV%0AVAkGdHzVMDqbTwRVijXjST5lectIVCP2UFsMwoaCsJRNaZbRbH6fjXnOeDp9%0AItHj93csTklUfYetnMXegN%2BBP3YSHrabguxDOCBPEqldrxpQGL%2BDVYDPsXQm%0AEVICYnK%2Bj5QDIz7k%2B%2FJX%2FSK5lHwxvRUG6vWd0518iyqt3evKgwhQkOB7ING1%0A80aEv3llcTZMOkXbQcrBiE5XSnlAJEn5mfqzvHL0AQ%3D%3D%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Forganizations&brand_id=320507&SAMLRequest=fZFPT8JAEMXvfIrN3rftliqwoSUNxKQJGgPqwduyO4TG%2FYM7W0Q%2FvaFKgol6%0AnXkvb%2Bb3prOjNeQAAVvvSsqTjM6qwRSlNXtRd3HnVvDaAUZytMah6Bcl7YIT%0AXmKLwkkLKKIS6%2Fp2KfIkE%2Fvgo1fe0AvL%2Fw6JCCG23lHSLEp6MgSmNjCSYz5i%0AvADNim1WMDnJCjbOQeWjyVAXakJJg9hB4zBKF0uaZ%2Fk145zxyQMvxDAX2dUz%0AJU%2Fn7%2FIko6Q%2Bh829w85CWEM4tAoeV8uS7mLco0hTZXynN6Ax%2BQCnAV8S5W0q%0AlQLE9HQfrXpGos8P1a%2F6aXop%2BWZ6Jy00i3tvWvVOamP82zyAjFDSGDqg5MYH%0AK%2BPfvHjC%2B0mr2baXCrCyNbXWARBpWn2l%2FiyvGnwC%0A
+https://cloudbeds.okta.com/app/zendesk/exkxy5aawk964hoqj357/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Freports&brand_id=320507&SAMLRequest=fZFLT8MwEITv%2FArLdydxSF9WkypqhRSpINQCB26Os1Ej%2FChepxR%2BPWqgUpGA%0A6%2B6MZveb%2BeJoNDmAx87ZnPIooYviao7S6L0o%2B7CzG3jtAQM5Gm1RDIuc9t4K%0AJ7FDYaUBFEGJbXm7FmmUiL13wSmn6YXlf4dEBB86ZympVjk9GTzLMmjbup6y%0A6biesayZSDaTI8WSUQ2TjPN21maUVIg9VBaDtCGnaZKOGeeMzx54Jq5TkYyf%0AKXk6f5dGCSXlOWzpLPYG%2FBb8oVPwuFnndBfCHkUcK%2B36poYGow%2BwDeBLpJyJ%0ApVKAGJ%2Fuo8XASAz5vvhVP48vJd9M76SBanXvdKfeSam1e1t6kAFyGnwPlNw4%0Ab2T4mxeP%2BDDpGtYOUgFGdrpsGg%2BINC6%2BUn%2BWV1x9Ag%3D%3D%0A
+https://intranet.zendesk.com/hc/favicon
+https://intranet.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcloudbeds.zendesk.com&auth_origin=320507%2Cfalse%2Ctrue&brand_id=320507&locale=1&return_to=https%3A%2F%2Fintranet.zendesk.com%2F&theme=hc
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com&brand_id=320507&SAMLRequest=fZFPSwMxEMXv%2FRQh9%2Bwm61La0N2ytAiFKtKqB2%2FZZEoX86dmsrX66aWrQgX1%0AOvMeb%2Bb3ZvOTs%2BQIEbvgKyoyTuf1aIbK2YNs%2BrT3G3jpARM5OetRDouK9tHL%0AoLBD6ZUDlEnLbXOzlkXG5SGGFHSw9MLyv0MhQkxd8JSslhU9GyKbFkaA1mPW%0AtmXBStCGTXnJmVa8bdVkYtqdpmSF2MPKY1I%2BVbTgxZgJwcT0XpTyqpB8%2FETJ%0A4%2Fd3RcYpab7DFsFj7yBuIR47DQ%2BbdUX3KR1Q5rm2oTctGMzewRvA50wHlyut%0AATE%2F30frgZEc8mP9q36WX0q%2BmN4qB6vlXbCdfiONteF1EUElqGiKPVByHaJT%0A6W9eIhPDpDNsN0glONXZxpgIiDSvP1N%2FllePPgA%3D%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Frules&brand_id=320507&SAMLRequest=fZFPT8JAEMXvforN3rftllJgQ0saiAkJGgPqwduyO4bG%2FYM7W0Q%2FvaFKgol6%0AnXkvb%2Bb3prOjNeQAAVvvKsqTjM7qqylKa%2Fai6eLOreG1A4zkaI1D0S8q2gUn%0AvMQWhZMWUEQlNs3NSuRJJvbBR6%2B8oReW%2Fx0SEUJsvaNkuajoyRBYqbf5aDQc%0AMq3GkhXjomBjmUmmh%2BVkUsKgUFxTskTsYOkwShcrmmd5yThnfHLPCzHIRVY%2B%0AUfJ4%2Fi5PMkqac9jcO%2BwshA2EQ6vgYb2q6C7GPYo0VcZ3egsakw9wGvAlUd6m%0AUilATE%2F30bpnJPr8UP%2Bqn6aXkm%2Bmt9LCcnHnTaveSWOMf5sHkBEqGkMHlFz7%0AYGX8mxdPeD9pNXvupQKsbE2jdQBEmtZfqT%2FLq68%2BAQ%3D%3D%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Fsuspended_tickets&brand_id=320507&SAMLRequest=fZFPT8JAEMXvfIrN3rftttDAhpY0EBMSNAbUg7ftdhoa9w%2FubBH99IYqCSbq%0Adea9vJnfmy9ORpMjeOycLSiPErooR3OURh9E1Ye93cJrDxjIyWiLYlgUtPdW%0AOIkdCisNoAhK7KrbjUijRBy8C045Ta8s%2FzskIvjQOUvJelXQs8GzeqLanE9b%0AlrVZzca1mrFaZhPWJhnPp%2BM8bTNFyRqxh7XFIG0oaJqkOeOc8dkDH4ssFUn%2B%0ATMnT5bs0SiipLmFLZ7E34Hfgj52Cx%2B2moPsQDijiWGnXNzU0GH2AbQBfIuVM%0ALJUCxPh8Hy0HRmLI9%2BWv%2Bnl8LflmeicNrFf3TnfqnVRau7elBxmgoMH3QMmN%0A80aGv3nxiA%2BTrmHtIBVgZKerpvGASOPyK%2FVneeXoEw%3D%3D%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Ftheming&brand_id=320507&SAMLRequest=fZFLT8MwEITv%2FRWW705it%2FRhNamiVkiRCkItcODmOFs1wo%2FidUrh16MGkIoE%0AXHdnNLvfzBcna8gRArbe5ZQnGV0Ugzkqaw6y7OLebeClA4zkZI1D2S9y2gUn%0AvcIWpVMWUEYtt%2BXNWookk4fgo9fe0AvL%2Fw6FCCG23lFSrXJ6NgQ2E9luOlJj%0ApkXD2ajOBJtO%2BJRBPYa6Hk40H19RUiF2UDmMysWcikyMGeeMz%2B75SA6FzCZP%0AlDx%2BfyeSjJLyO2zpHXYWwhbCsdXwsFnndB%2FjAWWaauO7poYGk3dwDeBzor1N%0AldaAmJ7vo0XPSPb5ofhVP08vJV9Mb5WFanXnTavfSGmMf10GUBFyGkMHlFz7%0AYFX8mxdPeD9pG7brpRKsak3ZNAEQaVp8pv4srxh8AA%3D%3D%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com&brand_id=320507&SAMLRequest=fZFLT8MwEITv%2FRWW706cNPRhNamiVkiVCkItcODm2Fs1wo%2FidUrh16MGkIoE%0AXHdnNLvfzOYna8gRArbelTRLOJ1XgxlKaw6i7uLebeClA4zkZI1D0S9K2gUn%0AvMQWhZMWUEQltvXNWuQJF4fgo1fe0AvL%2Fw6JCCG23lGyWpb0bAgM9LAZa3nF%0AihzGrIBJwybTnLPpTuuCy2zHeUPJCrGDlcMoXSxpzvMRyzKWTe%2BzQgxzwUdP%0AlDx%2Bf5cnnJL6O2zhHXYWwhbCsVXwsFmXdB%2FjAUWaKuM73YDG5B2cBnxOlLep%0AVAoQ0%2FN9tOoZiT4%2FVL%2FqZ%2Bml5IvprbSwWt5506o3UhvjXxcBZISSxtABJdc%2B%0AWBn%2F5pUlWT9pNdv1UgFWtqbWOgAiTavP1J%2FlVYMP%0A
+https://signin.cloudbeds.com/app/zendesk/exkao0pnod5vyHEM55d7/sso/saml?RelayState=https%3A%2F%2Fintranet.zendesk.com%2Fusers&brand_id=320507&SAMLRequest=fZFLT8MwEITv%2FArLdydxkr6sJlXUCilSQagFDtwcZ1Ej%2FChepxR%2BPWqgUpGA%0A6%2B6MZveb%2BeJoNDmAx87ZgvIooYvyao7S6L2o%2BrCzG3jtAQM5Gm1RDIuC9t4K%0AJ7FDYaUBFEGJbXWzFmmUiL13wSmn6YXlf4dEBB86ZympVwU9GTzj%2BWTcTCcj%0ANpnxKcuTpGENZDnLGslzNRnNsmRESY3YQ20xSBsKmibpmHHO%2BOye5yJLRTJ%2B%0AouTx%2FF0aJZRU57Cls9gb8Fvwh07Bw2Zd0F0IexRxrLTr2wZajD7AtoAvkXIm%0AlkoBYny6j5YDIzHk%2B%2FJX%2FTy%2BlHwzvZUG6tWd0516J5XW7m3pQQYoaPA9UHLt%0AvJHhb1484sOka9nzIBVgZKertvWASOPyK%2FVneeXVJw%3D%3D%0A
+https://intranet.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://intranet.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://intranet.zendesk.com/auth/v3/_next/
+https://intranet.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://intranet.zendesk.com/static/chunks/

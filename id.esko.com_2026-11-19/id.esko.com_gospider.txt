@@ -1,0 +1,6 @@
+https://signin.esko.com/Customer/login?returnurl=https%3A%2F%2Fid.esko.com%2FAccount%2FAuthenticated
+https://signin.esko.com/Customer/ForgotPassword?returnurl=https%3A%2F%2Fid.esko.com%2FAccount%2FAuthenticated
+https://signin.esko.com/Customer/RegisterCustomer?returnurl=https%3A%2F%2Fid.esko.com%2FAccount%2FAuthenticated
+https://signin.esko.com/Customer/RegisterCustomer?returnUrl=https%3A%2F%2Fid.esko.com%2FAccount%2FAuthenticated
+https://signin.esko.com/Customer/Login?returnUrl=https%3A%2F%2Fid.esko.com%2FAccount%2FAuthenticated
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?onload=onloadCallback&render=explicit

@@ -1,0 +1,35 @@
+https://officielebekendmakingen.nl/noindex/*
+https://officielebekendmakingen.nl/*/noindex/*
+https://officielebekendmakingen.nl/zoeken/resultaat*
+https://officielebekendmakingen.nl/*/zoeken/resultaat*
+https://officielebekendmakingen.nl/*/resultaten*
+https://officielebekendmakingen.nl/resultaten*
+https://officielebekendmakingen.nl/
+https://www.officielebekendmakingen.nl/
+[url] - [code-200] - https://www.officielebekendmakingen.nl/js/rps_cb.js
+https://www.officielebekendmakingen.nl/bladgemeenschappelijkeregeling
+https://www.officielebekendmakingen.nl/provinciaalblad
+https://www.officielebekendmakingen.nl/vandaag
+https://www.officielebekendmakingen.nl/spoed
+https://www.officielebekendmakingen.nl/staatscourant
+https://zoek.officielebekendmakingen.nl/mijnabonnementen/inloggen
+https://www.officielebekendmakingen.nl/tractatenblad
+[url] - [code-200] - https://www.officielebekendmakingen.nl/static/scripts/jquery-3.6.0.min.js
+
+https://www.officielebekendmakingen.nl/waterschapsblad
+https://www.officielebekendmakingen.nl/staatsblad
+https://zoek.officielebekendmakingen.nl/uitgebreidzoeken/parlementair
+https://zoek.officielebekendmakingen.nl/MijnAbonnementen/Inloggen?ReturnUrl=%2Fmijnabonnementen
+[url] - [code-200] - https://www.officielebekendmakingen.nl/static/scripts/jquery-3.6.0.js
+https://www.officielebekendmakingen.nl/gemeenteblad
+https://zoek.officielebekendmakingen.nl/uitgebreidzoeken
+https://zoek.officielebekendmakingen.nl/uitgebreidzoeken/officielebekendmakingen
+[url] - [code-200] - https://www.officielebekendmakingen.nl/js/cb.js
+https://www.officielebekendmakingen.nl/resultaten?zv=&pg=10&col=&svel=Titel&svol=Aflopend&pubs=Tractatenblad
+https://zoek.officielebekendmakingen.nl/mijnabonnementen/bevestigingscodeaanvragen
+https://www.officielebekendmakingen.nl/resultaten?q=&zv=&pg=10&col=&svel=Titel&svol=Oplopend&pubs=Tractatenblad
+[url] - [code-200] - https://zoek.officielebekendmakingen.nl/js/rps_cb.js
+https://www.officielebekendmakingen.nl/resultaten?q=&zv=&pg=50&col=&svel=Titel&svol=Oplopend&pubs=Tractatenblad
+https://www.officielebekendmakingen.nl/stb-2026-390.pdf
+https://zoek.officielebekendmakingen.nl/mijnabonnementen/activeren
+https://zoek.officielebekendmakingen.nl/mijnabonnementen/registreren

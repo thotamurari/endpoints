@@ -1,0 +1,24 @@
+https://stg.momentum.accenture.com/
+https://stg.momentum.accenture.com
+[url] - [code-200] - https://stg.momentum.accenture.com/js/version-loader.js
+[url] - [code-200] - https://stg.momentum.accenture.com/envconf.js
+
+[url] - [code-200] - https://stg.momentum.accenture.com/app-bootstrap.js
+https://stg.momentum.accenture.com/uivd/build-version
+[url] - [code-200] - https://stg.momentum.accenture.com/js/import-map-overrides.js
+https://stg.momentum.accenture.com/js/application/javascript
+[url] - [code-200] - https://stg.momentum.accenture.com/js/react-dom.development.min.js
+https://stg.momentum.accenture.com/build-version
+https://stg.momentum.accenture.com/application/javascript
+[url] - [code-200] - https://stg.momentum.accenture.com/app-root-config.js?v=
+[url] - [code-200] - https://stg.momentum.accenture.com/js/react-dom.development.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/system.min.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/amd.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/react.development.min.js
+https://stg.momentum.accenture.com/uive/build-version
+[url] - [code-200] - https://stg.momentum.accenture.com/js/single-spa.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/single-spa.min.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/amd.min.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/system.js
+[url] - [code-200] - https://stg.momentum.accenture.com/js/react.development.js
+https://stg.momentum.accenture.com/uiins/build-version

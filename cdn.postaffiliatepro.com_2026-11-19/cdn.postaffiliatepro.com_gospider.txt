@@ -1,0 +1,33 @@
+https://cdn.postaffiliatepro.com/api/
+https://cdn.postaffiliatepro.com/accounts/default1/
+https://cdn.postaffiliatepro.com/accounts/
+https://cdn.postaffiliatepro.com/affiliates/js/
+https://cdn.postaffiliatepro.com/include/
+https://cdn.postaffiliatepro.com/install/
+https://cdn.postaffiliatepro.com/plugins/
+https://cdn.postaffiliatepro.com/merchants/js/
+https://cdn.postaffiliatepro.com/samples_tests/
+https://cdn.postaffiliatepro.com
+https://cdn.postaffiliatepro.com/samples_tests/banners_sample.php
+https://cdn.postaffiliatepro.com/samples_tests/banners_linking.php
+https://cdn.postaffiliatepro.com/samples_tests/banners_subid.php
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php
+https://cdn.postaffiliatepro.com/
+https://cdn.postaffiliatepro.com/samples_tests/sale_tracking_normal.php
+https://cdn.postaffiliatepro.com/samples_tests/sale_tracking_docu.php
+https://cdn.postaffiliatepro.com/affiliates/signup.php
+https://cdn.postaffiliatepro.com/samples_tests/signup_html.php
+https://cdn.postaffiliatepro.com/samples_tests/cookie_info.php
+https://cdn.postaffiliatepro.com/affiliates/login.php
+https://cdn.postaffiliatepro.com/merchants/login.php
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110004
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=mychannel2
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110002
+https://cdn.postaffiliatepro.com/scripts/click.php?a_aid=testaff&a_bid=11110001
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=testchnl
+https://cdn.postaffiliatepro.com/samples_tests/reftestaff/11110001.html
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&data1=somedata&data2=even_more_data
+https://cdn.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001
+[url] - [code-200] - https://cdn.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.AffiliateLoginModule.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://cdn.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.SignupApplication.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://cdn.postaffiliatepro.com/merchants/js/com.qualityunit.pap.MerchantLoginModule.nocache.js?ver=5.16.16.0

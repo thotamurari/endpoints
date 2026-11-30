@@ -1,0 +1,5 @@
+https://dev.hellomatik.com/robots.txt
+https://dev.hellomatik.com/sitemap.xml
+https://dev.hellomatik.com/
+[ txt ] https://dev.hellomatik.com/robots.txt matched!
+[ xml ] https://dev.hellomatik.com/sitemap.xml matched!

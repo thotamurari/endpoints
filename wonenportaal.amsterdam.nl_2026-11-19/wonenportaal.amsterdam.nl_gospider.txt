@@ -1,0 +1,16 @@
+https://wonenportaal.amsterdam.nl
+https://wonenportaal.amsterdam.nl/manifest.webmanifest
+[url] - [code-200] - https://wonenportaal.amsterdam.nl/registerSW.js
+
+[url] - [code-200] - https://wonenportaal.amsterdam.nl/config.js?1234
+https://wonenportaal.amsterdam.nl/manifest.json
+https://wonenportaal.amsterdam.nl/keycloak/callback
+[url] - [code-200] - https://wonenportaal.amsterdam.nl/sw.js
+https://wonenportaal.amsterdam.nl/vergunningaanvraag/
+https://wonenportaal.amsterdam.nl/api
+https://authenticatie.wonenportaal.amsterdam.nl
+https://wonenportaal.amsterdam.nl/graphql
+[url] - [code-200] - https://wonenportaal.amsterdam.nl/assets/index-CIWdKUAK.js
+https://wonenportaal.amsterdam.nl/workbox-b584cb72
+[url] - [code-200] - https://wonenportaal.amsterdam.nl/config.js
+[url] - [code-200] - https://wonenportaal.amsterdam.nl/service-worker.js

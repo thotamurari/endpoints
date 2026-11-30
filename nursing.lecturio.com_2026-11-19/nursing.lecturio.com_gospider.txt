@@ -1,0 +1,18 @@
+https://nursing.lecturio.com
+https://nursing.lecturio.com/$
+https://nursing.lecturio.com/*/login
+https://nursing.lecturio.com/
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js
+[url] - [code-200] - https://nursing.lecturio.com/js/jquery/jquery-3.7.1.min.js
+https://nursing.lecturio.com/es/login
+https://nursing.lecturio.com/en/auth/password/forgotten
+https://nursing.lecturio.com/en/auth/registration-flow/form
+[url] - [code-200] - https://nursing.lecturio.com/js/jquery/jquery-migrate-3.5.2.min.js
+https://nursing.lecturio.com/change/language/en
+[url] - [code-200] - https://nursing.lecturio.com/app/core.js
+
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://nursing.lecturio.com/es/auth/password/forgotten
+https://nursing.lecturio.com/en/login
+https://nursing.lecturio.com/es/auth/registration-flow/form
+https://nursing.lecturio.com/change/language/en?ut=&t=&rp=auth_registration_flow

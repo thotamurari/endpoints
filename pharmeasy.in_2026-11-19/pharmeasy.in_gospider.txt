@@ -1,0 +1,38 @@
+https://pharmeasy.in/
+https://pharmeasy.in/account/
+https://pharmeasy.in/cart/
+https://pharmeasy.in/checkout/
+https://pharmeasy.in/order-success/
+https://pharmeasy.in/order/
+https://pharmeasy.in/payment/
+https://pharmeasy.in/healthcare
+https://pharmeasy.in/home
+https://pharmeasy.in/upload-prescription
+https://pharmeasy.in/offers/*
+https://pharmeasy.in/search/all*
+https://pharmeasy.in/prescription-medicine/*/custom-medicine
+https://pharmeasy.in/api/
+https://pharmeasy.in/diagnostics/upload-prescription
+https://pharmeasy.in/diagnostics/lp
+https://pharmeasy.in/diagnostics/checkout/*
+https://pharmeasy.in/diagnostics/search/all*
+https://pharmeasy.in/diagnostic-test/*
+https://pharmeasy.in/new-home-page
+https://pharmeasy.in/coronavirus-assessment/*
+https://pharmeasy.in/blog/5-step-safety-measures-were-taking-while-delivering-medicines/
+https://pharmeasy.in/order-success
+https://pharmeasy.in/pe-care/*
+https://pharmeasy.in/appstore
+https://pharmeasy.in
+https://pharmeasy.in/cart
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/NUIAhnjm5UaPw1e7SQaR2/_buildManifest.js
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/chunks/framework-699ecf713398c629.js
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/NUIAhnjm5UaPw1e7SQaR2/_ssgManifest.js
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/chunks/main-b2359014a9b9a5f5.js
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/chunks/webpack-625f4dde7bd5df2f.js
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/_next/static/chunks/pages/appstore-d646e2a53909eb24.js
+https://assets.pharmeasy.in
+
+[url] - [code-200] - https://assets.pharmeasy.in/web-assets/snappy-links/staticFiles/snappylinks.json
+https://assets.pharmeasy.in/appstore

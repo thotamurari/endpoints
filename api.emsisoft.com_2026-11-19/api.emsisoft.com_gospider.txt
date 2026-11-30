@@ -1,0 +1,10 @@
+https://api.emsisoft.com/
+https://api.emsisoft.com/index.html
+https://api.emsisoft.com/$
+https://api.emsisoft.com
+[url] - [code-200] - https://code.jquery.com/jquery-2.2.4.min.js
+[url] - [code-200] - https://api.emsisoft.com/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://code.jquery.com/jquery-2.2.4.js
+[url] - [code-200] - https://api.emsisoft.com/swagger-ui-bundle.js
+
+[url] - [code-200] - https://petstore.swagger.io/v2/swagger.json

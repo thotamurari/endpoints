@@ -1,0 +1,113 @@
+https://disco.zendesk.com/children
+https://disco.zendesk.com/groups
+https://disco.zendesk.com/organizations
+https://disco.zendesk.com/requests
+https://disco.zendesk.com/registration
+https://disco.zendesk.com/plans
+https://disco.zendesk.com/accounts
+https://disco.zendesk.com/account
+https://disco.zendesk.com/proxy
+https://disco.zendesk.com/rules
+https://disco.zendesk.com/tags
+https://disco.zendesk.com/ticket_fields
+https://disco.zendesk.com/reports
+https://disco.zendesk.com/search
+https://disco.zendesk.com/slas
+https://disco.zendesk.com/integrations
+https://disco.zendesk.com/users
+https://disco.zendesk.com/suspended_tickets
+https://disco.zendesk.com/events
+https://disco.zendesk.com/console
+https://disco.zendesk.com/requests/*/satisfaction/
+https://disco.zendesk.com/hc/activity
+https://disco.zendesk.com/hc/change_language/
+https://disco.zendesk.com/hc/communities/public/topics/*?*filter=
+https://disco.zendesk.com/hc/communities/public/questions$
+https://disco.zendesk.com/hc/communities/public/questions?*filter=
+https://disco.zendesk.com/hc/communities/public/questions/unanswered
+https://disco.zendesk.com/hc/*/signin
+https://disco.zendesk.com/hc/requests/
+https://disco.zendesk.com/hc/*/requests/
+https://disco.zendesk.com/hc/*/requests/new
+https://disco.zendesk.com/hc/*/search
+https://disco.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://disco.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://disco.zendesk.com/access/normal
+https://disco.zendesk.com/access/sso_bypass
+https://disco.zendesk.com/access/unauthenticated
+https://disco.zendesk.com/theming
+https://disco.zendesk.com/knowledge
+https://disco.zendesk.com/access/
+https://disco.zendesk.com/auth/
+https://disco.zendesk.com/cdn-cgi/
+https://disco.zendesk.com/tickets
+https://disco.zendesk.com
+https://disco.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdisco.zendesk.com&auth_origin=360000618960%2Cfalse%2Ctrue&brand_id=360000618960&locale=1&return_to=https%3A%2F%2Fdisco.zendesk.com%2F&theme=hc
+https://disco.zendesk.com/auth/v3/signin?role=end_user
+https://disco.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdisco.zendesk.com%2Fusers&role=end_user
+https://disco.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdisco.zendesk.com%2Ftags&role=end_user
+https://disco.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdisco.zendesk.com%2Frules&role=end_user
+https://disco.zendesk.com/agent/admin/ticket_fields
+https://disco.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdisco.zendesk.com%2Forganizations&role=end_user
+https://disco.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fdisco.zendesk.com%2Fsuspended_tickets&role=end_user
+https://disco.zendesk.com/auth/v3/signin?brand_id=360000618960&return_to=https%3A%2F%2Fdisco.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://disco.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://disco.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+https://disco.zendesk.com/auth/v3/_next/
+https://disco.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://disco.zendesk.com/auth/v3/password/forgot?brand_id=360000618960&return_to=null&locale=en-us
+https://disco.zendesk.com/static/chunks/
+https://disco.zendesk.com/auth/v3/register?brand_id=360000618960&return_to=null&locale=en-us
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://disco.zendesk.com/mfa/setup
+https://disco.zendesk.com/mfa/required
+https://disco.zendesk.com/tsv
+https://disco.zendesk.com/register
+https://disco.zendesk.com/mfa/manage
+https://disco.zendesk.com/password/set
+https://disco.zendesk.com/mfa
+https://disco.zendesk.com/_error
+https://disco.zendesk.com/error
+https://disco.zendesk.com/sso_bypass
+https://disco.zendesk.com/signin
+https://disco.zendesk.com/application/json
+https://disco.zendesk.com/access/token
+https://disco.zendesk.com/_app
+https://disco.zendesk.com/password/reset
+https://disco.zendesk.com/password/forgot
+https://disco.zendesk.com/auth/v3/_next/image
+[url] - [code-200] - https://disco.zendesk.com/api/v2/users/me.json
+https://disco.zendesk.com/_next/static/immutable
+https://disco.zendesk.com/mobile/redirect
+https://disco.zendesk.com/auth/v3/api/v1/login/magic
+https://disco.zendesk.com/access/login
+https://disco.zendesk.com/auth/v3/signin
+https://disco.zendesk.com/auth/v3/password/forgot
+[url] - [code-200] - https://disco.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://disco.zendesk.com/America/New_York
+https://disco.zendesk.com/mobile/switcher?is_mobile=false
+https://disco.zendesk.com/a/i
+https://disco.zendesk.com/
+https://disco.zendesk.com/password/validate_password
+https://disco.zendesk.com/verification/details
+https://disco.zendesk.com/auth/v3/api/v1/password/forgot
+https://disco.zendesk.com/auth/v3/register
+https://disco.zendesk.com/a/b
+https://disco.zendesk.com/YY/MM/DD
+https://disco.zendesk.com/YYYY/MM/DD

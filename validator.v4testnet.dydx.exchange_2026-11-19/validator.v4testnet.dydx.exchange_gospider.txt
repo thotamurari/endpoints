@@ -1,0 +1,9 @@
+https://validator.v4testnet.dydx.exchange
+https://validator.v4testnet.dydx.exchange/abci_info?
+https://validator.v4testnet.dydx.exchange/status?
+https://validator.v4testnet.dydx.exchange/genesis?
+https://validator.v4testnet.dydx.exchange/health?
+https://validator.v4testnet.dydx.exchange/consensus_state?
+https://validator.v4testnet.dydx.exchange/net_info?
+https://validator.v4testnet.dydx.exchange/num_unconfirmed_txs?
+https://validator.v4testnet.dydx.exchange/dump_consensus_state?

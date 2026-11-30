@@ -1,0 +1,6 @@
+https://www.beamery.com/admin/
+https://www.beamery.com/login/
+https://www.beamery.com/*?*
+https://www.beamery.com/*&*
+https://www.beamery.com/*.tmp$
+https://www.beamery.com

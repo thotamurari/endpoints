@@ -1,0 +1,61 @@
+https://www.locondo.jp/*.pdf
+https://www.locondo.jp/*.swf
+https://www.locondo.jp/*displayMode=
+https://www.locondo.jp/*commercialType=2&
+https://www.locondo.jp/shop/contents/mail/
+https://www.locondo.jp/shop/catalog/review-edit
+https://www.locondo.jp/shop/customer
+https://www.locondo.jp/shop/mypage
+https://www.locondo.jp/shop/cart
+https://www.locondo.jp/shop/order
+https://www.locondo.jp/shop/login
+https://www.locondo.jp/shop/logout
+https://www.locondo.jp/llms.txt
+https://www.locondo.jp/shop/*searchBraSize=
+https://www.locondo.jp/shop/*groupByModel=
+https://www.locondo.jp/shop/
+https://www.locondo.jp/shop/contents/entry_coupon261120
+https://www.locondo.jp/shop/contents/order
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.20.1/dist/jquery.validate.js
+https://www.locondo.jp/shop/contents/about
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.20.1/dist/jquery.validate.min.js
+https://www.locondo.jp/shop/contents/lease
+[url] - [code-200] - https://media.aws.locondo.jp/_assets/js/jadeFixedBnr.js
+https://www.locondo.jp/shop/contents/information_261028
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/lazyload/lazyload.instance.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/contents/locolet
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/menu/categoryMenu.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/contents/privacy
+https://www.locondo.jp/shop/contents/payment
+https://www.locondo.jp/shop/contents/refund
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/h.no-moment.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/store.legacy.min.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/lazyload/lazyload.min.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/cart/?commercialType=0
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/search/search-history.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/contents/locomaison
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/affiliate/click.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/customer/customer-register
+https://www.locondo.jp/shop/contents/guide
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/pc/common.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/contents/attention
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/lazyload/lazyload.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/contents/shipping
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/Remodal/remodal.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/js/uikit-icons.js
+https://www.locondo.jp/shop/contents/items
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/locondo_gnavCategoryList.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+https://www.locondo.jp/shop/contents/legal
+[url] - [code-200] - https://media.aws.locondo.jp/contents/common/js/content-guide-locondo.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.11.1/dist/js/uikit.min.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/analysis/tracker.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498646
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js
+https://www.locondo.jp/shop/contents/register
+https://www.locondo.jp/shop/contents/point
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/js/uikit-icons.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/awesomplete@1.1.7/awesomplete.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js

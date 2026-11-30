@@ -1,0 +1,95 @@
+https://ecology.zendesk.com/children
+https://ecology.zendesk.com/groups
+https://ecology.zendesk.com/organizations
+https://ecology.zendesk.com/requests
+https://ecology.zendesk.com/registration
+https://ecology.zendesk.com/plans
+https://ecology.zendesk.com/accounts
+https://ecology.zendesk.com/account
+https://ecology.zendesk.com/proxy
+https://ecology.zendesk.com/rules
+https://ecology.zendesk.com/tags
+https://ecology.zendesk.com/ticket_fields
+https://ecology.zendesk.com/reports
+https://ecology.zendesk.com/search
+https://ecology.zendesk.com/slas
+https://ecology.zendesk.com/integrations
+https://ecology.zendesk.com/users
+https://ecology.zendesk.com/suspended_tickets
+https://ecology.zendesk.com/events
+https://ecology.zendesk.com/console
+https://ecology.zendesk.com/requests/*/satisfaction/
+https://ecology.zendesk.com/hc/activity
+https://ecology.zendesk.com/hc/change_language/
+https://ecology.zendesk.com/hc/communities/public/topics/*?*filter=
+https://ecology.zendesk.com/hc/communities/public/questions$
+https://ecology.zendesk.com/hc/communities/public/questions?*filter=
+https://ecology.zendesk.com/hc/communities/public/questions/unanswered
+https://ecology.zendesk.com/hc/*/signin
+https://ecology.zendesk.com/hc/requests/
+https://ecology.zendesk.com/hc/*/requests/
+https://ecology.zendesk.com/hc/*/requests/new
+https://ecology.zendesk.com/hc/*/search
+https://ecology.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://ecology.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://ecology.zendesk.com/access/normal
+https://ecology.zendesk.com/access/sso_bypass
+https://ecology.zendesk.com/access/unauthenticated
+https://ecology.zendesk.com/theming
+https://ecology.zendesk.com/knowledge
+https://ecology.zendesk.com/access/
+https://ecology.zendesk.com/auth/
+https://ecology.zendesk.com/cdn-cgi/
+https://ecology.zendesk.com/tickets
+https://ecology.zendesk.com
+https://ecology.zendesk.com/agent/admin/ticket_fields
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Freports&role=agent
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Fusers&role=end_user
+https://ecology.zendesk.com/auth/v3/signin?brand_id=360004723753&return_to=https%3A%2F%2Fecology.zendesk.com%2Ftheming&role=end_user
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Frules&role=end_user
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Ftags&role=end_user
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Ftickets&role=agent
+https://ecology.zendesk.com/auth/v3/signin?role=end_user
+https://ecology.zendesk.com/hc/favicon
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Forganizations&role=end_user
+https://ecology.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fecology.zendesk.com%2Fsuspended_tickets&role=end_user
+https://ecology.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://ecology.zendesk.com/auth/v3/password/forgot?brand_id=360004723753&return_to=null&locale=en-us
+https://ecology.zendesk.com/auth/v3/register?brand_id=360004723753&return_to=null&locale=en-us
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://ecology.zendesk.com/auth/v3/password/forgot?brand_id=360004723753&return_to=https%253A%252F%252Fecology.zendesk.com%252Ftickets%253Fbrand_id%253D360004723753&locale=en-us
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://ecology.zendesk.com/auth/v3/password/forgot?brand_id=360004723753&return_to=https%253A%252F%252Fecology.zendesk.com%252Freports%253Fbrand_id%253D360004723753&locale=en-us
+
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://ecology.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://ecology.zendesk.com/auth/v3/_next/
+[url] - [code-200] - https://ecology.zendesk.com/api/v2/users/me.json
+https://ecology.zendesk.com/mobile/redirect
+https://ecology.zendesk.com/auth/v3/signin
+https://ecology.zendesk.com/access/login
+https://ecology.zendesk.com/auth/v3/_next/image
+https://ecology.zendesk.com/auth/v3/api/v1/login/magic
+https://ecology.zendesk.com/auth/v3/password/forgot
+[url] - [code-200] - https://ecology.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://ecology.zendesk.com/mobile/switcher?is_mobile=false
+https://ecology.zendesk.com/auth/v3/api/v1/password/forgot
+https://ecology.zendesk.com/password/validate_password
+https://ecology.zendesk.com/auth/v3/register
+https://ecology.zendesk.com/
+https://ecology.zendesk.com/_next/image
+https://ecology.zendesk.com/#?
+https://ecology.zendesk.com/500
+https://ecology.zendesk.com/404

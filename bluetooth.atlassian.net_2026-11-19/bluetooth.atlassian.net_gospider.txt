@@ -1,0 +1,46 @@
+https://bluetooth.atlassian.net/
+https://bluetooth.atlassian.net/wiki/
+https://bluetooth.atlassian.net/sr/
+https://bluetooth.atlassian.net/si/
+https://bluetooth.atlassian.net/charts
+https://bluetooth.atlassian.net/secure/ConfigureReport.jspa
+https://bluetooth.atlassian.net/secure/ConfigureReport!default.jspa
+https://bluetooth.atlassian.net/secure/admin/
+https://bluetooth.atlassian.net/l/cx/
+https://bluetooth.atlassian.net/login
+https://bluetooth.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe27a08c6-2e7a-4e3c-be37-175d4c34edef%26continue%3Dhttps%253A%252F%252Fbluetooth.atlassian.net&application=jira&orgId=65759322-3c55-4ca2-b7e6-11620270a1f7
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fbluetooth.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fe27a08c6-2e7a-4e3c-be37-175d4c34edef%26continue%3Dhttps%253A%252F%252Fbluetooth.atlassian.net%252Fwiki%252F&application=confluence&orgId=65759322-3c55-4ca2-b7e6-11620270a1f7
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe27a08c6-2e7a-4e3c-be37-175d4c34edef%26continue%3Dhttps%253A%252F%252Fbluetooth.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=65759322-3c55-4ca2-b7e6-11620270a1f7
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.runtime.039fca12.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-fragment-navigation-skeleton-empty.1acfa802.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~stable~ar.d2bd2dd4.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.runtime.dd331a47.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~ar.85882cbf.js
+[url] - [code-200] - https://d1jgldo60yam96.cloudfront.net/bluetooth.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/87c487a95a577892841d6dc5e5e75ce0/_/download/contextbatch/js/atl.global,jira.global,-_super/batch.js?feature-magma-remove-old-analytics-error=true&locale=en-US
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.runtime.bea6052b.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.a0765cb8.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.48292ae7.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~stable~ar.05fd2121.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.runtime.62bfe7f0.js
+
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.runtime.5b03e86f.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.runtime.3afdab02.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.03b58ab3.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.7a11b389.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.runtime.a38b124b.js
+https://bluetooth.atlassian.net/osd.jsp
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.55360afa.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.74465843.js
+[url] - [code-200] - https://d1jgldo60yam96.cloudfront.net/bluetooth.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js.js
+[url] - [code-200] - https://d1jgldo60yam96.cloudfront.net/bluetooth.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.27ed6286.js
+[url] - [code-200] - https://d1jgldo60yam96.cloudfront.net/bluetooth.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/6b262a8957870512bf2a9d4c9a9283bb/_/download/contextbatch/js/_super/batch.js?feature-magma-remove-old-analytics-error=true&locale=en-US
+https://bluetooth.atlassian.net/rest/menu/latest/appswitcher
+https://bluetooth.atlassian.net/admin/billing/addapplication
+https://bluetooth.atlassian.net/rest/menu/latest/userdata/
+[url] - [code-200] - https://d1jgldo60yam96.cloudfront.net/bluetooth.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+https://bluetooth.atlassian.net/admin/billing/addapplication?product=confluence.ondemand
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe27a08c6-2e7a-4e3c-be37-175d4c34edef%26continue%3Dhttps%253A%252F%252Fbluetooth.atlassian.net%252Fplugins%252Fservlet%252Fcustomize-application-navigator&application=jira&orgId=65759322-3c55-4ca2-b7e6-11620270a1f7
+https://bluetooth.atlassian.net/jira/analytics

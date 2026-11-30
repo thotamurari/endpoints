@@ -1,0 +1,75 @@
+https://chat.connectwise.com/
+https://chat.connectwise.com
+[url] - [code-200] - https://chat.connectwise.com/redirect/js/redirect.js
+
+[url] - [code-200] - https://chat.connectwise.com/common/js/lib/angular.js
+[url] - [code-200] - https://chat.connectwise.com/common/app/js/app.js
+[url] - [code-200] - https://chat.connectwise.com/redirect/js/app.routes.js
+[url] - [code-200] - https://chat.connectwise.com/common/app/js/app.services.js
+[url] - [code-200] - https://chat.connectwise.com/app/js/app.gen.services.js
+https://chat.connectwise.com/api/getGeoDomainForPartner
+https://chat.connectwise.com/operator
+https://chat.connectwise.com/:domain/:company/:integratorUsername/:integratorPassword/:userName/:password/:memberContext
+https://chat.connectwise.com/redirect/partials/redirect.html
+https://chat.connectwise.com/operator/:domain/:company/:integratorUsername
+https://chat.connectwise.com/operator/partnerid/:partnerId
+https://chat.connectwise.com/operator/partnerid/:partnerId/:username/:password
+https://chat.connectwise.com/operator/:domain/:company
+https://chat.connectwise.com/customer/partnerid/:partnerId
+https://chat.connectwise.com/operator/:domain/:company/:integratorUsername/:startChat/:tktNum
+https://chat.connectwise.com/:domain/:company/:integratorUsername/:userName/:password
+https://chat.connectwise.com/customer
+https://chat.connectwise.com/support/:domain/:company/:integratorUsername
+https://chat.connectwise.com/support
+https://chat.connectwise.com/customer/partnerid/:partnerId/:username/:password
+https://chat.connectwise.com/maccustomer
+https://chat.connectwise.com/:domain/:company/:integratorUsername/:integratorPassword/:userName/:password
+https://chat.connectwise.com/customer/:domain/:company
+https://chat.connectwise.com/customer/partnerId/:partnerId/:username/:password
+https://chat.connectwise.com/customer/:domain/:company/:integratorUsername
+https://chat.connectwise.com/support/:domain/:company/:integratorUsername/:userName/:password
+https://chat.connectwise.com/operator/:domain/:company/:memberRecId/:MemberId
+https://chat.connectwise.com/:domain/:company/:integratorUsername
+https://chat.connectwise.com/customer/partnerId/:partnerId
+https://chat.connectwise.com/:domain/:company
+https://chat.connectwise.com/modalLoadingView.html
+https://chat.connectwise.com/opearatorErrorMsg.html
+[url] - [code-200] - https://chat.connectwise.com/app/js/Connectwisechat.json
+https://chat.connectwise.com/ws
+https://chat.connectwise.com/mqtt
+https://chat.connectwise.com/remote-
+https://chat.connectwise.com/application/json
+https://chat.connectwise.com/remoteControl
+https://chat.connectwise.com/presence
+https://chat.connectwise.com/template/pagination/pagination.html
+https://chat.connectwise.com/template/rating/rating.html
+https://chat.connectwise.com/text/ng-template
+https://chat.connectwise.com/text/javascript
+https://chat.connectwise.com/M/d/yy
+https://chat.connectwise.com/template/carousel/carousel.html
+https://chat.connectwise.com/template/accordion/accordion-group.html
+https://chat.connectwise.com/template/accordion/accordion.html
+https://chat.connectwise.com/template/modal/window.html
+https://chat.connectwise.com/text/html
+https://chat.connectwise.com/template/modal/backdrop.html
+https://chat.connectwise.com/template/progressbar/progressbar.html
+https://chat.connectwise.com/template/pagination/pager.html
+https://chat.connectwise.com/template/tabs/tab.html
+https://chat.connectwise.com/template/tooltip/tooltip-html-unsafe-popup.html
+https://chat.connectwise.com/template/tabs/tabset.html
+https://chat.connectwise.com/template/datepicker/datepicker.html
+https://chat.connectwise.com/template/tooltip/tooltip-popup.html
+https://chat.connectwise.com/MM/DD/YYYY
+https://chat.connectwise.com/lang/
+https://chat.connectwise.com/template/progressbar/bar.html
+https://chat.connectwise.com/template/typeahead/typeahead-match.html
+https://chat.connectwise.com/template/popover/popover-template.html
+https://chat.connectwise.com/template/typeahead/typeahead-popup.html
+https://chat.connectwise.com/template/timepicker/timepicker.html
+https://chat.connectwise.com/template/carousel/slide.html
+https://chat.connectwise.com/template/popover/popover.html
+https://chat.connectwise.com/template/progressbar/progress.html
+https://chat.connectwise.com/template/datepicker/popup.html
+https://chat.connectwise.com/text/css
+https://chat.connectwise.com/template/tabs/tabset-titles.html
+https://chat.connectwise.com/template/alert/alert.html

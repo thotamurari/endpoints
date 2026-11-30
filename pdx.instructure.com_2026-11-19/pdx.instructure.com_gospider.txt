@@ -1,0 +1,11 @@
+https://pdx.instructure.com/login/canvas
+https://pdx.instructure.com/page_views/
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+https://pdx.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Los_Angeles-9613891e1c.js
+https://pdx.instructure.com/privacy_policy
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://instructure-uploads.s3.amazonaws.com/account_86840000000000001/attachments/19028/pronto_embedded.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/3d4a6e25348f430a865ad6f520964bcf/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

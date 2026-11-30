@@ -1,0 +1,11 @@
+https://accounts.crunch.co.uk
+https://accounts.crunch.co.uk/assets/site.webmanifest.json
+[url] - [code-200] - https://accounts.crunch.co.uk/scripts/dom/redirectTop.js
+[url] - [code-200] - https://accounts.crunch.co.uk/assets/inject-env-vars.js?v=06082024
+
+[url] - [code-200] - https://accounts.crunch.co.uk/scripts/dom/googleTagManager.js
+[url] - [code-200] - https://accounts.crunch.co.uk/scripts/dom/googleAnalytics.js
+[url] - [code-200] - https://accounts.crunch.co.uk/scripts/dom/pardotTracking.js
+https://accounts.crunch.co.uk/scripts/dom/text/javascript
+[url] - [code-200] - https://www.google-analytics.com/analytics.js
+https://accounts.crunch.co.uk/text/javascript/

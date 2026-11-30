@@ -1,0 +1,10 @@
+https://3pcm-vpn.yourepo.com/
+https://3pcm-vpn.yourepo.com/.well-known/
+https://3pcm-vpn.yourepo.com/Release
+https://3pcm-vpn.yourepo.com/cgi-bin
+https://3pcm-vpn.yourepo.com/payment_endpoint
+https://3pcm-vpn.yourepo.com/*.inc$
+https://3pcm-vpn.yourepo.com/*.cgi
+https://3pcm-vpn.yourepo.com/*.bz2$
+https://3pcm-vpn.yourepo.com/*.deb$
+https://3pcm-vpn.yourepo.com

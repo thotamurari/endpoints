@@ -1,0 +1,20 @@
+https://beamery.com/admin/
+https://beamery.com/login/
+https://beamery.com/*?*
+https://beamery.com/*&*
+https://beamery.com/*.tmp$
+https://beamery.com
+https://login.beamery.com/login/
+[url] - [code-200] - https://login.beamery.com/main.8ec226de83dfb72a34fa.bundle.js
+https://login.beamery.com/signin
+[url] - [code-200] - https://login.beamery.com/polyfills.9c30a6a4581acbfac903.bundle.js
+[url] - [code-200] - https://login.beamery.com/inline.4447a6901715c8947e41.bundle.js
+
+[url] - [code-200] - https://login.beamery.com/vendor.77aa45b1f0c7cc37b6c9.bundle.js
+https://login.beamery.com/login/login.module.ngfactory
+[url] - [code-200] - https://login.beamery.com/assets/contentful-backup/press.json
+https://login.beamery.com/login/login.module#LoginModule
+[url] - [code-200] - https://login.beamery.com/assets/contentful-backup/home.json
+https://login.beamery.com/login/login.module
+https://beamery.com/#/
+https://beamery.com/

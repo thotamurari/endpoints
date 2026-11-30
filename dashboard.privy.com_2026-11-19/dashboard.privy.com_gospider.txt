@@ -1,0 +1,12 @@
+https://dashboard.privy.com/users/sign_in
+https://dashboard.privy.com/users/password/new
+https://dashboard.privy.com/users/sign_up
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://assets.privy.com/packs/js/661-67105bb46bb037b5245e.js
+[url] - [code-200] - https://assets.privy.com/packs/js/error_tracking-d1fb3c56702598a52724.js
+[url] - [code-200] - https://assets.privy.com/packs/js/456-29593aeb143b17a2032a.js
+[url] - [code-200] - https://assets.privy.com/packs/js/157-257f074ce38d927bd2f4.js
+[url] - [code-200] - https://assets.privy.com/packs/js/743-dc9cb337caffab9fe78e.js
+[url] - [code-200] - https://assets.privy.com/packs/js/auth-22c109e3b80a6804e6ef.js
+[url] - [code-200] - https://assets.privy.com/packs/js/692-c77f89024a6984ae683e.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S772443955%3A1795074655432646&access_type=offline&client_id=100764385509-mnqpu7scmnoe0l98pdufo6v1t859e7hr.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fdashboard.privy.com%2Fauth%2Fgoogle%2Fcallback&response_type=code&scope=email+profile&service=lso&state=9ae4300f78e04b9f2b9346c35e09a0c328fb51e81eb7352f&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOy6eJdWza9HSVZODCWiiWBJ2GJq_GjbzkaDTHgJwWmY_cAXwE_fC3s129kddWdwnjaAqr1VhqykipaGlXzRRb4pdEoCgnrDXchld9-OWuWQI9onXmiFjlteZzLbPS00llzbrRdbd2By7jrAe85xkh64-TVNw3meLEDrAeX1uSW_54YQR3wsONRViRK2K7dL5YMH_VEP7d6Yr6xy3NIDUWb4eX5ogDZzLuCsjChQuznh_n58i4LGaMJNNtH-iqG2IVXeFRmtX6f7r5WSTxC7t0_gitJx2IbQ5elE1QaVs0nqy5IRtcpyQLaDMGCiVD43noHpYPGRj4PNEQWkjHKG9FDy76oIihpAJzAsuDpTZwqArxyk9rif5AjT58FZYNZ01DQgZqOwEZ4UkFRGXXKgtSq1W5rxVz-5P54EPFd4QX6Sgcf-7-4-y32YOZY_5agFZxEFYcM662z9g19dRqooSnFX2lWNw%26flowName%3DGeneralOAuthFlow%26as%3DS772443955%253A1795074655432646%26client_id%3D100764385509-mnqpu7scmnoe0l98pdufo6v1t859e7hr.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fdashboard.privy.com&rart=ANgoxcduLYpHxCwT14pyURG1KpHxRV2bkXNBWzT-oZi-OgSS1y7hyistRAEtKxBrd7teg5iVY8Yh38w3JGkiyyXeTFbh5eOL8NbgGmMg6Pa6rhf_ARvcw1g

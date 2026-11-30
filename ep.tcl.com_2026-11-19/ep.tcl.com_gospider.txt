@@ -1,0 +1,19 @@
+https://login.tcl.com/siam/login?service=http://ep.tcl.com/index.jsp
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/fingerprint2.min.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/login/language.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/toie8.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/jquery/jquery.min.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/fingerprint2.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/login/resetpage.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/login/language.min.js
+https://sis.tcl.com/retrieve/main.do?service=http://ep.tcl.com/index.jsp
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/login/login.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/login/json2.js
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/login/adapterIe.js?v=1.1
+[url] - [code-200] - https://login.tcl.com/siam/resources/idmUi/layui-v2.5.5/layui/layui.all.js
+[url] - [code-200] - https://sis.tcl.com/resources/idmUI/js/retrievepassword/retrieveManager.js
+[url] - [code-200] - https://sis.tcl.com/resources/idmUI/idmUI-resources/jquery/jquery.cookie.js
+[url] - [code-200] - https://sis.tcl.com/resources/idmUI/js/layoutinit.js
+[url] - [code-200] - https://sis.tcl.com/resources/idmUI/idmUI-resources/jquery/jquery.min.js
+[url] - [code-200] - https://sis.tcl.com/resources/idmUI/js/toie8.js
+[url] - [code-200] - https://sis.tcl.com/resources/idmUI/idmUI-resources/layui-v2.5.5/layui/layui.all.js

@@ -1,0 +1,7 @@
+https://icare.com.ar/wp-content/uploads/wc-logs/
+https://icare.com.ar/wp-content/uploads/woocommerce_transient_files/
+https://icare.com.ar/wp-content/uploads/woocommerce_uploads/
+https://icare.com.ar/*?add-to-cart=
+https://icare.com.ar/*?*add-to-cart=
+https://icare.com.ar/wp-admin/
+https://icare.com.ar/wp-admin/admin-ajax.php

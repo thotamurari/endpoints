@@ -1,0 +1,90 @@
+https://broadcaster-help.tunein.com/
+https://broadcaster-help.tunein.com/support/search
+https://broadcaster-help.tunein.com/support/tickets/
+https://broadcaster-help.tunein.com/support/login
+https://broadcaster-help.tunein.com/support/login-verification
+https://broadcaster-help.tunein.com/login/normal/
+https://broadcaster-help.tunein.com/helpdesk/attachments
+https://broadcaster-help.tunein.com/helpdesk/
+https://broadcaster-help.tunein.com/public/tickets/
+https://broadcaster-help.tunein.com/*/hit$
+https://broadcaster-help.tunein.com/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/head.js
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/nonce.js
+https://broadcaster-help.tunein.com/support/solutions
+https://broadcaster-help.tunein.com/support/search/solutions
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/locales/en.js
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/integrations.js
+https://tunein-team.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Ftunein-help.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fbroadcaster-help.tunein.com
+https://broadcaster-help.tunein.com/support/solutions/151000218060
+https://broadcaster-help.tunein.com/support/tickets/new
+
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/bottom.js
+https://broadcaster-help.tunein.com/sso/facebook
+https://broadcaster-help.tunein.com/support/solutions/151000218059
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/marketplace.js
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/search.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+https://broadcaster-help.tunein.com/support/search/solutions?term=
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172226-why-is-my-streaming-url-not-accepted-
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172231-how-do-i-update-my-station-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172168-how-do-i-add-my-station-to-tunein-
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/vendor.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172121-how-do-i-add-my-podcast-to-tunein-
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1204914749%3A1795065527753949&access_type=online&client_id=367378856688.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Flogin.freshdesk.com%2Fauth%2Fgoogle_login%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=portal_domain%253Dbroadcaster-help.tunein.com%2526identifier%253DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkb21haW4iOiJicm9hZGNhc3Rlci1oZWxwLnR1bmVpbi5jb20iLCJpYXQiOjE3OTUwNjU1MjY5MTh9.2hby7E_-d3iKya03q4RFBsKxv3HG-gzAXurF96zhYII%2526at%253DTmlKRkU4N29rZ1NvMW1UTklKSVV6Y1FDOE41cmpubXNKM21vcEUxc1hTRT0%3D%0A%2526referer_path%253D%2Flogin%2Fnormal%2F&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOmTcDhbZgs8ElH2gzTFju4VL-yI2STqCgp1jBPQjqhACia5jE57dW4OYh__PLDwlMDEG2X6y4qAHtnZF-HSmdAUbtp4FRD6ZHJStc5ka8iaWBNcaPbi-kHdI4cbvmzOV6stdIAVfhqPke2jpeLjityIoFlqp0kvNqMLcVN2IEt7-oItHh0SnRytU822qcQ09BxuQvpcUKvPNgnEgi8pm98jpauz9wzwnLq2AkZD4M_88zI8ZsLCfEUNV7lDguUayW-SW4hKOlaxE08GMUxbUbX5j2veUsi2SI6TPC5YAMXtbKKWt7nmsRqYGRCHe65MkeZIWfym4mTXndrEAUC3zVJbcVI3rpaK9OzSFAEmCzZc1hUoTvm3lXoDBQ15No0IuwPD_JcyxnTGgEWmi-pyF6mvV6D6QEn7iCuaa_4k8f0cIkGRT_PUZOaA5V_tFb40GP72Dsa%26flowName%3DGeneralOAuthFlow%26as%3DS-1204914749%253A1795065527753949%26client_id%3D367378856688.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Flogin.freshdesk.com&rart=ANgoxcdilfDhg949AFpVaQB_L2hzMndmN4xxQmizbPXiXRnKi5RPc0LtjhQZ2iL1yIUg_e7mNf-qRyL201KNUNKVjAAACN0ryfId7vd4zWvF6Qzml3x6qBw
+https://broadcaster-help.tunein.com/support/solutions/folders/151000547979
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172260-how-do-i-update-my-podcast-or-program-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172128-how-do-i-update-my-station-logo-or-banner-
+[url] - [code-200] - https://dash.freshworks.com/us-login/static/js/main.34291b1f.js
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172261-how-do-i-get-my-podcast-featured-
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/frameworks-c88a824bbb2bde9ff8a5cdeb9805a21b3b81f0389c8cab84f8ad7b0ae1c087c9.js
+https://broadcaster-help.tunein.com/support/search?term=
+https://broadcaster-help.tunein.com/support/solutions/folders/151000547980
+https://broadcaster-help.tunein.com/support/solutions/folders/151000547979/page/3
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172143-what-is-my-station-id-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172267-how-do-i-update-my-station-schedule-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172263-what-is-my-program-or-podcast-id-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000220295-station-or-program-logo-guidelines
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172149-how-do-i-get-listener-analytics-for-my-station-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000192427-how-does-group-streaming-work-on-discord-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172142-why-is-my-stream-not-playing-on-chrome-browsers-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172262-how-do-i-embed-my-tunein-podcast-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172264-how-do-i-promote-my-content-on-tunein-
+https://broadcaster-help.tunein.com/support/solutions/folders/151000547979/page/2
+https://broadcaster-help.tunein.com/support/solutions/articles/151000218710-how-do-i-de-activate-or-take-my-station-down-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172265-how-do-i-get-listener-analytics-for-my-podcast-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172266-how-do-i-update-my-logo-or-banner-
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/survey-serv-widget.js
+[url] - [code-200] - https://broadcaster-help.tunein.com/assets/cdn/portal/scripts/new-tickets.js
+https://broadcaster-help.tunein.com/support/solutions/folders/151000547979/page/1
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172367-will-my-station-appear-on-the-map-to-listeners-in-regions-where-i-don-t-have-rights-to-broadcast-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172368-will-tunein-explorer-listens-work-just-like-normal-listens-for-advertising-and-reporting-purposes-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000192428-how-does-group-streaming-work-on-discord-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000218711-how-do-i-get-access-to-the-self-service-portal-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172365-how-can-i-put-my-station-and-or-program-in-tunein-explorer-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000221292-how-do-i-add-my-station-to-my-broadcaster-portal-account-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172366-what-if-my-station-or-program-is-missing-or-appears-in-the-wrong-location-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172217-why-is-my-station-submission-being-rejected-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172268-how-do-i-embed-my-tunein-station-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172157-why-doesn-t-my-internet-only-station-show-up-in-local-radio-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172179-can-you-include-my-listen2myradio-caster-fm-or-mixlr-com-stream-on-tunein-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172212-how-do-i-promote-my-content-on-tunein-
+https://broadcaster-help.tunein.com/support/solutions/articles/151000172254-why-is-there-no-song-artist-information-displayed-when-my-station-is-playing-
+[url] - [code-200] - https://static.freshdev.io/fdk/2.0/assets/fresh_parent.js
+https://broadcaster-help.tunein.com/support/solutions/articles/most-viewed
+https://broadcaster-help.tunein.com/forums_uploaded_images
+https://broadcaster-help.tunein.com/support/search/
+https://broadcaster-help.tunein.com/helpdesk/commons/workspace_products?
+https://broadcaster-help.tunein.com/helpdesk/commons/department_workspace_groups?
+https://broadcaster-help.tunein.com/api/_/support/ticket/custom_objects/search?term=
+[url] - [code-200] - https://www.dropbox.com/static/api/2/dropins.js

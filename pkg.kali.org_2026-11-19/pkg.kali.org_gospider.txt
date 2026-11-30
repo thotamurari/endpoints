@@ -1,0 +1,42 @@
+https://pkg.kali.org
+https://pkg.kali.org/search.xml
+https://pkg.kali.org/
+[url] - [code-200] - https://pkg.kali.org/static/js/popper.min.js
+[url] - [code-200] - https://pkg.kali.org/static/js/bootstrap.min.js
+[url] - [code-200] - https://pkg.kali.org/static/js/main.js
+[url] - [code-200] - https://pkg.kali.org/static/js/bootstrap.js
+https://pkg.kali.org/derivative/
+[url] - [code-200] - https://pkg.kali.org/static/js/tether.min.js
+[url] - [code-200] - https://pkg.kali.org/static/js/typeahead.bundle.min.js
+[url] - [code-200] - https://pkg.kali.org/static/js/popper.js
+[url] - [code-200] - https://pkg.kali.org/static/js/typeahead.bundle.js
+[url] - [code-200] - https://pkg.kali.org/static/js/jquery.cookie.js
+https://pkg.kali.org/accounts/register/
+https://pkg.kali.org/teams/
+https://pkg.kali.org/accounts/login/
+[url] - [code-200] - https://pkg.kali.org/static/js/jquery.js
+[url] - [code-200] - https://pkg.kali.org/static/js/tether.js
+[url] - [code-200] - https://pkg.kali.org/static/js/jquery.min.js
+
+https://pkg.kali.org/derivative/kali-dev/
+https://pkg.kali.org/api/package/search/autocomplete?q=%QUERY&package_type=source
+https://pkg.kali.org/api/teams/search/autocomplete?q=%QUERY
+https://pkg.kali.org/derivative/kali-roll/
+https://pkg.kali.org/api/package/search/autocomplete?q=%QUERY&package_type=pseudo
+https://pkg.kali.org/teams/+create/
+https://pkg.kali.org/api/package/search/autocomplete?q=%QUERY&package_type=binary
+https://pkg.kali.org/teams/1722codename/
+https://pkg.kali.org/accounts/+forgot-password/
+https://pkg.kali.org/teams/hrs/
+https://pkg.kali.org/teams/ablyht/
+https://pkg.kali.org/teams/ogup666/
+https://pkg.kali.org/teams/Kali/
+https://pkg.kali.org/teams/tariq-azam/
+https://pkg.kali.org/teams/Sa-2643340/
+https://pkg.kali.org/teams/khaled-maoui/
+https://pkg.kali.org/teams/?page=1
+https://pkg.kali.org/teams/mostler/
+https://pkg.kali.org/teams/lareynadelwest/
+https://pkg.kali.org/teams/toit/
+https://pkg.kali.org/teams/clayton/
+https://pkg.kali.org/teams/?page=2

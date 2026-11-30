@@ -1,0 +1,5 @@
+https://contentful.okta.com/oauth2/default/v1/authorize?client_id=0oaf08kf3TLjNPtQF356&redirect_uri=https%3A%2F%2Fadmin.contentful.com%2Foauth2%2Fidpresponse&response_type=code&scope=email%20openid&state=oFstXZcFhhCo%2FBnMh1ji03xrcZRh8pSxW7Br1Knw4uVBj0neP9XpDGBhrn0g8hIeKnZzK9cTA5PD%2F9hr2fzJOM4sINRYIw%2BZl9oSOnpQOtASgyAy20OpENSxz7g7GoTQRNy5voc5tgs7s2IgEnneAdxrEDWJNgvZXKxU9GieCqxGzn7hS3yRM%2FUABgIf8ji2h4Mc%2B5HdKxRRP4KI7LWh8JbIBfXvmFaIPP%2FnweMyR5MwS8JhNQ%3D%3D
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok7static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

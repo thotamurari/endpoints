@@ -1,0 +1,129 @@
+https://dosimetrie.cea.fr/core/*.css$
+https://dosimetrie.cea.fr/core/*.css?
+https://dosimetrie.cea.fr/core/*.js$
+https://dosimetrie.cea.fr/core/*.js?
+https://dosimetrie.cea.fr/core/*.gif
+https://dosimetrie.cea.fr/core/*.jpg
+https://dosimetrie.cea.fr/core/*.jpeg
+https://dosimetrie.cea.fr/core/*.png
+https://dosimetrie.cea.fr/core/*.svg
+https://dosimetrie.cea.fr/profiles/*.css$
+https://dosimetrie.cea.fr/profiles/*.css?
+https://dosimetrie.cea.fr/profiles/*.js$
+https://dosimetrie.cea.fr/profiles/*.js?
+https://dosimetrie.cea.fr/profiles/*.gif
+https://dosimetrie.cea.fr/profiles/*.jpg
+https://dosimetrie.cea.fr/profiles/*.jpeg
+https://dosimetrie.cea.fr/profiles/*.png
+https://dosimetrie.cea.fr/profiles/*.svg
+https://dosimetrie.cea.fr/core/
+https://dosimetrie.cea.fr/profiles/
+https://dosimetrie.cea.fr/README.txt
+https://dosimetrie.cea.fr/web.config
+https://dosimetrie.cea.fr/admin/
+https://dosimetrie.cea.fr/comment/reply/
+https://dosimetrie.cea.fr/filter/tips
+https://dosimetrie.cea.fr/node/add/
+https://dosimetrie.cea.fr/search/
+https://dosimetrie.cea.fr/user/register
+https://dosimetrie.cea.fr/user/password
+https://dosimetrie.cea.fr/user/login
+https://dosimetrie.cea.fr/user/logout
+https://dosimetrie.cea.fr/index.php/admin/
+https://dosimetrie.cea.fr/index.php/comment/reply/
+https://dosimetrie.cea.fr/index.php/filter/tips
+https://dosimetrie.cea.fr/index.php/node/add/
+https://dosimetrie.cea.fr/index.php/search/
+https://dosimetrie.cea.fr/index.php/user/password
+https://dosimetrie.cea.fr/index.php/user/register
+https://dosimetrie.cea.fr/index.php/user/login
+https://dosimetrie.cea.fr/index.php/user/logout
+https://dosimetrie.cea.fr
+https://dosimetrie.cea.fr/
+https://dosimetrie.cea.fr/formulaires
+https://dosimetrie.cea.fr/documentation
+https://dosimetrie.cea.fr/en
+https://dosimetrie.cea.fr/reglementation
+https://dosimetrie.cea.fr/secteurs/industrie-et-controle
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.10
+
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/ckeditor5/ckeditor5-dll/translations/fr.js?v=47.6.3-drupal.1
+https://dosimetrie.cea.fr/cea-dosimetrie
+[url] - [code-200] - https://dosimetrie.cea.fr/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.10
+https://dosimetrie.cea.fr/tutoriels-mondosimetre
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.10
+https://dosimetrie.cea.fr/liens-utiles
+https://dosimetrie.cea.fr/prestations
+https://dosimetrie.cea.fr/actualites
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/dialog/dialog.position.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/dialog/dialog-deprecation.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/drupal.init.js?v=11.4.10
+https://dosimetrie.cea.fr/assistance/foires-aux-questions
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/drupalSettingsLoader.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/drupal.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.10
+https://admin.dosimetrie.cea.fr/sites/dosimetrie/files/2026-10/PAS-A-PAS-SISERI.pdf
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/dialog/dialog.jquery-ui.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/announce.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/dialog/dialog.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/debounce.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/js/open-theme.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/position.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/displace.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.10
+https://admin.dosimetrie.cea.fr/sites/dosimetrie/files/2026-10/LE-BON-FONCTIONNEMENT_0.pdf
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/atb/components.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/progress.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/dsfr/dsfr/dsfr.module.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/atb/pages.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/sites/dosimetrie/files/languages/fr_fL6geDW0q2gDttWzXr2Axsd8yUTml1-cPcrAHgyNuPY.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/tarteaucitronjs/lang/tarteaucitron.fr.min.js?to0wpb
+https://dosimetrie.cea.fr/secteurs/veterinaire
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/message.js?v=11.4.10
+https://dosimetrie.cea.fr/secteurs/recherche-et-enseignement
+https://dosimetrie.cea.fr/dosimetrie-externe-0
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.10
+https://dosimetrie.cea.fr/dosimetrie-externe/dosimetrie-individuelle/dosimetre-cristallin-dosiris
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/slickjs/slick.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery/jquery.js?v=4.0.0
+https://dosimetrie.cea.fr/secteurs/dentaire
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/slickjs/slick.min.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/core/misc/ajax.js?v=11.4.10
+https://dosimetrie.cea.fr/contact
+[url] - [code-200] - https://dosimetrie.cea.fr/modules/custom/open_tacjs/js/open_tacjs.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/tarteaucitronjs/tarteaucitron.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/js/jquery-type-polyfill.js?to0wpb
+https://dosimetrie.cea.fr/dosimetrie-externe/dosimetrie-individuelle/dosimetre-tld-bague
+https://dosimetrie.cea.fr/secteurs/nucleaire
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/tarteaucitronjs/lang/tarteaucitron.fr.js?to0wpb
+https://dosimetrie.cea.fr/secteurs/medical
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/contrib/stable/js/ajax.js?v=11.4.10
+https://dosimetrie.cea.fr/mentions-legales
+https://dosimetrie.cea.fr/dosimetrie-externe/dosimetrie-individuelle/dosimetre-rpl
+[url] - [code-200] - https://dosimetrie.cea.fr/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://dosimetrie.cea.fr/themes/custom/open_theme/public/tarteaucitronjs/tarteaucitron.min.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/modules/contrib/footnotes/assets/js/build/footnotes.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/core/modules/editor/js/editor.dialog.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/modules/contrib/footnotes/assets/js/footnotes.dialog.js?v=11.4.10
+[url] - [code-200] - https://dosimetrie.cea.fr/modules/custom/open_tacjs/js/tacjs_wording.js?to0wpb
+[url] - [code-200] - https://dosimetrie.cea.fr/modules/contrib/matomo/js/matomo.js?to0wpb
+https://admin.dosimetrie.cea.fr/dosimetrie-externe-0

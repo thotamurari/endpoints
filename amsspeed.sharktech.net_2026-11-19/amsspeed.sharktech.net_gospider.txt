@@ -1,0 +1,10 @@
+https://amsspeed.sharktech.net
+[url] - [code-200] - https://amsspeed.sharktech.net/speedtest.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.bundle.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.bundle.js
+
+[url] - [code-200] - https://amsspeed.sharktech.net/speedtest_worker.js?r=
+https://amsspeed.sharktech.net/backend/getIP.php
+https://amsspeed.sharktech.net/backend/empty.php
+https://amsspeed.sharktech.net/results/telemetry.php
+https://amsspeed.sharktech.net/backend/garbage.php

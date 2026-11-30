@@ -1,0 +1,22 @@
+https://samvaad-sandbox.accenture.com/app/
+https://samvaad-sandbox.accenture.com/system/
+https://samvaad-sandbox.accenture.com/writable/
+https://samvaad-sandbox.accenture.com/tests/
+https://samvaad-sandbox.accenture.com/vendor/
+https://samvaad-sandbox.accenture.com/spark
+https://samvaad-sandbox.accenture.com/login
+https://samvaad-sandbox.accenture.com/logout
+https://samvaad-sandbox.accenture.com/auth/
+https://samvaad-sandbox.accenture.com/admin/
+https://samvaad-sandbox.accenture.com/assets/
+https://samvaad-sandbox.accenture.com/css/
+https://samvaad-sandbox.accenture.com/js/
+https://samvaad-sandbox.accenture.com/images/
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?scope=openid%20profile%20email%20User.Read&state=eb8031eb61f2faf8b11b7213a7a28e80&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fsamvaad-sandbox.accenture.com%2Fmicrosoft-callback&client_id=6efb06fa-2a24-4dcb-913d-978162a8a42a
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?scope=openid%20profile%20email%20User.Read&state=3553940224934585a3eee8a6e86e0f29&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fsamvaad-sandbox.accenture.com%2Fmicrosoft-callback&client_id=6efb06fa-2a24-4dcb-913d-978162a8a42a
+[url] - [code-200] - https://samvaad-sandbox.accenture.com/js/logoutpage.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://samvaad-sandbox.accenture.com/js/bootstrap.min.js
+[url] - [code-200] - https://samvaad-sandbox.accenture.com/js/jquery-3.7.1.min.js
+[url] - [code-200] - https://samvaad-sandbox.accenture.com/js/html2pdf.bundle.min.js
+

@@ -1,0 +1,65 @@
+https://klachten-acc.amsterdam.nl
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smileTabs.v202611111020.js
+https://klachten-acc.amsterdam.nl/api/manifest.webmanifest
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/lib/smile-mode-hql.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.stickyheader.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.code.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.tabs.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/angular-zone.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/front-end/polyfills.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.forms.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/pwa/index.v202611111020.js
+
+https://klachten-acc.amsterdam.nl/
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/tables.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.mobile.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.main.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.validation.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/form.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/lib/datePicker.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/managerTable.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.optionfield.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/util.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/tab.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.session.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.navigation.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/vendor/front-end.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/iconbar.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/smile/smile.datatables.v202611111020.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/service-worker.js
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/pwa/service-worker.js
+https://klachten-acc.amsterdam.nl/hql_highlight_rules
+https://klachten-acc.amsterdam.nl/ace/mode/hql_highlight_rules
+[url] - [code-200] - https://klachten-acc.amsterdam.nl/js/front-end/main.v202611111020.js
+https://klachten-acc.amsterdam.nl/js/lib/text_highlight_rules
+https://klachten-acc.amsterdam.nl/text_highlight_rules
+https://klachten-acc.amsterdam.nl/lib/oop
+https://klachten-acc.amsterdam.nl/js/lib/oop
+https://klachten-acc.amsterdam.nl/js/lib/ace/mode/hql_highlight_rules
+https://klachten-acc.amsterdam.nl/js/lib/ace/mode/hql
+https://klachten-acc.amsterdam.nl/js/lib/hql_highlight_rules
+https://klachten-acc.amsterdam.nl/text
+https://klachten-acc.amsterdam.nl/js/lib/text
+https://klachten-acc.amsterdam.nl/ace/ext/language_tools
+https://klachten-acc.amsterdam.nl/js/smile/ace/mode/
+https://klachten-acc.amsterdam.nl/js/smile/saml/login
+https://klachten-acc.amsterdam.nl/js/smile/ace/ext/language_tools
+https://klachten-acc.amsterdam.nl/api/codecompletion
+https://klachten-acc.amsterdam.nl/js/smile/api/codecompletion
+https://klachten-acc.amsterdam.nl/application/json
+https://klachten-acc.amsterdam.nl/js/smile/application/json
+https://klachten-acc.amsterdam.nl/ace/mode/
+https://klachten-acc.amsterdam.nl/ace/mode/hql
+https://klachten-acc.amsterdam.nl/image/png
+https://klachten-acc.amsterdam.nl/pwa/unsupported.html?title=
+https://klachten-acc.amsterdam.nl/pwa/text/css
+https://klachten-acc.amsterdam.nl/pwa/image/png
+https://klachten-acc.amsterdam.nl/js/ExplainCondition.action
+https://klachten-acc.amsterdam.nl/unsupported.html?title=
+https://klachten-acc.amsterdam.nl/text/css
+https://klachten-acc.amsterdam.nl/ExplainCondition.action
+https://login.microsoftonline.com/72fca1b1-2c2e-4376-a445-294d80196804/saml2?SigAlg=http%3A%2F%2Fwww.w3.org%2F2001%2F04%2Fxmldsig-more%23rsa-sha256&SAMLRequest=hVLLbtswEPwVgXdKIq3YEmEbcOMWNeAkRuTmkEtAU6uYKB8ul0ravy8to2h6aHIjljO7M7M7R2nNSayGeHT38GMAjNlPaxyK8WNBhuCEl6hROGkBRVSiXd1sBc9LcQo%2BeuUNeUN5nyERIUTtHck26wVpbzbbz0%2BsqfuKTYCyEnpasdmE1qAkVbJvDiVvZnVdk%2BwBAibigqQ%2BiY04wMZhlC6mUsmnlDHKmj27EqwWE%2F5Isl3wL7qDcJtkpFlWGyDZOjnUTsax1THGE4qiMP5Zu9xqFTz6PnpntINceVvMeK8kOzDKFQdaTWZTKqvqivKm6uqSNdO6rIqzbz7OG%2BP4pF2n3fP7SRwuIBRf9%2Fsd3d21e5Kt%2FqRz7R0OFkIL4UUr%2BHa%2F%2Fav1u5HqGMFRqVQuLUYInbS5M6OMom3vyHJ%2Bfooxo7D8kDgv3sLnl4s4h7ZZ77zR6lf2xQcr4%2F8NsZyNFd3RfoSKweEJlO41dMmXMf71OoCMaQ8xDGkNxfIy9d%2FTW%2F4G&RelayState=https%3A%2F%2Fklachten-acc.amsterdam.nl%2Fredirect%2F17957fdb-2e0f-47e0-a029-afae55eeb47e&Signature=SagbYgePh1bziePGlxB3t0X1fOCquWbECR6uN1T4xcNvnussgMDZOvyRxazCtj7LxG6A%2FvNMPt6%2FioHIAQWReU%2Bj%2BPWS8bC0fbwOD%2BQtYgGfTulEaVa4BGHVbLhbOjv85dXWzCwUIA1U78Oufk6G%2FjwILOjQdHzfNE4GMT%2F5MNfHFTqL8YX36UEpKJYUEJhHXDHthGVB9YiC04nKbYn90NHK6u9rlk0PIfUgcYDZ0CwMk8ujE%2BKiqOMA7ql1i5Ep5ye%2BU%2F9tVBRrPbp2KUPLJPKJClvrCHdN0swjYzIeWSHLkPug0u9oBOHzfvNDWvUfQdnEadOy%2Fw37htprdba27w%3D%3D
+https://klachten-acc.amsterdam.nl/SettingLogFiles.action?days=
+https://klachten-acc.amsterdam.nl/js/SettingLogFiles.action?days=
+https://klachten-acc.amsterdam.nl/js/ServicesRun.action
+https://klachten-acc.amsterdam.nl/ServicesRun.action

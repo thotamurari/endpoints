@@ -1,0 +1,26 @@
+https://returns.miko.ai/
+https://returns.miko.ai/$
+https://returns.miko.ai
+[url] - [code-200] - https://returns.miko.ai/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/P5sVGj9hCcvOGIckJXM5K/_ssgManifest.js
+[url] - [code-200] - https://returns.miko.ai/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/main-18b5379bdac349c3.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/webpack-407c1e56136284b9.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/pages/index-90a7bf4cae054da0.js
+
+[url] - [code-200] - https://sdks.am-static.com/cookie-banner/sdk.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/P5sVGj9hCcvOGIckJXM5K/_buildManifest.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/framework-3afb4cd6cff2b4fd.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/returns-logics-core-bd719be9d04a9e5f.js
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/pages/_app-a06e27013fddbd3d.js
+[url] - [code-200] - https://polyfill-fastly.io/v3/polyfill.min.js?features=Intl.ListFormat,Intl.ListFormat.~locale.en
+https://returns.miko.ai/text/x-javascript
+https://returns.miko.ai/text/html
+[url] - [code-200] - https://polyfill-fastly.io/v3/polyfill.js?features=Intl.ListFormat,Intl.ListFormat.~locale.en
+https://returns.miko.ai/text/ecmascript
+https://returns.miko.ai/text/javascript
+https://returns.miko.ai/text/jscript
+https://returns.miko.ai/text/x-ecmascript
+https://returns.miko.ai/text/livescript
+[url] - [code-200] - https://shopper.returnscenter.com/_next/static/chunks/rc-vendor-813312283b52e303.js

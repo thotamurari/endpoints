@@ -1,0 +1,137 @@
+https://dm.pl/gift-card-activation
+https://dm.pl/gift-card-builder
+https://dm.pl/gift-card-value
+https://dm.pl/b2b-gift-card-shop
+https://dm.pl/search
+https://dm.pl/callback
+https://dm.pl/logout
+https://dm.pl/shopping-list
+https://dm.pl/cart
+https://www.dm.pl/
+https://www.dm.pl/cart
+https://www.dm.pl/logout
+https://www.dm.pl/gift-card-activation
+https://www.dm.pl/gift-card-builder
+https://www.dm.pl/shopping-list
+https://www.dm.pl/b2b-gift-card-shop
+https://www.dm.pl/gift-card-value
+https://www.dm.pl/callback
+https://www.dm.pl/manifest.json
+https://www.dm.pl/search
+[url] - [code-200] - https://www.dm.pl/scripts/head.js
+[url] - [code-200] - https://assets.dm.de/design-system/16.4.0/design-system_globals.min.js
+[url] - [code-200] - https://assets.dm.de/cart/2026.1106.77082/js/cart-dm-logout.min.js
+[url] - [code-200] - https://www.dm.pl/scripts/main.js
+
+[url] - [code-200] - https://assets.dm.de/credit/2026.915.10464/credit-checker.min.js
+[url] - [code-200] - https://assets.dm.de/stoerungsbanner/2026.423.704/js/stoerungsbanner.min.js
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?render=6LfqJy0sAAAAAP_XsW1Oo9ZQIPPa6V8R3F_7sQqg
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-logout.min.js
+[url] - [code-200] - https://assets.dm.de/om/form/2026.1117.6902/formuiInitializer.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-api.min.js
+[url] - [code-200] - https://assets.dm.de/web-performance/2026.1104.4273/js/web-performance.min.js
+[url] - [code-200] - https://assets.dm.de/om/consent-ui/2026.914.214/js/consent-ui.min.js
+[url] - [code-200] - https://assets.dm.de/design-system/16.4.0/design-system_dm.min.js
+[url] - [code-200] - https://assets.dm.de/composing/2026.1118.4589/js/composing-dm.min.js
+[url] - [code-200] - https://assets.dm.de/recoweb/2026.1116.70277/js/recommendation.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-callback.min.js
+[url] - [code-200] - https://assets.dm.de/storefinder/2026.1117.138987/storePersistence.min.js
+[url] - [code-200] - https://assets.dm.de/cart/2026.1106.77082/js/cart-dm.min.js
+[url] - [code-200] - https://assets.dm.de/accountwidget/2026.1021.61735/accountWidget.min.js
+[url] - [code-200] - https://assets.dm.de/flexmodule-odt/1.271.0/odt-flex.min.js
+[url] - [code-200] - https://assets.dm.de/om/components/2026.1009.8244/om-components-next.min.js
+[url] - [code-200] - https://assets.dm.de/search/2026.1113.21742/js/search-dm.min.js
+[url] - [code-200] - https://assets.dm.de/retail-media/0.20261104.43025/js/retail-media-dm.min.js
+[url] - [code-200] - https://assets.dm.de/contact-form/2026.1116.6614/contact-form.min.js
+[url] - [code-200] - https://assets.dm.de/om/review-ui/2026.1118.5709/review-ui.min.js
+[url] - [code-200] - https://assets.dm.de/js-libraries/2026.1115.4485/js/libraries-dm.min.js
+[url] - [code-200] - https://assets.dm.de/product/2026.1117.1085/product-dm.min.js
+[url] - [code-200] - https://www.dm.pl/service-worker.js
+[url] - [code-200] - https://assets.dm.de/storefinder/2026.1117.138987/storefinderInitializer.min.js
+[url] - [code-200] - https://assets.dm.de/productsearch/2026.1117.25183/js/productsearch-dm.min.js
+[url] - [code-200] - https://assets.dm.de/content-ui/1.2282.0/content-full.min.js
+https://account.dm.pl
+[url] - [code-200] - https://assets.dm.de/om/api/2026.1119.8919/om-api.min.js
+https://signin.dm.pl/dm-pl/registration/web-login/b2c
+https://account.dm.pl/payback
+https://checkout.dm.pl
+[url] - [code-200] - https://assets.dm.de/content-ui/1.2282.0/content-basic.min.js
+[url] - [code-200] - https://assets.dm.de/account/2026.1116.90509/account.min.js
+[url] - [code-200] - https://account.dm.pl/scripts/main.js
+[url] - [code-200] - https://account.dm.pl/scripts/head.js
+[url] - [code-200] - https://assets.dm.de/lcs-kuko/2026.1117.9568/lcs-kuko.min.js
+[url] - [code-200] - https://assets.dm.de/om/api/prod/om-api.min.js
+https://signin.dm.pl/site.webmanifest
+[url] - [code-200] - https://checkout.dm.pl/scripts/head.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/account-authentication-api.min.js
+[url] - [code-200] - https://assets.dm.de/purchase-history/2026.1119.46180/purchase-history.min.js
+[url] - [code-200] - https://assets.dm.de/product/2026.1117.1085/product-account.min.js
+[url] - [code-200] - https://assets.dm.de/om/api/prod/magicDmSettings.min.js
+[url] - [code-200] - https://assets.dm.de/retail-media/0.20261104.43025/js/retail-media-checkout.min.js
+[url] - [code-200] - https://signin.dm.pl/assets/js/pl-99b105ae.min.js
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/enterprise.js?hl=pl&onload=recaptchaOnloadCallback&render=explicit
+[url] - [code-200] - https://assets.dm.de/product/2026.1117.1085/product-checkout.min.js
+[url] - [code-200] - https://assets.dm.de/js-libraries/2026.1103.4203/js/libraries-dm.min.js
+[url] - [code-200] - https://checkout.dm.pl/scripts/main.js
+[url] - [code-200] - https://signin.dm.pl/assets/js/registration-99b105ae.min.js
+[url] - [code-200] - https://geowidget.inpost.pl/inpost-geowidget.js
+[url] - [code-200] - https://assets.dm.de/checkoutnext/2026.1118.45389/checkoutNext.js
+[url] - [code-200] - https://account.dm.pl/service-worker.js
+https://www.dm.pl
+[url] - [code-200] - https://checkout.dm.pl/service-worker.js
+https://cs.dm.pl/csp
+[url] - [code-200] - https://cs.dm.pl/scripts/GlideFlow.js?v=11-11-2026_0040
+https://cs.dm.pl/0e70af05db7320502a52ef0bd396199f.iix?&v=65a3bf713b201310f203372a85e45afb
+https://cs.dm.pl/styles/scss/sp-bootstrap-basic.scss?portal_id=6c88cb16dbfaa01003e52b65059619d8&theme_id=b89474f7dbfe241068df366af4961999&v=65a3bf713b201310f203372a85e45afb&uxf_theme_id=null&uxf_theme_variant_id=null&is_rtl=false&sp_variant_m2m_id=
+[url] - [code-200] - https://cs.dm.pl/scripts/thirdparty/dompurify/purify.min.js?sysparm_substitute=false
+https://cs.dm.pl/aae4f7dc23330300c6bf121727bf6584.spcssdbx?c=123&portal=6c88cb16dbfaa01003e52b65059619d8&theme=b89474f7dbfe241068df366af4961999
+https://cs.dm.pl/scripts/thirdparty/dompurify/text/html
+https://www.dm.pl/text/html
+https://cs.dm.pl/meta/handshake
+https://cs.dm.pl/scripts/api/now/processflow/flowobject
+https://cs.dm.pl/scripts/application/x-www-form-urlencoded
+https://www.dm.pl/api/now/processflow/flowobject
+https://cs.dm.pl/rw/graphql
+https://cs.dm.pl/meta/disconnect
+https://cs.dm.pl/sn/meta/channel_redirect/
+https://cs.dm.pl/meta/subscribe
+https://cs.dm.pl/meta/connect
+https://www.dm.pl/api/now/v1/batch
+https://cs.dm.pl/amb_session_setup.do%20response:
+https://cs.dm.pl/meta/unsuccessful
+https://cs.dm.pl/meta/publish
+https://cs.dm.pl/service/transaction/cancel
+https://cs.dm.pl/scripts/application/json
+https://cs.dm.pl/meta/connect%20=
+https://www.dm.pl/meta/connect%20=
+https://www.dm.pl/amb_session_setup.do%20status:
+https://cs.dm.pl/scripts/application/javascript
+https://www.dm.pl/meta/connect
+https://cs.dm.pl/amb_session_setup.do%20status:
+https://www.dm.pl/service/transaction/cancel
+https://www.dm.pl/rw/graphql
+https://www.dm.pl/application/x-www-form-urlencoded
+https://cs.dm.pl/rw/
+https://cs.dm.pl/service
+https://cs.dm.pl/flow/execution/
+https://cs.dm.pl/api/now/v1/batch
+https://www.dm.pl/service
+https://www.dm.pl/meta/handshake
+https://www.dm.pl/meta/disconnect
+https://cs.dm.pl/scripts/api/now/amb/log/client
+https://cs.dm.pl/amb_login.do
+https://www.dm.pl/meta/publish
+https://www.dm.pl/rw/
+https://www.dm.pl/application/json
+https://www.dm.pl/amb_session_setup.do%20response:
+https://www.dm.pl/meta/subscribe
+https://www.dm.pl/amb_login.do
+https://www.dm.pl/meta/unsuccessful
+https://www.dm.pl/application/javascript
+https://cs.dm.pl/scripts/api/now/amb/publish/
+https://cs.dm.pl/meta/unsubscribe
+https://www.dm.pl/api/now/amb/log/client
+https://www.dm.pl/flow/execution/
+https://www.dm.pl/meta/unsubscribe
+https://www.dm.pl/sn/meta/channel_redirect/
+https://www.dm.pl/api/now/amb/publish/

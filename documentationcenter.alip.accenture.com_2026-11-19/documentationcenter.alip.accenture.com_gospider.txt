@@ -1,0 +1,47 @@
+https://documentationcenter.alip.accenture.com/@api/deki/files/
+https://documentationcenter.alip.accenture.com/@api/deki/users/authenticate
+https://documentationcenter.alip.accenture.com/Special:UserLogin
+https://documentationcenter.alip.accenture.com/*title=Special:UserLogin
+https://documentationcenter.alip.accenture.com/@app/auth/
+https://documentationcenter.alip.accenture.com/@app/saml/
+https://documentationcenter.alip.accenture.com/@public/*favicon.png
+https://documentationcenter.alip.accenture.com/@public/*favicon.ico
+https://documentationcenter.alip.accenture.com/Special:*
+https://documentationcenter.alip.accenture.com/*title=Special:*
+https://documentationcenter.alip.accenture.com/Template:*
+https://documentationcenter.alip.accenture.com/*title=Template:*
+https://documentationcenter.alip.accenture.com/User:*
+https://documentationcenter.alip.accenture.com/*title=User:*
+https://documentationcenter.alip.accenture.com/deki/
+https://documentationcenter.alip.accenture.com/*action=*
+https://documentationcenter.alip.accenture.com/@*
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%2Atitle%3DSpecial%3A%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%40app%2Fsaml
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=Template%3A%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%2Aaction%3D%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%2Atitle%3DSpecial%3AUserLogin
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%2Atitle%3DTemplate%3A%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=Special%3A%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%2Atitle%3DUser%3A%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%40%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=User%3A%2A
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%40app%2Fauth
+https://documentationcenter.alip.accenture.com/@api/deki/files/23008/MFA_Registration_for_Client_Portal_%2526_Documentation_Center.pdf?revision=2
+https://documentationcenter.alip.accenture.com/@api/deki/site/opensearch/description
+[url] - [code-200] - https://documentationcenter.alip.accenture.com/@embed/f1.js
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/standalone/pageBootstrap.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/standalone/serviceworker-unregister.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/standalone/pageLoaded.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://documentationcenter.alip.accenture.com/@embed/f20f7889cf03fe1e736c0277ad02c02d23c3ba10826d64c522dbb9c31eda6f5f.js
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/standalone/skin_elm.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/standalone/dekiPlugin_login_password_register.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/standalone/ui.workflowSubmitButton.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/deki.legacy.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/globals.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/deki/javascript/out/community.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+[url] - [code-200] - https://a.mtstatic.com/@app/web-widgets/assets/f1.widget.js?_=b6695597ba0879a5af435c6ce602f1fae61569bb:site_12234
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=%40embed%2Ftext%2Fjavascript
+https://documentationcenter.alip.accenture.com/Special:Userlogin?returntotitle=text%2Fjavascript

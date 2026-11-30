@@ -1,0 +1,10 @@
+https://habor.yourepo.com/
+https://habor.yourepo.com/.well-known/
+https://habor.yourepo.com/Release
+https://habor.yourepo.com/cgi-bin
+https://habor.yourepo.com/payment_endpoint
+https://habor.yourepo.com/*.inc$
+https://habor.yourepo.com/*.cgi
+https://habor.yourepo.com/*.bz2$
+https://habor.yourepo.com/*.deb$
+https://habor.yourepo.com

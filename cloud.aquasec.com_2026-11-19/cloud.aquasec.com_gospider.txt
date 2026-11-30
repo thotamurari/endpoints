@@ -1,0 +1,46 @@
+https://cloud.aquasec.com
+https://cloud.aquasec.com/
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/pages/support-widget-init.e276944d83.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/xss/dist/xss.min.38b97cdbd7.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/select2/dist/js/select2.min.8dc1d646da.js
+
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/jquery-mask-plugin/dist/jquery.mask.min.acb5423296.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/jquery/dist/jquery.min.8fb8fee4fc.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/vue-templates.5394d6a92a.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/pages/auth-guard.f57a086f24.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/datatables.net/js/jquery.dataTables.min.15d7433673.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.7a4e76b794.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/bootstrap/dist/js/bootstrap.bundle.min.a454220fc0.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/flatpickr/dist/flatpickr.min.a57d64924d.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/theme.min.b1cd6072db.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/vue/dist/vue.runtime.min.7bbdc389da.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/libs/chart.js/dist/chart.umd.871f649f2e.js
+https://cloud.aquasec.com/signin
+https://cloud.aquasec.com/signup
+https://cloud.aquasec.com/reset
+https://cloud.aquasec.com/sso
+https://cloud.aquasec.com/signin_2fa
+https://cloud.aquasec.com/signin_2fa.html
+https://cloud.aquasec.com/reset.html
+https://cloud.aquasec.com/signup.html
+https://cloud.aquasec.com/calculator
+https://cloud.aquasec.com/signin?message=
+https://cloud.aquasec.com/empty_page_new.html
+https://cloud.aquasec.com/signin.html
+https://cloud.aquasec.com/sso.html
+https://cloud.aquasec.com/empty_page_new
+https://cloud.aquasec.com/developers
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/pages/auth.6217b9be91.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/pages/amazon-login.c08ec37b5a.js
+[url] - [code-200] - https://cloud.aquasec.com/components/button/AqButton.840bb3dcf4.js
+[url] - [code-200] - https://apis.google.com/js/platform.js?onload=googleAttacher
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/pages/signin_2fa.cad69eb85d.js
+[url] - [code-200] - https://cloud.aquasec.com/assets/js/pages/empty_page_new.fb2e9f4af6.js
+https://cloud.aquasec.com/text/javascript
+https://cloud.aquasec.com/assets/js/pages/text/javascript
+[url] - [code-200] - https://script.crazyegg.com/pages/scripts/0082/9110.js
+https://cloud.aquasec.com/css
+[url] - [code-200] - https://api-cdn.amazon.com/sdk/login1.js
+https://cloud.aquasec.com/assets/libs/xss/dist/util
+https://cloud.aquasec.com/util
+https://cloud.aquasec.com/assets/libs/xss/dist/default

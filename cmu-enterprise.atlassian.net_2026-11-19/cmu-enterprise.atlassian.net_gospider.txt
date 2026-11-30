@@ -1,0 +1,15 @@
+https://cmu-enterprise.atlassian.net/
+https://cmu-enterprise.atlassian.net/wiki/
+https://cmu-enterprise.atlassian.net/sr/
+https://cmu-enterprise.atlassian.net/si/
+https://cmu-enterprise.atlassian.net/charts
+https://cmu-enterprise.atlassian.net/secure/ConfigureReport.jspa
+https://cmu-enterprise.atlassian.net/secure/ConfigureReport!default.jspa
+https://cmu-enterprise.atlassian.net/secure/admin/
+https://cmu-enterprise.atlassian.net/l/cx/
+https://cmu-enterprise.atlassian.net/login
+https://cmu-enterprise.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F57abe7d1-005c-46bd-906a-e2b46c3e219f%26continue%3Dhttps%253A%252F%252Fcmu-enterprise.atlassian.net%252F&application=jira&orgId=3e8546fb-6edf-43bb-adfd-ed750f30e639
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcmu-enterprise.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F57abe7d1-005c-46bd-906a-e2b46c3e219f%26continue%3Dhttps%253A%252F%252Fcmu-enterprise.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=3e8546fb-6edf-43bb-adfd-ed750f30e639
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F57abe7d1-005c-46bd-906a-e2b46c3e219f%26continue%3Dhttps%253A%252F%252Fcmu-enterprise.atlassian.net&application=jira&orgId=3e8546fb-6edf-43bb-adfd-ed750f30e639

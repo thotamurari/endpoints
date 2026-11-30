@@ -1,0 +1,101 @@
+https://signage.as.virginia.edu/misc/*.css$
+https://signage.as.virginia.edu/misc/*.css?
+https://signage.as.virginia.edu/misc/*.js$
+https://signage.as.virginia.edu/misc/*.js?
+https://signage.as.virginia.edu/misc/*.gif
+https://signage.as.virginia.edu/misc/*.jpg
+https://signage.as.virginia.edu/misc/*.jpeg
+https://signage.as.virginia.edu/misc/*.png
+https://signage.as.virginia.edu/modules/*.css$
+https://signage.as.virginia.edu/modules/*.css?
+https://signage.as.virginia.edu/modules/*.js$
+https://signage.as.virginia.edu/modules/*.js?
+https://signage.as.virginia.edu/modules/*.gif
+https://signage.as.virginia.edu/modules/*.jpg
+https://signage.as.virginia.edu/modules/*.jpeg
+https://signage.as.virginia.edu/modules/*.png
+https://signage.as.virginia.edu/profiles/*.css$
+https://signage.as.virginia.edu/profiles/*.css?
+https://signage.as.virginia.edu/profiles/*.js$
+https://signage.as.virginia.edu/profiles/*.js?
+https://signage.as.virginia.edu/profiles/*.gif
+https://signage.as.virginia.edu/profiles/*.jpg
+https://signage.as.virginia.edu/profiles/*.jpeg
+https://signage.as.virginia.edu/profiles/*.png
+https://signage.as.virginia.edu/themes/*.css$
+https://signage.as.virginia.edu/themes/*.css?
+https://signage.as.virginia.edu/themes/*.js$
+https://signage.as.virginia.edu/themes/*.js?
+https://signage.as.virginia.edu/themes/*.gif
+https://signage.as.virginia.edu/themes/*.jpg
+https://signage.as.virginia.edu/themes/*.jpeg
+https://signage.as.virginia.edu/themes/*.png
+https://signage.as.virginia.edu/includes/
+https://signage.as.virginia.edu/misc/
+https://signage.as.virginia.edu/modules/
+https://signage.as.virginia.edu/profiles/
+https://signage.as.virginia.edu/scripts/
+https://signage.as.virginia.edu/themes/
+https://signage.as.virginia.edu/CHANGELOG.txt
+https://signage.as.virginia.edu/cron.php
+https://signage.as.virginia.edu/INSTALL.mysql.txt
+https://signage.as.virginia.edu/INSTALL.pgsql.txt
+https://signage.as.virginia.edu/INSTALL.sqlite.txt
+https://signage.as.virginia.edu/install.php
+https://signage.as.virginia.edu/INSTALL.txt
+https://signage.as.virginia.edu/LICENSE.txt
+https://signage.as.virginia.edu/MAINTAINERS.txt
+https://signage.as.virginia.edu/update.php
+https://signage.as.virginia.edu/UPGRADE.txt
+https://signage.as.virginia.edu/xmlrpc.php
+https://signage.as.virginia.edu/admin/
+https://signage.as.virginia.edu/comment/reply/
+https://signage.as.virginia.edu/filter/tips/
+https://signage.as.virginia.edu/node/add/
+https://signage.as.virginia.edu/search/
+https://signage.as.virginia.edu/user/register/
+https://signage.as.virginia.edu/user/password/
+https://signage.as.virginia.edu/user/login/
+https://signage.as.virginia.edu/user/logout/
+https://signage.as.virginia.edu/?q=admin/
+https://signage.as.virginia.edu
+https://signage.as.virginia.edu/?q=comment/reply/
+https://signage.as.virginia.edu/?q=filter/tips/
+https://signage.as.virginia.edu/?q=node/add/
+https://signage.as.virginia.edu/?q=search/
+https://signage.as.virginia.edu/?q=user/password/
+https://signage.as.virginia.edu/?q=user/register/
+https://signage.as.virginia.edu/?q=user/login/
+https://signage.as.virginia.edu/?q=user/logout/
+[url] - [code-200] - https://signage.as.virginia.edu/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.12.4
+[url] - [code-200] - https://signage.as.virginia.edu/sites/all/modules/jquery_update/js/jquery_browser.js?v=0.0.1
+[url] - [code-200] - https://signage.as.virginia.edu/misc/jquery-extend-3.4.0.js?v=1.12.4
+https://signage.as.virginia.edu/minor-hall
+https://signage.as.virginia.edu/environmental-sciences
+https://signage.as.virginia.edu/english
+[url] - [code-200] - https://signage.as.virginia.edu/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://signage.as.virginia.edu/sites/all/modules/contrib/flexslider/assets/js/flexslider.load.js?ph65qw
+[url] - [code-200] - https://signage.as.virginia.edu/misc/drupal.js?to8zks
+[url] - [code-200] - https://signage.as.virginia.edu/sites/signage.as.virginia.edu/themes/signage_theme/js/plugins.js?to8zks
+[url] - [code-200] - https://signage.as.virginia.edu/sites/signage.as.virginia.edu/themes/signage_theme/js/script.js?to8zks
+[url] - [code-200] - https://signage.as.virginia.edu/sites/signage.as.virginia.edu/themes/signage_theme/js/libs/modernizr-2.6.2-respond-1.1.0.min.js?to8zks
+https://signage.as.virginia.edu/user
+[url] - [code-200] - https://signage.as.virginia.edu/sites/all/modules/contrib/responsive_menus/styles/responsive_menus_simple/js/responsive_menus_simple.js?to8zks
+[url] - [code-200] - https://code.jquery.com/jquery-1.12.4.js
+[url] - [code-200] - https://code.jquery.com/jquery-1.12.4.min.js
+[url] - [code-200] - https://use.typekit.net/tgy5tlj.js
+
+[url] - [code-200] - https://signage.as.virginia.edu/misc/form-single-submit.js?v=7.101
+[url] - [code-200] - https://signage.as.virginia.edu/sites/all/modules/captcha/captcha.js?to8zks
+https://signage.as.virginia.edu/user/password
+https://signage.as.virginia.edu/minor-hall/sign/woodson
+https://signage.as.virginia.edu/english/sign/bryan-hall-monitor
+https://signage.as.virginia.edu/environmental-sciences/sign/environmental-sciences
+https://signage.as.virginia.edu/node/11166
+https://signage.as.virginia.edu/node/12036
+https://signage.as.virginia.edu/node/8571
+[url] - [code-200] - https://signage.as.virginia.edu/sites/all/libraries/flexslider/jquery.flexslider-min.js?to8zks
+https://signage.as.virginia.edu/node/15961
+https://signage.as.virginia.edu/node/23096
+[url] - [code-200] - https://signage.as.virginia.edu/sites/all/modules/contrib/flexslider/assets/js/flexslider.load.js?to8zks
+https://signage.as.virginia.edu/node/22661

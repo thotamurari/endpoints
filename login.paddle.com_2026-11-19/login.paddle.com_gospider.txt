@@ -1,0 +1,10 @@
+https://login.paddle.com
+https://login.paddle.com/
+https://login.paddle.com/login
+[url] - [code-200] - https://login.paddle.com/config.js
+
+[url] - [code-200] - https://login.paddle.com/tag-config.js
+[url] - [code-200] - https://login.paddle.com/iubenda-config.js
+https://login.paddle.com/manifest.json
+[url] - [code-200] - https://login.paddle.com/assets/index-CYtxYa3J.js
+[url] - [code-200] - https://cdn.iubenda.com/cs/iubenda_cs.js

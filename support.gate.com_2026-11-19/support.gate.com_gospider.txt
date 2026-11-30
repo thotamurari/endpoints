@@ -1,0 +1,64 @@
+https://support.gate.com/children
+https://support.gate.com/groups
+https://support.gate.com/organizations
+https://support.gate.com/requests
+https://support.gate.com/registration
+https://support.gate.com/plans
+https://support.gate.com/accounts
+https://support.gate.com/account
+https://support.gate.com/proxy
+https://support.gate.com/rules
+https://support.gate.com/tags
+https://support.gate.com/ticket_fields
+https://support.gate.com/reports
+https://support.gate.com/search
+https://support.gate.com/slas
+https://support.gate.com/integrations
+https://support.gate.com/users
+https://support.gate.com/suspended_tickets
+https://support.gate.com/events
+https://support.gate.com/console
+https://support.gate.com/requests/*/satisfaction/
+https://support.gate.com/hc/activity
+https://support.gate.com/hc/change_language/
+https://support.gate.com/hc/communities/public/topics/*?*filter=
+https://support.gate.com/hc/communities/public/questions$
+https://support.gate.com/hc/communities/public/questions?*filter=
+https://support.gate.com/hc/communities/public/questions/unanswered
+https://support.gate.com/hc/*/signin
+https://support.gate.com/hc/requests/
+https://support.gate.com/hc/*/requests/
+https://support.gate.com/hc/*/requests/new
+https://support.gate.com/hc/*/search
+https://support.gate.com/api/v2/help_center/*/articles/*/stats/view
+https://support.gate.com/api/v2/help_center/community/posts/*/stats/view
+https://support.gate.com/access/normal
+https://support.gate.com/access/sso_bypass
+https://support.gate.com/access/unauthenticated
+https://support.gate.com/theming
+https://support.gate.com/knowledge
+https://support.gate.com/access/
+https://support.gate.com/auth/
+https://support.gate.com/cdn-cgi/
+https://support.gate.com/tickets
+https://support.gate.com
+https://support.gate.com/agent/admin/ticket_fields
+https://support.gate.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gate.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.gate.com/hc/favicon
+https://support.gate.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.gate.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.gate.com/hc
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.gate.io/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js

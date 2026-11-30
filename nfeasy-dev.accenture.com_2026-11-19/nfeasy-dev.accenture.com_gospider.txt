@@ -1,0 +1,14 @@
+https://nfeasy-dev.accenture.com/
+https://nfeasy-dev.accenture.com
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/slimScroll/jquery.slimscroll.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/pace/pace.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/Popper/popper.min.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/js/account/login.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/jasny-bootstrap/dist/js/jasny-bootstrap.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/jquery/dist/jquery.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/js/script.js?v=2_918AJ39ZZORPakQ7yu6OK8OhCs8SC_HLJThbN_sG0
+https://login.microsoftonline.com/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?client_id=04f3f85e-5db1-456f-a328-59a6f9434f9d&redirect_uri=https%3A%2F%2Fnfeasy-dev.accenture.com%2Fsignin-oidc&response_type=id_token&prompt=select_account&scope=openid%20profile&response_mode=form_post&nonce=639307032436449614.ZGU5MGMxMmMtMGMyMi00NTg0LTk2YzQtOGNlNzIwMTVlYjJmMGM0MTMyMzktZThmOS00ZGM1LWE1YjItYWFmNzBjMzkxYWIw&state=CfDJ8Hij-1lZ71dOiLKt1X7IGO3n1TeEovDi1T5MMKmtXzVzt9Ndvp8UXzPq7gBDmaXLYJUhQA0MyjXLNUVaI8VxGJqUXmx47D3DMtA1wAZSLNpOnuZtO22mjuNAs1yn1GZkEwBDpVxiJ-92qvk_lAsNgthMXviCpudK1OPgV-x0rEnoT05pqjOfWYs3e51agkLg8kueTrmJv-ax_8F7guoSrqF_vlwxA8uGmcJyFRJZaqG9xcyMCS7eUYyPrzfU0mI0nmr4999PNJZabT2m2f8rsTyYLDn1NuBwZihtvT-kEOe0CIU_MYHw2mzqWQwCBbb9jj_RmHJq1hBsRpy3w5BBNBlxHiAueMNyMjdAC-rRiSSK&x-client-SKU=ID_NET10_0&x-client-ver=8.22.0.0
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/metisMenu/dist/jquery.metisMenu.js
+[url] - [code-200] - https://nfeasy-dev.accenture.com/lib/bootstrap/dist/js/bootstrap.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+

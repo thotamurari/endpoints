@@ -1,0 +1,75 @@
+https://help.ui.com/children
+https://help.ui.com/groups
+https://help.ui.com/organizations
+https://help.ui.com/requests
+https://help.ui.com/registration
+https://help.ui.com/plans
+https://help.ui.com/accounts
+https://help.ui.com/account
+https://help.ui.com/proxy
+https://help.ui.com/rules
+https://help.ui.com/tags
+https://help.ui.com/ticket_fields
+https://help.ui.com/reports
+https://help.ui.com/search
+https://help.ui.com/slas
+https://help.ui.com/integrations
+https://help.ui.com/users
+https://help.ui.com/suspended_tickets
+https://help.ui.com/events
+https://help.ui.com/console
+https://help.ui.com/requests/*/satisfaction/
+https://help.ui.com/hc/activity
+https://help.ui.com/hc/change_language/
+https://help.ui.com/hc/communities/public/topics/*?*filter=
+https://help.ui.com/hc/communities/public/questions$
+https://help.ui.com/hc/communities/public/questions?*filter=
+https://help.ui.com/hc/communities/public/questions/unanswered
+https://help.ui.com/hc/*/signin
+https://help.ui.com/hc/requests/
+https://help.ui.com/hc/*/requests/
+https://help.ui.com/hc/*/requests/new
+https://help.ui.com/hc/*/search
+https://help.ui.com/api/v2/help_center/*/articles/*/stats/view
+https://help.ui.com/api/v2/help_center/community/posts/*/stats/view
+https://help.ui.com/access/normal
+https://help.ui.com/access/sso_bypass
+https://help.ui.com/access/unauthenticated
+https://help.ui.com/theming
+https://help.ui.com/knowledge
+https://help.ui.com/access/
+https://help.ui.com/auth/
+https://help.ui.com/cdn-cgi/
+https://help.ui.com/tickets
+https://help.ui.com
+https://help.ui.com/agent/admin/ticket_fields
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Fusers%26timestamp%3D1795095141
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26locale_id%3D1%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%26timestamp%3D1795095142
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Ftags%26timestamp%3D1795095141
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Ftickets%26timestamp%3D1795095142
+https://help.ui.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fubnt.zendesk.com&auth_origin=394784%2Ctrue%2Ctrue&brand_id=394784&locale=1&return_to=https%3A%2F%2Fhelp.ui.com%2F&theme=hc
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Freports%26timestamp%3D1795095142
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://help.ui.com/hc/favicon
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Frules%26timestamp%3D1795095142
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26locale_id%3D1%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Ftheming%26timestamp%3D1795095142
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Forganizations%26timestamp%3D1795095142
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://account.ui.com/login?redirect=https%3A%2F%2Fsso.ui.com%2Fapi%2Fsso%2Fv1%2Fzendesk_login%3Fbrand_id%3D394784%26return_to%3Dhttps%253A%252F%252Fhelp.ui.com%252Fsuspended_tickets%26timestamp%3D1795095141
+https://help.ui.com/hc
+[url] - [code-200] - https://static.ada.support/embed2.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.ui.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://account.ui.com/assets/index-DUlTrD1u.js
+https://help.ui.com/auth/v3/_next/
+https://help.ui.com/auth/v3/_next/static/chunks/static/chunks/
+https://help.ui.com/

@@ -1,0 +1,12 @@
+https://capitol.efficy.com/crm/home?page=logon
+[url] - [code-200] - https://capitol.efficy.com/customs/capitol/efficy/Custom.js?ist=202408091327
+[url] - [code-200] - https://capitol.efficy.com/efficy/scripts/Translate.js?ist=202308050500
+[url] - [code-200] - https://capitol.efficy.com/efficy/scripts/Logon.js?ist=202308050500
+[url] - [code-200] - https://capitol.efficy.com/efficy/scripts/Base.js?ist=202409080635
+
+[url] - [code-200] - https://capitol.efficy.com/lib/js/vendor/modernizr.js?ist=202308050500
+[url] - [code-200] - https://capitol.efficy.com/efficy/js/config/require.config.js?ist=202308050500
+[url] - [code-200] - https://capitol.efficy.com/lib/js/jquery/jquery.js?ist=202308050500
+[url] - [code-200] - https://capitol.efficy.com/lib/js/vendor/require.js?ist=202308050500
+https://capitol.efficy.com/efficy/js
+https://capitol.efficy.com/lib/js/amcharts

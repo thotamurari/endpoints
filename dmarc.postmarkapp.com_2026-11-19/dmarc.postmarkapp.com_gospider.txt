@@ -1,0 +1,13 @@
+https://dmarc.postmarkapp.com
+[url] - [code-200] - https://dmarc.postmarkapp.com/javascripts/application.min.js?rel=3c4f671020
+https://dmarc.postmarkapp.com/api/
+[url] - [code-200] - https://dmarc.postmarkapp.com/javascripts/application.min.js?rel=49b3e85dfd
+https://dmarc.postmarkapp.com/
+https://dmarc.postmarkapp.com/reset_token/
+
+https://dmarc.postmarkapp.com/records/my/dns
+https://dmarc.postmarkapp.com/records/my/token/rotate
+https://dmarc.postmarkapp.com/tokens/recover
+https://dmarc.postmarkapp.com/records/my/verify
+https://dmarc.postmarkapp.com/records/my
+https://dmarc.postmarkapp.com/records

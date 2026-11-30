@@ -1,0 +1,5 @@
+https://libsys.ciostage.accenture.com/
+https://login.microsoftonline.com/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?scope=openid+profile+offline_access+&response_type=code&redirect_uri=https%3A%2F%2Flibsys.ciostage.accenture.com&state=7f066c14-0fb2-4eb2-8c26-0fc0b07b57da&nonce=38a2698d-aeeb-4c9f-8831-1a461adf4804&prompt=select_account&client_id=12fcce64-727f-48ad-9a07-2dacc0b1736b&response_mode=query
+https://login.microsoftonline.com/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?scope=openid+profile+offline_access+&response_type=code&redirect_uri=https%3A%2F%2Flibsys.ciostage.accenture.com&state=e964ed83-ed67-475e-8bb1-a33953aa0ade&nonce=636b5f07-6985-48ba-9c06-0e0541912b2e&prompt=select_account&client_id=12fcce64-727f-48ad-9a07-2dacc0b1736b&response_mode=query
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

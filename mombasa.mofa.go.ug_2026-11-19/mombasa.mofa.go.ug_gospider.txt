@@ -1,0 +1,126 @@
+https://mombasa.mofa.go.ug/
+https://mombasa.mofa.go.ug/core/*.css$
+https://mombasa.mofa.go.ug/core/*.css?
+https://mombasa.mofa.go.ug/core/*.js$
+https://mombasa.mofa.go.ug/core/*.js?
+https://mombasa.mofa.go.ug/core/*.gif
+https://mombasa.mofa.go.ug/core/*.jpg
+https://mombasa.mofa.go.ug/core/*.jpeg
+https://mombasa.mofa.go.ug/core/*.png
+https://mombasa.mofa.go.ug/core/*.svg
+https://mombasa.mofa.go.ug/profiles/*.css$
+https://mombasa.mofa.go.ug/profiles/*.css?
+https://mombasa.mofa.go.ug/profiles/*.js$
+https://mombasa.mofa.go.ug/profiles/*.js?
+https://mombasa.mofa.go.ug/profiles/*.gif
+https://mombasa.mofa.go.ug/profiles/*.jpg
+https://mombasa.mofa.go.ug/profiles/*.jpeg
+https://mombasa.mofa.go.ug/profiles/*.png
+https://mombasa.mofa.go.ug/profiles/*.svg
+https://mombasa.mofa.go.ug/core/
+https://mombasa.mofa.go.ug/profiles/
+https://mombasa.mofa.go.ug/README.md
+https://mombasa.mofa.go.ug/composer/Metapackage/README.txt
+https://mombasa.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://mombasa.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://mombasa.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://mombasa.mofa.go.ug/composer/Template/README.txt
+https://mombasa.mofa.go.ug/modules/README.txt
+https://mombasa.mofa.go.ug/sites/README.txt
+https://mombasa.mofa.go.ug/themes/README.txt
+https://mombasa.mofa.go.ug/web.config
+https://mombasa.mofa.go.ug/admin/
+https://mombasa.mofa.go.ug/comment/reply/
+https://mombasa.mofa.go.ug/filter/tips
+https://mombasa.mofa.go.ug/node/add/
+https://mombasa.mofa.go.ug/search/
+https://mombasa.mofa.go.ug/user/register
+https://mombasa.mofa.go.ug/user/password
+https://mombasa.mofa.go.ug/user/login
+https://mombasa.mofa.go.ug/user/logout
+https://mombasa.mofa.go.ug/media/oembed
+https://mombasa.mofa.go.ug/*/media/oembed
+https://mombasa.mofa.go.ug/index.php/admin/
+https://mombasa.mofa.go.ug/index.php/comment/reply/
+https://mombasa.mofa.go.ug/index.php/filter/tips
+https://mombasa.mofa.go.ug/index.php/node/add/
+https://mombasa.mofa.go.ug/index.php/search/
+https://mombasa.mofa.go.ug/index.php/user/password
+https://mombasa.mofa.go.ug/index.php/user/register
+https://mombasa.mofa.go.ug/index.php/user/login
+https://mombasa.mofa.go.ug/index.php/user/logout
+https://mombasa.mofa.go.ug/index.php/media/oembed
+https://mombasa.mofa.go.ug/index.php/*/media/oembed
+https://mombasa.mofa.go.ug
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+https://mombasa.mofa.go.ug/index.php/
+https://mombasa.mofa.go.ug/service/geography
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.2.9
+https://mombasa.mofa.go.ug/contact-us
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.2.9
+https://mombasa.mofa.go.ug/node/134
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.2.9
+https://mombasa.mofa.go.ug/article/5th-uganda-kenya-coast-tourism-and-innovation-summit-2026-launched-mombasa
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.2.9
+https://mombasa.mofa.go.ug/basic-page/about-consulate
+[url] - [code-200] - https://mombasa.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.2.9
+https://mombasa.mofa.go.ug/search/node
+https://mombasa.mofa.go.ug/photo-gallery
+https://mombasa.mofa.go.ug/political-leadership
+https://mombasa.mofa.go.ug/basic-page/message-consul-general
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.2.9
+https://mombasa.mofa.go.ug/article/5th-uganda-kenya-coast-tourism-fam-trip-kicks-over-70-delegates
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.2.9
+https://mombasa.mofa.go.ug/basic-page/consulate-holidays
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.2.9
+https://mombasa.mofa.go.ug/mofa
+https://mombasa.mofa.go.ug/news-and-updates
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/core/misc/drupal.js?v=10.2.9
+https://mombasa.mofa.go.ug/node/1
+[url] - [code-200] - https://mombasa.mofa.go.ug/core/misc/drupal.init.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.2.9
+https://mombasa.mofa.go.ug/node/155
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.2.9
+https://mombasa.mofa.go.ug/article/uganda-welcomes-kenyan-tour-operators-and-influencers-mombasa-tourism-familiarization-trip
+[url] - [code-200] - https://mombasa.mofa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.2.9
+https://mombasa.mofa.go.ug/article/uganda-kenya-coast-tourism-and-innovation-summit-shifts-promotion-policy-action-targets
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+https://mombasa.mofa.go.ug/index.php/search/node
+https://mombasa.mofa.go.ug/blogs-grid
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+https://mombasa.mofa.go.ug/article/uganda-consulate-mombasa-joins-rotary-cancer-run-support-fight-against-cancer
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/extlink/js/extlink.js?v=10.2.9
+https://mombasa.mofa.go.ug/publications/mofa-newsletter-volume-18
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+https://mombasa.mofa.go.ug/publications/mofa-news-letter-volume-20
+[url] - [code-200] - https://mombasa.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+[url] - [code-200] - https://mombasa.mofa.go.ug/core/assets/vendor/jquery/jquery.js?v=3.7.1
+[url] - [code-200] - https://platform.twitter.com/widgets.js
+[url] - [code-200] - https://connect.facebook.net/en_IN/sdk.js#xfbml=1&version=v2.5

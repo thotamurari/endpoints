@@ -1,0 +1,65 @@
+https://app.fastmail.com/$
+https://app.fastmail.com/login/$
+https://app.fastmail.com/signup/$
+https://app.fastmail.com/recover/$
+https://app.fastmail.com/sievetester/$
+https://app.fastmail.com/
+https://app.fastmail.com
+[url] - [code-200] - https://app.fastmail.com/static/jmapui/45add8716a-43a3c342f97f8fea/bootstrap/bootstrap.js
+https://app.fastmail.com/static/jmapui/45add8716a-43a3c342f97f8fea/app.webmanifest
+
+[url] - [code-200] - https://app.fastmail.com/locale/da.js
+[url] - [code-200] - https://app.fastmail.com/locale/en.js
+[url] - [code-200] - https://app.fastmail.com/locale/cs.js
+[url] - [code-200] - https://app.fastmail.com/locale/de.js
+[url] - [code-200] - https://app.fastmail.com/mail/rules/rulesinmail.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/hu.json
+[url] - [code-200] - https://app.fastmail.com/settings/aliases/settings-aliases.js
+[url] - [code-200] - https://app.fastmail.com/settings/calendarGroups/settings-calendarGroups.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/uk.json
+[url] - [code-200] - https://app.fastmail.com/locale/fi.js
+https://app.fastmail.com/static/jmapui
+[url] - [code-200] - https://app.fastmail.com/mail/conversation/message/MessageView.js
+[url] - [code-200] - https://app.fastmail.com/locale/fr.js
+[url] - [code-200] - https://app.fastmail.com/signup/signup.js
+[url] - [code-200] - https://app.fastmail.com/locale/en-gb.js
+[url] - [code-200] - https://app.fastmail.com/settings/notifications/settings-notifications.js
+[url] - [code-200] - https://app.fastmail.com/core-js/core-js.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/pt.json
+[url] - [code-200] - https://app.fastmail.com/settings/billing/settings-billing.js
+[url] - [code-200] - https://app.fastmail.com/static/jmapui/45add8716a-43a3c342f97f8fea/core-js/core-js.js
+[url] - [code-200] - https://app.fastmail.com/files/files.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/pl.json
+[url] - [code-200] - https://app.fastmail.com/modals/verify/verify.js
+[url] - [code-200] - https://app.fastmail.com/locale/zh.js
+[url] - [code-200] - https://app.fastmail.com/shell/newMailNotifications.js
+[url] - [code-200] - https://app.fastmail.com/modals/electron/moveapp.js
+[url] - [code-200] - https://app.fastmail.com/modals/about/about.js
+[url] - [code-200] - https://app.fastmail.com/locale/zh-tw.js
+[url] - [code-200] - https://app.fastmail.com/locale/pt-br.js
+[url] - [code-200] - https://app.fastmail.com/modals/sudo/sudo.js
+[url] - [code-200] - https://app.fastmail.com/data/timezones.js
+[url] - [code-200] - https://app.fastmail.com/locale/ru.js
+[url] - [code-200] - https://app.fastmail.com/modals/contactcard/contactcard.js
+[url] - [code-200] - https://app.fastmail.com/mail/contextualsidebar/people/contextualsenders.js
+[url] - [code-200] - https://app.fastmail.com/accountarchive/accountarchive.js
+[url] - [code-200] - https://app.fastmail.com/settings/vacation/settings-vacation.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/en.json
+[url] - [code-200] - https://app.fastmail.com/modals/dogfood/dogfood.js
+[url] - [code-200] - https://app.fastmail.com/utils/zxcvbn.js
+[url] - [code-200] - https://app.fastmail.com/settings/retention/settings-retention.js
+[url] - [code-200] - https://app.fastmail.com/mail/contextualsidebar/people/contextualrecipients.js
+[url] - [code-200] - https://app.fastmail.com/settings/settings.js
+[url] - [code-200] - https://app.fastmail.com/settings/policies/settings-policies.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/ru.json
+[url] - [code-200] - https://app.fastmail.com/emojidata/en-gb.json
+[url] - [code-200] - https://app.fastmail.com/settings/filters/settings-filters.js
+[url] - [code-200] - https://app.fastmail.com/emojidata/nl.json
+[url] - [code-200] - https://app.fastmail.com/emojidata/fr.json
+[url] - [code-200] - https://app.fastmail.com/emojidata/de.json
+https://app.fastmail.com/login/
+[url] - [code-200] - https://app.fastmail.com/emojidata/zh.json
+[url] - [code-200] - https://app.fastmail.com/settings/teamSettings/settings-teamSettings.js
+[url] - [code-200] - https://app.fastmail.com/main.js
+[url] - [code-200] - https://app.fastmail.com/mail/searchbuilder/searchbuilder.js
+https://app.fastmail.com/signup/

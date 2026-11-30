@@ -1,0 +1,17 @@
+https://forum.cake.com
+https://forum.cake.com/
+https://forum.cake.com/admin/
+https://forum.cake.com/auth/
+https://forum.cake.com/assets/js/browser-update*.js
+https://forum.cake.com/email/
+https://forum.cake.com/session
+https://forum.cake.com/user-api-key
+https://forum.cake.com/*?api_key*
+https://forum.cake.com/*?*api_key*
+https://forum.cake.com/badges
+https://forum.cake.com/my
+https://forum.cake.com/search
+https://forum.cake.com/tag/*/l
+https://forum.cake.com/g
+https://forum.cake.com/t/*/*.rss
+https://forum.cake.com/c/*.rss

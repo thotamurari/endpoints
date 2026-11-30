@@ -1,0 +1,63 @@
+https://cloudsquare.atlassian.net/
+https://cloudsquare.atlassian.net/wiki/
+https://cloudsquare.atlassian.net/sr/
+https://cloudsquare.atlassian.net/si/
+https://cloudsquare.atlassian.net/charts
+https://cloudsquare.atlassian.net/secure/ConfigureReport.jspa
+https://cloudsquare.atlassian.net/secure/ConfigureReport!default.jspa
+https://cloudsquare.atlassian.net/secure/admin/
+https://cloudsquare.atlassian.net/l/cx/
+https://cloudsquare.atlassian.net/login
+https://cloudsquare.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcloudsquare.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe0db5e70-faae-4486-9040-b87bbf626ea4%26continue%3Dhttps%253A%252F%252Fcloudsquare.atlassian.net%252F&application=jira&orgId=0adadb27-350a-4710-adb5-3c4b644e7cd0
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe0db5e70-faae-4486-9040-b87bbf626ea4%26continue%3Dhttps%253A%252F%252Fcloudsquare.atlassian.net&application=jira&orgId=0adadb27-350a-4710-adb5-3c4b644e7cd0
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe0db5e70-faae-4486-9040-b87bbf626ea4%26continue%3Dhttps%253A%252F%252Fcloudsquare.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=0adadb27-350a-4710-adb5-3c4b644e7cd0
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors.6247cd83.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.runtime.05a95988.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors~editor_icon.dc4ac234.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors~editor_atlaskit_md.b5f7d0f6.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/SpaceTargetSelect.f73f9c02.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/PageLayout.bee3571c.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.d67bfbe9.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors~editor_atlaskit_lg.1e3935dd.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/NativeCollabComponent.d0e2339f.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/PageLayout.runtime.82a371ed.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/stable_vendors.425c2d51.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.b307beaa.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.runtime.bf6546aa.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.a5213dc8.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/blockSubscription.runtime.3182adf7.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/get-custom-theme-styles.00d9caa8.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.e52914e2.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors~editor_atlaskit_sm.2cfcbc36.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/EditorByLineArea.0f10d0fd.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/simpleHasher.runtime.2fe19099.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.00d20609.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/default-schema.7e022505.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.24ad5291.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/activity-tab.2acf78be.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/RelatedLinksModal.runtime.9e13ef66.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.5f7e120a.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.runtime.6e1b4241.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.f9c74ba1.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/ssr-scripts-before.e7632f03.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.69f21ebd.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/modal.runtime.7924f6e5.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.8aa21110.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.c603b9c0.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/esm.a6f84f81.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/CommentEditor.bbe610c0.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/ssr-scripts-after.f318a9d0.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/UpdateComposer.c104b13f.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/manual-triggers-modal.45b1818c.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.fe4ad8c0.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.3ae39583.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/ListenByline.00b3c67f.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/component-lazy.f6e335fc.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/CommentEditor.a34faf1e.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GlobalComponents.36271aad.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/vendors~editor_icon.c4fccc97.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.901ddf6d.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/BannerContainer.d0ba5ea9.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/EngagementInlineDialogWrapper.1cdc60b4.js

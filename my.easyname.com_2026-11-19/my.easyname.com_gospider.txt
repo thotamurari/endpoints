@@ -1,0 +1,38 @@
+https://my.easyname.com/
+https://my.easyname.com/de/anmelden
+https://my.easyname.com/en/login
+https://my.easyname.com/es/login
+https://my.easyname.com/it/login
+https://my.easyname.com/fr/login
+https://my.easyname.com/sk/prihlasenie
+https://my.easyname.com/de/passwort-verloren
+https://my.easyname.com/en/lostpassword
+https://my.easyname.com/es/lostpassword
+https://my.easyname.com/it/password-dimenticata
+https://my.easyname.com/fr/lostpassword
+https://my.easyname.com/sk/zabudnute-heslo
+https://my.easyname.com/de/registrieren
+https://my.easyname.com/en/register
+https://my.easyname.com/es/registro
+https://my.easyname.com/it/registrazione
+https://my.easyname.com/fr/enregistrer
+https://my.easyname.com/sk/registrovat
+https://my.easyname.com/de/anmelden?registration=modal
+https://my.easyname.com/es/login?registration=modal
+https://my.easyname.com/sk/prihlasenie?registration=modal
+https://my.easyname.com/en/login?registration=modal
+https://my.easyname.com/it/login?registration=modal
+https://my.easyname.com/fr/login?registration=modal
+[url] - [code-200] - https://static.easyname.com/js/webpack/common.min.js?t=1788507464
+https://my.easyname.com/en/authentication-api/countries-list
+[url] - [code-200] - https://static.easyname.com/js-legacy/bootstrap.js?t=1794835235
+[url] - [code-200] - https://static.easyname.com/js/react/auth/runtime-main.js?t=1794839626
+[url] - [code-200] - https://static.easyname.com/js/bundles/controlpanel_bundle.min.js?t=1788507449
+[url] - [code-200] - https://static.easyname.com/js/webpack/controlpanel.min.js?t=1788507464
+[url] - [code-200] - https://static.easyname.com/vendor/raven-js/dist/raven.min.js?t=1559654692
+[url] - [code-200] - https://static.easyname.com/vendor/raven-js/dist/raven.js?t=1559654692
+[url] - [code-200] - https://static.easyname.com/vendor/jquery/jquery.js?t=1369950545
+[url] - [code-200] - https://static.easyname.com/vendor/jquery-ui/ui/minified/jquery-ui.min.js?t=1377014902
+[url] - [code-200] - https://static.easyname.com/js/webpack/vendors.min.js?t=1788507464
+[url] - [code-200] - https://static.easyname.com/vendor/jquery/jquery.min.js?t=1369950545
+[url] - [code-200] - https://static.easyname.com/js/react/auth/main.chunk.js?t=1788507731

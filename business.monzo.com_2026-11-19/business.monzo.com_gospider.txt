@@ -1,0 +1,22 @@
+https://business.monzo.com/*
+https://business.monzo.com
+https://business.monzo.com/
+https://business.monzo.com/manifest.json
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/32721-f14272c17a61ea3d.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://internal-api.monzo.com/static/util.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/46353-73a05a31bbdf7a1d.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/iUa91no9pRvAYCr8_0K7x/_buildManifest.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/32819-0c514170dcdf1d3c.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/35967-9ed0374f952639b2.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/pages/index-8ad4c3d275cd3f86.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/81869-8e5284e893eacd70.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/iUa91no9pRvAYCr8_0K7x/_ssgManifest.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/11191-f637a9d760ce97e2.js
+https://business.monzo.com/api/copy/bundle?v=d148743d5990&locale=en
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/framework-909386da93a5aefa.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/54505-e490af9630ae470f.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/webpack-d9095d63569869ea.js
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/main-60946552f9149b51.js
+https://business.monzo.com/api/copy/bundle?v=d148743d5990&locale=en-GB
+[url] - [code-200] - https://static-assets.monzo.com/web-banking/70a8b9beab33c19c687150b02edb1d684a2d247e/_next/static/chunks/pages/_app-9c4baea723aa2c56.js

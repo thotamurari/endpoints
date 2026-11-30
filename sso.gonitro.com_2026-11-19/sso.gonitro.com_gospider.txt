@@ -1,0 +1,11 @@
+https://sso.gonitro.com
+https://sso.gonitro.com/$
+https://sso.gonitro.com/login$
+https://sso.gonitro.com/signup$
+https://sso.gonitro.com/
+https://sso.gonitro.com/signup?*
+https://sso.gonitro.com/login?*
+https://sso.gonitro.com/login
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/enterprise.js?render=6Le08kopAAAAAP4DTteupjJDTAvgnvts-nU7L2Qe
+[url] - [code-200] - https://sso.gonitro.com/assets/js/03dcfa357c621fc9b63b0d0b7c89b5f0-main.min.js
+

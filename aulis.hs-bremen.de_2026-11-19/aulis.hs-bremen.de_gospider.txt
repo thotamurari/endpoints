@@ -1,0 +1,77 @@
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilrepositorygui&reloadpublic=1&cmd=&ref_id=1
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Core/dist/core.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/JavaScript/js/Basic.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/jquery-migrate/dist/jquery-migrate.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/MainControls/system_info.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Input/Field/file.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/bootstrap/dist/js/bootstrap.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Input/Field/input.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Image/dist/image.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/COPage/PC/InteractiveImage/js/presentation/src/presentation.js
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/MainControls/dist/footer.min.js?version=9_24
+https://aulis.hs-bremen.de/login.php?client_id=hsbremen&cmd=force_login&lang=de
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/UIComponent/Explorer2/js/Explorer2.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Repository/js/repository.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/maphilight/jquery.maphilight.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Counter/dist/counter.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Dashboard/Block/js/modal-confirmation.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Input/Field/dynamic_inputs_renderer.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Button/button.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Input/Field/tagInput.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilaccessibilitycontrolconceptgui
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Tagging/js/ilTagging.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/UIComponent/Overlay/js/ilOverlay.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/MainControls/dist/mainbar.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/GlobalScreen/Client/dist/GS.js?version=9_24
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML,Safe&version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Link/js/ilExtLink.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/jquery-migrate/dist/jquery-migrate.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Page/stdpage.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/COPage/js/ilCOPageQuestionHandler.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/yui2/build/yahoo-dom-event/yahoo-dom-event.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/yui2/build/connection/connection-min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/@yaireo/tagify/dist/tagify.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Accordion/js/accordion.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Container/js/Container.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Search/js/SearchMainMenu.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/linkifyjs/dist/linkify.js?version=9_24
+
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/moment/min/moment-with-locales.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Toast/toast.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/linkify-jquery/dist/linkify-jquery.min.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilrepositorygui&reloadpublic=1&cmd=&ref_id=1&lang=en
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Input/Field/groups.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/mediaelement/build/renderers/vimeo.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/mediaelement/build/renderers/vimeo.min.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilrepositorygui&ref_id=1
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/owl.carousel/dist/owl.carousel.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilrepositorygui&reloadpublic=1&cmd=&ref_id=1&lang=de
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/MainControls/dist/maincontrols.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/linkify-jquery/dist/linkify-jquery.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Modal/modal.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/Notes/js/ilNotes.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/bootstrap/dist/js/bootstrap.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/UIComponent/Modal/js/Modal.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/COPage/js/ilCOPagePres.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/linkifyjs/dist/linkify.min.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilstartupgui&cmd=showLegalDocuments&id=tos
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/eonasdan-bootstrap-datetimepicker/build/js/bootstrap-datetimepicker.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/jquery/dist/jquery.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/src/UI/templates/js/Input/Field/dist/input.factory.min.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/maphilight/jquery.maphilight.min.js?version=9_24
+[url] - [code-200] - https://cdn.eye-able.com/configs/aulis.hs-bremen.de.js
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/mediaelement/build/mediaelement-and-player.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilsharedresourcegui&cmdNode=11g:qx&cmdClass=ilObjPortfolioGUI&cmd=preview&prt_id=2500598&user_page=60813
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/yui2/build/container/container_core-min.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilstartupgui&cmd=showLegalDocuments&id=dpro
+[url] - [code-200] - https://cdn.eye-able.com/public/js/eyeAble.js
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/jstree/dist/jstree.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/mediaelement/build/mediaelement-and-player.min.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilsharedresourcegui&cmdNode=11g:qx&cmdClass=ilObjPortfolioGUI&cmd=preview&prt_id=2910625
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilsharedresourcegui&cmdNode=11g:qx&cmdClass=ilObjPortfolioGUI&cmd=preview&prt_id=2515593&user_page=60860
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/dropzone/dist/dropzone.js?version=9_24
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilsharedresourcegui&cmdNode=11g:qx&cmdClass=ilObjPortfolioGUI&cmd=preview&prt_id=2500716&user_page=60819
+https://aulis.hs-bremen.de/ilias.php?baseClass=ilImprintGUI
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/moment/min/moment-with-locales.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/node_modules/jquery-ui-dist/jquery-ui.js?version=9_24
+[url] - [code-200] - https://aulis.hs-bremen.de/Services/COPage/PC/InteractiveImage/js/common/src/util.js

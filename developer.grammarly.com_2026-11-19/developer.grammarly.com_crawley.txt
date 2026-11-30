@@ -1,0 +1,143 @@
+https://developer.grammarly.com/assets/style.B1jUTpho.css
+https://developer.grammarly.com/vp-icons.css
+https://developer.grammarly.com/assets/chunks/metadata.5e9a5535.js
+https://developer.grammarly.com/assets/app.DR5HmfXk.js
+https://developer.grammarly.com/assets/inter-roman-latin.Di8DUHzh.woff2
+https://developer.grammarly.com/assets/chunks/theme.BI45hMj-.js
+https://developer.grammarly.com/assets/chunks/framework.BxqxAQZk.js
+https://developer.grammarly.com/assets/index.md.Cp0qtJgg.lean.js
+https://developer.grammarly.com/favicon.png
+https://developer.grammarly.com/
+https://developer.grammarly.com/logo.svg
+https://www.grammarly.com/business/enterprise
+https://developer.grammarly.com/oauth-credentials.html
+https://developer.grammarly.com/your-first-api-request.html
+https://developer.grammarly.com/analytics-api.html
+https://developer.grammarly.com/license-management-api.html
+https://developer.grammarly.com/writing-score-api.html
+https://developer.grammarly.com/ai-detection-api.html
+https://developer.grammarly.com/plagiarism-detection-api.html
+https://developer.grammarly.com/banner.svg
+https://www.grammarly.com/desktop
+https://www.grammarly.com/desktop/windows
+https://www.grammarly.com/desktop/mac
+https://www.grammarly.com/browser
+https://www.grammarly.com/browser/chrome
+https://www.grammarly.com/browser/safari
+https://www.grammarly.com/browser/firefox
+https://www.grammarly.com/browser/edge
+https://www.grammarly.com/office-addin
+https://www.grammarly.com/google-docs
+https://www.grammarly.com/mobile
+https://www.grammarly.com/mobile/iphone
+https://www.grammarly.com/mobile/ipad
+https://www.grammarly.com/mobile/android
+https://www.grammarly.com/plans
+https://www.grammarly.com/pro
+https://www.grammarly.com/business
+https://www.grammarly.com/edu
+https://www.grammarly.com/ai
+https://www.grammarly.com/ai-writing-assistant
+https://www.grammarly.com/blog/
+https://www.grammarly.com/blog/engineering/
+https://www.grammarly.com/blog/category/education/
+https://www.grammarly.com/business/learn
+https://www.grammarly.com/grammar-check
+https://www.grammarly.com/plagiarism-checker
+https://www.grammarly.com/ai-detector
+https://www.grammarly.com/citations
+https://www.grammarly.com/essay-checker
+https://www.grammarly.com/paraphrasing-tool
+https://www.grammarly.com/ai-writing-tools
+https://www.grammarly.com/tone
+https://www.grammarly.com/business/styleguide
+https://www.grammarly.com/business/snippets
+https://www.grammarly.com/business/analytics
+https://www.grammarly.com/business/brand-tones
+https://www.grammarly.com/about
+https://www.grammarly.com/stand-with-ukraine
+https://www.grammarly.com/responsible-ai
+https://www.grammarly.com/jobs
+https://www.grammarly.com/press
+https://www.grammarly.com/affiliates
+https://www.grammarly.com/partners
+https://www.grammarly.com/trust
+https://www.grammarly.com/privacy-policy
+https://www.grammarly.com/terms
+https://www.grammarly.com/terms/customer-business-agreement
+https://www.grammarly.com/security
+https://www.grammarly.com/accessibility-statement
+https://support.grammarly.com/
+https://www.grammarly.com/contact
+https://www.facebook.com/grammarly
+https://developer.grammarly.com/images/facebook.svg
+https://www.instagram.com/grammarly/
+https://developer.grammarly.com/images/instagram.svg
+https://twitter.com/grammarly
+https://developer.grammarly.com/images/x.svg
+https://www.linkedin.com/company/grammarly
+https://developer.grammarly.com/images/linkedin.svg
+https://developer.grammarly.com/assets/ai-detection-api.md.LTD67A8l.lean.js
+https://support.grammarly.com/hc/en-us/articles/28936304999949-How-to-use-Grammarly-s-AI-detection
+https://api.grammarly.com/ecosystem/api/v1/ai-detection
+https://developer.grammarly.com/assets/oauth-credentials.md.Dxtj29hj.lean.js
+{\"lang\":\"en-US\",\"dir\":\"ltr\",\"title\":\"API Documentation\",\"description\":\"Grammarly API documentation\",\"base\":\"/\",\"head\":[],\"router\":{\"prefetchLinks\":true},\"appearance\":false,\"themeConfig\":{\"logo\":\"/logo.svg\",\"nav\":[{\"text\":\"Grammarly Enterprise\",\"link\":\"https://www.grammarly.com/business/enterprise\"}],\"search\":{\"provider\":\"local\"},\"sidebar\":{\"/\":[{\"text\":\"Getting started\",\"items\":[{\"text\":\"Introduction\",\"link\":\"/\"},{\"text\":\"OAuth 2.0 credentials\",\"link\":\"/oauth-credentials\"},{\"text\":\"Your first API request\",\"link\":\"/your-first-api-request\"}]},{\"text\":\"API Reference\",\"items\":[{\"text\":\"Analytics API\",\"link\":\"/analytics-api\"},{\"text\":\"License Management API\",\"link\":\"/license-management-api\"},{\"text\":\"Writing Score API\",\"link\":\"/writing-score-api\"},{\"text\":\"AI Detection API (Beta)\",\"link\":\"/ai-detection-api\"},{\"text\":\"Plagiarism Detection API (Beta)\",\"link\":\"/plagiarism-detection-api\"}]}]}},\"locales\":{},\"scrollOffset\":134,\"cleanUrls\":false}
+https://developer.grammarly.com/assets/plagiarism-detection-api.md.C0zg09A-.lean.js
+https://api.grammarly.com/ecosystem/api/v1/plagiarism
+https://developer.grammarly.com/assets/writing-score-api.md.BVGDw_ka.lean.js
+https://api.grammarly.com/ecosystem/api/v2/scores
+https://developer.grammarly.com/assets/license-management-api.md.DRQMFtVb.lean.js
+https://developer.grammarly.com/assets/your-first-api-request.md.CFc4KHzZ.lean.js
+https://www.grammarly.com/contact/sales
+https://account.grammarly.com/admin/home
+https://account.grammarly.com/admin/api_tokens_v2
+https://api.grammarly.com/ecosystem/api/v2/scores/%5C
+https://developer.grammarly.com/assets/inter-roman-cyrillic-ext.BBPuwvHQ.woff2
+https://developer.grammarly.com/assets/inter-roman-cyrillic.C5lxZ8CY.woff2
+https://developer.grammarly.com/assets/inter-roman-greek-ext.CqjqNYQ-.woff2
+https://developer.grammarly.com/assets/inter-roman-greek.BBVDIX6e.woff2
+https://developer.grammarly.com/assets/inter-roman-vietnamese.BjW4sHH5.woff2
+https://developer.grammarly.com/assets/inter-roman-latin-ext.4ZJIpNVo.woff2
+https://developer.grammarly.com/assets/inter-italic-cyrillic-ext.r48I6akx.woff2
+https://developer.grammarly.com/assets/inter-italic-cyrillic.By2_1cv3.woff2
+https://developer.grammarly.com/assets/inter-italic-greek-ext.1u6EdAuj.woff2
+https://developer.grammarly.com/assets/inter-italic-greek.DJ8dCoTZ.woff2
+https://developer.grammarly.com/assets/inter-italic-vietnamese.BSbpV94h.woff2
+https://developer.grammarly.com/assets/inter-italic-latin-ext.CN1xVJS-.woff2
+https://developer.grammarly.com/assets/inter-italic-latin.C2AdPX0b.woff2
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M21 6H3M15 12H3M17 18H3'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14M12 5l7 7-7 7'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7'/%3E%3Cpath d='M18.375 2.625a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4Z'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14M12 5v14'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='1'/%3E%3Ccircle cx='19' cy='12' r='1'/%3E%3Ccircle cx='5' cy='12' r='1'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Crect width='7' height='7' x='3' y='3' rx='1'/%3E%3Crect width='7' height='7' x='3' y='14' rx='1'/%3E%3Cpath d='M14 4h7M14 9h7M14 15h7M14 20h7'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M20 5H9l-7 7 7 7h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2ZM18 9l-6 6M12 9l6 6'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='m9 10-5 5 5 5'/%3E%3Cpath d='M20 4v7a4 4 0 0 1-4 4H4'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='rgba(128,128,128,1)' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Crect width='8' height='4' x='8' y='2' rx='1' ry='1'/%3E%3Cpath d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='rgba(128,128,128,1)' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Crect width='8' height='4' x='8' y='2' rx='1' ry='1'/%3E%3Cpath d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/%3E%3Cpath d='m9 14 2 2 4-4'/%3E%3C/svg%3E
+data:image/svg+xml, %3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' %3E%3Cpath d='M0 0h24v24H0V0z' fill='none' /%3E%3Cpath d='M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5H9z' /%3E%3C/svg%3E
+https://developer.grammarly.com/assets/analytics-api.md.IqUZgkwk.lean.js
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' stroke-width='1.6' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' d='m14.386 14.386 4.088 4.088-4.088-4.088A7.533 7.533 0 1 1 3.733 3.733a7.533 7.533 0 0 1 10.653 10.653z'/%3E%3C/svg%3E
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-regular.woff2
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-regular.woff
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-medium.woff2
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-medium.woff
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-semibold.woff2
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-semibold.woff
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-bold.woff2
+https://static-web.grammarly.com/shared/fonts/product/v1/inter-bold.woff
+https://static-web.grammarly.com/shared/fonts/product/v1/matter-semibold.woff2
+https://static-web.grammarly.com/shared/fonts/product/v1/matter-semibold.woff
+https://static-web.grammarly.com/shared/fonts/product/v1/matter-bold.woff2
+https://static-web.grammarly.com/shared/fonts/product/v1/matter-bold.woff
+https://developer.grammarly.com/search.svg
+https://developer.grammarly.com/arrow-up.svg
+https://developer.grammarly.com/arrow-down.svg
+https://developer.grammarly.com/enter.svg
+<h1 id="oauth-2-0-credentials" tabindex="-1"><strong>OAuth 2.0 credentials</strong> <a class="header-anchor" href="#oauth-2-0-credentials" aria-label="Permalink to &quot;**OAuth 2.0 credentials**&quot;">​</a></h1><h2 id="prerequisites" tabindex="-1">Prerequisites <a class="header-anchor" href="#prerequisites" aria-label="Permalink to &quot;Prerequisites&quot;">​</a></h2><p><strong>Who has access:</strong> Admins with Grammarly Enterprise and Grammarly for Education institution-wide licenses.</p><p>Not a customer yet? <a href="https://www.grammarly.com/contact/sales" target="_blank" rel="noreferrer">Contact sales</a>.</p><h2 id="receive-oauth-2-0-credentials" tabindex="-1">Receive OAuth 2.0 credentials <a class="header-anchor" href="#receive-oauth-2-0-credentials" aria-label="Permalink to &quot;Receive OAuth 2.0 credentials&quot;">​</a></h2><p>Grammarly API uses OAuth 2.0 protocol for secure integration with third-party applications.</p><p>To receive OAuth credentials for your application, follow these steps:</p><ul><li>Go to your <a href="https://account.grammarly.com/admin/home" target="_blank" rel="noreferrer"><strong>Admin panel</strong></a>.</li><li>Open the <strong>Organization</strong> tab and choose <a href="https://account.grammarly.com/admin/api_tokens_v2" target="_blank" rel="noreferrer"><strong>OAuth 2.0 credentials</strong></a> in the <strong>Configurations</strong> section.</li><li>On the next page, click <strong>Add credential</strong> in the upper-right corner.</li><li>In the window that appears, enter a name and check the box next to the API you will use.</li><li>Click <strong>Create</strong>.</li><li>Next, click <strong>Copy to clipboard</strong> to save your <strong>Client ID</strong> and <strong>Secret</strong>.</li></ul><h2 id="overview-of-oauth-scopes" tabindex="-1">Overview of OAuth scopes <a class="header-anchor" href="#overview-of-oauth-scopes" aria-label="Permalink to &quot;Overview of OAuth scopes&quot;">​</a></h2><p>Grammarly’s OAuth credentials can be assigned OAuth scopes, which are features that define the specific permissions granted to an OAuth client when accessing the Grammarly API. OAuth scopes limit access to only necessary resources, enhancing security by minimizing granted permissions.</p><p>Each OAuth client can be assigned the following scopes:</p><table tabindex="0"><thead><tr><th>Scope</th><th>Description</th></tr></thead><tbody><tr><td><code>scores-api:read</code></td><td>Provides read-only access to the <a href="/writing-score-api.html">Writing Score API</a>, allowing applications to retrieve writing scores for submitted text. Suitable for applications that evaluate or analyze text quality, offering insights like writing clarity, engagement, and overall score.</td></tr><tr><td><code>scores-api:write</code></td><td>Provides write access to the <a href="/writing-score-api.html">Writing Score API</a>, enabling applications to submit documents for writing score evaluations. Suitable for applications that evaluate or analyze text quality, offering insights like writing clarity, engagement, and overall score.</td></tr><tr><td><code>analytics-api:read</code></td><td>Grants read-only access to the <a href="/analytics-api.html">Analytics API</a>, which provides Grammarly usage statistics for team plan members, including metrics like the number of writing sessions, the percentage of improved writing sessions, and generative AI prompt usage. This scope is commonly used by BI applications or analytical dashboards that show engagement with Grammarly.</td></tr><tr><td><code>users-api:read</code></td><td>Grants read-only access to the <a href="/license-management-api.html">License Management API</a>, allowing applications to retrieve user and invitee details such as name, email, and subscription status, and get the institution subscription summary. Suitable for applications that need to retrieve user and invitee data for display purposes or account verification.</td></tr><tr><td><code>users-api:write</code></td><td>Grants write access to the <a href="/license-management-api.html">License Management API</a>, enabling applications to update and delete user and invitee information. Suitable for applications that need to remove users or invitees from the Grammarly subscription.</td></tr></tbody></table>

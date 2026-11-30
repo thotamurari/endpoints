@@ -1,0 +1,102 @@
+https://guac.nycers.accenture.com
+[url] - [code-200] - https://guac.nycers.accenture.com/Blob.js
+[url] - [code-200] - https://guac.nycers.accenture.com/app.js?b=20261110174742
+
+[url] - [code-200] - https://guac.nycers.accenture.com/datalist-polyfill.min.js
+[url] - [code-200] - https://guac.nycers.accenture.com/1.guacamole.034c440795756d7364e1.js
+[url] - [code-200] - https://guac.nycers.accenture.com/jquery.min.js
+[url] - [code-200] - https://guac.nycers.accenture.com/guacamole-common-js/all.min.js
+[url] - [code-200] - https://guac.nycers.accenture.com/lodash.min.js
+[url] - [code-200] - https://guac.nycers.accenture.com/templates.js
+[url] - [code-200] - https://guac.nycers.accenture.com/guacamole-common-js/all.js
+[url] - [code-200] - https://guac.nycers.accenture.com/angular.min.js
+https://guac.nycers.accenture.com/api/session/ext/quickconnect/create
+[url] - [code-200] - https://guac.nycers.accenture.com/guacamole.953caaecd6054a2a7ba3.js
+https://guac.nycers.accenture.com/app/client/templates/connectionGroup.html
+https://guac.nycers.accenture.com/app/client/templates/client.html
+https://guac.nycers.accenture.com/app/client/templates/guacClient.html
+https://guac.nycers.accenture.com/app/client/templates/file.html
+https://guac.nycers.accenture.com/app/form/templates/timeField.html
+https://guac.nycers.accenture.com/app/client/templates/connection.html
+https://guac.nycers.accenture.com/app/form/templates/checkboxField.html
+https://guac.nycers.accenture.com/app/form/templates/terminalColorSchemeField.html
+https://guac.nycers.accenture.com/app/client/templates/guacFileTransferManager.html
+https://guac.nycers.accenture.com/app/client/templates/guacFileBrowser.html
+https://guac.nycers.accenture.com/app/client/templates/guacFileTransfer.html
+https://guac.nycers.accenture.com/app/form/templates/dateField.html
+https://guac.nycers.accenture.com/app/list/templates/guacPager.html
+https://guac.nycers.accenture.com/app/manage/templates/connectionGroupPermission.html
+https://guac.nycers.accenture.com/app/manage/templates/sharingProfilePermission.html
+https://guac.nycers.accenture.com/app/client/templates/guacClientPanel.html
+https://guac.nycers.accenture.com/app/form/templates/numberField.html
+https://guac.nycers.accenture.com/app/client/templates/guacViewport.html
+https://guac.nycers.accenture.com/app/form/templates/textAreaField.html
+https://guac.nycers.accenture.com/app/client/templates/guacClientNotification.html
+https://guac.nycers.accenture.com/app/manage/templates/managementButtons.html
+https://guac.nycers.accenture.com/app/client/templates/guacTiledClients.html
+https://guac.nycers.accenture.com/app/form/templates/form.html
+https://guac.nycers.accenture.com/app/manage/templates/connectionPermission.html
+https://guac.nycers.accenture.com/app/import/templates/connectionImport.html
+https://guac.nycers.accenture.com/app/form/templates/selectField.html
+https://guac.nycers.accenture.com/app/form/templates/guacInputColor.html
+https://guac.nycers.accenture.com/app/clipboard/templates/guacClipboard.html
+https://guac.nycers.accenture.com/app/form/templates/textField.html
+https://guac.nycers.accenture.com/app/client/templates/guacClientZoom.html
+https://guac.nycers.accenture.com/app/form/templates/languageField.html
+https://guac.nycers.accenture.com/app/form/templates/timeZoneField.html
+https://guac.nycers.accenture.com/app/import/templates/connectionErrors.html
+https://guac.nycers.accenture.com/app/login/templates/login.html
+https://guac.nycers.accenture.com/app/client/templates/guacTiledThumbnails.html
+https://guac.nycers.accenture.com/app/manage/templates/manageUserGroup.html
+https://guac.nycers.accenture.com/app/home/templates/connectionGroup.html
+https://guac.nycers.accenture.com/app/form/templates/passwordField.html
+https://guac.nycers.accenture.com/app/form/templates/emailField.html
+https://guac.nycers.accenture.com/app/manage/templates/manageUser.html
+https://guac.nycers.accenture.com/app/home/templates/connection.html
+https://guac.nycers.accenture.com/app/list/templates/guacUserItem.html
+https://guac.nycers.accenture.com/app/form/templates/redirectField.html
+https://guac.nycers.accenture.com/app/form/templates/usernameField.html
+https://guac.nycers.accenture.com/app/manage/templates/dataSourceTabs.html
+https://guac.nycers.accenture.com/app/textInput/templates/guacKey.html
+https://guac.nycers.accenture.com/app/client/templates/guacClientUserCount.html
+https://guac.nycers.accenture.com/app/manage/templates/identifierSetEditor.html
+https://guac.nycers.accenture.com/app/form/templates/formField.html
+https://guac.nycers.accenture.com/app/import/templates/connectionImportFileHelp.html
+https://guac.nycers.accenture.com/app/settings/templates/sharingProfile.html
+https://guac.nycers.accenture.com/app/settings/templates/settingsConnectionHistory.html
+https://guac.nycers.accenture.com/app/settings/templates/settingsUsers.html
+https://guac.nycers.accenture.com/app/manage/templates/manageSharingProfile.html
+https://guac.nycers.accenture.com/app/groupList/templates/guacGroupList.html
+https://guac.nycers.accenture.com/app/client/templates/guacThumbnail.html
+https://guac.nycers.accenture.com/app/element/templates/blank.html
+https://guac.nycers.accenture.com/app/navigation/templates/guacMenu.html
+https://guac.nycers.accenture.com/app/settings/templates/newConnectionGroup.html
+https://guac.nycers.accenture.com/app/manage/templates/locationChooserConnectionGroup.html
+https://guac.nycers.accenture.com/app/settings/templates/settings.html
+https://guac.nycers.accenture.com/app/manage/templates/locationChooser.html
+https://guac.nycers.accenture.com/app/notification/templates/guacModal.html
+https://guac.nycers.accenture.com/app/groupList/templates/guacGroupListFilter.html
+https://guac.nycers.accenture.com/app/osk/templates/guacOsk.html
+https://guac.nycers.accenture.com/app/navigation/templates/guacUserMenu.html
+https://guac.nycers.accenture.com/app/manage/templates/connectionPermissionEditor.html
+https://guac.nycers.accenture.com/app/manage/templates/manageConnection.html
+https://guac.nycers.accenture.com/app/manage/templates/systemPermissionEditor.html
+https://guac.nycers.accenture.com/app/settings/templates/newSharingProfile.html
+https://guac.nycers.accenture.com/app/textInput/templates/guacTextInput.html
+https://guac.nycers.accenture.com/app/home/templates/guacRecentConnections.html
+https://guac.nycers.accenture.com/app/notification/templates/guacNotification.html
+https://guac.nycers.accenture.com/app/player/templates/progressIndicator.html
+https://guac.nycers.accenture.com/app/home/templates/home.html
+https://guac.nycers.accenture.com/app/list/templates/guacFilter.html
+https://guac.nycers.accenture.com/app/player/templates/textView.html
+https://guac.nycers.accenture.com/app/navigation/templates/guacPageList.html
+https://guac.nycers.accenture.com/app/manage/templates/manageConnectionGroup.html
+https://guac.nycers.accenture.com/app/player/templates/player.html
+https://guac.nycers.accenture.com/app/navigation/templates/guacSectionTabs.html
+https://guac.nycers.accenture.com/app/settings/templates/connectionGroup.html
+https://guac.nycers.accenture.com/app/settings/templates/settingsConnectionHistoryPlayer.html
+https://guac.nycers.accenture.com/app/settings/templates/settingsUserGroups.html
+https://guac.nycers.accenture.com/app/player/templates/playerDisplay.html
+https://guac.nycers.accenture.com/app/settings/templates/settingsSessions.html
+https://guac.nycers.accenture.com/app/settings/templates/newConnection.html
+https://guac.nycers.accenture.com/app/settings/templates/connection.html

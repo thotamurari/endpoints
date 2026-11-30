@@ -1,0 +1,4 @@
+https://api.facepunch.com/sitemap.xml
+https://api.facepunch.com/robots.txt
+https://api.facepunch.com/
+[ HTML comment ] <!-- test :) --> in https://api.facepunch.com/

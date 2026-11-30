@@ -1,0 +1,95 @@
+https://nwo.nl/core/*.css$
+https://nwo.nl/core/*.css?
+https://nwo.nl/core/*.js$
+https://nwo.nl/core/*.js?
+https://nwo.nl/core/*.gif
+https://nwo.nl/core/*.jpg
+https://nwo.nl/core/*.jpeg
+https://nwo.nl/core/*.png
+https://nwo.nl/core/*.svg
+https://nwo.nl/profiles/*.css$
+https://nwo.nl/profiles/*.css?
+https://nwo.nl/profiles/*.js$
+https://nwo.nl/profiles/*.js?
+https://nwo.nl/profiles/*.gif
+https://nwo.nl/profiles/*.jpg
+https://nwo.nl/profiles/*.jpeg
+https://nwo.nl/profiles/*.png
+https://nwo.nl/profiles/*.svg
+https://nwo.nl/core/
+https://nwo.nl/profiles/
+https://nwo.nl/README.md
+https://nwo.nl/composer/Metapackage/README.txt
+https://nwo.nl/composer/Plugin/ProjectMessage/README.md
+https://nwo.nl/composer/Plugin/Scaffold/README.md
+https://nwo.nl/composer/Plugin/VendorHardening/README.txt
+https://nwo.nl/composer/Template/README.txt
+https://nwo.nl/modules/README.txt
+https://nwo.nl/sites/README.txt
+https://nwo.nl/themes/README.txt
+https://nwo.nl/web.config
+https://nwo.nl/admin/
+https://nwo.nl/comment/reply/
+https://nwo.nl/filter/tips
+https://nwo.nl/node/add/
+https://nwo.nl/search/
+https://nwo.nl/user/register
+https://nwo.nl/user/password
+https://nwo.nl/user/login
+https://nwo.nl/user/logout
+https://nwo.nl/media/oembed
+https://nwo.nl/*/media/oembed
+https://nwo.nl/index.php/admin/
+https://nwo.nl/index.php/comment/reply/
+https://nwo.nl/index.php/filter/tips
+https://nwo.nl/index.php/node/add/
+https://nwo.nl/index.php/search/
+https://nwo.nl/index.php/user/password
+https://nwo.nl/index.php/user/register
+https://nwo.nl/index.php/user/login
+https://nwo.nl/index.php/user/logout
+https://nwo.nl/index.php/media/oembed
+https://nwo.nl/index.php/*/media/oembed
+https://nwo.nl/search
+https://nwo.nl/zoeken
+https://nwo.nl/zoeken/
+https://nwo.nl/en/search
+https://nwo.nl/en/search/
+https://www.nwo.nl/
+https://www.nwo.nl/filter/tips
+https://www.nwo.nl/en
+[url] - [code-200] - https://www.nwo.nl/modules/contrib/google_tag/js/gtm.js?toc7uc
+
+https://mailing.nwo.nl/x/plugin/?pName=subscribe&MIDRID=S7Y1AgAA82&pLang=nl&Z=-1191
+https://www.nwo.nl/bijeenkomsten/collaboratieve-workshops-systeemperspectief-op-materialen-voor-strategische-autonomie-in-de-energietransitie
+https://www.nwo.nl/diversiteit-en-inclusie
+[url] - [code-200] - https://www.nwo.nl/sites/nwo/files/js/js_857ZstUTYfvGqmHGw8wf50y_PiVRSDnfNCyLzan36mQ.js?scope=header&delta=5&language=nl&theme=nwo&include=eJx1keFuwyAMhF-IjEdChrjEjYsRdpTt7ccSqqWr9gMd9510nETcA2wmSR6V0TAwRGT1kBKqUmR8iV3cQxJZCTVkg-z_eDeMH3rX5vDTmMrq57ZV4I9hXRbJvf2nJNvDlV0ClLRI86ccJIKij5uZFEpS9Bdmlgg83S9Id6rYpoXywv3YpEwznkXPXbaT2WBV6lZ9WjCtUwKGB9nXETSEWSvCis33ZkpvtG-5UX7Dl_uRKUJLi-_lHNTANg03SGjXEIv1d48xDO05YYSnBJVmVLIbFiq9_Ir_h38Dbx68yA
+https://www.nwo.nl/wat-nwo-doet
+[url] - [code-200] - https://www.nwo.nl/libraries/cookiesjsr/dist/cookiesjsr-preloader.min.js?v=10.6.20
+https://www.werkenbijnwo.nl/
+[url] - [code-200] - https://cdn-eu.readspeaker.com/script/4583/webReader/webReader.js?pids=wr
+[url] - [code-200] - https://www.nwo.nl/sites/nwo/files/js/js_7P3BDKd5cUD2zqHEYq3m6rnLyewq-3oJoi39JAVGAis.js?scope=footer&delta=0&language=nl&theme=nwo&include=eJx1keFuwyAMhF-IjEdChrjEjYsRdpTt7ccSqqWr9gMd9510nETcA2wmSR6V0TAwRGT1kBKqUmR8iV3cQxJZCTVkg-z_eDeMH3rX5vDTmMrq57ZV4I9hXRbJvf2nJNvDlV0ClLRI86ccJIKij5uZFEpS9Bdmlgg83S9Id6rYpoXywv3YpEwznkXPXbaT2WBV6lZ9WjCtUwKGB9nXETSEWSvCis33ZkpvtG-5UX7Dl_uRKUJLi-_lHNTANg03SGjXEIv1d48xDO05YYSnBJVmVLIbFiq9_Ir_h38Dbx68yA
+https://www.isaac.nwo.nl/auth/realms/ISAAC/protocol/openid-connect/auth?response_type=code&client_id=isaac-webapp-client&scope=openid%20profile%20roles&state=hr_IMUIhmlrYMOYNs-VORIQnIBdbCjFL8KcLFSsktNQ%3D&redirect_uri=https://www.isaac.nwo.nl/isaac-web/login/oauth2/code/keycloak&nonce=iRY8w65f4e2G-rnz674CTkr4pdjT7cdxnRKTWzv85I8
+[url] - [code-200] - https://www.nwo.nl/sites/nwo/files/js/js_qSeQruHierLVKAKcEQ4p_rekJ3ySY0iHKAJ42Og2bto.js?scope=header&delta=0&language=nl&theme=nwo&include=eJx1keFuwyAMhF-IjEdChrjEjYsRdpTt7ccSqqWr9gMd9510nETcA2wmSR6V0TAwRGT1kBKqUmR8iV3cQxJZCTVkg-z_eDeMH3rX5vDTmMrq57ZV4I9hXRbJvf2nJNvDlV0ClLRI86ccJIKij5uZFEpS9Bdmlgg83S9Id6rYpoXywv3YpEwznkXPXbaT2WBV6lZ9WjCtUwKGB9nXETSEWSvCis33ZkpvtG-5UX7Dl_uRKUJLi-_lHNTANg03SGjXEIv1d48xDO05YYSnBJVmVLIbFiq9_Ir_h38Dbx68yA
+[url] - [code-200] - https://www.nwo.nl/modules/contrib/cookies/js/cookiesjsr.conf.js?v=10.6.20
+https://www.nwo.nl/nieuws
+[url] - [code-200] - https://www.nwo.nl/modules/contrib/google_tag/js/gtm.js
+https://www.nwo.nl/nieuws?sort_bef_combine=date_DESC
+https://www.nwo.nl/projecten
+https://www.isaac.nwo.nl/isaac-web/privacy-policy?languageId=nl
+https://www.isaac.nwo.nl/auth/realms/ISAAC/login-actions/authenticate?client_id=isaac-webapp-client&tab_id=tfZTFPVTYxo&client_data=eyJydSI6Imh0dHBzOi8vd3d3LmlzYWFjLm53by5ubC9pc2FhYy13ZWIvbG9naW4vb2F1dGgyL2NvZGUva2V5Y2xvYWsiLCJydCI6ImNvZGUiLCJzdCI6ImhyX0lNVUlobWxyWU1PWU5zLVZPUklRbklCZGJDakZMOEtjTEZTc2t0TlE9In0&execution=dc4936a1-459a-4937-882e-8a692ca27aa6&kc_locale=en
+[url] - [code-200] - https://www.isaac.nwo.nl/auth/resources/xaky3/login/keycloak-isaac-theme/js/login.js?v=20261109154637
+[url] - [code-200] - https://www.isaac.nwo.nl/auth/resources/xaky3/login/keycloak-isaac-theme/js/datastorage.js?v=20261109154637
+https://www.isaac.nwo.nl/auth/realms/ISAAC/login-actions/reset-credentials?client_id=isaac-webapp-client&tab_id=tfZTFPVTYxo&client_data=eyJydSI6Imh0dHBzOi8vd3d3LmlzYWFjLm53by5ubC9pc2FhYy13ZWIvbG9naW4vb2F1dGgyL2NvZGUva2V5Y2xvYWsiLCJydCI6ImNvZGUiLCJzdCI6ImhyX0lNVUlobWxyWU1PWU5zLVZPUklRbklCZGJDakZMOEtjTEZTc2t0TlE9In0
+https://www.isaac.nwo.nl/isaac-web/disclaimer?languageId=nl
+https://www.isaac.nwo.nl/isaac-web/help?languageId=nl
+[url] - [code-200] - https://www.isaac.nwo.nl/auth/resources/xaky3/login/keycloak-isaac-theme/js/jquery-3.4.1.min.js
+[url] - [code-200] - https://www.isaac.nwo.nl/auth/resources/xaky3/login/keycloak-isaac-theme/js/jquery-ui-1.12.1.min.js
+https://www.isaac.nwo.nl/auth/realms/ISAAC/protocol/openid-connect/auth?response_type=code&client_id=isaac-webapp-client&scope=openid%20profile%20roles&state=sOAEQJrrnaqO3tlXVGhIOlsRf7O8mXMg9RqUUG9HArs%3D&redirect_uri=https://www.isaac.nwo.nl/isaac-web/login/oauth2/code/keycloak&nonce=R88Af8xmLzx0S5j-bS5sCSxKE0OmJ6lvTgMbRVlWiIs
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeE958UAAAAAJXIlByku1bAwAJ8oPlZMU8q1FWm
+https://www.nwo.nl/en/privacy-statement
+https://www.isaac.nwo.nl/isaac-web/help
+[url] - [code-200] - https://www.nwo.nl/sites/nwo/files/js/js_6X-AM_tpZhsWSxtAbYz2rAXuVNRjdOpwttt7cXK-ucA.js?scope=footer&delta=0&language=nl&theme=nwo&include=eJx1kGtuxDAIhC_kXY5kYUodb4ixDFba2zebZLUPqb9G8w0MEmmNOFxJlybsHAUTiwESsVlJwm9xSGsk1bmwxeyY4cOH08CpN-uBf1xKneGrj4ZyPW3Iqnlrv5dkX0JdNWKlSTscspOExpCGu9ZCWu0Js2hCudwO9Djra3HnY7dpGw1oYpovhIJL8d89MMZOE2xMojn6sPiNxP4acvVtfO8Q7B-bh0TT7qXmcFps5e1X8A__A2tQkzI
+https://www.isaac.nwo.nl/isaac-web/disclaimer
+[url] - [code-200] - https://www.nwo.nl/sites/nwo/files/js/js_qSeQruHierLVKAKcEQ4p_rekJ3ySY0iHKAJ42Og2bto.js?scope=header&delta=0&language=nl&theme=nwo&include=eJx1kGtuxDAIhC_kXY5kYUodb4ixDFba2zebZLUPqb9G8w0MEmmNOFxJlybsHAUTiwESsVlJwm9xSGsk1bmwxeyY4cOH08CpN-uBf1xKneGrj4ZyPW3Iqnlrv5dkX0JdNWKlSTscspOExpCGu9ZCWu0Js2hCudwO9Djra3HnY7dpGw1oYpovhIJL8d89MMZOE2xMojn6sPiNxP4acvVtfO8Q7B-bh0TT7qXmcFps5e1X8A__A2tQkzI
+[url] - [code-200] - https://www.isaac.nwo.nl/isaac-theme-v2/js/language/language_nl.js?v=20261109154637

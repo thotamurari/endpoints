@@ -1,0 +1,70 @@
+https://support.virtru.com/children
+https://support.virtru.com/groups
+https://support.virtru.com/organizations
+https://support.virtru.com/requests
+https://support.virtru.com/registration
+https://support.virtru.com/plans
+https://support.virtru.com/accounts
+https://support.virtru.com/account
+https://support.virtru.com/proxy
+https://support.virtru.com/rules
+https://support.virtru.com/tags
+https://support.virtru.com/ticket_fields
+https://support.virtru.com/reports
+https://support.virtru.com/search
+https://support.virtru.com/slas
+https://support.virtru.com/integrations
+https://support.virtru.com/users
+https://support.virtru.com/suspended_tickets
+https://support.virtru.com/events
+https://support.virtru.com/console
+https://support.virtru.com/requests/*/satisfaction/
+https://support.virtru.com/hc/activity
+https://support.virtru.com/hc/change_language/
+https://support.virtru.com/hc/communities/public/topics/*?*filter=
+https://support.virtru.com/hc/communities/public/questions$
+https://support.virtru.com/hc/communities/public/questions?*filter=
+https://support.virtru.com/hc/communities/public/questions/unanswered
+https://support.virtru.com/hc/*/signin
+https://support.virtru.com/hc/requests/
+https://support.virtru.com/hc/*/requests/
+https://support.virtru.com/hc/*/requests/new
+https://support.virtru.com/hc/*/search
+https://support.virtru.com/api/v2/help_center/*/articles/*/stats/view
+https://support.virtru.com/api/v2/help_center/community/posts/*/stats/view
+https://support.virtru.com/access/normal
+https://support.virtru.com/access/sso_bypass
+https://support.virtru.com/access/unauthenticated
+https://support.virtru.com/theming
+https://support.virtru.com/knowledge
+https://support.virtru.com/access/
+https://support.virtru.com/auth/
+https://support.virtru.com/cdn-cgi/
+https://support.virtru.com/tickets
+https://support.virtru.com
+https://support.virtru.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fvirtru.zendesk.com&auth_origin=7294687%2Ctrue%2Ctrue&brand_id=7294687&locale=1&return_to=https%3A%2F%2Fsupport.virtru.com%2F&theme=hc
+https://support.virtru.com/agent/admin/ticket_fields
+https://support.virtru.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.virtru.com%2Fusers&role=end_user
+https://support.virtru.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.virtru.com%2Ftags&role=end_user
+https://support.virtru.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://virtru.okta.com/app/zendesk/exk1a3eit96J6XnCn297/sso/saml?RelayState=https%3A%2F%2Fsupport.virtru.com%2Freports&brand_id=7294687&SAMLRequest=fZFLa8MwEITv%2BRVCd%2FkhHBOL2MEkFAxpKUnbQ2%2ByvSGieqRaOU3760vcBtJD%0Aet2dj9mdmS9ORpMjeFTOljSNErqoJnOURh9EPYS93cD7ABjIyWiLYlyUdPBW%0AOIkKhZUGUIRObOv7teBRIg7eBdc5Ta%2BQ%2FwmJCD4oZylpViU9A57t2rzfJUnP%0AZMYzliUtZ7O8zVmbTQs%2B40XbSk5JgzhAYzFIG0rKE56zNGVp8ZQWYloIXrxS%0A8nL5jkcJJfXFbOksDgb8FvxRdfC8WZd0H8IBRRwflQ9%2BiL7A9oBvUedMLLsO%0AEOPzcbQaAxKjua9uQ%2FP4Wveb6oM00KwenVbdJ6m1dh9LDzJASYMfgJI7540M%0AtxNLo3ScqJ7tRqkAI5Wu%2B94DIo2rH9e%2F9VWTbw%3D%3D%0A
+https://support.virtru.com/auth/v3/signin?role=end_user
+https://support.virtru.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.virtru.com%2Fsuspended_tickets&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.virtru.com/hc
+https://support.virtru.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.virtru.com%2Frules&role=end_user
+https://virtru.okta.com/app/zendesk/exk1a3eit96J6XnCn297/sso/saml?RelayState=https%3A%2F%2Fsupport.virtru.com%2Ftickets&brand_id=7294687&SAMLRequest=fZHNbsIwEITvPIXlu5M4JChYJCgCVYpEqwraHnozySKs%2Bod6HUr79BVpkeiB%0AXnfn0%2BzOzOYno8kRPCpnS8qjhM6r0Qyl0QdR92Fv1%2FDeAwZyMtqiGBYl7b0V%0ATqJCYaUBFKEVm%2Fp%2BJdIoEQfvgmudplfI%2F4REBB%2BUs5Q0y5KeAc9ynsmsm4xZ%0AliVblnUZMJkXnG2LXVrkskvHkFDSIPbQWAzShpKmSTphnDM%2BfeJTkU9FWrxS%0A8nL5Lo0SSuqL2cJZ7A34DfijauF5vSrpPoQDijg%2BKh98H32B7QDfotaZWLYt%0AIMbn42g1BCQGc1%2Fdhmbxte431QdpoFk%2BOq3aT1Jr7T4WHmSAkgbfAyV3zhsZ%0AbifGIz5MVMd2g1SAkUrXXecBkcbVj%2Bvf%2BqrRNw%3D%3D%0A
+https://support.virtru.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.virtru.com%2Forganizations&role=end_user
+https://support.virtru.com/auth/v3/signin?brand_id=7294687&return_to=https%3A%2F%2Fsupport.virtru.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.virtru.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js

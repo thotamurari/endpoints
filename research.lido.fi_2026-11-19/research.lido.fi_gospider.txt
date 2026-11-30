@@ -1,0 +1,17 @@
+https://research.lido.fi
+https://research.lido.fi/
+https://research.lido.fi/admin/
+https://research.lido.fi/auth/
+https://research.lido.fi/assets/js/browser-update*.js
+https://research.lido.fi/email/
+https://research.lido.fi/session
+https://research.lido.fi/user-api-key
+https://research.lido.fi/*?api_key*
+https://research.lido.fi/*?*api_key*
+https://research.lido.fi/badges
+https://research.lido.fi/my
+https://research.lido.fi/search
+https://research.lido.fi/tag/*/l
+https://research.lido.fi/g
+https://research.lido.fi/t/*/*.rss
+https://research.lido.fi/c/*.rss

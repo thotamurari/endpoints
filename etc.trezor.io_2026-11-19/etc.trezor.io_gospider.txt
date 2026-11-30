@@ -1,0 +1,26 @@
+https://etc.trezor.io
+https://etc.trezor.io/
+https://etc.trezor.io?secondary=CAD&use_secondary=true
+https://etc.trezor.io?secondary=KWD&use_secondary=true
+[url] - [code-200] - https://etc.trezor.io/static/js/bootstrap.bundle.5.2.2.min.js
+[url] - [code-200] - https://etc.trezor.io/static/js/main.min.5.js
+https://etc.trezor.io?secondary=MYR&use_secondary=true
+https://etc.trezor.io/blocks
+https://etc.trezor.io?secondary=TWD&use_secondary=true
+https://etc.trezor.io?secondary=PLN&use_secondary=true
+https://etc.trezor.io?secondary=BTC&use_secondary=true
+https://etc.trezor.io?secondary=INR&use_secondary=true
+https://etc.trezor.io?secondary=SEK&use_secondary=true
+https://etc.trezor.io?secondary=THB&use_secondary=true
+https://etc.trezor.io?secondary=ZAR&use_secondary=true
+https://etc.trezor.io/block/25763941
+https://etc.trezor.io?secondary=AED&use_secondary=true
+https://etc.trezor.io?secondary=CNY&use_secondary=true
+https://etc.trezor.io?secondary=CHF&use_secondary=true
+https://etc.trezor.io?secondary=BDT&use_secondary=true
+https://etc.trezor.io?secondary=KRW&use_secondary=true
+https://etc.trezor.io?secondary=JPY&use_secondary=true
+https://etc.trezor.io?secondary=CLP&use_secondary=true
+https://etc.trezor.io/block/25763941?secondary=NOK&use_secondary=true
+
+https://etc.trezor.io/block/25763941?secondary=TWD&use_secondary=true

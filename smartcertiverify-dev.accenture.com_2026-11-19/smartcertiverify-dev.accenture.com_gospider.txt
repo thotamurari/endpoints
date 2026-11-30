@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=db1f8af0-b480-4d28-b2c6-3a2761c1008a&response_type=code&redirect_uri=https%3A%2F%2Fsmartcertiverify-dev.accenture.com%2Fcallback.php&response_mode=query&scope=User.Read&state=2858
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

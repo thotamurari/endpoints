@@ -1,0 +1,56 @@
+https://issues.jenkins.io/sr/
+https://issues.jenkins.io/si/
+https://issues.jenkins.io/charts
+https://issues.jenkins.io/secure/ConfigureReport.jspa
+https://issues.jenkins.io/secure/ConfigureReport!default.jspa
+https://issues.jenkins.io/secure/attachmentzip/
+https://issues.jenkins.io/secure/AboutPage.jspa
+https://issues.jenkins.io/secure/JiraCreditsPage!default.jspa
+https://issues.jenkins.io/secure/credits/AroundTheWorld!default.jspa
+https://issues.jenkins.io/secure/ViewKeyboardShortcuts!default.jspa
+https://issues.jenkins.io/secure/ViewProfile.jspa
+https://issues.jenkins.io/login.jsp
+https://issues.jenkins.io
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fsecure%2Fattachmentzip
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fcharts
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=%2Fsecure%2FAboutPage.jspa&page_caps=&user_role=
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=%2Fsecure%2FViewProfile.jspa&page_caps=&user_role=
+[url] - [code-200] - https://issues.jenkins.io/s/d41d8cd98f00b204e9800998ecf8427e-CDN/xts3d3/11030013/pqds97/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js
+
+https://issues.jenkins.io/secure/Dashboard.jspa
+https://issues.jenkins.io/osd.jsp
+https://issues.jenkins.io/login.jsp?os_destination=%2Fdefault.jsp
+https://issues.jenkins.io/secure/MyJiraHome.jspa
+[url] - [code-200] - https://issues.jenkins.io/s/77cb1d1fcb5dcab74eb185018a7b0f90-CDN/xts3d3/11030013/pqds97/421e42b9eabc65dc0ea80fd6b98e7657/_/download/contextbatch/js/atl.global,-_super/batch.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-200] - https://issues.jenkins.io/s/d41d8cd98f00b204e9800998ecf8427e-CDN/xts3d3/11030013/pqds97/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+https://issues.jenkins.io/secure/BrowseProjects.jspa
+[url] - [code-200] - https://issues.jenkins.io/s/d41d8cd98f00b204e9800998ecf8427e-CDN/xts3d3/11030013/pqds97/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+https://issues.jenkins.io/secure/CreateIssue!default.jspa
+[url] - [code-200] - https://issues.jenkins.io/includes/jira/resource-phase-checkpoint/hitCheckpoints.js
+[url] - [code-200] - https://issues.jenkins.io/s/d41d8cd98f00b204e9800998ecf8427e-CDN/xts3d3/11030013/pqds97/1.0/_/download/batch/jira.webresources:auto-theme-handler/jira.webresources:auto-theme-handler.js
+[url] - [code-200] - https://issues.jenkins.io/s/d41d8cd98f00b204e9800998ecf8427e-CDN/xts3d3/11030013/pqds97/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+https://issues.jenkins.io/issues/
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=%2Fsecure%2FAboutPage.jspa%2Fsecure%2FAboutPage.jspa&page_caps=&user_role=
+https://issues.jenkins.io/plugins/servlet/Wallboard/?dashboardId=10000
+[url] - [code-200] - https://issues.jenkins.io/includes/jira/common/autoThemeHandler.js
+[url] - [code-200] - https://issues.jenkins.io/s/d8460ccffe2d99024555d33f291768db-CDN/xts3d3/11030013/pqds97/a00cf31aca9875d6b0ce426b1458e7c4/_/download/contextbatch/js/_super,-flush-app-header-early-inline-resources,-jira.webresources:auto-theme-handler,-jira.webresources:event-deferrer,-jira.webresources:resource-phase-checkpoint-init/batch.js?i18n-function-namespace-disabled=false&locale=en-US
+[url] - [code-200] - https://issues.jenkins.io/includes/lib/calendar/Calendar-localisation-moment.js
+https://issues.jenkins.io/includes/jira/admin/admin-flags.soy
+[url] - [code-200] - https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fresource-phase-checkpoint%2Finit.js
+[url] - [code-200] - https://issues.jenkins.io/includes/jira/admin/admin-flags.js
+[url] - [code-200] - https://issues.jenkins.io/includes/jira/eventDeferrer/eventDeferrer.js
+[url] - [code-200] - https://issues.jenkins.io/includes/lib/calendar/lang/calendar-en.js
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Flibs%2Fcalendar
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Fcalendar%2Flocalisation-moment
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fs
+[url] - [code-200] - https://issues.jenkins.io/s/5890cf9ed687c3f4b8035e34e2f6531a-CDN/xts3d3/11030013/pqds97/e9350a5fdf3c57a4fba27bdecbe501d5/_/download/contextbatch/js/atl.dashboard,jira.global,atl.general,jira.dashboard,-_super/batch.js?agile_global_admin_condition=true&i18n-function-namespace-disabled=false&jag=true&jira.create.linked.issue=true&locale=en-US
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fwrm%2Fdata
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fapplication%2Fjson
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Futil%2Fevents%2Ftypes
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Fissue
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Futil%2Flogger
+[url] - [code-200] - https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fincludes%2Fjira%2Fresource-phase-checkpoint%2Fresource-phase-checkpoint%2Finit.js
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Fmoment
+[url] - [code-200] - https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fpage%2Fviewissue%2Fmanual-triggers-support.js
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Fflag
+https://issues.jenkins.io/login.jsp?permissionViolation=true&os_destination=https%3A%2F%2Fissues.jenkins.io%2Fjira%2Futil%2Fbrowser

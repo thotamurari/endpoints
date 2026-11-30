@@ -1,0 +1,87 @@
+https://printful.com/files
+https://printful.com/webhooks
+https://printful.com/css/visitor
+https://printful.com/feature-request
+https://printful.com/blog/*.pdf$
+https://printful.com/dashboard/
+https://printful.com/feed/
+https://printful.com/search/
+https://printful.com/product-template/
+https://printful.com/rpc/
+https://printful.com/graphql?
+https://printful.com/blog-rpc/
+https://printful.com/site/dynamic-map*
+https://printful.com/design-lab/
+https://printful.com/a/
+https://printful.com/ca/product-template/
+https://printful.com/ca/dashboard/
+https://printful.com/uk/product-template/
+https://printful.com/uk/dashboard/
+https://printful.com/de/product-template/
+https://printful.com/de/dashboard/
+https://printful.com/es/product-template/
+https://printful.com/es/dashboard/
+https://printful.com/fr/product-template/
+https://printful.com/fr/dashboard/
+https://printful.com/it/product-template/
+https://printful.com/it/dashboard/
+https://printful.com/jp/product-template/
+https://printful.com/jp/dashboard/
+https://www.printful.com/
+https://www.printful.com/jp/auth/login
+https://www.printful.com/de/auth/login
+https://www.printful.com/fr/auth/login
+https://www.printful.com/auth/login?returnUrl=%2Ffeature-request
+https://www.printful.com/es/auth/login
+https://www.printful.com/uk/auth/login
+https://www.printful.com/auth/login?returnUrl=%2Fdesign-lab
+https://www.printful.com/ca/auth/login
+https://www.printful.com/it/auth/login
+https://www.printful.com/custom-products
+https://www.printful.com/auth/login
+https://www.printful.com/manifest.json
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/jquery.matchHeight.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/typeahead.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/core/commonPolyfills.641f7c7f4e6d92358a1d.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/bootstrap-datepicker.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/bootstrap/js/bootstrap.min.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/2543.ff350c16751a697db47f.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/bootstrap/js/bootstrap.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/bootstrap/js/bootstrap-sanitizer-whitelist.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/taboverride.min.js
+[url] - [code-200] - https://consent.cookiefirst.com/sites/printful.com-4d583f9a-f753-48ab-b46a-f2dd0a0d311d/consent.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/jquery-migrate-3.5.2.min.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/chosen.jquery.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/jquery.fitvids.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/app/gtm.335eba49060dde69dba7.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/sentry.8.49.0.min.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/yii/yii.min.js
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/stores.js?v=0ba5bca0955b6f18a73c8d1f589d8030
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/custom/printful.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/15476.05348c942cfc953fbdf8.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/app/authEntry.14c8b35bed461c7e5d99.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/core/initialSection.180992558ce230baddf6.js
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/returns.js?v=c1cbec464bb8adebf5d63f7ae90cf557
+[url] - [code-200] - https://static.cdn.printful.com/lang/en_CA/site.js?v=b79480d0300e9f8033d9a5124f46fe3c
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/reports.js?v=dc4d6e19fa1fdb6c19979c5cc895d873
+
+[url] - [code-200] - https://static.cdn.printful.com/lang/en_CA/dashboard.js?v=8369c8fadca355c388652d3796fccb5e
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/jquery-3.7.1.min.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/45611.bdb48c28b82ca2f6a8c7.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/18226.6081c4a0c7cb63144844.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/moment.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/95687.cd89b53b84efdc225b9d.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/30423.ced875b46a005f846923.js
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/shipping.js?v=5e4d641234c0df650fbba65ebef8e96c
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/custom/printful.common.js
+[url] - [code-200] - https://static.cdn.printful.com/lang/en_CA/billing.js?v=b0488ef23e4e3c8d584308f61fd179f0
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/webpack-runtime-pf.045a77beb91299e92c54.js
+[url] - [code-200] - https://static.cdn.printful.com/static/v882/js/custom/printful.popup.js
+[url] - [code-200] - https://static.cdn.printful.com/dist-pf/51849.0c0a49b84ea2652f7997.js
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/affiliate.js?v=310cc15178224dcc8d2ad9f2c967933f
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/referral.js?v=f69c218ba97513b5e7a64fe25a392598
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/orders.js?v=41e2ad31621c6f162e183703026eb850
+[url] - [code-200] - https://static.cdn.printful.com/lang/en_CA/sellingRegion.js?v=4813e1326ef9df08ec33f0bfff15de43
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/policies.js?v=9d4285d141b2ec333488f87882696243
+[url] - [code-200] - https://static.cdn.printful.com/lang/ja_JP/billing.js?v=0963e4c6e0ed4b6d90283b78522f6a5c
+[url] - [code-200] - https://static.cdn.printful.com/lang/en_CA/policies.js?v=0e424e0c2bc614c16d0b88ba3782eef0

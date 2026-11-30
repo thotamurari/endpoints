@@ -1,0 +1,51 @@
+https://rte.ie/inc/
+https://rte.ie/image/
+https://rte.ie/style/
+https://rte.ie/script/
+https://rte.ie/errorpages/
+https://rte.ie/*/inc/
+https://rte.ie/*/images/
+https://rte.ie/*/image/
+https://rte.ie/*/style/
+https://rte.ie/*/script/
+https://rte.ie/modules/
+https://rte.ie/*/wp-content/
+https://rte.ie/*.gif$
+https://rte.ie/*.ppt$
+https://rte.ie/*.doc$
+https://rte.ie/*.docx$
+https://rte.ie/*.pptx$
+https://rte.ie/*.xls$
+https://rte.ie/*.xlsx$
+https://rte.ie/*.csv$
+https://rte.ie/*.js$
+https://rte.ie/*.inc$
+https://rte.ie/*.css$
+https://rte.ie/*search/*&sort=*
+https://rte.ie/*/search/*
+https://rte.ie/search/*
+https://rte.ie/news/search/
+https://rte.ie/news/search
+https://rte.ie/rnag/search
+https://rte.ie/*/admin/
+https://rte.ie/tv/prosperity/
+https://rte.ie/sport/results/img/
+https://rte.ie/sport/results/widgets/
+https://rte.ie/embed/*
+https://rte.ie/bosco/*
+https://rte.ie/manifests/monitor/
+https://rte.ie/search
+https://rte.ie/player/
+https://rte.ie/
+https://www.rte.ie/
+https://www.rte.ie/news/search/
+https://www.rte.ie/player/
+[url] - [code-200] - https://www.rte.ie/player/runtime.3757efd6d6b02915.js
+[url] - [code-200] - https://www.rte.ie/player/polyfills.c49f666a917dea9e.js
+https://www.rte.ie/player/manifest.json
+[url] - [code-200] - https://cloudfront.loggly.com/js/loggly.tracker-2.1.js
+[url] - [code-200] - https://cloudfront.loggly.com/js/loggly.tracker-2.1.min.js
+[url] - [code-200] - https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1
+[url] - [code-200] - https://www.rte.ie/player/scripts.8bc9036dc4f32475.js
+[url] - [code-200] - https://imasdk.googleapis.com/js/sdkloader/ima3.js
+[url] - [code-200] - https://imasdk.googleapis.com/js/sdkloader/ima3_dai.js

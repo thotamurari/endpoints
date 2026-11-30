@@ -1,0 +1,16 @@
+https://test.staff.bbc.com/
+https://test.staff.bbc.com
+https://test.staff.bbc.com/public/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mustache.js/4.1.0/mustache.min.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/953780970b8c5320f736a7c87469f28b/js/polyfills.js
+[url] - [code-200] - https://mybbc-analytics.files.bbci.co.uk/reverb-client-js/reverb-3.12.0.js
+[url] - [code-200] - https://nav.files.bbci.co.uk/navpromo/0f03bc4c72c6db361ecbd6fc73877b9b/js/footerpromo.js
+[url] - [code-200] - https://static.files.bbci.co.uk/cookies/28ecec8faf606470b4122e78d371e27a/cookie-banner/cookie-library.bundle.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mustache.js/4.1.0/mustache.js
+[url] - [code-200] - https://static.files.bbci.co.uk/cookies/28ecec8faf606470b4122e78d371e27a/cookie-banner/cookie-banners.bundle.js
+[url] - [code-200] - https://static.bbci.co.uk/frameworks/requirejs/0.13.0/sharedmodules/require.js
+[url] - [code-200] - https://nav.files.bbci.co.uk//user-activity-helper/0ebdcb24cc372e625a024a386cd79ac9/js/detectview.bundle.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/953780970b8c5320f736a7c87469f28b/js/orbit.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/953780970b8c5320f736a7c87469f28b/js/redirect.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/953780970b8c5320f736a7c87469f28b/js/require.min.js
+[url] - [code-200] - https://static.files.bbci.co.uk/orbit/953780970b8c5320f736a7c87469f28b/js/performance.js

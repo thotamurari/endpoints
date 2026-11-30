@@ -1,0 +1,41 @@
+https://bugzilla.mozilla.org/
+https://bugzilla.mozilla.org/$
+https://bugzilla.mozilla.org/index.cgi
+https://bugzilla.mozilla.org/page.cgi
+https://bugzilla.mozilla.org/page.cgi*id=voting*
+https://bugzilla.mozilla.org/page.cgi*id=productdashboard*
+https://bugzilla.mozilla.org/page.cgi*id=user_activity*
+https://bugzilla.mozilla.org/show_bug.cgi
+https://bugzilla.mozilla.org/show_bug.cgi*ctype=*
+https://bugzilla.mozilla.org/show_bug.cgi*format=multiple*
+https://bugzilla.mozilla.org/describecomponents.cgi
+https://bugzilla.mozilla.org/describekeywords.cgi
+https://bugzilla.mozilla.org/showdependency*
+https://bugzilla.mozilla.org/banmyipforever.cgi
+https://bugzilla.mozilla.org/extensions/OpenGraph/web/
+https://bugzilla.mozilla.org/sitemap/
+https://bugzilla.mozilla.org
+https://bugzilla.mozilla.org/search_plugin.cgi
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/lib/prism.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/extensions/Review/web/js/badge.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/jquery/plugins/devbridgeAutocomplete/devbridgeAutocomplete-min.js
+[aws-s3] - doc.s3.amazonaws.com
+https://bugzilla.mozilla.org?GoAheadAndLogIn=1
+https://bugzilla.mozilla.org/page.cgi?id=quicksearch.html
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/global.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/widgets.js
+https://bugzilla.mozilla.org/index.cgi?GoAheadAndLogIn=1
+https://bugzilla.mozilla.org/home
+https://bugzilla.mozilla.org/createaccount.cgi
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/util.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/extensions/BMO/web/js/home.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/consent.js
+https://bugzilla.mozilla.org/docs/en/md/
+https://bugzilla.mozilla.org/page.cgi?id=etiquette.html
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/cookie-helper.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/jquery/jquery-min.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/lib/md5.min.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/js/jquery/ui/jquery-ui-min.js
+
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/extensions/BMO/web/js/edit_bug.js
+[url] - [code-200] - https://bugzilla.mozilla.org/static/v20261118.1/extensions/TrackingFlags/web/js/flags.js

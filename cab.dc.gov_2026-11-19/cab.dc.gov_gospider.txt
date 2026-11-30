@@ -1,0 +1,99 @@
+https://cab.dc.gov/core/*.css$
+https://cab.dc.gov/core/*.css?
+https://cab.dc.gov/core/*.js$
+https://cab.dc.gov/core/*.js?
+https://cab.dc.gov/core/*.gif
+https://cab.dc.gov/core/*.jpg
+https://cab.dc.gov/core/*.jpeg
+https://cab.dc.gov/core/*.png
+https://cab.dc.gov/core/*.svg
+https://cab.dc.gov/profiles/*.css$
+https://cab.dc.gov/profiles/*.css?
+https://cab.dc.gov/profiles/*.js$
+https://cab.dc.gov/profiles/*.js?
+https://cab.dc.gov/profiles/*.gif
+https://cab.dc.gov/profiles/*.jpg
+https://cab.dc.gov/profiles/*.jpeg
+https://cab.dc.gov/profiles/*.png
+https://cab.dc.gov/profiles/*.svg
+https://cab.dc.gov/core/
+https://cab.dc.gov/profiles/
+https://cab.dc.gov/README.md
+https://cab.dc.gov/composer/Metapackage/README.txt
+https://cab.dc.gov/composer/Plugin/ProjectMessage/README.md
+https://cab.dc.gov/composer/Plugin/Scaffold/README.md
+https://cab.dc.gov/composer/Plugin/VendorHardening/README.txt
+https://cab.dc.gov/composer/Template/README.txt
+https://cab.dc.gov/modules/README.txt
+https://cab.dc.gov/sites/README.txt
+https://cab.dc.gov/themes/README.txt
+https://cab.dc.gov/web.config
+https://cab.dc.gov/admin/
+https://cab.dc.gov/comment/reply/
+https://cab.dc.gov/filter/tips
+https://cab.dc.gov/node/add/
+https://cab.dc.gov/search/
+https://cab.dc.gov/user/register
+https://cab.dc.gov/user/password
+https://cab.dc.gov/user/login
+https://cab.dc.gov/user/logout
+https://cab.dc.gov/media/oembed
+https://cab.dc.gov/*/media/oembed
+https://cab.dc.gov/index.php/admin/
+https://cab.dc.gov/index.php/comment/reply/
+https://cab.dc.gov/index.php/filter/tips
+https://cab.dc.gov/index.php/node/add/
+https://cab.dc.gov/index.php/search/
+https://cab.dc.gov/index.php/user/password
+https://cab.dc.gov/index.php/user/register
+https://cab.dc.gov/index.php/user/login
+https://cab.dc.gov/index.php/user/logout
+https://cab.dc.gov/index.php/media/oembed
+https://cab.dc.gov/index.php/*/media/oembed
+https://cab.dc.gov
+https://cab.dc.gov/
+https://cab.dc.gov/rss.xml
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcab.dc.gov%2Fnode
+https://cab.dc.gov/page/board-rules-table-contents-effective-april-6-2020
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js
+https://cab.dc.gov/page/search-pending-and-closed-cases
+https://cab.dc.gov/page/about-cab
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.js
+[url] - [code-200] - https://cab.dc.gov/core/assets/vendor/jquery/jquery.min.js
+https://cab.dc.gov/node/204082
+https://cab.dc.gov/page/cab-overview
+https://cab.dc.gov/event/d-1611-clementina-maduforo-barry-and-ijs-limited-llc-dba-ejs-pest-control-loud-prehearing
+https://cab.dc.gov/page/courtroom-technology
+[url] - [code-200] - https://cab.dc.gov/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+https://cab.dc.gov/system-use/page-not-found-cab
+[url] - [code-200] - https://cab.dc.gov/modules/contrib/seckit/js/seckit.document_write.js
+https://cab.dc.gov/event/d-1239-d-1247-advantage-healthplan-rule-119-trial
+https://cab.dc.gov/page/law-establishing-board
+https://cab.dc.gov/page/file-and-serve-guidelines-registration-and-sign
+https://cab.dc.gov/page/courtroom-calendar
+[url] - [code-200] - https://cab.dc.gov/sites/default/files/js/js_DFxVhRUNBEmOCfVO6FRANrBESyi4ep7hA98i0sXWGrQ.js?scope=footer&delta=2&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10-qKM7JTEkt0klBEU7PyU9KzNEtTi7KLCgp1ikszUzOLklMKtaHswDsPBwD
+https://cab.dc.gov/page/foia-requests-cab
+https://cab.dc.gov/page/rulemaking-and-prior-rule-versions
+https://cab.dc.gov/page/jurisdiction-board
+https://cab.dc.gov/district-resources
+[url] - [code-200] - https://cdn1.readspeaker.com/script/6295/webReader/webReader.js?pids=wr
+https://cab.dc.gov/page/board-judges-and-staff
+https://cab.dc.gov/event/d-1422-flippo-construction-company-trial-0
+https://cab.dc.gov/page/appeals-and-protests
+[url] - [code-200] - https://cab.dc.gov/sites/default/files/js/js_eCPqXOKUK3IgjXQO4CrCKNJIA8bLhJlDOfujl_J0to0.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10_PyU9KzNEtTi7KLCgp1ilJrSiJL0otzqxK1Udi60EoAL5xF6M
+https://cab.dc.gov/event/d-1611-clementina-maduforo-barry-and-ijs-limited-llc-dba-ejs-pest-control-loud-hearing-barnes
+[url] - [code-200] - https://siteimproveanalytics.com/js/siteanalyze_6002505.js
+[url] - [code-200] - https://cab.dc.gov/sites/default/files/js/js_MBSPPP3z1gYYtUJHQpcxIzisJXKOp7A5MQWu3B5Hytw.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10-qKM7JTEkt0klBEU7PyU9KzNEtTi7KLCgp1ikszUzOLklMKtaHswDsPBwD
+https://cab.dc.gov/page/contact-agency-directors
+https://cab.dc.gov/page/rules-and-regulations-cab
+https://cab.dc.gov/page/filing-existing-case
+
+https://cab.dc.gov/page/initiating-new-case
+https://cab.dc.gov/publications
+https://cab.dc.gov/page/resources-cab
+[url] - [code-200] - https://cab.dc.gov/core/assets/vendor/jquery/jquery.js
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcab.dc.gov%2Fuser%2Fpassword
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcab.dc.gov%2Ffilter%2Ftips
+http://app.cab.dc.gov/WorkSite/Docket_Case_Number.asp
+http://www.cab.dc.gov/
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcab.dc.gov%2Fuser%2Flogin

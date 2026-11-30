@@ -1,0 +1,16 @@
+https://ccpo.atlassian.net/
+https://ccpo.atlassian.net/wiki/
+https://ccpo.atlassian.net/sr/
+https://ccpo.atlassian.net/si/
+https://ccpo.atlassian.net/charts
+https://ccpo.atlassian.net/secure/ConfigureReport.jspa
+https://ccpo.atlassian.net/secure/ConfigureReport!default.jspa
+https://ccpo.atlassian.net/secure/admin/
+https://ccpo.atlassian.net/l/cx/
+https://ccpo.atlassian.net/login
+https://ccpo.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F4afbb216-84fa-49df-855d-da5ae6a46336%26continue%3Dhttps%253A%252F%252Fccpo.atlassian.net%252F&application=jira&orgId=5cb47ae9-819f-4a81-8590-cbadeb29acdb
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F4afbb216-84fa-49df-855d-da5ae6a46336%26continue%3Dhttps%253A%252F%252Fccpo.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=5cb47ae9-819f-4a81-8590-cbadeb29acdb
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fccpo.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F4afbb216-84fa-49df-855d-da5ae6a46336%26continue%3Dhttps%253A%252F%252Fccpo.atlassian.net&application=jira&orgId=5cb47ae9-819f-4a81-8590-cbadeb29acdb
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F4afbb216-84fa-49df-855d-da5ae6a46336%26continue%3Dhttps%253A%252F%252Fccpo.atlassian.net%252Fwiki%252F&application=confluence&orgId=5cb47ae9-819f-4a81-8590-cbadeb29acdb

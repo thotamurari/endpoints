@@ -1,0 +1,7 @@
+https://game.configcat.com
+https://game.configcat.com/
+[url] - [code-200] - https://game.configcat.com/ai.js
+[url] - [code-200] - https://game.configcat.com/game.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@configcat/sdk@latest/dist/configcat.browser.umd.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@configcat/sdk@latest/dist/configcat.browser.umd.min.js
+

@@ -1,0 +1,111 @@
+https://kualalumpur.mofa.go.ug/
+https://kualalumpur.mofa.go.ug/core/*.css$
+https://kualalumpur.mofa.go.ug/core/*.css?
+https://kualalumpur.mofa.go.ug/core/*.js$
+https://kualalumpur.mofa.go.ug/core/*.js?
+https://kualalumpur.mofa.go.ug/core/*.gif
+https://kualalumpur.mofa.go.ug/core/*.jpg
+https://kualalumpur.mofa.go.ug/core/*.jpeg
+https://kualalumpur.mofa.go.ug/core/*.png
+https://kualalumpur.mofa.go.ug/core/*.svg
+https://kualalumpur.mofa.go.ug/profiles/*.css$
+https://kualalumpur.mofa.go.ug/profiles/*.css?
+https://kualalumpur.mofa.go.ug/profiles/*.js$
+https://kualalumpur.mofa.go.ug/profiles/*.js?
+https://kualalumpur.mofa.go.ug/profiles/*.gif
+https://kualalumpur.mofa.go.ug/profiles/*.jpg
+https://kualalumpur.mofa.go.ug/profiles/*.jpeg
+https://kualalumpur.mofa.go.ug/profiles/*.png
+https://kualalumpur.mofa.go.ug/profiles/*.svg
+https://kualalumpur.mofa.go.ug/core/
+https://kualalumpur.mofa.go.ug/profiles/
+https://kualalumpur.mofa.go.ug/README.md
+https://kualalumpur.mofa.go.ug/composer/Metapackage/README.txt
+https://kualalumpur.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://kualalumpur.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://kualalumpur.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://kualalumpur.mofa.go.ug/composer/Template/README.txt
+https://kualalumpur.mofa.go.ug/modules/README.txt
+https://kualalumpur.mofa.go.ug/sites/README.txt
+https://kualalumpur.mofa.go.ug/themes/README.txt
+https://kualalumpur.mofa.go.ug/web.config
+https://kualalumpur.mofa.go.ug/admin/
+https://kualalumpur.mofa.go.ug/comment/reply/
+https://kualalumpur.mofa.go.ug/filter/tips
+https://kualalumpur.mofa.go.ug/node/add/
+https://kualalumpur.mofa.go.ug/search/
+https://kualalumpur.mofa.go.ug/user/register
+https://kualalumpur.mofa.go.ug/user/password
+https://kualalumpur.mofa.go.ug/user/login
+https://kualalumpur.mofa.go.ug/user/logout
+https://kualalumpur.mofa.go.ug/media/oembed
+https://kualalumpur.mofa.go.ug/*/media/oembed
+https://kualalumpur.mofa.go.ug/index.php/admin/
+https://kualalumpur.mofa.go.ug/index.php/comment/reply/
+https://kualalumpur.mofa.go.ug/index.php/filter/tips
+https://kualalumpur.mofa.go.ug/index.php/node/add/
+https://kualalumpur.mofa.go.ug/index.php/search/
+https://kualalumpur.mofa.go.ug/index.php/user/password
+https://kualalumpur.mofa.go.ug/index.php/user/register
+https://kualalumpur.mofa.go.ug/index.php/user/login
+https://kualalumpur.mofa.go.ug/index.php/user/logout
+https://kualalumpur.mofa.go.ug/index.php/media/oembed
+https://kualalumpur.mofa.go.ug/index.php/*/media/oembed
+https://kualalumpur.mofa.go.ug
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.6.16
+
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.6.16
+https://kualalumpur.mofa.go.ug/index.php/
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/core/misc/drupal.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.6.16
+https://kualalumpur.mofa.go.ug/node/164
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/core/misc/drupal.init.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+https://kualalumpur.mofa.go.ug/opportunities/bids-and-tenders
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+https://kualalumpur.mofa.go.ug/article/uganda-seeks-strategic-investment-partnerships-2026-world-bankimf-annual-meetings-bangkok
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.js?v=10.6.16
+https://kualalumpur.mofa.go.ug/publications/mofa-newsletter-may-2024-vol-3
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.js?v=10.6.16
+https://kualalumpur.mofa.go.ug/node/140
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+https://kualalumpur.mofa.go.ug/node/161
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/core/assets/vendor/jquery/jquery.js?v=3.7.1
+https://kualalumpur.mofa.go.ug/node/162
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.6.16
+https://kualalumpur.mofa.go.ug/political-leadership
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/modules/extlink/js/extlink.js?tlzjs6
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.js?v=10.6.16
+[url] - [code-200] - https://kualalumpur.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.6.16

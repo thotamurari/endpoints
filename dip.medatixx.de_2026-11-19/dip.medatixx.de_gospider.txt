@@ -1,0 +1,11 @@
+https://dip.medatixx.de/
+https://dip.medatixx.de/t3lib/
+https://dip.medatixx.de/typo3/
+https://dip.medatixx.de/typo3conf/
+https://dip.medatixx.de/typo3conf/ext/
+https://dip.medatixx.de/typo3temp/
+https://dip.medatixx.de/*?id=*               #%20non-realurl%20URLs
+https://dip.medatixx.de/%2AcHash%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20no%20cHash
+https://dip.medatixx.de/%2Atx_powermail_pi1%20%20%20%20#%20no%20powermail%20thanks%20pages
+https://dip.medatixx.de/%2Atx_form_formframework%20%20%20%20#%20no%20forms
+https://dip.medatixx.de

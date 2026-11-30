@@ -1,0 +1,147 @@
+https://www.qodo.ai/
+https://www.qodo.ai/wp-admin/admin-ajax.php
+https://www.qodo.ai/wp-content/uploads/
+https://www.qodo.ai/wp-content/themes/*.css
+https://www.qodo.ai/wp-content/themes/*.js
+https://www.qodo.ai/wp-content/themes/*.woff2
+https://www.qodo.ai/wp-content/themes/*.svg
+https://www.qodo.ai/wp-content/plugins/*.css
+https://www.qodo.ai/wp-content/plugins/*.js
+https://www.qodo.ai/cgi-bin/
+https://www.qodo.ai/wp-admin/
+https://www.qodo.ai/wp-includes/
+https://www.qodo.ai/wp-content/plugins/
+https://www.qodo.ai/wp-content/cache/
+https://www.qodo.ai/wp-content/themes/
+https://www.qodo.ai/wp-content/mu-plugins/
+https://www.qodo.ai/trackback/
+https://www.qodo.ai/*/trackback
+https://www.qodo.ai/images/gartner.pdf
+https://www.qodo.ai/?s=
+https://www.qodo.ai/*?s=
+https://www.qodo.ai/*&s=
+https://www.qodo.ai/search/
+https://www.qodo.ai
+https://www.qodo.ai/wp-login.php?redirect_to=https%3A%2F%2Fwww.qodo.ai%2Fwp-admin%2F&reauth=1
+https://www.qodo.ai/blog/
+https://www.qodo.ai/blog/top-10-developer-communities-you-should-explore/
+https://www.qodo.ai/blog/best-devops-monitoring-tools/
+https://www.qodo.ai/blog/software-development-ai-workflow-challenges/
+https://www.qodo.ai/blog/best-podcasts-for-software-engineers-and-team-leaders/
+https://www.qodo.ai/blog/best-test-management-tools/
+https://www.qodo.ai/blog/testing-documentation-benefits-use-cases-and-best-practices/
+https://www.qodo.ai/blog/how-to-mentor-a-junior-developer-ultimate-guide/
+https://www.qodo.ai/blog/choosing-between-atdd-and-tdd-what-to-consider/
+https://www.qodo.ai/blog/the-importance-of-compliance-in-software-development/
+https://www.qodo.ai/blog/why-are-non-functional-requirements-important/
+https://www.qodo.ai/blog/functional-python-embracing-a-new-paradigm-for-better-code/
+https://www.qodo.ai/blog/maximizing-roi-with-behavior-driven-development-bdd/
+https://www.qodo.ai/blog/automating-progression-testing-the-path-to-enhanced-efficiency/
+https://www.qodo.ai/blog/building-user-friendly-python-command-line-interfaces-with-click-and-command-line/
+https://www.qodo.ai/blog/efficient-data-analysis-with-pandas-groupby/
+https://www.qodo.ai/blog/pandas-pivot-tables-comprehensive-guide-for-data-science/
+https://www.qodo.ai/blog/flask-sqlalchemy-dynamic-database-tutorial/
+https://www.qodo.ai/blog/python-list-comprehension/
+https://www.qodo.ai/blog/top-software-testing-errors-to-look-out-for/
+https://www.qodo.ai/blog/best-practices-of-versioning-in-software-engineering/
+https://www.qodo.ai/blog/understanding-and-overcoming-programmer-imposter-syndrome-in-software-developers/
+https://www.qodo.ai/blog/statistical-modeling-with-python-how-to-top-libraries/
+https://www.qodo.ai/blog/mastering-functional-programming-in-python/
+https://www.qodo.ai/blog/flask-sqlalchemy-tutorial/
+https://www.qodo.ai/blog/building-user-friendly-python-command-line-interfaces-with-click/
+https://www.qodo.ai/blog/openais-chatgpt-plugins-is-the-new-internet-gateway/
+https://www.qodo.ai/blog/mock-testing/
+https://www.qodo.ai/blog/integrithon-a-new-marathon-for-developers-code-integrity/
+https://www.qodo.ai/blog/common-python-error-types-and-how-to-resolve-them/
+https://www.qodo.ai/blog/debugging-sql-queries-in-java-identifying-and-fixing-common-database-issues/
+https://www.qodo.ai/blog/6-best-practices-for-python-exception-handling/
+https://www.qodo.ai/blog/writing-efficient-unit-tests-in-java-best-practices-and-examples/
+https://www.qodo.ai/blog/best-web-application-testing-tools/
+https://www.qodo.ai/blog/best-devops-testing-tools/
+https://www.qodo.ai/blog/advantages-of-ide-how-does-it-enable-faster-development/
+https://www.qodo.ai/blog/qodo-embed-1-code-embedding-code-retrieval/
+https://www.qodo.ai/blog/optimizing-api-requests-in-javascript/
+https://www.qodo.ai/blog/simplifying-async-javascript-promises-callbacks-async-await/
+https://www.qodo.ai/blog/creating-powerful-command-line-tools-in-python-a-practical-guide/
+https://www.qodo.ai/blog/why-we-chose-langgraph-to-build-our-coding-agent/
+https://www.qodo.ai/blog/harnessing-ai-to-revolutionize-test-coverage-analysis/
+https://www.qodo.ai/blog/googles-reverse-acquihire-of-windsurf-a-glimpse-into-the-future-of-ai-developer-tools/
+https://www.qodo.ai/blog/ai-red-teaming/
+https://www.qodo.ai/blog/tutorial-how-to-debug-python-code-in-visual-studio-code/
+https://www.qodo.ai/blog/prompt-engineering-how-to-optimize-context-in-code-generation-prompts/
+https://www.qodo.ai/blog/evaluating-rag-for-large-scale-codebases/
+https://www.qodo.ai/blog/gap-analysis-in-software-testing/
+https://www.qodo.ai/blog/how-ai-helps-review-kubernetes-configs-before-they-break-production/
+https://www.qodo.ai/blog/enhancing-cyber-security-in-software-development/
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.qodo.ai/wp-content/mu-plugins/force-strong-passwords/js-admin.js?ver=1.8.0
+
+[url] - [code-200] - https://www.qodo.ai/wp-content/mu-plugins/force-strong-passwords/force-zxcvbn.min.js?ver=1.8.0
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://www.qodo.ai/wp-admin/js/user-profile.min.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-content/mu-plugins/force-strong-passwords/js-admin.min.js?ver=1.8.0
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/wp-util.min.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.qodo.ai/wp-content/plugins/limit-login-attempts-reloaded/assets/js/llar-login-cache-check.js?ver=3.4.4
+[url] - [code-200] - https://www.qodo.ai/wp-content/mu-plugins/force-strong-passwords/force-zxcvbn.js?ver=1.8.0
+https://www.qodo.ai/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.qodo.ai/wp-admin/js/password-strength-meter.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://www.qodo.ai/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/wp-tooltip.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+https://www.qodo.ai/blog/the-multi-agent-revolution-why-software-engineering-principles-must-govern-ai-systems/
+https://www.qodo.ai/blog/tests-are-not-enough-why-code-integrity-matters/
+https://www.qodo.ai/blog/software-maintainability/
+https://www.qodo.ai/blog/security-at-qodo-in-2026-our-commitment-recent-learnings-and-whats-next/
+https://www.qodo.ai/blog/our-response-to-a-recent-vulnerability-disclosure-actions-taken-continuous-improvement/
+https://www.qodo.ai/blog/building-the-verification-layer-how-implementing-code-standards-unlock-ai-code-at-scale/
+https://www.qodo.ai/blog/the-8-million-css-bug-lessons-from-code-quality-issues/
+https://www.qodo.ai/blog/how-2023-ai-predictions-aged-looking-back-from-the-start-of-2026/
+https://www.qodo.ai/blog/tired-of-reviewing-vibe-coded-projects/
+https://www.qodo.ai/blog/5-ai-code-review-pattern-predictions-in-2026/
+https://www.qodo.ai/blog/the-new-code-review-culture-how-teams-turn-ai-velocity-into-quality/
+https://www.qodo.ai/blog/codex-cli-gpt-5-3-said-this-pr-was-safe-qodo-2-0-strongly-disagreed/
+https://www.qodo.ai/blog/how-i-use-qodos-agent-skills-to-auto-fix-issues-in-pull-requests/
+https://www.qodo.ai/blog/django-templates-best-practices-for-web-development/
+https://www.qodo.ai/blog/introducing-qodo-2-0-agentic-code-review/
+https://www.qodo.ai/blog/nvidia-nemotron-3-super-is-closing-the-gap-for-open-source-models/
+https://www.qodo.ai/blog/why-your-ai-code-reviews-are-broken-and-how-to-fix-them/
+https://www.qodo.ai/blog/qodo-in-the-nvidia-gtc-keynote-heres-why/
+https://www.qodo.ai/blog/how-i-built-a-policy-enforcement-layer-for-coding-agents-with-nvidia-nim/
+https://www.qodo.ai/blog/already-fixed-too-late-what-90-open-source-repos-tell-us-about-code-review-blind-spots/
+https://www.qodo.ai/blog/ai-slop-is-a-governance-problem-here-are-4-principles-to-fix-it/
+https://www.qodo.ai/blog/code-integrity-pipelines/
+https://www.qodo.ai/blog/transforming-enterprise-code-review-with-qodo-azure-devops/
+https://www.qodo.ai/blog/why-static-ai-rule-files-like-agents-md-are-failing-and-what-actually-works/
+https://www.qodo.ai/blog/qodo-2-2-code-review-that-learns-from-your-pr-history-context/
+https://www.qodo.ai/blog/qodo-is-handing-pr-agent-over-to-the-community/
+https://www.qodo.ai/blog/ai-coding-paradox-report/
+https://www.qodo.ai/blog/when-your-system-is-an-agent-you-need-a-different-benchmark/
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+https://www.qodo.ai/blog/monday-com-accelerates-review-cycles-and-improves-code-quality-with-qodo/
+https://www.qodo.ai/blog/pr-agent-joined-the-mosaico-agent-community-over-a2a/
+https://www.qodo.ai/blog/top-performance-testing-tools/
+https://www.qodo.ai/blog/sonarqube-alternatives/
+https://www.qodo.ai/blog/introducing-the-super-qodoers-ambassador-program/
+https://www.qodo.ai/blog/qodo-70m-series-b-shift-to-artificial-wisdom/
+https://www.qodo.ai/blog/the-anatomy-of-a-breaking-change/
+https://www.qodo.ai/blog/why-your-ai-coding-agent-shouldnt-review-its-own-code-the-case-for-an-independent-verification-layer/
+https://www.qodo.ai/blog/we-built-a-state-of-the-art-rag-system-for-code-review-in-qodo-2-4-we-took-most-of-it-out/
+https://www.qodo.ai/blog/the-ai-code-quality-gap-what-100-engineering-leaders-told-us/
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/underscore.js?ver=1.13.8
+https://www.qodo.ai/blog/gpt-5-6-more-precise-and-efficient-code-review/
+https://www.qodo.ai/wp-login.php
+[url] - [code-200] - https://www.qodo.ai/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d

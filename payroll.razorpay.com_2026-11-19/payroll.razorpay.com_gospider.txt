@@ -1,0 +1,25 @@
+https://payroll.razorpay.com/login
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/picker.430b0d46.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/jquery.cbpNTAccordion.min.4925bebd.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=recaptchaOnloadCallback
+https://payroll.razorpay.com/forgotPassword
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/scripts.68812daf.js?v=118
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/external-libs/moment.min.9f1f3be7.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/micromodal.min.1e283b05.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/338.b41ad87c.js
+[url] - [code-200] - https://app-metrics.razorpay.com/static/blade-analytics.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/lib-polyfill.988a34c4.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/vex.combined.min.072e09f8.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/picker.date.b1b4a52d.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/lib-router.50cc7298.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/17.a7a7130b.js
+https://payroll.razorpay.com/signup
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v1Build/js/geolocation.9c0da8ad.js?v=118
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/lib-react.ae365603.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/react-v1-widgets.b6261687.js
+[url] - [code-200] - https://payroll-assets.razorpay.com/assetsBuild/v2Build/static/js/546.d63e3158.js
+[url] - [code-200] - https://www.google-analytics.com/analytics.js
+[url] - [code-200] - https://cdn.razorpay.com/static/analytics/bundle.js
+https://payroll.razorpay.com/casignup?website=%2Fsignup

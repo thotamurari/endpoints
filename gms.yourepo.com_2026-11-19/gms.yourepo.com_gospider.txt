@@ -1,0 +1,10 @@
+https://gms.yourepo.com/
+https://gms.yourepo.com/.well-known/
+https://gms.yourepo.com/Release
+https://gms.yourepo.com/cgi-bin
+https://gms.yourepo.com/payment_endpoint
+https://gms.yourepo.com/*.inc$
+https://gms.yourepo.com/*.cgi
+https://gms.yourepo.com/*.bz2$
+https://gms.yourepo.com/*.deb$
+https://gms.yourepo.com

@@ -1,0 +1,29 @@
+https://acc.partou.nl
+https://acc.partou.nl/
+https://acc.partou.nl/*?*location=
+https://acc.partou.nl/*?*opvangtype=
+https://acc.partou.nl/*?*caretype=
+https://acc.partou.nl/*?*zipcode=
+https://acc.partou.nl/*?*afstand=
+https://acc.partou.nl/*?*locator-type=
+https://acc.partou.nl/*?*utm
+https://acc.partou.nl/umbraco/
+https://acc.partou.nl/nl/
+https://acc.partou.nl/inschrijven/*/*
+https://acc.partou.nl/rondleiding/*/
+https://acc.partou.nl/en/registration/*/
+https://acc.partou.nl/en/tour/*/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.11/jquery.validate.unobtrusive.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.0/jquery.validate.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.11/jquery.validate.unobtrusive.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.0/jquery.validate.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.js
+https://acc.partou.nl/*/?*caretype=
+https://acc.partou.nl/*/?*opvangtype=
+https://acc.partou.nl/*/?*afstand=
+https://acc.partou.nl/inschrijven/*/*/
+https://acc.partou.nl/*/?*locator-type=
+https://acc.partou.nl/*/?*zipcode=
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js
+https://acc.partou.nl/*/?*location=
+https://acc.partou.nl/*/?*utm

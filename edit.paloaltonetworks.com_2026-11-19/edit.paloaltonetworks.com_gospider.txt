@@ -1,0 +1,45 @@
+https://edit.paloaltonetworks.com/libs/granite/core/content/login.html?resource=%2F&$$login$$=%24%24login%24%24&j_reason=unknown&j_reason_code=unknown
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/typekit.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/utils.min.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/jquery.min.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/libs/granite/core/content/login/clientlib.min.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/libs/granite/core/content/login/clientlib.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/utils.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/moment.js
+
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/jquery/granite.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/jquery.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/moment.min.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/typekit.min.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/coralui3.js
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/clientlibs/granite/coralui3.min.js
+https://edit.paloaltonetworks.com/libs/cq/i18n/dict.
+[url] - [code-200] - https://edit.paloaltonetworks.com/etc.clientlibs/toggles.json
+https://edit.paloaltonetworks.com/system/sling/logout.html
+https://edit.paloaltonetworks.com/text/css
+[url] - [code-200] - https://edit.paloaltonetworks.com/libs/granite/csrf/token.json
+[url] - [code-200] - https://edit.paloaltonetworks.com/libs/granite/core/content/login.html?resource=%2Flibs%2Fwcm%2Fcore%2Fresources%2Flanguages.overlay.infinity.json&$$login$$=%24%24login%24%24&j_reason=unknown&j_reason_code=unknown
+https://edit.paloaltonetworks.com/apps/i18n/dict.
+https://edit.paloaltonetworks.com/image/png
+https://edit.paloaltonetworks.com/libs/granite/core/content/login.html/j_security_check
+https://edit.paloaltonetworks.com/libs/granite/core/content/text/css
+https://edit.paloaltonetworks.com/text/javascript
+https://edit.paloaltonetworks.com/libs/granite/core/content/text/javascript
+https://edit.paloaltonetworks.com/libs/granite/core/content/image/png
+https://edit.paloaltonetworks.com/application/x-www-form-urlencoded
+https://edit.paloaltonetworks.com/text/plain
+https://edit.paloaltonetworks.com/text/xml
+https://edit.paloaltonetworks.com/M/D/YY
+https://edit.paloaltonetworks.com/text/html
+https://edit.paloaltonetworks.com/YYYY/MM/DD
+https://edit.paloaltonetworks.com/YYYY/M/D
+https://edit.paloaltonetworks.com/D/M/YY
+https://edit.paloaltonetworks.com/locale/
+https://edit.paloaltonetworks.com/moment
+https://edit.paloaltonetworks.com/DD/MM/YY
+https://edit.paloaltonetworks.com/DD/MM/YYYY
+https://edit.paloaltonetworks.com/MM/DD/YYYY
+https://edit.paloaltonetworks.com/Y/M/D
+https://edit.paloaltonetworks.com/Y/MM/DD
+https://edit.paloaltonetworks.com/DD/MM/Y

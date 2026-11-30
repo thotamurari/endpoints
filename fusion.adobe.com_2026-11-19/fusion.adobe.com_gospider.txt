@@ -1,0 +1,39 @@
+https://fusion.adobe.com
+https://fusion.adobe.com/
+[url] - [code-200] - https://fusion.adobe.com/static/js/loader.js
+
+[url] - [code-200] - https://fusion.adobe.com/static/js/splitio.js
+[url] - [code-200] - https://fusion.adobe.com/static/js/scenario-agent.js
+[url] - [code-200] - https://fusion.adobe.com/static/js/runtime-config.js
+https://fusion.adobe.com/static/fusion-ui/i18n/imt-ui-en.json
+[url] - [code-200] - https://fusion.adobe.com/polyfills-WWMQUMB2.js
+[url] - [code-200] - https://fusion.adobe.com/moment-timezone-MF44BQ5G.js
+[url] - [code-200] - https://fusion.adobe.com/static/js/global-secrets.js
+https://fusion.adobe.com/static/i18n/inspector.en.json
+https://fusion.adobe.com/static/i18n/web-zone.en.json
+https://mfe.fusion.adobe.com
+[url] - [code-200] - https://fusion.adobe.com/moment-P5B7EOC3.js
+[url] - [code-200] - https://fusion.adobe.com/static/js/split-browser-0.13.2.full.min.js
+[url] - [code-200] - https://fusion.adobe.com/main.js
+https://fusion.adobe.com/locale/
+https://fusion.adobe.com/MM/DD/YYYY
+https://fusion.adobe.com/v1/metrics/usage/beacon
+https://fusion.adobe.com/static/js/application/json
+https://fusion.adobe.com/v2/auth
+https://fusion.adobe.com/v1/keys/ss
+https://fusion.adobe.com/v1/keys/cs
+https://fusion.adobe.com/application/json
+https://fusion.adobe.com/v1/metrics/config
+https://fusion.adobe.com/testImpressions/count/beacon
+https://fusion.adobe.com/version
+https://fusion.adobe.com/sse
+https://fusion.adobe.com/mySegments/
+https://fusion.adobe.com/testImpressions/count
+https://fusion.adobe.com/events/bulk
+https://fusion.adobe.com/splitChanges?since=
+https://fusion.adobe.com/v1/keys/cs/beacon
+https://fusion.adobe.com/testImpressions/bulk
+https://fusion.adobe.com/segmentChanges/
+https://fusion.adobe.com/v1/metrics/usage
+https://fusion.adobe.com/testImpressions/beacon
+https://fusion.adobe.com/events/beacon

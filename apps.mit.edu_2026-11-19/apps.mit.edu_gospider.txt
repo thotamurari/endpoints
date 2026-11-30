@@ -1,0 +1,7 @@
+https://apps.mit.edu
+https://apps.mit.edu/manifest.json
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js
+[url] - [code-200] - https://apps.mit.edu/static/js/main.0c43a249.js

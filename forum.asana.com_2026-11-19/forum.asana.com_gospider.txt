@@ -1,0 +1,52 @@
+https://forum.asana.com/
+https://forum.asana.com/admin/
+https://forum.asana.com/auth/
+https://forum.asana.com/assets/js/browser-update*.js
+https://forum.asana.com/email/
+https://forum.asana.com/session
+https://forum.asana.com/user-api-key
+https://forum.asana.com/*?api_key*
+https://forum.asana.com/*?*api_key*
+https://forum.asana.com/badges
+https://forum.asana.com/my
+https://forum.asana.com/search
+https://forum.asana.com/tag/*/l
+https://forum.asana.com/g
+https://forum.asana.com/t/*/*.rss
+https://forum.asana.com/c/*.rss
+https://forum.asana.com
+https://forum.asana.com/latest.md
+https://forum.asana.com/opensearch.xml
+https://forum.asana.com/manifest.webmanifest
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/5a42e7164305b895da354d95f3fd1fd1bc56dabb.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/36322293efa75febea982a58a71f67447da72df7.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/3ff5e4f15355f583ba291a34cc20eb441ed1eb1a.js?__ws=forum.asana.com
+[url] - [code-200] - https://forum.asana.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/20146d77ffa4824e6551aba4c6b7f85dc2cd1e73.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/2200fdfc6f4119c7429de80c4ca518312cde62a9.js?__ws=forum.asana.com
+[url] - [code-200] - https://us1.discourse-cdn.com/asana/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/3548b9f18d221307e2c405239af438407d8d6948.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/extra-locales/ed76da1aee0a1269f19e9e25a4f9dd9ca0ed6012/en_GB/overrides.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/4d83a76b7982ac0ba301502eafac73c4e917cd96.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/4a33a0e1ff9ec80e3777a6d43af0551f068efebe.js?__ws=forum.asana.com
+[url] - [code-200] - https://us1.discourse-cdn.com/asana/assets/plugins/footnote_extra-95ffab71.js
+https://sea2.discourse-cdn.com/asana/theme-javascripts/5b9aac2bf0f1cf3881bc98466953b01486734f60.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/1c8d489f4b0eedbf243173efe28f3f288cb37d5a.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/db6ed1167a6e3f68bc9374fc1d78518f399fab6d.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/2604b571ebb50c042adf0a4c812deaf09b393dc4.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/8f6a769a30b6481e6fdf648a51c7364ec0b23540.js?__ws=forum.asana.com
+[url] - [code-200] - https://us1.discourse-cdn.com/asana/assets/js/google-tag-manager-bcfc67c4.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/f78f4a0546aa7a999ad49bdd1311bd48cf16489a.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/0dffe7b9b6900b9d1d03a082a5c830595ae5d859.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/be8f43593af1c1a22c36c3cd58cf70038a6a4207.js?__ws=forum.asana.com
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en_GB/mf.js?__ws=forum.asana.com
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/theme-javascripts/5cd3df01524e7e2697dc1fc064cf269344d2e12c.js?__ws=forum.asana.com
+[url] - [code-200] - https://us1.discourse-cdn.com/asana/assets/js/browser-detect-47cf9e6d.js
+https://sea2.discourse-cdn.com/asana/theme-javascripts/9ad1108cdab34cce47aedbe5226cc8b5ed15822f.js?__ws=forum.asana.com
+https://sea2.discourse-cdn.com/asana/theme-javascripts/3e3e2b9fb2280369cc82d4bf4a070abff4b5fcbf.js?__ws=forum.asana.com
+
+[url] - [code-200] - https://sea2.discourse-cdn.com/asana/extra-locales/0c138b592172c55a02d7e07f384f0923e77cf3d8/en_GB/main.js
+https://forum.asana.com/pub/become-a-forum-leader
+https://forum.asana.com/u/
+[url] - [code-200] - https://us1.discourse-cdn.com/asana/assets/js/discourse-b5l4rtm2.digested.js

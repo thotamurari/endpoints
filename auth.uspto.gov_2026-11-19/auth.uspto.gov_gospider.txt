@@ -1,0 +1,7 @@
+https://auth.uspto.gov/
+https://auth.uspto.gov/$
+https://auth.uspto.gov/login/login.htm
+https://auth.uspto.gov/app/bookmark/0oa4k76r0l1NOA74s4h7/login
+https://auth.uspto.gov/api/internal/brand/theme/style-sheet?touch-point=SIGN_IN_PAGE&v=17006dadb36c9841714313c19331f87901071733137111e92ad881bdf1aac18a0dbade8400230c03370ab4dabe794428
+[url] - [code-200] - https://ok10static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok10static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

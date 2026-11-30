@@ -1,0 +1,22 @@
+https://info.medatixx.de/
+https://info.medatixx.de/t3lib/
+https://info.medatixx.de/typo3/
+https://info.medatixx.de/typo3conf/
+https://info.medatixx.de/typo3conf/ext/
+https://info.medatixx.de/typo3temp/
+https://info.medatixx.de/*?id=*               #%20non-realurl%20URLs
+https://info.medatixx.de/%2AcHash%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20no%20cHash
+https://info.medatixx.de/%2Atx_powermail_pi1%20%20%20%20#%20no%20powermail%20thanks%20pages
+https://info.medatixx.de/%2Atx_form_formframework%20%20%20%20#%20no%20forms
+https://info.medatixx.de
+[url] - [code-200] - https://info.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/java-script-item-handler.js?1776163892
+https://info.medatixx.de/typo3/login/password-reset/forget?loginProvider=1433416747
+[url] - [code-200] - https://info.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/es-module-shims.js
+
+https://info.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/text/javascript
+https://info.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/text/json
+https://info.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/text/css
+https://info.medatixx.de/text/json
+https://info.medatixx.de/text/javascript
+https://info.medatixx.de/text/css
+https://info.medatixx.de/typo3/login?loginProvider=1433416747

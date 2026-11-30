@@ -1,0 +1,70 @@
+https://azwstatline.cbs.nl
+https://azwstatline.cbs.nl/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.7/angular-sanitize.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.js
+https://azwstatline.cbs.nl/manifest.json
+https://azwstatline.cbs.nl/Content/css-ext?v=oS3QJwOnj1Mpi2MiknG706JGocH82red34JYd96AlDo1
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/CatalogConfig.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/styled-components/styled-components.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.7/angular-sanitize.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/4.4.0/bootbox.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/4.4.0/bootbox.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/Cbs.Settings.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.7/angular.min.js
+https://azwstatline.cbs.nl/Content/site-css?v=5uwlZJJGTujNMWMtO-e4RhhK2CdI3cOmXR-CngpH-oc1
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js
+[url] - [code-200] - https://maxcdn.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.7/angular-mocks.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.20/lodash.min.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/misc/geojson-rewind@0.3.1.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.20/lodash.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/d3/nv.d3.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.7/i18n/angular-locale_nl.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/d3/nv.d3.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.9/d3.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.9/d3.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.11.4/jquery-ui.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.7/angular.js
+https://azwstatline.cbs.nl/ODataApi/odata/
+https://azwstatline.cbs.nl/Scripts/ODataFeed/odata/
+https://azwstatline.cbs.nl/ODataFeed/odata/
+https://azwstatline.cbs.nl/Scripts/ODataApi/odata/
+https://azwstatline.cbs.nl/portal.html?_la=en&_catalog=CBS
+https://azwstatline.cbs.nl/Scripts/portal.html?_la=nl&_catalog=CBS
+https://azwstatline.cbs.nl/Scripts/portal.html?_la=en&_catalog=CBS
+https://azwstatline.cbs.nl/portal.html?_la=nl&_catalog=CBS
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/functions.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/FileSaver.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.Spinner.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.URI.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/jquery.min.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Panels/Cbs.SelectiePanel.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.OData.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/jquery.fancytree-all.min.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.ODataRepository.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Panels/Cbs.Panel.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.Main.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/FileSaver.min.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/jquery.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/jquery.fancytree-all.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Panels/Cbs.DimensionPanel.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.Download.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.Library.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/jquery-ui.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.layout.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/vendor/jquery-ui.min.js
+[url] - [code-200] - https://azwstatline.cbs.nl/Scripts/portal/js/portal/Cbs.ThemeTable.js
+https://azwstatline.cbs.nl/application/octet-stream
+https://azwstatline.cbs.nl/Scripts/portal/js/vendor/application/octet-stream
+https://azwstatline.cbs.nl/text/plain
+https://azwstatline.cbs.nl/Scripts/portal/js/portal/text/plain
+https://azwstatline.cbs.nl/Scripts/portal/js/portal/portal
+https://azwstatline.cbs.nl/dataset/
+https://azwstatline.cbs.nl/Scripts/portal/js/portal/#/
+https://azwstatline.cbs.nl/portal
+https://azwstatline.cbs.nl/#/

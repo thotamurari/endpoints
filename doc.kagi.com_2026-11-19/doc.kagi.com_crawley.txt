@@ -1,0 +1,35 @@
+https://doc.kagi.com/
+https://doc.kagi.com/favicon.ico
+https://doc.kagi.com/logos/doc-light.svg
+https://doc.kagi.com/logos/doc-dark.svg
+https://doc.kagi.com/icons/apple-touch-icon.png
+https://doc.kagi.com/manifest.json
+https://doc.kagi.com/d/
+https://doc.kagi.com/_app/preload-editor.js
+https://doc.kagi.com/_app/immutable/assets/app-stores.DVxmyb-g.css
+https://doc.kagi.com/_app/immutable/assets/Logo._deNMhfr.css
+https://doc.kagi.com/_app/immutable/assets/0.Dvs34cVm.css
+https://doc.kagi.com/_app/immutable/assets/CommentsSidebar.CQMylITc.css
+https://doc.kagi.com/_app/immutable/assets/TasksModal.DCuhan7y.css
+https://doc.kagi.com/_app/immutable/assets/DownloadDialog.vGWH-W1G.css
+https://doc.kagi.com/_app/immutable/assets/settings-plate.-1FSmPLt.css
+https://doc.kagi.com/_app/immutable/assets/ChangelogModal.D1xEY-AU.css
+https://doc.kagi.com/_app/immutable/assets/SyncManager.DFcpKsRa.css
+https://doc.kagi.com/_app/immutable/assets/2.1LBOCJB7.css
+data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 256 256'%3E%3Cpath fill='%23999999' d='M216 40H40a16 16 0 0 0-16 16v144a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16M40 56h176v77.38l-24.69-24.7a16 16 0 0 0-22.62 0L144 133.37l-20.69-20.69a16 16 0 0 0-22.62 0L40 173.37Zm176 144H40v-4.69l64-64 48 48 48-48 16 16V200Z'/%3E%3Ccircle cx='160' cy='96' r='16' fill='%23999999'/%3E%3Cline x1='32' y1='32' x2='224' y2='224' stroke='%23999999' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 256 256'%3E%3Cpath fill='%23666666' d='M216 40H40a16 16 0 0 0-16 16v144a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16M40 56h176v77.38l-24.69-24.7a16 16 0 0 0-22.62 0L144 133.37l-20.69-20.69a16 16 0 0 0-22.62 0L40 173.37Zm176 144H40v-4.69l64-64 48 48 48-48 16 16V200Z'/%3E%3Ccircle cx='160' cy='96' r='16' fill='%23666666'/%3E%3Cline x1='32' y1='32' x2='224' y2='224' stroke='%23666666' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E
+https://doc.kagi.com/fonts/IBMPlexSans-Variable.latin.woff2
+https://doc.kagi.com/fonts/IBMPlexSans-Variable.latin-ext.woff2
+https://doc.kagi.com/fonts/IBMPlexSans-VariableItalic.latin.woff2
+https://doc.kagi.com/fonts/IBMPlexSans-VariableItalic.latin-ext.woff2
+https://doc.kagi.com/fonts/SourceSans3-Regular.latin.woff2
+https://doc.kagi.com/fonts/SourceSans3-Regular.latin-ext.woff2
+https://doc.kagi.com/fonts/SourceSans3-Regular.cyrillic.woff2
+https://doc.kagi.com/fonts/SourceSans3-Regular.greek.woff2
+https://doc.kagi.com/fonts/SourceSans3-Semibold.latin.woff2
+https://doc.kagi.com/fonts/SourceSans3-Semibold.latin-ext.woff2
+https://doc.kagi.com/fonts/SourceSans3-Semibold.cyrillic.woff2
+https://doc.kagi.com/fonts/SourceSans3-Semibold.greek.woff2
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%238a847c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4.5 6 7.5 9 4.5'/%3E%3C/svg%3E
+data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M16 13H8M16 17H8'/%3E%3C/svg%3E

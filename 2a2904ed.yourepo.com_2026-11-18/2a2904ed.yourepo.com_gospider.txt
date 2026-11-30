@@ -1,0 +1,10 @@
+https://2a2904ed.yourepo.com/
+https://2a2904ed.yourepo.com/.well-known/
+https://2a2904ed.yourepo.com/Release
+https://2a2904ed.yourepo.com/cgi-bin
+https://2a2904ed.yourepo.com/payment_endpoint
+https://2a2904ed.yourepo.com/*.inc$
+https://2a2904ed.yourepo.com/*.cgi
+https://2a2904ed.yourepo.com/*.bz2$
+https://2a2904ed.yourepo.com/*.deb$
+https://2a2904ed.yourepo.com

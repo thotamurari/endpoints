@@ -1,0 +1,10 @@
+https://deal.yourepo.com/
+https://deal.yourepo.com/.well-known/
+https://deal.yourepo.com/Release
+https://deal.yourepo.com/cgi-bin
+https://deal.yourepo.com/payment_endpoint
+https://deal.yourepo.com/*.inc$
+https://deal.yourepo.com/*.cgi
+https://deal.yourepo.com/*.bz2$
+https://deal.yourepo.com/*.deb$
+https://deal.yourepo.com

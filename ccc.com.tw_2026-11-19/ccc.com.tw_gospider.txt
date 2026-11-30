@@ -1,0 +1,17 @@
+https://ccc.com.tw/login_up.php
+[url] - [code-200] - https://ccc.com.tw/modules/letsencrypt/global.js?1793642304
+https://ccc.com.tw/manifest.webmanifest?1793238415
+[url] - [code-200] - https://ccc.com.tw/modules/notifier/global.js?1782755835
+[url] - [code-200] - https://ccc.com.tw/cp/javascript/externals/require.js?1793238624
+[url] - [code-200] - https://ccc.com.tw/cp/javascript/externals/prototype.js?1793238624
+
+[url] - [code-200] - https://ccc.com.tw/cp/javascript/main.js?1793238625
+[url] - [code-200] - https://ccc.com.tw/cp/javascript/vendors.js?1793238625
+[url] - [code-200] - https://ccc.com.tw/ui-library/plesk-ui-library.min.js?1793152001
+[url] - [code-200] - https://ccc.com.tw/ui-library/plesk-ui-library.js?1793152001
+https://ccc.com.tw/modules/notifier/js/
+https://ccc.com.tw/modules/notifier/styles/
+https://ccc.com.tw/login_up.php?success_redirect_url=%2Fmodules%2Fnotifier%2Findex.php%2Fnotifications
+https://ccc.com.tw/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Ftext%2Fjavascript
+https://ccc.com.tw/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Foverview%2Fid%2F
+https://ccc.com.tw/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Fview

@@ -1,0 +1,9 @@
+https://emkt.com.ar
+http://emkt.com.ar:2082/login
+[url] - [code-200] - http://emkt.com.ar:2082/application/assets/built/login.hosting.js
+
+http://emkt.com.ar:2082/application/assets/built/text/html
+http://emkt.com.ar:2082/application/assets/built/application/x-www-form-urlencoded
+http://emkt.com.ar:2082/application/assets/built/text/plain
+http://emkt.com.ar:2082/application/assets/built/application/json
+http://emkt.com.ar:2082/application/assets/built/text/xml

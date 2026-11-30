@@ -1,0 +1,225 @@
+https://fr.amazfit.com/
+https://fr.amazfit.com/products/account
+https://fr.amazfit.com/products/orders
+https://fr.amazfit.com/products/checkout
+https://fr.amazfit.com/*/products/account
+https://fr.amazfit.com/*/products/orders
+https://fr.amazfit.com/*/products/checkout
+https://fr.amazfit.com/collections/account
+https://fr.amazfit.com/collections/orders
+https://fr.amazfit.com/collections/checkout
+https://fr.amazfit.com/*/collections/account
+https://fr.amazfit.com/*/collections/orders
+https://fr.amazfit.com/*/collections/checkout
+https://fr.amazfit.com/pages/checkout
+https://fr.amazfit.com/*/pages/checkout
+https://fr.amazfit.com/blogs/*account
+https://fr.amazfit.com/blogs/*orders
+https://fr.amazfit.com/blogs/*checkout
+https://fr.amazfit.com/*/blogs/*account
+https://fr.amazfit.com/*/blogs/*orders
+https://fr.amazfit.com/*/blogs/*checkout
+https://fr.amazfit.com/admin
+https://fr.amazfit.com/cart/
+https://fr.amazfit.com/*/cart/
+https://fr.amazfit.com/checkout
+https://fr.amazfit.com/*/checkout
+https://fr.amazfit.com/checkouts/
+https://fr.amazfit.com/*/checkouts/
+https://fr.amazfit.com/orders
+https://fr.amazfit.com/*/orders
+https://fr.amazfit.com/account/login
+https://fr.amazfit.com/*/account/login
+https://fr.amazfit.com/account
+https://fr.amazfit.com/*/account
+https://fr.amazfit.com/53208088775
+https://fr.amazfit.com/cdn/wpm/*.js
+https://fr.amazfit.com/services
+https://fr.amazfit.com/sf_*
+https://fr.amazfit.com/.well-known/shopify/monorail
+https://fr.amazfit.com/cart.js
+https://fr.amazfit.com/*/cart.js
+https://fr.amazfit.com/recommendations/products
+https://fr.amazfit.com/*/recommendations/products
+https://fr.amazfit.com/collections/*sort_by*
+https://fr.amazfit.com/*/collections/*sort_by*
+https://fr.amazfit.com/collections/*+*
+https://fr.amazfit.com/collections/*%2B*
+https://fr.amazfit.com/collections/*%2b*
+https://fr.amazfit.com/*/collections/*+*
+https://fr.amazfit.com/*/collections/*%2B*
+https://fr.amazfit.com/*/collections/*%2b*
+https://fr.amazfit.com/collections/*filter*&*filter*
+https://fr.amazfit.com/*/collections/*filter*&*filter*
+https://fr.amazfit.com/blogs/*+*
+https://fr.amazfit.com/blogs/*%2B*
+https://fr.amazfit.com/blogs/*%2b*
+https://fr.amazfit.com/*/blogs/*+*
+https://fr.amazfit.com/*/blogs/*%2B*
+https://fr.amazfit.com/*/blogs/*%2b*
+https://fr.amazfit.com/*?*ls=*&ls=*
+https://fr.amazfit.com/*?*ls%3*ls%3*
+https://fr.amazfit.com/*?*oseid=*
+https://fr.amazfit.com/*?*preview_theme_id=*
+https://fr.amazfit.com/*?*preview_script_id=*
+https://fr.amazfit.com/products/
+https://fr.amazfit.com/*/products/
+https://fr.amazfit.com/collections/
+https://fr.amazfit.com/*/collections/
+https://fr.amazfit.com/pages/
+https://fr.amazfit.com/*/pages/
+https://fr.amazfit.com/blogs/
+https://fr.amazfit.com/*/blogs/
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-slideshow-v4.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-general-helper.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/header-navigation-redesign.js?v=14472958180865996191794848709
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/details-disclosure.js?v=86575189821523496061782114408
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/motion.min.js?v=8360468052175969501782114452
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-helper.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-glider.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/details-modal.js?v=141430337600116437951782114408
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/critical-global.js?v=94738017438232795661782114410
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-slideshow-v3.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f26f-6242-7db3-99fc-b340dfbb878f/lb-upsell-471/assets/lb-selleasy.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/compiled_assets/scripts.js?v=100783943504509295831782114578
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.fr.esm.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-product-media.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/details-accordion.js?v=170558748681591396671782114408
+https://fr.amazfit.com/.well-known/ucp
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-snap-slider.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-slideshow-v1-v2.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/product-form.js?v=29694262535463198441782114468
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/quick-add.js?v=27603890399049390071782114468
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/quick-view.js?v=111536774825665138101782114469
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/sticky-header.js?v=145426247575273207381794848709
+[url] - [code-200] - https://fr.amazfit.com/checkouts/internal/preloads.js?locale=fr-DE&default_configuration_id=408846589
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/cart.js?v=155261651746960756871782114406
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/parallax-element.js?v=16806643968477137681782114453
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/predictive-search.js?v=87425587959083120531782114455
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/V7tebj/klaviyo.js?company_id=V7tebj
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.fr.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/shipping-calculator.js?v=147006365680105167931782114463
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f26f-6242-7db3-99fc-b340dfbb878f/lb-upsell-471/assets/lb-upsell-components.esm.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/global.js?v=53296585460050744191782114451
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/back-to-top.js?v=50262902837377989361782114407
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/card-product-colors.js?v=70646752982001002211782114408
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f26f-6242-7db3-99fc-b340dfbb878f/lb-upsell-471/assets/lb-utils.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f2c6-4b49-7a56-8b89-416e59457e77/pagefly-ai-page-builder-397/assets/pagefly-product.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/appear-animate.js?v=117195813512399983801782114407
+https://fr.amazfit.com/cart
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/footer-collapse-block.js?v=15467149982202930671782114410
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/recently-viewed.js?v=60657769621831835201782114470
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/cart-product-recommendation.js?v=25324336881809558211782114410
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/main-cart-recommendations.js?v=65626357530013123211782114455
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/cookies-banner.js?v=66617742096924061041782114408
+[url] - [code-200] - https://fr.amazfit.com/cdn/shop/t/12/assets/instantpage-5.2.0.js?v=99963444960178710701782114454
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f26f-6242-7db3-99fc-b340dfbb878f/lb-upsell-471/assets/lb-upsell.js
+
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1cf59-cd08-7839-8cd4-ffa68a60bfdc/revenuehunt-210/assets/quiz-renderer.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.SjW_qmz8.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.LULKpHMw.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/ecbc70a8-legacy.Dv1BJnio.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DyvgNADa.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.BzCjKrgJ.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zToUVEHW.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.CZ6riTKA.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.BDXej-sl.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Dwsmruq6.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/9a493f3d-legacy.C88ngjbW.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/0be192b6-legacy.BGHQDRls.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.8ZfDoQTm.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.Cp-SYh0N.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DVskTZ80.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/4205169c-legacy.Dxkj68a0.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a7ef2c81-legacy.DJrQbajW.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.C2OTaorp.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/64c3067d-legacy.drFH0six.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.R4_me9ZI.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.DUsl_Rco.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C5AET_n2.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.DOtH3esM.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e-legacy.CeaLe3Ho.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.Cls9aDMV.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/b2371320-legacy.BnUK4MxF.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DjcLieVu.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/dfb65aab-legacy.CREXm1Bv.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/70565d02-legacy.MxALu7vs.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/e6980119-legacy.EAymr-U4.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.D6two9i1.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7-legacy.BEWZchXL.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.BbA9jrAW.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.ldYaSd_v.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BWXvVikC.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Cvwfs4DZ.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.sJP_o5ca.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0-legacy.NWRaJSwE.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.YeTckPRj.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.D8CtT9UB.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.Kx6zlbhA.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded-legacy.BmJ-AYpX.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.BeqLU2Yo.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/c380a132-legacy.BITme9Q2.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/62a11d3e-legacy.B5W3mh85.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.BQNNsbUE.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/0d85278a-legacy.BTJCAVkt.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7-legacy.B77j0qLD.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5-legacy.DNCOAvYT.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337-legacy.CQ8RWpqZ.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.CBkbnm9M.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.BC-AQp18.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.D5vdZmt9.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DURRdQM7.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.CMNHcKTI.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/114cc9d1-legacy.BvFx2qFg.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/e1177f6f-legacy.IwLCaDIt.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.43k55lFS.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.CzaS2fM_.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.0QwA866F.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.7wtjuSsJ.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.T-BdjNA9.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/71b36506-legacy.C_UB8NIF.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.DLKuZ5QQ.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.BH5I9h2p.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.DZak6t-G.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.hDw6osgr.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.CQT-61x9.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e-legacy.BVC571xr.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/abf134e3-legacy.BPiDsRE6.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/2b0d1656-legacy.pYfaCa9p.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/3839d836-legacy.CxgBP3S4.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/2bce9289-legacy.D4I5rvFL.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CY-dTnx2.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.C1DPlSKY.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a735741f-legacy.BRqAjW6J.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.aT8fmRMH.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.B5G8H7rI.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/0b704646-legacy.CKtb9hRT.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/53e8828a-legacy.CfwgNy0A.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/542b75cf-legacy.g9Stxh_S.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.DvbP73xj.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/55432860-legacy.CS_jf79-.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.CAuX5aBl.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.BtcB9HiX.js
+[url] - [code-200] - https://fr.amazfit.com/cdn/shopifycloud/checkout-web/assets/c1/5a1effbb-legacy.Dl0Q5RLQ.js

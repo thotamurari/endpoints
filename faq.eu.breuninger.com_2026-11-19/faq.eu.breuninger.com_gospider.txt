@@ -1,0 +1,106 @@
+https://faq.eu.breuninger.com/children
+https://faq.eu.breuninger.com/groups
+https://faq.eu.breuninger.com/organizations
+https://faq.eu.breuninger.com/requests
+https://faq.eu.breuninger.com/registration
+https://faq.eu.breuninger.com/plans
+https://faq.eu.breuninger.com/accounts
+https://faq.eu.breuninger.com/account
+https://faq.eu.breuninger.com/proxy
+https://faq.eu.breuninger.com/rules
+https://faq.eu.breuninger.com/tags
+https://faq.eu.breuninger.com/ticket_fields
+https://faq.eu.breuninger.com/reports
+https://faq.eu.breuninger.com/search
+https://faq.eu.breuninger.com/slas
+https://faq.eu.breuninger.com/integrations
+https://faq.eu.breuninger.com/users
+https://faq.eu.breuninger.com/suspended_tickets
+https://faq.eu.breuninger.com/events
+https://faq.eu.breuninger.com/console
+https://faq.eu.breuninger.com/requests/*/satisfaction/
+https://faq.eu.breuninger.com/hc/activity
+https://faq.eu.breuninger.com/hc/change_language/
+https://faq.eu.breuninger.com/hc/communities/public/topics/*?*filter=
+https://faq.eu.breuninger.com/hc/communities/public/questions$
+https://faq.eu.breuninger.com/hc/communities/public/questions?*filter=
+https://faq.eu.breuninger.com/hc/communities/public/questions/unanswered
+https://faq.eu.breuninger.com/hc/*/signin
+https://faq.eu.breuninger.com/hc/requests/
+https://faq.eu.breuninger.com/hc/*/requests/
+https://faq.eu.breuninger.com/hc/*/requests/new
+https://faq.eu.breuninger.com/hc/*/search
+https://faq.eu.breuninger.com/api/v2/help_center/*/articles/*/stats/view
+https://faq.eu.breuninger.com/api/v2/help_center/community/posts/*/stats/view
+https://faq.eu.breuninger.com/access/normal
+https://faq.eu.breuninger.com/access/sso_bypass
+https://faq.eu.breuninger.com/access/unauthenticated
+https://faq.eu.breuninger.com/theming
+https://faq.eu.breuninger.com/knowledge
+https://faq.eu.breuninger.com/access/
+https://faq.eu.breuninger.com/auth/
+https://faq.eu.breuninger.com/cdn-cgi/
+https://faq.eu.breuninger.com/tickets
+https://faq.eu.breuninger.com
+https://idp.breuni.io/realms/breuninger/protocol/saml?RelayState=https%3A%2F%2Ffaq.eu.breuninger.com%2Ftickets&brand_id=5755933386897&SAMLRequest=fZFPT8JAEMXvfIrN3rftFix2Q0saiAkJGgPqwduyHWTj%2FsGdLaKf3lAl0YNc%0AZ94v782byfRoDTlAQO1dRXmS0Wk9mKC0Zi%2BaLu7cCt46wEiO1jgU%2FaKiXXDC%0AS9QonLSAIiqxbm6XIk8ysQ8%2BeuUN%2FYVcJiQihKi9o2Qxr%2BgJCAzGRd6qEhjf%0AlCM2KlTLyuF2yKDNigLGoHhxTckCsYOFwyhdrGie5QXjnPHygXORXYk8f6bk%0A6XxdnmSUNGezmXfYWQhrCAet4HG1rOguxj2KNN0E6Jx2LxCST3At4GuivE2l%0AUoCYngLSui9J9AFCfRmcpL%2B1P%2B3eSQuL%2Bb03Wn2Qxhj%2FPgsgI1Q0hg4oufHB%0Ayvh%2Fczzh%2FUS3bNtLBVipTdO2ARBpWn%2B7%2Fn1jPfgC%0A
+https://idp.breuni.io/realms/breuninger/protocol/saml?RelayState=https%3A%2F%2Ffaq.eu.breuninger.com%2Freports&brand_id=5755933386897&SAMLRequest=fZHBTsMwEETv%2FQrLdyd2mrbBalJFrZAiFYRa4MDNSRZqEdvF65TC16MGkMqB%0AXnfnaWZn54uj6cgBPGpncyoiThfFaI7KdHtZ9mFnN%2FDWAwZyNJ1FOSxy2nsr%0AnUKN0ioDKEMjt%2BXNWiYRl3vvgmtcR8%2BQy4RCBB%2B0s5RUq5yeAM%2FSNgWetRmb%0AZTWwFCYZq8eQsJTzejZVdVrXipIKsYfKYlA25DThyZQJwcTVvRCST2QyfqLk%0A8fe6JOKUlL9mS2exN%2BC34A%2B6gYfNOqe7EPYo47j20FttX8BHn2BbwNeocSZW%0ATQOI8SkgLYaS5BDAF5fBeXyu%2FWn3VhmoVneu080HKbvOvS89qAA5Db4HSq6d%0ANyr835yIxDDRLXsepBKM0l3Zth4QaVx8u%2F59YzH6Ag%3D%3D%0A
+https://faq.eu.breuninger.com/auth/v3/signin?role=end_user
+https://faq.eu.breuninger.com/agent/admin/ticket_fields
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Ffaq.eu.breuninger.com%2Forganizations&role=end_user
+https://faq.eu.breuninger.com/auth/v3/signin?brand_id=5755933386897&return_to=https%3A%2F%2Ffaq.eu.breuninger.com%2Ftheming&role=end_user
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Ffaq.eu.breuninger.com%2Fsuspended_tickets&role=end_user
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Ffaq.eu.breuninger.com%2Frules&role=end_user
+https://faq.eu.breuninger.com/hc/favicon
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Ffaq.eu.breuninger.com%2Fusers&role=end_user
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Ffaq.eu.breuninger.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://idp.breuni.io/resources/ht67p/login/breuninger/js/menu-button-links.js
+[url] - [code-200] - https://idp.breuni.io/resources/ht67p/login/breuninger/js/passwordVisibility.js
+https://faq.eu.breuninger.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://faq.eu.breuninger.com/auth/v3/register?brand_id=5755933386897&return_to=null&locale=de
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/static/chunks/
+https://faq.eu.breuninger.com/auth/v3/_next/
+https://faq.eu.breuninger.com/mobile/redirect
+[url] - [code-200] - https://faq.eu.breuninger.com/api/v2/users/me.json
+https://faq.eu.breuninger.com/auth/v3/api/v1/login/magic
+https://faq.eu.breuninger.com/auth/v3/password/forgot
+https://faq.eu.breuninger.com/access/login
+https://faq.eu.breuninger.com/auth/v3/_next/image
+https://faq.eu.breuninger.com/auth/v3/signin
+https://faq.eu.breuninger.com/mobile/switcher?is_mobile=false
+https://faq.eu.breuninger.com/
+[url] - [code-200] - https://faq.eu.breuninger.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://faq.eu.breuninger.com/500
+https://faq.eu.breuninger.com/auth/v3/register
+https://faq.eu.breuninger.com/404
+https://faq.eu.breuninger.com/password/validate_password
+https://faq.eu.breuninger.com/auth/v3/api/v1/password/forgot
+https://faq.eu.breuninger.com/_next/image
+https://faq.eu.breuninger.com/#?

@@ -1,0 +1,31 @@
+https://forums.eveonline.com/
+https://forums.eveonline.com/admin/
+https://forums.eveonline.com/auth/
+https://forums.eveonline.com/assets/js/browser-update*.js
+https://forums.eveonline.com/email/
+https://forums.eveonline.com/session
+https://forums.eveonline.com/user-api-key
+https://forums.eveonline.com/*?api_key*
+https://forums.eveonline.com/*?*api_key*
+https://forums.eveonline.com/badges
+https://forums.eveonline.com/my
+https://forums.eveonline.com/search
+https://forums.eveonline.com/tag/*/l
+https://forums.eveonline.com/g
+https://forums.eveonline.com/t/*/*.rss
+https://forums.eveonline.com/c/*.rss
+https://forums.eveonline.com
+[url] - [code-200] - https://sea1.discourse-cdn.com/eveonline/extra-locales/8ea876acfee9513ddf20434a1ebe6c6afe325394/en/overrides.js?__ws=forums.eveonline.com
+https://forums.eveonline.com/manifest.webmanifest
+[url] - [code-200] - https://global.discourse-cdn.com/eveonline/assets/js/google-tag-manager-bcfc67c4.js
+https://forums.eveonline.com/opensearch.xml
+[url] - [code-200] - https://global.discourse-cdn.com/eveonline/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://global.discourse-cdn.com/eveonline/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://sea1.discourse-cdn.com/eveonline/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=forums.eveonline.com
+
+[url] - [code-200] - https://global.discourse-cdn.com/eveonline/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://sea1.discourse-cdn.com/eveonline/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+[url] - [code-200] - https://global.discourse-cdn.com/eveonline/assets/js/discourse-b5l4rtm2.digested.js
+https://forums.eveonline.com/latest.md
+https://forums.eveonline.com/u/
+https://forums.eveonline.com/u

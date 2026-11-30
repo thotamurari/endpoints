@@ -1,0 +1,111 @@
+https://cam.com.ar/cgi-bin/
+https://cam.com.ar/admin/
+https://cam.com.ar/*.sql$
+https://cam.com.ar/*?
+https://cam.com.ar/?s=
+https://cam.com.ar/search
+https://cam.com.ar/trackback
+https://cam.com.ar/*trackback
+https://cam.com.ar/*trackback*
+https://cam.com.ar/*/trackback
+https://cam.com.ar/*.js$
+https://cam.com.ar/*.css$
+https://cam.com.ar/xmlrpc.php
+https://cam.com.ar/wp-admin/
+https://cam.com.ar/wp-includes/
+https://cam.com.ar/wp-content/plugins/
+https://cam.com.ar/wp-content/cache/
+https://cam.com.ar/wp-content/themes/
+https://cam.com.ar/*/xmlrpc.php
+https://cam.com.ar/*/wp-admin/
+https://cam.com.ar/*/wp-includes/
+https://cam.com.ar/*/wp-content/plugins/
+https://cam.com.ar/*/wp-content/cache/
+https://cam.com.ar/*/wp-content/themes/
+https://cam.com.ar/administrator/
+https://cam.com.ar/bin/
+https://cam.com.ar/cache/
+https://cam.com.ar/cli/
+https://cam.com.ar/components/
+https://cam.com.ar/images/
+https://cam.com.ar/includes/
+https://cam.com.ar/installation/
+https://cam.com.ar/language/
+https://cam.com.ar/layouts/
+https://cam.com.ar/libraries/
+https://cam.com.ar/logs/
+https://cam.com.ar/media/
+https://cam.com.ar/modules/
+https://cam.com.ar/plugins/
+https://cam.com.ar/templates/
+https://cam.com.ar/tmp/
+https://cam.com.ar/*/administrator/
+https://cam.com.ar/*/bin/
+https://cam.com.ar/*/cache/
+https://cam.com.ar/*/cli/
+https://cam.com.ar/*/components/
+https://cam.com.ar/*/images/
+https://cam.com.ar/*/includes/
+https://cam.com.ar/*/installation/
+https://cam.com.ar/*/language/
+https://cam.com.ar/*/layouts/
+https://cam.com.ar/*/libraries/
+https://cam.com.ar/*/logs/
+https://cam.com.ar/*/media/
+https://cam.com.ar/*/modules/
+https://cam.com.ar/*/plugins/
+https://cam.com.ar/*/templates/
+https://cam.com.ar/*/tmp/
+https://cam.com.ar
+https://cam.com.ar/imunify-bot-check
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/plugins/qode-like.min.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/plugins/smoothPageScroll.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.4.1
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/plugins/qode-like.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/elementor/assets/js/frontend.js?ver=4.4.1
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat-lite.js?ver=5.1.7
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/comment-reply.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/ui/accordion.js?ver=1.14.2
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.1
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.1
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/woocommerce.min.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/comment-reply.min.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/default_dynamic.js?ver=1794055409
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/select2/select2.full.min.js?ver=4.0.3-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.js?ver=2.7.2-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat-lite.min.js?ver=5.1.7
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/plugins/smoothPageScroll.min.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/ui/menu.js?ver=1.14.2
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/ui/accordion.min.js?ver=1.14.2
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/plugins/ScrollToPlugin.min.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.5.18
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/plugins/jquery.carouFredSel-6.2.1.min.js?ver=7.1.5
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.1
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://cam.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=4.4.1
+[url] - [code-200] - https://cam.com.ar/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://cam.com.ar/wp-content/themes/bridge/js/default.min.js?ver=7.1.5

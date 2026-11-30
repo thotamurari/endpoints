@@ -1,0 +1,10 @@
+https://down.yourepo.com/
+https://down.yourepo.com/.well-known/
+https://down.yourepo.com/Release
+https://down.yourepo.com/cgi-bin
+https://down.yourepo.com/payment_endpoint
+https://down.yourepo.com/*.inc$
+https://down.yourepo.com/*.cgi
+https://down.yourepo.com/*.bz2$
+https://down.yourepo.com/*.deb$
+https://down.yourepo.com

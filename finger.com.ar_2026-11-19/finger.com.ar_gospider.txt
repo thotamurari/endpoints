@@ -1,0 +1,65 @@
+https://finger.com.ar/
+https://finger.com.ar/admin/
+https://finger.com.ar/cliente/
+https://finger.com.ar/api/
+https://finger.com.ar/auth/
+https://finger.com.ar/mantenimiento
+https://finger.com.ar/orden/
+https://finger.com.ar/solicitar/
+https://finger.com.ar/obtener/
+https://finger.com.ar/design
+https://finger.com.ar
+https://finger.com.ar/productos
+https://finger.com.ar/servicios
+https://finger.com.ar/noticias
+https://finger.com.ar/contacto
+https://finger.com.ar/auth/login?redirect=/design
+https://finger.com.ar/site.webmanifest
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js
+https://finger.com.ar/_next/static/chunks/webpack-f9f240b4726b4fdc.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/fd9d1056-609451b4171258f5.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/7023-ead4838d69815613.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/main-app-55bbd77d79f9187f.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/app/global-error-f4ef60adafa8b0d8.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/7458-090169d2796e66f6.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/231-9648f527c58dcd39.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/9055-f8a7be233ce1940c.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/8953-61b7d9b8c1a50a65.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/2857-5f7c539f9f8811a4.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/8189-a60f4aa64e828b41.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/4366-5248a2814900c3d4.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/500-350f66edd25ff48d.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/9043-574dbe5ef3e7c6af.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/app/error-a83b18fd6e9e19f1.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/1457-1e080d7d01aef6af.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/2789-b4b86a01c41f82b8.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/5715-32bd6320b330be5a.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/app/layout-206983ddad0a1168.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/6939-34df9231b24a3aab.js
+
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/app/auth/login/page-7223b98876c773db.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/9737-f65ac3b6bb02f00f.js
+https://finger.com.ar/auth/registro?redirect=%2Fdesign
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/6009-c5d10173ba824dd1.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/9010-63a9183c40fbd3d1.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/7715-1301590893100247.js
+https://finger.com.ar/api/paginas/error_500
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/8355-b3d734de7cfee3a0.js
+[url] - [code-200] - https://finger.com.ar/_next/static/chunks/1125-6c03c93aa6b9670a.js
+https://finger.com.ar/api/cliente/email-admin/codigo
+https://finger.com.ar/api/auth/login
+https://finger.com.ar/api/actualizaciones
+https://finger.com.ar/api/auth/logout
+https://finger.com.ar/auth/login?redirect=%2Fadmin%2Fdashboard
+https://finger.com.ar/auth/registro
+https://finger.com.ar/auth/login
+[url] - [code-200] - https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit
+https://finger.com.ar/auth/login?redirect=%2Fcliente%2Fdashboard
+https://finger.com.ar/_next/image
+https://finger.com.ar/api/nala-publica/contacto
+[url] - [code-200] - https://finger.com.ar/sw.js
+https://finger.com.ar/api/nala-publica
+https://finger.com.ar/api/nala-publica?ruta=
+https://finger.com.ar/api/proyectos/turnos
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S757280850%3A1795088577555777&client_id=147670578791-9j3m4084l00ej453jji25ff2loho99q3.apps.googleusercontent.com&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fapp.finger.com.ar%2Fapi%2Fauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=5e1d9298272e8b8b743c3835fad25102ba909cbd60439803&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOAos-9B47tfPR8lZHSgtENifjlTRBMdz8ayoEqAcqe5D7XRWOoBxDyABDV15EIQWMSYK3rz2MdcTKjvFrGjSs9ShngC89bIRvMBbkvYyTKDnKiCpfDSA2H2Ini6-IBvvB7CKnITjEoapkVJjv1cHeqWlpuniZMUelt6GUv8-8vXYhWQGmpP7ni6y-_9ZlQ1qAIBLKw-JwcvtzuHaQXXNsEnnQlIVSn4jcycD4Lljff18C3UmJqvLP2qOir_P9V4ipybDKifLIL3RaP9-VtvuLAz4jgaSNHcy_Zrh-yneIZZNZFgQUWIR3bntlL9jGBYCmOJ_tIiZLkQc6v6Gpnlei-HJyGYDFz-X6KxBYs0RjpUTGuallQIa0UWsW1tllA2a_RdrzUc6QlZRub408GmtVGieqxa7VXy5kfwbG0ZlBhK2ZgzFnD9hcIjyW-dhiUPjiMS7LSqeG_a9vOHKYiLvoDOJ2o0w%26flowName%3DGeneralOAuthFlow%26as%3DS757280850%253A1795088577555777%26client_id%3D147670578791-9j3m4084l00ej453jji25ff2loho99q3.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fapp.finger.com.ar&rart=ANgoxcfwuinRc5xiyK1M3aybw2w3HP6L9XvbJH9nkGjyiUir1XI-YZCbuUyus18paoEo6JWrdR52nbOmGtxGHKp6PY5t8RdBao_TAjCvf1tav2_f6Aipn20
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1361575360%3A1795088580580181&client_id=147670578791-9j3m4084l00ej453jji25ff2loho99q3.apps.googleusercontent.com&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fapp.finger.com.ar%2Fapi%2Fauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=68fa6620451e6a0ea9401fdaa77aeeff2f501eda9457a8bc&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMyZ-3Dzl_lkzl2jYIYCiWZYFEv3f9asUizjRBFkiaItQ-toUBwxnGN32iZnwzAojmMdVzyk2An5IalvMJpfERzjtmB9JznK8KkJhKI7sovQ5tNlvzGd4LUIqKk0T9FHjgvm6IOXhWePEuI-rodeVLcNtnqjvJV_dtjqH2u7zmY6MSCSZ-ouDYywMGGOGNxS0OGQxZuFOu_IebtYa3gs5HYS3qZ3c46BtWiPEWZpl_eUQmZCwlMgQGkXsiXHoHxZp8uNE0JRaxzDo96nUMPQpWrwEkSimbnEV6y_M17RI4gwpxL-FtnKi77wzPZ7NE-TYbvpVmhehn5kuBY9zb8100HZXrHrWWAV8DcI3AgjtbTQpU0W2vGi1Kff5Ji620q2UQKsbCQRhbciRlXluqmiq0L5mn9FFyky3xg3l95S7RMhX7fpMqEplZUO3jL_XE5MFB-wyrf9M3UMDjFnC3OVnIjF8HL_Q%26flowName%3DGeneralOAuthFlow%26as%3DS1361575360%253A1795088580580181%26client_id%3D147670578791-9j3m4084l00ej453jji25ff2loho99q3.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fapp.finger.com.ar&rart=ANgoxcdlgk-hxzipDX5zWm4P04onWTJI3oDDe9CJSTEn_OcDqbX6Th5nh_PVd3bn6GmMmq_fbW8SYleAACx2pKWtjQD3QLiqLbGn6aQysLtvm6fzjcC8Pls

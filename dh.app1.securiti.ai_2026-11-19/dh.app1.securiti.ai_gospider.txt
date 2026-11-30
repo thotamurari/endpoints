@@ -1,0 +1,105 @@
+https://dh.app1.securiti.ai
+https://dh.app1.securiti.ai/assets/manifest.json
+[url] - [code-200] - https://dh.app1.securiti.ai/assets/static/js/main.69fef9d1.chunk.js
+[url] - [code-200] - https://dh.app1.securiti.ai/assets/static/js/11.fb55d1ad.chunk.js
+
+https://dh.app1.securiti.ai/chart
+[url] - [code-200] - https://dh.app1.securiti.ai/ja.json
+https://dh.app1.securiti.ai/ingestion
+https://dh.app1.securiti.ai/browse
+https://dh.app1.securiti.ai/dashboard
+https://dh.app1.securiti.ai/analytics
+https://dh.app1.securiti.ai/browse/dataset
+https://dh.app1.securiti.ai/settings/permissions-debug
+https://dh.app1.securiti.ai/text/css
+https://dh.app1.securiti.ai/login
+[url] - [code-200] - https://dh.app1.securiti.ai/de.json
+https://dh.app1.securiti.ai/:urn
+https://dh.app1.securiti.ai/settings/identities-debug
+https://dh.app1.securiti.ai/tag/
+https://dh.app1.securiti.ai/datahub-project/datahub
+[url] - [code-200] - https://dh.app1.securiti.ai/es.json
+https://dh.app1.securiti.ai/application/octet-stream
+https://dh.app1.securiti.ai/dataset
+https://dh.app1.securiti.ai/DD/MMM/YYYY
+https://dh.app1.securiti.ai/mlModels
+https://dh.app1.securiti.ai/reset
+[url] - [code-200] - https://dh.app1.securiti.ai/ar.json
+https://dh.app1.securiti.ai/pipelines
+https://dh.app1.securiti.ai/dataproduct
+https://dh.app1.securiti.ai/Data%20Products
+https://dh.app1.securiti.ai/signup
+https://dh.app1.securiti.ai/settings/permissions-debug/policies-debug
+https://dh.app1.securiti.ai/Validation/Assertions
+https://dh.app1.securiti.ai/identities-debug
+[url] - [code-200] - https://dh.app1.securiti.ai/it.json
+[url] - [code-200] - https://dh.app1.securiti.ai/pt-br.json
+https://dh.app1.securiti.ai/isAuthenticated
+https://dh.app1.securiti.ai/permissions
+https://dh.app1.securiti.ai/search
+https://dh.app1.securiti.ai/monaco-editor/vs
+https://dh.app1.securiti.ai/browse/:type
+https://dh.app1.securiti.ai/track
+https://dh.app1.securiti.ai/text/plain
+https://dh.app1.securiti.ai/datasets
+https://dh.app1.securiti.ai/search/:type?
+[url] - [code-200] - https://dh.app1.securiti.ai/id.json
+https://dh.app1.securiti.ai/multipart/form-data
+https://dh.app1.securiti.ai/authenticate
+[url] - [code-200] - https://dh.app1.securiti.ai/fr.json
+https://dh.app1.securiti.ai/api/
+https://dh.app1.securiti.ai/application/json
+https://dh.app1.securiti.ai/assets
+https://dh.app1.securiti.ai/glossary
+https://dh.app1.securiti.ai/api/v2/graphql
+https://dh.app1.securiti.ai/users
+https://dh.app1.securiti.ai/api/bulkDatasetUpdate
+[url] - [code-200] - https://dh.app1.securiti.ai/en.json
+https://dh.app1.securiti.ai/domain/
+https://dh.app1.securiti.ai/members
+https://dh.app1.securiti.ai/browse/dataproduct
+https://dh.app1.securiti.ai/#/data-catalog?
+https://dh.app1.securiti.ai/settings/policies-debug
+https://dh.app1.securiti.ai/Validation
+https://dh.app1.securiti.ai/domains
+https://dh.app1.securiti.ai/browse/dataProduct
+https://dh.app1.securiti.ai/text/csv
+https://dh.app1.securiti.ai/domain
+[url] - [code-200] - https://dh.app1.securiti.ai/no.json
+https://dh.app1.securiti.ai/settings
+https://dh.app1.securiti.ai/policies-debug
+https://dh.app1.securiti.ai/Title/Role
+https://dh.app1.securiti.ai/ownership
+https://dh.app1.securiti.ai/tokens
+https://dh.app1.securiti.ai/permissions-debug
+https://dh.app1.securiti.ai/embed
+https://dh.app1.securiti.ai/glossaryNode*
+https://dh.app1.securiti.ai/settings/views
+https://dh.app1.securiti.ai/chart*
+https://dh.app1.securiti.ai/dataset*
+https://dh.app1.securiti.ai/static/js/
+https://dh.app1.securiti.ai/module_home
+https://dh.app1.securiti.ai/browse/pipelines
+https://dh.app1.securiti.ai/tag*
+https://dh.app1.securiti.ai/embed/lookup/:url
+https://dh.app1.securiti.ai/dataProduct*
+https://dh.app1.securiti.ai/featureTables*
+https://dh.app1.securiti.ai/mlModels*
+https://dh.app1.securiti.ai/browse/mlModels
+https://dh.app1.securiti.ai/image/png
+https://dh.app1.securiti.ai/glossaryTerm*
+https://dh.app1.securiti.ai/?is_lineage_mode=true&
+https://dh.app1.securiti.ai/browse/mlModelGroup
+https://dh.app1.securiti.ai/user*
+https://dh.app1.securiti.ai/mlModelGroup*
+https://dh.app1.securiti.ai/container*
+https://dh.app1.securiti.ai/dashboard*
+https://dh.app1.securiti.ai/pipelines*
+https://dh.app1.securiti.ai/settings/posts
+https://dh.app1.securiti.ai/browse/featureTables
+https://dh.app1.securiti.ai/Schema
+https://dh.app1.securiti.ai/group*
+https://dh.app1.securiti.ai/browse/dashboard
+https://dh.app1.securiti.ai/assets/
+https://dh.app1.securiti.ai/browse/chart
+https://dh.app1.securiti.ai/default_home

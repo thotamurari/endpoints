@@ -1,0 +1,21 @@
+https://itsnappy.appypie.com/
+https://itsnappy.appypie.com/app-builder/creator-software/
+https://itsnappy.appypie.com/websitebuilder/
+[url] - [code-200] - https://itsnappy.appypie.com/newui/js/activityTracker.js?v=11292198
+
+[url] - [code-200] - https://media.mediadirhub.com/on-boarding.js
+[url] - [code-200] - https://js.sentry-cdn.com/3a385230bf7b5fb6bedac47d1f265e68.min.js
+[url] - [code-200] - https://d2wuvg8krwnvon.cloudfront.net/newui/js/html2canvas.js
+[url] - [code-200] - https://d2wuvg8krwnvon.cloudfront.net/newui/js/jquery.min.js
+[url] - [code-200] - https://cdn-3.convertexperiments.com/js/10022902-10021672.js
+[url] - [code-200] - https://js.sentry-cdn.com/3a385230bf7b5fb6bedac47d1f265e68.js
+[url] - [code-200] - https://d2wuvg8krwnvon.cloudfront.net/newui/js/angular.js
+[url] - [code-200] - https://d2wuvg8krwnvon.cloudfront.net/newui/js/angular.min.js
+https://itsnappy.appypie.com/404.php
+[url] - [code-200] - https://d2wuvg8krwnvon.cloudfront.net/newui/js/bootstrap.min.js
+https://itsnappy.appypie.com/index/track-activity
+https://accounts.appypie.com/login?client_id=75ch0e5coft50u7pjepnec1if1&response_type=code&scope=aws.cognito.signin.user.admin%20email%20openid%20phone%20profile&redirect_uri=https%3A%2F%2Fitsnappy.appypie.com%2Findex%2Fsession-commonlogin&frompage=https%3A%2F%2Fitsnappy.appypie.com%2Findex%2Fcommon-session&website=https%3A%2F%2Fitsnappy.appypie.com
+https://accounts.appypie.com/oauth2/authorize?identity_provider=SignInWithApple&client_id=75ch0e5coft50u7pjepnec1if1&response_type=code&redirect_uri=https://itsnappy.appypie.com/index/session-commonlogin&scope=aws.cognito.signin.user.admin email openid phone profile
+https://accounts.appypie.com/signup?client_id=75ch0e5coft50u7pjepnec1if1&redirect_uri=https%3A%2F%2Fitsnappy.appypie.com%2Findex%2Fsession-commonlogin&response_type=code&scope=aws.cognito.signin.user.admin+email+openid+phone+profile
+https://accounts.appypie.com/oauth2/authorize?identity_provider=Google&client_id=75ch0e5coft50u7pjepnec1if1&response_type=code&redirect_uri=https://itsnappy.appypie.com/index/session-commonlogin&scope=aws.cognito.signin.user.admin email openid phone profile
+https://accounts.appypie.com/login?client_id=75ch0e5coft50u7pjepnec1if1&redirect_uri=https%3A%2F%2Fitsnappy.appypie.com%2Findex%2Fsession-commonlogin&response_type=code&scope=aws.cognito.signin.user.admin+email+openid+phone+profile

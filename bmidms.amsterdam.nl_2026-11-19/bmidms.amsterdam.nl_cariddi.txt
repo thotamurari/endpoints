@@ -1,0 +1,14 @@
+https://bmidms.amsterdam.nl/sitemap.xml
+https://bmidms.amsterdam.nl/robots.txt
+https://bmidms.amsterdam.nl/
+https://iam.amsterdam.nl/auth/resources/ixqkq/common/keycloak/node_modules/patternfly/dist/css/patternfly.min.css
+https://iam.amsterdam.nl/auth/resources/ixqkq/login/bmi-aad-v2/img/favicon.ico
+https://iam.amsterdam.nl/auth/resources/ixqkq/common/keycloak/node_modules/@patternfly/patternfly/patternfly.min.css
+https://amsterdam.nl/mailto:bor-dms@amsterdam.nl
+https://iam.amsterdam.nl/auth/resources/ixqkq/common/keycloak/node_modules/patternfly/dist/css/patternfly-additions.min.css
+https://iam.amsterdam.nl/auth/resources/ixqkq/common/keycloak/lib/pficon/pficon.css
+https://iam.amsterdam.nl/auth/resources/ixqkq/login/bmi-aad-v2/css/login.css?v=20240129
+https://iam.amsterdam.nl/auth/realms/BMI/login-actions/authenticate?session_code=Pe_T_FKmg65xRhht0blj1-Rzd70DPL_LP5ZLgrb1rG8&execution=50501d83-3740-4d9f-a259-a6cfaa53e248&client_id=bmidms&tab_id=dpHoMV6aLTA
+https://iam.amsterdam.nl/auth/resources/ixqkq/login/bmi-aad-v2/css/bmi.css?v=20240129
+https://iam.amsterdam.nl/auth/realms/BMI/broker/oidc/login?client_id=bmidms&tab_id=dpHoMV6aLTA&session_code=Pe_T_FKmg65xRhht0blj1-Rzd70DPL_LP5ZLgrb1rG8
+https://amsterdam.nl/mailto:aip@amsterdam.nl

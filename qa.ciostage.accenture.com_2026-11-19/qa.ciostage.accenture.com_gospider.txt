@@ -1,0 +1,10 @@
+https://qa.ciostage.accenture.com
+https://qa.ciostage.accenture.com/
+[url] - [code-200] - https://qa.ciostage.accenture.com/assets/planqmark.js
+[url] - [code-200] - https://datadogrum-sdk.ciostage.accenture.com/datadog_rum_sdk.js
+[url] - [code-200] - https://qa.ciostage.accenture.com/polyfills.js
+[url] - [code-200] - https://qa.ciostage.accenture.com/main.js
+[url] - [code-200] - https://qa.ciostage.accenture.com/styles.js
+[url] - [code-200] - https://qa.ciostage.accenture.com/scripts.js
+
+https://qa.ciostage.accenture.com/zone-flags.ts

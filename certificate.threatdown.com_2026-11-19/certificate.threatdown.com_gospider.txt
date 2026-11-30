@@ -1,0 +1,12 @@
+https://certificate.threatdown.com
+[url] - [code-200] - https://certificate.threatdown.com/assets/js/google-api-config.js
+[url] - [code-200] - https://certificate.threatdown.com/assets/js/prerender-flags.js
+[url] - [code-200] - https://certificate.threatdown.com/polyfills.9c23ed3020d0fe58.js
+[url] - [code-200] - https://certificate.threatdown.com/scripts.e8614ac818c6a7c3.js
+[url] - [code-200] - https://certificate.threatdown.com/assets/js/unsupported-browser.js
+
+[url] - [code-200] - https://apis.google.com/js/platform.js
+[url] - [code-200] - https://certificate.threatdown.com/runtime.441afc5955f296cd.js
+https://certificate.threatdown.com/
+https://certificate.threatdown.com/assets/static/unsupported-browser.html
+[url] - [code-200] - https://certificate.threatdown.com/main.f40b7dcdc5150655.js

@@ -1,0 +1,9 @@
+https://account.servicenow.com/sign-in?client_id=0oapi9ote73XCWSst0x7&redirect_uri=https://account.servicenow.com/auth&response_type=code&state=%2F%3Flocale%3Den-us&scope=openid&source_id=account&locale=en-us
+[url] - [code-200] - https://account.servicenow.com/resource_files/account/experience-forms/wc-sign-in-experience.js
+[url] - [code-200] - https://account.servicenow.com/resource_files/common/scripts/sso-data-layer-push.js
+[url] - [code-200] - https://account.servicenow.com/resource_files/common/scripts/trustarc-footer-integration.min.js
+[url] - [code-200] - https://account.servicenow.com/resource_files/account/scripts/wc-header.js
+[url] - [code-200] - https://account.servicenow.com/resource_files/common/scripts/footer-localization.js
+[url] - [code-200] - https://assets.adobedtm.com/a441b904b50e/a1b7254b4e1d/launch-89f6ee0b3587.min.js
+
+[url] - [code-200] - https://assets.adobedtm.com/a441b904b50e/a1b7254b4e1d/launch-89f6ee0b3587.js

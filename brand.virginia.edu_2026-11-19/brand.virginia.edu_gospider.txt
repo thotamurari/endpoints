@@ -1,0 +1,119 @@
+https://brand.virginia.edu/core/*.css$
+https://brand.virginia.edu/core/*.css?
+https://brand.virginia.edu/core/*.js$
+https://brand.virginia.edu/core/*.js?
+https://brand.virginia.edu/core/*.gif
+https://brand.virginia.edu/core/*.jpg
+https://brand.virginia.edu/core/*.jpeg
+https://brand.virginia.edu/core/*.png
+https://brand.virginia.edu/core/*.svg
+https://brand.virginia.edu/profiles/*.css$
+https://brand.virginia.edu/profiles/*.css?
+https://brand.virginia.edu/profiles/*.js$
+https://brand.virginia.edu/profiles/*.js?
+https://brand.virginia.edu/profiles/*.gif
+https://brand.virginia.edu/profiles/*.jpg
+https://brand.virginia.edu/profiles/*.jpeg
+https://brand.virginia.edu/profiles/*.png
+https://brand.virginia.edu/profiles/*.svg
+https://brand.virginia.edu/core/
+https://brand.virginia.edu/profiles/
+https://brand.virginia.edu/README.md
+https://brand.virginia.edu/composer/Metapackage/README.txt
+https://brand.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://brand.virginia.edu/composer/Plugin/Scaffold/README.md
+https://brand.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://brand.virginia.edu/composer/Template/README.txt
+https://brand.virginia.edu/modules/README.txt
+https://brand.virginia.edu/sites/README.txt
+https://brand.virginia.edu/themes/README.txt
+https://brand.virginia.edu/web.config
+https://brand.virginia.edu/admin/
+https://brand.virginia.edu/comment/reply/
+https://brand.virginia.edu/filter/tips
+https://brand.virginia.edu/node/add/
+https://brand.virginia.edu/search/
+https://brand.virginia.edu/user/register
+https://brand.virginia.edu/user/password
+https://brand.virginia.edu/user/login
+https://brand.virginia.edu/user/logout
+https://brand.virginia.edu/media/oembed
+https://brand.virginia.edu/*/media/oembed
+https://brand.virginia.edu/index.php/admin/
+https://brand.virginia.edu/index.php/comment/reply/
+https://brand.virginia.edu/index.php/filter/tips
+https://brand.virginia.edu/index.php/node/add/
+https://brand.virginia.edu/index.php/search/
+https://brand.virginia.edu/index.php/user/password
+https://brand.virginia.edu/index.php/user/register
+https://brand.virginia.edu/index.php/user/login
+https://brand.virginia.edu/index.php/user/logout
+https://brand.virginia.edu/index.php/media/oembed
+https://brand.virginia.edu/index.php/*/media/oembed
+https://brand.virginia.edu
+https://brand.virginia.edu/
+https://brand.virginia.edu/search
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.20
+
+https://brand.virginia.edu/templates-resources/print
+[url] - [code-200] - https://brand.virginia.edu/core/misc/autocomplete.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/sites/uva_brand/themes/custom/uvab/js/color-block-width.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/libraries/formstone/dist/js/core.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/menu-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/sites/uva_brand/themes/custom/uvab/js/custom-youtube-player.js?to9yvw
+https://brand.virginia.edu/design-assets/brand-art
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/misc/progress.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/modernizr/modernizr.min.js?v=3.11.7
+[url] - [code-200] - https://brand.virginia.edu/libraries/swiper/dist/js/swiper.jquery.min.js?to9yvw
+https://brand.virginia.edu/design-assets/colors
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://brand.virginia.edu/libraries/DOMPurify/dist/purify.min.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/misc/ajax.js?v=10.6.20
+https://brand.virginia.edu/trademarks-licensing/licensed-vendors
+[url] - [code-200] - https://brand.virginia.edu/core/misc/message.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/libraries/DOMPurify/dist/purify.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/modules/contrib/search_autocomplete/js/jquery.autocomplete.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/libraries/formstone/dist/js/dropdown.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/autocomplete-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/sites/uva_brand/themes/custom/uvab/js/refresh-legos.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/misc/announce.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/misc/drupal.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/themes/contrib/stable/js/ajax.js?v=10.6.20
+https://brand.virginia.edu/templates-resources/environmental
+https://brand.virginia.edu/photos-and-video
+[url] - [code-200] - https://brand.virginia.edu/core/misc/debounce.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/misc/position.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/sites/uva_brand/themes/custom/uvab/js/scroll-tracker.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/libraries/formstone/dist/js/mediaquery.js?to9yvw
+https://brand.virginia.edu/design-assets/athletics
+[url] - [code-200] - https://brand.virginia.edu/core/misc/jquery.tabbable.shim.js?v=10.6.20
+https://brand.virginia.edu/design-assets/logos
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/sites/uva_brand/themes/custom/uvab/js/script.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/misc/drupalSettingsLoader.js?v=10.6.20
+https://brand.virginia.edu/trademarks-licensing/approved-art
+[url] - [code-200] - https://brand.virginia.edu/sites/uva_brand/themes/custom/uvab/js/nav-tabs-refresh.js?to9yvw
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery/jquery.js?v=3.7.1
+https://brand.virginia.edu/brand-basics/about-the-uva-brand
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://script.crazyegg.com/pages/scripts/0090/5137.js
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.20
+https://brand.virginia.edu/design-assets/fonts
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://brand.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.20
+[url] - [code-200] - https://brand.virginia.edu/core/misc/drupal.init.js?v=10.6.20
+https://brand.virginia.edu/brand-basics/style-guide
+https://brand.virginia.edu/trademarks-licensing/ordering-process
+https://brand.virginia.edu/templates-resources/digital
+[url] - [code-200] - https://brand.virginia.edu/libraries/swiper/dist/js/swiper.jquery.js?to9yvw
+https://brand.virginia.edu/brand-basics/get-support
+https://brand.virginia.edu/core

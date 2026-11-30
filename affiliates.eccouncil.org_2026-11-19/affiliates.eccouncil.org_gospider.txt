@@ -1,0 +1,106 @@
+https://affiliates.eccouncil.org/
+https://affiliates.eccouncil.org
+[aws-s3] - ambassador-api.s3.amazonaws.com
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/_buildManifest.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/chunks/pages/index-640c7ede77336839.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://affiliates.eccouncil.org/manifest.json
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/_ssgManifest.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/chunks/main-60e7492e9d9f822a.js
+
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/chunks/webpack-6509b444808bd5c7.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/chunks/framework-ffd2beb7f6737a32.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/chunks/pages/_app-e18ff1223047dcbb.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/869-d245033c9144f8be.js
+https://affiliates.eccouncil.org/app
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/index-640c7ede77336839.js
+https://affiliates.eccouncil.org/api/manifest
+https://affiliates.eccouncil.org/register
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/index-640c7ede77336839.js
+https://affiliates.eccouncil.org/unsubscribe
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/activity-portal-06ffd531b7a4957e.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/unsubscribe-2becc12833366de4.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/payouts/refresh-e7f42c1a15cddfc6.js
+https://affiliates.eccouncil.org/app/stats
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/sharing-03bafd2b102575c4.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/payouts/return-b5fd9e240e3359cf.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/unsubscribe-2becc12833366de4.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/_error-21ec54c6250d5c3e.js
+https://affiliates.eccouncil.org/logout
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/set-password-33515d6496754fad.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app-b8d0db146045d3fe.js
+https://affiliates.eccouncil.org/dashboard/[[...campaignID]]
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/forgot-b39bffd3d480d842.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/storefront-d208e98d7ff46f4a.js
+https://affiliates.eccouncil.org/forgot
+https://affiliates.eccouncil.org/app/sharing
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/v3-e8d19a7a24aa75fc.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/sharing-03bafd2b102575c4.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/103-7fbcd4a98164da9b.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/assets-4fe7713c080dcaed.js
+https://affiliates.eccouncil.org/login
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/storefront/v3-517c079deeef4e65.js
+https://affiliates.eccouncil.org/app/v3
+https://affiliates.eccouncil.org/app/rewards/v3
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/payments/ach-direct-deposit-d3bc58f2fd21baaa.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/103-7fbcd4a98164da9b.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/login-314b21880c77fb0f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/v3-e8d19a7a24aa75fc.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/register-75a839482509f26c.js
+https://affiliates.eccouncil.org/app/rewards
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/654-f898041fb46ae23f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/login-314b21880c77fb0f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/rewards-e2515849ddfc1e3a.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/payouts/return-b5fd9e240e3359cf.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/2bd5674f-e55eb07f44b91cc1.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/transactions-eae8259d465cc460.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/register-75a839482509f26c.js
+https://affiliates.eccouncil.org/app/referral-network
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/payments/ach-direct-deposit-d3bc58f2fd21baaa.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/816-0a34583a2b85850f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/rewards/v3-bed7fc3b5e7162e1.js
+https://affiliates.eccouncil.org/app/payouts/refresh
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/transactions-eae8259d465cc460.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/566-980f0c0cd7fa7c2f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/referral-network-b3a060b453cc36a4.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/referral-network-b3a060b453cc36a4.js
+https://affiliates.eccouncil.org/app/payouts/return
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/forgot-b39bffd3d480d842.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/803-b7ed77d447bba712.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/rewards/v3-bed7fc3b5e7162e1.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/654-f898041fb46ae23f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/set-password-33515d6496754fad.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/assets-4fe7713c080dcaed.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/684-2236c091917658f9.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/account-3049cef5cccda901.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/sso/login-e6341994386540e1.js
+https://affiliates.eccouncil.org/app/payments/ach-direct-deposit
+https://affiliates.eccouncil.org/app/transactions
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/stats-532614ec97182289.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/_error-21ec54c6250d5c3e.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/566-980f0c0cd7fa7c2f.js
+https://affiliates.eccouncil.org/app/account
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/stats-532614ec97182289.js
+https://affiliates.eccouncil.org/app/activity-portal
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/storefront-d208e98d7ff46f4a.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/account-3049cef5cccda901.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app/rewards-e2515849ddfc1e3a.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/storefront/v3-517c079deeef4e65.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/sso/login-e6341994386540e1.js
+https://affiliates.eccouncil.org/storefront/v3
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/payouts/refresh-e7f42c1a15cddfc6.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/app-b8d0db146045d3fe.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/803-b7ed77d447bba712.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/376-1d60f257e7a377ee.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/logout-35940491275dec82.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/766-1ee63816f1211eb4.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/376-1d60f257e7a377ee.js
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/pages/logout-35940491275dec82.js
+https://affiliates.eccouncil.org/set-password
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/766-1ee63816f1211eb4.js
+https://affiliates.eccouncil.org/sso/login
+[url] - [code-200] - https://affiliates.eccouncil.org/static/chunks/816-0a34583a2b85850f.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/684-2236c091917658f9.js
+[url] - [code-200] - https://affiliates.eccouncil.org/_next/static/7Z2moYNkIm48VYO60ZWK2/static/chunks/pages/app/activity-portal-06ffd531b7a4957e.js
+https://affiliates.eccouncil.org/storefront
+https://affiliates.eccouncil.org/app/assets

@@ -1,0 +1,17 @@
+https://community.fyers.in
+https://community.fyers.in/community/
+https://community.fyers.in/community/admin/
+https://community.fyers.in/community/auth/
+https://community.fyers.in/community/assets/js/browser-update*.js
+https://community.fyers.in/community/email/
+https://community.fyers.in/community/session
+https://community.fyers.in/community/user-api-key
+https://community.fyers.in/community/*?api_key*
+https://community.fyers.in/community/*?*api_key*
+https://community.fyers.in/community/badges
+https://community.fyers.in/community/my
+https://community.fyers.in/community/search
+https://community.fyers.in/community/tag/*/l
+https://community.fyers.in/community/g
+https://community.fyers.in/community/t/*/*.rss
+https://community.fyers.in/community/c/*.rss

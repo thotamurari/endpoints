@@ -1,0 +1,10 @@
+https://commonsrdf.yourepo.com/
+https://commonsrdf.yourepo.com/.well-known/
+https://commonsrdf.yourepo.com/Release
+https://commonsrdf.yourepo.com/cgi-bin
+https://commonsrdf.yourepo.com/payment_endpoint
+https://commonsrdf.yourepo.com/*.inc$
+https://commonsrdf.yourepo.com/*.cgi
+https://commonsrdf.yourepo.com/*.bz2$
+https://commonsrdf.yourepo.com/*.deb$
+https://commonsrdf.yourepo.com

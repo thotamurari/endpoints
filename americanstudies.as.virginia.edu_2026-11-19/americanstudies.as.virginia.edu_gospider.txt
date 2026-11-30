@@ -1,0 +1,89 @@
+https://americanstudies.as.virginia.edu/core/*.css$
+https://americanstudies.as.virginia.edu/core/*.css?
+https://americanstudies.as.virginia.edu/core/*.js$
+https://americanstudies.as.virginia.edu/core/*.js?
+https://americanstudies.as.virginia.edu/core/*.avif
+https://americanstudies.as.virginia.edu/core/*.gif
+https://americanstudies.as.virginia.edu/core/*.jpg
+https://americanstudies.as.virginia.edu/core/*.jpeg
+https://americanstudies.as.virginia.edu/core/*.png
+https://americanstudies.as.virginia.edu/core/*.svg
+https://americanstudies.as.virginia.edu/core/*.webp
+https://americanstudies.as.virginia.edu/profiles/*.css$
+https://americanstudies.as.virginia.edu/profiles/*.css?
+https://americanstudies.as.virginia.edu/profiles/*.js$
+https://americanstudies.as.virginia.edu/profiles/*.js?
+https://americanstudies.as.virginia.edu/profiles/*.avif
+https://americanstudies.as.virginia.edu/profiles/*.gif
+https://americanstudies.as.virginia.edu/profiles/*.jpg
+https://americanstudies.as.virginia.edu/profiles/*.jpeg
+https://americanstudies.as.virginia.edu/profiles/*.png
+https://americanstudies.as.virginia.edu/profiles/*.svg
+https://americanstudies.as.virginia.edu/profiles/*.webp
+https://americanstudies.as.virginia.edu/core/
+https://americanstudies.as.virginia.edu/profiles/
+https://americanstudies.as.virginia.edu/README.md
+https://americanstudies.as.virginia.edu/composer/Metapackage/README.txt
+https://americanstudies.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://americanstudies.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://americanstudies.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://americanstudies.as.virginia.edu/composer/Template/README.txt
+https://americanstudies.as.virginia.edu/modules/README.txt
+https://americanstudies.as.virginia.edu/sites/README.txt
+https://americanstudies.as.virginia.edu/themes/README.txt
+https://americanstudies.as.virginia.edu/admin/
+https://americanstudies.as.virginia.edu/comment/reply/
+https://americanstudies.as.virginia.edu/filter/tips
+https://americanstudies.as.virginia.edu/node/add/
+https://americanstudies.as.virginia.edu/search/
+https://americanstudies.as.virginia.edu/search?
+https://americanstudies.as.virginia.edu/user/register
+https://americanstudies.as.virginia.edu/user/password
+https://americanstudies.as.virginia.edu/user/login
+https://americanstudies.as.virginia.edu/user/logout
+https://americanstudies.as.virginia.edu/media/oembed
+https://americanstudies.as.virginia.edu/*/media/oembed
+https://americanstudies.as.virginia.edu/index.php/admin/
+https://americanstudies.as.virginia.edu/index.php/comment/reply/
+https://americanstudies.as.virginia.edu/index.php/filter/tips
+https://americanstudies.as.virginia.edu/index.php/node/add/
+https://americanstudies.as.virginia.edu/index.php/search/
+https://americanstudies.as.virginia.edu/index.php/search?
+https://americanstudies.as.virginia.edu/index.php/user/password
+https://americanstudies.as.virginia.edu/index.php/user/register
+https://americanstudies.as.virginia.edu/index.php/user/login
+https://americanstudies.as.virginia.edu/index.php/user/logout
+https://americanstudies.as.virginia.edu/index.php/media/oembed
+https://americanstudies.as.virginia.edu/index.php/*/media/oembed
+https://americanstudies.as.virginia.edu
+https://americanstudies.as.virginia.edu/
+[url] - [code-200] - https://americanstudies.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.dom.umd.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/dist/js/init.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.core.umd.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/themes/claro/js/messages.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/dist/js/accent.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/themes/claro/js/ajax.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/dist/js/messages.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/dist/js/sticky.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/themes/contrib/gin/dist/js/tooltip.js?tolxy9
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://americanstudies.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://americanstudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js

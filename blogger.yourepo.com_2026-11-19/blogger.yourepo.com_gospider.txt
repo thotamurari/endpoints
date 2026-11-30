@@ -1,0 +1,10 @@
+https://blogger.yourepo.com/
+https://blogger.yourepo.com/.well-known/
+https://blogger.yourepo.com/Release
+https://blogger.yourepo.com/cgi-bin
+https://blogger.yourepo.com/payment_endpoint
+https://blogger.yourepo.com/*.inc$
+https://blogger.yourepo.com/*.cgi
+https://blogger.yourepo.com/*.bz2$
+https://blogger.yourepo.com/*.deb$
+https://blogger.yourepo.com

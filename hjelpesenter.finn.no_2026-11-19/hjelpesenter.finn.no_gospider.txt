@@ -1,0 +1,94 @@
+https://hjelpesenter.finn.no/children
+https://hjelpesenter.finn.no/groups
+https://hjelpesenter.finn.no/organizations
+https://hjelpesenter.finn.no/requests
+https://hjelpesenter.finn.no/registration
+https://hjelpesenter.finn.no/plans
+https://hjelpesenter.finn.no/accounts
+https://hjelpesenter.finn.no/account
+https://hjelpesenter.finn.no/proxy
+https://hjelpesenter.finn.no/rules
+https://hjelpesenter.finn.no/tags
+https://hjelpesenter.finn.no/ticket_fields
+https://hjelpesenter.finn.no/reports
+https://hjelpesenter.finn.no/search
+https://hjelpesenter.finn.no/slas
+https://hjelpesenter.finn.no/integrations
+https://hjelpesenter.finn.no/users
+https://hjelpesenter.finn.no/suspended_tickets
+https://hjelpesenter.finn.no/events
+https://hjelpesenter.finn.no/console
+https://hjelpesenter.finn.no/requests/*/satisfaction/
+https://hjelpesenter.finn.no/hc/activity
+https://hjelpesenter.finn.no/hc/change_language/
+https://hjelpesenter.finn.no/hc/communities/public/topics/*?*filter=
+https://hjelpesenter.finn.no/hc/communities/public/questions$
+https://hjelpesenter.finn.no/hc/communities/public/questions?*filter=
+https://hjelpesenter.finn.no/hc/communities/public/questions/unanswered
+https://hjelpesenter.finn.no/hc/*/signin
+https://hjelpesenter.finn.no/hc/requests/
+https://hjelpesenter.finn.no/hc/*/requests/
+https://hjelpesenter.finn.no/hc/*/requests/new
+https://hjelpesenter.finn.no/hc/*/search
+https://hjelpesenter.finn.no/api/v2/help_center/*/articles/*/stats/view
+https://hjelpesenter.finn.no/api/v2/help_center/community/posts/*/stats/view
+https://hjelpesenter.finn.no/access/normal
+https://hjelpesenter.finn.no/access/sso_bypass
+https://hjelpesenter.finn.no/access/unauthenticated
+https://hjelpesenter.finn.no/theming
+https://hjelpesenter.finn.no/knowledge
+https://hjelpesenter.finn.no/access/
+https://hjelpesenter.finn.no/auth/
+https://hjelpesenter.finn.no/cdn-cgi/
+https://hjelpesenter.finn.no/tickets
+https://hjelpesenter.finn.no
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Ftags&role=end_user
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Fusers&role=end_user
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Fsuspended_tickets&role=end_user
+https://hjelpesenter.finn.no/auth/v3/signin?role=end_user
+https://hjelpesenter.finn.no/agent/admin/ticket_fields
+https://hjelpesenter.finn.no/hc/favicon
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://hjelpesenter.finn.no/auth/v3/signin?brand_id=20991582867602&return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Ftheming&role=end_user
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Forganizations&role=end_user
+https://hjelpesenter.finn.no/hc
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Frules&role=end_user
+https://m10s-customer-operations.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fhjelpesenter.finn.no%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://m10s-customer-operations.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://hjelpesenter.finn.no/auth/v3/_next/static/chunks/static/chunks/
+https://hjelpesenter.finn.no/auth/v3/_next/image
+https://hjelpesenter.finn.no/auth/v3/_next/
+https://hjelpesenter.finn.no/access/login
+https://hjelpesenter.finn.no/mobile/redirect
+https://hjelpesenter.finn.no/auth/v3/api/v1/login/magic
+[url] - [code-200] - https://hjelpesenter.finn.no/api/v2/users/me.json
+https://hjelpesenter.finn.no/auth/v3/password/forgot
+https://hjelpesenter.finn.no/auth/v3/signin
+https://hjelpesenter.finn.no/mobile/switcher?is_mobile=false

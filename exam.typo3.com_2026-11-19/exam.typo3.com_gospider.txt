@@ -1,0 +1,18 @@
+https://exam.typo3.com
+[url] - [code-200] - https://app.usercentrics.eu/latest/main.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/typo3-universe.js
+https://exam.typo3.com/guide
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/webcomponents-loader.js
+https://exam.typo3.com/
+[url] - [code-200] - https://exam.typo3.com/build/runtime.eab71a29.js
+
+[url] - [code-200] - https://exam.typo3.com/build/808.e8994d5d.js
+https://exam.typo3.com/events
+https://login.typo3.com/realms/TYPO3/protocol/openid-connect/auth?scope=openid%20profile%20roles%20email&state=2ed5361996fdd0f8f6b6afc3ccd4b452&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fexam.typo3.com%2Foauth%2Fcallback&client_id=exam-typo3-com
+[url] - [code-200] - https://exam.typo3.com/bundles/template/app.5c574c07.js
+[url] - [code-200] - https://exam.typo3.com/build/app.d341f0be.js
+https://exam.typo3.com/build/
+[url] - [code-200] - https://login.typo3.com/resources/0jwhb/login/typo3/public/login.js
+[url] - [code-200] - https://login.typo3.com/resources/0jwhb/login/typo3/js/menu-button-links.js
+[url] - [code-200] - https://login.typo3.com/resources/0jwhb/login/typo3/js/passwordVisibility.js
+https://login.typo3.com/realms/TYPO3/login-actions/reset-credentials?client_id=exam-typo3-com&tab_id=v1cDeO0B2SQ&client_data=eyJydSI6Imh0dHBzOi8vZXhhbS50eXBvMy5jb20vb2F1dGgvY2FsbGJhY2siLCJydCI6ImNvZGUiLCJzdCI6IjJlZDUzNjE5OTZmZGQwZjhmNmI2YWZjM2NjZDRiNDUyIn0

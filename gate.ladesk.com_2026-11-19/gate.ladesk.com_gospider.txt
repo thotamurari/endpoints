@@ -1,0 +1,19 @@
+https://gate.ladesk.com/agent/
+https://gate.ladesk.com/api/
+https://gate.ladesk.com/include/
+https://gate.ladesk.com/install/
+https://gate.ladesk.com/build/
+https://gate.ladesk.com/plugins/
+https://gate.ladesk.com/samples_tests/
+https://gate.ladesk.com
+https://gate.ladesk.com/
+https://gate.ladesk.com/index.php?type=css&v=5.70.3.20261113104659&c=1794862276
+https://gate.ladesk.com/login
+[url] - [code-200] - https://gate.ladesk.com/static/webpack/liveagent-common-bundle/bundle-f89035f40d5b877e1138.esm.js
+[url] - [code-200] - https://gate.ladesk.com/themes/kb/material_kb/js/fixedmenu.js?v=5.70.3.20261113104659
+[url] - [code-200] - https://gate.ladesk.com/static/webpack/liveagent-common-bundle/stringutils-1831e68dca994e2e0f88.esm.js
+[url] - [code-200] - https://gate.ladesk.com/agent/js/com.qualityunit.liveagent.AgentLogin.nocache.js?v=5.70.3.20261113104659
+[url] - [code-200] - https://gate.ladesk.com/static/webpack/liveagent-common-bundle/gadriver-74c5af447fa93e263d7d.esm.js
+https://gate.ladesk.com/my_tickets
+[url] - [code-200] - https://gate.ladesk.com/js/com.qualityunit.liveagent.KbLogin.nocache.js?v=5.70.3.20261113104659
+

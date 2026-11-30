@@ -1,0 +1,120 @@
+https://disabilitystudies.as.virginia.edu/core/*.css$
+https://disabilitystudies.as.virginia.edu/core/*.css?
+https://disabilitystudies.as.virginia.edu/core/*.js$
+https://disabilitystudies.as.virginia.edu/core/*.js?
+https://disabilitystudies.as.virginia.edu/core/*.avif
+https://disabilitystudies.as.virginia.edu/core/*.gif
+https://disabilitystudies.as.virginia.edu/core/*.jpg
+https://disabilitystudies.as.virginia.edu/core/*.jpeg
+https://disabilitystudies.as.virginia.edu/core/*.png
+https://disabilitystudies.as.virginia.edu/core/*.svg
+https://disabilitystudies.as.virginia.edu/core/*.webp
+https://disabilitystudies.as.virginia.edu/profiles/*.css$
+https://disabilitystudies.as.virginia.edu/profiles/*.css?
+https://disabilitystudies.as.virginia.edu/profiles/*.js$
+https://disabilitystudies.as.virginia.edu/profiles/*.js?
+https://disabilitystudies.as.virginia.edu/profiles/*.avif
+https://disabilitystudies.as.virginia.edu/profiles/*.gif
+https://disabilitystudies.as.virginia.edu/profiles/*.jpg
+https://disabilitystudies.as.virginia.edu/profiles/*.jpeg
+https://disabilitystudies.as.virginia.edu/profiles/*.png
+https://disabilitystudies.as.virginia.edu/profiles/*.svg
+https://disabilitystudies.as.virginia.edu/profiles/*.webp
+https://disabilitystudies.as.virginia.edu/core/
+https://disabilitystudies.as.virginia.edu/profiles/
+https://disabilitystudies.as.virginia.edu/README.md
+https://disabilitystudies.as.virginia.edu/composer/Metapackage/README.txt
+https://disabilitystudies.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://disabilitystudies.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://disabilitystudies.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://disabilitystudies.as.virginia.edu/composer/Template/README.txt
+https://disabilitystudies.as.virginia.edu/modules/README.txt
+https://disabilitystudies.as.virginia.edu/sites/README.txt
+https://disabilitystudies.as.virginia.edu/themes/README.txt
+https://disabilitystudies.as.virginia.edu/admin/
+https://disabilitystudies.as.virginia.edu/comment/reply/
+https://disabilitystudies.as.virginia.edu/filter/tips
+https://disabilitystudies.as.virginia.edu/node/add/
+https://disabilitystudies.as.virginia.edu/search/
+https://disabilitystudies.as.virginia.edu/search?
+https://disabilitystudies.as.virginia.edu/user/register
+https://disabilitystudies.as.virginia.edu/user/password
+https://disabilitystudies.as.virginia.edu/user/login
+https://disabilitystudies.as.virginia.edu/user/logout
+https://disabilitystudies.as.virginia.edu/media/oembed
+https://disabilitystudies.as.virginia.edu/*/media/oembed
+https://disabilitystudies.as.virginia.edu/index.php/admin/
+https://disabilitystudies.as.virginia.edu/index.php/comment/reply/
+https://disabilitystudies.as.virginia.edu/index.php/filter/tips
+https://disabilitystudies.as.virginia.edu/index.php/node/add/
+https://disabilitystudies.as.virginia.edu/index.php/search/
+https://disabilitystudies.as.virginia.edu/index.php/search?
+https://disabilitystudies.as.virginia.edu/index.php/user/password
+https://disabilitystudies.as.virginia.edu/index.php/user/register
+https://disabilitystudies.as.virginia.edu/index.php/user/login
+https://disabilitystudies.as.virginia.edu/index.php/user/logout
+https://disabilitystudies.as.virginia.edu/index.php/media/oembed
+https://disabilitystudies.as.virginia.edu/index.php/*/media/oembed
+https://disabilitystudies.as.virginia.edu
+https://disabilitystudies.as.virginia.edu/
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+https://disabilitystudies.as.virginia.edu/events
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?toly0n
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly0n
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly0n
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+https://disabilitystudies.as.virginia.edu/why-disability-studies
+https://disabilitystudies.as.virginia.edu/program-courses
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/themes/custom/global_theme/lib/js/accordion-submenu.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/progress.js?v=11.4.11
+https://disabilitystudies.as.virginia.edu/courses
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/displace.js?v=11.4.11
+https://disabilitystudies.as.virginia.edu/program
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/position.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+https://disabilitystudies.as.virginia.edu/contact-us
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly0n
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/themes/custom/global_theme/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/themes/custom/global_theme/lib/js/eyebrow-search.js?v=11.4.11
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+https://disabilitystudies.as.virginia.edu/publications
+https://disabilitystudies.as.virginia.edu/people
+[url] - [code-200] - https://disabilitystudies.as.virginia.edu/modules/contrib/google_tag/js/gtm.js

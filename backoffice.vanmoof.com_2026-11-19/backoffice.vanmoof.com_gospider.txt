@@ -1,0 +1,13 @@
+https://backoffice.vanmoof.com/
+https://backoffice.vanmoof.com
+[url] - [code-200] - https://backoffice.vanmoof.com/js/vendor/bootstrap.min.js
+[url] - [code-200] - https://backoffice.vanmoof.com/js/vendor/modernizr-2.8.3.min.js
+https://backoffice.vanmoof.com/auth/login
+[url] - [code-200] - https://backoffice.vanmoof.com/js/frontend.js?id=47079d256cdce8007284
+
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js
+[url] - [code-200] - https://backoffice.vanmoof.com/js/vendor/jquery-1.11.2.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.15.35/js/bootstrap-datetimepicker.min.js
+https://backoffice.vanmoof.com/password/email
+https://backoffice.vanmoof.com/mfa/reset/email

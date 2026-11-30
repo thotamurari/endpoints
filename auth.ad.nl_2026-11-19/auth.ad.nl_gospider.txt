@@ -1,0 +1,23 @@
+https://auth.ad.nl/register/submitRegistration*
+https://auth.ad.nl/home/register*
+https://auth.ad.nl/register
+https://auth.ad.nl/member
+https://auth.ad.nl/member/*
+https://auth.ad.nl/admin
+https://auth.ad.nl/admin/*
+https://auth.ad.nl/consumer
+https://auth.ad.nl/consumer/*
+https://auth.ad.nl/publisher
+https://auth.ad.nl/publisher/*
+https://auth.ad.nl/id/api/v1/identity/userinfo
+https://auth.ad.nl
+[url] - [code-200] - https://auth.ad.nl/js/captcha-utils.js
+[url] - [code-200] - https://auth.ad.nl/js/bootstrap-modern.min.js
+
+https://auth.ad.nl/manifest.json
+[url] - [code-200] - https://auth.ad.nl/js/jquery-postmessage.min.js
+[url] - [code-200] - https://auth.ad.nl/js/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://auth.ad.nl/js/mother-modern-2.0.js?v=17.34.2
+[url] - [code-200] - https://auth.ad.nl/js/jquery/jquery-3.6.0.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=
+https://auth.ad.nl/js/ZeroClipboard.swf

@@ -1,0 +1,82 @@
+https://education.yandex.kz/classroom
+https://education.yandex.kz/start
+https://education.yandex.kz/service
+https://education.yandex.kz/platform
+https://education.yandex.kz/parent
+https://education.yandex.kz/test-run
+https://education.yandex.kz/not-found
+https://education.yandex.kz/registration
+https://education.yandex.kz/job
+https://education.yandex.kz/external
+https://education.yandex.kz/*?lessonId=*
+https://education.yandex.kz/%20/forbidden/%2A
+https://education.yandex.kz/*/auth
+https://education.yandex.kz/*?amp*
+https://education.yandex.kz/*?clid*
+https://education.yandex.kz/uchitel/intensiv
+https://education.yandex.kz/*SETTINGS/
+https://education.yandex.kz/distant-webinar/2
+https://education.yandex.kz/*?tags=*
+https://education.yandex.kz/*?authors=*
+https://education.yandex.kz/*?tracks=*
+https://education.yandex.kz/*?formats=*
+https://education.yandex.kz/*?services=*
+https://education.yandex.kz/*?collections=*
+https://education.yandex.kz/mailing-list/unsubscribe/
+https://education.yandex.kz/*/search*
+https://education.yandex.kz/robo/schoolbook
+https://education.yandex.kz/robo/physical/blockly
+https://education.yandex.kz/warchive
+https://education.yandex.kz/projects/warchive
+https://education.yandex.kz/lpc-internal/
+https://education.yandex.kz/edu-portal/
+https://education.yandex.kz/catalog/
+https://education.yandex.kz/events/
+https://education.yandex.kz/parents
+https://education.yandex.kz/spec/yaweekend
+https://education.yandex.kz/catalog/$
+https://education.yandex.kz/catalog/?
+https://education.yandex.kz/events/$
+https://education.yandex.kz/events/?
+https://education.yandex.kz/*.js
+https://education.yandex.kz/*.css
+https://education.yandex.kz/*.jpg
+https://education.yandex.kz/*.jpeg
+https://education.yandex.kz/*.png
+https://education.yandex.kz/*.gif
+https://education.yandex.kz
+[url] - [code-200] - https://yastatic-net.ru/s3/robo-marvel/robo-marvel/releases/freeze/main.ddd61eb2de308b8a.js
+[url] - [code-200] - https://yastatic-net.ru/s3/robo-marvel/robo-marvel/releases/freeze/vendors.94df05cca8cb8646.js
+https://education.yandex.kz/uchebnik
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/hints.13cd4c4aaf077f3c.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/parentAddCourses.fa20c9137e93b88b.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/parentBanners.5a564fe4cb047740.js?v=43.896.0
+
+[url] - [code-200] - https://plcn-static.s3.yandex.net/static/libs/core-js/shim.min.js
+[url] - [code-200] - https://yastatic.net/s3/frontend/yandex-font/v0.0.2/browser.js
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/basePlate.7027c2ae7f9aa449.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/featureFlags.e147e7aeac4b8824.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/lmsByGeoId.e0cbdf4de6db920f.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/messages/index.ru.74bce7dfd797079c.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/indexpage.0fc4a593a846df18.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/mailPermissionConfig.fa20c9137e93b88b.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/coursesLandingData.fa20c9137e93b88b.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/aboutPlusKidsConfig.3fd6a14a16d6052d.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/webinars.727ba5ad179cd84b.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/studentOnboardingBanners.c08475bf51147ada.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/mobileVersion.79991f5cff239b39.js?v=43.896.0
+[url] - [code-200] - https://education.yandex.kz/static/plucker/bunker/subjectConfig.8f76ed34317654c0.js?v=43.896.0
+[url] - [code-200] - https://yastatic.net/s3/plcn-static/static/plucker/43.896.0/build/plucker/bundles/index/index.bundle.js
+https://education.yandex.kz/registration/
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/50974.js
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/52880.js
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/51125.js
+[url] - [code-200] - https://yastatic.net/s3/lpc-ext/static/_lib/swiper/12.0.3/swiper-bundle.min.js
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom.js
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/53274.js
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/0b0b1006075e90c2.js
+[url] - [code-200] - https://yastatic.net/react/17.0.2/react-with-dom.min.js
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/52980.js
+[url] - [code-200] - https://yastatic.net/s3/lpc/custom-js/34bd49417814e314.js
+https://education.yandex.kz/
+https://education.yandex.kz/physicalai

@@ -1,0 +1,7 @@
+https://bistate.goquiq.com/
+https://bistate.goquiq.com/idp/quiq/login
+[url] - [code-200] - https://bistate.goquiq.com/server/assets/quiq-idp-ui/script/login.js
+https://bistate.goquiq.com/idp/quiq/request-reset
+[url] - [code-200] - https://bistate.goquiq.com/server/assets/quiq-idp-ui/script/core.js
+[url] - [code-200] - https://bistate.goquiq.com/server/assets/quiq-idp-ui/script/password-reset-request.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js

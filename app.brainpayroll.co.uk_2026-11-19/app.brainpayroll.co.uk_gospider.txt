@@ -1,0 +1,11 @@
+https://app.brainpayroll.co.uk
+https://app.brainpayroll.co.uk/
+[url] - [code-200] - https://app.brainpayroll.co.uk/assets/scripts/index-init.js
+[url] - [code-200] - https://app.brainpayroll.co.uk/runtime.700cb423f253cea5.js
+[url] - [code-200] - https://app.brainpayroll.co.uk/polyfills.5f202fbd28faee69.js
+
+https://app.brainpayroll.co.uk/#/login?state=reportApproval
+https://app.brainpayroll.co.uk/#/login?state=customDrive
+[url] - [code-200] - https://app.brainpayroll.co.uk/main.6397396ec17a9bd1.js?1.80.200
+https://app.brainpayroll.co.uk/#/login?state=informationReport
+https://app.brainpayroll.co.uk/#/login?state=sharedDrive

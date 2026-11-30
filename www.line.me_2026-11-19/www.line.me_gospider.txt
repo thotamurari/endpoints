@@ -1,0 +1,22 @@
+https://www.line.me/en/
+https://www.line.me/tw/
+https://www.line.me/id/
+[url] - [code-200] - https://www.line.me/static/js/image-lazyloding.js
+https://www.line.me/th/
+[url] - [code-200] - https://www.line.me/static/js/api-key.js
+[url] - [code-200] - https://www.line.me/static/js/common.js
+[url] - [code-200] - https://www.line.me/static/js/content-service.min.js
+
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js
+https://www.line.me/ja/
+[url] - [code-200] - https://www.line.me/static/js/content-service.js
+https://www.line.me/ko/
+[url] - [code-200] - https://www.line.me/static/js/common.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.js
+https://www.line.me/static/img/
+https://www.line.me/banner/items?page=1&limit=100&_status=PUBLISH&locale=
+https://www.line.me/main_service/items?page=1&limit=100&_status=PUBLISH&locale=
+https://www.line.me/all_product/items?page=1&limit=100&_status=PUBLISH&locale=
+https://www.line.me/communication/items?page=1&limit=100&_status=PUBLISH&locale=
+https://www.line.me/service_banner/item?_status=PUBLISH&locale=
+https://www.line.me/single_banner/item?_status=PUBLISH&locale=

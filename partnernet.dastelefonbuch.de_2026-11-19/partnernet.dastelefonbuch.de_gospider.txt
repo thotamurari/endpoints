@@ -1,0 +1,23 @@
+https://partnernet.dastelefonbuch.de
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.js
+https://partnernet.dastelefonbuch.de/registration-page/
+https://partnernet.dastelefonbuch.de/?tx_felogin_login%5Baction%5D=recovery&tx_felogin_login%5Bcontroller%5D=PasswordRecovery&cHash=2edb5695d7d1a5ce349cfcb5c50658dc
+https://partnernet.dastelefonbuch.de/home
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/tb_partner_sitepackage/Resources/Public/JavaScript/Src/jquery-3.7.1.min.js?1724137949
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/tb_partner_sitepackage/Resources/Public/JavaScript/Src/bootstrap413.min.js?1681808054
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/tb_partner_is_tracking/Resources/Public/JavaScript/Src/highshart/highcharts.js?1582619344
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/verlag/Resources/Public/Javascript/main.js?1582619344
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/tb_partner_terminkalender/Resources/Public/js/dncalendar.js?1592991322
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/sr_feuser_register/Resources/Public/JavaScript/jsfunc.updateform.js?1582619344
+https://partnernet.dastelefonbuch.de/footer-content/datenschutz
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/tb_partner_sitepackage/Resources/Public/JavaScript/Dist/scripts.js?1582619344
+https://partnernet.dastelefonbuch.de/
+https://partnernet.dastelefonbuch.de/?tx_felogin_login%5Baction%5D=login&tx_felogin_login%5Bcontroller%5D=Login&cHash=7b60fcaf1a50dcd373ed3b5ec26ea326
+[url] - [code-200] - https://partnernet.dastelefonbuch.de/typo3conf/ext/tb_partner_sitepackage/Resources/Public/JavaScript/Src/tb_partner.js?1724137949
+
+https://partnernet.dastelefonbuch.de/text/plain
+https://partnernet.dastelefonbuch.de/text/html
+https://partnernet.dastelefonbuch.de/application/x-www-form-urlencoded
+https://partnernet.dastelefonbuch.de/text/xml
+https://partnernet.dastelefonbuch.de/highcharts/highcharts

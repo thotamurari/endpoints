@@ -1,0 +1,79 @@
+https://counterstrike.zendesk.com
+https://counterstrike.zendesk.com/children
+https://counterstrike.zendesk.com/groups
+https://counterstrike.zendesk.com/organizations
+https://counterstrike.zendesk.com/requests
+https://counterstrike.zendesk.com/registration
+https://counterstrike.zendesk.com/plans
+https://counterstrike.zendesk.com/accounts
+https://counterstrike.zendesk.com/account
+https://counterstrike.zendesk.com/proxy
+https://counterstrike.zendesk.com/rules
+https://counterstrike.zendesk.com/tags
+https://counterstrike.zendesk.com/ticket_fields
+https://counterstrike.zendesk.com/reports
+https://counterstrike.zendesk.com/search
+https://counterstrike.zendesk.com/slas
+https://counterstrike.zendesk.com/integrations
+https://counterstrike.zendesk.com/users
+https://counterstrike.zendesk.com/suspended_tickets
+https://counterstrike.zendesk.com/events
+https://counterstrike.zendesk.com/console
+https://counterstrike.zendesk.com/requests/*/satisfaction/
+https://counterstrike.zendesk.com/hc/activity
+https://counterstrike.zendesk.com/hc/change_language/
+https://counterstrike.zendesk.com/hc/communities/public/topics/*?*filter=
+https://counterstrike.zendesk.com/hc/communities/public/questions$
+https://counterstrike.zendesk.com/hc/communities/public/questions?*filter=
+https://counterstrike.zendesk.com/hc/communities/public/questions/unanswered
+https://counterstrike.zendesk.com/hc/*/signin
+https://counterstrike.zendesk.com/hc/requests/
+https://counterstrike.zendesk.com/hc/*/requests/
+https://counterstrike.zendesk.com/hc/*/requests/new
+https://counterstrike.zendesk.com/hc/*/search
+https://counterstrike.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://counterstrike.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://counterstrike.zendesk.com/access/normal
+https://counterstrike.zendesk.com/access/sso_bypass
+https://counterstrike.zendesk.com/access/unauthenticated
+https://counterstrike.zendesk.com/theming
+https://counterstrike.zendesk.com/knowledge
+https://counterstrike.zendesk.com/access/
+https://counterstrike.zendesk.com/auth/
+https://counterstrike.zendesk.com/cdn-cgi/
+https://counterstrike.zendesk.com/tickets
+https://counterstrike.zendesk.com/agent/admin/ticket_fields
+https://www.nexon.com/account/en/login/zendesk?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Forganizations&timestamp=1795071662&brand_id=3341966
+https://www.nexon.com/account/en/login/zendesk?locale_id=1&timestamp=1795071662&brand_id=3341966&return_to=https%3A%2F%2Fcounterstrike.zendesk.com
+https://www.nexon.com/account/en/login/zendesk?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Fusers&timestamp=1795071662&brand_id=3341966
+https://www.nexon.com/account/en/login/zendesk?locale_id=1&timestamp=1795071663&brand_id=3341966&return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Ftheming
+https://www.nexon.com/account/en/login/zendesk?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Fsuspended_tickets&timestamp=1795071662&brand_id=3341966
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://playersupport.nexon.com/auth/v3/signin?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Freports&role=agent
+https://playersupport.nexon.com/auth/v3/signin?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Ftickets&role=agent
+https://www.nexon.com/account/en/login/zendesk?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Ftags&timestamp=1795071662&brand_id=3341966
+https://www.nexon.com/account/en/login/zendesk?return_to=https%3A%2F%2Fcounterstrike.zendesk.com%2Frules&timestamp=1795071662&brand_id=3341966
+https://counterstrike.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://counterstrike.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://www.nexon.com/config/environment.js
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+[url] - [code-200] - https://web.nxfs.nexon.com/toolkit/js/arena-sid.js
+[url] - [code-200] - https://web.nxfs.nexon.com/nav-lib/dynamic/gnb-lib.js
+[url] - [code-200] - https://web.nxfs.nexon.com/account/static/js/google-analytics.js
+[url] - [code-200] - https://regional.nxfs.nexon.com/sub-region.js
+[url] - [code-200] - https://web.nxfs.nexon.com/account/assets/js/app.51781360.js
+[url] - [code-200] - https://web.nxfs.nexon.com/account/assets/js/chunk-vendors.0d5a6a26.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://playersupport.nexon.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

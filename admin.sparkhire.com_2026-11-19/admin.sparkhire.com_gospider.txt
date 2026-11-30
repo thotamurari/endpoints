@@ -1,0 +1,19 @@
+https://admin.sparkhire.com/
+https://admin.sparkhire.com/login
+https://admin.sparkhire.com/img/favicon/site.webmanifest
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/bootstrap/dist/js/bootstrap.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/neon-custom.js
+https://admin.sparkhire.com/opensearch.xml
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/dompurify/dist/purify.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/toastr.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/resizeable.js
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/clipboard/dist/clipboard.min.js
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/jquery/dist/jquery.min.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/neon-api.js
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/bootstrap/dist/js/bootstrap.min.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/main-gsap.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/joinable.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/neon-demo.js
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/jquery/dist/jquery.js
+[url] - [code-200] - https://admin.sparkhire.com/node_modules/clipboard/dist/clipboard.js
+[url] - [code-200] - https://admin.sparkhire.com/assets/js/neon-chat.js

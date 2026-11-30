@@ -1,0 +1,10 @@
+https://akamai.yourepo.com
+https://akamai.yourepo.com/
+https://akamai.yourepo.com/.well-known/
+https://akamai.yourepo.com/Release
+https://akamai.yourepo.com/cgi-bin
+https://akamai.yourepo.com/payment_endpoint
+https://akamai.yourepo.com/*.inc$
+https://akamai.yourepo.com/*.cgi
+https://akamai.yourepo.com/*.bz2$
+https://akamai.yourepo.com/*.deb$

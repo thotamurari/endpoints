@@ -1,0 +1,38 @@
+https://app.confidence.spotify.com
+https://app.confidence.spotify.com/manifest.json
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-azure.af19337c88b8.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-apollo.48b4a0751e57.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-framer-motion.279be487122b.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-micromark-core-commonmark.f0571163ce15.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-lodash.c3028a7cc15d.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-material-ui.aa180b4ed6f8.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-motion-dom.5988bd6bb532.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-entities.a642123b8678.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-dnd-kit.771859ca44a3.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-mui.153f0f6e8511.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-sentry.00e21d47202d.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-tiptap.a2033a61a872.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-typespec.654e32657610.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-openfeature.abb34a5d1582.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-prosemirror-model.cb633fa1c05f.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-emojilib.1bcecc6b4517.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-graphql.db459e2cb448.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-remix-run.6a6b5022d875.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-zod.303bebb43c38.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-react-aria-components.5b97b19bd358.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/runtime.85d7195748b6.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-parse5.7c85c5beb326.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-i18next.5820131912e2.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-markdown-it.8bf4bed3065b.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-react-dom.c592df32985f.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-date-fns.0111174a40ba.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-tanstack.6a7eb2eaf1d9.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-prosemirror-view.56173bf769aa.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-decimal.js.fbf7ca37b389.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-remixicon.c42bcb553e87.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-spotify-confidence.9744ab16f3c0.js
+
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-react-aria.f167765648a2.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-sql-formatter.3191cc4b59c4.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-spotify-internal.c681f1f14784.js
+[url] - [code-200] - https://app.confidence.spotify.com/static/module-backstage.e239f284ad50.js

@@ -1,0 +1,133 @@
+https://aleph.com.ar/cgi-bin/
+https://aleph.com.ar/admin/
+https://aleph.com.ar/*.sql$
+https://aleph.com.ar/*?
+https://aleph.com.ar/?s=
+https://aleph.com.ar/search
+https://aleph.com.ar/trackback
+https://aleph.com.ar/*trackback
+https://aleph.com.ar/*trackback*
+https://aleph.com.ar/*/trackback
+https://aleph.com.ar/*.js$
+https://aleph.com.ar/*.css$
+https://aleph.com.ar/xmlrpc.php
+https://aleph.com.ar/wp-admin/
+https://aleph.com.ar/wp-includes/
+https://aleph.com.ar/wp-content/plugins/
+https://aleph.com.ar/wp-content/cache/
+https://aleph.com.ar/wp-content/themes/
+https://aleph.com.ar/*/xmlrpc.php
+https://aleph.com.ar/*/wp-admin/
+https://aleph.com.ar/*/wp-includes/
+https://aleph.com.ar/*/wp-content/plugins/
+https://aleph.com.ar/*/wp-content/cache/
+https://aleph.com.ar/*/wp-content/themes/
+https://aleph.com.ar/administrator/
+https://aleph.com.ar/bin/
+https://aleph.com.ar/cache/
+https://aleph.com.ar/cli/
+https://aleph.com.ar/components/
+https://aleph.com.ar/images/
+https://aleph.com.ar/includes/
+https://aleph.com.ar/installation/
+https://aleph.com.ar/language/
+https://aleph.com.ar/layouts/
+https://aleph.com.ar/libraries/
+https://aleph.com.ar/logs/
+https://aleph.com.ar/media/
+https://aleph.com.ar/modules/
+https://aleph.com.ar/plugins/
+https://aleph.com.ar/templates/
+https://aleph.com.ar/tmp/
+https://aleph.com.ar/*/administrator/
+https://aleph.com.ar/*/bin/
+https://aleph.com.ar/*/cache/
+https://aleph.com.ar/*/cli/
+https://aleph.com.ar/*/components/
+https://aleph.com.ar/*/images/
+https://aleph.com.ar/*/includes/
+https://aleph.com.ar/*/installation/
+https://aleph.com.ar/*/language/
+https://aleph.com.ar/*/layouts/
+https://aleph.com.ar/*/libraries/
+https://aleph.com.ar/*/logs/
+https://aleph.com.ar/*/media/
+https://aleph.com.ar/*/modules/
+https://aleph.com.ar/*/plugins/
+https://aleph.com.ar/*/templates/
+https://aleph.com.ar/*/tmp/
+https://aleph.com.ar
+https://aleph.com.ar/feed/
+https://aleph.com.ar/comments/feed/
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/olark-live-chat/public/js/olark-wp-public.js?ver=1.0.0
+https://aleph.com.ar/
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/counter/assets/js/counter.js?ver=1.1.9
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=wpformsRecaptchaLoad&render=explicit
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/jquery/ui/core.js?ver=1.13.3
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/lib/punycode.min.js?ver=1.0.0
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/popup/popup-init.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/bootstrap/bootstrap.bundle.min.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/lg-video.js/dist/lg-video.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/wpforms-modern.min.js?ver=2.0.4
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/js/theme.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/js/components/navigation-init.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/tabs/mas-button-toggle.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/js/theme.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/mailcheck-tlds.min.js?ver=2.0.4
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/scrollspy/scroll.min.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/carousel-attributes/assets/js/carousel.js?ver=1.1.9
+
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/analytics.min.js?ver=2.0.4
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/fields/address.min.js?ver=2.0.4
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-wpforms-7c53eae50325da8a6935.js
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/jarallax/dist/jarallax-element.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/lightgallery.js/dist/js/lightgallery.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/js/share/utils.min.js?ver=2.0.4
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/counter/assets/js/circle.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/jarallax/dist/jarallax.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/underscore.min.js?ver=1.13.7
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/bootstrap/dist/js/bootstrap.bundle.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/counter/assets/js/counter-init.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/counter/assets/js/appear.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/smooth-scroll/dist/smooth-scroll.polyfills.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.js?ver=4.0.2
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/bootstrap/bootstrap.bundle.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/carousel-attributes/assets/js/swiper-bundle.min.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/lg-thumbnail.js/dist/lg-thumbnail.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/jarallax/dist/jarallax-element.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/parallax-js/dist/parallax.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/parallax-js/dist/parallax.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/jarallax/dist/jarallax.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/scrollspy/scroll-init.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/lg-video.js/dist/lg-video.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/shufflejs/dist/shuffle.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/rellax/rellax.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/smooth-scroll/dist/smooth-scroll.polyfills.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/js/components/navigation.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/assets/js/popup/jquery.magnific-popup.min.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/underscore.js?ver=1.13.7
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/wp-util.min.js?ver=6.7.11
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/js/frontend.js?ver=3.23.3
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.23.3
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/mas-addons-for-elementor/modules/counter/assets/js/core.js?ver=1.1.9
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=3.23.3
+https://aleph.com.ar/imunify-bot-check
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.23.3
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/bootstrap/dist/js/bootstrap.bundle.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/lg-thumbnail.js/dist/lg-thumbnail.min.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/rellax/rellax.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/themes/silicon/assets/vendor/lightgallery.js/dist/js/lightgallery.js?ver=1.8.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/js/integrations/elementor/frontend.min.js?ver=2.0.4
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.23.3
+[url] - [code-200] - https://aleph.com.ar/wp-includes/js/wp-util.js?ver=6.7.11
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/lib/jquery.validate.min.js?ver=1.22.1
+[url] - [code-200] - https://aleph.com.ar/wp-content/plugins/wpforms-lite/assets/lib/choices.min.js?ver=10.2.0

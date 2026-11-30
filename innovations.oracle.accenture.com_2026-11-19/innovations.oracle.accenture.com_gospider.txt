@@ -1,0 +1,7 @@
+https://innovations.oracle.accenture.com/cloud-developer-portal/
+[url] - [code-200] - https://innovations.oracle.accenture.com/cloud-developer-portal/js/gatekeeper.js
+
+[url] - [code-200] - https://innovations.oracle.accenture.com/cloud-developer-portal/js/jquery.cookie.js
+[url] - [code-200] - https://innovations.oracle.accenture.com/cloud-developer-portal/js/jquery.min.js
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?response_type=code&client_id=d53f862c-f659-47c7-a46b-80be0164275d&scope=openid%20profile%20email&state=_-PtzfPsP8XD7zv0Lpv0VfAY0gJTvWsp9HJaUxMlJ8Y%3D&redirect_uri=https://innovations.oracle.accenture.com/innovation-authenticator/login/oauth2/code/azure&nonce=XV_msXNBMf_PemhY8paZPw_thz1ZWSSoL427iyIAvn4
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

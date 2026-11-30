@@ -1,0 +1,65 @@
+https://education.mit.edu/calendar/action~posterboard/
+https://education.mit.edu/calendar/action~agenda/
+https://education.mit.edu/calendar/action~oneday/
+https://education.mit.edu/calendar/action~month/
+https://education.mit.edu/calendar/action~week/
+https://education.mit.edu/calendar/action~stream/
+https://education.mit.edu/calendar/action~undefined/
+https://education.mit.edu/calendar/action~http:/
+https://education.mit.edu/calendar/action~default/
+https://education.mit.edu/calendar/action~poster/
+https://education.mit.edu/calendar/action~*/
+https://education.mit.edu/*controller=ai1ec_exporter_controller*
+https://education.mit.edu/*/action~*/
+https://education.mit.edu
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.0/js.cookie.min.js
+https://education.mit.edu/feed/
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/jetpack/_inc/build/carousel/jetpack-carousel.min.js?ver=16.3.1
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/bbpowerpack/assets/js/isotope.pkgd.min.js?ver=3.0.1
+https://education.mit.edu/archive/
+[url] - [code-200] - https://education.mit.edu/wp-content/themes/hestia-pro/assets/bootstrap/js/bootstrap.js?ver=1.0.2
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/jetpack/_inc/build/twitter-timeline.min.js?ver=4.0.0
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.0/js.cookie.js
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/bb-plugin/js/libs/jquery.waypoints.min.js?ver=2.11.1.2
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/comment-reply.js?ver=7.1.5
+https://education.mit.edu/
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://education.mit.edu/project/
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://education.mit.edu/wp-content/themes/hestia-pro/inc/addons/assets/js/aos.min.js?ver=1
+https://education.mit.edu/project-type/archived/
+https://education.mit.edu/publications/
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/comment-reply.min.js?ver=7.1.5
+https://education.mit.edu/about-step/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.2/jquery.matchHeight-min.js
+[url] - [code-200] - https://education.mit.edu/wp-content/themes/hestia-pro/assets/bootstrap/js/bootstrap.min.js?ver=1.0.2
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/jquery/jquery.js?ver=3.7.1
+
+https://education.mit.edu/contact-info/
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+https://education.mit.edu/news/
+[url] - [code-200] - https://education.mit.edu/wp-content/themes/hestia-pro/inc/addons/assets/js/aos.js?ver=1
+[url] - [code-200] - https://stats.wp.com/e-202647.js
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/cookie-notice/js/front.min.js?ver=3.1.17
+https://education.mit.edu/course/
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/wpd-bb-additions/app/Components/Enhancements/RowEffectOnScroll/resources/dist/js/scripts.js?ver=7.1.5
+[url] - [code-200] - https://education.mit.edu/wp-content/themes/hestia-pro/assets/js/script.min.js?ver=3.3.8
+[url] - [code-200] - https://education.mit.edu/wp-content/uploads/bb-plugin/cache/403-layout.js?ver=249bf1ffc49b3b336ab1c2be2db5883a
+https://education.mit.edu/wp-content/plugins/jetpack/_inc/blocks/swiper.js
+https://education.mit.edu/person/
+[url] - [code-200] - https://education.mit.edu/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/cookie-notice/js/front.js?ver=3.1.17
+[url] - [code-200] - https://education.mit.edu/wp-content/plugins/bb-plugin/js/libs/jquery.imagesloaded.min.js?ver=2.11.1.2
+https://education.mit.edu/category/announcements/
+https://education.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feducation.mit.edu%2F&format=xml
+https://education.mit.edu/comments/feed/
+https://education.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feducation.mit.edu%2F
+https://education.mit.edu/xmlrpc.php?rsd
+https://education.mit.edu/wp-json/wp/v2/pages/403
+https://education.mit.edu/announcements/mit-launches-mit-for-america-to-expand-access-to-stem-education-nationwide/
+https://education.mit.edu/project-type/active/
+https://education.mit.edu/wp-json/
+https://education.mit.edu/announcements/steps-ilana-schoenfeld-explores-how-the-humanities-make-science-education-more-meaningful/
+https://education.mit.edu/about-step/join-our-team/
+https://education.mit.edu/project-type/games/

@@ -1,0 +1,23 @@
+https://my.crunch.co.uk
+https://my.crunch.co.uk/assets/favicons/site.webmanifest.json
+[url] - [code-200] - https://my.crunch.co.uk/scripts/dom/service-worker-loader.js
+
+[url] - [code-200] - https://my.crunch.co.uk/scripts/dom/document-domain.js
+[url] - [code-200] - https://my.crunch.co.uk/scripts/dom/unipaas-init.js
+https://my.crunch.co.uk/pdf.worker.min.mjs
+[url] - [code-200] - https://cdn.unipaas.com/embedded-ui.js
+[url] - [code-200] - https://my.crunch.co.uk/service-worker.js
+[url] - [code-200] - https://my.crunch.co.uk/.well-known/assetlinks.json
+https://my.crunch.co.uk/index.html
+https://my.crunch.co.uk/core-bridge/
+[url] - [code-200] - https://my.crunch.co.uk/core-bridge/cui-core-bridge.js
+https://my.crunch.co.uk/apple-app-site-association/
+[url] - [code-200] - https://my.crunch.co.uk/assets/favicons/browserconfig.xml
+[url] - [code-200] - https://my.crunch.co.uk/manifest.json
+[url] - [code-200] - https://my.crunch.co.uk/scripts/luca/luca-widget.js
+[url] - [code-200] - https://my.crunch.co.uk/scripts/dom/capacitor-service-worker.js
+https://my.crunch.co.uk/core-bridge/injections/
+https://my.crunch.co.uk/scripts/luca/text/javascript
+https://my.crunch.co.uk/scripts/luca/projects/20405812542/locations/eu/apps/1937129c-4cb5-473c-9f4c-0458811a5227/deployments/36a71b23-175b-40b7-b668-613df9c8043a
+https://my.crunch.co.uk/text/javascript/
+https://my.crunch.co.uk/projects/20405812542/locations/eu/apps/1937129c-4cb5-473c-9f4c-0458811a5227/deployments/36a71b23-175b-40b7-b668-613df9c8043a/

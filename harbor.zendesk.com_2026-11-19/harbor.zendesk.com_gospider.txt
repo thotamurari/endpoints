@@ -1,0 +1,96 @@
+https://harbor.zendesk.com/children
+https://harbor.zendesk.com/groups
+https://harbor.zendesk.com/organizations
+https://harbor.zendesk.com/requests
+https://harbor.zendesk.com/registration
+https://harbor.zendesk.com/plans
+https://harbor.zendesk.com/accounts
+https://harbor.zendesk.com/account
+https://harbor.zendesk.com/proxy
+https://harbor.zendesk.com/rules
+https://harbor.zendesk.com/tags
+https://harbor.zendesk.com/ticket_fields
+https://harbor.zendesk.com/reports
+https://harbor.zendesk.com/search
+https://harbor.zendesk.com/slas
+https://harbor.zendesk.com/integrations
+https://harbor.zendesk.com/users
+https://harbor.zendesk.com/suspended_tickets
+https://harbor.zendesk.com/events
+https://harbor.zendesk.com/console
+https://harbor.zendesk.com/requests/*/satisfaction/
+https://harbor.zendesk.com/hc/activity
+https://harbor.zendesk.com/hc/change_language/
+https://harbor.zendesk.com/hc/communities/public/topics/*?*filter=
+https://harbor.zendesk.com/hc/communities/public/questions$
+https://harbor.zendesk.com/hc/communities/public/questions?*filter=
+https://harbor.zendesk.com/hc/communities/public/questions/unanswered
+https://harbor.zendesk.com/hc/*/signin
+https://harbor.zendesk.com/hc/requests/
+https://harbor.zendesk.com/hc/*/requests/
+https://harbor.zendesk.com/hc/*/requests/new
+https://harbor.zendesk.com/hc/*/search
+https://harbor.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://harbor.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://harbor.zendesk.com/access/normal
+https://harbor.zendesk.com/access/sso_bypass
+https://harbor.zendesk.com/access/unauthenticated
+https://harbor.zendesk.com/theming
+https://harbor.zendesk.com/knowledge
+https://harbor.zendesk.com/access/
+https://harbor.zendesk.com/auth/
+https://harbor.zendesk.com/cdn-cgi/
+https://harbor.zendesk.com/tickets
+https://harbor.zendesk.com
+https://harbor.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fharbor.zendesk.com&auth_origin=855%2Cfalse%2Ctrue&brand_id=855&locale=1&return_to=https%3A%2F%2Fharbor.zendesk.com%2F&theme=hc
+https://harbor.zendesk.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Ftags&brand_id=855&SAMLRequest=fZHNTsMwEITvPIXlu5PYhNBaTaqoFVKkglALHLi5zlaN8E%2FxOqXw9KiBSkUI%0Arjszmt1vJ9ODNWQPATvvSsqTjE6riwkqa3ay7uPWLeG1B4zkYI1DOQgl7YOT%0AXmGH0ikLKKOWq%2Fp2IUWSyV3w0Wtv6Fnk%2F4RChBA77yhp5iU9BgKDqxzycQ5s%0ApNuC5aP1hikxbpmArC0EwDovNpQ0iD00DqNysaQiEwXjnPHxA7%2BU%2FFpmo2dK%0Ank7XiSSjpD6VzbzD3kJYQdh3Gh6Xi5JuY9yhTNOtCmsfkg9wLeBLor1NldaA%0AmB6Xo9UASA7lofptnqTn%2BjfNO2Whmd970%2Bl3Uhvj32YBVISSxtADJTc%2BWBX%2F%0AJsUTPky6lm0GqwSrOlO3bQBEmlZfrT%2FfVl18Ag%3D%3D%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com&brand_id=855&SAMLRequest=fZFPT8JAEMXvfIrN3rfdLSJlQ0saiEkTNAbUg7dlO4TG%2FYM7W0Q%2FvaFKgjF6%0Anfde3sxvprOjNeQAAVvvCioSTmflYIrKmr2surhzK3jtACM5WuNQ9kJBu%2BCk%0AV9iidMoCyqjlurpdyizhch989NobehH5P6EQIcTWO0rqRUFPgcDGE6FVzjes%0AyfWWXXGdszwTmg0bPhKi0ROuRpTUiB3UDqNysaAZz66ZEExMHsRQirHk%2BTMl%0AT%2BfrsoRTUp3L5t5hZyGsIRxaDY%2BrZUF3Me5RpulOhY0PyQe4BvAl0d6mSmtA%0ATE%2FL0bIHJPvyUP42T9NL%2FZvmnbJQL%2B69afU7qYzxb%2FMAKkJBY%2BiAkhsfrIp%2F%0AkxKJ6Cdtw7a9VYJVramaJgAiTcuv1p9vKwef%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Ftickets&brand_id=855&SAMLRequest=fZFbS8NAEIXf%2ByuWfd%2FcLIldmpTQIgSqSKs%2B%2BLbZndDgXurOplZ%2FvTRaqIi%2B%0AzjmHM%2FPNfHE0mhzAY%2B9sSdMooYtqMkdh9J7XQ9jZDbwOgIEcjbbIR6Gkg7fc%0ACeyRW2EAeZB8W9%2BueRYlfO9dcNJpehH5PyEQwYfeWUqaVUlPAc%2FkteqKbirY%0ATHYdm7aqZW2WKKZEAnmXT4sul5Q0iAM0FoOwoaRZkuUsTVk6e0iveFrwpHim%0A5Ol8XRYllNTnsqWzOBjwW%2FCHXsLjZl3SXQh75HG8E751PvoAqwBfIulMLKQE%0AxPi0HK1GQHws99Vv8zy%2B1L9p3gkDzere6V6%2Bk1pr97b0IAKUNPgBKLlx3ojw%0AN6k0SsdJr1g3WjkY0etaKQ%2BINK6%2BWn%2B%2BrZp8Ag%3D%3D%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Frules&brand_id=855&SAMLRequest=fZFPT8JAEMXvfIrN3rfttlBgQ0saiEkTNAbUg7dlO4TG%2FYM7W0Q%2FvaFKgjF6%0Anfde3sxvZvOT0eQIHltnC8qjhM7LwQyl0QdRdWFv1%2FDaAQZyMtqi6IWCdt4K%0AJ7FFYaUBFEGJTXW7EmmUiIN3wSmn6VXk%2F4REBB9aZymplwU9BzzLZbKdynHG%0AIE2mbJjlDZP5jrMmHY0zCZNhNppQUiN2UFsM0oaCpkmaM84Znz7wTPCxSCbP%0AlDxdrkujhJLqUrZwFjsDfgP%2B2Cp4XK8Kug%2FhgCKO99JvnY8%2BwDaAL5FyJpZK%0AAWJ8Xo6WPSDRl%2Fvyt3kWX%2BvfNO%2BkgXp573Sr3kmltXtbeJABChp8B5TcOG9k%0A%2BJsUj3g%2FaRu2660CjGx11TQeEGlcfrX%2BfFs5%2BAQ%3D%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Freports&brand_id=855&SAMLRequest=fZFPT8JAEMXvfIrN3LftFiqwoSUNxIQEjQH14G3bjqFx%2F%2BDOFtFPb6iSYIxe%0A572XN%2FOb2fxoNDugp9bZHESUwLwYzEgZvZdlF3Z2g68dUmBHoy3JXsih81Y6%0ARS1JqwySDLXcljdrmUaJ3HsXXO00XET%2BTygi9KF1FthqmcMp4HmaTDOVJcjH%0A1SjjowlWvGqyKRfjajSsUpU2EwS2IupwZSkoG3JIk%2FSKC8HF9F4MpRjLZPIE%0A7PF8XRolwMpz2cJZ6gz6LfpDW%2BPDZp3DLoQ9yTjeKV85H32gbZBeotqZWNU1%0AEsWn5aDoAcm%2B3Be%2FzbP4Uv%2BmeasMrpZ3Trf1Oyu1dm8LjypgDsF3COzaeaPC%0A36REJPpJ2%2FDn3irRqFaXTeORCOLiq%2FXn24rBJw%3D%3D%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Fsuspended_tickets&brand_id=855&SAMLRequest=fZFPT8JAEMXvforN3rftFmhhQ0saiEkTNAbUg7d1Ow2N%2Bwd3toh%2BekOVBGP0%0AOu%2B9vJnfzBdHo8kBPHbOFpRHCV2UV3OURu9F1Yed3cBrDxjI0WiLYhAK2nsr%0AnMQOhZUGUAQlttXNWqRRIvbeBaecpheR%2FxMSEXzonKWkXhX0FPBMZUk6zbMR%0Am2U8Z%2BM2zdls0k7YKG%2Bm4yaZjLNpS0mN2ENtMUgbCpomacY4Z3x2z0eC5yKZ%0APlHyeL4ujRJKqnPZ0lnsDfgt%2BEOn4GGzLuguhD2KON5J%2F%2Bx89AG2AXyJlDOx%0AVAoQ49NytBwAiaHcl7%2FN8%2FhS%2F6Z5Kw3UqzunO%2FVOKq3d29KDDFDQ4Hug5Np5%0AI8PfpHjEh0nXsHawCjCy01XTeECkcfnV%2BvNt5dUn%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Forganizations&brand_id=855&SAMLRequest=fZHNTsMwEITvfQrLdydx0p%2FEalJFrZAiFYRa4MDNdTZqRGwXr1MKT48aqFSE%0A4Lozo9n9dr446Y4cwWFrTU55ENFFMZqj1N1BlL3fmw289oCenHRnUAxCTntn%0AhJXYojBSAwqvxLa8XYs4iMTBWW%2BV7ehV5P%2BERATnW2soqVY5PQccS8Z8F8%2Ba%0AhsVRqth410xZClHNZtkkS5J6wrM4paRC7KEy6KXxOY2jeMo4Zzx74IngMxGl%0Az5Q8Xa6Lg4iS8lK2tAZ7DW4L7tgqeNysc7r3%2FoAiDPfS7awLPsDUgC%2BBsjqU%0ASgFieF6OFgMgMZS74rd5Hl7r3zTvpIZqdW%2B7Vr2Tsuvs29KB9JBT73qg5MY6%0ALf3fpHjAh0lbs2awCtCy7cq6doBIw%2BKr9efbitEn%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Fusers&brand_id=855&SAMLRequest=fZFPT8JAEMXvfIrN3rftFi2woSUNxKQJGgPqwdt2Ow2N%2Bwd3toh%2BekOVBGP0%0AOu%2B9vJnfzBdHo8kBPHbO5pRHCV0UozlKo%2Fei7MPObuC1BwzkaLRFMQg57b0V%0ATmKHwkoDKIIS2%2FJ2LdIoEXvvglNO04vI%2FwmJCD50zlJSrXJ6CnhWt20r02TM%0Amomq2VXDazbNkgmTfHbdpFk2m4wVJRViD5XFIG3IaZqkGeOc8dkDHws%2BEcn0%0AmZKn83VplFBSnsuWzmJvwG%2FBHzoFj5t1Tnch7FHE8U762vnoA2wD%2BBIpZ2Kp%0AFCDGp%2BVoMQASQ7kvfpvn8aX%2BTfNOGqhW90536p2UWru3pQcZIKfB90DJjfNG%0Ahr9J8YgPk65h7WAVYGSny6bxgEjj4qv159uK0Sc%3D%0A
+https://login.microsoftonline.com/a8302d78-7217-4d72-b4b9-2e31abbfc7a9/saml2?RelayState=https%3A%2F%2Fharbor.zendesk.com%2Ftheming&brand_id=855&SAMLRequest=fZFRT8IwFIXf%2BRVL37u1ZW7QsJEFYrIEjQH1wbfSXcLi2mJvh%2BivN0xNMEZf%0A7zkn597vzuYn00VH8Ng6WxAeMzIvRzNUpjvIqg97u4aXHjBEJ9NZlINQkN5b%0A6RS2KK0ygDJoualuVlLETB68C067jlxE%2Fk8oRPChdZZE9bIg54CnEz0W%2BVUG%0ANM3VhKZZk9KpyBlNJyKbbgXb8ZyRqEbsobYYlA0FEUxklHPKp%2Fd8LHku2eSJ%0ARI%2Ff14mYkaj6Lls4i70BvwF%2FbDU8rFcF2YdwQJkke%2BW3zsfvYBvA51g7kyit%0AATE5L0fKAZAcyn352zxLLvUvmrfKQL28c12r36Kq69zrwoMKUJDgeyDRtfNG%0Ahb9J8ZgPk7ahu8Eqwai2q5rGAyJJys%2FWn28rRx8%3D%0A
+https://harbor.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://harbor.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://harbor.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://harbor.zendesk.com/register
+https://harbor.zendesk.com/error
+https://harbor.zendesk.com/_error
+https://harbor.zendesk.com/mfa/manage
+https://harbor.zendesk.com/password/forgot
+https://harbor.zendesk.com/mfa
+https://harbor.zendesk.com/password/set
+https://harbor.zendesk.com/signin
+https://harbor.zendesk.com/mfa/setup
+https://harbor.zendesk.com/password/reset
+https://harbor.zendesk.com/mfa/required
+https://harbor.zendesk.com/_app
+https://harbor.zendesk.com/tsv
+https://harbor.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://harbor.zendesk.com/sso_bypass
+https://harbor.zendesk.com/application/json
+https://harbor.zendesk.com/auth/v3/_next/
+https://harbor.zendesk.com/static/chunks/
+https://harbor.zendesk.com/access/token
+https://harbor.zendesk.com/
+https://harbor.zendesk.com/a/i
+https://harbor.zendesk.com/a/b
+https://harbor.zendesk.com/YYYY/MM/DD
+https://harbor.zendesk.com/YY/MM/DD

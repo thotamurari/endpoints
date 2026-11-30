@@ -1,0 +1,16 @@
+https://gwt-platform.atlassian.net/
+https://gwt-platform.atlassian.net/wiki/
+https://gwt-platform.atlassian.net/sr/
+https://gwt-platform.atlassian.net/si/
+https://gwt-platform.atlassian.net/charts
+https://gwt-platform.atlassian.net/secure/ConfigureReport.jspa
+https://gwt-platform.atlassian.net/secure/ConfigureReport!default.jspa
+https://gwt-platform.atlassian.net/secure/admin/
+https://gwt-platform.atlassian.net/l/cx/
+https://gwt-platform.atlassian.net/login
+https://gwt-platform.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc78cda09-e120-4d67-9687-927a1618d8f0%26continue%3Dhttps%253A%252F%252Fgwt-platform.atlassian.net%252F&application=jira&orgId=393749e3-3c46-4f0d-868b-6c48a6d51188
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fgwt-platform.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc78cda09-e120-4d67-9687-927a1618d8f0%26continue%3Dhttps%253A%252F%252Fgwt-platform.atlassian.net&application=jira&orgId=393749e3-3c46-4f0d-868b-6c48a6d51188
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fc78cda09-e120-4d67-9687-927a1618d8f0%26continue%3Dhttps%253A%252F%252Fgwt-platform.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=393749e3-3c46-4f0d-868b-6c48a6d51188
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fc78cda09-e120-4d67-9687-927a1618d8f0%26continue%3Dhttps%253A%252F%252Fgwt-platform.atlassian.net%252Fwiki%252F&application=confluence&orgId=393749e3-3c46-4f0d-868b-6c48a6d51188

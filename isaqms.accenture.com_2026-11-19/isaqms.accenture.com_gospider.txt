@@ -1,0 +1,17 @@
+https://isaqms.accenture.com
+https://isaqms.accenture.com/bookslot
+[url] - [code-200] - https://unpkg.com/aos@2.3.1/dist/aos.js
+https://isaqms.accenture.com/home
+https://isaqms.accenture.com/contact
+https://isaqms.accenture.com/about
+https://isaqms.accenture.com/expressLaneQms
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?response_type=code&client_id=30c7790f-6209-48d6-ac2d-134647f90fe9&scope=openid%20profile%20email%20offline_access&state=1EByfv5AW1cx9j_B5x2wMPuhJEJC0HTBuQM3domIT7I%3D&redirect_uri=https://isaqms.accenture.com/login/oauth2/code/azure&nonce=YFMo1d4jEr_yrv7XNrNUM_jwe_J65Quw1Vx3Nw7EZA4
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.js

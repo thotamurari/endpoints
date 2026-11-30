@@ -1,0 +1,11 @@
+http://eco-intl-sso.ecovacs.com/login
+[url] - [code-200] - http://eco-intl-sso.ecovacs.com/js/jquery-3.1.1.min.js
+[url] - [code-200] - http://eco-intl-sso.ecovacs.com/js/clickCaptcha.js?v=20261026151741
+[url] - [code-200] - http://eco-intl-sso.ecovacs.com/login
+
+https://eco-intl-sso.ecovacs.com/ajaxLogin
+http://eco-intl-sso.ecovacs.com/login?redirectUrl=
+[url] - [code-200] - http://eco-intl-sso.ecovacs.com/js/html5shiv.js
+[url] - [code-200] - https://eco-intl-sso.ecovacs.com/js/clickCaptcha.js?v=20261026151741
+[url] - [code-200] - https://eco-intl-sso.ecovacs.com/js/html5shiv.js
+http://eco-intl-sso.ecovacs.com/ajaxLogin

@@ -1,0 +1,9 @@
+https://dominikwind.webflow.io/robots.txt
+https://dominikwind.webflow.io/sitemap.xml
+https://dominikwind.webflow.io/
+https://dominikwind.webflow.io/image-license-image
+https://dominikwind.webflow.io/resources
+[ txt ] https://dominikwind.webflow.io/robots.txt matched!
+[ xml ] https://dominikwind.webflow.io/sitemap.xml matched!
+[ HTML comment ] <!-- This site was created in Webflow. https://webflow.com --> in https://dominikwind.webflow.io/
+[ HTML comment ] <!-- This site was created in Webflow. https://www.webflow.com --> in https://dominikwind.webflow.io/image-license-image

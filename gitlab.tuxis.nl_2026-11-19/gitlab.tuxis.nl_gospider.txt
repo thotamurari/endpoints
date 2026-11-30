@@ -1,0 +1,118 @@
+https://gitlab.tuxis.nl/
+https://gitlab.tuxis.nl/autocomplete/users
+https://gitlab.tuxis.nl/autocomplete/projects
+https://gitlab.tuxis.nl/search
+https://gitlab.tuxis.nl/admin
+https://gitlab.tuxis.nl/profile
+https://gitlab.tuxis.nl/dashboard
+https://gitlab.tuxis.nl/users
+https://gitlab.tuxis.nl/api/v*
+https://gitlab.tuxis.nl/help
+https://gitlab.tuxis.nl/s/
+https://gitlab.tuxis.nl/-/profile
+https://gitlab.tuxis.nl/-/profile/
+https://gitlab.tuxis.nl/-/user_settings/
+https://gitlab.tuxis.nl/-/ide/
+https://gitlab.tuxis.nl/-/experiment
+https://gitlab.tuxis.nl/users/sign_in
+https://gitlab.tuxis.nl/users/sign_up
+https://gitlab.tuxis.nl/users/*/snippets
+https://gitlab.tuxis.nl/*/new
+https://gitlab.tuxis.nl/*/edit
+https://gitlab.tuxis.nl/*/raw
+https://gitlab.tuxis.nl/*/realtime_changes
+https://gitlab.tuxis.nl/groups/*/-/analytics
+https://gitlab.tuxis.nl/groups/*/-/analytics/
+https://gitlab.tuxis.nl/groups/*/-/insights/
+https://gitlab.tuxis.nl/groups/*/-/issues_analytics
+https://gitlab.tuxis.nl/groups/*/-/contribution_analytics
+https://gitlab.tuxis.nl/groups/*/-/group_members
+https://gitlab.tuxis.nl/groups/*/-/saml/
+https://gitlab.tuxis.nl/groups/*/-/saml_group_links
+https://gitlab.tuxis.nl/groups/*/-/settings/
+https://gitlab.tuxis.nl/groups/*/-/billings
+https://gitlab.tuxis.nl/groups/*/-/hooks
+https://gitlab.tuxis.nl/groups/*/-/projects
+https://gitlab.tuxis.nl/*/*.git$
+https://gitlab.tuxis.nl/*/*.git/*
+https://gitlab.tuxis.nl/*/archive/
+https://gitlab.tuxis.nl/*/repository/archive*
+https://gitlab.tuxis.nl/*/activity
+https://gitlab.tuxis.nl/*/-/project_members
+https://gitlab.tuxis.nl/*/-/blame/
+https://gitlab.tuxis.nl/*/-/branches
+https://gitlab.tuxis.nl/*/-/commits/
+https://gitlab.tuxis.nl/*/-/commit
+https://gitlab.tuxis.nl/*/commit/*.patch
+https://gitlab.tuxis.nl/*/commit/*.diff
+https://gitlab.tuxis.nl/*/-/compare/
+https://gitlab.tuxis.nl/*/-/network/
+https://gitlab.tuxis.nl/*/path_locks
+https://gitlab.tuxis.nl/*/merge_requests/*.patch
+https://gitlab.tuxis.nl/*/merge_requests/*.diff
+https://gitlab.tuxis.nl/*/merge_requests/*/diffs
+https://gitlab.tuxis.nl/*/services
+https://gitlab.tuxis.nl/*/uploads/
+https://gitlab.tuxis.nl/*/-/import
+https://gitlab.tuxis.nl/*/-/requirements_management/
+https://gitlab.tuxis.nl/*/-/pipelines
+https://gitlab.tuxis.nl/*/-/pipeline_schedules
+https://gitlab.tuxis.nl/*/-/jobs
+https://gitlab.tuxis.nl/*/-/ci/
+https://gitlab.tuxis.nl/*/-/quality/
+https://gitlab.tuxis.nl/*/-/licenses
+https://gitlab.tuxis.nl/*/-/security/
+https://gitlab.tuxis.nl/*/-/dependencies
+https://gitlab.tuxis.nl/*/-/audit_events
+https://gitlab.tuxis.nl/*/-/on_demand_scans
+https://gitlab.tuxis.nl/*/-/feature_flags
+https://gitlab.tuxis.nl/*/-/ml/
+https://gitlab.tuxis.nl/*/-/environments
+https://gitlab.tuxis.nl/*/-/clusters
+https://gitlab.tuxis.nl/*/-/terraform
+https://gitlab.tuxis.nl/*/-/terraform_module_registry
+https://gitlab.tuxis.nl/*/-/*/configuration
+https://gitlab.tuxis.nl/*/-/error_tracking
+https://gitlab.tuxis.nl/*/-/metrics
+https://gitlab.tuxis.nl/*/-/alert_management
+https://gitlab.tuxis.nl/*/-/incidents
+https://gitlab.tuxis.nl/*/-/oncall_schedules
+https://gitlab.tuxis.nl/*/-/escalation_policies
+https://gitlab.tuxis.nl/*/-/*/service_desk
+https://gitlab.tuxis.nl/*/-/analytics
+https://gitlab.tuxis.nl/*/-/analytics/
+https://gitlab.tuxis.nl/*/-/value_stream_analytics
+https://gitlab.tuxis.nl/*/-/graphs/
+https://gitlab.tuxis.nl/*/insights/
+https://gitlab.tuxis.nl/*/-/pipelines/
+https://gitlab.tuxis.nl/*/-/settings/
+https://gitlab.tuxis.nl/*/-/hooks
+https://gitlab.tuxis.nl/*/-/usage_quotas
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js
+https://gitlab.tuxis.nl/-/manifest.json
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--b635524d.b3338b4b.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-f8003152.f196957a.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js
+https://gitlab.tuxis.nl/explore
+https://gitlab.tuxis.nl/search/opensearch.xml
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.registrations.new-pages.sessions.new.e2ddcfe6.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.search.show-super_sidebar.e41625fd.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/0dcf7166.fee24f6c.chunk.js
+https://gitlab.tuxis.nl/users/sign_in?redirect_to_referer=yes
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/runtime.ea79027a.bundle.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-b344e337.050faeee.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.preferences-pages.-0255e09c.fcc46f44.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-super_sidebar-super_sidebar.vue3.e38d27a4.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/pages.sessions.new.1980aed2.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/super_sidebar.ff1bc863.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.e1736b7d.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/pages.registrations.new.a93f8404.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.service_accounts-p-03200518.ed8822a6.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.groups.saved_views.show-pages.groups.work_items-pages.groups.work_items.show-pages.pro-164ac21d.01932e06.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/commons-pages.dashboard.home-pages.projects.wikis-pages.projects.wikis.diff-pages.projects.wikis.dif-f71a1250.0b5e3635.chunk.js
+[url] - [code-200] - https://gitlab.tuxis.nl/assets/webpack/pages.search.show.4d445baf.chunk.js

@@ -1,0 +1,12 @@
+https://assets-cdn.webinargeek.com
+https://assets-cdn.webinargeek.com/users/auth/google_oauth2
+https://assets-cdn.webinargeek.com/users/password/new
+https://assets-cdn.webinargeek.com/users/auth/microsoft_office365
+https://assets-cdn.webinargeek.com/account/new?redirect_to=%2Fadmin
+[url] - [code-200] - https://assets-cdn.webinargeek.com/vite/assets/application-W4bRZvrN.js
+[url] - [code-200] - https://assets-cdn.webinargeek.com/assets/application-75a6d08fdcb9b6eb1836740ba7981ae2c9ed56a173b9c6a3e361af2e6353911f.js
+https://assets-cdn.webinargeek.com/users/sign_in
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js
+https://assets-cdn.webinargeek.com/users/auth/microsoft_office365?from=registration
+https://assets-cdn.webinargeek.com/users/auth/google_oauth2?from=registration
+https://assets-cdn.webinargeek.com/account/new?intent=direct_plan

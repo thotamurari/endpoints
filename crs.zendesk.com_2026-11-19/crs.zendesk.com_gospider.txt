@@ -1,0 +1,78 @@
+https://crs.zendesk.com/children
+https://crs.zendesk.com/groups
+https://crs.zendesk.com/organizations
+https://crs.zendesk.com/requests
+https://crs.zendesk.com/registration
+https://crs.zendesk.com/plans
+https://crs.zendesk.com/accounts
+https://crs.zendesk.com/account
+https://crs.zendesk.com/proxy
+https://crs.zendesk.com/rules
+https://crs.zendesk.com/tags
+https://crs.zendesk.com/ticket_fields
+https://crs.zendesk.com/reports
+https://crs.zendesk.com/search
+https://crs.zendesk.com/slas
+https://crs.zendesk.com/integrations
+https://crs.zendesk.com/users
+https://crs.zendesk.com/suspended_tickets
+https://crs.zendesk.com/events
+https://crs.zendesk.com/console
+https://crs.zendesk.com/requests/*/satisfaction/
+https://crs.zendesk.com/hc/activity
+https://crs.zendesk.com/hc/change_language/
+https://crs.zendesk.com/hc/communities/public/topics/*?*filter=
+https://crs.zendesk.com/hc/communities/public/questions$
+https://crs.zendesk.com/hc/communities/public/questions?*filter=
+https://crs.zendesk.com/hc/communities/public/questions/unanswered
+https://crs.zendesk.com/hc/*/signin
+https://crs.zendesk.com/hc/requests/
+https://crs.zendesk.com/hc/*/requests/
+https://crs.zendesk.com/hc/*/requests/new
+https://crs.zendesk.com/hc/*/search
+https://crs.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://crs.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://crs.zendesk.com/access/normal
+https://crs.zendesk.com/access/sso_bypass
+https://crs.zendesk.com/access/unauthenticated
+https://crs.zendesk.com/theming
+https://crs.zendesk.com/knowledge
+https://crs.zendesk.com/access/
+https://crs.zendesk.com/auth/
+https://crs.zendesk.com/cdn-cgi/
+https://crs.zendesk.com/tickets
+https://crs.zendesk.com
+https://crs.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrs.zendesk.com%2Freports&role=agent
+https://crs.zendesk.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com%2Ftheming&brand_id=40999869688987&SAMLRequest=fZFLb8IwEITv%2FArLd%2BfJqxYJikCVItGqgraH3oy9EVH9oF6H0v76ihQkeqDX%0A3fk0uzOz%2BdFocgCPrbMFTaOEzsvBDIXRe151YWfX8NEBBnI02iLvFwXtvOVO%0AYIvcCgPIg%2BSb6mHFsyjhe%2B%2BCk07TK%2BR%2FQiCCD62zlNTLgp4Az8RQbqcqV2yk%0AGmBD2Aq2zfIpy5rxJMmHqskVUFIjdlBbDMKGgmZJNmZpytK752TCk4znozdK%0AXi%2FfZVFCSXUxWziLnQG%2FAX9oJbysVwXdhbBHHsfSY%2FQNVgG%2BR9KZWEgJiPHp%0AMlr26fDe2Zc3iFl8LTrn%2BSgM1Msnp1v5RSqt3efCgwhQ0OA7oOTeeSPC7azS%0AKO0nrWJNL%2BVgRKsrpTwg0rj8df1bXDn4AQ%3D%3D%0A
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com%2Forganizations&brand_id=40999869688987&SAMLRequest=fZFPT8JAEMXvfIrN3rfdblsIG1rSQExI0BhQD97W7Rga9w%2FubBH99IYqCR7w%0AOvN%2BeTPvzeZHa8gBAnbeVTRLOJ3Xoxkqa%2Fay6ePObeC9B4zkaI1DOSwq2gcn%0AvcIOpVMWUEYtt83tWoqEy33w0Wtv6AXyP6EQIcTOO0pWy4qegMBEnmelVsA4%0AtCUrSl6wqeAFy6fqpRWiGOuJoGSF2MPKYVQuVlRwMWZZxrLpA59ILmRePlPy%0AdP5OJJyS5my28A57C2EL4dBpeNysK7qLcY8yTXXA5AtcC%2FiWaG9TpTUgpqfL%0AaD2kIwfnUF8hZuml6DfPO2Vhtbz3ptOfpDHGfywCqAgVjaEHSm58sCpezypL%0AsmHStex1kEqwqjNN2wZApGn94%2Fq3uHr0DQ%3D%3D%0A
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com%2Fsuspended_tickets&brand_id=40999869688987&SAMLRequest=fZFPT8JAEMXvfIrN3rfdLgp0Q0saiAkJGgPqwdt2O4TG%2FYM7W0Q%2FvaFKgge8%0Azrxf3sx709nRGnKAgK13Bc0STmflYIrKmr2surhza3jvACM5WuNQ9ouCdsFJ%0Ar7BF6ZQFlFHLTXW%2FkiLhch989NobeoH8TyhECLH1jpLloqAnIDAu1ERsuWD1%0AaFSzG1E3bDJsNNuKWuX1JNfjvKFkidjB0mFULhZUcDFiWcay%2FImPJRdyePtK%0Aycv5O5FwSqqz2dw77CyEDYRDq%2BF5vSroLsY9yjTVAZMvcA3gW6K9TZXWgJie%0ALqNln47snUN5hZiml6LfPB%2BUheXi0ZtWf5LKGP8xD6AiFDSGDii588GqeD2r%0ALMn6SduwbS%2BVYFVrqqYJgEjT8sf1b3Hl4Bs%3D%0A
+https://crs.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fcrs.zendesk.com%2Ftickets&role=agent
+https://crs.zendesk.com/hc/favicon
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com%2Fusers&brand_id=40999869688987&SAMLRequest=fZFPT8JAEMXvfIrN3rftLhRkQ0saiEkTNEbUg7dlO4TG%2FYM7W0Q%2FvaFKgge8%0Azrxf3sx7s%2FnRGnKAgK13BeVJRuflYIbKmr2surhzj%2FDeAUZytMah7BcF7YKT%0AXmGL0ikLKKOW6%2BpuJUWSyX3w0Wtv6AXyP6EQIcTWO0rqZUFPQGCQ59l0s92w%0AZjMUbLQdjdnNVGRMTdSIixyaZsIpqRE7qB1G5WJBRSbGjHPGp0%2FZRGZCDvNX%0ASl7O34kko6Q6my28w85CWEM4tBqeH1cF3cW4R5mmOmDyBa4BfEu0t6nSGhDT%0A02W07NORvXMorxCz9FL0m%2Be9slAvH7xp9SepjPEfiwAqQkFj6ICSWx%2Bsitez%0A4gnvJ23Dtr1UglWtqZomACJNyx%2FXv8WVg28%3D%0A
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com%2Ftags&brand_id=40999869688987&SAMLRequest=fZHNbsIwEITvPIXlu5M4BCIsEhSBKiHRqoK2h96MvYio%2FqFeh9I%2BfUVaJHqg%0A1935NLsz09nJGnKEgK13FeVJRmf1YIrSmoNourh3a3jvACM5WeNQ9IuKdsEJ%0AL7FF4aQFFFGJTXO%2FEnmSiUPw0Stv6BXyPyERIcTWO0qWi4qegcAKPd4qpUqm%0AS75lhSpLti3khPGMK63z0a4YlpQsETtYOozSxYrmWT5mnDM%2BecpKkeViOHql%0A5OXyXZ5klDQXs7l32FkIGwjHVsHzelXRfYwHFGmqAiZf4DTgW6K8TaVSgJie%0AL6N1n47onUN9g5im16LfPB%2BkheXi0ZtWfZLGGP8xDyAjVDSGDii588HKeDsr%0AnvB%2B0mq266UCrGxNo3UARJrWP65%2Fi6sH3w%3D%3D%0A
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com&brand_id=40999869688987&SAMLRequest=fZFLT8MwEITv%2FRWW705iJ31ZTaqoFVKlglALHLgZZ1Ej%2FChepxR%2BPWqgUjmU%0A6%2B58mt2Z2fxoDTlAwNa7kvIko%2FNqMENlzV7WXdy5Dbx3gJEcrXEo%2B0VJu%2BCk%0AV9iidMoCyqjltr5dS5Fkch989NobeoH8TyhECLH1jpLVsqQnIDCh8kIMRcFU%0AzoesmBbApkIJlmdjxUeTZqInL5SsEDtYOYzKxZKKTIwY54xPH7KxzITMh8%2BU%0APJ2%2FE0lGSX02W3iHnYWwhXBoNTxu1iXdxbhHmaY6YPIFrgF8S7S3qdIaENPT%0AZbTq05G9c6iuELP0UvSb552ysFree9PqT1Ib4z8WAVSEksbQASU3PlgVr2fF%0AE95P2oa99lIJVrWmbpoAiDStflz%2FFlcNvgE%3D%0A
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com&brand_id=40999869688987&SAMLRequest=fZHNTsMwEITvfQrLdyexkzaK1aSKWiFFKgi1wIGbSbZqhH%2BK1ymFp0cNIJVD%0Aue7Op9mdmS9ORpMjeOydLSmPErqoJnNURh9kPYS93cDbABjIyWiLclyUdPBW%0AOoU9SqsMoAyt3Na3aymiRB68C651ml4g%2FxMKEXzonaWkWZX0DHjGeTHd5Zlg%0AaVools0EMJUWLyxPcpHl0zTr0o6SBnGAxmJQNpRUJGLGOGe8eEhymQiZTp8p%0Aefr9TkQJJfWv2dJZHAz4Lfhj38LjZl3SfQgHlHHceow%2BwXaAr1HrTKzaFhDj%0A82W0GtORo7OvrhDz%2BFL0k%2BedMtCs7p3u2w9Sa%2B3elx5UgJIGPwAlN84bFa5n%0AxSM%2BTvqO7UapBKN6XXedB0QaV9%2Buf4urJl8%3D%0A
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com%2Frules&brand_id=40999869688987&SAMLRequest=fZFLT8MwEITv%2FRWW707s0BJqNamiVkiRCkLlceDmOhs1wo%2FidUrh16MGKpVD%0Aue7Op9mdmc0P1pA9BOy8K6hIOJ2Xoxkqa3ay6uPWreG9B4zkYI1DOSwK2gcn%0AvcIOpVMWUEYtH6u7lcwSLnfBR6%2B9oWfI%2F4RChBA77yiplwU9AoFxBW27mQDj%0A02bCxm0%2BZhsugGU8z7UaNzf5FCipEXuoHUblYkEznl0zIZiYPvFc8kxeTV4p%0AeTl9lyWckupktvAOewvhEcK%2B0%2FC8XhV0G%2BMOZZrqgMkXuAbwLdHepkprQEyP%0Al9FySEcOzqG8QMzSc9FvnvfKQr188KbTn6Qyxn8sAqgIBY2hB0pufbAqXs5K%0AJGKYdA1rB6kEqzpTNU0ARJqWP65%2FiytH3w%3D%3D%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://crs.zendesk.com/hc
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://login.microsoftonline.com/74110761-55cb-411b-9d77-6147e5a3867b/saml2?RelayState=https%3A%2F%2Fcrs.zendesk.com&brand_id=40999869688987&SAMLRequest=fZFLb8IwEITv%2FArLd%2BdhIkIsEhSBKkWiVQVtD70ZZxFR%2FaBeh9L%2B%2Boq0SPRA%0Ar7vzaXZnZvOT0eQIHjtnS5pGCZ1XoxlKow%2Bi7sPeruG9BwzkZLRFMSxK2nsr%0AnMQOhZUGUAQlNvX9SvAoEQfvglNO0yvkf0Iigg%2Bds5Q0y5KeAc8KuVUyLzjb%0AbifAskxKVuRFzmCSTXf5mKcwnlLSIPbQWAzShpLyhE9YmrK0eEpykXCRZa%2BU%0AvFy%2B41FCSX0xWziLvQG%2FAX%2FsFDyvVyXdh3BAEcfKY%2FQFtgV8i5QzsVQKEOPz%0AZbQa0hGDs69uELP4WvSb54M00Cwfne7UJ6m1dh8LDzJASYPvgZI7540Mt7NK%0Ao3SYdC3bDVIBRna6blsPiDSuflz%2FFleNvgE%3D%0A
+
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://crs.zendesk.com/auth/v3/password/forgot?brand_id=40999869688987&return_to=https%253A%252F%252Fcrs.zendesk.com%252Ftickets%253Fbrand_id%253D40999869688987&locale=en-us
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://crs.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://crs.zendesk.com/auth/v3/password/forgot?brand_id=40999869688987&return_to=https%253A%252F%252Fcrs.zendesk.com%252Freports%253Fbrand_id%253D40999869688987&locale=en-us

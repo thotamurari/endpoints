@@ -1,0 +1,6 @@
+https://rxd.architectuur.kuleuven.be/calendar/action*
+https://rxd.architectuur.kuleuven.be/events/action*
+https://rxd.architectuur.kuleuven.be/*.css
+https://rxd.architectuur.kuleuven.be/*.js
+https://rxd.architectuur.kuleuven.be/*?
+https://rxd.architectuur.kuleuven.be

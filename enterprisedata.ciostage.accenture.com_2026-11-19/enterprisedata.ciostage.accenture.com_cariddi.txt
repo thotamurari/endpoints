@@ -1,0 +1,7 @@
+https://enterprisedata.ciostage.accenture.com/robots.txt
+https://enterprisedata.ciostage.accenture.com/sitemap.xml
+https://enterprisedata.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://enterprisedata.ciostage.accenture.com/sitemap.xml matched!
+[ txt ] https://enterprisedata.ciostage.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://enterprisedata.ciostage.accenture.com/sitemap.xml

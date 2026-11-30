@@ -1,0 +1,4 @@
+https://doaks-prod1-eastus.live.dynatrace.com/
+https://doaks-prod1-eastus.live.dynatrace.com/ruxitagentjs_ICANQVfhjqrtux_10349261020121938.js
+https://doaks-prod1-eastus.live.dynatrace.com/ruxit/public/favicon20150409.ico
+https://sso.dynatrace.com:443/oauth2/authorize?response_type=code&redirect_uri=https%3A%2F%2Fdoaks-prod1-eastus.live.dynatrace.com&state=-GtXuqFUPw7Rh6rZK86NV_IiNFSxGVYKge4UETdy160&code_challenge_method=S256&nonce=NqpRKn9krdzoKuL-IHIkwWX-D1Wrgmz8ziDEY0Q3CFI&client_id=dt0s03.dynatrace-cluster-oidc-prod&code_challenge=aWk6QYGiC-rmDTnZvCBQV6cHsLzQAZV--GXRQ37MBwA

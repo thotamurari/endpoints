@@ -1,0 +1,16 @@
+https://www.googletagmanager.com/gtm.js?id=
+https://cdn.firstpromoter.com/fpr.js
+https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap
+https://1.pumble.com/assets/auth-1795025486173.css
+https://1.pumble.com/assets/params-processor-1795025486173.js
+https://1.pumble.com/assets/helpers-1795025486173.js
+https://1.pumble.com/assets/redirect-handler-1795025486173.js
+https://1.pumble.com/assets/captcha-handler-1795025486173.js
+https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit
+https://www.google.com/recaptcha/api.js?render=explicit
+https://1.pumble.com/assets/images/favicons/apple-touch-icon.png
+https://1.pumble.com/assets/images/favicons/favicon-32x32.png
+https://1.pumble.com/assets/images/favicons/favicon-16x16.png
+https://1.pumble.com/assets/images/favicons/site.webmanifest
+https://1.pumble.com/assets/images/favicons/safari-pinned-tab.svg
+https://1.pumble.com/assets/images/auth/login-hero-page.webp

@@ -1,0 +1,10 @@
+https://anthony.yourepo.com/
+https://anthony.yourepo.com/.well-known/
+https://anthony.yourepo.com/Release
+https://anthony.yourepo.com/cgi-bin
+https://anthony.yourepo.com/payment_endpoint
+https://anthony.yourepo.com/*.inc$
+https://anthony.yourepo.com/*.cgi
+https://anthony.yourepo.com/*.bz2$
+https://anthony.yourepo.com/*.deb$
+https://anthony.yourepo.com

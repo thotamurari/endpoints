@@ -1,0 +1,25 @@
+https://migrate.startmail.com
+[url] - [code-200] - https://migrate.startmail.com/assets/index.1427e9b3.js
+
+https://migrate.startmail.com/assets/application/json
+https://migrate.startmail.com/complete
+https://migrate.startmail.com/api/oauth/?provider=
+https://migrate.startmail.com/assets/application/x-www-form-urlencoded
+https://migrate.startmail.com/destination-account
+https://migrate.startmail.com/oauth-callback
+https://migrate.startmail.com/api/capabilities/
+https://migrate.startmail.com/privacy-policy
+https://migrate.startmail.com/api/validate/
+https://migrate.startmail.com/terms-and-conditions
+https://migrate.startmail.com/assets/multipart/form-data
+https://migrate.startmail.com/api/validate-token/
+https://migrate.startmail.com/multipart/form-data
+https://migrate.startmail.com/api/load/
+https://migrate.startmail.com/api/status/?job_id=
+https://migrate.startmail.com/settings/email-migration?migration_id=
+https://migrate.startmail.com/api/validate-imap/
+https://migrate.startmail.com/status
+https://migrate.startmail.com/source-account
+https://migrate.startmail.com/application/json
+https://migrate.startmail.com/application/x-www-form-urlencoded
+https://migrate.startmail.com/what-to-migrate

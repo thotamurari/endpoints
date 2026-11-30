@@ -1,0 +1,106 @@
+https://events.almalinux.org/category/*/calendar
+https://events.almalinux.org/category/*/overview
+https://events.almalinux.org/category/*/upcoming
+https://events.almalinux.org/category/*/statistics
+https://events.almalinux.org/category/*/statistics.json
+https://events.almalinux.org/category/*/manage/*
+https://events.almalinux.org/event/*/contributions/contributions.pdf
+https://events.almalinux.org/event/*/contributions/*/contribution.pdf
+https://events.almalinux.org/event/*/attachments/package
+https://events.almalinux.org/event/*/manage
+https://events.almalinux.org/event/*/manage/*
+https://events.almalinux.org/event/*/book-of-abstracts.pdf
+https://events.almalinux.org/search/*
+https://events.almalinux.org/export/*
+https://events.almalinux.org/api/*
+https://events.almalinux.org/admin/*
+https://events.almalinux.org/login/*
+https://events.almalinux.org/user/*
+https://events.almalinux.org/*/api/*
+https://events.almalinux.org/rooms/*
+https://events.almalinux.org
+https://events.almalinux.org/category/0/upcoming
+https://events.almalinux.org/category/0/overview?period=week
+https://events.almalinux.org/category/0/events.atom
+https://events.almalinux.org/login/?next=/%23create-event:lecture
+[url] - [code-200] - https://events.almalinux.org/assets/i18n/en_US.js
+https://events.almalinux.org/category/1/
+[url] - [code-200] - https://events.almalinux.org/dist/js/jquery.0838d58a.bundle.js
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_events.creation.f573d40e.bundle.js
+https://events.almalinux.org/category/0/calendar
+[url] - [code-200] - https://events.almalinux.org/assets/js-vars/global.js
+https://events.almalinux.org/
+[url] - [code-200] - https://events.almalinux.org/dist/js/common-runtime.95943c14.bundle.js
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_core.f46178b0.bundle.js
+https://events.almalinux.org/category/0/closest
+[url] - [code-200] - https://events.almalinux.org/dist/js/semantic-ui.32899e53.bundle.js
+[url] - [code-200] - https://events.almalinux.org/assets/i18n/en_US-react.js
+[url] - [code-200] - https://events.almalinux.org/dist/js/main.357543f6.bundle.js
+[url] - [code-200] - https://events.almalinux.org/dist/js/outdatedbrowser.56b3aa26.bundle.js
+https://events.almalinux.org/login/
+https://events.almalinux.org/category/0/overview?period=day
+https://events.almalinux.org/category/0/statistics
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_attachments.4a350c9a.bundle.js
+[url] - [code-200] - https://events.almalinux.org/dist/js/react.a45253ab.bundle.js
+https://events.almalinux.org/login/?next=/%23create-event:meeting
+https://events.almalinux.org/category/0/previous
+[url] - [code-200] - https://events.almalinux.org/dist/js/exports.0e99932a.bundle.js
+https://events.almalinux.org/event/213/
+https://events.almalinux.org/contact
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_categories.21c6cc30.bundle.js
+https://events.almalinux.org/event/211/
+https://events.almalinux.org/category/5/
+[url] - [code-200] - https://events.almalinux.org/assets/js-vars/user.js
+https://events.almalinux.org/category/8/
+https://events.almalinux.org/category/9/
+https://events.almalinux.org/login/?next=/%23create-event:conference
+https://events.almalinux.org/category/7/
+https://events.almalinux.org/event/216/
+[url] - [code-200] - https://events.almalinux.org/dist/js/common.70a1cb1a.bundle.js
+https://events.almalinux.org/event/212/
+https://events.almalinux.org/?flat=1
+
+https://events.almalinux.org/dist/
+https://events.almalinux.org/login/?next=/category/0/overview?period%3Dweek
+https://events.almalinux.org/category/0/overview?date=2026-11-09&detail=event&period=week
+[url] - [code-200] - https://events.almalinux.org/dist/js/mathjax.da45f93e.bundle.js
+https://events.almalinux.org/category/0/overview?date=2026-11-23&detail=event&period=week
+https://events.almalinux.org/login/?next=/category/5/%23create-event:lecture:5
+https://events.almalinux.org/category/5/events.atom
+https://events.almalinux.org/login/?next=/category/5/
+https://events.almalinux.org/login/?next=/contact
+https://events.almalinux.org/login/?next=/category/5/%23create-event:meeting:5
+https://events.almalinux.org/login/?next=/category/5/%23create-event:conference:5
+https://events.almalinux.org/event/129/
+https://events.almalinux.org/login/?next=/category/0/overview?period%3Dday
+https://events.almalinux.org/category/5/previous
+https://events.almalinux.org/category/5/upcoming
+https://events.almalinux.org/event/213/?view=standard_numbered_inline_minutes
+https://events.almalinux.org/category/5/overview?period=day
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_categories.calendar.f5bf0ca3.bundle.js
+https://events.almalinux.org/category/5/closest
+https://events.almalinux.org/event/129/event.ics
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_events.importing.edaf5b2c.bundle.js
+https://events.almalinux.org/login/?next=/category/0/calendar
+https://events.almalinux.org/category/5/statistics
+https://events.almalinux.org/event/213/?print=1
+https://events.almalinux.org/category/7/upcoming
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_events.header.294fd52d.bundle.js
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_events.cloning.b39b883d.bundle.js
+https://events.almalinux.org/event/213/?view=indico_weeks_view
+https://events.almalinux.org/category/7/previous
+https://events.almalinux.org/event/213/?view=standard_inline_minutes
+https://events.almalinux.org/category/0/overview?date=2026-10-19&detail=event&period=day
+https://events.almalinux.org/category/5/overview?period=week
+https://events.almalinux.org/category/6/
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_vc.f42799ca.bundle.js
+https://events.almalinux.org/login/?next=/category/7/%23create-event:meeting:7
+https://events.almalinux.org/category/5/calendar
+[url] - [code-200] - https://events.almalinux.org/dist/js/markdown.01dc61f6.bundle.js
+https://events.almalinux.org/event/216/event.ics
+https://events.almalinux.org/login/?next=/event/213/
+https://events.almalinux.org/event/215/event.ics
+https://events.almalinux.org/category/0/overview?date=2026-12-19&detail=event&period=day
+https://events.almalinux.org/category/7/events.atom
+[url] - [code-200] - https://events.almalinux.org/dist/js/module_events.display.bfb1c149.bundle.js
+https://events.almalinux.org/login/?next=/category/7/%23create-event:conference:7

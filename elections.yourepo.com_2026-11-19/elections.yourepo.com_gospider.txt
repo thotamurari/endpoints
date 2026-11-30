@@ -1,0 +1,10 @@
+https://elections.yourepo.com/
+https://elections.yourepo.com/.well-known/
+https://elections.yourepo.com/Release
+https://elections.yourepo.com/cgi-bin
+https://elections.yourepo.com/payment_endpoint
+https://elections.yourepo.com/*.inc$
+https://elections.yourepo.com/*.cgi
+https://elections.yourepo.com/*.bz2$
+https://elections.yourepo.com/*.deb$
+https://elections.yourepo.com

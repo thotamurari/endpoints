@@ -1,0 +1,98 @@
+https://www.rathenau.nl/core/*.css$
+https://www.rathenau.nl/core/*.css?
+https://www.rathenau.nl/core/*.js$
+https://www.rathenau.nl/core/*.js?
+https://www.rathenau.nl/core/*.gif
+https://www.rathenau.nl/core/*.jpg
+https://www.rathenau.nl/core/*.jpeg
+https://www.rathenau.nl/core/*.png
+https://www.rathenau.nl/core/*.svg
+https://www.rathenau.nl/profiles/*.css$
+https://www.rathenau.nl/profiles/*.css?
+https://www.rathenau.nl/profiles/*.js$
+https://www.rathenau.nl/profiles/*.js?
+https://www.rathenau.nl/profiles/*.gif
+https://www.rathenau.nl/profiles/*.jpg
+https://www.rathenau.nl/profiles/*.jpeg
+https://www.rathenau.nl/profiles/*.png
+https://www.rathenau.nl/profiles/*.svg
+https://www.rathenau.nl/core/
+https://www.rathenau.nl/profiles/
+https://www.rathenau.nl/README.md
+https://www.rathenau.nl/composer/Metapackage/README.txt
+https://www.rathenau.nl/composer/Plugin/ProjectMessage/README.md
+https://www.rathenau.nl/composer/Plugin/Scaffold/README.md
+https://www.rathenau.nl/composer/Plugin/VendorHardening/README.txt
+https://www.rathenau.nl/composer/Template/README.txt
+https://www.rathenau.nl/modules/README.txt
+https://www.rathenau.nl/sites/README.txt
+https://www.rathenau.nl/themes/README.txt
+https://www.rathenau.nl/web.config
+https://www.rathenau.nl/admin/
+https://www.rathenau.nl/comment/reply/
+https://www.rathenau.nl/filter/tips
+https://www.rathenau.nl/node/add/
+https://www.rathenau.nl/search/
+https://www.rathenau.nl/user/register
+https://www.rathenau.nl/user/password
+https://www.rathenau.nl/user/login
+https://www.rathenau.nl/user/logout
+https://www.rathenau.nl/media/oembed
+https://www.rathenau.nl/*/media/oembed
+https://www.rathenau.nl/index.php/admin/
+https://www.rathenau.nl/index.php/comment/reply/
+https://www.rathenau.nl/index.php/filter/tips
+https://www.rathenau.nl/index.php/node/add/
+https://www.rathenau.nl/index.php/search/
+https://www.rathenau.nl/index.php/user/password
+https://www.rathenau.nl/index.php/user/register
+https://www.rathenau.nl/index.php/user/login
+https://www.rathenau.nl/index.php/user/logout
+https://www.rathenau.nl/index.php/media/oembed
+https://www.rathenau.nl/index.php/*/media/oembed
+https://www.rathenau.nl/nl
+https://www.rathenau.nl/nl/user/password
+https://www.rathenau.nl/nl/search
+https://www.rathenau.nl/nl/user/login
+https://www.rathenau.nl/en
+https://www.rathenau.nl/themes/custom/rathenau/images/favicon/site.webmanifest
+https://www.rathenau.nl/nl/klimaat
+https://www.rathenau.nl/nl/kennisbank?type=message_to_parliament&tags=All&theme=All
+[url] - [code-200] - https://www.rathenau.nl/sites/default/files/js/js_fEffI3GghsrJEwzHW2MCkOzR7Vn7KGp21bnr26yBgmA.js?scope=footer&delta=6&language=nl&theme=rathenau&include=eJx1kFEOwjAIhi-k65EarNixdjCBOb291Wmcib4A_fmAArDTQTzA6ruT6LhLohiIHZWhdsN5Rr2tmVMlLjFVQvZoDk7mlCz80bumpBJdIRXi_C4XKYTNsT3wKjls4oz64h4TX62f0_cXqHRsvYV_EOs3t0wWyRWjQw65mQ4GuH6L407B-5gVpt7CJl51xsUqertDqDBJ2yvaBGNMPabyRJBhDgcw_LxsoQl1sDvfH4i-
+[url] - [code-200] - https://www.rathenau.nl/modules/contrib/google_tag/js/gtm.js?tor91b
+
+[url] - [code-200] - https://www.rathenau.nl/themes/custom/rathenau/js/components/menu-dropdown.js?v=1.0.23
+https://www.rathenau.nl/nl/werken-bij
+https://www.rathenau.nl/nl/zoeken
+https://www.rathenau.nl/nl/rathenau-instituut-vier-veertigste-verjaardag-met-inspirerende-middag
+https://www.rathenau.nl/nl/over-ons/sociaal-ai-lab-rotterdam-wint-melanie-petersprijs-2026
+https://www.rathenau.nl/nl/privacyverklaring
+[url] - [code-200] - https://www.rathenau.nl/themes/custom/rathenau/js/components/main-menu.js?v=1.0.23
+https://www.rathenau.nl/nl/wet-open-overheid
+https://www.rathenau.nl/nl/kennisbank?type=podcast&tags=All&theme=All
+https://www.rathenau.nl/nl/agenda
+https://www.rathenau.nl/nl/kennis-en-innovatie-voor-maatschappelijke-opgaven
+https://www.rathenau.nl/nl/kennisbank
+https://www.rathenau.nl/nl/responsible-disclosure
+[url] - [code-200] - https://www.rathenau.nl/sites/default/files/js/js_aU-jDNGFriieRchiFsUrYbqZ_BfLmQTUNzIcPVQ6rXQ.js?scope=header&delta=2&language=nl&theme=rathenau&include=eJx1kFEOwjAIhi-k65EarNixdjCBOb291Wmcib4A_fmAArDTQTzA6ruT6LhLohiIHZWhdsN5Rr2tmVMlLjFVQvZoDk7mlCz80bumpBJdIRXi_C4XKYTNsT3wKjls4oz64h4TX62f0_cXqHRsvYV_EOs3t0wWyRWjQw65mQ4GuH6L407B-5gVpt7CJl51xsUqertDqDBJ2yvaBGNMPabyRJBhDgcw_LxsoQl1sDvfH4i-
+https://www.rathenau.nl/nl/wetenschap-cijfers
+[url] - [code-200] - https://www.rathenau.nl/sites/default/files/js/js_1aIsTGLG2IY0lufSn9PxGabD-CBOR1-2gyLarelnkWI.js?scope=footer&delta=3&language=nl&theme=rathenau&include=eJx1kFEOwjAIhi-k65EarNixdjCBOb291Wmcib4A_fmAArDTQTzA6ruT6LhLohiIHZWhdsN5Rr2tmVMlLjFVQvZoDk7mlCz80bumpBJdIRXi_C4XKYTNsT3wKjls4oz64h4TX62f0_cXqHRsvYV_EOs3t0wWyRWjQw65mQ4GuH6L407B-5gVpt7CJl51xsUqertDqDBJ2yvaBGNMPabyRJBhDgcw_LxsoQl1sDvfH4i-
+[url] - [code-200] - https://www.rathenau.nl/sites/default/files/js/js_gqVn66nA4za_qZUv_cl-4Wq2-5HlEXxKViKUPlV3-Qo.js?scope=footer&delta=0&language=nl&theme=rathenau&include=eJx1kFEOwjAIhi-k65EarNixdjCBOb291Wmcib4A_fmAArDTQTzA6ruT6LhLohiIHZWhdsN5Rr2tmVMlLjFVQvZoDk7mlCz80bumpBJdIRXi_C4XKYTNsT3wKjls4oz64h4TX62f0_cXqHRsvYV_EOs3t0wWyRWjQw65mQ4GuH6L407B-5gVpt7CJl51xsUqertDqDBJ2yvaBGNMPabyRJBhDgcw_LxsoQl1sDvfH4i-
+https://www.rathenau.nl/nl/over-ons/jubileummagazine-echo-overhandigd-aan-wim-deetman-en-merle-blom
+[url] - [code-200] - https://res.email-provider.eu/subscribe/check/validate.js
+[url] - [code-200] - https://www.rathenau.nl/themes/custom/rathenau/js/components/move-elements.js?v=1.0.23
+[url] - [code-200] - https://www.rathenau.nl/modules/contrib/google_tag/js/gtag.js?tor91b
+https://www.rathenau.nl/nl/gezondheid/innovatie-en-technologie-voor-gezondheidsbevordering/mondiale-gezondheid-bevorderen
+[url] - [code-200] - https://www.rathenau.nl/modules/contrib/google_tag/js/gtm.js
+https://www.rathenau.nl/nl/over-ons/contact
+https://www.rathenau.nl/nl/digitalisering
+https://www.rathenau.nl/nl/over-ons
+[url] - [code-200] - https://www.rathenau.nl/sites/default/files/js/js_7ZKDsmlyhYCtH0zMbs-BGWNSXxf1k1wG6-qubTRlNRQ.js?scope=header&delta=0&language=nl&theme=rathenau&include=eJx1kFEOwjAIhi-k65EarNixdjCBOb291Wmcib4A_fmAArDTQTzA6ruT6LhLohiIHZWhdsN5Rr2tmVMlLjFVQvZoDk7mlCz80bumpBJdIRXi_C4XKYTNsT3wKjls4oz64h4TX62f0_cXqHRsvYV_EOs3t0wWyRWjQw65mQ4GuH6L407B-5gVpt7CJl51xsUqertDqDBJ2yvaBGNMPabyRJBhDgcw_LxsoQl1sDvfH4i-
+https://www.rathenau.nl/nl/werking-van-het-wetenschapssysteem
+https://www.rathenau.nl/nl/kennisbank?type=report&tags=All&theme=All
+https://www.rathenau.nl/nl/medewerkers-van-zusterinstellingen-uit-andere-landen-te-gast-nederland
+https://www.rathenau.nl/nl/kennisbank?type=article&tags=All&theme=All
+https://www.rathenau.nl/nl/gezondheid
+https://www.rathenau.nl/nl/over-ons/wie-we-zijn/onze-medewerkers
+[url] - [code-200] - https://www.rathenau.nl/themes/custom/rathenau/js/src/Utilities.js
+[url] - [code-200] - https://www.rathenau.nl/sites/default/files/js/js_aU-jDNGFriieRchiFsUrYbqZ_BfLmQTUNzIcPVQ6rXQ.js?scope=header&delta=2&language=nl&theme=rathenau&include=eJx1kNsOgzAIhl_ItY_UYIcVW8G1uMPbr1qXuGS7AfLzcQRW6kUtNG8GyXPnJaMlVswMyUy3FfOrZYZEHJ1PhKyuKCgVJV_sH91UxUenGXwkDp9ykUhYHZcNTxLsKQ6YD26beLTep1_ukOhaewv_INqaZyaIhIROIdhQjYEJnt_i3GXQ0YUMy1jsKW4646Mk1PoHm2CRepcrC8zOj-jjjiDDanso-AaAnYGU

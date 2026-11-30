@@ -1,0 +1,11 @@
+https://manage.sanity.io
+https://manage.sanity.io/
+https://manage.sanity.io/.well-known/
+https://manage.sanity.io/debug
+https://manage.sanity.io/styleguide
+https://manage.sanity.io/manage
+https://manage.sanity.io/showcase
+https://manage.sanity.io/api/preview
+https://manage.sanity.io/v2-docs
+https://manage.sanity.io/*.json*
+https://manage.sanity.io/collections/vendors?q=*

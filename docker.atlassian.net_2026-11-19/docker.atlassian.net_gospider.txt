@@ -1,0 +1,16 @@
+https://docker.atlassian.net/
+https://docker.atlassian.net/wiki/
+https://docker.atlassian.net/sr/
+https://docker.atlassian.net/si/
+https://docker.atlassian.net/charts
+https://docker.atlassian.net/secure/ConfigureReport.jspa
+https://docker.atlassian.net/secure/ConfigureReport!default.jspa
+https://docker.atlassian.net/secure/admin/
+https://docker.atlassian.net/l/cx/
+https://docker.atlassian.net/login
+https://docker.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F2f7857ee-49a8-4ec0-9d79-1c077f4fa4ac%26continue%3Dhttps%253A%252F%252Fdocker.atlassian.net&application=jira&orgId=384a4f50-273c-4a8e-9f6c-807c1eb4fd7c
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F2f7857ee-49a8-4ec0-9d79-1c077f4fa4ac%26continue%3Dhttps%253A%252F%252Fdocker.atlassian.net%252F&application=jira&orgId=384a4f50-273c-4a8e-9f6c-807c1eb4fd7c
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdocker.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F2f7857ee-49a8-4ec0-9d79-1c077f4fa4ac%26continue%3Dhttps%253A%252F%252Fdocker.atlassian.net%252Fwiki%252F&application=confluence&orgId=384a4f50-273c-4a8e-9f6c-807c1eb4fd7c
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F2f7857ee-49a8-4ec0-9d79-1c077f4fa4ac%26continue%3Dhttps%253A%252F%252Fdocker.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=384a4f50-273c-4a8e-9f6c-807c1eb4fd7c

@@ -1,0 +1,105 @@
+https://edc.app6.securiti.ai
+https://edc.app6.securiti.ai/assets/manifest.json
+[url] - [code-200] - https://edc.app6.securiti.ai/assets/static/js/main.69fef9d1.chunk.js
+[url] - [code-200] - https://edc.app6.securiti.ai/assets/static/js/11.fb55d1ad.chunk.js
+
+https://edc.app6.securiti.ai/assets
+[url] - [code-200] - https://edc.app6.securiti.ai/ar.json
+[url] - [code-200] - https://edc.app6.securiti.ai/fr.json
+https://edc.app6.securiti.ai/isAuthenticated
+https://edc.app6.securiti.ai/application/octet-stream
+https://edc.app6.securiti.ai/analytics
+https://edc.app6.securiti.ai/Validation/Assertions
+https://edc.app6.securiti.ai/#/data-catalog?
+[url] - [code-200] - https://edc.app6.securiti.ai/de.json
+https://edc.app6.securiti.ai/settings/policies-debug
+[url] - [code-200] - https://edc.app6.securiti.ai/id.json
+https://edc.app6.securiti.ai/signup
+https://edc.app6.securiti.ai/browse/dataProduct
+https://edc.app6.securiti.ai/ownership
+https://edc.app6.securiti.ai/users
+https://edc.app6.securiti.ai/settings
+https://edc.app6.securiti.ai/dataset
+https://edc.app6.securiti.ai/:urn
+https://edc.app6.securiti.ai/mlModels
+[url] - [code-200] - https://edc.app6.securiti.ai/ja.json
+https://edc.app6.securiti.ai/members
+https://edc.app6.securiti.ai/application/json
+https://edc.app6.securiti.ai/tag/
+https://edc.app6.securiti.ai/search/:type?
+https://edc.app6.securiti.ai/Validation
+https://edc.app6.securiti.ai/browse
+https://edc.app6.securiti.ai/domain
+https://edc.app6.securiti.ai/Title/Role
+https://edc.app6.securiti.ai/api/
+https://edc.app6.securiti.ai/policies-debug
+https://edc.app6.securiti.ai/login
+https://edc.app6.securiti.ai/tokens
+https://edc.app6.securiti.ai/monaco-editor/vs
+https://edc.app6.securiti.ai/browse/dataset
+https://edc.app6.securiti.ai/browse/:type
+https://edc.app6.securiti.ai/DD/MMM/YYYY
+https://edc.app6.securiti.ai/browse/dataproduct
+https://edc.app6.securiti.ai/glossary
+https://edc.app6.securiti.ai/domain/
+https://edc.app6.securiti.ai/permissions
+https://edc.app6.securiti.ai/Data%20Products
+https://edc.app6.securiti.ai/authenticate
+https://edc.app6.securiti.ai/ingestion
+https://edc.app6.securiti.ai/api/v2/graphql
+[url] - [code-200] - https://edc.app6.securiti.ai/pt-br.json
+[url] - [code-200] - https://edc.app6.securiti.ai/it.json
+https://edc.app6.securiti.ai/dashboard
+[url] - [code-200] - https://edc.app6.securiti.ai/no.json
+https://edc.app6.securiti.ai/domains
+https://edc.app6.securiti.ai/reset
+https://edc.app6.securiti.ai/text/csv
+https://edc.app6.securiti.ai/permissions-debug
+https://edc.app6.securiti.ai/identities-debug
+https://edc.app6.securiti.ai/search
+https://edc.app6.securiti.ai/chart
+https://edc.app6.securiti.ai/api/bulkDatasetUpdate
+https://edc.app6.securiti.ai/pipelines
+https://edc.app6.securiti.ai/track
+[url] - [code-200] - https://edc.app6.securiti.ai/en.json
+[url] - [code-200] - https://edc.app6.securiti.ai/es.json
+https://edc.app6.securiti.ai/dataproduct
+https://edc.app6.securiti.ai/datasets
+https://edc.app6.securiti.ai/multipart/form-data
+https://edc.app6.securiti.ai/settings/permissions-debug/policies-debug
+https://edc.app6.securiti.ai/text/plain
+https://edc.app6.securiti.ai/settings/views
+https://edc.app6.securiti.ai/settings/permissions-debug
+https://edc.app6.securiti.ai/mlModels*
+https://edc.app6.securiti.ai/featureTables*
+https://edc.app6.securiti.ai/settings/identities-debug
+https://edc.app6.securiti.ai/dashboard*
+https://edc.app6.securiti.ai/text/css
+https://edc.app6.securiti.ai/tag*
+https://edc.app6.securiti.ai/dataProduct*
+https://edc.app6.securiti.ai/datahub-project/datahub
+https://edc.app6.securiti.ai/?is_lineage_mode=true&
+https://edc.app6.securiti.ai/browse/mlModelGroup
+https://edc.app6.securiti.ai/image/png
+https://edc.app6.securiti.ai/browse/featureTables
+https://edc.app6.securiti.ai/embed/lookup/:url
+https://edc.app6.securiti.ai/Schema
+https://edc.app6.securiti.ai/pipelines*
+https://edc.app6.securiti.ai/user*
+https://edc.app6.securiti.ai/browse/chart
+https://edc.app6.securiti.ai/embed
+https://edc.app6.securiti.ai/dataset*
+https://edc.app6.securiti.ai/static/js/
+https://edc.app6.securiti.ai/browse/mlModels
+https://edc.app6.securiti.ai/browse/dashboard
+https://edc.app6.securiti.ai/group*
+https://edc.app6.securiti.ai/chart*
+https://edc.app6.securiti.ai/glossaryTerm*
+https://edc.app6.securiti.ai/glossaryNode*
+https://edc.app6.securiti.ai/assets/
+https://edc.app6.securiti.ai/default_home
+https://edc.app6.securiti.ai/settings/posts
+https://edc.app6.securiti.ai/container*
+https://edc.app6.securiti.ai/mlModelGroup*
+https://edc.app6.securiti.ai/browse/pipelines
+https://edc.app6.securiti.ai/module_home

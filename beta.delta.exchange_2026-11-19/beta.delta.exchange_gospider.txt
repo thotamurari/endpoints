@@ -1,0 +1,68 @@
+https://beta.delta.exchange/
+https://beta.delta.exchange/*app/options_chain/trade/$
+https://beta.delta.exchange/*app/move_options/trade/$
+https://beta.delta.exchange/*app/options_chain/trade/
+https://beta.delta.exchange/*app/move_options/trade/
+https://beta.delta.exchange/*app/account*
+https://beta.delta.exchange/open-deltaexchange-account/
+https://www.delta.exchange/
+https://www.delta.exchange/app/futures/markets
+https://www.delta.exchange/app/spot/markets
+https://www.delta.exchange/app/move_options/markets
+https://www.delta.exchange/app/options_analytics/markets
+https://www.delta.exchange/algo/delta-exchange-apis
+https://www.delta.exchange/algo/trading-bot
+https://www.delta.exchange/app/algo_marketplace
+https://www.delta.exchange/broker/trading-view
+https://www.delta.exchange/app/login
+https://www.delta.exchange/blog
+https://www.delta.exchange/glossary
+https://www.delta.exchange/press
+https://www.delta.exchange/contracts
+https://www.delta.exchange/fees
+https://www.delta.exchange/offers
+https://www.delta.exchange/about-us
+https://www.delta.exchange/support
+https://www.delta.exchange/support/ticket
+https://www.delta.exchange/indices
+https://www.delta.exchange/referral-program
+https://www.delta.exchange/corporate-social-responsibility
+https://www.delta.exchange/bug-bounty-program
+https://www.delta.exchange/aml-policy
+https://www.delta.exchange/terms-of-use
+https://www.delta.exchange/privacy-policy
+https://www.delta.exchange/cookies-policy
+https://www.delta.exchange/futures-guide-bitcoin
+https://www.delta.exchange/futures-guide-bnb
+https://www.delta.exchange/futures-guide-litecoin
+https://www.delta.exchange/futures-guide-ethereum
+https://www.delta.exchange/futures-guide-ripple
+https://www.delta.exchange/futures-guide-stellar
+https://www.delta.exchange/futures-guide-chainlink
+https://www.delta.exchange/futures-guide-cardano
+https://www.delta.exchange/futures-guide-solana
+https://www.delta.exchange/futures-guide-injective
+https://www.delta.exchange/futures-guide-tether-gold-token
+https://www.delta.exchange/futures-guide-pax-gold-token
+https://www.delta.exchange/futures-guide-sui
+https://www.delta.exchange/futures-guide-hyperliquid
+https://beta.delta.exchange
+[url] - [code-200] - https://beta.delta.exchange/_next/static/Aq2NDc47FfSnvts1FJxTb/_ssgManifest.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/webpack-e10c2bd7711be9c4.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/4085-201df18d7f1fe62a.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/pages/open-deltaexchange-account-56da57be2ca0ff8f.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/1589-30a2f98687065425.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/7640-76cae2299b49012e.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/2872-f64097d16e554037.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/5928-0d4ddfd937054cc4.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/vendor-5409bbd6e115a586.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/3605-996d54079903b17c.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/Aq2NDc47FfSnvts1FJxTb/_buildManifest.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/framework-0e5b7bdc557ba0aa.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/6585-543f9c25752db027.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/4260-29b30e1aaf352dc0.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/pages/_app-fcd2c8d24f2f474c.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/2808-940c520e8dc04f71.js
+[url] - [code-200] - https://beta.delta.exchange/_next/static/chunks/main-b79bcee0904f582c.js
+

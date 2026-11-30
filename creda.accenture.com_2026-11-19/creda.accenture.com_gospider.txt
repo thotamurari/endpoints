@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=5ec9c3f9-7699-4371-98aa-a37c0c63b5ba&scope=user.read%20openid%20profile%20offline_access&redirect_uri=https%3A%2F%2Fcreda.accenture.com%2Fcreda-api%2Freply&client-request-id=f8788cb8-7d27-4ed3-b087-b7960840eb88&response_mode=query&response_type=code&x-client-SKU=msal.js.node&x-client-VER=1.0.3&x-client-OS=linux&x-client-CPU=x64&client_info=1
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

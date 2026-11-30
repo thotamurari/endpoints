@@ -1,0 +1,28 @@
+https://suche.gmx.ch
+https://suche.gmx.ch/modules/
+https://suche.gmx.ch/assets/
+https://suche.gmx.ch/spamprotection
+https://suche.gmx.ch/web/result
+https://suche.gmx.ch/settings
+https://suche.gmx.ch/assets/pwa/manifest.json
+[url] - [code-200] - https://s.uicdn.com/mampkg/@mamdev/core.frontend.libs.captchafox/api.js?lang=de
+[url] - [code-200] - https://dl.gmx.ch/tcf/live/v1/js/tcf-api.js
+[url] - [code-200] - https://www.google.com/adsense/search/ads.js
+[url] - [code-200] - https://suche.gmx.ch/assets/js/cohort.js?179511653
+[url] - [code-200] - https://dl.gmx.ch/permission/live/portal/v1/ppp/js/permission-client-compat.js
+
+[url] - [code-200] - https://suche.gmx.ch/common/js/sugg.js?lang=de&179511653
+[url] - [code-200] - https://suche.gmx.ch/assets/js/main.js?179511653
+[url] - [code-200] - https://dl.gmx.ch/uim/connector/live/v2/service.min.js
+https://suche.gmx.ch/web
+https://suche.gmx.ch/web?lang=fr
+[url] - [code-200] - https://dl.gmx.ch/permission/live/portal/v1/ppp/js/permission-client.js
+[url] - [code-200] - https://suche.gmx.ch/modules/cohort.json
+[url] - [code-200] - https://dl.gmx.ch/uim/connector/live/v2/service.js
+https://suche.gmx.ch/shopping/result?
+https://suche.gmx.ch/sugg
+[url] - [code-200] - https://s.uicdn.com/mampkg/@mamdev/core.frontend.libs.captchafox/api.js
+https://suche.gmx.ch/shopping/result
+https://suche.gmx.ch/submitfeedback?
+https://suche.gmx.ch/feedback?q=
+https://suche.gmx.ch/web/result?q=`+str_replace(

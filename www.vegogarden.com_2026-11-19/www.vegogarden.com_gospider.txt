@@ -1,0 +1,116 @@
+https://www.vegogarden.com/
+https://www.vegogarden.com/products/account
+https://www.vegogarden.com/products/orders
+https://www.vegogarden.com/products/checkout
+https://www.vegogarden.com/*/products/account
+https://www.vegogarden.com/*/products/orders
+https://www.vegogarden.com/*/products/checkout
+https://www.vegogarden.com/collections/account
+https://www.vegogarden.com/collections/orders
+https://www.vegogarden.com/collections/checkout
+https://www.vegogarden.com/*/collections/account
+https://www.vegogarden.com/*/collections/orders
+https://www.vegogarden.com/*/collections/checkout
+https://www.vegogarden.com/pages/checkout
+https://www.vegogarden.com/*/pages/checkout
+https://www.vegogarden.com/blogs/*account
+https://www.vegogarden.com/blogs/*orders
+https://www.vegogarden.com/blogs/*checkout
+https://www.vegogarden.com/*/blogs/*account
+https://www.vegogarden.com/*/blogs/*orders
+https://www.vegogarden.com/*/blogs/*checkout
+https://www.vegogarden.com/admin
+https://www.vegogarden.com/cart/
+https://www.vegogarden.com/*/cart/
+https://www.vegogarden.com/checkout
+https://www.vegogarden.com/*/checkout
+https://www.vegogarden.com/checkouts/
+https://www.vegogarden.com/*/checkouts/
+https://www.vegogarden.com/orders
+https://www.vegogarden.com/*/orders
+https://www.vegogarden.com/account/login
+https://www.vegogarden.com/*/account/login
+https://www.vegogarden.com/account
+https://www.vegogarden.com/*/account
+https://www.vegogarden.com/28622716963
+https://www.vegogarden.com/cdn/wpm/*.js
+https://www.vegogarden.com/services
+https://www.vegogarden.com/sf_*
+https://www.vegogarden.com/.well-known/shopify/monorail
+https://www.vegogarden.com/cart.js
+https://www.vegogarden.com/*/cart.js
+https://www.vegogarden.com/recommendations/products
+https://www.vegogarden.com/*/recommendations/products
+https://www.vegogarden.com/collections/*sort_by*
+https://www.vegogarden.com/*/collections/*sort_by*
+https://www.vegogarden.com/collections/*+*
+https://www.vegogarden.com/collections/*%2B*
+https://www.vegogarden.com/collections/*%2b*
+https://www.vegogarden.com/*/collections/*+*
+https://www.vegogarden.com/*/collections/*%2B*
+https://www.vegogarden.com/*/collections/*%2b*
+https://www.vegogarden.com/collections/*filter*&*filter*
+https://www.vegogarden.com/*/collections/*filter*&*filter*
+https://www.vegogarden.com/blogs/*+*
+https://www.vegogarden.com/blogs/*%2B*
+https://www.vegogarden.com/blogs/*%2b*
+https://www.vegogarden.com/*/blogs/*+*
+https://www.vegogarden.com/*/blogs/*%2B*
+https://www.vegogarden.com/*/blogs/*%2b*
+https://www.vegogarden.com/*?*ls=*&ls=*
+https://www.vegogarden.com/*?*ls%3*ls%3*
+https://www.vegogarden.com/*?*oseid=*
+https://www.vegogarden.com/*?*preview_theme_id=*
+https://www.vegogarden.com/*?*preview_script_id=*
+https://www.vegogarden.com/products/
+https://www.vegogarden.com/*/products/
+https://www.vegogarden.com/collections/
+https://www.vegogarden.com/*/collections/
+https://www.vegogarden.com/pages/
+https://www.vegogarden.com/*/pages/
+https://www.vegogarden.com/blogs/
+https://www.vegogarden.com/*/blogs/
+https://www.vegogarden.com/collections/extra-10-off-select-watering-items
+https://www.vegogarden.com/collections/extra-10-off-indoor-gardening-essentials
+https://www.vegogarden.com/collections/extra-10-off-17-garden-beds
+https://www.vegogarden.com/collections/selected-items-discount
+https://www.vegogarden.com/collections/extra-10-off-for-ez-planters
+https://www.vegogarden.com/collections/save-an-extra-10-on-planters
+https://www.vegogarden.com/collections/extra-10-off-garden-trellises
+https://www.vegogarden.com/collections/off-classic-raised-garden-beds
+https://www.vegogarden.com/collections/discount-elevated-garden-beds
+https://www.vegogarden.com/collections/bogo-15-on-elevated-rolling-garden-bed
+[aws-s3] - xp2023-pix.s3.amazonaws.com
+https://www.vegogarden.com/.well-known/ucp
+https://www.vegogarden.com/en-au/cart
+https://www.vegogarden.com/cdn/shop/t/829/assets/swiper-system.min.js?v=183056639991309990611795099916
+https://www.vegogarden.com/cdn/shop/t/829/assets/vendor-base.min.js?v=79185311360040888321787206431
+https://www.vegogarden.com/cdn/shop/t/829/assets/vego-global.min.js?v=23847698537517195161795099916
+https://www.vegogarden.com/cart
+https://www.vegogarden.com/en-ca/cart
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/recommend-cart.min.js?v=72421332100864587771795099914
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/select.min.js?v=105230242695209835511795099915
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/vego-menu-new.js?v=153943371469838762541793783731
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/files/pandectes-rules.js?v=2831454067899441891
+[url] - [code-200] - https://content.9gtb.com/loader.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f450-49fe-7df9-b6f5-d3de1f53036f/gdpr-cookie-consent-433/assets/pandectes-core-latest.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/vego-home.js?v=46554913880724098381789895543
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/klaviyo-market-back-in-stock.min.js?v=132873609477481509571795099913
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1cfa6-6249-7027-89e4-2affaebceac9/aspire-app-109/assets/secure-code-popup.js
+[url] - [code-200] - https://cdn.shopify.com/s/files/1/0286/2271/6963/files/sticksy.min.js?v=1636434752
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/photoswipe.min.js?v=134227726473583045931787206423
+[url] - [code-200] - https://www.vegogarden.com/cdn/shop/t/829/assets/accessibility.js?v=62905461034969210851791887115
+
+[url] - [code-200] - https://cdn.intelligems.io/esm/467aa5426541/bundle.js
+[url] - [code-200] - https://www.vegogarden.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://www.vegogarden.com/cart/add
+https://www.vegogarden.com/cart/change
+[url] - [code-200] - https://cdn.shopify.com/proxy/8c42d01f5aac1566b97ba205bf9492ba34f852152beec46d80961f55c7967e01/app.retention.com/shopify/shopify_app_add_to_cart_script.js?shop=vego-gardening-store.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA
+[url] - [code-200] - https://d38xvr37kwwhcm.cloudfront.net/js/grin-sdk.js?shop=vego-gardening-store.myshopify.com
+[url] - [code-200] - https://cdn.noibu.com/collect-core.js?shop=vego-gardening-store.myshopify.com
+[url] - [code-200] - https://static.klaviyo.com/onsite/js/Uw3LDV/klaviyo.js?company_id=Uw3LDV
+[url] - [code-200] - https://widget.gotolstoy.com/widget/widget.js?app-key=74d145e3-7c70-46d2-8af2-290e3eff51f0&shop=vego-gardening-store.myshopify.com
+[url] - [code-200] - https://c.amazon-adsystem.com/aat/amzn-consent.js
+[url] - [code-200] - https://connect.facebook.net/en_US/fbevents.js
+[url] - [code-200] - https://bat.bing.com/bat.js

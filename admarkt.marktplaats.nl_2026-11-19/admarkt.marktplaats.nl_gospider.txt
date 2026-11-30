@@ -1,0 +1,9 @@
+https://admarkt.marktplaats.nl/buyside/*
+https://admarkt.marktplaats.nl/bside/*
+https://www.marktplaats.nl/identity/v2/login?target=https%3A%2F%2Fadmarkt.marktplaats.nl%2Faccounts%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Dmp_console%26scope%3Dconsole_ro%2Bconsole_rw%26redirect_uri%3Dhttps%253A%252F%252Fadmarkt.marktplaats.nl%252Fcode%26state%3D
+[url] - [code-200] - https://consent.marktplaats.nl/unified/wrapperMessagingWithoutDetection.js
+[url] - [code-200] - https://www.hzcdn.io/bff/static/vendor/ecg-js-ga-tracking/index.0eda3f48.js
+[url] - [code-200] - https://www.hzcdn.io/bff/static/js/login.mp.nlnl-r57IfOPf.js
+[url] - [code-200] - https://www.hzcdn.io/bff/static/vendor/sourcepoint-lib/index.7826c5d8.js
+[url] - [code-200] - https://4422a912521b.edge.sdk.awswaf.com/4422a912521b/b585abc30bbe/challenge.compact.js
+https://admarkt.marktplaats.nl

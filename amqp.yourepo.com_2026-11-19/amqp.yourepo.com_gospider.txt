@@ -1,0 +1,10 @@
+https://amqp.yourepo.com
+https://amqp.yourepo.com/
+https://amqp.yourepo.com/.well-known/
+https://amqp.yourepo.com/Release
+https://amqp.yourepo.com/cgi-bin
+https://amqp.yourepo.com/payment_endpoint
+https://amqp.yourepo.com/*.inc$
+https://amqp.yourepo.com/*.cgi
+https://amqp.yourepo.com/*.bz2$
+https://amqp.yourepo.com/*.deb$

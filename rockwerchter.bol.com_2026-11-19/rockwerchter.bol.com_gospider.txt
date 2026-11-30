@@ -1,0 +1,87 @@
+https://rockwerchter.bol.com/password
+https://rockwerchter.bol.com/
+https://rockwerchter.bol.com/products/account
+https://rockwerchter.bol.com/products/orders
+https://rockwerchter.bol.com/products/checkout
+https://rockwerchter.bol.com/*/products/account
+https://rockwerchter.bol.com/*/products/orders
+https://rockwerchter.bol.com/*/products/checkout
+https://rockwerchter.bol.com/collections/account
+https://rockwerchter.bol.com/collections/orders
+https://rockwerchter.bol.com/collections/checkout
+https://rockwerchter.bol.com/*/collections/account
+https://rockwerchter.bol.com/*/collections/orders
+https://rockwerchter.bol.com/*/collections/checkout
+https://rockwerchter.bol.com/pages/checkout
+https://rockwerchter.bol.com/*/pages/checkout
+https://rockwerchter.bol.com/blogs/*account
+https://rockwerchter.bol.com/blogs/*orders
+https://rockwerchter.bol.com/blogs/*checkout
+https://rockwerchter.bol.com/*/blogs/*account
+https://rockwerchter.bol.com/*/blogs/*orders
+https://rockwerchter.bol.com/*/blogs/*checkout
+https://rockwerchter.bol.com/admin
+https://rockwerchter.bol.com/cart/
+https://rockwerchter.bol.com/*/cart/
+https://rockwerchter.bol.com/checkout
+https://rockwerchter.bol.com/*/checkout
+https://rockwerchter.bol.com/checkouts/
+https://rockwerchter.bol.com/*/checkouts/
+https://rockwerchter.bol.com/orders
+https://rockwerchter.bol.com/*/orders
+https://rockwerchter.bol.com/account/login
+https://rockwerchter.bol.com/*/account/login
+https://rockwerchter.bol.com/account
+https://rockwerchter.bol.com/*/account
+https://rockwerchter.bol.com/101283725654
+https://rockwerchter.bol.com/cdn/wpm/*.js
+https://rockwerchter.bol.com/services
+https://rockwerchter.bol.com/sf_*
+https://rockwerchter.bol.com/.well-known/shopify/monorail
+https://rockwerchter.bol.com/cart.js
+https://rockwerchter.bol.com/*/cart.js
+https://rockwerchter.bol.com/recommendations/products
+https://rockwerchter.bol.com/*/recommendations/products
+https://rockwerchter.bol.com/collections/*sort_by*
+https://rockwerchter.bol.com/*/collections/*sort_by*
+https://rockwerchter.bol.com/collections/*+*
+https://rockwerchter.bol.com/collections/*%2B*
+https://rockwerchter.bol.com/collections/*%2b*
+https://rockwerchter.bol.com/*/collections/*+*
+https://rockwerchter.bol.com/*/collections/*%2B*
+https://rockwerchter.bol.com/*/collections/*%2b*
+https://rockwerchter.bol.com/collections/*filter*&*filter*
+https://rockwerchter.bol.com/*/collections/*filter*&*filter*
+https://rockwerchter.bol.com/blogs/*+*
+https://rockwerchter.bol.com/blogs/*%2B*
+https://rockwerchter.bol.com/blogs/*%2b*
+https://rockwerchter.bol.com/*/blogs/*+*
+https://rockwerchter.bol.com/*/blogs/*%2B*
+https://rockwerchter.bol.com/*/blogs/*%2b*
+https://rockwerchter.bol.com/*?*ls=*&ls=*
+https://rockwerchter.bol.com/*?*ls%3*ls%3*
+https://rockwerchter.bol.com/*?*oseid=*
+https://rockwerchter.bol.com/*?*preview_theme_id=*
+https://rockwerchter.bol.com/*?*preview_script_id=*
+https://rockwerchter.bol.com/products/
+https://rockwerchter.bol.com/*/products/
+https://rockwerchter.bol.com/collections/
+https://rockwerchter.bol.com/*/collections/
+https://rockwerchter.bol.com/pages/
+https://rockwerchter.bol.com/*/pages/
+https://rockwerchter.bol.com/blogs/
+https://rockwerchter.bol.com/*/blogs/
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/constants.js?v=37383056447335370521783322416
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/animated-titles.js?v=107337981641173359251783322416
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/pubsub.js?v=34180055027472970951783322416
+https://rockwerchter.bol.com/en/password
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/gsap.min.js?v=143236058134962329301783322416
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/compiled_assets/scripts.js?v=120012595161289407981783322416
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/product-card.js?v=177787655361850681331783322416
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/ScrollTrigger.min.js?v=105224310842884405841783322416
+[url] - [code-200] - https://rockwerchter.bol.com/cdn/shop/t/9/assets/global.js?v=17608320073862149661783322416
+[url] - [code-200] - https://rockwerchter.bol.com/checkouts/internal/preloads.js?locale=nl-BE&default_configuration_id=8566866262

@@ -1,0 +1,17 @@
+https://app.emburse.com
+https://app.emburse.com/*
+https://app.emburse.com/t/
+https://app.emburse.com/transactions/
+https://app.emburse.com/static/app/base/
+https://app.emburse.com/manifest.json
+https://app.emburse.com/www
+[url] - [code-200] - https://app.emburse.com/static/CACHE/js/external_common.7467db2c3cd9.js
+https://app.emburse.com/login
+https://app.emburse.com/
+[url] - [code-200] - https://app.emburse.com/static/CACHE/js/vendor_common.f453668beeed.js
+[url] - [code-200] - https://app.emburse.com/static/CACHE/js/output.0e1e64578657.js
+
+[url] - [code-200] - https://app.emburse.com/static/CACHE/js/external.47eea4889005.js
+[url] - [code-200] - https://app.emburse.com/static/CACHE/js/vendor.b84545194693.js
+https://app.emburse.com/reset-password
+https://app.emburse.com/set-lang

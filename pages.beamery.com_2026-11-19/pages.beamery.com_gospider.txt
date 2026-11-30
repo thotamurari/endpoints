@@ -1,0 +1,7 @@
+https://pages.beamery.com
+[url] - [code-200] - https://pages.beamery.com/app.bundle.js?3560bd9180cf337391a8
+[url] - [code-200] - https://cdn.jsdelivr.net/keen.js/3.4.1/keen.min.js
+https://pages.beamery.com/
+[url] - [code-200] - https://pages.beamery.com/vendor.bundle.js?3560bd9180cf337391a8
+[aws-s3] - //s3-eu-west-1.amazonaws.com/beamerycdn
+

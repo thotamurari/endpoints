@@ -1,0 +1,31 @@
+https://discuss.konghq.com/
+https://discuss.konghq.com/admin/
+https://discuss.konghq.com/auth/
+https://discuss.konghq.com/assets/browser-update*.js
+https://discuss.konghq.com/email/
+https://discuss.konghq.com/session
+https://discuss.konghq.com/user-api-key
+https://discuss.konghq.com/*?api_key*
+https://discuss.konghq.com/*?*api_key*
+https://discuss.konghq.com/badges
+https://discuss.konghq.com/my
+https://discuss.konghq.com/search
+https://discuss.konghq.com/tag/*/l
+https://discuss.konghq.com/g
+https://discuss.konghq.com/t/*/*.rss
+https://discuss.konghq.com/c/*.rss
+https://discuss.konghq.com
+https://discuss.konghq.com/latest.md
+https://discuss.konghq.com/manifest.webmanifest
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex036/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://yyz2.discourse-cdn.com/flex036/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=discuss.konghq.com
+https://discuss.konghq.com/opensearch.xml
+[url] - [code-200] - https://discuss.konghq.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex036/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex036/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex036/assets/js/google-tag-manager-bcfc67c4.js
+[url] - [code-200] - https://yyz2.discourse-cdn.com/flex036/extra-locales/2c39ce63101e59c2e4a95b0c04f86362600af69e/en/main.js
+
+https://discuss.konghq.com/u/
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex036/assets/js/discourse-b5l4rtm2.digested.js
+https://discuss.konghq.com/u

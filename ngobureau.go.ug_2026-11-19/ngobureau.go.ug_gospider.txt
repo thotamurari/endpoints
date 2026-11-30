@@ -1,0 +1,132 @@
+https://ngobureau.go.ug/core/*.css$
+https://ngobureau.go.ug/core/*.css?
+https://ngobureau.go.ug/core/*.js$
+https://ngobureau.go.ug/core/*.js?
+https://ngobureau.go.ug/core/*.gif
+https://ngobureau.go.ug/core/*.jpg
+https://ngobureau.go.ug/core/*.jpeg
+https://ngobureau.go.ug/core/*.png
+https://ngobureau.go.ug/core/*.svg
+https://ngobureau.go.ug/profiles/*.css$
+https://ngobureau.go.ug/profiles/*.css?
+https://ngobureau.go.ug/profiles/*.js$
+https://ngobureau.go.ug/profiles/*.js?
+https://ngobureau.go.ug/profiles/*.gif
+https://ngobureau.go.ug/profiles/*.jpg
+https://ngobureau.go.ug/profiles/*.jpeg
+https://ngobureau.go.ug/profiles/*.png
+https://ngobureau.go.ug/profiles/*.svg
+https://ngobureau.go.ug/core/
+https://ngobureau.go.ug/profiles/
+https://ngobureau.go.ug/README.txt
+https://ngobureau.go.ug/web.config
+https://ngobureau.go.ug/admin/
+https://ngobureau.go.ug/comment/reply/
+https://ngobureau.go.ug/filter/tips/
+https://ngobureau.go.ug/node/add/
+https://ngobureau.go.ug/search/
+https://ngobureau.go.ug/user/register/
+https://ngobureau.go.ug/user/password/
+https://ngobureau.go.ug/user/login/
+https://ngobureau.go.ug/user/logout/
+https://ngobureau.go.ug/index.php/admin/
+https://ngobureau.go.ug/index.php/comment/reply/
+https://ngobureau.go.ug/index.php/filter/tips/
+https://ngobureau.go.ug/index.php/node/add/
+https://ngobureau.go.ug/index.php/search/
+https://ngobureau.go.ug/index.php/user/password/
+https://ngobureau.go.ug/index.php/user/register/
+https://ngobureau.go.ug/index.php/user/login/
+https://ngobureau.go.ug/index.php/user/logout/
+[url] - [code-200] - https://ngobureau.go.ug/themes/bootstrap/js/dropdown.js?t07buj
+https://ngobureau.go.ug/en/search/content
+[url] - [code-200] - https://ngobureau.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://ngobureau.go.ug/core/misc/drupal.js?v=8.5.1
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/jquery-once/jquery.once.min.js?v=2.2.0
+[url] - [code-200] - https://ngobureau.go.ug/core/misc/debounce.js?v=8.5.1
+[url] - [code-200] - https://ngobureau.go.ug/modules,_google_analytics,_js,_google_analytics.js,qv==8.5.1+themes,_bootstrap,_js,_drupal.bootstrap.js,qt07buj+themes,_bootstrap,_js,_attributes.js,qt07buj.pagespeed.jc.Ku4MjZbH66.js
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/js/remove_hover_rule.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/jquery.cookie/jquery.cookie.min.js?v=1.4.1
+[url] - [code-200] - https://ngobureau.go.ug/core/misc/form.js?v=8.5.1
+[url] - [code-200] - https://ngobureau.go.ug/themes/bootstrap/js/theme.js?t07buj
+https://ngobureau.go.ug/en/services/registration-of-a-new-ngo
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/js/modernizr.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/modules/dropdown_language/js/dropdown_language_selector.js?v=8.5.1
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/domready/ready.min.js?v=1.0.8
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/js/bootstrap-hover-dropdown.min.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/themes/bootstrap/js/misc/form.js?t07buj
+https://ngobureau.go.ug/index.php/en/search/content
+[url] - [code-200] - https://ngobureau.go.ug/core/misc/drupalSettingsLoader.js?v=8.5.1
+https://ngobureau.go.ug/index.php/zh-hant/user/password
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/underscore/underscore-min.js?v=1.8.3
+[url] - [code-200] - https://ngobureau.go.ug/core/misc/drupal.init.js?v=8.5.1
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/full-screen-navigation/js/main.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/bootstrap-3.3.7/dist/js/bootstrap.min.js?t07buj
+[url] - [code-200] - https://use.fontawesome.com/releases/v5.13.1/js/v4-shims.js
+https://ngobureau.go.ug/index.php/ar/user/password
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.2.1
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/jquery-once/jquery.once.js?v=2.2.0
+https://ngobureau.go.ug/en
+[url] - [code-200] - https://ngobureau.go.ug/core/assets/vendor/jquery/jquery.js?v=3.2.1
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/bootstrap-3.3.7/dist/js/bootstrap.js?t07buj
+https://ngobureau.go.ug/en/dnmcs-and-snmcs
+https://ngobureau.go.ug/en/law-and-regulations
+https://ngobureau.go.ug/en/services
+https://ngobureau.go.ug/en/bids-and-tenders
+[url] - [code-200] - https://ngobureau.go.ug/themes/bootstrap/js/attributes.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/modules/google_analytics/js/google_analytics.js?v=8.5.1
+https://ngobureau.go.ug/en/services/community-based-organisations
+[url] - [code-200] - https://ngobureau.go.ug/core/misc/tableresponsive.js?v=8.5.1
+https://ngobureau.go.ug/en/our-history
+https://ngobureau.go.ug/en/fees-regulations
+[url] - [code-200] - https://ngobureau.go.ug/themes/bootstrap/js/popover.js?t07buj
+https://ngobureau.go.ug/en/ngo-bureau-forms
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/jarallax/dist/jarallax.min.js?t07buj
+https://ngobureau.go.ug/en/legal/terms-service
+https://ngobureau.go.ug/en/updated-national-ngo-register
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/bootstrap-autohidingnavbar/dist/jquery.bootstrap-autohidingnavbar.min.js?t07buj
+https://ngobureau.go.ug/en/complaints-about-ngos-cbos
+https://ngobureau.go.ug/en/board-of-directors
+https://ngobureau.go.ug/en/collaborations
+https://ngobureau.go.ug/index.php/en/user/password
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/jarallax/dist/jarallax.js?t07buj
+https://ngobureau.go.ug/index.php/en/user/login
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/jarallax/dist/jarallax-video.js?t07buj
+https://ngobureau.go.ug/en/services/recommendations-to-other-institutions
+[url] - [code-200] - https://ngobureau.go.ug/themes/bootstrap/js/drupal.bootstrap.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/jarallax/dist/jarallax-element.min.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/jarallax/dist/jarallax-video.min.js?t07buj
+https://ngobureau.go.ug/en/about-us
+https://ngobureau.go.ug/en/top-management
+https://ngobureau.go.ug/en/ngo-bureau-events
+https://ngobureau.go.ug/en/careers
+https://ngobureau.go.ug/en/frequently-asked-questions
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/bootstrap-autohidingnavbar/dist/jquery.bootstrap-autohidingnavbar.js?t07buj
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/js/script.js?t07buj
+https://ngobureau.go.ug/en/contact-us-old
+[url] - [code-200] - https://ngobureau.go.ug/themes/kickstart/libraries/jarallax/dist/jarallax-element.js?t07buj
+https://ngobureau.go.ug/en/who-we-are
+https://ngobureau.go.ug/en/ngo-bureau-publications
+https://ngobureau.go.ug/en/services/ngo-annual-returns
+https://ngobureau.go.ug/en/services/review-of-an-ngo-certificate-permit-of-operation
+https://ngobureau.go.ug/en/services/replacement-of-an-ngo-certificate-permit-of-operation
+https://ngobureau.go.ug/en/services/conducting-searches
+https://ngobureau.go.ug/en/ngo-bureau-gallery-0
+https://ngobureau.go.ug/en/services/registration-of-a-self-regulatory-body
+[url] - [code-200] - https://use.fontawesome.com/releases/v5.13.1/js/all.js
+https://ngobureau.go.ug/en/services/renewal-of-an-ngo-permit-of-operation
+https://ngobureau.go.ug/en/contact-us
+https://ngobureau.go.ug/index.php/en/filter/tips/plain_text
+https://ngobureau.go.ug/index.php/es/user/password
+https://ngobureau.go.ug/en/services/work-permit-recommendations
+https://ngobureau.go.ug/en/news-and-notices
+https://ngobureau.go.ug/en/services/issuance-of-inspection-report
+https://ngobureau.go.ug/en/services/complaint-handling
+https://ngobureau.go.ug/en/services/appeals
+https://ngobureau.go.ug/index.php/es/filter/tips
+https://ngobureau.go.ug/index.php/en/filter/tips/restricted_html
+https://ngobureau.go.ug/index.php/en
+https://ngobureau.go.ug/index.php/ar/filter/tips
+https://ngobureau.go.ug/index.php/ar/user/login
+https://ngobureau.go.ug/index.php/es/user/login

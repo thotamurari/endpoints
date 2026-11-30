@@ -1,0 +1,7 @@
+https://dataservicesportal-dev.ciodev.accenture.com/sitemap.xml
+https://dataservicesportal-dev.ciodev.accenture.com/
+https://dataservicesportal-dev.ciodev.accenture.com/robots.txt
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://dataservicesportal-dev.ciodev.accenture.com/sitemap.xml matched!
+[ txt ] https://dataservicesportal-dev.ciodev.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://dataservicesportal-dev.ciodev.accenture.com/

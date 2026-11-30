@@ -1,0 +1,5 @@
+https://api.holistics.io/
+https://api.holistics.io/users/sign_in
+https://api.holistics.io/users/sessions/new_sso
+[url] - [code-200] - https://apis.google.com/js/api.js
+https://api.holistics.io/users/password/new

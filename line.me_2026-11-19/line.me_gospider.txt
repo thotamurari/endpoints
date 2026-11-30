@@ -1,0 +1,39 @@
+https://line.me/*
+https://line.me/ti/g2/
+https://line.me/app/
+https://line.me/cs/
+https://line.me/R/
+https://line.me/ti/
+https://line.me/msg/
+https://line.me/au/
+https://line.me/run/
+https://line.me/ti/p/
+https://line.me/R/ti/p/
+https://line.me/ads.txt
+https://line.me/app-ads.txt
+https://line.me/ti/g/
+https://line.me/R/ti/g/
+https://www.line.me/en/
+[url] - [code-200] - https://static.line-scdn.net/line_urlscheme/17c06c9b8e6/js/lc.line.scheme.js
+https://access.line.me/oauth2/v2.1/login?returnUri=%2Foauth2%2Fv2.1%2Fauthorize%2Fconsent%3Fresponse_type%3Dcode%26client_id%3D1446101138%26state%3Dca424a4ccfacb35a990f3b8e845aad%26redirect_uri%3Dhttps%253A%252F%252Fsocial-plugins.line.me%252Flineit%252FloginCallback%253FreturnUrl%253Dhttps%25253A%25252F%25252Fsocial-plugins.line.me%25252Flineit%25252Fshare%25253Furl%25253D%252526text%25253D%252526from%25253Dline_scheme%26scope%3Dopenid%2520profile%2520friends%2520groups%2520timeline.post%2520message.write&loginChannelId=1446101138&loginState=unKJCNmizZtA28nuDmQalb
+https://access.line.me/oauth2/v2.1/login?returnUri=%2Foauth2%2Fv2.1%2Fauthorize%2Fconsent%3Fclient_id%3D1653650356%26redirect_uri%3Dhttps%253A%252F%252Fcontact-cc.line.me%252FloginCallback%252F%253FpreviousUrlForRedirect%253D%25252Fpc%25252F%26state%3D33a742431144ca00a32bb8d30e4a514f%26response_type%3Dcode%26enable_continue_without_login%3Dtrue%26scope%3Dopenid%2520profile%2520email%2520phone&loginChannelId=1653650356&loginState=mzqYRRvvMjDHZvW14mmYTa
+https://www.line.me/ja/
+[url] - [code-200] - https://www.line.me/static/js/api-key.js
+
+https://www.line.me/ko/
+https://www.line.me/th/
+[url] - [code-200] - https://www.line.me/static/js/content-service.min.js
+https://www.line.me/id/
+[url] - [code-200] - https://www.line.me/static/js/common.min.js
+https://www.line.me/tw/
+[url] - [code-200] - https://www.line.me/static/js/image-lazyloding.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js
+[url] - [code-200] - https://www.line.me/static/js/common.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.js
+[url] - [code-200] - https://www.line.me/static/js/content-service.js
+[url] - [code-200] - https://static.line-scdn.net/line_web_login/1a1856b1695/dist/lap_optout_check.min.js
+[url] - [code-200] - https://static.line-scdn.net/line_web_login/edge/dist/assets/polyfills-DHxnR0tB.js
+[url] - [code-200] - https://static.line-scdn.net/line_web_login/edge/dist/assets/index-CtaSU3z3.js
+[url] - [code-200] - https://static.line-scdn.net/line_web_login/1a1856b1695/dist/lc_common.js
+[url] - [code-200] - https://static.line-scdn.net/line_web_login/1a1856b1695/dist/lap_optout_check.js
+https://www.line.me/static/img/

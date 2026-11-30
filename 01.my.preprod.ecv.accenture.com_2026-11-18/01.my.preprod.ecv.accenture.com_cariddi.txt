@@ -1,0 +1,20 @@
+https://01.my.preprod.ecv.accenture.com/sitemap.xml
+https://01.my.preprod.ecv.accenture.com/
+https://01.my.preprod.ecv.accenture.com/robots.txt
+https://01.my.preprod.ecv.accenture.com/ids/%7B%7Bmodel.loginUrl%7D%7D
+https://01.my.preprod.ecv.accenture.com/ids/%7B%7Bmodel.logoutUrl%7D%7D
+https://01.my.preprod.ecv.accenture.com/ids/assets/styles.min.css
+https://01.my.preprod.ecv.accenture.com/ids/dynamic/dynamic.css
+https://01.my.preprod.ecv.accenture.com/ids
+https://01.my.preprod.ecv.accenture.com/ids/%7B%7Bprovider.href%7D%7D
+https://01.my.preprod.ecv.accenture.com/ids/%7B%7Bmodel.loginWithDifferentAccountUrl%7D%7D
+https://01.my.preprod.ecv.accenture.com/ids/assets/scripts.2.5.0.js
+https://01.my.preprod.ecv.accenture.com/ids/assets/icon.jpg
+https://01.my.preprod.ecv.accenture.com/ids/assets/favicon.ico
+https://01.my.preprod.ecv.accenture.com/ids/.well-known/openid-configuration
+https://01.my.preprod.ecv.accenture.com/ids/permissions
+https://01.my.preprod.ecv.accenture.com/ids/assets/icon.png
+[ txt ] https://01.my.preprod.ecv.accenture.com/robots.txt matched!
+[ js ] https://01.my.preprod.ecv.accenture.com/ids/assets/scripts.2.5.0.js matched!
+[ PHP error ] Syntax error in https://01.my.preprod.ecv.accenture.com/ids/assets/scripts.2.5.0.js
+[ IPv4 address ] 2.6.1.0 in https://01.my.preprod.ecv.accenture.com/ids

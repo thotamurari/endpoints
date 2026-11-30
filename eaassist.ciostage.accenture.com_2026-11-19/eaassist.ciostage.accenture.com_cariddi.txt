@@ -1,0 +1,7 @@
+https://eaassist.ciostage.accenture.com/sitemap.xml
+https://eaassist.ciostage.accenture.com/robots.txt
+https://eaassist.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://eaassist.ciostage.accenture.com/robots.txt matched!
+[ xml ] https://eaassist.ciostage.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://eaassist.ciostage.accenture.com/sitemap.xml

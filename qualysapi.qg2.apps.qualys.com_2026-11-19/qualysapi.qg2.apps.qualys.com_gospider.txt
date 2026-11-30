@@ -1,0 +1,10 @@
+https://qualysapi.qg2.apps.qualys.com
+https://qualysapi.qg2.apps.qualys.com/fo/user_login.php
+https://qualysapi.qg2.apps.qualys.com/fo/unsupported_browser.php?no_auth=1
+[url] - [code-200] - https://qualysapi.qg2.apps.qualys.com/js/buster.js
+[url] - [code-200] - https://qualysapi.qg2.apps.qualys.com/js/javascript.js
+[url] - [code-200] - https://qualysapi.qg2.apps.qualys.com/js/pci/ActivatePCIAccountWindow.js
+[url] - [code-200] - https://qualysapi.qg2.apps.qualys.com/js/qualys_date.js
+[url] - [code-200] - https://qualysapi.qg2.apps.qualys.com/js/PreviewMenu.js
+[url] - [code-200] - https://qualysapi.qg2.apps.qualys.com/js/scan/NcsmApp.js
+

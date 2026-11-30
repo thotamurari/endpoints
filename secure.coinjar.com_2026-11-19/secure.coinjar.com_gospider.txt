@@ -1,0 +1,6 @@
+https://secure.coinjar.com/api/v3/support/qr_code
+https://secure.coinjar.com/users/sign_in
+https://secure.coinjar.com/users/password/new
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit&onload=recaptchaOnload
+[url] - [code-200] - https://secure.coinjar.com/assets/application-cee43416.js
+https://secure.coinjar.com/users/sign_up

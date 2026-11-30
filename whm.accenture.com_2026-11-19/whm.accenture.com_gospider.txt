@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/authorize?client_id=153218c4-8db9-49b6-9e48-07700c48e7e8&response_type=id_token+code&redirect_uri=https://whm.accenture.com/mytim/secure/punchClock&response_mode=form_post&scope=openid&state=c7963d15-6221-49d1-97d5-e5a2e748748d&nonce=80414e17-559d-49d8-b95f-2d7351c38ff3
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

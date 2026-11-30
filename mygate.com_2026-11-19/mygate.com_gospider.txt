@@ -1,0 +1,14 @@
+https://mygate.com/wp-admin
+https://mygate.com/wp-includes
+https://mygate.com/wpcontent/cache
+https://mygate.com/trackback
+https://mygate.com/*.php$
+https://mygate.com/*.inc$
+https://mygate.com/*.gz$
+https://mygate.com/wp-login.php
+https://mygate.com
+https://shop.mygate.com/locks/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://web-in21.mxradon.com/t/Tracker.js
+[url] - [code-200] - https://stats.wp.com/w.js?ver=202647
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js

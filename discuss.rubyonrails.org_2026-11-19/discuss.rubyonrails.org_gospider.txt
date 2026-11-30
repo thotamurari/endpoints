@@ -1,0 +1,36 @@
+https://discuss.rubyonrails.org/
+https://discuss.rubyonrails.org/admin/
+https://discuss.rubyonrails.org/auth/
+https://discuss.rubyonrails.org/assets/js/browser-update*.js
+https://discuss.rubyonrails.org/email/
+https://discuss.rubyonrails.org/session
+https://discuss.rubyonrails.org/user-api-key
+https://discuss.rubyonrails.org/*?api_key*
+https://discuss.rubyonrails.org/*?*api_key*
+https://discuss.rubyonrails.org/badges
+https://discuss.rubyonrails.org/my
+https://discuss.rubyonrails.org/search
+https://discuss.rubyonrails.org/tag/*/l
+https://discuss.rubyonrails.org/g
+https://discuss.rubyonrails.org/t/*/*.rss
+https://discuss.rubyonrails.org/c/*.rss
+https://discuss.rubyonrails.org
+[url] - [code-200] - https://global.discourse-cdn.com/rubyonrails/assets/js/browser-update-91688f13.js
+https://discuss.rubyonrails.org/manifest.webmanifest
+https://discuss.rubyonrails.org/opensearch.xml
+[url] - [code-200] - https://global.discourse-cdn.com/rubyonrails/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://global.discourse-cdn.com/rubyonrails/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://sea2.discourse-cdn.com/rubyonrails/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=discuss.rubyonrails.org
+
+[url] - [code-200] - https://sea2.discourse-cdn.com/rubyonrails/extra-locales/2cd3cab57b011753158d7d7e1213809aa9d6170d/en/main.js
+https://discuss.rubyonrails.org/u/
+[url] - [code-200] - https://global.discourse-cdn.com/rubyonrails/assets/js/discourse-b5l4rtm2.digested.js
+https://discuss.rubyonrails.org/latest.md
+https://discuss.rubyonrails.org/latest.rss
+https://discuss.rubyonrails.org/latest?no_definitions=true&page=1
+https://discuss.rubyonrails.org/posts.rss
+https://discuss.rubyonrails.org/u
+https://discuss.rubyonrails.org/latest?page=1
+https://discuss.rubyonrails.org/latest.md?page=1
+https://discuss.rubyonrails.org/latest?no_definitions=true
+https://discuss.rubyonrails.org/latest?no_definitions=true&page=2

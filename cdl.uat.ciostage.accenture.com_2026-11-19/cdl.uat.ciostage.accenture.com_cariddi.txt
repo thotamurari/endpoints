@@ -1,0 +1,7 @@
+https://cdl.uat.ciostage.accenture.com/sitemap.xml
+https://cdl.uat.ciostage.accenture.com/robots.txt
+https://cdl.uat.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://cdl.uat.ciostage.accenture.com/sitemap.xml matched!
+[ txt ] https://cdl.uat.ciostage.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://cdl.uat.ciostage.accenture.com/sitemap.xml

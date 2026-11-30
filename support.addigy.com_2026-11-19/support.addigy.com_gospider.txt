@@ -1,0 +1,77 @@
+https://support.addigy.com/children
+https://support.addigy.com/groups
+https://support.addigy.com/organizations
+https://support.addigy.com/requests
+https://support.addigy.com/registration
+https://support.addigy.com/plans
+https://support.addigy.com/accounts
+https://support.addigy.com/account
+https://support.addigy.com/proxy
+https://support.addigy.com/rules
+https://support.addigy.com/tags
+https://support.addigy.com/ticket_fields
+https://support.addigy.com/reports
+https://support.addigy.com/search
+https://support.addigy.com/slas
+https://support.addigy.com/integrations
+https://support.addigy.com/users
+https://support.addigy.com/suspended_tickets
+https://support.addigy.com/events
+https://support.addigy.com/console
+https://support.addigy.com/requests/*/satisfaction/
+https://support.addigy.com/hc/activity
+https://support.addigy.com/hc/change_language/
+https://support.addigy.com/hc/communities/public/topics/*?*filter=
+https://support.addigy.com/hc/communities/public/questions$
+https://support.addigy.com/hc/communities/public/questions?*filter=
+https://support.addigy.com
+https://support.addigy.com/hc/communities/public/questions/unanswered
+https://support.addigy.com/hc/*/signin
+https://support.addigy.com/hc/requests/
+https://support.addigy.com/hc/*/requests/
+https://support.addigy.com/hc/*/requests/new
+https://support.addigy.com/hc/*/search
+https://support.addigy.com/api/v2/help_center/*/articles/*/stats/view
+https://support.addigy.com/api/v2/help_center/community/posts/*/stats/view
+https://support.addigy.com/access/normal
+https://support.addigy.com/access/sso_bypass
+https://support.addigy.com/access/unauthenticated
+https://support.addigy.com/theming
+https://support.addigy.com/knowledge
+https://support.addigy.com/access/
+https://support.addigy.com/auth/
+https://support.addigy.com/cdn-cgi/
+https://support.addigy.com/tickets
+https://support.addigy.com/agent/admin/ticket_fields
+https://support.addigy.com/auth/v3/signin?role=end_user
+https://support.addigy.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.addigy.com%2Ftags&role=end_user
+https://support.addigy.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.addigy.com%2Fusers&role=end_user
+https://support.addigy.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Faddigy.zendesk.com&auth_origin=1500000335442%2Ctrue%2Ctrue&brand_id=1500000335442&locale=1&return_to=https%3A%2F%2Fsupport.addigy.com%2F&theme=hc
+https://support.addigy.com/auth/v3/signin?brand_id=1500000335442&return_to=https%3A%2F%2Fsupport.addigy.com%2Ftheming&role=end_user
+https://support.addigy.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.addigy.com%2Forganizations&role=end_user
+https://support.addigy.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.addigy.com%2Fsuspended_tickets&role=end_user
+https://support.addigy.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.addigy.com%2Frules&role=end_user
+https://support.addigy.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.addigy.com/hc
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.addigy.com/reports%26brand_id%3D1500000335442%26idpid%3DC01xwg5nr%26SAMLRequest%3DfZFPTwIxEMXvfIqm9/3TuoDbsEs2EBMSNAbUg7emHaRx22Kni%252BCnN6yS4AGv%250AM%252B%252BXN/PeZHqwLdlDQONdRVma02k9mKC07U40Xdy6FXx0gJEcbOtQ9IuKdsEJ%250AL9GgcNICiqjEurlfCp7mYhd89Mq39AL5n5CIEKLxjpLFvKInICScKz3SXCY3%250AG7hNijErkzKHcQK6UBsoOB9zTskCsYOFwyhdrCjP%252BShhLGHlEyvFsBTD4pWS%250Al/N3PM0pac5mM%252B%252BwsxDWEPZGwfNqWdFtjDsUWSa1Nm/H9AucBnxPlbeZVAoQ%250As9NxtO4DEr15qK9Dk%252BxS95vqg7SwmD/61qgjadrWf84CyAgVjaEDSu58sDJe%250AT4ylrJ8YnWx6qQArTdtoHQCRZvWP69/66sE3%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.addigy.com/reports%26brand_id%3D1500000335442%26idpid%3DC01xwg5nr%26SAMLRequest%3DfZFPTwIxEMXvfIqm9/3TuoDbsEs2EBMSNAbUg7emHaRx22Kni%252BCnN6yS4AGv%250AM%252B%252BXN/PeZHqwLdlDQONdRVma02k9mKC07U40Xdy6FXx0gJEcbOtQ9IuKdsEJ%250AL9GgcNICiqjEurlfCp7mYhd89Mq39AL5n5CIEKLxjpLFvKInICScKz3SXCY3%250AG7hNijErkzKHcQK6UBsoOB9zTskCsYOFwyhdrCjP%252BShhLGHlEyvFsBTD4pWS%250Al/N3PM0pac5mM%252B%252BwsxDWEPZGwfNqWdFtjDsUWSa1Nm/H9AucBnxPlbeZVAoQ%250As9NxtO4DEr15qK9Dk%252BxS95vqg7SwmD/61qgjadrWf84CyAgVjaEDSu58sDJe%250AT4ylrJ8YnWx6qQArTdtoHQCRZvWP69/66sE3%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1931975013:1795118396249301
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.addigy.com/tickets%26brand_id%3D1500000335442%26idpid%3DC01xwg5nr%26SAMLRequest%3DfZFRT8IwFIXf%252BRVL37t1YxDWsJEFYrIEjQH1wbfa3knj2mJvh%252BCvN0xJ8EFf%250A7z1fzr3nzBdH00UH8KidLUkaM7KoRnMUptvzug87u4H3HjBER9NZ5MOiJL23%250A3AnUyK0wgDxIvq1v1zyLGd97F5x0HblC/icEIvignSVRsyrJGfA0Y9lEZqCo%250AmL1ImrNxSwVTjE7VdJa37Xis8oJEDWIPjcUgbChJxrIpTVOaFg9pwScFn%252BTP%250AJHq6fJfFjET1xWzpLPYG/Bb8QUt43KxLsgthjzxJhFL69RR/glWAb7F0JhFS%250AAmJyPo5UQ0B8MPfV39A8udb9pHonDDSre9dpeYrqrnMfSw8iQEmC74FEN84b%250AEf5OLI3TYaIVbQcpByN0VyvlAZEk1bfr7/qq0Rc%253D%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.addigy.com/tickets%26brand_id%3D1500000335442%26idpid%3DC01xwg5nr%26SAMLRequest%3DfZFRT8IwFIXf%252BRVL37t1YxDWsJEFYrIEjQH1wbfa3knj2mJvh%252BCvN0xJ8EFf%250A7z1fzr3nzBdH00UH8KidLUkaM7KoRnMUptvzug87u4H3HjBER9NZ5MOiJL23%250A3AnUyK0wgDxIvq1v1zyLGd97F5x0HblC/icEIvignSVRsyrJGfA0Y9lEZqCo%250AmL1ImrNxSwVTjE7VdJa37Xis8oJEDWIPjcUgbChJxrIpTVOaFg9pwScFn%252BTP%250AJHq6fJfFjET1xWzpLPYG/Bb8QUt43KxLsgthjzxJhFL69RR/glWAb7F0JhFS%250AAmJyPo5UQ0B8MPfV39A8udb9pHonDDSre9dpeYrqrnMfSw8iQEmC74FEN84b%250AEf5OLI3TYaIVbQcpByN0VyvlAZEk1bfr7/qq0Rc%253D%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-150094893:1795118396560388
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+https://support.addigy.com/auth/v3/password/forgot?brand_id=1500000335442&return_to=null&locale=en-us
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+https://support.addigy.com/auth/v3/register?brand_id=1500000335442&return_to=null&locale=en-us
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://support.addigy.com/auth/v3/_next/
+[url] - [code-200] - https://support.addigy.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js

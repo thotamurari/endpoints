@@ -1,0 +1,4 @@
+https://app.elmah.io/account/loginmicrosoft/
+https://app.elmah.io
+https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=0cf6235c-2ff8-4d43-9d5a-e7353a2ed509&response_type=code&redirect_uri=https%3A%2F%2Fapp.elmah.io%2Fsignin-microsoft&scope=https%3A%2F%2Fgraph.microsoft.com%2Fuser.read&code_challenge=bfxLheE7Gl3fb8fXmUWzob0SE2Kqe8Ohg1crR6Rl9YY&code_challenge_method=S256&state=CfDJ8NfpRmhoHp9DkqtK4u5fpLHI1gLU4zkaN8bf1LgDj5BhPNDw_EBgHHPybwAWtKQAMCdWc0uMePfY6NI5bcdEl0YcSwwwQeMIRaq7yp6oEDBeXHb4IOEEodsZuS1VjhV7LDbQN0-_Rz1qOwVN_TqRz9omgVLUveQ9wrZiKN2SKvi1dkE61Rvb4thdt4DrogfaP-V6kST58eDPA-yiXCR0CcFNsnkwG7_7IH0TUP7Rk-5W97AYsvjKm_uckcPPe4GaIoy7-T3ounWmmNaD6t4WuqA2cm3SdgvBf1QZJ9vLPaT8pP4G6-_VjboJl5pZMxs0lg
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

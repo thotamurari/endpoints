@@ -1,0 +1,11 @@
+https://entadmin.tapplock.com
+[url] - [code-200] - https://entadmin.tapplock.com/static/js/app.a9271a4411086ab08f3d.js
+[url] - [code-200] - https://entadmin.tapplock.com/static/js/manifest.430d371af9aea94d8c47.js
+
+[url] - [code-200] - https://entadmin.tapplock.com/static/js/vendor.211fc85bbccf5ad6135b.js
+https://entadmin.tapplock.com/static/js/
+https://entadmin.tapplock.com/api/v1/adminUser/changePassword
+https://entadmin.tapplock.com/api/v1/adminUser/updateAdminUser
+https://entadmin.tapplock.com/api/v1/adminRole/queryAdminRoleList
+https://entadmin.tapplock.com/api/v1/adminUser/addAdminUser
+https://entadmin.tapplock.com/api/v1/adminUser/queryAdminUserPageable

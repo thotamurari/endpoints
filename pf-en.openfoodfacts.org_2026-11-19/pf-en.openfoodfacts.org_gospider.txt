@@ -1,0 +1,32 @@
+https://pf-en.openfoodfacts.org/api
+https://pf-en.openfoodfacts.org/cgi
+https://pf-en.openfoodfacts.org/facets
+https://pf-en.openfoodfacts.org/cgi/product_image.pl
+https://pf-en.openfoodfacts.org/cgi/opensearch.pl
+https://pf-en.openfoodfacts.org/
+https://pf-en.openfoodfacts.org
+https://pf-en.openfoodfacts.org/cgi/manifest.pl
+https://pf-en.openfoodfacts.org/discover
+https://pf-en.openfoodfacts.org/cgi/top_translators.pl
+https://pf-en.openfoodfacts.org/contribute
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/stikelem.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/display.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+https://pf-en.openfoodfacts.org/open-food-facts-mobile-app?utm_source=off&utm_medium=web&utm_campaign=pro_platform_install_the_app_to_add_products_en
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-preferences.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/foundation.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/matomo-events.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery-ui.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/scrollNav.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/product-search.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/modernizr.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/select2.min.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/hc-sticky.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/off-webcomponents.bundled.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/papaparse.js
+https://pf-en.openfoodfacts.org/?sort_by=last_modified_t
+https://pf-en.openfoodfacts.org/?sort_by=created_t
+[url] - [code-200] - https://static.openfoodfacts.org/js/datatables.min.js

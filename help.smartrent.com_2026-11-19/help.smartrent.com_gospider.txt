@@ -1,0 +1,28 @@
+https://help.smartrent.com/not-authorized
+https://help.smartrent.com/not-found
+https://help.smartrent.com/[helpCenterIdentifier]/
+https://help.smartrent.com/en/
+https://help.smartrent.com/manifest.webmanifest
+https://help.smartrent.com/assets/favicon
+https://help.smartrent.com/en/collections/12047336-maintenance
+[url] - [code-200] - https://help.smartrent.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/webpack-0f078028329005ef.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/1790-f466e38760ec96fe.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/pages/%5BhelpCenterIdentifier%5D/%5Blocale%5D/landing-a7ebb3d08d953357.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/main-d01ad35dd0da0dc9.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/2421.d5bc04c0d61e1b25.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/3ey2_ncxdRZb7cNbZGrr7/_ssgManifest.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/3086-ade9e3241383850c.js
+https://help.smartrent.com/es/
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/framework-d245c28d873e5003.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/4737-d297b6dbeebe562f.js
+https://help.smartrent.com/en/collections/12047230-organization
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/pages/_app-41605724d50043f1.js
+https://help.smartrent.com/en/collections/12047349-installers
+[url] - [code-200] - https://static.intercomassets.com/_next/static/3ey2_ncxdRZb7cNbZGrr7/_buildManifest.js
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/a4205ab7-0814620ee1eb39cf.js
+https://help.smartrent.com/en/collections/12047271-community
+https://help.smartrent.com/en/collections/12931759-release-notes
+[url] - [code-200] - https://static.intercomassets.com/_next/static/chunks/2720-116d2d9e28c76d07.js

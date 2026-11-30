@@ -1,0 +1,10 @@
+https://feeds.yourepo.com/
+https://feeds.yourepo.com/.well-known/
+https://feeds.yourepo.com/Release
+https://feeds.yourepo.com/cgi-bin
+https://feeds.yourepo.com/payment_endpoint
+https://feeds.yourepo.com/*.inc$
+https://feeds.yourepo.com/*.cgi
+https://feeds.yourepo.com/*.bz2$
+https://feeds.yourepo.com/*.deb$
+https://feeds.yourepo.com

@@ -1,0 +1,10 @@
+https://clear-sight.accenture.com/
+https://clear-sight.accenture.com
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://clear-sight.accenture.com/static/mainapp/js/intro.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.js
+[url] - [code-200] - https://unpkg.com/@lottiefiles/lottie-player@1.5.7/dist/lottie-player.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/authorize?response_type=code&client_id=30e2f476-0ab4-48d2-a3e5-8d67b6c343f3&resource=30e2f476-0ab4-48d2-a3e5-8d67b6c343f3&redirect_uri=https%3A%2F%2Fclear-sight.accenture.com%2Foauth2%2Fcallback&state=L2FjY291bnRzL3Byb2ZpbGUv&scope=openid
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

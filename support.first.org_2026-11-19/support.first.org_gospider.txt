@@ -1,0 +1,40 @@
+https://support.first.org/
+https://support.first.org/support/search
+https://support.first.org/support/tickets/
+https://support.first.org/support/login
+https://support.first.org/support/login-verification
+https://support.first.org/login/normal/
+https://support.first.org/helpdesk/attachments
+https://support.first.org/helpdesk/
+https://support.first.org/public/tickets/
+https://support.first.org/*/hit$
+https://support.first.org/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/preview-interactions.js
+https://support.first.org/support/solutions
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/locales/en.js
+https://support.first.org/support/search/solutions
+https://support.first.org/support/solutions/158000302112
+https://support.first.org/support/solutions/158000302114
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/nonce.js
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/head.js
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/integrations.js
+
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/bottom.js
+https://support.first.org/support/tickets/new
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/marketplace.js
+https://support.first.org/support/solutions/articles/158000409846-what-are-the-supported-mfa-options-
+https://support.first.org/support/solutions/articles/158000409742-sign-up-to-first-portal
+https://support.first.org/support/solutions/articles/158000409721-connecting-a-team-misp-instance-to-first
+https://support.first.org/support/solutions/articles/158000409741-do-i-need-to-setup-a-new-account-
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/vendor.js
+[url] - [code-200] - https://support.first.org/assets/cdn/portal/scripts/search.js
+https://support.first.org/support/search/solutions?term=
+https://first-867791493265073933.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Ffirst-org.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsupport.first.org
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js

@@ -1,0 +1,14 @@
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/
+[url] - [code-200] - https://dcm-dev.accenture.com/js/nomina_dati_mancanti.js
+
+[url] - [code-200] - https://dcm-dev.accenture.com/js/imprese_categorie.js
+[url] - [code-200] - https://dcm-dev.accenture.com/js/main.js
+[url] - [code-200] - https://dcm-dev.accenture.com/js/dc_date_input.js
+https://login.microsoftonline.com/5aa2430c-8aa3-487e-acfe-656c72ed0ff8/oauth2/v2.0/authorize?client_id=d3a69035-a850-45c8-bf2f-3e67916f1cf9&response_type=code&redirect_uri=https%3A%2F%2Fdcm-dev.accenture.com%2Fauth%2Fcallback&scope=User.Read+email+offline_access+openid+profile&state=3a2140ff-a809-4500-8186-fabff4eb42bd
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/admin/dl_rl
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/gestione_committenti
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/api/todos/count
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/notifications
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/api/notifications?limit%3D5%26status%3Dunread
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://dcm-dev.accenture.com/login?next=https://dcm-dev.accenture.com/api/notifications/unread_count

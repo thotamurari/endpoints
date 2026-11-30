@@ -1,0 +1,26 @@
+https://auth.green.ch
+[url] - [code-200] - https://auth.green.ch/js/app.js
+[url] - [code-200] - https://auth.green.ch/js/features/captcha.js
+https://auth.green.ch/account/login?returnUrl=https%3A%2F%2Fmy.green.ch%2FSecure%2FLogin.aspx
+[url] - [code-200] - https://auth.green.ch/js/core/forms.js
+[url] - [code-200] - https://auth.green.ch/js/core/focus-management.js
+[url] - [code-200] - https://auth.green.ch/js/features/account-forms.js
+[url] - [code-200] - https://auth.green.ch/js/features/password-validation.js
+[url] - [code-200] - https://auth.green.ch/js/core/notifications.js
+[url] - [code-200] - https://auth.green.ch/js/core/ajax.js
+
+[url] - [code-200] - https://auth.green.ch/js/features/input-formatting.js
+[url] - [code-200] - https://auth.green.ch/js/features/language-selector.js
+[url] - [code-200] - https://auth.green.ch/js/vendor/altcha-i18n/en.js
+[url] - [code-200] - https://auth.green.ch/js/features/login-passkey.js
+[url] - [code-200] - https://auth.green.ch/js/features/webauthn.js
+https://auth.green.ch/account/forgot-password
+[url] - [code-200] - https://auth.green.ch/js/vendor/altcha.min.js
+[url] - [code-200] - https://auth.green.ch/js/vendor/altcha-i18n/de.js
+[url] - [code-200] - https://auth.green.ch/js/vendor/altcha-i18n/it.js
+[url] - [code-200] - https://auth.green.ch/js/vendor/altcha-i18n/fr-fr.js
+https://auth.green.ch/passkey/complete-register
+https://auth.green.ch/passkey/begin-authenticate
+https://auth.green.ch/account/login
+https://auth.green.ch/passkey/begin-register
+https://auth.green.ch/passkey/complete-authenticate

@@ -1,0 +1,57 @@
+https://app.squareup.com/*/detect_country.json
+https://app.squareup.com/*/tracking.json
+https://app.squareup.com/*/appointments/mapbox/
+https://app.squareup.com/*/capital/consumer/invoice/merchants/
+https://app.squareup.com/*/form/
+https://app.squareup.com/*/i/
+https://app.squareup.com/*/r/
+https://app.squareup.com/*/subscriptions/
+https://app.squareup.com/*/email/subscriptions/
+https://app.squareup.com/*/app-marketplace/search?*
+https://app.squareup.com/*/signup*/search?*
+https://app.squareup.com/*/login*/search?*
+https://app.squareup.com/*/return/requests/
+https://app.squareup.com/*/logout/
+https://app.squareup.com/*/help/*/article/search?*
+https://app.squareup.com/*/help/article/search?*
+https://app.squareup.com/*api/v1/
+https://app.squareup.com/*/buyer/widget/
+https://app.squareup.com/*/appointments/api/
+https://app.squareup.com/*/js/
+https://app.squareup.com/*.html
+https://app.squareup.com/*/hardware/*/cart/
+https://app.squareup.com/*/sell-now
+https://app.squareup.com/*/academy*
+https://app.squareup.com/*/bill-pay/bank-link/
+https://app.squareup.com/*/bill-pay/receive-payment/
+https://app.squareup.com/*/receipt/
+https://app.squareup.com/*v=verify-your-identity
+https://app.squareup.com/launchpad
+https://app.squareup.com/verify
+https://app.squareup.com/dashboard
+https://app.squareup.com/*/two-fa
+https://app.squareup.com/account-completion
+https://app.squareup.com/payroll
+https://app.squareup.com/loyalty
+https://app.squareup.com/*?v=verify-your-identity*
+https://app.squareup.com/*&return_to=*
+https://app.squareup.com/*?return_to=*
+https://app.squareup.com/terminal
+https://app.squareup.com/support_chat
+https://app.squareup.com/enroll-two-factor
+https://app.squareup.com/*?signup_token=*
+https://app.squareup.com/settings
+https://app.squareup.com/*?app=*
+https://app.squareup.com/signup-invite
+https://app.squareup.com/password
+https://app.squareup.com/pay-invoice
+https://app.squareup.com
+https://app.squareup.com/verify-to?v&enc
+[url] - [code-200] - https://multipassui-production-c.squarecdn.com/assets/chunk.438.7954b1dcb6c20f2b3bd3.js
+[url] - [code-200] - https://multipassui-production-c.squarecdn.com/assets/chunk.524.447be681ce9fc9d39a02.js
+[url] - [code-200] - https://multipassui-production-c.squarecdn.com/assets/multipassui-bea4989d2183a0db079451d4c3293dfa.js
+[url] - [code-200] - https://invoice-frontend-production-f.squarecdn.com/assets/chunk.524.951a746fe8521e386738.js
+[url] - [code-200] - https://web.squarecdn.com/v1/square.js
+[url] - [code-200] - https://multipassui-production-c.squarecdn.com/assets/chunk.374.0b250bac9ac080396461.js
+[url] - [code-200] - https://invoice-frontend-production-f.squarecdn.com/assets/vendor-db2f360036b7f9e35906ba8e9dee970e.js
+[url] - [code-200] - https://invoice-frontend-production-f.squarecdn.com/assets/chunk.38.5ed70456243d0df2702a.js

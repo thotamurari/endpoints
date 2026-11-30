@@ -1,0 +1,7 @@
+https://0.makeplans.com/api/*
+https://0.makeplans.com/bookings/*
+https://0.makeplans.com/*/slots?*from=*
+https://0.makeplans.com/*/slots?*to=*
+https://0.makeplans.com/*/slots?*selected_resources=*
+https://0.makeplans.com/profile/*
+https://0.makeplans.com/

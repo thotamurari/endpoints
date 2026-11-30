@@ -1,0 +1,10 @@
+https://exchange.yourepo.com/
+https://exchange.yourepo.com/.well-known/
+https://exchange.yourepo.com/Release
+https://exchange.yourepo.com/cgi-bin
+https://exchange.yourepo.com/payment_endpoint
+https://exchange.yourepo.com/*.inc$
+https://exchange.yourepo.com/*.cgi
+https://exchange.yourepo.com/*.bz2$
+https://exchange.yourepo.com/*.deb$
+https://exchange.yourepo.com

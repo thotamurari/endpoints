@@ -1,0 +1,76 @@
+https://developer.capsulecrm.com
+https://developer.capsulecrm.com/v2/operations/Entry
+https://developer.capsulecrm.com/v2/overview/getting-started
+https://developer.capsulecrm.com/v2/overview/authentication
+https://developer.capsulecrm.com/v2/operations/Internationalization
+https://developer.capsulecrm.com/v2/models/rest_hook
+https://developer.capsulecrm.com/v2/operations/Category
+https://developer.capsulecrm.com/v2/models/tag_definition
+https://developer.capsulecrm.com/v2/operations/Custom_Title
+[url] - [code-200] - https://developer.capsulecrm.com/webjars/clipboard.js/2.0.11/clipboard.min.js
+[url] - [code-200] - https://developer.capsulecrm.com/versionedAssets/javascripts/image-upload.js
+https://developer.capsulecrm.com/v2/operations/Filter
+[url] - [code-200] - https://developer.capsulecrm.com/webjars/highlightjs/11.11.1/highlight.min.js
+[url] - [code-200] - https://developer.capsulecrm.com/versionedAssets/javascripts/vendor/jquery.easy-autocomplete.min.js
+https://developer.capsulecrm.com/v2/overview/custom-mcp-connections
+[url] - [code-200] - https://developer.capsulecrm.com/webjars/highlightjs/11.11.1/highlight.js
+https://developer.capsulecrm.com/v2/models/opportunity
+[url] - [code-200] - https://developer.capsulecrm.com/versionedAssets/javascripts/scripts.js
+https://developer.capsulecrm.com/v2/models/attachment
+https://developer.capsulecrm.com/v2/operations/User
+https://developer.capsulecrm.com/v2/models/pipeline
+[url] - [code-200] - https://developer.capsulecrm.com/webjars/jquery/4.0.0/jquery.js
+https://developer.capsulecrm.com/v2/models/category
+https://developer.capsulecrm.com/v2/overview/support-and-discussion
+https://developer.capsulecrm.com/v2/operations/Board
+https://developer.capsulecrm.com/v2/operations/Site
+https://developer.capsulecrm.com/v2/models/stage
+https://developer.capsulecrm.com/v2/overview/reading-from-the-api
+https://developer.capsulecrm.com/v2/models/case
+https://developer.capsulecrm.com/v2/models/milestone
+https://developer.capsulecrm.com/v2/models/filter
+https://developer.capsulecrm.com/v2/models/user
+https://github.com/login?client_id=f1126fe8919a4a498922&return_to=%2Flogin%2Foauth%2Fauthorize%3Fclient_id%3Df1126fe8919a4a498922%26redirect_uri%3Dhttps%253A%252F%252Fdeveloper.capsulecrm.com%252Fauthenticate%252Fgithub%26response_type%3Dcode%26scope%3Duser%253Aread%26state%3D1-c17607fde6a55cc9ab95b2fdf04957c23c44084a-Y3NyZi1zdGF0ZQ%253D%253D-eyJ0b2tlbiI6ImhxZWR1azNyMWFoMmQ4dHhhY2VtZDZ6cjQ1ZmZ5ajR5a2EwY21mZmNzcDAzY3B2aXBtIn0%253D
+https://developer.capsulecrm.com/v2/models/currency
+https://developer.capsulecrm.com/v2/operations/Case
+https://developer.capsulecrm.com/v2/operations/Goal
+https://developer.capsulecrm.com/v2/models/party
+https://developer.capsulecrm.com/v2/overview/third-party-tools
+https://developer.capsulecrm.com/v2/operations/REST_Hook
+https://developer.capsulecrm.com/v2/overview/writing-to-the-api
+https://developer.capsulecrm.com/v2/operations/Party
+https://developer.capsulecrm.com/v2/models/lost_reason
+https://developer.capsulecrm.com/v2/operations/Activity_Type
+https://developer.capsulecrm.com/v2/models/field_definition
+https://developer.capsulecrm.com/v2/operations/Stage
+https://developer.capsulecrm.com/v2/operations/Opportunity
+https://developer.capsulecrm.com/v2/overview/avoid-polling-with-rest-hooks
+https://developer.capsulecrm.com/v2/operations/Task
+https://developer.capsulecrm.com/v2/models/track
+[url] - [code-200] - https://developer.capsulecrm.com/webjars/clipboard.js/2.0.11/clipboard.js
+https://developer.capsulecrm.com/
+https://developer.capsulecrm.com/v2/operations/Lost_Reason
+https://developer.capsulecrm.com/v2
+https://developer.capsulecrm.com/v2/operations/Tag
+https://developer.capsulecrm.com/v2/operations/Track
+https://developer.capsulecrm.com/v2/models/track_definition
+https://developer.capsulecrm.com/v2/models/task
+https://developer.capsulecrm.com/v2/overview/announcements-and-changes
+https://developer.capsulecrm.com/v2/operations/Milestone
+https://developer.capsulecrm.com/v2/models/goal
+https://developer.capsulecrm.com/v2/operations/Project
+https://developer.capsulecrm.com/v2/models/site
+https://developer.capsulecrm.com/v2/models/team
+https://developer.capsulecrm.com/v2/models/title
+https://developer.capsulecrm.com/v2/models/project
+https://developer.capsulecrm.com/v2/models/board
+https://developer.capsulecrm.com/v2/models/country
+https://developer.capsulecrm.com/v2/operations/Custom_Field
+https://developer.capsulecrm.com/v2/operations/Pipeline
+https://developer.capsulecrm.com/v2/overview/handling-api-responses
+https://developer.capsulecrm.com/v2/operations/Team
+https://developer.capsulecrm.com/v2/models/entry
+https://developer.capsulecrm.com/v2/operations/Track_Definition
+
+https://developer.capsulecrm.com/v2/models/activity_type
+[aws-s3] - github-cloud.s3.amazonaws.com

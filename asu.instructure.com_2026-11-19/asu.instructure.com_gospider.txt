@@ -1,0 +1,21 @@
+https://asu.instructure.com/page_views/
+https://weblogin.asu.edu/cas/login?service=https%3A%2F%2Fasu.instructure.com%2Flogin%2Fcas
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/text-encoding/0.7.0/lib/encoding.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/es5-shim/4.5.9/es5-shim.min.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/base64-js/1.5.1/base64js.min.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/datatables/1.13.5/js/jquery.dataTables.min.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/js/cas.js?v=i4kx
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/datatables/1.13.5/js/jquery.dataTables.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/css-vars-ponyfill/2.4.7/dist/css-vars-ponyfill.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/js/asu-rememberid.js?v=i4kx
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/material-components-web/14.0.0/dist/material-components-web.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/js/webauthn/webauthn.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/js/material.js?v=i4kx
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/whatwg-fetch/3.6.2/dist/fetch.umd.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/text-encoding/0.7.0/lib/encoding-indexes.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/css-vars-ponyfill/2.4.7/dist/css-vars-ponyfill.min.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/material-components-web/14.0.0/dist/material-components-web.min.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/js/asu-rotate.js?v=i4kx
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://weblogin.asu.edu/cas/webjars/es5-shim/4.5.9/es5-shim.js

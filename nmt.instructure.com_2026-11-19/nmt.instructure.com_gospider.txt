@@ -1,0 +1,11 @@
+https://nmt.instructure.com/page_views/
+https://nmt.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/Denver-5a1a1e2c02.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+https://nmt.instructure.com/privacy_policy
+https://nmt.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/c24031e5f94c6b3e30b8b237a88f9811/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+[url] - [code-200] - https://instructure-uploads.s3.amazonaws.com/account_25530000000000001/attachments/1801756/JS%202026%20Canvas%20YuJa.js.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

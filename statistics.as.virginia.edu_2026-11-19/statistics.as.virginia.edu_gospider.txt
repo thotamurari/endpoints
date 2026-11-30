@@ -1,0 +1,167 @@
+https://statistics.as.virginia.edu/core/*.css$
+https://statistics.as.virginia.edu/core/*.css?
+https://statistics.as.virginia.edu/core/*.js$
+https://statistics.as.virginia.edu/core/*.js?
+https://statistics.as.virginia.edu/core/*.avif
+https://statistics.as.virginia.edu/core/*.gif
+https://statistics.as.virginia.edu/core/*.jpg
+https://statistics.as.virginia.edu/core/*.jpeg
+https://statistics.as.virginia.edu/core/*.png
+https://statistics.as.virginia.edu/core/*.svg
+https://statistics.as.virginia.edu/core/*.webp
+https://statistics.as.virginia.edu/profiles/*.css$
+https://statistics.as.virginia.edu/profiles/*.css?
+https://statistics.as.virginia.edu/profiles/*.js$
+https://statistics.as.virginia.edu/profiles/*.js?
+https://statistics.as.virginia.edu/profiles/*.avif
+https://statistics.as.virginia.edu/profiles/*.gif
+https://statistics.as.virginia.edu/profiles/*.jpg
+https://statistics.as.virginia.edu/profiles/*.jpeg
+https://statistics.as.virginia.edu/profiles/*.png
+https://statistics.as.virginia.edu/profiles/*.svg
+https://statistics.as.virginia.edu/profiles/*.webp
+https://statistics.as.virginia.edu/core/
+https://statistics.as.virginia.edu/profiles/
+https://statistics.as.virginia.edu/README.md
+https://statistics.as.virginia.edu/composer/Metapackage/README.txt
+https://statistics.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://statistics.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://statistics.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://statistics.as.virginia.edu/composer/Template/README.txt
+https://statistics.as.virginia.edu/modules/README.txt
+https://statistics.as.virginia.edu/sites/README.txt
+https://statistics.as.virginia.edu/themes/README.txt
+https://statistics.as.virginia.edu/admin/
+https://statistics.as.virginia.edu/comment/reply/
+https://statistics.as.virginia.edu/filter/tips
+https://statistics.as.virginia.edu/node/add/
+https://statistics.as.virginia.edu/search/
+https://statistics.as.virginia.edu/search?
+https://statistics.as.virginia.edu/user/register
+https://statistics.as.virginia.edu/user/password
+https://statistics.as.virginia.edu/user/login
+https://statistics.as.virginia.edu/user/logout
+https://statistics.as.virginia.edu/media/oembed
+https://statistics.as.virginia.edu/*/media/oembed
+https://statistics.as.virginia.edu/index.php/admin/
+https://statistics.as.virginia.edu/index.php/comment/reply/
+https://statistics.as.virginia.edu/index.php/filter/tips
+https://statistics.as.virginia.edu/index.php/node/add/
+https://statistics.as.virginia.edu/index.php/search/
+https://statistics.as.virginia.edu/index.php/search?
+https://statistics.as.virginia.edu/index.php/user/password
+https://statistics.as.virginia.edu/index.php/user/register
+https://statistics.as.virginia.edu/index.php/user/login
+https://statistics.as.virginia.edu/index.php/user/logout
+https://statistics.as.virginia.edu/index.php/media/oembed
+https://statistics.as.virginia.edu/index.php/*/media/oembed
+https://statistics.as.virginia.edu
+https://statistics.as.virginia.edu/
+[url] - [code-200] - https://statistics.as.virginia.edu/modules/contrib/google_tag/js/gtag.ajax.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/announce.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/modules/contrib/google_tag/js/gtm.js?toly8x
+
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/dist/js/sticky.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/drupalSettingsLoader.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/touchevents-test.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/dist/js/init.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/modules/contrib/google_tag/js/gtag.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/progress.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://statistics.as.virginia.edu/core/themes/claro/js/messages.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/drupal.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.dom.umd.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/dist/js/tooltip.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/dist/js/messages.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.core.umd.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/message.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/contrib/gin/dist/js/accent.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://statistics.as.virginia.edu/core/themes/claro/js/ajax.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/ajax.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/modules/contrib/google_tag/js/gtm.js
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/displace.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+https://statistics.as.virginia.edu/strategic-plan
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=11.4.11
+https://statistics.as.virginia.edu/history
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+https://statistics.as.virginia.edu/third-year-phd-student-ms-yumiao-hui-has-won-first-place-2026-icsa-poster-award-well-student-travel
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?toly8x
+https://statistics.as.virginia.edu/undergraduate-research
+https://statistics.as.virginia.edu/declaring-major-statistics
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/custom/global_theme/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=11.4.11
+https://statistics.as.virginia.edu/master-science
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/custom/global_theme/lib/js/eyebrow-search.js?v=11.4.11
+https://statistics.as.virginia.edu/statistics-society-uva-0
+[url] - [code-200] - https://statistics.as.virginia.edu/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/custom/global_theme/lib/js/superfish-megamenu.js?v=11.4.11
+https://statistics.as.virginia.edu/graduate-student-seminar-gss
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/dialog/dialog.jquery-ui.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/drupal-superfish/sfsmallscreen.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/custom/global_theme/lib/js/accordion-submenu.js?v=11.4.11
+https://statistics.as.virginia.edu/graduation-ceremony
+https://statistics.as.virginia.edu/minor-statistics
+https://statistics.as.virginia.edu/faculty
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/dialog/dialog.position.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=11.4.11
+https://statistics.as.virginia.edu/bachelor-science-bs-statistics
+[url] - [code-200] - https://statistics.as.virginia.edu/modules/contrib/superfish/js/superfish.js?v=2.0
+https://statistics.as.virginia.edu/selecting-majorminor
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/drupal-superfish/superfish.js?toly8x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/dialog/dialog-deprecation.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/themes/custom/global_theme/lib/js/superfish.js?v=11.4.11
+https://statistics.as.virginia.edu/advising
+https://statistics.as.virginia.edu/contact-us
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/drupal-superfish/jquery.hoverIntent.minified.js?toly8x
+https://statistics.as.virginia.edu/minor-application-information
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/dialog/dialog.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=11.4.11
+https://statistics.as.virginia.edu/enrollment-faq
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/drupal-superfish/supersubs.js?toly8x
+https://statistics.as.virginia.edu/undergraduate-courses
+https://statistics.as.virginia.edu/donations
+https://statistics.as.virginia.edu/incoming-uva-students
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=11.4.11
+[url] - [code-200] - https://statistics.as.virginia.edu/libraries/drupal-superfish/supposition.js?toly8x
+https://statistics.as.virginia.edu/events
+[url] - [code-200] - https://statistics.as.virginia.edu/core/misc/position.js?v=11.4.11
+https://statistics.as.virginia.edu/affiliated-faculty
+https://statistics.as.virginia.edu/doctor-philosophy
+https://statistics.as.virginia.edu/completing-major
+[url] - [code-200] - https://statistics.as.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=11.4.11
+https://statistics.as.virginia.edu/ms-statistics-1-program
+https://statistics.as.virginia.edu/graduate-students
+https://statistics.as.virginia.edu/staff
+https://statistics.as.virginia.edu/transfer-credit
+https://statistics.as.virginia.edu/minor-data-analytics
+https://statistics.as.virginia.edu/admissions
+https://statistics.as.virginia.edu/bachelor-arts-ba-applied-statistics
+https://statistics.as.virginia.edu/why-study-statistics
+https://statistics.as.virginia.edu/alumni
+https://statistics.as.virginia.edu/student-support
+https://statistics.as.virginia.edu/scheduled-colloquia
+https://statistics.as.virginia.edu/news
+https://statistics.as.virginia.edu/graduate-courses

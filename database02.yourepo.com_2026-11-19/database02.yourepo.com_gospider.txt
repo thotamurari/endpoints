@@ -1,0 +1,10 @@
+https://database02.yourepo.com/
+https://database02.yourepo.com/.well-known/
+https://database02.yourepo.com/Release
+https://database02.yourepo.com/cgi-bin
+https://database02.yourepo.com/payment_endpoint
+https://database02.yourepo.com/*.inc$
+https://database02.yourepo.com/*.cgi
+https://database02.yourepo.com/*.bz2$
+https://database02.yourepo.com/*.deb$
+https://database02.yourepo.com

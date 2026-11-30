@@ -1,0 +1,52 @@
+https://www.intaas.accenture.com/
+https://www.intaas.accenture.com/favicon.ico
+https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons|Material+Icons+Outlined
+https://www.intaas.accenture.com/_nuxt/e9d7a85.js
+https://www.intaas.accenture.com/_nuxt/commons/app.js?id=ed5c5e
+https://www.intaas.accenture.com/_nuxt/vendors/dd84eb54.js?id=9843e8
+https://www.intaas.accenture.com/_nuxt/vendors/7274e1de.js?id=db7be0
+https://www.intaas.accenture.com/_nuxt/vendors/57e610c8.js?id=3d5913
+https://www.intaas.accenture.com/_nuxt/vendors/2df6c9b7.js?id=5ed996
+https://www.intaas.accenture.com/_nuxt/vendors/db300d2f.js?id=2fc5b5
+https://www.intaas.accenture.com/_nuxt/vendors/ab0e88cd.js?id=dd3376
+https://www.intaas.accenture.com/_nuxt/vendors/c14a2f5e.js?id=530c09
+https://www.intaas.accenture.com/_nuxt/vendors/782f389c.js?id=79fe88
+https://www.intaas.accenture.com/_nuxt/vendors/310bb56b.js?id=67a2e6
+https://www.intaas.accenture.com/_nuxt/vendors/9c5b28f6.js?id=66a6da
+https://www.intaas.accenture.com/_nuxt/vendors/ec8c427e.js?id=d1b348
+https://www.intaas.accenture.com/_nuxt/vendors/7dcdd765.js?id=187f60
+https://www.intaas.accenture.com/_nuxt/vendors/226ede7a.js?id=3ae36a
+https://www.intaas.accenture.com/_nuxt/vendors/78eefc6e.js?id=33b0dd
+https://www.intaas.accenture.com/_nuxt/vendors/78934547.js?id=ff648a
+https://www.intaas.accenture.com/_nuxt/vendors/1655f327.js?id=142d54
+https://www.intaas.accenture.com/_nuxt/vendors/ff5aaa04.js?id=8feaff
+https://www.intaas.accenture.com/_nuxt/vendors/74e9f0c9.js?id=210cc8
+https://www.intaas.accenture.com/_nuxt/vendors/ce053847.js?id=7c48e2
+https://www.intaas.accenture.com/_nuxt/vendors/c964cbd5.js?id=017fd0
+https://www.intaas.accenture.com/_nuxt/vendors/9c86c6a7.js?id=d962e2
+https://www.intaas.accenture.com/_nuxt/app.js?id=0c35b7
+https://www.intaas.accenture.com/_nuxt/
+https://www.intaas.accenture.com/report
+https://www.intaas.accenture.com/profile
+https://www.intaas.accenture.com/report#reports
+Failed to save scroll position. Please add CSS.escape() polyfill (https://github.com/mathiasbynens/CSS.escape).
+https://www.intaas.accenture.com/about
+https://www.intaas.accenture.com/camel-files
+https://www.intaas.accenture.com/camel-test
+https://www.intaas.accenture.com/legal
+https://www.intaas.accenture.com/multiple
+https://www.intaas.accenture.com/sip-files
+https://www.intaas.accenture.com/sip-test
+https://www.intaas.accenture.com/val-sessions
+https://www.intaas.accenture.com/customer/audittrail
+https://www.intaas.accenture.com/customer/credits
+https://www.intaas.accenture.com/customer/details
+https://www.intaas.accenture.com/customer/simcard
+https://www.intaas.accenture.com/customer/users
+https://www.intaas.accenture.com/test/new
+https://www.intaas.accenture.com/test/scheduled
+`; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
+://
+http://www.w3.org/2000/svg
+Multiple instances of Vue detected\nSee https://github.com/vuetifyjs/vuetify/issues/4068\n\nIf you're seeing \"$attrs is readonly\", it's caused by this
+Vuetify is not properly initialized, see https://v2.vuetifyjs.com/getting-started/quick-start#bootstrapping-the-vuetify-object

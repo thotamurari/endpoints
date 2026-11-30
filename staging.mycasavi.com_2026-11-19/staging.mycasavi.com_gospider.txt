@@ -1,0 +1,9 @@
+https://staging.mycasavi.com
+https://staging.mycasavi.com/app/login?t=*
+[url] - [code-200] - https://browser.sentry-cdn.com/9.47.1/bundle.min.js
+https://staging.mycasavi.com/app/login
+[url] - [code-200] - https://browser.sentry-cdn.com/9.47.1/bundle.js
+[url] - [code-200] - https://static.mycasavi.com/community/develop/33.148.0/runtime.bundle.js
+[url] - [code-200] - https://static.mycasavi.com/community/develop/33.148.0/translations.bundle.js
+[url] - [code-200] - https://static.mycasavi.com/community/develop/33.148.0/vendors.bundle.js
+[url] - [code-200] - https://static.mycasavi.com/community/develop/33.148.0/main.bundle.js

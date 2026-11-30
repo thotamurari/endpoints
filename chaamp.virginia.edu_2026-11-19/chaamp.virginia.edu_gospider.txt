@@ -1,0 +1,93 @@
+https://chaamp.virginia.edu/misc/*.css$
+https://chaamp.virginia.edu/misc/*.css?
+https://chaamp.virginia.edu/misc/*.js$
+https://chaamp.virginia.edu/misc/*.js?
+https://chaamp.virginia.edu/misc/*.gif
+https://chaamp.virginia.edu/misc/*.jpg
+https://chaamp.virginia.edu/misc/*.jpeg
+https://chaamp.virginia.edu/misc/*.png
+https://chaamp.virginia.edu/modules/*.css$
+https://chaamp.virginia.edu/modules/*.css?
+https://chaamp.virginia.edu/modules/*.js$
+https://chaamp.virginia.edu/modules/*.js?
+https://chaamp.virginia.edu/modules/*.gif
+https://chaamp.virginia.edu/modules/*.jpg
+https://chaamp.virginia.edu/modules/*.jpeg
+https://chaamp.virginia.edu/modules/*.png
+https://chaamp.virginia.edu/profiles/*.css$
+https://chaamp.virginia.edu/profiles/*.css?
+https://chaamp.virginia.edu/profiles/*.js$
+https://chaamp.virginia.edu/profiles/*.js?
+https://chaamp.virginia.edu/profiles/*.gif
+https://chaamp.virginia.edu/profiles/*.jpg
+https://chaamp.virginia.edu/profiles/*.jpeg
+https://chaamp.virginia.edu/profiles/*.png
+https://chaamp.virginia.edu/themes/*.css$
+https://chaamp.virginia.edu/themes/*.css?
+https://chaamp.virginia.edu/themes/*.js$
+https://chaamp.virginia.edu/themes/*.js?
+https://chaamp.virginia.edu/themes/*.gif
+https://chaamp.virginia.edu/themes/*.jpg
+https://chaamp.virginia.edu/themes/*.jpeg
+https://chaamp.virginia.edu/themes/*.png
+https://chaamp.virginia.edu/includes/
+https://chaamp.virginia.edu/misc/
+https://chaamp.virginia.edu/modules/
+https://chaamp.virginia.edu/profiles/
+https://chaamp.virginia.edu/scripts/
+https://chaamp.virginia.edu/themes/
+https://chaamp.virginia.edu/CHANGELOG.txt
+https://chaamp.virginia.edu/cron.php
+https://chaamp.virginia.edu/INSTALL.mysql.txt
+https://chaamp.virginia.edu/INSTALL.pgsql.txt
+https://chaamp.virginia.edu/INSTALL.sqlite.txt
+https://chaamp.virginia.edu/install.php
+https://chaamp.virginia.edu/INSTALL.txt
+https://chaamp.virginia.edu/LICENSE.txt
+https://chaamp.virginia.edu/MAINTAINERS.txt
+https://chaamp.virginia.edu/update.php
+https://chaamp.virginia.edu/UPGRADE.txt
+https://chaamp.virginia.edu/xmlrpc.php
+https://chaamp.virginia.edu/admin/
+https://chaamp.virginia.edu/comment/reply/
+https://chaamp.virginia.edu/filter/tips/
+https://chaamp.virginia.edu/node/add/
+https://chaamp.virginia.edu/search/
+https://chaamp.virginia.edu/user/register/
+https://chaamp.virginia.edu/user/password/
+https://chaamp.virginia.edu/user/login/
+https://chaamp.virginia.edu/user/logout/
+https://chaamp.virginia.edu/?q=admin/
+https://chaamp.virginia.edu/?q=comment/reply/
+https://chaamp.virginia.edu/?q=filter/tips/
+https://chaamp.virginia.edu/?q=node/add/
+https://chaamp.virginia.edu/?q=search/
+https://chaamp.virginia.edu/?q=user/password/
+https://chaamp.virginia.edu/?q=user/register/
+https://chaamp.virginia.edu/?q=user/login/
+https://chaamp.virginia.edu/?q=user/logout/
+https://chaamp.virginia.edu
+https://chaamp.virginia.edu/search/node
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_ZWiPjs1q3rSHMr5_Mmg913ZAZ6pACM9F53cvcKTojPc.js
+https://chaamp.virginia.edu/courses
+https://chaamp.virginia.edu/
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_qikmINIYTWe4jcTUn8cKiMr8bmSDiZB9LQqvceZ6wlM.js
+https://chaamp.virginia.edu/user
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_0U3eoqz-uf6owusem6QGSAxzq_oP5qYiaAiJbbSR19Q.js
+[url] - [code-200] - https://chaamp.virginia.edu/misc/drupal.js?0
+https://chaamp.virginia.edu/images
+https://chaamp.virginia.edu/join
+[url] - [code-200] - https://chaamp.virginia.edu/misc/jquery-extend-3.4.0.js?v=1.4.4
+https://chaamp.virginia.edu/films
+[url] - [code-200] - https://chaamp.virginia.edu/misc/jquery.js?v=1.4.4
+[url] - [code-200] - https://chaamp.virginia.edu/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_v9vbsbY_svy2Yc032vyeIG8K5UympeoObKLMu_qfsus.js
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_fQqtgH1InQNULtlUtAJ3i1abFGlqXxt3OdG0VPoUryI.js
+https://chaamp.virginia.edu/topic-index
+https://chaamp.virginia.edu/user/password
+https://chaamp.virginia.edu/gallery
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_Qip-cnohDeNSpVMrkz9Q7bceVvRhGudtJF68zdd-RoQ.js
+https://chaamp.virginia.edu/biblio
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_EJTvSG7YUf2bt2sVjKVp_s7isiIfYBo7lYMcGWQBeAw.js
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_C_lUkT67YoRP96iUVCkhB673jlJLh-fCsArlj0e-Jjs.js
+[url] - [code-200] - https://chaamp.virginia.edu/sites/default/files/js/js_2vWClVkulQzjmY1NsL4IwIjITSx23pftoWrlXpqATxQ.js

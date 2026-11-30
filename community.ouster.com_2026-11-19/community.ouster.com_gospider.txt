@@ -1,0 +1,46 @@
+https://community.ouster.com/
+https://community.ouster.com/admin/
+https://community.ouster.com/auth/
+https://community.ouster.com/assets/js/browser-update*.js
+https://community.ouster.com/email/
+https://community.ouster.com/session
+https://community.ouster.com/user-api-key
+https://community.ouster.com/*?api_key*
+https://community.ouster.com/*?*api_key*
+https://community.ouster.com/badges
+https://community.ouster.com/my
+https://community.ouster.com/search
+https://community.ouster.com/tag/*/l
+https://community.ouster.com/g
+https://community.ouster.com/t/*/*.rss
+https://community.ouster.com/c/*.rss
+https://community.ouster.com/docs/
+https://community.ouster.com
+https://community.ouster.com/manifest.webmanifest
+https://community.ouster.com/opensearch.xml
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex004/assets/js/browser-detect-47cf9e6d.js
+[url] - [code-200] - https://community.ouster.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://yyz2.discourse-cdn.com/flex004/theme-javascripts/b7da1d730c72986ccf163b8d15db2d6f7d03f42d.js?__ws=community.ouster.com
+https://yyz2.discourse-cdn.com/flex004/theme-javascripts/b362a3c288c7d962714e4404bb04795e2615519d.js?__ws=community.ouster.com
+[url] - [code-200] - https://yyz2.discourse-cdn.com/flex004/theme-javascripts/466a470900c3548f9d132d7fe5f424c3a8b12610.js?__ws=community.ouster.com
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex004/assets/js/browser-update-91688f13.js
+
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex004/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://yyz2.discourse-cdn.com/flex004/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.ouster.com
+[url] - [code-200] - https://yyz2.discourse-cdn.com/flex004/extra-locales/eac9502490b44e5b58cb39e6afc3fb32fa141bcc/en/overrides.js?__ws=community.ouster.com
+[url] - [code-200] - https://yyz2.discourse-cdn.com/flex004/extra-locales/336f3b537ecf17c1d3fe19791a8b13d8ecfb5d53/en/main.js
+[url] - [code-200] - https://canada1.discourse-cdn.com/flex004/assets/js/discourse-ddwyyiws.digested.js
+https://community.ouster.com/u/
+https://community.ouster.com/latest.md
+https://community.ouster.com/latest.rss
+https://community.ouster.com/posts.rss
+https://community.ouster.com/latest?no_definitions=true&page=1
+https://community.ouster.com/u
+https://community.ouster.com/latest.md?page=1
+https://community.ouster.com/latest?page=1
+https://community.ouster.com/latest?no_definitions=true&page=2
+https://community.ouster.com/latest?no_definitions=true
+https://community.ouster.com/latest?page=2
+https://community.ouster.com/latest?no_definitions=true&page=3
+https://community.ouster.com/latest.md?page=2
+https://community.ouster.com/latest

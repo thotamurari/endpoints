@@ -1,0 +1,10 @@
+https://fortworth.yourepo.com/
+https://fortworth.yourepo.com/.well-known/
+https://fortworth.yourepo.com/Release
+https://fortworth.yourepo.com/cgi-bin
+https://fortworth.yourepo.com/payment_endpoint
+https://fortworth.yourepo.com/*.inc$
+https://fortworth.yourepo.com/*.cgi
+https://fortworth.yourepo.com/*.bz2$
+https://fortworth.yourepo.com/*.deb$
+https://fortworth.yourepo.com

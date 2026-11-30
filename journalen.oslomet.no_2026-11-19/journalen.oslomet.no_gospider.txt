@@ -1,0 +1,96 @@
+https://journalen.oslomet.no/core/*.css$
+https://journalen.oslomet.no/core/*.css?
+https://journalen.oslomet.no/core/*.js$
+https://journalen.oslomet.no/core/*.js?
+https://journalen.oslomet.no/core/*.avif
+https://journalen.oslomet.no/core/*.gif
+https://journalen.oslomet.no/core/*.jpg
+https://journalen.oslomet.no/core/*.jpeg
+https://journalen.oslomet.no/core/*.png
+https://journalen.oslomet.no/core/*.svg
+https://journalen.oslomet.no/core/*.webp
+https://journalen.oslomet.no/profiles/*.css$
+https://journalen.oslomet.no/profiles/*.css?
+https://journalen.oslomet.no/profiles/*.js$
+https://journalen.oslomet.no/profiles/*.js?
+https://journalen.oslomet.no/profiles/*.avif
+https://journalen.oslomet.no/profiles/*.gif
+https://journalen.oslomet.no/profiles/*.jpg
+https://journalen.oslomet.no/profiles/*.jpeg
+https://journalen.oslomet.no/profiles/*.png
+https://journalen.oslomet.no/profiles/*.svg
+https://journalen.oslomet.no/profiles/*.webp
+https://journalen.oslomet.no/core/
+https://journalen.oslomet.no/profiles/
+https://journalen.oslomet.no/README.md
+https://journalen.oslomet.no/composer/Metapackage/README.txt
+https://journalen.oslomet.no/composer/Plugin/ProjectMessage/README.md
+https://journalen.oslomet.no/composer/Plugin/Scaffold/README.md
+https://journalen.oslomet.no/composer/Plugin/VendorHardening/README.txt
+https://journalen.oslomet.no/composer/Template/README.txt
+https://journalen.oslomet.no/modules/README.txt
+https://journalen.oslomet.no/sites/README.txt
+https://journalen.oslomet.no/themes/README.txt
+https://journalen.oslomet.no/admin/
+https://journalen.oslomet.no/comment/reply/
+https://journalen.oslomet.no/filter/tips
+https://journalen.oslomet.no/node/add/
+https://journalen.oslomet.no/search/
+https://journalen.oslomet.no/search?
+https://journalen.oslomet.no/user/register
+https://journalen.oslomet.no/user/password
+https://journalen.oslomet.no/user/login
+https://journalen.oslomet.no/user/logout
+https://journalen.oslomet.no/media/oembed
+https://journalen.oslomet.no/*/media/oembed
+https://journalen.oslomet.no/index.php/admin/
+https://journalen.oslomet.no/index.php/comment/reply/
+https://journalen.oslomet.no/index.php/filter/tips
+https://journalen.oslomet.no/index.php/node/add/
+https://journalen.oslomet.no/index.php/search/
+https://journalen.oslomet.no/index.php/search?
+https://journalen.oslomet.no/index.php/user/password
+https://journalen.oslomet.no/index.php/user/register
+https://journalen.oslomet.no/index.php/user/login
+https://journalen.oslomet.no/index.php/user/logout
+https://journalen.oslomet.no/index.php/media/oembed
+https://journalen.oslomet.no/index.php/*/media/oembed
+https://journalen.oslomet.no/nb
+https://journalen.oslomet.no/nb/filter/tips
+https://journalen.oslomet.no/nb/search
+https://journalen.oslomet.no/nb/user/password
+https://journalen.oslomet.no/nb/user/login
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/js/jquery4-compat.js?v=1.x
+[url] - [code-200] - https://journalen.oslomet.no/core/misc/drupalSettingsLoader.js?v=11.4.13
+
+[url] - [code-200] - https://journalen.oslomet.no/themes/custom/journalen/dist/js/main.script.js?v=1.x
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/assets/plugins/js/headroom.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://journalen.oslomet.no/core/misc/drupal.init.js?v=11.4.13
+[url] - [code-200] - https://journalen.oslomet.no/libraries/klaro/dist/klaro-no-translations-no-css.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/js/main.script.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://journalen.oslomet.no/sites/default/files/languages/nb_mGcaWYtlhKrl-7tNS9ebO93i2PbuIJKXJBqJmBo-d00.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/core/misc/drupal.js?v=11.4.13
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/assets/plugins/js/reframe.min.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://journalen.oslomet.no/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://journalen.oslomet.no/modules/contrib/klaro/js/klaro.drupal.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/js/menu.js?toquk6
+https://journalen.oslomet.no/nb/rss.xml?q=/nb/rss.xml
+https://journalen.oslomet.no/nb/video
+https://journalen.oslomet.no/nb/utenriks
+https://journalen.oslomet.no/nb/2025/08/tilgjengelighetserklaering
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/js/header-search.js?toquk6
+https://journalen.oslomet.no/nb/pressefrihet
+https://journalen.oslomet.no/nb/lyd
+[url] - [code-200] - https://journalen.oslomet.no/libraries/select2/dist/js/select2.js?toquk6
+https://journalen.oslomet.no/nb/magasin
+[url] - [code-200] - https://journalen.oslomet.no/core/misc/tableresponsive.js?v=11.4.13
+https://journalen.oslomet.no/nb/presserom
+[url] - [code-200] - https://journalen.oslomet.no/libraries/select2/dist/js/select2.min.js?toquk6
+[url] - [code-200] - https://journalen.oslomet.no/themes/ramsaltmedia/rm_theme/dist/js/form-select.js?toquk6
+https://journalen.oslomet.no/nb/innenriks
+https://journalen.oslomet.no/nb/innenriks/2026/11/neste-stopp-bekkestua
+https://journalen.oslomet.no/nb/innenriks/2026/11/nations-league-pa-lokka
+https://journalen.oslomet.no/nb/innenriks-magasin/2026/09/kor-skal-eg-gjera-av-kroppen

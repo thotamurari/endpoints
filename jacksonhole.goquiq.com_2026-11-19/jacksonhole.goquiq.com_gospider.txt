@@ -1,0 +1,7 @@
+https://jacksonhole.goquiq.com/
+https://jacksonhole.goquiq.com/idp/quiq/login
+https://jacksonhole.goquiq.com/idp/quiq/request-reset
+[url] - [code-200] - https://jacksonhole.goquiq.com/server/assets/quiq-idp-ui/script/login.js
+[url] - [code-200] - https://jacksonhole.goquiq.com/server/assets/quiq-idp-ui/script/core.js
+[url] - [code-200] - https://jacksonhole.goquiq.com/server/assets/quiq-idp-ui/script/password-reset-request.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js

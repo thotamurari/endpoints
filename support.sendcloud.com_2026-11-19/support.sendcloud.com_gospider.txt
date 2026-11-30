@@ -1,0 +1,63 @@
+https://support.sendcloud.com/children
+https://support.sendcloud.com/groups
+https://support.sendcloud.com/organizations
+https://support.sendcloud.com/requests
+https://support.sendcloud.com/registration
+https://support.sendcloud.com/plans
+https://support.sendcloud.com/accounts
+https://support.sendcloud.com/account
+https://support.sendcloud.com/proxy
+https://support.sendcloud.com/rules
+https://support.sendcloud.com/tags
+https://support.sendcloud.com/ticket_fields
+https://support.sendcloud.com/reports
+https://support.sendcloud.com/search
+https://support.sendcloud.com/slas
+https://support.sendcloud.com/integrations
+https://support.sendcloud.com/users
+https://support.sendcloud.com/suspended_tickets
+https://support.sendcloud.com/events
+https://support.sendcloud.com/console
+https://support.sendcloud.com/requests/*/satisfaction/
+https://support.sendcloud.com/hc/activity
+https://support.sendcloud.com/hc/change_language/
+https://support.sendcloud.com/hc/communities/public/topics/*?*filter=
+https://support.sendcloud.com/hc/communities/public/questions$
+https://support.sendcloud.com/hc/communities/public/questions?*filter=
+https://support.sendcloud.com/hc/communities/public/questions/unanswered
+https://support.sendcloud.com/hc/*/signin
+https://support.sendcloud.com/hc/requests/
+https://support.sendcloud.com/hc/*/requests/
+https://support.sendcloud.com/hc/*/requests/new
+https://support.sendcloud.com/hc/*/search
+https://support.sendcloud.com/api/v2/help_center/*/articles/*/stats/view
+https://support.sendcloud.com/api/v2/help_center/community/posts/*/stats/view
+https://support.sendcloud.com/access/normal
+https://support.sendcloud.com/access/sso_bypass
+https://support.sendcloud.com/access/unauthenticated
+https://support.sendcloud.com/theming
+https://support.sendcloud.com/knowledge
+https://support.sendcloud.com/access/
+https://support.sendcloud.com/auth/
+https://support.sendcloud.com/cdn-cgi/
+https://support.sendcloud.com/tickets
+https://support.sendcloud.com
+https://support.sendcloud.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fsendcloud.zendesk.com&auth_origin=3049986%2Ctrue%2Ctrue&brand_id=3049986&locale=1176&return_to=https%3A%2F%2Fsupport.sendcloud.com%2F&theme=hc
+https://sendcloud.okta.com/app/zendesk/exk1w0357bkqdjGRJ1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.sendcloud.com%2Ftags&brand_id=3049986&SAMLRequest=fZFPT8JAEMXvfIrN3rftllpgQ0saiEkTNAbUg7dlOw2N%2Bwd3toh%2BekPVBBP1%0AOvNe3szvzRcno8kRPHbOFpRHCV2UozlKow%2Bi6sPebuClBwzkZLRFMSwK2nsr%0AnMQOhZUGUAQlttXNWqRRIg7eBaecpheW%2Fx0SEXzonKWkXhX0bPAsu2qzfAw7%0A1vIUWJaNM7abtJJNJy1MZZ6o3TilpEbsobYYpA0FTZM0Z5wzPrvnM5ElIs2f%0AKHn8%2Fi6NEkqq77Cls9gb8Fvwx07Bw2Zd0H0IBxRxjGAbpV3fRO9gG8DnSDkT%0AS6UAMT7fR8uBkRjyffmrfh5fSr6Y3koD9erO6U69kUpr97r0IAMUNPgeKLl2%0A3sjwNy8e8WHSNawdpAKM7HTVNB4QaVx%2Bpv4srxx9AA%3D%3D%0A
+https://support.sendcloud.com/agent/admin/ticket_fields
+https://sendcloud.okta.com/app/zendesk/exk1w0357bkqdjGRJ1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.sendcloud.com&brand_id=3049986&SAMLRequest=fZFPTwIxEMXvfIpN791tC6zSsEs2EBMSNEbUg7fSjmFj%2F2Cni%2BinN6ySYKJe%0AZ97Lm%2Fm96ezgbLaHiG3wFeE5I7N6MEXl7E42Xdr6O3jtAFN2cNaj7BcV6aKX%0AQWGL0isHKJOW6%2BZ6JUXO5C6GFHSw5Mzyv0MhQkxt8CRbLipyNEQ6NKLkm1JQ%0AdqHHdDTacHo5EYaK0hjBgA3H5ZBkS8QOlh6T8qkigomSck755J5P5IhJMX4i%0A2ePpO5EzkjWnsHnw2DmIa4j7VsPD3aoi25R2KIsCwRttQ2fyD%2FAG8CXXwRVK%0Aa0AsjveRumck%2B%2FxY%2F6qfFueSb6Y3ysFycRtsq9%2BzxtrwNo%2BgElQkxQ5IdhWi%0AU%2BlvXjzn%2FaQ19LmXSnCqtY0xERBJUX%2Bl%2FiyvHnwC%0A
+https://sendcloud.okta.com/app/zendesk/exk1w0357bkqdjGRJ1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.sendcloud.com%2Fusers&brand_id=3049986&SAMLRequest=fZFbTwIxEIXf%2BRVN37t3EBp2yQZisgkaA%2BqDb6UdwsZesNNF9NcbVkgwUV9n%0AzsmZ%2Bc50djSaHMBj62xJ0yihs2owRWH0ntdd2NkVvHWAgRyNtsj7RUk7b7kT%0A2CK3wgDyIPm6vlvyLEr43rvgpNP0yvK%2FQyCCD62zlDSLkp4MnhX5ZluoImNQ%0A5BtWyGzMxHCbswJUPlYbeZMMR5Q0iB00FoOwoaRZko1YmrJ08phOeJHwbPRC%0AyfPluyxKKKkvYXNnsTPg1%2BAPrYSn1bKkuxD2yOMYwSqpXaeiT7AK8DWSzsRC%0ASkCMT%2FfRqmfE%2B3xf%2FaqfxteSM9N7YaBZPDjdyg9Sa%2B3e5x5EgJIG3wElt84b%0AEf7mlUZpP2kV2%2FZSDka0ulbKAyKNq%2B%2FUn%2BVVgy8%3D%0A
+https://sendcloud.okta.com/app/zendesk/exk1w0357bkqdjGRJ1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.sendcloud.com%2Frules&brand_id=3049986&SAMLRequest=fZFLT8MwEITv%2FRWW786rr9RqUkWtkCoVhFrgwM2xN2qEH8XrlMKvRw1UKhJw%0A3Z3R7H4zX5yMJkfw2Dpb0DRK6KIczFEYfeBVF%2FZ2C68dYCAnoy3yflHQzlvu%0ABLbIrTCAPEi%2Bq243PIsSfvAuOOk0vbL87xCI4EPrLCXrVUHPBs%2FycTZVctqw%0A4XQCbDTKcpY3dcPqfFarYS7Hk7qhZI3YwdpiEDYUNEuyCUtTls4e0hkfJTwb%0AP1PydPkuixJKqkvY0lnsDPgd%2BGMr4XG7Keg%2BhAPyOEawSmrXqegDrAJ8iaQz%0AsZASEOPzfbTsGfE%2B35e%2F6ufxteSb6Z0wsF7dO93Kd1Jp7d6WHkSAggbfASU3%0AzhsR%2FuaVRmk%2FaRVreikHI1pdKeUBkcblV%2BrP8srBJw%3D%3D%0A
+https://sendcloud.okta.com/app/zendesk/exk1w0357bkqdjGRJ1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.sendcloud.com%2Ftheming&brand_id=3049986&SAMLRequest=fZFLT8MwEITv%2FRWW705ip%2FRhNamiVkiRCkItcODmOls1wo%2FidUrh16MGkIoE%0AXHdnNLvfzOYna8gRArbeFZQnGZ2Xgxkqaw6y6uLereGlA4zkZI1D2S8K2gUn%0AvcIWpVMWUEYtN9XNSookk4fgo9fe0AvL%2Fw6FCCG23lFSLwt6NgSmJypX%2BZiz%0AyVgM2fBqmrNtI0ZsxMVkC5rnO51RUiN2UDuMysWCikyMGOeMT%2B%2F5VA4zKcZP%0AlDx%2BfyeSjJLqO2zhHXYWwgbCsdXwsF4VdB%2FjAWWaIrhGG981yTu4BvA50d6m%0ASmtATM%2F30bJnJPv8UP6qn6WXki%2Bmt8pCvbzzptVvpDLGvy4CqAgFjaEDSq59%0AsCr%2BzYsnvJ%2B0Ddv1UglWtaZqmgCINC0%2FU3%2BWVw4%2BAA%3D%3D%0A
+https://sendcloud.okta.com/app/zendesk/exk1w0357bkqdjGRJ1d8/sso/saml?RelayState=https%3A%2F%2Fsupport.sendcloud.com%2Freports&brand_id=3049986&SAMLRequest=fZHNTsMwEITvfQrLdydxkhZqNamiVkiVCkIUOHAz9kaN8E%2FxOqXw9KiBSkUC%0Arrszmt1vZvODNWQPATvvKsqTjM7r0QylNTvR9HHr7uC1B4zkYI1DMSwq2gcn%0AvMQOhZMWUEQlNs31WuRJJnbBR6%2B8oWeW%2Fx0SEULsvKNktazo0RBYdlm05YXO%0AmZKtZmVbFGw6LjWToJ%2F5mOdqMi4oWSH2sHIYpYsVzbN8wjhnfHrPp6LMRD55%0AouTx9F2eZJQ0p7CFd9hbCBsI%2B07Bw926otsYdyjSFMFpZXyvkw9wGvAlUd6m%0AUilATI%2F30XpgJIb8UP%2Bqn6Xnkm%2BmN9LCannrTafeSWOMf1sEkBEqGkMPlFz5%0AYGX8mxdP%2BDDpNGsHqQArO9NoHQCRpvVX6s%2Fy6tEn%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.sendcloud.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.sendcloud.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://support.sendcloud.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.sendcloud.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.sendcloud.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.sendcloud.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.sendcloud.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.sendcloud.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js

@@ -1,0 +1,35 @@
+https://www.ehealthlicense.go.ug
+https://www.ehealthlicense.go.ug/index.php/site/login
+[url] - [code-200] - https://unpkg.com/aos@2.3.4/dist/aos.js
+https://www.ehealthlicense.go.ug/index.php/site/home
+https://www.ehealthlicense.go.ug/index.php/site/faq
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/9d7a0084/yii.js
+[url] - [code-200] - https://www.ehealthlicense.go.ug/js/scripts.js
+https://www.ehealthlicense.go.ug/index.php/search
+https://www.ehealthlicense.go.ug/index.php/site/registration
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/6a12b16f/jquery.js
+https://www.ehealthlicense.go.ug/index.php/site/terms
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities
+https://www.ehealthlicense.go.ug/index.php/site/umdpc-data-protection
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/87fc0c19/js/bootstrap.js
+https://www.ehealthlicense.go.ug/index.php/site/documentation
+https://www.ehealthlicense.go.ug/index.php/site/cpd-providers
+https://www.ehealthlicense.go.ug/index.php/user/request-password-reset
+
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/9d7a0084/yii.activeForm.js
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/9d7a0084/yii.validation.js
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/f6781adc/jquery.pjax.js
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?sort=title
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?sort=cost
+https://www.ehealthlicense.go.ug/index.php/site/view-activity?id=MTQwMzU%3D
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?sort=startdate
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?sort=cpd_points
+https://www.ehealthlicense.go.ug/index.php/site/cpd-providers?page=10&per-page=10
+[url] - [code-200] - https://www.ehealthlicense.go.ug/assets/9d7a0084/yii.gridView.js
+https://www.ehealthlicense.go.ug/index.php/site/view-activity?id=MTQwMzI%3D
+https://www.ehealthlicense.go.ug/index.php/site/cpd-providers?sort=name
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?page=1&per-page=5
+https://www.ehealthlicense.go.ug/index.php/site/cpd-providers?= Yii::$app->urlManager->createUrl(['/site/home']) ?>
+https://www.ehealthlicense.go.ug/index.php/site/cpd-providers?sort=phone
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?sort=location
+https://www.ehealthlicense.go.ug/index.php/site/cpd-activities?page=4&per-page=5

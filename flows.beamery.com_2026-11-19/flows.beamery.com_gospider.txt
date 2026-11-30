@@ -1,0 +1,30 @@
+https://flows.beamery.com
+[url] - [code-200] - https://flows.beamery.com/runtime.ede9276a6a3ef9c0e0b9.js
+[url] - [code-200] - https://flows.beamery.com/main.18c0e202569494019035.js
+[url] - [code-200] - https://flows.beamery.com/vendors.3bc3fcacbffb908bd444.js
+
+[url] - [code-200] - https://flows.beamery.com/fr/candidate-facing-components.json
+https://flows.beamery.com/convert-form-select/list-box
+[url] - [code-200] - https://flows.beamery.com/flows/assets/empty.js
+https://flows.beamery.com/convert/candidate/graphql
+https://flows.beamery.com/text/javascript
+https://flows.beamery.com/flows/:formSlug
+https://flows.beamery.com/logout
+https://flows.beamery.com/:companySlug/:formSlug
+https://flows.beamery.com/location/v2/location?q=
+https://flows.beamery.com/consent/
+[url] - [code-200] - https://flows.beamery.com/scripttemplates/otSDKStub.js
+[url] - [code-200] - https://flows.beamery.com/es/candidate-facing-components.json
+[url] - [code-200] - https://flows.beamery.com/OtAutoBlock.js
+[url] - [code-200] - https://flows.beamery.com/empty.js
+https://flows.beamery.com/fallback=file:
+[url] - [code-200] - https://flows.beamery.com/en/candidate-facing-components.json
+https://flows.beamery.com/convert/candidate/upload
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?render=
+https://flows.beamery.com/application/json
+[url] - [code-200] - https://flows.beamery.com/fr/candidate-experience.json
+[url] - [code-200] - https://flows.beamery.com/es/candidate-experience.json
+[url] - [code-200] - https://flows.beamery.com/gtm.js
+https://flows.beamery.com/send-otp?email=
+https://flows.beamery.com/:page
+[url] - [code-200] - https://flows.beamery.com/en/candidate-experience.json

@@ -1,0 +1,6 @@
+https://fleetiq.shield.ai/multipass/automatic-login?realm=99c76633-780b-408e-89a3-c85ff15e5194&collector_type=saml&redirect-uri=%2Fworkspace
+[url] - [code-200] - https://fleetiq.shield.ai/assets/static/multipass-login/6.559.0/default/asset/multipass-login-bundle/runtime.js
+https://fleetiq.shield.ai/multipass/automatic-login?realm=99c76633-780b-408e-89a3-c85ff15e5194&collector_type=saml
+
+https://fleetiq.shield.ai/multipass/favicon
+[url] - [code-200] - https://fleetiq.shield.ai/assets/static/multipass-login/6.559.0/default/asset/multipass-login-bundle/multipass-login.js

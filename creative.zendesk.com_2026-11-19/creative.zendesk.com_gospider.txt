@@ -1,0 +1,122 @@
+https://creative.zendesk.com/children
+https://creative.zendesk.com/groups
+https://creative.zendesk.com/organizations
+https://creative.zendesk.com/requests
+https://creative.zendesk.com/registration
+https://creative.zendesk.com/plans
+https://creative.zendesk.com/accounts
+https://creative.zendesk.com/account
+https://creative.zendesk.com/proxy
+https://creative.zendesk.com/rules
+https://creative.zendesk.com/tags
+https://creative.zendesk.com/ticket_fields
+https://creative.zendesk.com/reports
+https://creative.zendesk.com/search
+https://creative.zendesk.com/slas
+https://creative.zendesk.com/integrations
+https://creative.zendesk.com/users
+https://creative.zendesk.com/suspended_tickets
+https://creative.zendesk.com/events
+https://creative.zendesk.com/console
+https://creative.zendesk.com/requests/*/satisfaction/
+https://creative.zendesk.com/hc/activity
+https://creative.zendesk.com/hc/change_language/
+https://creative.zendesk.com/hc/communities/public/topics/*?*filter=
+https://creative.zendesk.com/hc/communities/public/questions$
+https://creative.zendesk.com/hc/communities/public/questions?*filter=
+https://creative.zendesk.com/hc/communities/public/questions/unanswered
+https://creative.zendesk.com/hc/*/signin
+https://creative.zendesk.com/hc/requests/
+https://creative.zendesk.com/hc/*/requests/
+https://creative.zendesk.com/hc/*/requests/new
+https://creative.zendesk.com/hc/*/search
+https://creative.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://creative.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://creative.zendesk.com/access/normal
+https://creative.zendesk.com/access/sso_bypass
+https://creative.zendesk.com/access/unauthenticated
+https://creative.zendesk.com/theming
+https://creative.zendesk.com/knowledge
+https://creative.zendesk.com/access/
+https://creative.zendesk.com/auth/
+https://creative.zendesk.com/cdn-cgi/
+https://creative.zendesk.com/tickets
+https://creative.zendesk.com
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Forganizations&brand_id=58958&SAMLRequest=fZFLT8MwEITv%2FRWW73k4tA2xmlRRK6RIBaEWOHBznY1q4UfxOqXw61EDlYoE%0AXHfn0%2BzOzOZHo8kBPCpnS8rilM6r0QyF0Xte92Fn1%2FDaAwZyNNoiHxYl7b3l%0ATqBCboUB5EHyTX274lmc8r13wUmn6QXyPyEQwQflLCXNsqQnwEdTJvN8cp1G%0Ak207jsZdsY0KAW3UtlvWQdHJKyEoaRB7aCwGYUNJszSbRoxFrHhIc87GfJI%2F%0AU%2FJ0%2Fi6LU0rqs9nCWewN%2BA34g5LwuF6VdBfCHnmSSA8iqAPEH2BbwJdYOpMI%0AKQExOZ1HqyEiPtj76jf5LLlUfCd6Jww0y3unlXwntdbubXFCoaTB90DJjfNG%0AhL%2FTYjEbJqqNukHKwQil67b1gEiT6sv1Z3XV6BM%3D%0A
+https://creative.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcreative.zendesk.com&auth_origin=58958%2Cfalse%2Ctrue&brand_id=58958&locale=1&return_to=https%3A%2F%2Fcreative.zendesk.com%2F&theme=hc
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Ftags&brand_id=58958&SAMLRequest=fZFRT8IwFIXf%2BRVN37ut29igYSMLxGQJGgPqg2%2Blu4TFtcXeDtFfb5iSYKK%2B%0A3nu%2BnHvPmc1PuiNHcNhaU1AeRHRejmYodXcQVe%2F3Zg2vPaAnJ90ZFMOioL0z%0AwkpsURipAYVXYlPdrkQcROLgrLfKdvQK%2BZ%2BQiOB8aw0l9bKgZ8AxyLJoHE0S%0ANs25ZOl2N2GSpymD7SSdJkm%2By7YJJTViD7VBL40vaBzFGeOc8elDlAueinH%2B%0ATMnT5bs4iCipLmYLa7DX4Dbgjq2Cx%2FWqoHvvDyjCUDmQvj1C8AGmAXwJlNWh%0AVAoQw%2FN5tBwiEoO9K3%2BTz8JrxXeid1JDvby3XaveSdV19m1xRqGg3vVAyY11%0AWvq%2F0%2BIBHyZtw3aDVICWbVc1jQNEGpZfrj%2BrK0ef%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com&brand_id=58958&SAMLRequest=fZFbSwMxEIXf%2BytC3rPX3jZ0tywtwkIVadUH39LslAZzqZlsrf566Wqhgvo6%0Acz7OzDmz%2BclocgSPytmSplFC59VghsLoA6%2B7sLdreO0AAzkZbZH3i5J23nIn%0AUCG3wgDyIPmmvl3xLEr4wbvgpNP0CvmfEIjgg3KWkmZZ0jPg2SSHbTHOCwaT%0AXcuG4%2B2QFVmes9FuOpJZLiGZZpQ0iB00FoOwoaRZko1ZmrK0eEgmPB3y0eSZ%0AkqfLd1mUUFJfzBbOYmfAb8AflYTH9aqk%2BxAOyONYehBBHSH6ANsCvkTSmVhI%0ACYjx%2BTxa9RHx3t5Xv8ln8bXiO9E7YaBZ3jut5DuptXZvizMKJQ2%2BA0punDci%0A%2FJ1WGqX9RLVs10s5GKF03bYeEGlcfbn%2BrK4afAI%3D%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Ftheming&brand_id=58958&SAMLRequest=fZFbSwMxEIXf%2BytC3rM39tKG7palRVioIq364FvMjjSYS81ka%2FXXS1cLFdTX%0AmfNxZs6ZL45GkwN4VM7WNI0SumgmcxRG73k7hJ3dwOsAGMjRaIt8XNR08JY7%0AgQq5FQaQB8m37fWaZ1HC994FJ52mF8j%2FhEAEH5SzlHSrmp4Az8qiKPsZSFbl%0A2YzlvXhis6mcsmlVFKUoS1n0OSUd4gCdxSBsqGmWZCVLU5bO7pKKpzkvqkdK%0AHs7fZVFCSXs2WzqLgwG%2FBX9QEu4365ruQtgjj2PpQQR1gOgDbA%2F4EklnYiEl%0AIMan82gzRsRHe9%2F8Jp%2FHl4rvRG%2BEgW5167SS76TV2r0tTyjUNPgBKLly3ojw%0Ad1pplI4T1bPnUcrBCKXbvveASOPmy%2FVndc3kEw%3D%3D%0A
+https://creative.zendesk.com/agent/admin/ticket_fields
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Fsuspended_tickets&brand_id=58958&SAMLRequest=fZFLT8MwEITv%2FIrIdyex%2B8RqUkWtkCoVhFrgwM1xNqqFH8XrlMKvRw1UKhJw%0A3Z1Pszszmx%2BtSQ4QUHtXEJbmZF5ezVBasxdVF3duA68dYEyO1jgU%2FaIgXXDC%0AS9QonLSAIiqxrW7Xgqe52AcfvfKGXCD%2FExIRQtTekWS1LMgJCJSPBnzStGOa%0At4zTYT1s6JQ3U1rLQT2QddvW05okK8QOVg6jdLEgPOdjyhhl1w%2F5RLChGE2e%0ASfJ0%2Fo6nOUmqs9nCO%2BwshC2Eg1bwuFkXZBfjHkWWqQAy6gOkH%2BAawJdUeZtJ%0ApQAxO51Hyj4i0duH8jf5LLtUfCd6Jy2slvfeaPWeVMb4t8UJhYLE0AFJbnyw%0AMv6dFktZP9ENbXupACu1qZomACLJyi%2FXn9WVV58%3D%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com&brand_id=58958&SAMLRequest=fZFRS8MwFIXf9ytC3tM27bphWDvKhlCYIpv64Fua3rJgk8zcdE5%2FvawqTFBf%0A7z0f595zFsuT6ckRPGpnC8qjhC7LyQKl6Q%2BiGsLebuFlAAzkZHqLYlwUdPBW%0AOIkahZUGUAQldtXNRqRRIg7eBadcTy%2BQ%2FwmJCD5oZymp1wU9A57lTddBOlOs%0AbVTGplmXMZlJybKm6Xgi0zxPGkpqxAFqi0HaUNA0SWeMc8av7pO54FORz58o%0Aefz%2BLo0SSqpvs5WzOBjwO%2FBHreBhuynoPoQDijhWHmTQR4jewbaAz5FyJpZK%0AAWJ8Po%2BWY0RitPflb%2FJFfKn4SvRWGqjXd67X6o1Ufe9eV2cUChr8AJRcO29k%0A%2BDstHvFxolvWjVIBRuq%2BalsPiDQuP11%2FVldOPgA%3D%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Frules&brand_id=58958&SAMLRequest=fZFRT8IwFIXf%2BRVN37utYwxp2MgCMVmCxoD64Fvp7kLj2mJvh%2BivN0xNMFFf%0A7z1fzr3nzBcn05EjeNTOFpRHCV2UozlK0x1E1Ye93cBLDxjIyXQWxbAoaO%2Bt%0AcBI1CisNoAhKbKubtUijRBy8C065jl4g%2FxMSEXzQzlJSrwp6BjxLmsk4nciM%0A5TuZsazhU7Zr2ismIR8rBbM2bzklNWIPtcUgbShomqQ545zx2X0yFTwTk%2BkT%0AJY%2Ff36VRQkn1bbZ0FnsDfgv%2BqBU8bNYF3YdwQBHHyoMM%2BgjRO9gG8DlSzsRS%0AKUCMz%2BfRcohIDPa%2B%2FE0%2Bjy8VX4neSgP16s51Wr2Rquvc6%2FKMQkGD74GSa%2BeN%0ADH%2BnxSM%2BTHTD2kEqwEjdVU3jAZHG5afrz%2BrK0Qc%3D%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Fusers&brand_id=58958&SAMLRequest=fZFRS8MwFIXf9ytC3tM2tbYurB1lQyhMkU198C2mtyzYJDM3ndNfL6sOJqiv%0A956Pc%2B85s%2FnB9GQPHrWzJeVRQufVZIbS9DtRD2Fr1%2FA6AAZyML1FMS5KOngr%0AnESNwkoDKIISm%2FpmJdIoETvvglOup2fI%2F4REBB%2B0s5Q0y5IeAc%2FyKVxlvMjY%0A80XHWZZlBZuqLmdZkna87dIuzzklDeIAjcUgbShpmqQ545zx6X1SCJ6Jy%2BKJ%0AksfTd2mUUFKfzBbO4mDAb8DvtYKH9aqk2xB2KOJYeZBB7yH6ANsCvkTKmVgq%0ABYjx8TxajRGJ0d5Xv8ln8bniO9FbaaBZ3rleq3dS9717WxxRKGnwA1By7byR%0A4e%2B0eMTHiW5ZN0oFGKn7um09INK4%2BnL9WV01%2BQQ%3D%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Freports&brand_id=58958&SAMLRequest=fZFfS8MwFMXf9ylC3vsn7daysHaUDaEwRTb1wbcsuWPBJpm56Zx%2Bell1MEF9%0Avff8OPeeM5ufTEeO4FE7W1EWp3Rej2YoTHfgTR%2F2dg2vPWAgJ9NZ5MOior23%0A3AnUyK0wgDxIvmluVzyLU37wLjjpOnqF%2FE8IRPBBO0tJu6zoGfDRLs9zpYpp%0ANJmIMhoXWxltmSwjWRb5NFcTNd4VlLSIPbQWg7CholmaFRFjEZs%2BpCVnYz4p%0Anyl5unyXxSklzcVs4Sz2BvwG%2FFFLeFyvKroP4YA8SaQHEfQR4g%2BwCvAlls4k%0AQkpATM7n0XqIiA%2F2vv5NPkuuFd%2BJ3gkD7fLedVq%2Bk6br3NvijEJFg%2B%2BBkhvn%0AjQh%2Fp8ViNky0inaDlIMRumuU8oBIk%2FrL9Wd19egT%0A
+https://zendesk.okta.com/app/zendesk/exk9nqpyw6O9BnW4n2p7/sso/saml?RelayState=https%3A%2F%2Fcreative.zendesk.com%2Ftickets&brand_id=58958&SAMLRequest=fZFPT8JAEMXvfIrN3rft1kLphpY0EJMmaAyoB2%2FLdgyN%2Bwd3toh%2BekOVBBP1%0AOvN%2BeTPvzeZHo8kBPHbOlpRHCZ1XoxlKo%2Fei7sPOruG1BwzkaLRFMSxK2nsr%0AnMQOhZUGUAQlNvXNSqRRIvbeBaecphfI%2F4REBB86ZylpliU9AZ5lV20Bihds%0AWmQ5y%2BQ0Z9tMcbZNxhNZTDKQ0zElDWIPjcUgbShpmqQTxjnjxX2SC56Jcf5E%0AyeP5uzRKKKnPZgtnsTfgN%2BAPnYKH9aqkuxD2KOJYeZChO0D0AbYFfImUM7FU%0AChDj03m0GiISg72vfpPP4kvFd6K30kCzvHO6U%2B%2Bk1tq9LU4olDT4Hii5dt7I%0A8HdaPOLDpGvZ8yAVYGSn67b1gEjj6sv1Z3XV6BM%3D%0A
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://creative.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://creative.zendesk.com/auth/v3/_next/
+https://creative.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://creative.zendesk.com/mfa/required
+https://creative.zendesk.com/sso_bypass
+https://creative.zendesk.com/password/reset
+https://creative.zendesk.com/mfa/manage
+https://creative.zendesk.com/password/set
+https://creative.zendesk.com/_error
+https://creative.zendesk.com/mfa
+https://creative.zendesk.com/static/chunks/
+https://creative.zendesk.com/mfa/setup
+https://creative.zendesk.com/_app
+https://creative.zendesk.com/tsv
+https://creative.zendesk.com/error
+https://creative.zendesk.com/signin
+https://creative.zendesk.com/password/forgot
+https://creative.zendesk.com/application/json
+https://creative.zendesk.com/register
+https://creative.zendesk.com/access/token
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok6static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://creative.zendesk.com/a/b
+https://creative.zendesk.com/
+https://creative.zendesk.com/a/i
+https://creative.zendesk.com/YY/MM/DD
+https://creative.zendesk.com/YYYY/MM/DD
+https://creative.zendesk.com/_next/image
+https://creative.zendesk.com/:path*
+https://creative.zendesk.com/text/plain
+https://creative.zendesk.com/index/
+https://creative.zendesk.com/auth/v3/_next/image
+https://creative.zendesk.com/text/css
+https://creative.zendesk.com/text/partytown
+https://creative.zendesk.com/_not-found
+https://creative.zendesk.com/_next
+https://creative.zendesk.com/_document
+https://creative.zendesk.com/api/
+https://creative.zendesk.com/image/webp
+https://creative.zendesk.com/_next/data/
+https://creative.zendesk.com/next/router
+https://creative.zendesk.com/api
+https://creative.zendesk.com/#?
+https://creative.zendesk.com/_next/development/request-insights
+https://creative.zendesk.com/404
+https://creative.zendesk.com/500
+https://creative.zendesk.com/_next/
+https://creative.zendesk.com/index
+https://creative.zendesk.com/_global-error
+https://creative.zendesk.com/i18next/PATH_KEY
+https://creative.zendesk.com/fantasy-land/filter
+https://creative.zendesk.com/public/locales
+https://creative.zendesk.com/fantasy-land/map
+https://creative.zendesk.com/fantasy-land/reduce
+https://creative.zendesk.com/fantasy-land/equals

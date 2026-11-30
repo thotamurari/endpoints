@@ -1,0 +1,149 @@
+https://mobile.24sessions.com
+[url] - [code-200] - https://mobile.24sessions.com/scripts/platforms/platformManager.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/controllers/Status.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/config.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-socket-io/socket.js
+
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-ui-router-styles/ui-router-styles.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/controllers/Wait.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/pusher-websocket-iso/dist/web/pusher.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/controllers/Feedback.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/jquery-migrate.min.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/moment.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/controllers/Faq.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/logger.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/directives/VideoViewDirective.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/moment-timezone-with-data-2010-2020.min.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/socket.io-1.3.5.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/ionic/release/js/ionic-angular.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/ionic/release/js/ionic.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-cookies/angular-cookies.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-animate/angular-animate.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-ui-router/release/angular-ui-router.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/vl_api_mobile.js?c=20190726.1
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-translate/angular-translate.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular-sanitize/angular-sanitize.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/app.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/controllers/Call.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/controllers/Join.js
+[url] - [code-200] - https://mobile.24sessions.com/scripts/libs/jquery.min.js
+[url] - [code-200] - https://mobile.24sessions.com/bower_components/angular/angular.js
+https://mobile.24sessions.com/app/wait
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-saas-config
+https://mobile.24sessions.com/session/api/feedback/review/
+https://mobile.24sessions.com/session/api/feedback/rating/
+https://mobile.24sessions.com/session/api/join/verify
+https://mobile.24sessions.com/index.html
+https://mobile.24sessions.com/bower_components/angular-sanitize/index.html
+https://mobile.24sessions.com/Africa/Abidjan%7CEtc/GMT0
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Accra
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Accra
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Bamako
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Lome
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Lome
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Monrovia
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Mogadishu
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Monrovia
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Dakar
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Conakry
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Sao_Tome
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Freetown
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Dakar
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Nouakchott
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Sao_Tome
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Bissau
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Timbuktu
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Timbuktu
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Kampala
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Conakry
+https://mobile.24sessions.com/Africa/Abidjan%7CIceland
+https://mobile.24sessions.com/Africa/Abidjan%7CAmerica/Danmarkshavn
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Bamako
+https://mobile.24sessions.com/Africa/Abidjan%7CEtc/GMT%200
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAmerica/Danmarkshavn
+https://mobile.24sessions.com/Africa/Abidjan%7CEtc/GMT-0
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Ouagadougou
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CGMT%200
+https://mobile.24sessions.com/Africa/Abidjan%7CEtc/Greenwich
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CEtc/GMT
+https://mobile.24sessions.com/Africa/Khartoum%7CIndian/Mayotte
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Freetown
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Ouagadougou
+https://mobile.24sessions.com/Africa/Abidjan%7CEtc/GMT
+https://mobile.24sessions.com/Africa/Abidjan%7CAtlantic/Reykjavik
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAtlantic/St_Helena
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CGMT
+https://mobile.24sessions.com/scripts/libs/Africa/Algiers%7CAfrica/Tunis
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CEtc/GMT%200
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CEtc/Greenwich
+https://mobile.24sessions.com/scripts/libs/Africa/Cairo%7CEgypt
+https://mobile.24sessions.com/Africa/Abidjan%7CGMT%200
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Nairobi
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CIceland
+https://mobile.24sessions.com/Africa/Abidjan%7CAtlantic/St_Helena
+https://mobile.24sessions.com/Africa/Abidjan%7CGreenwich
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAtlantic/Reykjavik
+https://mobile.24sessions.com/Africa/Abidjan%7CGMT
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CGMT0
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Mogadishu
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CEtc/GMT-0
+https://mobile.24sessions.com/scripts/libs/Africa/Johannesburg%7CAfrica/Maseru
+https://mobile.24sessions.com/Africa/Algiers%7CAfrica/Tunis
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CEtc/GMT0
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CGMT-0
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Nouakchott
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CIndian/Mayotte
+https://mobile.24sessions.com/Africa/Abidjan%7CGMT-0
+https://mobile.24sessions.com/Africa/Cairo%7CEgypt
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CGreenwich
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CIndian/Comoro
+https://mobile.24sessions.com/Africa/Johannesburg%7CAfrica/Mbabane
+https://mobile.24sessions.com/Africa/Khartoum%7CIndian/Antananarivo
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Addis_Ababa
+https://mobile.24sessions.com/Africa/Johannesburg%7CAfrica/Maseru
+https://mobile.24sessions.com/scripts/libs/Africa/Lagos%7CAfrica/Libreville
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Bangui
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Nairobi
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Kampala
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Djibouti
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Addis_Ababa
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Banjul
+https://mobile.24sessions.com/scripts/libs/Africa/Abidjan%7CAfrica/Bissau
+https://mobile.24sessions.com/Africa/Casablanca%7CAfrica/El_Aaiun
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Juba
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Juba
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CIndian/Antananarivo
+https://mobile.24sessions.com/scripts/libs/Africa/Johannesburg%7CAfrica/Mbabane
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Dar_es_Salaam
+https://mobile.24sessions.com/Africa/Maputo%7CAfrica/Bujumbura
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Niamey
+https://mobile.24sessions.com/Africa/Maputo%7CAfrica/Gaborone
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Porto-Novo
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Asmera
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Luanda
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Libreville
+https://mobile.24sessions.com/scripts/libs/Africa/Lagos%7CAfrica/Niamey
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Asmara
+https://mobile.24sessions.com/Africa/Abidjan%7CAfrica/Banjul
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Asmera
+https://mobile.24sessions.com/scripts/libs/Africa/Khartoum%7CAfrica/Djibouti
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Asmara
+https://mobile.24sessions.com/scripts/libs/Africa/Maputo%7CAfrica/Blantyre
+https://mobile.24sessions.com/Africa/Abidjan%7CGMT0
+https://mobile.24sessions.com/scripts/libs/Africa/Lagos%7CAfrica/Malabo
+https://mobile.24sessions.com/Africa/Khartoum%7CAfrica/Dar_es_Salaam
+https://mobile.24sessions.com/scripts/libs/Africa/Maputo%7CAfrica/Lusaka
+https://mobile.24sessions.com/scripts/libs/Africa/Maputo%7CAfrica/Gaborone
+https://mobile.24sessions.com/scripts/libs/Africa/Lagos%7CAfrica/Douala
+https://mobile.24sessions.com/scripts/libs/America/Adak%7CAmerica/Atka
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Kinshasa
+https://mobile.24sessions.com/scripts/libs/Africa/Maputo%7CAfrica/Kigali
+https://mobile.24sessions.com/Africa/Lagos%7CAfrica/Douala
+https://mobile.24sessions.com/scripts/libs/Africa/Casablanca%7CAfrica/El_Aaiun
+https://mobile.24sessions.com/scripts/libs/Africa/Lagos%7CAfrica/Porto-Novo
+https://mobile.24sessions.com/Africa/Maputo%7CAfrica/Kigali
+https://mobile.24sessions.com/scripts/libs/Africa/Maputo%7CAfrica/Harare
+https://mobile.24sessions.com/scripts/libs/Africa/Maputo%7CAfrica/Bujumbura
+https://mobile.24sessions.com/Africa/Maputo%7CAfrica/Lubumbashi
+https://mobile.24sessions.com/scripts/libs/Africa/Lagos%7CAfrica/Kinshasa
+https://mobile.24sessions.com/scripts/libs/America/Anchorage%7CAmerica/Nome

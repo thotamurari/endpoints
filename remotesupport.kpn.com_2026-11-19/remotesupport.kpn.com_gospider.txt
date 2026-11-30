@@ -1,0 +1,24 @@
+https://remotesupport.kpn.com/appliance/
+https://remotesupport.kpn.com/login/
+https://remotesupport.kpn.com/api/
+https://remotesupport.kpn.com/files/
+https://remotesupport.kpn.com/console/
+https://remotesupport.kpn.com
+[url] - [code-200] - https://remotesupport.kpn.com/content/language_selection.js
+
+https://remotesupport.kpn.com/login/login
+[url] - [code-200] - https://remotesupport.kpn.com/content/access_key_input.js
+[url] - [code-200] - https://remotesupport.kpn.com/api/start_session.js
+[url] - [code-200] - https://remotesupport.kpn.com/content/portal.js
+[url] - [code-200] - https://remotesupport.kpn.com/js/login.js?_c=20261119021549
+[url] - [code-200] - https://remotesupport.kpn.com/js/language_selector.js?_c=20261119021549
+[url] - [code-200] - https://remotesupport.kpn.com/js/color-scheme.js?_c=20261119021549
+https://remotesupport.kpn.com/portal/access-key-confirmation
+https://remotesupport.kpn.com/portal/frm
+https://remotesupport.kpn.com/login/webauthn/assertion/create
+https://remotesupport.kpn.com/login/webauthn/assertion/verify
+https://remotesupport.kpn.com/api/start_session?
+https://remotesupport.kpn.com/portal/saml-authentication-confirmation
+https://remotesupport.kpn.com/download_client_connector
+https://remotesupport.kpn.com/portal/instructions/customer
+https://remotesupport.kpn.com/portal/check-rep

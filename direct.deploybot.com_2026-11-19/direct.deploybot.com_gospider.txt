@@ -1,0 +1,12 @@
+https://direct.deploybot.com
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js
+https://direct.deploybot.com/
+https://direct.deploybot.com/users/sign_in
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.core.min.js
+https://direct.deploybot.com/users/password/new
+[url] - [code-200] - https://direct.deploybot.com/assets/application-f2ea5c91bc23b72e6f54ea94144390c48ee568288b5d20827b606cf1171bd567.js
+[url] - [code-200] - https://cdn.datatables.net/v/bs-3.3.6/dt-1.10.12/datatables.min.js
+[url] - [code-200] - https://cdn.datatables.net/v/bs-3.3.6/dt-1.10.12/datatables.js
+
+https://direct.deploybot.com/logged_in_check

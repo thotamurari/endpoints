@@ -1,0 +1,79 @@
+https://admins.com.ar
+https://admins.com.ar/cgi-bin/
+https://admins.com.ar/admin/
+https://admins.com.ar/*.sql$
+https://admins.com.ar/*?
+https://admins.com.ar/?s=
+https://admins.com.ar/search
+https://admins.com.ar/trackback
+https://admins.com.ar/*trackback
+https://admins.com.ar/*trackback*
+https://admins.com.ar/*/trackback
+https://admins.com.ar/*.js$
+https://admins.com.ar/*.css$
+https://admins.com.ar/xmlrpc.php
+https://admins.com.ar/wp-admin/
+https://admins.com.ar/wp-includes/
+https://admins.com.ar/wp-content/plugins/
+https://admins.com.ar/wp-content/cache/
+https://admins.com.ar/wp-content/themes/
+https://admins.com.ar/*/xmlrpc.php
+https://admins.com.ar/*/wp-admin/
+https://admins.com.ar/*/wp-includes/
+https://admins.com.ar/*/wp-content/plugins/
+https://admins.com.ar/*/wp-content/cache/
+https://admins.com.ar/*/wp-content/themes/
+https://admins.com.ar/administrator/
+https://admins.com.ar/bin/
+https://admins.com.ar/cache/
+https://admins.com.ar/cli/
+https://admins.com.ar/components/
+https://admins.com.ar/images/
+https://admins.com.ar/includes/
+https://admins.com.ar/installation/
+https://admins.com.ar/language/
+https://admins.com.ar/layouts/
+https://admins.com.ar/libraries/
+https://admins.com.ar/logs/
+https://admins.com.ar/media/
+https://admins.com.ar/modules/
+https://admins.com.ar/plugins/
+https://admins.com.ar/templates/
+https://admins.com.ar/tmp/
+https://admins.com.ar/*/administrator/
+https://admins.com.ar/*/bin/
+https://admins.com.ar/*/cache/
+https://admins.com.ar/*/cli/
+https://admins.com.ar/*/components/
+https://admins.com.ar/*/images/
+https://admins.com.ar/*/includes/
+https://admins.com.ar/*/installation/
+https://admins.com.ar/*/language/
+https://admins.com.ar/*/layouts/
+https://admins.com.ar/*/libraries/
+https://admins.com.ar/*/logs/
+https://admins.com.ar/*/media/
+https://admins.com.ar/*/modules/
+https://admins.com.ar/*/plugins/
+https://admins.com.ar/*/templates/
+https://admins.com.ar/*/tmp/
+[url] - [code-200] - https://admins.com.ar/js/jquery.cubeportfolio.min.js
+[url] - [code-200] - https://admins.com.ar/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://admins.com.ar/js/jquery-countTo.js
+https://admins.com.ar/index.html
+[url] - [code-200] - https://admins.com.ar/js/bootstrap.min.js
+[url] - [code-200] - https://admins.com.ar/js/jquery.appear.js
+[url] - [code-200] - https://admins.com.ar/js/typewriter.js
+[url] - [code-200] - https://admins.com.ar/js/popper.min.js
+[url] - [code-200] - https://admins.com.ar/js/jquery-3.1.1.min.js
+[url] - [code-200] - https://admins.com.ar/js/jquery.matchHeight-min.js
+[url] - [code-200] - https://admins.com.ar/js/parallaxie.js
+[url] - [code-200] - https://admins.com.ar/js/owl.carousel.min.js
+[url] - [code-200] - https://admins.com.ar/js/functions.js
+[url] - [code-200] - https://admins.com.ar/js/wow.min.js
+[url] - [code-200] - https://admins.com.ar/js/particles.min.js
+[url] - [code-200] - https://admins.com.ar/js/jquery.background-video.js
+[url] - [code-200] - https://admins.com.ar/js/revolution/extensions/revolution.extension.navigation.min.js
+[url] - [code-200] - https://admins.com.ar/js/jquery.fancybox.min.js
+[url] - [code-200] - https://admins.com.ar/js/revolution/extensions/revolution.extension.actions.min.js

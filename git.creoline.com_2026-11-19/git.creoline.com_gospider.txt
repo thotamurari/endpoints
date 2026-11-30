@@ -1,0 +1,112 @@
+https://git.creoline.com/
+https://git.creoline.com/autocomplete/users
+https://git.creoline.com/autocomplete/projects
+https://git.creoline.com/search
+https://git.creoline.com/admin
+https://git.creoline.com/profile
+https://git.creoline.com/dashboard
+https://git.creoline.com/users
+https://git.creoline.com/api/v*
+https://git.creoline.com/help
+https://git.creoline.com/s/
+https://git.creoline.com/-/profile
+https://git.creoline.com/-/profile/
+https://git.creoline.com/-/user_settings/
+https://git.creoline.com/-/ide/
+https://git.creoline.com/-/experiment
+https://git.creoline.com/users/sign_in
+https://git.creoline.com/users/sign_up
+https://git.creoline.com/users/*/snippets
+https://git.creoline.com/*/new
+https://git.creoline.com/*/edit
+https://git.creoline.com/*/raw
+https://git.creoline.com/*/realtime_changes
+https://git.creoline.com/groups/*/-/analytics
+https://git.creoline.com/groups/*/-/analytics/
+https://git.creoline.com/groups/*/-/insights/
+https://git.creoline.com/groups/*/-/issues_analytics
+https://git.creoline.com/groups/*/-/contribution_analytics
+https://git.creoline.com/groups/*/-/group_members
+https://git.creoline.com/groups/*/-/saml/
+https://git.creoline.com/groups/*/-/saml_group_links
+https://git.creoline.com/groups/*/-/settings/
+https://git.creoline.com/groups/*/-/billings
+https://git.creoline.com/groups/*/-/hooks
+https://git.creoline.com/groups/*/-/projects
+https://git.creoline.com/*/*.git$
+https://git.creoline.com/*/*.git/*
+https://git.creoline.com/*/archive/
+https://git.creoline.com/*/repository/archive*
+https://git.creoline.com/*/activity
+https://git.creoline.com/*/-/project_members
+https://git.creoline.com/*/-/blame/
+https://git.creoline.com/*/-/branches
+https://git.creoline.com/*/-/commits/
+https://git.creoline.com/*/-/commit
+https://git.creoline.com/*/commit/*.patch
+https://git.creoline.com/*/commit/*.diff
+https://git.creoline.com/*/-/compare/
+https://git.creoline.com/*/-/network/
+https://git.creoline.com/*/path_locks
+https://git.creoline.com/*/merge_requests/*.patch
+https://git.creoline.com/*/merge_requests/*.diff
+https://git.creoline.com/*/merge_requests/*/diffs
+https://git.creoline.com/*/services
+https://git.creoline.com/*/uploads/
+https://git.creoline.com/*/-/import
+https://git.creoline.com/*/-/requirements_management/
+https://git.creoline.com/*/-/pipelines
+https://git.creoline.com/*/-/pipeline_schedules
+https://git.creoline.com/*/-/jobs
+https://git.creoline.com/*/-/ci/
+https://git.creoline.com/*/-/quality/
+https://git.creoline.com/*/-/licenses
+https://git.creoline.com/*/-/security/
+https://git.creoline.com/*/-/dependencies
+https://git.creoline.com/*/-/audit_events
+https://git.creoline.com/*/-/on_demand_scans
+https://git.creoline.com/*/-/feature_flags
+https://git.creoline.com/*/-/ml/
+https://git.creoline.com/*/-/environments
+https://git.creoline.com/*/-/clusters
+https://git.creoline.com/*/-/terraform
+https://git.creoline.com/*/-/terraform_module_registry
+https://git.creoline.com/*/-/*/configuration
+https://git.creoline.com/*/-/error_tracking
+https://git.creoline.com/*/-/metrics
+https://git.creoline.com/*/-/alert_management
+https://git.creoline.com/*/-/incidents
+https://git.creoline.com/*/-/oncall_schedules
+https://git.creoline.com/*/-/escalation_policies
+https://git.creoline.com/*/-/*/service_desk
+https://git.creoline.com/*/-/analytics
+https://git.creoline.com/*/-/analytics/
+https://git.creoline.com/*/-/value_stream_analytics
+https://git.creoline.com/*/-/graphs/
+https://git.creoline.com/*/insights/
+https://git.creoline.com/*/-/pipelines/
+https://git.creoline.com/*/-/settings/
+https://git.creoline.com/*/-/hooks
+https://git.creoline.com/*/-/usage_quotas
+https://git.creoline.com/-/manifest.json
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-b344e337.050faeee.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--b635524d.b3338b4b.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.search.show-super_sidebar.e41625fd.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.service_accounts-p-03200518.ed8822a6.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js
+https://git.creoline.com/search/opensearch.xml
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/runtime.ea79027a.bundle.js
+https://git.creoline.com/explore
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/pages.sessions.new.1980aed2.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.e1736b7d.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.registrations.new-pages.sessions.new.e2ddcfe6.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-f8003152.f196957a.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/super_sidebar.ff1bc863.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://git.creoline.com/assets/webpack/commons-super_sidebar-super_sidebar.vue3.e38d27a4.chunk.js

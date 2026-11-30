@@ -1,0 +1,60 @@
+https://qualysapi.qg3.apps.qualys.com
+https://qualysapi.qg3.apps.qualys.com/fo/user_login.php
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/dom-drag.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/scan/NewSecurityCredentialModel.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/js_calendar.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/ext-js-3.4.3/adapter/ext/ext-base.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/shared/AnchoredTip.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/buster.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/modules/ModuleMenuToolbar.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/Notifier.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/QuickMenu.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/shared/system/UserAgentStatistics.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/PreviewRenderer.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/portal.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/shared/system/AccountActivityWindow.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/PreviewMenu.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/common.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/javascript.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/QRenderer.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/ext-js-3.4.3/ext-overrides.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/guidance/HelpTipManager.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/ui_revamp.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/login_redirection.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/pci/ActivatePCIAccountWindow.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/scan/NcsmApp.js
+
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/guidance/ToggleLandingPages.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/qx/qx-all.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/prototype.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/qualys_date.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/vm/dashboard/CustomerNotice.js
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/password_eye.js
+https://qualysapi.qg3.apps.qualys.com/fo/unsupported_browser.php?no_auth=1
+[url] - [code-200] - https://qualysapi.qg3.apps.qualys.com/js/ext-js-3.4.3/ext-all.js
+https://qualysapi.qg3.apps.qualys.com/fo/tools/user_agent_statistics_service.php
+https://qualysapi.qg3.apps.qualys.com/fo/auth_cred_encryption/accept_cred_security_model.php
+https://qualysapi.qg3.apps.qualys.com/fo/portal.php
+https://qualysapi.qg3.apps.qualys.com/fo/reset/index.php
+https://qualysapi.qg3.apps.qualys.com/fo/setup/setup_change_password.php?ext_edit=1
+https://qualysapi.qg3.apps.qualys.com/fo/tools/user_session_activity_service.php
+https://qualysapi.qg3.apps.qualys.com/fo/login.php?stimeout=
+https://qualysapi.qg3.apps.qualys.com/fo/login.php
+https://qualysapi.qg3.apps.qualys.com/fo/tools/toggle_guide_pages.php
+https://qualysapi.qg3.apps.qualys.com/fo/tools/module_select_ajax.php
+https://qualysapi.qg3.apps.qualys.com/fo/pci/link_merchant.php?ext_edit=1
+https://qualysapi.qg3.apps.qualys.com/fo/pci/create_merchant.php?ext_edit=1&frm_activate_wdw=1&ecode=
+https://qualysapi.qg3.apps.qualys.com/fo/forceChangePassword.php
+https://qualysapi.qg3.apps.qualys.com/fo/tools/create_merchant_ajax.php
+https://qualysapi.qg3.apps.qualys.com/fo/tools/check_dsm_features.php
+https://qualysapi.qg3.apps.qualys.com/fo/tools/close_new_dsm.php
+https://qualysapi.qg3.apps.qualys.com/fo/tools/enable_new_dsm.php
+https://qualysapi.qg3.apps.qualys.com/fo/scan/status.php?id={id}
+https://qualysapi.qg3.apps.qualys.com/fo/login.php?logout=1
+https://qualysapi.qg3.apps.qualys.com/fo/report/report_view.php?id={id}&default=1&format=30
+https://qualysapi.qg3.apps.qualys.com/fo/tools/actionAuthorizedUseOnlyMessage.php?action=logout
+https://qualysapi.qg3.apps.qualys.com/fo/pci/share_pci_scan.php?id={id}
+https://qualysapi.qg3.apps.qualys.com/fo/tools/actionAuthorizedUseOnlyMessage.php?action=confirm
+https://qualysapi.qg3.apps.qualys.com/fo/tools/actionOverUsageMessage.php?action=continue
+https://qualysapi.qg3.apps.qualys.com/fo/report/compliance_scan_result.php?id={id}
+https://qualysapi.qg3.apps.qualys.com/fo/tools/bundler.php?t=1&f=MTExLDExNywxMDgsMzgsNCw1LDYsMTAsMTYsMjI=

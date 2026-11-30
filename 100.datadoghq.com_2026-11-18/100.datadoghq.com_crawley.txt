@@ -1,0 +1,12 @@
+https://100.datadoghq.com/sb/
+https://100.datadoghq.com/s/
+https://100.datadoghq.com/$
+https://100.datadoghq.com/
+https://static.datadoghq.com/static/favicon.ico
+https://static.datadoghq.com/static/apple-touch-icon-precomposed.png
+https://static.datadoghq.com/static/v/35.154466116/js/polyfills-rspack.min.js
+https://static.datadoghq.com/static/v/35.154466116/js/spa-federated/spa-federated.min.js
+https://100.datadoghq.com/config
+https://100.datadoghq.com/api/ui/feature-flags/get-active-feature-flags
+https://static.datadoghq.com/static/v/35.154466116/js/dd-login-rspack.min.css
+https://static.datadoghq.com/static/v/35.154466116/js/dd-login-rspack.min.js

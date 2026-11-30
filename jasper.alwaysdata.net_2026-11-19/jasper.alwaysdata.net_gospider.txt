@@ -1,0 +1,9 @@
+https://jasper.alwaysdata.net
+https://jasper.alwaysdata.net/manifest.webmanifest
+[url] - [code-200] - https://jasper.alwaysdata.net/srv.js
+[url] - [code-200] - https://jasper.alwaysdata.net/img/catalog.js
+
+https://jasper.alwaysdata.net/api/stream
+https://jasper.alwaysdata.net/api/
+[url] - [code-200] - https://jasper.alwaysdata.net/sw.js
+[url] - [code-200] - https://jasper.alwaysdata.net/vendor/world.js

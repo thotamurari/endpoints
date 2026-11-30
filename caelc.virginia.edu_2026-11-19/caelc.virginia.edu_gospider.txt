@@ -1,0 +1,153 @@
+https://caelc.virginia.edu/core/*.css$
+https://caelc.virginia.edu/core/*.css?
+https://caelc.virginia.edu/core/*.js$
+https://caelc.virginia.edu/core/*.js?
+https://caelc.virginia.edu/core/*.gif
+https://caelc.virginia.edu/core/*.jpg
+https://caelc.virginia.edu/core/*.jpeg
+https://caelc.virginia.edu/core/*.png
+https://caelc.virginia.edu/core/*.svg
+https://caelc.virginia.edu/profiles/*.css$
+https://caelc.virginia.edu/profiles/*.css?
+https://caelc.virginia.edu/profiles/*.js$
+https://caelc.virginia.edu/profiles/*.js?
+https://caelc.virginia.edu/profiles/*.gif
+https://caelc.virginia.edu/profiles/*.jpg
+https://caelc.virginia.edu/profiles/*.jpeg
+https://caelc.virginia.edu/profiles/*.png
+https://caelc.virginia.edu/profiles/*.svg
+https://caelc.virginia.edu/core/
+https://caelc.virginia.edu/profiles/
+https://caelc.virginia.edu/README.txt
+https://caelc.virginia.edu/web.config
+https://caelc.virginia.edu/admin/
+https://caelc.virginia.edu/comment/reply/
+https://caelc.virginia.edu/filter/tips/
+https://caelc.virginia.edu/node/add/
+https://caelc.virginia.edu/search/
+https://caelc.virginia.edu/user/register/
+https://caelc.virginia.edu/user/password/
+https://caelc.virginia.edu/user/login/
+https://caelc.virginia.edu/user/logout/
+https://caelc.virginia.edu/index.php/admin/
+https://caelc.virginia.edu/index.php/comment/reply/
+https://caelc.virginia.edu/index.php/filter/tips/
+https://caelc.virginia.edu/index.php/node/add/
+https://caelc.virginia.edu/index.php/search/
+https://caelc.virginia.edu/index.php/user/password/
+https://caelc.virginia.edu/index.php/user/register/
+https://caelc.virginia.edu/index.php/user/login/
+https://caelc.virginia.edu/index.php/user/logout/
+https://caelc.virginia.edu/
+https://caelc.virginia.edu
+https://caelc.virginia.edu/search/node
+https://caelc.virginia.edu/index.php/search/node
+https://caelc.virginia.edu/get-involved
+https://caelc.virginia.edu/calendar
+https://caelc.virginia.edu/about
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/keycode-min.js?v=1.13.2
+
+[url] - [code-200] - https://caelc.virginia.edu/libraries/dompurify/dist/purify.min.js?v=10.6.19
+https://caelc.virginia.edu/undergraduate-tesol-certificate-course-list
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/data-min.js?v=1.13.2
+https://caelc.virginia.edu/academic-training
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.classlist.min.js?top5vd
+https://caelc.virginia.edu/summer-eap-program-application-costs
+https://caelc.virginia.edu/tesol-courses
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/version-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/core/misc/drupal.init.js?v=10.6.19
+https://caelc.virginia.edu/graduate-tesol-certificate-course-list
+https://caelc.virginia.edu/english-conversation-partners
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.polyfill.min.js?top5vd
+https://caelc.virginia.edu/visas-english-language-volunteering
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.6.19
+https://caelc.virginia.edu/contact
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.19
+https://caelc.virginia.edu/login
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.19
+https://caelc.virginia.edu/assessment
+https://caelc.virginia.edu/tesol-description
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.19
+https://caelc.virginia.edu/courses
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/ie-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.19
+https://caelc.virginia.edu/tesol-certificate-completion
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.19
+https://caelc.virginia.edu/volunteering
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/misc/drupalSettingsLoader.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/tabbable-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/libraries/dompurify/dist/purify.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/dblazy.min.js?top5vd
+https://caelc.virginia.edu/attend-esl-classes
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/plugin/blazy.sanitizer.min.js?top5vd
+https://caelc.virginia.edu/faculty-staff
+https://caelc.virginia.edu/summer-eap-description
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/form-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/focusable-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.19
+https://caelc.virginia.edu/special-programs
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.promise.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/labels-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/safe-active-element-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery/jquery.js?v=3.7.1
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/widget-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.19
+https://caelc.virginia.edu/testprep
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/unique-id-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/underscore/underscore-min.js?v=1.13.8
+[url] - [code-200] - https://caelc.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+https://caelc.virginia.edu/employment
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.6.19
+https://caelc.virginia.edu/report
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/position-min.js?v=1.13.2
+https://caelc.virginia.edu/other-services
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/safe-blur-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/libraries/drupal-superfish/supposition.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=1.13.2
+https://caelc.virginia.edu/move-volunteer-translating
+https://caelc.virginia.edu/esl-class-guide
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/polyfill/blazy.raf.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/core/misc/position.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/plugin/blazy.once.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/sites/all/themes/uvatemplate/js/accessibility-fixes.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/core/misc/debounce.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+https://caelc.virginia.edu/tesol-certificate-application
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/jquery_ui/assets/vendor/jquery.ui/ui/plugin-min.js?v=1.13.2
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/google_tag/js/gtag.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.19
+https://caelc.virginia.edu/english-second-language
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/plugin/blazy.dom.min.js?top5vd
+https://caelc.virginia.edu/frequently-asked-questions
+[url] - [code-200] - https://caelc.virginia.edu/core/misc/drupal.js?v=10.6.19
+https://caelc.virginia.edu/caelc-fact-sheet
+https://caelc.virginia.edu/get-support
+[url] - [code-200] - https://caelc.virginia.edu/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.6.19
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/base/io/bio.min.js?top5vd
+https://caelc.virginia.edu/summer-eap-classes
+https://caelc.virginia.edu/practice-your-english
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/base/blazy.base.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/libraries/slick/slick/slick.min.js?v=1.x
+[url] - [code-200] - https://caelc.virginia.edu/themes/contrib/bootstrap/js/modal.js?top5vd
+https://caelc.virginia.edu/eap-employment-opportunity
+[url] - [code-200] - https://caelc.virginia.edu/themes/contrib/bootstrap/js/modal.jquery.ui.bridge.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/plugin/blazy.dataset.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/themes/contrib/bootstrap/js/dialog.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/base/blazy.drupal.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/modules/contrib/blazy/js/base/io/bio.media.min.js?top5vd
+[url] - [code-200] - https://caelc.virginia.edu/core/misc/dialog/dialog.position.js?v=10.6.19

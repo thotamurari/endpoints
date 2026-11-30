@@ -1,0 +1,19 @@
+https://stakeholders.pagerduty.com/assets/*.pdf
+https://stakeholders.pagerduty.com/assets/*.key
+https://stakeholders.pagerduty.com/
+https://stakeholders.pagerduty.com/definitions/
+https://stakeholders.pagerduty.com/mechanisms/
+https://stakeholders.pagerduty.com/nextsteps/
+https://stakeholders.pagerduty.com/resources/
+https://stakeholders.pagerduty.com/considerations/frequency/
+https://stakeholders.pagerduty.com/considerations/templates/
+https://stakeholders.pagerduty.com/during/identification/
+https://stakeholders.pagerduty.com/during/investigation/
+https://stakeholders.pagerduty.com/during/monitoring/
+https://stakeholders.pagerduty.com/during/resolution/
+https://stakeholders.pagerduty.com
+[url] - [code-200] - https://stakeholders.pagerduty.com/search/main.js
+
+[url] - [code-200] - https://stakeholders.pagerduty.com/search/worker.js
+[url] - [code-200] - https://stakeholders.pagerduty.com/search/search_index.json
+[url] - [code-200] - https://stakeholders.pagerduty.com/search/lunr.js

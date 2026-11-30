@@ -1,0 +1,16 @@
+https://manage.tribepad.com/auth/login
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.min.js
+[url] - [code-200] - https://manage.tribepad.com/build/js/frontend-eb4d250b.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.1/js/bootstrap.js
+[url] - [code-200] - https://manage.tribepad.com/build/js/backend-1fbb5ee9.js
+[url] - [code-200] - https://manage.tribepad.com/js/login.js
+[url] - [code-200] - https://manage.tribepad.com/js/vendor/modernizr-2.8.3.min.js
+[url] - [code-200] - https://manage.tribepad.com/js/log.js
+https://manage.tribepad.com/password/email
+[url] - [code-200] - https://manage.tribepad.com/vendor/jsvalidation/js/jsvalidation.js
+[url] - [code-200] - https://manage.tribepad.com/js/tags.js
+[url] - [code-200] - https://manage.tribepad.com/js/bootstrap-notify.min.js
+[url] - [code-200] - https://manage.tribepad.com/js/config.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.js
+

@@ -1,0 +1,32 @@
+https://recruitlabs.zoho.eu/recruit/Portal.na
+https://recruitlabs.zoho.eu/recruit/ViewJob.na
+https://recruitlabs.zoho.eu/recruit/Apply.na
+https://recruitlabs.zoho.eu/recruit/PortalDetail.na
+https://recruitlabs.zoho.eu/recruit/PortalForm.na
+https://recruitlabs.zoho.eu/recruit/RegisterForm.na
+https://recruitlabs.zoho.eu/recruit/WebFormServeServlet
+https://recruitlabs.zoho.eu/recruit/downloadrssfeed
+https://recruitlabs.zoho.eu/recruit/sitemapfeed
+https://recruitlabs.zoho.eu/ats/Portal.na
+https://recruitlabs.zoho.eu/ats/ViewJob.na
+https://recruitlabs.zoho.eu/ats/Apply.na
+https://recruitlabs.zoho.eu/careers
+https://recruitlabs.zoho.eu/clientportal
+https://recruitlabs.zoho.eu/candidateportal
+https://recruitlabs.zoho.eu/jobs
+https://recruitlabs.zoho.eu/jobs/
+https://recruitlabs.zoho.eu/jobs/*
+https://recruitlabs.zoho.eu/recruit/viewCareerImage.do
+https://recruitlabs.zoho.eu/customportal
+https://recruitlabs.zoho.eu/forms/*
+https://recruitlabs.zoho.eu/recruit/viewWebformLogo.do
+https://recruitlabs.zoho.eu/privacy-policy
+https://recruitlabs.zoho.eu/
+https://recruitlabs.zoho.eu/html/portal.html
+https://accounts.zoho.eu/signin?servicename=ZohoRecruit&hide_signup=false&serviceurl=https%3A%2F%2Frecruitlabs.zoho.eu%3A443%2Frecruit%2FShowHomePage.do&hide_secure=true
+https://recruitlabs.zoho.eu/recruit/Portal.na?null
+[url] - [code-200] - https://static.zohocdn.com/ichat/js/Oct_30_2026_14976116_wmsliteapi.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.min.17207ceac5ac7416f9ceaf6f3d1c1d18.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/js/security.a7a04230db3595a11a1c4472532fc02d.js

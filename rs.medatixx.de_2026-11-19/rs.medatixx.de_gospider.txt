@@ -1,0 +1,17 @@
+https://rs.medatixx.de/appliance/
+https://rs.medatixx.de/login/
+https://rs.medatixx.de/api/
+https://rs.medatixx.de/files/
+https://rs.medatixx.de/console/
+https://rs.medatixx.de
+[url] - [code-200] - https://rs.medatixx.de/content/portal.js
+
+[url] - [code-200] - https://rs.medatixx.de/api/start_session.js
+[url] - [code-200] - https://rs.medatixx.de/content/access_key_input.js
+https://rs.medatixx.de/portal/frm
+https://rs.medatixx.de/portal/access-key-confirmation
+https://rs.medatixx.de/portal/saml-authentication-confirmation
+https://rs.medatixx.de/portal/check-rep
+https://rs.medatixx.de/download_client_connector
+https://rs.medatixx.de/portal/instructions/customer
+https://rs.medatixx.de/api/start_session?

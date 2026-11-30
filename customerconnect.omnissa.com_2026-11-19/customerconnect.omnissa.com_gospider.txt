@@ -1,0 +1,10 @@
+https://customerconnect.omnissa.com/home
+[url] - [code-200] - https://customerconnect.omnissa.com/ui/common/js/jquery.min.js
+[url] - [code-200] - https://customerconnect.omnissa.com/ui/common/js/webcomponents-bundle.min.js
+[url] - [code-200] - https://customerconnect.omnissa.com/ui/common/js/custom-elements-es5-adapter.min.js
+[url] - [code-200] - https://customerconnect.omnissa.com/cc-landing/main.293fc8bdf6b41644.js
+[url] - [code-200] - https://customerconnect.omnissa.com/cc-landing/runtime.1e53949aec3ff8f4.js
+[url] - [code-200] - https://customerconnect.omnissa.com/cc-landing/polyfills.a9e74ae86e59890e.js
+[url] - [code-200] - https://customerconnect.omnissa.com/ui/customer-connect-app-alerts/connect-app-alerts.js
+[url] - [code-200] - https://customerconnect.omnissa.com/ui/connect-navigation/navigation.js
+

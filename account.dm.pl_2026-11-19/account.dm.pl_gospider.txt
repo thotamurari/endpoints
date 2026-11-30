@@ -1,0 +1,25 @@
+https://account.dm.pl/callback
+https://account.dm.pl/logout
+https://account.dm.pl/
+https://account.dm.pl
+[url] - [code-200] - https://assets.dm.de/accountwidget/2026.1021.61735/accountWidget.min.js
+[url] - [code-200] - https://account.dm.pl/scripts/head.js
+[url] - [code-200] - https://assets.dm.de/account/2026.1116.90509/account.min.js
+[url] - [code-200] - https://account.dm.pl/scripts/main.js
+
+[url] - [code-200] - https://assets.dm.de/web-performance/2026.1104.4273/js/web-performance.min.js
+[url] - [code-200] - https://assets.dm.de/cart/2026.1106.77082/js/cart-dm.min.js
+[url] - [code-200] - https://assets.dm.de/content-ui/1.2282.0/content-basic.min.js
+[url] - [code-200] - https://assets.dm.de/design-system/16.4.0/design-system_dm.min.js
+[url] - [code-200] - https://assets.dm.de/om/review-ui/2026.1118.5709/review-ui.min.js
+[url] - [code-200] - https://assets.dm.de/composing/2026.1118.4589/js/composing-dm.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-callback.min.js
+[url] - [code-200] - https://assets.dm.de/lcs-kuko/2026.1117.9568/lcs-kuko.min.js
+[url] - [code-200] - https://assets.dm.de/purchase-history/2026.1116.46023/purchase-history.min.js
+[url] - [code-200] - https://assets.dm.de/om/api/2026.1118.8900/om-api.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/account-authentication-api.min.js
+[url] - [code-200] - https://account.dm.pl/service-worker.js
+[url] - [code-200] - https://assets.dm.de/product/2026.1117.1085/product-account.min.js
+[url] - [code-200] - https://assets.dm.de/design-system/16.4.0/design-system_globals.min.js
+[url] - [code-200] - https://assets.dm.de/authentication-api/0.632.0/dmnext-authentication-logout.min.js
+[url] - [code-200] - https://assets.dm.de/js-libraries/2026.1115.4485/js/libraries-dm.min.js

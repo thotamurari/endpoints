@@ -1,0 +1,11 @@
+https://future.com.ar
+https://future.com.ar/?lang=es
+[url] - [code-200] - https://future.com.ar/app.js?v=2.5.0
+
+https://future.com.ar/?lang=en
+[url] - [code-200] - https://future.com.ar/translations.js?v=2.5.0
+https://future.com.ar/
+https://future.com.ar/send_mail.php
+https://future.com.ar/application/json
+[url] - [code-200] - https://future.com.ar/application/translations.js?v=2.5.0
+[url] - [code-200] - https://future.com.ar/application/app.js?v=2.5.0

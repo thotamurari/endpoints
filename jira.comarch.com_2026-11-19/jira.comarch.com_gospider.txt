@@ -1,0 +1,60 @@
+https://jira.comarch.com/sr/
+https://jira.comarch.com/si/
+https://jira.comarch.com/charts
+https://jira.comarch.com/secure/ConfigureReport.jspa
+https://jira.comarch.com/secure/ConfigureReport!default.jspa
+https://jira.comarch.com/secure/attachmentzip/
+https://jira.comarch.com/secure/AboutPage.jspa
+https://jira.comarch.com/secure/JiraCreditsPage!default.jspa
+https://jira.comarch.com/secure/credits/AroundTheWorld!default.jspa
+https://jira.comarch.com/secure/ViewKeyboardShortcuts!default.jspa
+https://jira.comarch.com/secure/ViewProfile.jspa
+https://jira.comarch.com/login.jsp
+https://jira.comarch.com
+https://jira.comarch.com/login.jsp?os_destination=https%3A%2F%2Fjira.comarch.com%2Fsecure%2Fattachmentzip
+https://jira.comarch.com/login.jsp?os_destination=https%3A%2F%2Fjira.comarch.com%2Fcharts
+https://jira.comarch.com/secure/CreateIssue!default.jspa
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/ca1f4c0f8816c8e636414327f7563dcd/_/download/contextbatch/js/jira.general,-_super/batch.js?content-type=text%2Fjavascript&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira.comarch.com/s/5cc836565ae350e2b66c05355b6303f7-CDN/-5xzqvg/9120040/18lzy3u/da96cd96f4ebd6cac47eaa7e3af83944/_/download/contextbatch/js/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer,-jira.webresources:resource-phase-checkpoint-init/batch.js?locale=en-UK&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira.comarch.com/s/7b614c87d58833374d5d61760c3986b0-CDN/-5xzqvg/9120040/18lzy3u/01946860cd18930908aa004573d4aed3/_/download/contextbatch/js/atl.general,jira.global,-_super/batch.js?agile_global_admin_condition=true&analytics-enabled=false&jag=true&locale=en-UK&plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:event-deferrer/jira.webresources:event-deferrer.js
+https://jira.comarch.com/secure/MyJiraHome.jspa
+https://jira.comarch.com/secure/Dashboard.jspa
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/ca1f4c0f8816c8e636414327f7563dcd/_/download/contextbatch/js/jira.general,-_super/batch.js?plugins.jquery.migrate.not.load=false
+https://jira.comarch.com/secure/ForgotLoginDetails.jspa
+[url] - [code-200] - https://jira.comarch.com/s/bca257b023cd9192bcbb3a46fe2f7cba-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:autocomplete/jira.webresources:autocomplete.js?locale=en-UK
+
+https://jira.comarch.com/osd.jsp
+[url] - [code-200] - https://jira.comarch.com/s/2c8ce0231bea49f8cee155df3608de83-CDN/-5xzqvg/9120040/18lzy3u/665f070ad2c7a26ae698803596cfcaa5/_/download/contextbatch/js/atl.global,-_super/batch.js?locale=en-UK&plugins.jquery.migrate.not.load=false
+https://jira.comarch.com/login.jsp?os_destination=%2Fsecure%2FConfigureReport.jspa
+https://jira.comarch.com/login.jsp?os_destination=%2Fsecure%2FConfigureReport%21default.jspa
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:calendar-en/jira.webresources:calendar-en.js
+https://jira.comarch.com/secure/AboutPage.jspa/secure/AboutPage.jspa
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/9c10c8a3d20c751f96a47d5566e02c11/_/download/contextbatch/js/jira.webresources:resource-phase-checkpoint-hit,-_super/batch.js?plugins.jquery.migrate.not.load=false
+[url] - [code-200] - https://jira.comarch.com/s/2fa79899cebd03acab52c92baf6b655d-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:jira-fields/jira.webresources:jira-fields.js?locale=en-UK
+[url] - [code-200] - https://jira.comarch.com/s/2fa79899cebd03acab52c92baf6b655d-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:group-pickers/jira.webresources:group-pickers.js?locale=en-UK
+[url] - [code-200] - https://jira.comarch.com/includes/jira/eventDeferrer/eventDeferrer.js
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:calendar/jira.webresources:calendar.js
+[url] - [code-200] - https://jira.comarch.com/includes/jira/resource-phase-checkpoint/hitCheckpoints.js
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:groupbrowser/jira.webresources:groupbrowser.js
+https://jira.comarch.com/login.jsp?os_destination=%2Flogin.jsp
+[url] - [code-200] - https://jira.comarch.com/s/70de4212d6aa76194a1fb59c71997d2d-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:group-label-lozenge/jira.webresources:group-label-lozenge.js?locale=en-UK
+[url] - [code-200] - https://jira.comarch.com/s/bca257b023cd9192bcbb3a46fe2f7cba-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:searchers-options/jira.webresources:searchers-options.js?locale=en-UK
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:captcha/jira.webresources:captcha.js
+[url] - [code-200] - https://jira.comarch.com/s/bca257b023cd9192bcbb3a46fe2f7cba-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:calendar-lib/jira.webresources:calendar-lib.js?locale=en-UK
+[url] - [code-200] - https://jira.comarch.com/s/bca257b023cd9192bcbb3a46fe2f7cba-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:jira-project-issuetype-fields/jira.webresources:jira-project-issuetype-fields.js?locale=en-UK
+[url] - [code-200] - https://jira.comarch.com/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-5xzqvg/9120040/18lzy3u/1.0/_/download/batch/jira.webresources:calendar-localisation-moment/jira.webresources:calendar-localisation-moment.js
+https://jira.comarch.com/login.jsp?os_destination=%2Fsecure%2FViewKeyboardShortcuts%21default.jspa
+[url] - [code-200] - https://jira.comarch.com/includes/jira/admin/admin-flags.js
+[url] - [code-200] - https://jira.comarch.com/includes/lib/calendar/Calendar-amd.js
+[url] - [code-200] - https://jira.comarch.com/includes/jira/admin/group-browser/group-browser.js
+[url] - [code-200] - https://jira.comarch.com/includes/jira/field/initMultiGroupPickers.js
+[url] - [code-200] - https://jira.comarch.com/includes/lib/calendar/Calendar-layerable.js
+https://jira.comarch.com/login.jsp?os_destination=https%3A%2F%2Fjira.comarch.com%2Fjira%2Fadmin%2Fgroup-browser%2Fgroup-label-lozenge
+https://jira.comarch.com/login.jsp?os_destination=https%3A%2F%2Fjira.comarch.com%2Fjira%2Flibs%2Fcalendar
+[url] - [code-200] - https://jira.comarch.com/login.jsp?os_destination=https%3A%2F%2Fjira.comarch.com%2Fresource-phase-checkpoint%2Finit.js
+[url] - [code-200] - https://jira.comarch.com/includes/jira/field/initSingleGroupPickers.js
+https://jira.comarch.com/includes/jira/admin/group-browser/group-label-lozenge.soy
+[url] - [code-200] - https://jira.comarch.com/includes/jira/field/init/init-group-pickers-webresource.js
+[url] - [code-200] - https://jira.comarch.com/includes/lib/calendar/lang/calendar-en.js
+https://jira.comarch.com/includes/jira/admin/admin-flags.soy

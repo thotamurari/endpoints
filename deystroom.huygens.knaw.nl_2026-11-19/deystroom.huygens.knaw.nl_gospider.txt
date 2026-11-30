@@ -1,0 +1,58 @@
+https://deystroom.huygens.knaw.nl
+[url] - [code-200] - http://ajax.googleapis.com/ajax/libs/jquery/1.4.1/jquery.js?ver=7.1.5
+[url] - [code-200] - http://ajax.googleapis.com/ajax/libs/jquery/1.4.1/jquery.min.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-content/themes/HuygensING_editie/HuygensING_editie/js/basic.js
+
+https://deystroom.huygens.knaw.nl/edition
+[url] - [code-200] - http://ajax.googleapis.com/ajax/libs/jquery/1.6.3/jquery.js
+https://deystroom.huygens.knaw.nl/comments/feed/
+[url] - [code-200] - http://ajax.googleapis.com/ajax/libs/jquery/1.6.3/jquery.min.js
+https://deystroom.huygens.knaw.nl/
+https://deystroom.huygens.knaw.nl/about-this-edition/
+https://deystroom.huygens.knaw.nl/xmlrpc.php
+https://deystroom.huygens.knaw.nl/feed/
+https://deystroom.huygens.knaw.nl/introduction/
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/edition/js/f9c4bbd3224faaa64759.main.js
+https://deystroom.huygens.knaw.nl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeystroom.huygens.knaw.nl%2Fabout-this-edition%2F
+https://deystroom.huygens.knaw.nl/about-this-edition/feed/
+https://deystroom.huygens.knaw.nl/introduction/feed/
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/comment-reply.min.js?ver=7.1.5
+https://deystroom.huygens.knaw.nl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeystroom.huygens.knaw.nl%2Fabout-this-edition%2F&format=xml
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/comment-reply.js?ver=7.1.5
+https://deystroom.huygens.knaw.nl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeystroom.huygens.knaw.nl%2Fintroduction%2F
+https://deystroom.huygens.knaw.nl/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeystroom.huygens.knaw.nl%2Fintroduction%2F&format=xml
+https://deystroom.huygens.knaw.nl/edition/js/application/x-www-form-urlencoded
+https://deystroom.huygens.knaw.nl/edition/js/text/xml
+https://deystroom.huygens.knaw.nl/edition/js/text/html
+https://deystroom.huygens.knaw.nl/edition/external/
+https://deystroom.huygens.knaw.nl/external/
+https://deystroom.huygens.knaw.nl/edition/js/application/json
+https://deystroom.huygens.knaw.nl/edition/js/text/plain
+https://deystroom.huygens.knaw.nl/wp-login.php
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/wp-tooltip.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-admin/js/user-profile.min.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+https://deystroom.huygens.knaw.nl/wp-login.php?action=lostpassword
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/wp-util.min.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-admin/js/password-strength-meter.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://deystroom.huygens.knaw.nl/wp-content/plugins/limit-login-attempts-reloaded/assets/js/llar-login-cache-check.js?ver=3.4.4

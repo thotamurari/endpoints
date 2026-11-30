@@ -1,0 +1,8 @@
+https://checkout.customink.com/
+https://checkout.customink.com
+[url] - [code-200] - https://pigment-cdn.customink.com/ci-header-footer/ci-header.esm.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?flags=gated&features=default,Promise,Object.values,Object.entries,Array.prototype.includes,Array.prototype.find,Number.isInteger,IntersectionObserver,IntersectionObserverEntry
+[url] - [code-200] - https://apis.google.com/js/client:platform.js
+[url] - [code-200] - https://pigment-cdn.customink.com/ci-header-footer/ci-header.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js?flags=gated&features=default,Promise,Object.values,Object.entries,Array.prototype.includes,Array.prototype.find,Number.isInteger,IntersectionObserver,IntersectionObserverEntry
+[url] - [code-200] - https://checkout.customink.com/packs/js/application-1148beab57f4511f4727.js

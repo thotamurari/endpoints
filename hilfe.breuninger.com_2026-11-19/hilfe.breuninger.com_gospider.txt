@@ -1,0 +1,75 @@
+https://hilfe.breuninger.com/children
+https://hilfe.breuninger.com/groups
+https://hilfe.breuninger.com/organizations
+https://hilfe.breuninger.com/requests
+https://hilfe.breuninger.com/registration
+https://hilfe.breuninger.com/plans
+https://hilfe.breuninger.com/accounts
+https://hilfe.breuninger.com/account
+https://hilfe.breuninger.com/proxy
+https://hilfe.breuninger.com/rules
+https://hilfe.breuninger.com/tags
+https://hilfe.breuninger.com/ticket_fields
+https://hilfe.breuninger.com/reports
+https://hilfe.breuninger.com/search
+https://hilfe.breuninger.com/slas
+https://hilfe.breuninger.com/integrations
+https://hilfe.breuninger.com/users
+https://hilfe.breuninger.com/suspended_tickets
+https://hilfe.breuninger.com/events
+https://hilfe.breuninger.com/console
+https://hilfe.breuninger.com/requests/*/satisfaction/
+https://hilfe.breuninger.com/hc/activity
+https://hilfe.breuninger.com/hc/change_language/
+https://hilfe.breuninger.com/hc/communities/public/topics/*?*filter=
+https://hilfe.breuninger.com/hc/communities/public/questions$
+https://hilfe.breuninger.com/hc/communities/public/questions?*filter=
+https://hilfe.breuninger.com/hc/communities/public/questions/unanswered
+https://hilfe.breuninger.com/hc/*/signin
+https://hilfe.breuninger.com/hc/requests/
+https://hilfe.breuninger.com/hc/*/requests/
+https://hilfe.breuninger.com/hc/*/requests/new
+https://hilfe.breuninger.com/hc/*/search
+https://hilfe.breuninger.com/api/v2/help_center/*/articles/*/stats/view
+https://hilfe.breuninger.com/api/v2/help_center/community/posts/*/stats/view
+https://hilfe.breuninger.com/access/normal
+https://hilfe.breuninger.com/access/sso_bypass
+https://hilfe.breuninger.com/access/unauthenticated
+https://hilfe.breuninger.com/theming
+https://hilfe.breuninger.com/knowledge
+https://hilfe.breuninger.com/access/
+https://hilfe.breuninger.com/auth/
+https://hilfe.breuninger.com/cdn-cgi/
+https://hilfe.breuninger.com/tickets
+https://hilfe.breuninger.com
+https://idp.breuni.io/realms/breuninger/protocol/saml?RelayState=https%3A%2F%2Fhilfe.breuninger.com%2Ftickets&brand_id=114094991092&SAMLRequest=fZFPT8JAEMXvfIpm79tuF6GwoSUNxIQEjQH14G3bTmXj%2FsGdLaKf3lAlwYNc%0AZ94v782b2fxodHQAj8rZnKQxI%2FNiMENp9F6UXdjZDbx3gCE6Gm1R9IucdN4K%0AJ1GhsNIAilCLbXm3FjxmYu9dcLXT5AK5TkhE8EE5S6LVMicnwNOR5FnDJxmt%0AKinpDW9bOhlPR3TM2KRl1TBjnJFohdjBymKQNuSEMz6maUrT6WM6FHwqWPZC%0AoufzdTxmJCrPZgtnsTPgt%2BAPqoanzTonuxD2KJKk8tBZZV%2FBx19gG8C3uHYm%0AkXUNiMkpICn6kkQfwBfXwVlyqf1t914aWC0fnFb1Z1Rq7T4WHmSAnATfAYlu%0AnTcy%2FN9cGqf9RDW07aUCjFS6bBoPiCQpflz%2FvrEYfAM%3D%0A
+https://hilfe.breuninger.com/auth/v3/signin?role=end_user
+https://hilfe.breuninger.com/agent/admin/ticket_fields
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Fhilfe.breuninger.com%2Fsuspended_tickets&role=end_user
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Fhilfe.breuninger.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Fhilfe.breuninger.com%2Frules&role=end_user
+https://idp.breuni.io/realms/breuninger/protocol/saml?RelayState=https%3A%2F%2Fhilfe.breuninger.com%2Freports&brand_id=114094991092&SAMLRequest=fZFLT8MwEITv%2FRWR787DTR%2BxmlRRK6RIBaEWOHBznYVa%2BFG8Tin8etRApXKg%0A1935NLOzs%2FnR6OgAHpWzJcnilMyrwQyF0Xted2Fn1%2FDeAYboaLRF3i9K0nnL%0AnUCF3AoDyIPkm%2Fp2xVmc8r13wUmnyQVynRCI4INylkTNsiQnwNPJFsbFOJc0%0AzXNB86lktGBsSAs5akfTIWP5ZEqiBrGDxmIQNpSEpWxMs4xmxUM25KzgafFM%0AoqfzdSxOSVSfzRbOYmfAb8AflITH9aokuxD2yJNk66Gzyr6Cj7%2FAtoBvsXQm%0AEVICYnIKSKq%2BJN4H8NV1cJZcan%2FbvRMGmuW900p%2BRrXW7mPhQQQoSfAdkOjG%0AeSPC%2F81lcdZPVEtfeikHI5Su29YDIkmqH9e%2Fb6wG3w%3D%3D%0A
+https://hilfe.breuninger.com/hc/favicon
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Fhilfe.breuninger.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://hilfe.breuninger.com/hc
+https://hilfe.breuninger.com/auth/v3/signin?brand_id=114094991092&return_to=https%3A%2F%2Fhilfe.breuninger.com%2Ftheming&role=end_user
+https://hilfe.breuninger.com/auth/v3/signin?return_to=https%3A%2F%2Fhilfe.breuninger.com%2Forganizations&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://idp.breuni.io/resources/ht67p/login/breuninger/js/menu-button-links.js
+[url] - [code-200] - https://idp.breuni.io/resources/ht67p/login/breuninger/js/passwordVisibility.js
+https://hilfe.breuninger.com/auth/v3/register?brand_id=114094991092&return_to=null&locale=de
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://hilfe.breuninger.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js

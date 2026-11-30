@@ -1,0 +1,25 @@
+https://command.verkada.com/
+https://command.verkada.com/$
+https://command.verkada.com/login$
+https://command.verkada.com
+[url] - [code-200] - https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/commandmain.427ae38d609421cb.js
+https://command.verkada.com/manifest.json
+
+[url] - [code-200] - https://command.verkada.com/mf-stats.json
+[url] - [code-200] - https://command.verkada.com/federation-manifest.json
+[url] - [code-200] - https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/federation-manifest.json
+https://command.verkada.com/text/javascript
+[url] - [code-200] - https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/mf-manifest.json
+[url] - [code-200] - https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/logger.js
+https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/module-federation/observability
+https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/text/javascript
+[url] - [code-200] - https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/mf-stats.json
+https://command.verkada.com/application/json
+[url] - [code-200] - https://command.verkada.com/mf-manifest.json
+https://command.verkada.com/text/css
+https://command.verkada.com/module-federation/observability
+[url] - [code-200] - https://command.verkada.com/logger.js
+https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/application/json
+https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/text/css
+https://command.verkada.com/image/png
+https://command.verkada.com/assets/command-pd-2026.11.18-2-rc1/image/png

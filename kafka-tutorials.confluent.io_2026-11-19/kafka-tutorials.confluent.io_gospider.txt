@@ -1,0 +1,85 @@
+https://kafka-tutorials.confluent.io/tutorials
+https://kafka-tutorials.confluent.io
+https://kafka-tutorials.confluent.io/
+https://kafka-tutorials.confluent.io/tutorials/rekey-with-function/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/optimize-producer-throughput/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-connect-datagen/confluent.html
+https://kafka-tutorials.confluent.io/podcast/
+https://kafka-tutorials.confluent.io/tutorials/creating-first-apache-kafka-streams-application/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/connect-add-key-to-source/kstreams.html
+[url] - [code-200] - https://kafka-tutorials.confluent.io/tutorials/assets/js/jquery.min.js
+https://kafka-tutorials.confluent.io/tutorials/create-stateful-aggregation-sum/confluent.html
+https://kafka-tutorials.confluent.io/patterns/
+https://kafka-tutorials.confluent.io/tutorials/kafka-console-consumer-primitive-keys-values/kafka.html
+[url] - [code-200] - https://kafka-tutorials.confluent.io/tutorials/assets/js/segment.js
+https://kafka-tutorials.confluent.io/tutorials/changing-serialization-format/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/use-cases.html
+https://kafka-tutorials.confluent.io/tutorials/time-concepts/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/change-topic-partitions-replicas/ksql.html
+[url] - [code-200] - https://kafka-tutorials.confluent.io/tutorials/assets/js/nav.js
+https://kafka-tutorials.confluent.io/tutorials/filter-a-stream-of-events/confluent.html
+[url] - [code-200] - https://kafka-tutorials.confluent.io/tutorials/assets/js/main.js
+https://kafka-tutorials.confluent.io/tutorials/working-with-nested-json/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/join-a-table-to-a-table/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/join-a-stream-to-a-stream/flinksql.html
+
+https://kafka-tutorials.confluent.io/tutorials/anomaly-detection/ksql.html
+[url] - [code-200] - https://cdn.optimizely.com/js/15784060578.js
+https://kafka-tutorials.confluent.io/tutorials/create-stateful-aggregation-count/confluent.html
+[url] - [code-200] - https://kafka-tutorials.confluent.io/tutorials/assets/js/scrollDepth.js
+https://kafka-tutorials.confluent.io/tutorials/produce-consume-lang/scala.html
+https://kafka-tutorials.confluent.io/tutorials/how-to-count-messages-on-a-kafka-topic/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/filter-a-stream-of-events/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/create-stateful-aggregation-count/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/connect-sink-timestamp/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/create-hopping-windows/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/concatenation/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/transform-a-stream-of-events/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/versioned-ktables/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/finding-distinct-events/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/working-with-json-different-structure/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/geo-distance/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/handling-deserialization-errors/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/schedule-ktable-ttl/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/index.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-console-consumer-read-specific-offsets-partitions/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/create-stateful-aggregation-minmax/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/create-hopping-windows/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/multiple-event-type-topics/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/split-a-stream-of-events-into-substreams/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/generate-streams-of-test-data/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/creating-first-apache-kafka-consumer-application/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/create-cumulating-windows/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-producer-callback-application/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/cogrouping-streams/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/custom-connector/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/udf/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/error-handling/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-console-consumer-producer-basics/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/sliding-windows/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/foreign-key-joins/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/create-tumbling-windows/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-streams-convert-to-ktable/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/multi-joins/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/confluent-parallel-consumer/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/merge-many-streams-into-one-stream/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/aggregating-average/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-streams-schedule-operations/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/message-ordering/kafka.html
+https://kafka-tutorials.confluent.io/tutorials/create-tumbling-windows/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/creating-first-apache-kafka-producer-application/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/masking-data/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/split-a-stream-of-events-into-substreams/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/finding-distinct-events/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/naming-stateful-operations/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/window-final-result/kstreams.html
+[url] - [code-200] - https://go.confluent.io/js/forms2/js/forms2.min.js
+https://kafka-tutorials.confluent.io/tutorials/dynamic-output-topic/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/create-stateful-aggregation-minmax/flinksql.html
+https://kafka-tutorials.confluent.io/tutorials/flatten-nested-data/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/join-a-stream-to-a-table/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/kafka-console-consumer-producer-avro/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/rekey-a-stream/ksql.html
+https://kafka-tutorials.confluent.io/tutorials/create-session-windows/confluent.html
+https://kafka-tutorials.confluent.io/tutorials/schedule-ktable-ttl-aggregate/kstreams.html
+https://kafka-tutorials.confluent.io/tutorials/join-a-stream-to-a-stream/ksql.html

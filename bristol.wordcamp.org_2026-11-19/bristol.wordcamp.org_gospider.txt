@@ -1,0 +1,64 @@
+https://bristol.wordcamp.org/2019/wp-admin/
+https://bristol.wordcamp.org/2019/wp-admin/admin-ajax.php
+https://bristol.wordcamp.org/2017/wp-admin/
+https://bristol.wordcamp.org/2017/wp-admin/admin-ajax.php
+https://bristol.wordcamp.org/2019/
+https://login.wordpress.org/?from=bristol.wordcamp.org&redirect_to=https%3A%2F%2Fbristol.wordcamp.org%2F2017%2Fwp-admin%2F&locale=en_GB
+https://login.wordpress.org/?from=bristol.wordcamp.org&redirect_to=https%3A%2F%2Fbristol.wordcamp.org%2F2019%2Fwp-admin%2F&locale=en_GB
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=reCaptcha_v3_init&render=6LckXrgUAAAAANrzcMN7iy_WxvmMcseaaRW-YFts&ver=3
+https://login.wordpress.org/?from=bristol.wordcamp.org&redirect_to=https%3A%2F%2Fbristol.wordcamp.org%2F2019%2Fwp-admin%2F&locale=en_GB&output_format=md
+[url] - [code-200] - https://login.wordpress.org/wp-content/mu-plugins/pub-sync/blocks/time/build/view.js?ver=385bfe9134bf98c52dda
+https://login.wordpress.org/?from=bristol.wordcamp.org&redirect_to=https%3A%2F%2Fbristol.wordcamp.org%2F2017%2Fwp-admin%2F&locale=en_GB&output_format=md
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/dist/vendor/moment.min.js?ver=2.30.1
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/themes/twentyseventeen/assets/js/navigation.js?ver=20210122
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/element/index.js?ver=5a4b1aa0e42aad8ef7db
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/hooks/index.min.js?ver=f0f188028580e8dc1255
+https://bristol.wordcamp.org/2019/xmlrpc.php?rsd
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/deprecated/index.js?ver=fe587bac92b7d0ef760e
+https://bristol.wordcamp.org/2019/feed/
+https://bristol.wordcamp.org/2019/comments/feed/
+https://bristol.wordcamp.org/2019/wp-admin/admin-ajax.php?action=wordcamp_remote_css&ver=2436
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/escape-html/index.min.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/escape-html/index.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/hooks/index.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/dist/vendor/moment.js?ver=2.30.1
+https://bristol.wordcamp.org/2019/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbristol.wordcamp.org%2F2019%2F&format=xml
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/vendors/react-19.min.js?ver=19.3.0
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/deprecated/index.min.js?ver=fe587bac92b7d0ef760e
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+https://bristol.wordcamp.org/2019/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbristol.wordcamp.org%2F2019%2F
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/themes/twentyseventeen/assets/js/global.js?ver=20211130
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/jetpack/_inc/build/widgets/eu-cookie-law/eu-cookie-law.min.js?ver=20180522
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/themes/twentyseventeen/assets/js/jquery.scrollTo.js?ver=2.1.3
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/vendors/react-19.js?ver=19.3.0
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/jetpack/_inc/build/twitter-timeline.min.js?ver=4.0.0
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/mu-plugins-private/wporg-mu-plugins/pub-sync/blocks/time/build/view.js?ver=385bfe9134bf98c52dda
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/element/index.min.js?ver=5a4b1aa0e42aad8ef7db
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://bristol.wordcamp.org/2019/wp-json/wp/v2/pages/559
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/tagregator/build/index.js?ver=0027871d9eb2aa6e7d0625f341b75521
+https://bristol.wordcamp.org/2019/code-of-conduct/
+https://bristol.wordcamp.org/2019/accommodation/
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/date/index.js?ver=af0f72250d99230696c5
+https://bristol.wordcamp.org/2019/location/
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/date/index.min.js?ver=af0f72250d99230696c5
+https://bristol.wordcamp.org/2019/organisers/
+https://bristol.wordcamp.org/2019/whats-on-the-schedule-for-me/
+https://bristol.wordcamp.org/2019/call-for-sponsors/
+https://bristol.wordcamp.org/2019/contributor-day/
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-content/plugins/gutenberg/build/scripts/vendors/react-dom-19.min.js?ver=19.3.0
+https://bristol.wordcamp.org/2019/sustainability-and-environmental-considerations-at-wcbrs/
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/dist/vendor/lodash.js?ver=4.18.1
+https://bristol.wordcamp.org/2019/our-sponsors/
+https://bristol.wordcamp.org/2019/accessibility/
+
+https://bristol.wordcamp.org/2019/our-speaker-selection-process/
+[url] - [code-200] - https://bristol.wordcamp.org/2019/wp-includes/js/dist/vendor/lodash.min.js?ver=4.18.1
+https://bristol.wordcamp.org/2019/photos/
+https://bristol.wordcamp.org/2019/our-venues/
+https://bristol.wordcamp.org/2019/contact/
+https://bristol.wordcamp.org/2019/is-wordcamp-bristol-for-me-heres-our-reasons-to-say-yes/

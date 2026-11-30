@@ -1,0 +1,17 @@
+https://community.sonatype.com/
+https://community.sonatype.com/admin/
+https://community.sonatype.com/auth/
+https://community.sonatype.com/assets/js/browser-update*.js
+https://community.sonatype.com/email/
+https://community.sonatype.com/session
+https://community.sonatype.com/user-api-key
+https://community.sonatype.com/*?api_key*
+https://community.sonatype.com/*?*api_key*
+https://community.sonatype.com/badges
+https://community.sonatype.com/my
+https://community.sonatype.com/search
+https://community.sonatype.com/tag/*/l
+https://community.sonatype.com/g
+https://community.sonatype.com/t/*/*.rss
+https://community.sonatype.com/c/*.rss
+https://community.sonatype.com

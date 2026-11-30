@@ -1,0 +1,68 @@
+https://athena.zendesk.com/children
+https://athena.zendesk.com/groups
+https://athena.zendesk.com/organizations
+https://athena.zendesk.com/requests
+https://athena.zendesk.com/registration
+https://athena.zendesk.com/plans
+https://athena.zendesk.com/accounts
+https://athena.zendesk.com/account
+https://athena.zendesk.com/proxy
+https://athena.zendesk.com/rules
+https://athena.zendesk.com/tags
+https://athena.zendesk.com/ticket_fields
+https://athena.zendesk.com/reports
+https://athena.zendesk.com/search
+https://athena.zendesk.com/slas
+https://athena.zendesk.com/integrations
+https://athena.zendesk.com/users
+https://athena.zendesk.com/suspended_tickets
+https://athena.zendesk.com/events
+https://athena.zendesk.com/console
+https://athena.zendesk.com/requests/*/satisfaction/
+https://athena.zendesk.com/hc/activity
+https://athena.zendesk.com/hc/change_language/
+https://athena.zendesk.com/hc/communities/public/topics/*?*filter=
+https://athena.zendesk.com/hc/communities/public/questions$
+https://athena.zendesk.com/hc/communities/public/questions?*filter=
+https://athena.zendesk.com/hc/communities/public/questions/unanswered
+https://athena.zendesk.com/hc/*/signin
+https://athena.zendesk.com/hc/requests/
+https://athena.zendesk.com/hc/*/requests/
+https://athena.zendesk.com/hc/*/requests/new
+https://athena.zendesk.com/hc/*/search
+https://athena.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://athena.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://athena.zendesk.com/access/normal
+https://athena.zendesk.com/access/sso_bypass
+https://athena.zendesk.com/access/unauthenticated
+https://athena.zendesk.com/theming
+https://athena.zendesk.com/knowledge
+https://athena.zendesk.com/access/
+https://athena.zendesk.com/auth/
+https://athena.zendesk.com/cdn-cgi/
+https://athena.zendesk.com/tickets
+https://athena.zendesk.com
+https://athena.zendesk.com/agent/admin/ticket_fields
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Fusers&role=end_user
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Ftickets&role=agent
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Forganizations&role=end_user
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Ftags&role=end_user
+https://athena.zendesk.com/auth/v3/signin?brand_id=5497774336539&return_to=https%3A%2F%2Fathena.zendesk.com%2Ftheming&role=end_user
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Frules&role=end_user
+https://athena.zendesk.com/auth/v3/signin?role=end_user
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Fsuspended_tickets&role=end_user
+https://athena.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fathena.zendesk.com%2Freports&role=agent
+https://athena.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/auth/66c727c077c7cff92f1061c76db85974224bd49c/v2/host-without-iframe.js
+https://athena.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+
+[url] - [code-200] - https://athena.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js

@@ -1,0 +1,19 @@
+https://sandbox.beamery.com/admin/
+https://sandbox.beamery.com/login/
+https://sandbox.beamery.com/*?*
+https://sandbox.beamery.com/*&*
+https://sandbox.beamery.com/*.tmp$
+https://sandbox.beamery.com
+https://login.sandbox.beamery.com/login/
+[url] - [code-200] - https://login.sandbox.beamery.com/main.52072465e8cd5e6a520c.bundle.js
+[url] - [code-200] - https://login.sandbox.beamery.com/inline.dd6ecb0e1755972dd67e.bundle.js
+https://login.sandbox.beamery.com/signin
+
+[url] - [code-200] - https://login.sandbox.beamery.com/polyfills.9c30a6a4581acbfac903.bundle.js
+[url] - [code-200] - https://login.sandbox.beamery.com/vendor.6dd01c2666b20543ed42.bundle.js
+https://login.sandbox.beamery.com/login/login.module.ngfactory
+https://login.sandbox.beamery.com/login/login.module#LoginModule
+[url] - [code-200] - https://login.sandbox.beamery.com/assets/contentful-backup/press.json
+[url] - [code-200] - https://login.sandbox.beamery.com/assets/contentful-backup/home.json
+https://login.sandbox.beamery.com/login/login.module
+https://sandbox.beamery.com/#/

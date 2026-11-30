@@ -1,0 +1,12 @@
+https://reimbursement.typo3.com
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/webcomponents-loader.js
+[url] - [code-200] - https://reimbursement.typo3.com/build/runtime.7c42d855.js
+
+[url] - [code-200] - https://reimbursement.typo3.com/build/app.920920c1.js
+[url] - [code-200] - https://app.usercentrics.eu/latest/main.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/typo3-universe.js
+https://reimbursement.typo3.com/
+[url] - [code-200] - https://reimbursement.typo3.com/build/23.31a8f43b.js
+[url] - [code-200] - https://reimbursement.typo3.com/bundles/template/app.5c574c07.js
+https://login.typo3.com/realms/TYPO3/protocol/openid-connect/auth?scope=openid%20profile%20roles%20email&state=562d6d7540f423eb0810f48e0543e33f&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Freimbursement.typo3.com%2Foauth%2Fcallback&client_id=reimbursement-typo3-com
+https://reimbursement.typo3.com/build/

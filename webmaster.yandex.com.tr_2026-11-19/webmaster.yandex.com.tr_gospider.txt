@@ -1,0 +1,13 @@
+https://webmaster.yandex.com.tr/*?*
+https://webmaster.yandex.com.tr/site/http*
+https://webmaster.yandex.com.tr/sites/
+https://webmaster.yandex.com.tr/notifications/*
+https://webmaster.yandex.com.tr/500/
+https://webmaster.yandex.com.tr/api/
+https://webmaster.yandex.com.tr/*/webmaster.yandex.ru
+https://webmaster.yandex.com.tr/downloads/verification/*
+https://webmaster.yandex.com.tr/site/optimization/seo-guide/*
+https://webmaster.yandex.com.tr
+https://passport.yandex.com.tr/passport?mode=auth&retpath=https%3A%2F%2Fwebmaster.yandex.com.tr%2F500%2F
+https://passport.yandex.com.tr/passport?mode=auth&retpath=https%3A%2F%2Fwebmaster.yandex.com.tr%2Fsites%2F
+https://passport.yandex.com.tr/passport?mode=auth&retpath=https%3A%2F%2Fwebmaster.yandex.com.tr%2Fnotifications%2F*%2F

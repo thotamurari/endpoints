@@ -1,0 +1,10 @@
+https://247kooi.yourepo.com/
+https://247kooi.yourepo.com/.well-known/
+https://247kooi.yourepo.com/Release
+https://247kooi.yourepo.com/cgi-bin
+https://247kooi.yourepo.com/payment_endpoint
+https://247kooi.yourepo.com/*.inc$
+https://247kooi.yourepo.com/*.cgi
+https://247kooi.yourepo.com/*.bz2$
+https://247kooi.yourepo.com/*.deb$
+https://247kooi.yourepo.com

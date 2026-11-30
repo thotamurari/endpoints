@@ -1,0 +1,23 @@
+https://cdsframework.atlassian.net/
+https://cdsframework.atlassian.net/wiki/
+https://cdsframework.atlassian.net/sr/
+https://cdsframework.atlassian.net/si/
+https://cdsframework.atlassian.net/charts
+https://cdsframework.atlassian.net/secure/ConfigureReport.jspa
+https://cdsframework.atlassian.net/secure/ConfigureReport!default.jspa
+https://cdsframework.atlassian.net/secure/admin/
+https://cdsframework.atlassian.net/l/cx/
+https://cdsframework.atlassian.net/login
+https://cdsframework.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcdsframework.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe6325e17-931f-41ec-8944-c48d9a2bb813%26continue%3Dhttps%253A%252F%252Fcdsframework.atlassian.net%252F&application=jira&orgId=c75229c5-85cd-4e8a-bab8-621cd97a1522
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe6325e17-931f-41ec-8944-c48d9a2bb813%26continue%3Dhttps%253A%252F%252Fcdsframework.atlassian.net&application=jira&orgId=c75229c5-85cd-4e8a-bab8-621cd97a1522
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe6325e17-931f-41ec-8944-c48d9a2bb813%26continue%3Dhttps%253A%252F%252Fcdsframework.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=c75229c5-85cd-4e8a-bab8-621cd97a1522
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/simpleHasher.542b78f1.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/blockSubscription.runtime.3182adf7.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/FullPageEditorComponent.runtime.05a95988.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/default-schema.7e022505.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.24ad5291.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/stable_vendors.425c2d51.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.332e52b2.js
+[url] - [code-200] - https://cc-fe-bifrost.prod-east.frontend.public.atl-paas.net/assets/master/GoalPanel.runtime.901ddf6d.js

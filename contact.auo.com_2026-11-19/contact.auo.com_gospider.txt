@@ -1,0 +1,104 @@
+https://contact.auo.com/misc/*.css$
+https://contact.auo.com/misc/*.css?
+https://contact.auo.com/misc/*.js$
+https://contact.auo.com/misc/*.js?
+https://contact.auo.com/misc/*.gif
+https://contact.auo.com/misc/*.jpg
+https://contact.auo.com/misc/*.jpeg
+https://contact.auo.com/misc/*.png
+https://contact.auo.com/modules/*.css$
+https://contact.auo.com/modules/*.css?
+https://contact.auo.com/modules/*.js$
+https://contact.auo.com/modules/*.js?
+https://contact.auo.com/modules/*.gif
+https://contact.auo.com/modules/*.jpg
+https://contact.auo.com/modules/*.jpeg
+https://contact.auo.com/modules/*.png
+https://contact.auo.com/profiles/*.css$
+https://contact.auo.com/profiles/*.css?
+https://contact.auo.com/profiles/*.js$
+https://contact.auo.com/profiles/*.js?
+https://contact.auo.com/profiles/*.gif
+https://contact.auo.com/profiles/*.jpg
+https://contact.auo.com/profiles/*.jpeg
+https://contact.auo.com/profiles/*.png
+https://contact.auo.com/themes/*.css$
+https://contact.auo.com/themes/*.css?
+https://contact.auo.com/themes/*.js$
+https://contact.auo.com/themes/*.js?
+https://contact.auo.com/themes/*.gif
+https://contact.auo.com/themes/*.jpg
+https://contact.auo.com/themes/*.jpeg
+https://contact.auo.com/themes/*.png
+https://contact.auo.com/includes/
+https://contact.auo.com/misc/
+https://contact.auo.com/modules/
+https://contact.auo.com/profiles/
+https://contact.auo.com/scripts/
+https://contact.auo.com/themes/
+https://contact.auo.com/CHANGELOG.txt
+https://contact.auo.com/cron.php
+https://contact.auo.com/INSTALL.mysql.txt
+https://contact.auo.com/INSTALL.pgsql.txt
+https://contact.auo.com/INSTALL.sqlite.txt
+https://contact.auo.com/install.php
+https://contact.auo.com/INSTALL.txt
+https://contact.auo.com/LICENSE.txt
+https://contact.auo.com/MAINTAINERS.txt
+https://contact.auo.com/update.php
+https://contact.auo.com/UPGRADE.txt
+https://contact.auo.com/xmlrpc.php
+https://contact.auo.com/admin/
+https://contact.auo.com/comment/reply/
+https://contact.auo.com/filter/tips/
+https://contact.auo.com/node/add/
+https://contact.auo.com/search/
+https://contact.auo.com/user/register/
+https://contact.auo.com/user/password/
+https://contact.auo.com/user/login/
+https://contact.auo.com/user/logout/
+https://contact.auo.com/?q=admin/
+https://contact.auo.com/?q=comment/reply/
+https://contact.auo.com/?q=filter/tips/
+https://contact.auo.com/?q=node/add/
+https://contact.auo.com/?q=search/
+https://contact.auo.com/?q=user/password/
+https://contact.auo.com/?q=user/register/
+https://contact.auo.com/?q=user/login/
+https://contact.auo.com/?q=user/logout/
+https://contact.auo.com/en/node/add/contact
+https://contact.auo.com/zh-hant/user/register/
+https://contact.auo.com/en
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/tformer.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/jquery_update/js/jquery-migrate-3.4.0.min.js?20230119
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery.easing.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/back_to_top/js/back_to_top.js?toq291
+[url] - [code-200] - https://contact.auo.com/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.8.3
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery.smooth-scroll.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/tm-stick-up.js?toq291
+[url] - [code-200] - https://contact.auo.com/misc/form-single-submit.js?v=7.103
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/jquery_update/replace/ui/external/jquery.cookie.js?v=67fb34f6a866c40d0570
+[url] - [code-200] - https://contact.auo.com/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/jquery_update/replace/ui/ui/minified/jquery.ui.effect.min.js?v=1.10.2
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/onepage-menu.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/theme967.core.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/auo-contact.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/jquery_update/js/jquery-3.6.3.min.js?20230119
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/jquery_update/replace/jquery/1.8/jquery.js?v=1.8.3
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery.ui.totop.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/tm-parallax.js?toq291
+[url] - [code-200] - https://contact.auo.com/misc/jquery-extend-3.4.0.js?v=1.8.3
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/button_field/js/button_field.ajax.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/custom-menu.js
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery.mousewheel.min.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery.cookie.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery.mobilemenu.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/all/modules/captcha/captcha.js?toq291
+https://contact.auo.com/zh-hant/filter/tips/
+[url] - [code-200] - https://contact.auo.com/misc/form.js?v=7.103
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/migrate.js?toq291
+[url] - [code-200] - https://contact.auo.com/sites/contact.auo.com/themes/theme967/js/jquery-ui.min.js?toq291
+https://contact.auo.com/zh-hant/user/password/
+[url] - [code-200] - https://contact.auo.com/misc/drupal.js?toq291
+[url] - [code-200] - https://contact.auo.com/misc/tableheader.js?toq291
+https://contact.auo.com/zh-hant/user/login/

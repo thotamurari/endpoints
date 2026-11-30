@@ -1,0 +1,82 @@
+https://ams.zendesk.com
+https://ams.zendesk.com/children
+https://ams.zendesk.com/groups
+https://ams.zendesk.com/organizations
+https://ams.zendesk.com/requests
+https://ams.zendesk.com/registration
+https://ams.zendesk.com/plans
+https://ams.zendesk.com/accounts
+https://ams.zendesk.com/account
+https://ams.zendesk.com/proxy
+https://ams.zendesk.com/rules
+https://ams.zendesk.com/tags
+https://ams.zendesk.com/ticket_fields
+https://ams.zendesk.com/reports
+https://ams.zendesk.com/search
+https://ams.zendesk.com/slas
+https://ams.zendesk.com/integrations
+https://ams.zendesk.com/users
+https://ams.zendesk.com/suspended_tickets
+https://ams.zendesk.com/events
+https://ams.zendesk.com/console
+https://ams.zendesk.com/requests/*/satisfaction/
+https://ams.zendesk.com/hc/activity
+https://ams.zendesk.com/hc/change_language/
+https://ams.zendesk.com/hc/communities/public/topics/*?*filter=
+https://ams.zendesk.com/hc/communities/public/questions$
+https://ams.zendesk.com/hc/communities/public/questions?*filter=
+https://ams.zendesk.com/hc/communities/public/questions/unanswered
+https://ams.zendesk.com/hc/*/signin
+https://ams.zendesk.com/hc/requests/
+https://ams.zendesk.com/hc/*/requests/
+https://ams.zendesk.com/hc/*/requests/new
+https://ams.zendesk.com/hc/*/search
+https://ams.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://ams.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://ams.zendesk.com/access/normal
+https://ams.zendesk.com/access/sso_bypass
+https://ams.zendesk.com/access/unauthenticated
+https://ams.zendesk.com/theming
+https://ams.zendesk.com/knowledge
+https://ams.zendesk.com/access/
+https://ams.zendesk.com/auth/
+https://ams.zendesk.com/cdn-cgi/
+https://ams.zendesk.com/tickets
+https://support.catapultsports.com/auth/v3/signin?return_to=https%3A%2F%2Fams.zendesk.com%2Forganizations&role=end_user
+https://ams.zendesk.com/agent/admin/ticket_fields
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://ams.zendesk.com/reports%26brand_id%3D114094388533%26idpid%3DC01qjyzyi%26SAMLRequest%3DfZFNS8NAEIbv/opl75vPxjRLkxJahEAVadWDt%252B1mSoP7EXc2tfrrpdFCPViY%250A08z78M68M5sftSIHcNhZU9I4iOi8upmh0Krn9eD3Zg3vA6AnR60M8nFQ0sEZ%250AbgV2yI3QgNxLvqnvVzwJIt476620il4g1wmBCM531lDSLEt6AhwrpnIi2yhj%250AqUxzNskmOdtup5Ll06JIp7ssy0RESYM4QGPQC%252BNLmkTJLYtjFhdPUcpPlb9S%250A8nK%252BLgkiSuqz2cIaHDS4DbhDJ%252BF5vSrp3vseeRhK4UU/KB98gWkB3wJpdSik%250ABMTwtB6txoj4aO%252Bqa9gsvFT%252BJvsgNDTLR6s6%252BUlqpezHwoHwUFLvBqDkzjot%250A/P%252BpxUE8drqW7UYpBy06VbetA0QaVj%252Buf19Y3XwD%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://ams.zendesk.com/reports%26brand_id%3D114094388533%26idpid%3DC01qjyzyi%26SAMLRequest%3DfZFNS8NAEIbv/opl75vPxjRLkxJahEAVadWDt%252B1mSoP7EXc2tfrrpdFCPViY%250A08z78M68M5sftSIHcNhZU9I4iOi8upmh0Krn9eD3Zg3vA6AnR60M8nFQ0sEZ%250AbgV2yI3QgNxLvqnvVzwJIt476620il4g1wmBCM531lDSLEt6AhwrpnIi2yhj%250AqUxzNskmOdtup5Ll06JIp7ssy0RESYM4QGPQC%252BNLmkTJLYtjFhdPUcpPlb9S%250A8nK%252BLgkiSuqz2cIaHDS4DbhDJ%252BF5vSrp3vseeRhK4UU/KB98gWkB3wJpdSik%250ABMTwtB6txoj4aO%252Bqa9gsvFT%252BJvsgNDTLR6s6%252BUlqpezHwoHwUFLvBqDkzjot%250A/P%252BpxUE8drqW7UYpBy06VbetA0QaVj%252Buf19Y3XwD%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S688323890:1795057389225846
+https://ams.catapultsports.com/auth/v3/signin?brand_id=114094388533&return_to=https%3A%2F%2Fams.zendesk.com%2Ftheming&role=end_user
+https://support.catapultsports.com/auth/v3/signin?return_to=https%3A%2F%2Fams.zendesk.com%2Frules&role=end_user
+https://support.catapultsports.com/auth/v3/signin?return_to=https%3A%2F%2Fams.zendesk.com%2Fsuspended_tickets&role=end_user
+https://ams.zendesk.com/hc
+https://support.catapultsports.com/auth/v3/signin?return_to=https%3A%2F%2Fams.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+https://ams.zendesk.com/hc/favicon
+https://support.catapultsports.com/auth/v3/signin?return_to=https%3A%2F%2Fams.zendesk.com%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://ams.zendesk.com/tickets%26brand_id%3D114094388533%26idpid%3DC01qjyzyi%26SAMLRequest%3DfZFNS8NAEIbv/RXL3jdfDY1dmpTQIgSqSKsevK2bCQ3uR9zZrdVfL40W6sHC%250AnGbeh3fmncXyqBU5gMPempKmUUKX1WSBQquB18HvzRbeA6AnR60M8nFQ0uAM%250AtwJ75EZoQO4l39V3G55FCR%252Bc9VZaRS%252BQ64RABOd7ayhp1iU9AY51hQSYzgsm%250Ak27O8vxGstc27VgGSTHNAbpZPqOkQQzQGPTC%252BJJmSTZjacrS%252BWMy5acqXih5%250APl%252BXRQkl9dlsZQ0GDW4H7tBLeNpuSrr3fkAex1J4MQTloy8wLeBbJK2OhZSA%250AGJ/Wo9UYER/tXXUNW8SXyt9k74WGZv1gVS8/Sa2U/Vg5EB5K6l0ASm6t08L/%250An1oapWOnb1k3Sjlo0au6bR0g0rj6cf37wmryDQ%253D%253D%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://ams.zendesk.com/tickets%26brand_id%3D114094388533%26idpid%3DC01qjyzyi%26SAMLRequest%3DfZFNS8NAEIbv/RXL3jdfDY1dmpTQIgSqSKsevK2bCQ3uR9zZrdVfL40W6sHC%250AnGbeh3fmncXyqBU5gMPempKmUUKX1WSBQquB18HvzRbeA6AnR60M8nFQ0uAM%250AtwJ75EZoQO4l39V3G55FCR%252Bc9VZaRS%252BQ64RABOd7ayhp1iU9AY51hQSYzgsm%250Ak27O8vxGstc27VgGSTHNAbpZPqOkQQzQGPTC%252BJJmSTZjacrS%252BWMy5acqXih5%250APl%252BXRQkl9dlsZQ0GDW4H7tBLeNpuSrr3fkAex1J4MQTloy8wLeBbJK2OhZSA%250AGJ/Wo9UYER/tXXUNW8SXyt9k74WGZv1gVS8/Sa2U/Vg5EB5K6l0ASm6t08L/%250An1oapWOnb1k3Sjlo0au6bR0g0rj6cf37wmryDQ%253D%253D%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-854592514:1795057389360395
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.catapultsports.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://ams.catapultsports.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

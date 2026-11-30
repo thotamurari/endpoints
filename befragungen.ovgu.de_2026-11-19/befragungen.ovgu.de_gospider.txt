@@ -1,0 +1,16 @@
+https://befragungen.ovgu.de/view/
+https://befragungen.ovgu.de/admin/
+[url] - [code-200] - https://befragungen.ovgu.de/script/polyfill.js?i=1315
+https://befragungen.ovgu.de/admin/index.php?o=Account&a=retrieve
+https://befragungen.ovgu.de/admin/?l=eng
+https://befragungen.ovgu.de/admin/?l=ger
+[url] - [code-200] - https://befragungen.ovgu.de/plugins/Velocity/velocity.min.js
+[url] - [code-200] - https://befragungen.ovgu.de/admin/script/S2CSFRToken.min.js?i=1401
+https://befragungen.ovgu.de/admin/index.php?o=
+[url] - [code-200] - https://befragungen.ovgu.de/admin/script/Navigation.min.js?i=1415
+[url] - [code-200] - https://befragungen.ovgu.de/script/SoSciTools.min.js?i=1416
+
+https://befragungen.ovgu.de/admin/index.php?o=Account&a=retrieve&l=ger
+https://befragungen.ovgu.de/admin/index.php?o=Account&a=retrieve&l=eng
+https://befragungen.ovgu.de/admin/index.php?o=&l=eng
+https://befragungen.ovgu.de/admin/index.php?o=&l=ger

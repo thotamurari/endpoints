@@ -1,0 +1,7 @@
+https://id.cisco.com/oauth2/default/v1/authorize?response_type=code&scope=openid%20profile%20address%20offline_access%20cci_admemberOf%20email&client_id=cae-okta-web-gslb-ext-01-pwlo&state=ETslZDzraxSnUYkbiNYXAmXqXAc&redirect_uri=https%3A%2F%2Faa.cisco.com%2Fcb%2Fsso&nonce=p24dcez6ksGuiL9SG4_09wjF-cpgDhG2CVGamePI0j0&code_challenge=xAO9C43XwgwUYNlsUXTKdG5pCmlYIKUoR_dNxATuQhc&code_challenge_method=S256
+[url] - [code-200] - https://id.cisco.com/widget-content/js/jquery.i18n.min-new.js
+[url] - [code-200] - https://id.cisco.com/widget-content/js/axios.min.js
+[url] - [code-200] - https://id.cisco.com/widget-content/js/jquery-2.2.4.min.js
+[url] - [code-200] - https://id.cisco.com/widget-content/js/bootstrap-custom.min.js
+[url] - [code-200] - https://id.cisco.com/assets/js/sdk/okta-signin-widget/7.36.2/js/okta-sign-in.min.js
+[url] - [code-200] - https://id.cisco.com/assets/js/sdk/okta-signin-widget/7.36.2/js/okta-sign-in.js

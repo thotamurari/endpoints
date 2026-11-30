@@ -1,0 +1,19 @@
+https://ce.co.th/wp-content/uploads/wc-logs/
+https://ce.co.th/wp-content/uploads/woocommerce_transient_files/
+https://ce.co.th/wp-content/uploads/woocommerce_uploads/
+https://ce.co.th/wp-admin/
+https://ce.co.th/wp-admin/admin-ajax.php
+https://www.ce.co.th/
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.1.2
+[url] - [code-200] - https://www.ce.co.th/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.10.1.2
+https://www.ce.co.th/xmlrpc.php?rsd
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=10.1.2
+[url] - [code-200] - https://www.ce.co.th/wp-content/themes/woodmart/js/libs/device.js?ver=7.1.4
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=10.1.2
+[url] - [code-200] - https://www.ce.co.th/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+https://www.ce.co.th/xmlrpc.php
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.1.2
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.10.1.2
+[url] - [code-200] - https://www.ce.co.th/wp-content/themes/woodmart/js/scripts/menu/menuOffsets.js?ver=7.1.4
+[url] - [code-200] - https://www.ce.co.th/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.1.2

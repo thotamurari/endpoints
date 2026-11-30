@@ -1,0 +1,238 @@
+https://matomo.org/wp-admin/
+https://matomo.org/recommends/
+https://matomo.org/e-landing-page-sitemap.xml
+https://matomo.org/post_tag-sitemap.xml
+https://matomo.org/author-sitemap.xml
+https://matomo.org/category-sitemap.xml
+https://matomo.org/?s=
+https://matomo.org?previewDate
+https://matomo.org?sort_by
+https://matomo.org/wp-admin/admin-ajax.php
+https://matomo.org
+https://matomo.org/category-sitemap.xml/
+https://matomo.org/author-sitemap.xml/
+https://matomo.org/e-landing-page-sitemap.xml/
+https://matomo.org/post_tag-sitemap.xml/
+https://matomo.org/wp-login.php?redirect_to=https%3A%2F%2Fmatomo.org%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://matomo.org/wp-content/plugins/miniorange-saml-20-single-sign-on/includes/js/sso_button.min.js?ver=6.2.2
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://matomo.org/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://matomo.org/wp-content/plugins/wordfence/modules/login-security/js/wflsi18n.1794335325.js?ver=9.1.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/wp-util.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-admin/js/user-profile.min.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/wp-util.min.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+https://matomo.org/
+https://matomo.org/wp-login.php?action=lostpassword
+[url] - [code-200] - https://matomo.org/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://matomo.org/wp-content/plugins/wordfence/modules/login-security/js/login.1794335325.js?ver=9.1.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://matomo.org/wp-admin/js/user-profile.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/wp-tooltip.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://matomo.org/wp-admin/js/password-strength-meter.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://matomo.org/wp-admin/js/password-strength-meter.min.js?ver=50e590a3a393070714dfde4b08303d80
+[url] - [code-200] - https://matomo.org/wp-content/plugins/miniorange-saml-20-single-sign-on/includes/js/sso_button.js?ver=6.2.2
+[url] - [code-200] - https://matomo.org/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://matomo.org/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://matomo.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+https://matomo.org/guide/tracking-data/javascript-tracking/
+https://matomo.org/blog/
+https://matomo.org/blog/2008/01/hello-the-web-analytics-world/
+https://matomo.org/blog/2008/03/welcome-piwik-beta-version/
+https://matomo.org/blog/2008/04/piwik-jobs/
+https://matomo.org/blog/2008/04/have-you-got-a-website-with-more-than-10000-visits-per-day-you-can-help-us-test-piwik/
+https://matomo.org/blog/2008/05/piwik-is-looking-for-a-translator-coordinator-be-part-of-the-piwik-team/
+https://matomo.org/blog/2008/05/spotitv-is-looking-to-hire-a-full-time-developer-to-make-piwik-scalable/
+https://matomo.org/blog/2008/06/new-plugin-mediawiki-piwik-integration/
+https://matomo.org/blog/2008/06/invitation-piwik-focus-group-in-london-on-saturday-july-5th/
+https://matomo.org/blog/2008/06/new-plugin-typo3-integration/
+https://matomo.org/blog/2008/06/new-plugin-dotclear2-integration/
+https://matomo.org/blog/2008/07/new-plugin-piwik-dokuwiki-integration/
+https://matomo.org/blog/2008/11/piwik-plugin-for-drupal/
+https://matomo.org/blog/2009/02/piwik-response-to-zend-framework-security-advisory-zf2009-01/
+https://matomo.org/blog/2009/03/piwik-response-to-zend-framework-security-advisory-zf2009-02/
+https://matomo.org/blog/2009/04/piwik-response-to-cve-2009-1085/
+https://matomo.org/blog/2009/04/if-you-need-to-serve-ads-on-your-website-check-out-openx-ad-server-28/
+https://matomo.org/blog/2009/10/piwik-response-to-secunia-advisory-sa37078/
+https://matomo.org/blog/2010/02/piwik-response-to-zend-framework-security-advisory-zf2010-01/
+https://matomo.org/blog/2010/03/softaculous-now-supports-piwik/
+https://matomo.org/blog/2010/04/piwik-0-6-security-advisory/
+https://matomo.org/blog/2010/07/piwik-0-6-4-security-advisory/
+https://matomo.org/blog/2010/07/piwik-response-to-zf2010-07-security-advisory/
+https://matomo.org/blog/2011/01/piwik-1-1-security-advisory/
+https://matomo.org/blog/2011/01/piwik-mobile-1-0-1/
+https://matomo.org/blog/2011/01/piwik-mobile-1-1/
+https://matomo.org/blog/2011/02/should-we-offer-piwik-hosted/
+https://matomo.org/blog/2011/10/piwik-mobile-1-6-1/
+https://matomo.org/blog/2011/11/piwik-mobile-1-6-2/
+https://matomo.org/blog/2012/05/piwik-response-to-zf2011-02-security-advisory/
+https://matomo.org/blog/2012/06/piwik-response-to-zf2012-01-security-advisory/
+https://matomo.org/blog/2012/07/piwik-japan-team-exhibited-at-the-interop-tokyo-2012-convention/
+https://matomo.org/blog/2012/08/piwik-linkedin-group-join-the-discussion/
+https://matomo.org/blog/2012/09/piwik-mobile-1-9-1/
+https://matomo.org/blog/2012/10/piwik-mobile-1-9-2-2/
+https://matomo.org/blog/2012/11/piwik-mobile-1-9-3-2/
+https://matomo.org/blog/2013/01/webinar-webstatistik-mit-piwik/
+https://matomo.org/blog/2013/02/piwik-microsoft-windows-web-app-gallery/
+https://matomo.org/blog/2013/03/piwik-at-the-2013-open-source-conference-in-japan/
+https://matomo.org/blog/2013/03/install-piwik-with-1-click-using-installatron/
+https://matomo.org/blog/2013/07/first-beta-of-piwik-mobile-2-for-android/
+https://matomo.org/blog/2013/12/piwik-mobile-2-released/
+https://matomo.org/blog/2013/12/piwik-mobile-2-changes-detail/
+https://matomo.org/blog/2010/01/plugin-piwik-inside-your-joomla-panel/
+https://matomo.org/blog/2012/06/piwik-ecommerce-extension-for-magento/
+https://matomo.org/blog/2012/10/analytics-data-your-way-free-with-piwik-analytics-brand-new-features-press-release/
+https://matomo.org/blog/2013/10/mobile-analytics-sdk-beta-release-of-piwik-ios-sdk/
+https://matomo.org/blog/2012/07/best-alternative-yahoo-analytics/
+https://matomo.org/blog/2013/04/piwik-speaks-your-language/
+https://matomo.org/blog/2011/06/piwik-1-5-security-advisory/
+https://matomo.org/blog/2011/10/piwik-response-to-cve-2011-3791/
+https://matomo.org/blog/2010/08/piwik-0-5-4-remix-by-parallels-security-advisory/
+https://matomo.org/blog/2013/06/piwik-mobile-2-preview-alpha-release/
+https://matomo.org/blog/2010/03/piwik-irc-meetup-1/
+https://matomo.org/blog/2010/03/piwik-irc-meetup-2/
+https://matomo.org/blog/2010/03/piwik-irc-meetup-3/
+https://matomo.org/blog/2011/07/how-can-we-improve-the-website-piwik-org-feedback-suggestions/
+https://matomo.org/blog/2012/06/integrate-piwik-with-your-cms-ecommerce-framework-or-programming-language/
+https://matomo.org/blog/2010/04/piwik-org-website-now-available-in-german/
+https://matomo.org/blog/2011/11/piwik-stickers-design-contest-prizes/
+https://matomo.org/blog/2013/08/piwik-at-free-and-open-source-software-conference/
+https://matomo.org/blog/2011/11/new-quality-piwik-t-shirts-now-available/
+https://matomo.org/blog/2008/04/bloggers-blog-about-piwik-worldwide/
+https://matomo.org/blog/2011/01/piwik-mobile-1-0-0/
+https://matomo.org/blog/2011/02/piwik-mobile-1-2/
+https://matomo.org/blog/2011/06/piwik-mobile-1-4/
+https://matomo.org/blog/2012/03/piwik-mobile-1-7-1/
+https://matomo.org/blog/2013/06/piwik-mobile-1-9-6/
+https://matomo.org/blog/2013/09/piwik-mobile-1-9-7-brings-better-support-for-ios7/
+https://matomo.org/blog/2013/09/piwik-mobile-1-9-8-with-full-support-for-ios-7/
+https://matomo.org/blog/2010/04/piwik-press-release/
+https://matomo.org/blog/2010/05/release-of-piwik-0-6-2/
+https://matomo.org/blog/2009/09/piwik-is-sourceforge-project-of-the-month/
+https://matomo.org/blog/2010/04/simplescripts-now-supports-piwik/
+https://matomo.org/blog/2014/08/piwik-mobile-2-1-beta-android/
+https://matomo.org/blog/2014/09/end-piwik-mobile-1/
+https://matomo.org/blog/2014/09/piwik-mobile-2-1-0-released/
+https://matomo.org/blog/2014/10/piwik-mobile-2-1-1-full-support-ios-8-iphone-6-plus/
+https://matomo.org/blog/2011/02/migrate-google-analytics-piwik/
+https://matomo.org/blog/2014/12/new-piwik-mobile-2-beta-app-android-only/
+https://matomo.org/blog/2014/12/new-piwik-mobile-2-2-0-released/
+https://matomo.org/blog/2013/10/our-latest-improvement-to-qa-screenshot-testing/
+https://matomo.org/blog/2015/04/announcement-of-a-new-translation-platform-for-piwik-translators-transifex/
+https://matomo.org/blog/2015/05/stopping-referrer-spam/
+https://matomo.org/blog/2013/02/c-sharp-tracking-and-analytics-api/
+https://matomo.org/blog/2014/05/official-piwik-training-berlin-2014-june-6th/
+https://matomo.org/blog/2014/10/announcing-piwik-will-end-php-5-3-support-six-months-may-2015/
+https://matomo.org/blog/2016/09/piwik-3-development-update-2-git-master-branch-will-become-piwik-3/
+https://matomo.org/blog/2016/09/piwik-3-development-update-3-marketplace-piwik-analytics/
+https://matomo.org/blog/2011/07/ecommerce-analytics-is-hard/
+https://matomo.org/blog/2014/05/announcing-piwik-community-meetup-germany-register-now/
+https://matomo.org/blog/2009/09/piwik-wins-best-of-open-source-enterprise-software-web-analytics/
+https://matomo.org/blog/2016/11/new-piwik-mobile-2-3-0-released/
+https://matomo.org/blog/2009/02/piwik-consulting-find-paid-support-custom-plugin-development-from-approved-piwik-consultants/
+https://matomo.org/blog/2017/01/9-plugins-to-prevent-data-leaks-and-security-breaches/
+https://matomo.org/blog/2017/01/configure-validate-funnel-piwik-analytics/
+https://matomo.org/blog/2017/01/3-million-downloads-piwik-analytics/
+https://matomo.org/blog/2017/02/media-analytics-piwik-gives-insights-need-measure-effective-video-audio-marketing-part-2/
+https://matomo.org/blog/2017/03/form-analytics-piwik-now-available-find-pain-points-online-forms-improve-conversions/
+https://matomo.org/blog/2014/01/piwik-org-new-website-redesign/
+https://matomo.org/blog/2012/02/new-features-in-piwik-1-7-screenshots/
+https://matomo.org/blog/2017/01/media-analytics-piwik-gives-insights-need-measure-effective-video-audio-marketing-part-1/
+https://matomo.org/blog/2017/10/aspsms-integration-example-piwik/
+https://matomo.org/blog/2017/11/piwik-sso-options/
+https://matomo.org/blog/2017/11/power-up-your-piwik-installation-with-custom-reports/
+https://matomo.org/blog/2017/12/piwik-2-reaches-end-life-soon-december-2017-update-now/
+https://matomo.org/blog/2010/03/meet-the-piwik-team/
+https://matomo.org/blog/2018/01/track-woocommerce-orders-piwik/
+https://matomo.org/blog/2018/01/the-ultimate-solution-to-knowing-how-your-business-is-performing-overall/
+https://matomo.org/blog/2018/01/new-matomo-mobile-2-4-0-released/
+https://matomo.org/blog/2018/01/5-questions-you-should-ask-yourself-before-defining-a-custom-alert-in-matomo/
+https://matomo.org/blog/2018/04/how-to-get-your-matomo-plugin-ready-for-gdpr/
+https://matomo.org/blog/2017/02/how-to-track-single-page-websites-using-piwik-analytics/
+https://matomo.org/blog/2018/06/thinking-about-switching-to-geoip2-for-better-location-detection-heres-what-you-should-know/
+https://matomo.org/blog/2018/06/developers-and-vendors-want-a-matomo-hoodie-add-a-tag-to-the-matomo-open-source-tag-manager-and-this-could-be-yours/
+https://matomo.org/blog/2018/06/free-open-source-matomo-tag-manager-now-available-as-a-beta/
+https://matomo.org/blog/2012/06/piwik-1-8-release-new-features-screenshots-overview/
+https://matomo.org/blog/2008/11/piwik-in-the-grand-canyon/
+https://matomo.org/blog/2010/08/piwik-on-web-app-gallery/
+https://matomo.org/blog/2018/09/choose-your-favourite-logo/
+https://matomo.org/blog/2018/09/projects-from-behind-the-scenes/
+https://matomo.org/blog/2018/10/we-made-it-to-10k-followers-on-github/
+https://matomo.org/blog/2018/10/matomo-logo-reveal/
+https://matomo.org/blog/2018/10/tagline-challenge-whats-in-a-tagline/
+https://matomo.org/blog/2018/01/piwik-analytics-becomes-matomo-to-reflect-users-privacy-focus/
+https://matomo.org/blog/2018/10/matomos-new-story-our-stronger-vision-for-the-future/
+https://matomo.org/blog/2017/04/still-piwik-2-update-now-piwik-3-efficient-secure-piwik-version/
+https://matomo.org/blog/2017/02/complete-guide-tracking-websites-web-apps-multiple-piwiks-easily-efficiently/
+https://matomo.org/blog/2017/01/funnel-piwik-analytics-enriches-piwik-experience-giving-ultimate-insights-debugging-capabilities/
+https://matomo.org/blog/2017/11/find-out-what-people-are-searching-when-coming-from-search-engines/
+https://matomo.org/blog/2017/04/tracking-user-acquisition-social-media-activity-piwik/
+https://matomo.org/blog/2018/04/gdpr-compliance-for-premium-features/
+https://matomo.org/blog/2019/07/how-to-analyse-404-pages/
+https://matomo.org/blog/2012/08/google-analytics-to-piwik/
+https://matomo.org/blog/2019/10/date-and-segment-comparison-feature/
+https://matomo.org/blog/2020/01/google-analytics-gdpr-uncertainties/
+https://matomo.org/blog/2020/01/data-privacy-day-2020/
+https://matomo.org/blog/2020/02/matomo-analytics-launches-on-wordpress-directory/
+https://matomo.org/blog/2012/10/wordpress-integration-with-wp-piwik/
+https://matomo.org/blog/2015/05/wordpress-integration-wp-piwik-1-0/
+https://matomo.org/blog/2017/12/measure-performance-newsletter-email-piwik/
+https://matomo.org/blog/2020/02/new-cookie-behaviour-in-browsers-may-cause-regressions/
+https://matomo.org/blog/2020/04/why-you-need-analytics-for-wordpress/
+https://matomo.org/blog/2017/12/make-better-marketing-decisions-with-attribution-modeling/
+https://matomo.org/blog/2020/01/pii-compliance-and-keeping-pii-safe/
+https://matomo.org/blog/2019/01/today-we-celebrate-data-privacy-day-2019/
+https://matomo.org/blog/2020/05/matomo-will-now-pay-researchers-5000-usd-for-a-critical-security-vulnerability/
+https://matomo.org/blog/2013/07/wanted-beta-testers-for-piwik-mobile-2-for-ios/
+https://matomo.org/blog/2018/12/matomo-tag-manager-out-of-beta-now-available/
+https://matomo.org/blog/2019/06/easily-track-events-within-matomo-analytics-thanks-to-matomo-tag-manager/
+https://matomo.org/blog/2019/08/what-is-google-analytics-data-sampling-and-whats-so-bad-about-it/
+https://matomo.org/blog/2017/01/new-proposed-eprivacy-regulation-piwik-might-not-need-tracking-consent-compared-google-analytics-co/
+https://matomo.org/blog/2020/03/switch-to-matomo-for-wordpress-from-google-analytics/
+https://matomo.org/blog/2017/04/important-performance-optimizations-load-piwik-javascript-tracker-faster/
+https://matomo.org/blog/2020/07/storing-data-on-us-cloud-servers-dont-comply-with-gdpr/
+https://matomo.org/blog/2017/10/how-to-sell-piwik-services-without-any-confusion/
+https://matomo.org/blog/2020/11/announcing-matomo-4/
+https://matomo.org/blog/2018/04/how-to-complete-your-privacy-policy-with-matomo-analytics-under-gdpr/
+https://matomo.org/blog/2016/12/users-flow-piwik-discover-popular-paths-users-take-website-app/
+https://matomo.org/blog/2016/12/grow-business-understand-conversion-funnels-funnels-piwik/
+https://matomo.org/blog/2017/05/understand-visitors-seeing-click-hover-type-scroll-replay-actions-video/
+https://matomo.org/blog/2021/01/data-privacy-day-2021-five-ways-to-embrace-privacy-into-your-business/
+https://matomo.org/blog/2020/09/increase-engagement-and-convert-customers-using-web-analytics/
+https://matomo.org/blog/2021/06/introducing-matomocamp-a-matomo-community-event/
+https://matomo.org/blog/2021/09/matomo-to-end-support-for-internet-explorer-11/
+https://matomo.org/blog/2014/10/cnil-recommends-piwik-analytics-tool-no-cookie-consent/
+https://matomo.org/blog/2014/01/independent-center-data-privacy-protection-france-cnil-recommends-piwik-compliance-data-protection-laws/
+https://matomo.org/blog/2021/09/use-data-to-develop-impactful-video-content/
+https://matomo.org/blog/2021/11/tag-manager-event-tracking/
+https://matomo.org/blog/2021/11/event-tracking-for-marketers/
+https://matomo.org/blog/2018/01/how-to-install-a-matomo-premium-feature/
+https://matomo.org/blog/2021/06/matomo-recognised-as-a-leading-global-web-analytics-solution/
+https://matomo.org/blog/2021/12/2021-year-in-review/
+https://matomo.org/blog/2020/08/risk-fines-after-google-privacy-shield-invalidation/
+https://matomo.org/blog/2018/04/gdpr-how-to-fill-in-the-information-asset-register-when-using-matomo/
+https://matomo.org/blog/2018/04/lawful-basis-for-processing-personal-data-under-gdpr-with-matomo/
+https://matomo.org/blog/2020/02/what-is-data-anonymization-in-web-analytics/
+https://matomo.org/blog/2020/04/find-a-great-google-tag-manager-alternative-in-matomo-tag-manager/
+https://matomo.org/blog/2022/01/google-analytics-gdpr-violation/
+https://matomo.org/blog/2022/01/security-bug-bounty-update/
+https://matomo.org/blog/2017/01/3-hidden-features-that-make-you-more-productive/
+https://matomo.org/blog/2022/01/google-analytics-4-vs-universal-analytics/
+https://matomo.org/blog/2018/04/handling-high-volume-traffic-and-traffic-peaks-with-matomo-just-got-easier/
+https://matomo.org/blog/2017/04/different-ways-embedding-piwik-tracking-code-faster-website-performance/
+https://matomo.org/blog/2022/05/migrate-from-google-analytics-to-matomo/
+https://matomo.org/blog/2022/05/google-analytics-4-gdpr/
+https://matomo.org/blog/2022/06/google-analytics-privacy-issues/
+https://matomo.org/blog/2018/01/january-28th-lets-celebrate-data-privacy/
+https://matomo.org/blog/2022/07/privacy-in-business/

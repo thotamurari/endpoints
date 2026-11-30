@@ -1,0 +1,169 @@
+https://eu.eufy.com/
+https://eu.eufy.com/products/account
+https://eu.eufy.com/products/orders
+https://eu.eufy.com/products/checkout
+https://eu.eufy.com/*/products/account
+https://eu.eufy.com/*/products/orders
+https://eu.eufy.com/*/products/checkout
+https://eu.eufy.com/collections/account
+https://eu.eufy.com/collections/orders
+https://eu.eufy.com/collections/checkout
+https://eu.eufy.com/*/collections/account
+https://eu.eufy.com/*/collections/orders
+https://eu.eufy.com/*/collections/checkout
+https://eu.eufy.com/pages/checkout
+https://eu.eufy.com/*/pages/checkout
+https://eu.eufy.com/blogs/*account
+https://eu.eufy.com/blogs/*orders
+https://eu.eufy.com/blogs/*checkout
+https://eu.eufy.com/*/blogs/*account
+https://eu.eufy.com/*/blogs/*orders
+https://eu.eufy.com/*/blogs/*checkout
+https://eu.eufy.com/admin
+https://eu.eufy.com/cart/
+https://eu.eufy.com/*/cart/
+https://eu.eufy.com/checkout
+https://eu.eufy.com/*/checkout
+https://eu.eufy.com/checkouts/
+https://eu.eufy.com/*/checkouts/
+https://eu.eufy.com/orders
+https://eu.eufy.com/*/orders
+https://eu.eufy.com/account/login
+https://eu.eufy.com/*/account/login
+https://eu.eufy.com/account
+https://eu.eufy.com/*/account
+https://eu.eufy.com/55511679128
+https://eu.eufy.com/cdn/wpm/*.js
+https://eu.eufy.com/services
+https://eu.eufy.com/sf_*
+https://eu.eufy.com/.well-known/shopify/monorail
+https://eu.eufy.com/cart.js
+https://eu.eufy.com/*/cart.js
+https://eu.eufy.com/recommendations/products
+https://eu.eufy.com/*/recommendations/products
+https://eu.eufy.com/collections/*sort_by*
+https://eu.eufy.com/*/collections/*sort_by*
+https://eu.eufy.com/collections/*+*
+https://eu.eufy.com/collections/*%2B*
+https://eu.eufy.com/collections/*%2b*
+https://eu.eufy.com/*/collections/*+*
+https://eu.eufy.com/*/collections/*%2B*
+https://eu.eufy.com/*/collections/*%2b*
+https://eu.eufy.com/collections/*filter*&*filter*
+https://eu.eufy.com/*/collections/*filter*&*filter*
+https://eu.eufy.com/blogs/*+*
+https://eu.eufy.com/blogs/*%2B*
+https://eu.eufy.com/blogs/*%2b*
+https://eu.eufy.com/*/blogs/*+*
+https://eu.eufy.com/*/blogs/*%2B*
+https://eu.eufy.com/*/blogs/*%2b*
+https://eu.eufy.com/*?*ls=*&ls=*
+https://eu.eufy.com/*?*ls%3*ls%3*
+https://eu.eufy.com/*?*oseid=*
+https://eu.eufy.com/*?*preview_theme_id=*
+https://eu.eufy.com/*?*preview_script_id=*
+https://eu.eufy.com/*.json
+https://eu.eufy.com/apps/pp/shopifyservices/
+https://eu.eufy.com/discount/
+https://eu.eufy.com/*?pr_prod_strat=
+https://eu.eufy.com/*?yoReviewsPage=
+https://eu.eufy.com/*?section_id=
+https://eu.eufy.com/%2A%5B%5Cu4e00-%5Cu9fa5%5D+
+https://eu.eufy.com/*.atom
+https://eu.eufy.com/*?email=
+https://eu.eufy.com/*?e=
+https://eu.eufy.com/products/
+https://eu.eufy.com/*/products/
+https://eu.eufy.com/collections/
+https://eu.eufy.com/*/collections/
+https://eu.eufy.com/pages/
+https://eu.eufy.com/*/pages/
+https://eu.eufy.com/blogs/
+https://eu.eufy.com/*/blogs/
+https://eu.eufy.com
+https://eu.eufy.com/account/login?return_url=%2Faccount
+https://eu.eufy.com/.well-known/ucp
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-AT&default_configuration_id=21823640&shop_id=55511679128
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.shop-follow-button.en.esm.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-customer-accounts-sign-up.en.esm.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/predictive-search.js?v=57209189334897115771756434620
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/cart-notification.js?v=133508293167896966491756434619
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/pubsub.js?v=158357773527763999511756434620
+
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/details-disclosure.js?v=13653116266235556501756434619
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/details-modal.js?v=25581673532751508451756434619
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-customer-accounts.en.esm.js
+https://eu.eufy.com/cart
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/compiled_assets/scripts.js?v=184325197989695213571756434633
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/localization-form.js?v=144176611646395275351756434620
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/global.js?v=152862011079830610291756434619
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/quantity-popover.js?v=987015268078116491756434620
+https://eu.eufy.com/products/1-tb-hard-drive-81
+https://eu.eufy.com/policies/subscription-policy
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/search-form.js?v=133129549252120666541756434620
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+https://eu.eufy.com/collections/appliances
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/animations.js?v=88693664871331136111756434619
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.shop-login-button.en.esm.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/constants.js?v=132983761750457495441756434619
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://eu.eufy.com/checkouts/internal/preloads.js?locale=en-AT&default_configuration_id=21823640
+[url] - [code-200] - https://eu.eufy.com/cdn/shop/t/3/assets/cart.js?v=53973376719736494311756434619
+https://eu.eufy.com/products/t8423121-80
+https://eu.eufy.com/products/t29f70a1
+https://eu.eufy.com/products/t87141a0
+https://eu.eufy.com/products/t8214111-82
+https://eu.eufy.com/policies/refund-policy
+https://eu.eufy.com/collections/all
+https://eu.eufy.com/products/t80303d1-81
+https://eu.eufy.com/policies/shipping-policy
+https://eu.eufy.com/policies/privacy-policy
+https://eu.eufy.com/products/t29c6121
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+https://eu.eufy.com/products/t8213111-81
+https://eu.eufy.com/account/register
+https://eu.eufy.com/collections/accessories-subscription-service
+https://eu.eufy.com/policies/terms-of-service
+https://eu.eufy.com/collections
+https://eu.eufy.com/collections/app-bfsales-bundle-iot
+https://eu.eufy.com/collections?page=3
+https://eu.eufy.com/collections?page=2
+https://eu.eufy.com/collections/akcesoria-do-drukarek-uv
+https://eu.eufy.com/collections/app-hot-deals
+https://eu.eufy.com/collections/app-alarm-sensors
+https://eu.eufy.com/collections/app-nvr-security
+https://eu.eufy.com/collections/app-e15-collection
+https://eu.eufy.com/collections/app-indoor-cameras
+https://eu.eufy.com/collections/app-lawn-mower-accessories-collection
+https://eu.eufy.com/collections/app-robot-vacuums
+https://eu.eufy.com/collections/app-security-accessories
+https://eu.eufy.com/collections/app-c15-collection
+https://eu.eufy.com/collections/app-smart-lights
+https://eu.eufy.com/collections/app-video-doorbells
+https://eu.eufy.com/collections/app-baby-related
+https://eu.eufy.com/collections/app-baby-related-1
+https://eu.eufy.com/collections/all-without-accessory-18-code%E4%BB%A5%E4%B8%8B
+https://eu.eufy.com/collections/app-top-picks
+https://eu.eufy.com/collections/accessory-for-floor-washing-robot
+https://eu.eufy.com/collections/all-products-except-mystery-box-giftcard
+https://eu.eufy.com/collections/app-top-clean-picks
+https://eu.eufy.com/collections/app-e18-collection
+https://eu.eufy.com/collections/app-new-drops
+https://eu.eufy.com/collections/app-security-cameras
+https://eu.eufy.com/collections/4k-poe-security-camera
+https://eu.eufy.com/collections/accessories-for-robot-lawn-mower
+https://eu.eufy.com/collections/app-lawn-mowers
+https://eu.eufy.com/collections/app-pd-early-bird
+https://eu.eufy.com/collections/app-best-seller
+https://eu.eufy.com/collections/app-top-security-picks
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/c1e3be47-legacy.C7hk7IDA.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://eu.eufy.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js

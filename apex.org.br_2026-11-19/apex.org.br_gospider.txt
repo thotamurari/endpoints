@@ -1,0 +1,53 @@
+http://www.apex.org.br/
+http://www.apex.org.br/comments/feed/
+http://www.apex.org.br?action=kirki-styles&ver=3.1.9
+http://www.apex.org.br/wp-json/
+http://www.apex.org.br/wp-json/wp/v2/pages/116
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6
+
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.js?ver=4.0.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/themes/futurio/js/customscript.js?ver=1.5.0
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.9.0
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/dialog/dialog.js?ver=4.9.0
+http://www.apex.org.br/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fwww.apex.org.br%2F&format=xml
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/swiper/swiper.min.js?ver=5.3.6
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/jquery/ui/core.js?ver=1.13.3
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.0.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/futurio-pro/js/hc-sticky.js?ver=1.0.0
+http://www.apex.org.br/xmlrpc.php?rsd
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/js/preloaded-elements-handlers.min.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/js/frontend.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+http://www.apex.org.br/feed/
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/preloaded-modules.js?ver=3.12.2
+http://www.apex.org.br
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/jquery/jquery.js?ver=3.7.1
+http://www.apex.org.br/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fwww.apex.org.br%2F
+[url] - [code-200] - http://www.apex.org.br/wp-content/themes/futurio/js/bootstrap.js?ver=3.3.7
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/preloaded-modules.min.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/themes/futurio/js/bootstrap.min.js?ver=3.3.7
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/futurio-pro/js/futurio-pro.js?ver=2.2.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/futurio-extra/js/futurio-extra.js?ver=1.8.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/share-link/share-link.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/js/preloaded-elements-handlers.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/dist/i18n.js?ver=5e580eb46a90c2b997e6
+[url] - [code-200] - http://www.apex.org.br/wp-includes/js/dist/hooks.js?ver=4d63a3d491d11ffd8ac6
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.9.1
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/lib/swiper/swiper.js?ver=5.3.6
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor/assets/js/frontend.js?ver=3.12.2
+[url] - [code-200] - http://www.apex.org.br/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.js?ver=1.0.1

@@ -1,0 +1,24 @@
+https://app.carta.com/accounts/register/$
+https://app.carta.com/launch/create-account/$
+https://app.carta.com/static/
+https://app.carta.com/apple-app-site-association$
+https://app.carta.com/.well-known/apple-app-site-association$
+https://app.carta.com/.well-known/assetlinks.json$
+https://app.carta.com/
+https://app.carta.com
+[url] - [code-200] - https://app.carta.com/static/bundles/0e1a27ff-pendo.js
+[url] - [code-200] - https://app.carta.com/static/bundles/455f7ccd-styles.js
+[url] - [code-200] - https://cdn.bizible.com/scripts/bizible.js
+[url] - [code-200] - https://app.carta.com/static/bundles/314d3862-launch-request.js
+[url] - [code-200] - https://app.carta.com/static/bundles/eff9619b-manifest.js
+[url] - [code-200] - https://app.carta.com/static/bundles/f69c558b-fep-dev-client-tools.js
+[url] - [code-200] - https://app.carta.com/static/js/app_base-135ced98b5e34791ef7b0cee5437a8595a28a81e.js
+
+[url] - [code-200] - https://app.carta.com/static/bundles/mf-stats.json
+[url] - [code-200] - https://app.carta.com/static/bundles/mf-manifest.json
+https://app.carta.com/static/bundles/text/css
+https://app.carta.com/static/bundles/
+https://app.carta.com/static/bundles/text/javascript
+[url] - [code-200] - https://app.carta.com/static/bundles/3d0e7308-34121.js
+[url] - [code-200] - https://app.carta.com/static/bundles/c34e620a-39241.js
+[url] - [code-200] - https://app.carta.com/static/bundles/b6f7a80a-61622.js

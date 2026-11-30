@@ -1,0 +1,16 @@
+https://acme.atlassian.net/
+https://acme.atlassian.net/wiki/
+https://acme.atlassian.net/sr/
+https://acme.atlassian.net/si/
+https://acme.atlassian.net/charts
+https://acme.atlassian.net/secure/ConfigureReport.jspa
+https://acme.atlassian.net/secure/ConfigureReport!default.jspa
+https://acme.atlassian.net/secure/admin/
+https://acme.atlassian.net/l/cx/
+https://acme.atlassian.net/login
+https://acme.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F84d20082-20e4-41d4-9582-0fcc32d93529%26continue%3Dhttps%253A%252F%252Facme.atlassian.net%252F&application=jira&orgId=2a919d2c-94b5-4f61-87bc-cfbbc98a3102
+https://id.atlassian.com/logout?continue=https%3A%2F%2Facme.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F84d20082-20e4-41d4-9582-0fcc32d93529%26continue%3Dhttps%253A%252F%252Facme.atlassian.net&application=jira&orgId=2a919d2c-94b5-4f61-87bc-cfbbc98a3102
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F84d20082-20e4-41d4-9582-0fcc32d93529%26continue%3Dhttps%253A%252F%252Facme.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=2a919d2c-94b5-4f61-87bc-cfbbc98a3102
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F84d20082-20e4-41d4-9582-0fcc32d93529%26continue%3Dhttps%253A%252F%252Facme.atlassian.net%252Fwiki%252F&application=confluence&orgId=2a919d2c-94b5-4f61-87bc-cfbbc98a3102

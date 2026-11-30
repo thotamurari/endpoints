@@ -1,0 +1,19 @@
+https://admin.shop-pro.jp
+[url] - [code-200] - https://admin.shop-pro.jp/common/jquery/jquery-migrate-3.6.0.min.js
+[url] - [code-200] - https://cache.img.gmo.jp/gmo/header/script.min.js
+[url] - [code-200] - https://asset.pepabo.com/pepabo-footer/pepabo-footer.js
+https://admin.shop-pro.jp/
+[url] - [code-200] - https://admin.shop-pro.jp/common/init.js?20170117
+[url] - [code-200] - https://static-admin.shop-pro.jp/common/login.js?rev=f01c4f8abf
+https://admin.shop-pro.jp/?mode=send_account
+[url] - [code-200] - https://static-admin.shop-pro.jp/common/jquery/jquery-1-patch.js?rev=f01c4f8abf
+[url] - [code-200] - https://admin.shop-pro.jp/common/jquery/jquery-ui-1.10.3.custom.min.js
+https://admin.shop-pro.jp/index.php
+[url] - [code-200] - https://admin.shop-pro.jp/common/jquery/jquery-3.7.1.min.js
+[url] - [code-200] - https://static-admin.shop-pro.jp/dist/frontends/vue-custom-elements-proxy/dist/es/main.js?rev=36c9c6a75c
+
+https://admin.shop-pro.jp/?mode=send_pass
+[url] - [code-200] - https://static-admin.shop-pro.jp/dist/frontends/vue-custom-elements-proxy/dist/umd/main-common-components.js?rev=36c9c6a75c
+https://admin.shop-pro.jp/application/x-www-form-urlencoded
+https://admin.shop-pro.jp/common/jquery/application/x-www-form-urlencoded
+[url] - [code-200] - https://static-admin.shop-pro.jp/dist/frontends/vue-custom-elements-proxy/dist/es/main-Ch-_miyY.js

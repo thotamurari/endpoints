@@ -1,0 +1,7 @@
+https://hv.enbw.com
+https://hv.enbw.com/business-service-hidden/
+https://hv.enbw.com/*.xml$
+https://hv.enbw.com/*.json$
+https://hv.enbw.com/*.stg$
+https://hv.enbw.com/*.htm$
+https://hv.enbw.com/sitemap-*.xml$

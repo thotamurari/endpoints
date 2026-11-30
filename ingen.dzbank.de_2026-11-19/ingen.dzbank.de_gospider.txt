@@ -1,0 +1,5 @@
+https://login.dzbank.de/auth/realms/EBP/protocol/openid-connect/auth?response_type=code&client_id=ingen&scope=openid%20profile%20roles&state=DbW5PQlYTX1FFYpoe7y0iivgmD1Gr-2pyopTTT2vL0c%3D&redirect_uri=https://ingen.dzbank.de/login/oauth2/code/keycloak&nonce=75TRqwDBUMNAOMKY_AJApmZS3U04AxfuqrMgNFtCHsU
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/passwordVisibility.js
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/dzEbpLogoutRemoveDefaultAccountLink.js
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/dzEbpPasswordRules.js
+[url] - [code-200] - https://login.dzbank.de/auth/resources/y52xu/login/dz-dzbank/js/dzEbpLogoutAutoConfirm.js

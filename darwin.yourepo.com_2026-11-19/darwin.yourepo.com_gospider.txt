@@ -1,0 +1,10 @@
+https://darwin.yourepo.com/
+https://darwin.yourepo.com/.well-known/
+https://darwin.yourepo.com/Release
+https://darwin.yourepo.com/cgi-bin
+https://darwin.yourepo.com/payment_endpoint
+https://darwin.yourepo.com/*.inc$
+https://darwin.yourepo.com/*.cgi
+https://darwin.yourepo.com/*.bz2$
+https://darwin.yourepo.com/*.deb$
+https://darwin.yourepo.com

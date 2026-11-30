@@ -1,0 +1,94 @@
+https://confluence.zendesk.com
+https://confluence.zendesk.com/children
+https://confluence.zendesk.com/groups
+https://confluence.zendesk.com/organizations
+https://confluence.zendesk.com/requests
+https://confluence.zendesk.com/registration
+https://confluence.zendesk.com/plans
+https://confluence.zendesk.com/accounts
+https://confluence.zendesk.com/account
+https://confluence.zendesk.com/proxy
+https://confluence.zendesk.com/rules
+https://confluence.zendesk.com/tags
+https://confluence.zendesk.com/ticket_fields
+https://confluence.zendesk.com/reports
+https://confluence.zendesk.com/search
+https://confluence.zendesk.com/slas
+https://confluence.zendesk.com/integrations
+https://confluence.zendesk.com/users
+https://confluence.zendesk.com/suspended_tickets
+https://confluence.zendesk.com/events
+https://confluence.zendesk.com/console
+https://confluence.zendesk.com/requests/*/satisfaction/
+https://confluence.zendesk.com/hc/activity
+https://confluence.zendesk.com/hc/change_language/
+https://confluence.zendesk.com/hc/communities/public/topics/*?*filter=
+https://confluence.zendesk.com/hc/communities/public/questions$
+https://confluence.zendesk.com/hc/communities/public/questions?*filter=
+https://confluence.zendesk.com/hc/communities/public/questions/unanswered
+https://confluence.zendesk.com/hc/*/signin
+https://confluence.zendesk.com/hc/requests/
+https://confluence.zendesk.com/hc/*/requests/
+https://confluence.zendesk.com/hc/*/requests/new
+https://confluence.zendesk.com/hc/*/search
+https://confluence.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://confluence.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://confluence.zendesk.com/access/normal
+https://confluence.zendesk.com/access/sso_bypass
+https://confluence.zendesk.com/access/unauthenticated
+https://confluence.zendesk.com/theming
+https://confluence.zendesk.com/knowledge
+https://confluence.zendesk.com/access/
+https://confluence.zendesk.com/auth/
+https://confluence.zendesk.com/cdn-cgi/
+https://confluence.zendesk.com/tickets
+https://login.microsoftonline.com/2d65deec-911d-4c11-915a-530364b6d548/saml2?RelayState=https%3A%2F%2Fconfluence.zendesk.com%2Freports&brand_id=16358424230161&SAMLRequest=fZFLT8MwEITv%2FRWW707iNH3ESlJFrZAiFYRa4MDNcrZqhB%2FF65TCr0cNVCoH%0Aet2dTzM7WyxORpMjeOycLSmPErqoRgVKow%2Bi7sPebuC9BwzkZLRFMSxK2nsr%0AnMQOhZUGUAQltvX9WqRRIg7eBaecplfIbUIigg%2Bds5Q0q5KeAc84h3wyBmD5%0ATEmWTdSEzSHJ2Fjm2TTjcqbUnJIGsYfGYpA2lDRN0injnPH8KZmKLBcpf6Xk%0A5XJdGiWU1BezpbPYG%2FBb8MdOwfNmXdJ9CAcUcayc3ekerILoC2wL%2BBYpZ2Kp%0AFCDG54C0GkoSQwBf3QaL%2BFr72%2B6DNNCsHp3u1CeptXYfSw8yQEmD74GSO%2BeN%0ADP83xyM%2BTLqW7QapACM7XbetB0QaVz%2Buf99Yjb4B%0A
+https://login.microsoftonline.com/2d65deec-911d-4c11-915a-530364b6d548/saml2?RelayState=https%3A%2F%2Fconfluence.zendesk.com%2Ftickets&brand_id=16358424230161&SAMLRequest=fZFLT8MwEITv%2FRWW705iU0JqNamiVkiRCkLlceDmOls1wo%2FidUrh16MGKpUD%0Ave7Op5mdnc4O1pA9BOy8KylPMjqrRlNU1uxk3cetW8F7DxjJwRqHcliUtA9O%0AeoUdSqcsoIxaPtZ3SymSTO6Cj157Q8%2BQy4RChBA77yhpFiU9AoFl61zBOi9Y%0AMb5es3EhBCuE0qy4ykEL0Bt1A5Q0iD00DqNysaQiEznjnPHJU5bL8UQK%2FkrJ%0Ay%2Bk6kWSU1CezuXfYWwiPEPadhufVsqTbGHco01R7tzE9OA3JF7gW8C3R3qZK%0Aa0BMjwFpNZQkhwChugxO03Ptb7v3ykKzePCm05%2BkNsZ%2FzAOoCCWNoQdKbn2w%0AKv7fHE%2F4MOlathmkEqzqTN22ARBpWv24%2Fn1jNfoG%0A
+https://help.confluence.com/auth/v3/signin?return_to=https%3A%2F%2Fconfluence.zendesk.com%2Fusers&role=end_user
+https://confluence.zendesk.com/agent/admin/ticket_fields
+https://confluence.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fconfluence.zendesk.com&auth_origin=16358424230161%2Cfalse%2Ctrue&brand_id=16358424230161&locale=1&return_to=https%3A%2F%2Fconfluence.zendesk.com%2F&theme=hc
+https://help.confluence.com/auth/v3/signin?brand_id=16358424230161&return_to=https%3A%2F%2Fconfluence.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://help.confluence.com/auth/v3/signin?return_to=https%3A%2F%2Fconfluence.zendesk.com%2Forganizations&role=end_user
+https://confluence.zendesk.com/hc/favicon
+https://help.confluence.com/auth/v3/signin?return_to=https%3A%2F%2Fconfluence.zendesk.com%2Fsuspended_tickets&role=end_user
+https://help.confluence.com/auth/v3/signin?return_to=https%3A%2F%2Fconfluence.zendesk.com%2Frules&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://confluence.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://help.confluence.com/auth/v3/signin?return_to=https%3A%2F%2Fconfluence.zendesk.com%2Ftags&role=end_user
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://confluence.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://login.microsoftonline.com/2d65deec-911d-4c11-915a-530364b6d548/saml2?RelayState=https%3A%2F%2Fconfluence.zendesk.com&brand_id=16358424230161&SAMLRequest=fZFLT8MwEITv%2FRWW786LkDZWkipqhRSpINQCB26us1Ej%2FChepxR%2BPWqgUjnQ%0A6%2B58mtnZYn7UihzAYW9NSeMgovNqUqDQas%2Frwe%2FMGt4HQE%2BOWhnk46KkgzPc%0ACuyRG6EBuZd8U9%2BveBJEfO%2Bst9IqeoFcJwQiON9bQ0mzLOkJcCyfZtNWpFMm%0A4q1gaZZv2SzLJctFJyTcZil0M0oaxAEag14YX9IkSjIWxyzOn6KMpzm%2FSV4p%0AeTlflwQRJfXZbGENDhrcBtyhl%2FC8XpV05%2F0eeRhKazo1gJEQfIFpAd8CaXUo%0ApATE8BSQVmNJfAzgqutgEV5qf9t9EBqa5aNVvfwktVL2Y%2BFAeCipdwNQcmed%0AFv7%2F5uIgHid9y7pRykGLXtVt6wCRhtWP6983VpNv%0A
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://confluence.zendesk.com/tsv
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+https://confluence.zendesk.com/_error
+[url] - [code-200] - https://help.confluence.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://confluence.zendesk.com/password/reset
+https://confluence.zendesk.com/mfa/manage
+https://confluence.zendesk.com/signin
+https://confluence.zendesk.com/auth/v3/_next/
+https://confluence.zendesk.com/register
+https://confluence.zendesk.com/access/token
+https://confluence.zendesk.com/password/set
+https://confluence.zendesk.com/application/json

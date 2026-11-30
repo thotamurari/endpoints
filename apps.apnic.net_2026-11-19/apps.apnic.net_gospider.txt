@@ -1,0 +1,5 @@
+https://apps.apnic.net
+https://apps.apnic.net/*?tenant=
+https://apps.apnic.net/*?upn=
+https://apps.apnic.net/*&tenant=
+https://apps.apnic.net/*&upn=

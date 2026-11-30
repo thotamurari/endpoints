@@ -1,0 +1,10 @@
+https://acs.yourepo.com/
+https://acs.yourepo.com/.well-known/
+https://acs.yourepo.com/Release
+https://acs.yourepo.com/cgi-bin
+https://acs.yourepo.com/payment_endpoint
+https://acs.yourepo.com/*.inc$
+https://acs.yourepo.com/*.cgi
+https://acs.yourepo.com/*.bz2$
+https://acs.yourepo.com/*.deb$
+https://acs.yourepo.com

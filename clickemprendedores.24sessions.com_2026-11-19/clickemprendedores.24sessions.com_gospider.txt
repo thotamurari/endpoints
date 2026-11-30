@@ -1,0 +1,44 @@
+https://clickemprendedores.24sessions.com/
+https://clickemprendedores.24sessions.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-saas-config
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://clickemprendedores.24sessions.com/app/login?state=init
+[url] - [code-200] - https://clickemprendedores.24sessions.com/compiled/js/browsers-supported.js?v=v1.109.1
+
+[url] - [code-200] - https://clickemprendedores.24sessions.com/compiled/js/join.js?v=v1.109.1
+[url] - [code-200] - https://clickemprendedores.24sessions.com/bundles/bazingajstranslation/js/translator.min.js?v=v1.109.1
+https://clickemprendedores.24sessions.com/unsupported
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeiOM4UAAAAAJVEqg-GmAa-58zT5mcxAsxA-Ivk
+[url] - [code-200] - https://clickemprendedores.24sessions.com/compiled/js/auth-login.js?v=v1.109.1
+[url] - [code-200] - https://clickemprendedores.24sessions.com/compiled/js/main.js?v=v1.109.1
+[aws-s3] - //s3-eu-west-1.amazonaws.com/24s-public
+https://clickemprendedores.24sessions.com/instance/meetings/recordings/audio/
+https://clickemprendedores.24sessions.com/relationships/notifications/emails/templates/
+https://clickemprendedores.24sessions.com/api/v1/
+https://clickemprendedores.24sessions.com/compiled/js/instance/meetings/recordings/audio/
+https://clickemprendedores.24sessions.com/instance/meetings/
+https://clickemprendedores.24sessions.com/compiled/js/instance/meetings/
+https://clickemprendedores.24sessions.com/compiled/js/instance/users/
+https://clickemprendedores.24sessions.com/instance/meeting-types/
+https://clickemprendedores.24sessions.com/compiled/js/instance/meetings/meeting-progress/
+https://clickemprendedores.24sessions.com/instance/meetings/meeting-progress/
+https://clickemprendedores.24sessions.com/instance/users/roles/
+https://clickemprendedores.24sessions.com/compiled/js/instance/goal-trackers/
+https://clickemprendedores.24sessions.com/relationships/roles/
+https://clickemprendedores.24sessions.com/compiled/js/instance/users/roles/
+https://clickemprendedores.24sessions.com/instance/notifications/emails/templates/
+https://clickemprendedores.24sessions.com/compiled/js/instance/notifications/emails/templates/
+https://clickemprendedores.24sessions.com/instance/meetings/recordings/video/
+https://clickemprendedores.24sessions.com/compiled/js/instance/meeting-types/
+https://clickemprendedores.24sessions.com/compiled/js/instance/meetings/recordings/video/
+https://clickemprendedores.24sessions.com/compiled/js/instance/users/groups/
+https://clickemprendedores.24sessions.com/instance/users/groups/
+https://clickemprendedores.24sessions.com/instance/users/
+https://clickemprendedores.24sessions.com/instance/storage/disclaimer/
+https://clickemprendedores.24sessions.com/instance/meetings/detailed/
+https://clickemprendedores.24sessions.com/app/addons/saml/api/
+https://clickemprendedores.24sessions.com/instance/goal-trackers/
+https://clickemprendedores.24sessions.com/compiled/js/instance/meetings/detailed/
+https://clickemprendedores.24sessions.com/compiled/js/instance/users/license-types/
+https://clickemprendedores.24sessions.com/compiled/js/instance/storage/disclaimer/
+https://clickemprendedores.24sessions.com/instance/users/license-types/

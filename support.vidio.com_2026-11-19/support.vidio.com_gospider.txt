@@ -1,0 +1,16 @@
+https://support.vidio.com/
+https://support.vidio.com/support/search
+https://support.vidio.com/support/tickets/
+https://support.vidio.com/support/login
+https://support.vidio.com/support/login-verification
+https://support.vidio.com/login/normal/
+https://support.vidio.com/helpdesk/attachments
+https://support.vidio.com/helpdesk/
+https://support.vidio.com/public/tickets/
+https://support.vidio.com/*/hit$
+https://support.vidio.com/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://vidio.freshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fvidio.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsupport.vidio.com
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/lang/id-35a8ec55015439f0c1721fcf87ca11a344d088aa28c834bf123e91ef659b64a7.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js

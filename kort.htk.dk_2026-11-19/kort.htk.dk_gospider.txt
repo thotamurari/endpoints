@@ -1,0 +1,26 @@
+https://kort.htk.dk/
+https://kort.htk.dk
+[url] - [code-200] - https://kort.htk.dk/js/standard/browserdetect.js?ver=4.7.0-hf15wfs22024_1
+
+https://kort.htk.dk/modules/mobile
+https://kort.htk.dk/spatialmap
+[url] - [code-200] - https://kort.htk.dk/js/standard/spatialmap.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/jquery/plugin/touch-punch-0.2.3/jquery.ui.touch-punch.min.js
+[url] - [code-200] - https://kort.htk.dk/js/standard/cookies.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/gui/colordialog.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/gui/panel.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/lib/requirejs/2.3.3/require.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/jquery/plugin/jquery-ui-timepicker-addon-1.5.2/jquery-ui-timepicker-addon.min.js
+[url] - [code-200] - https://kort.htk.dk/js/standard/gui/button.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/colorpicker-farbtastic/farbtastic.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/dynamiclayer.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/gui/skin.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/lib/jquery-ui/1.12.1/jquery-ui.js
+[url] - [code-200] - https://kort.htk.dk/js/standard/scroll.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/jquery/plugin/jquery-ui-timepicker-addon-1.5.2/jquery-ui-timepicker-addon.js
+[url] - [code-200] - https://kort.htk.dk/js/standard/lib/jquery-ui/1.12.1/jquery-ui.min.js
+[url] - [code-200] - https://kort.htk.dk/js/standard/migrate.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/clientapi/portal/1.1.x/portal.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/cbkort-legacy.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/js/standard/lib/requirejs/2.3.3/require.min.js?ver=4.7.0-hf15wfs22024_1
+[url] - [code-200] - https://kort.htk.dk/clientapi/minimap2/2.14.x/minimap.js?ver=4.7.0-hf15wfs22024_1

@@ -1,0 +1,110 @@
+https://code.bitsoffreedom.nl/
+https://code.bitsoffreedom.nl/autocomplete/users
+https://code.bitsoffreedom.nl/autocomplete/projects
+https://code.bitsoffreedom.nl/search
+https://code.bitsoffreedom.nl/admin
+https://code.bitsoffreedom.nl/profile
+https://code.bitsoffreedom.nl/dashboard
+https://code.bitsoffreedom.nl/users
+https://code.bitsoffreedom.nl/api/v*
+https://code.bitsoffreedom.nl/help
+https://code.bitsoffreedom.nl/s/
+https://code.bitsoffreedom.nl/-/profile
+https://code.bitsoffreedom.nl/-/profile/
+https://code.bitsoffreedom.nl/-/user_settings/
+https://code.bitsoffreedom.nl/-/ide/
+https://code.bitsoffreedom.nl/-/experiment
+https://code.bitsoffreedom.nl/users/sign_in
+https://code.bitsoffreedom.nl/users/sign_up
+https://code.bitsoffreedom.nl/users/*/snippets
+https://code.bitsoffreedom.nl/*/new
+https://code.bitsoffreedom.nl/*/edit
+https://code.bitsoffreedom.nl/*/raw
+https://code.bitsoffreedom.nl/*/realtime_changes
+https://code.bitsoffreedom.nl/groups/*/-/analytics
+https://code.bitsoffreedom.nl/groups/*/-/analytics/
+https://code.bitsoffreedom.nl/groups/*/-/insights/
+https://code.bitsoffreedom.nl/groups/*/-/issues_analytics
+https://code.bitsoffreedom.nl/groups/*/-/contribution_analytics
+https://code.bitsoffreedom.nl/groups/*/-/group_members
+https://code.bitsoffreedom.nl/groups/*/-/saml/
+https://code.bitsoffreedom.nl/groups/*/-/saml_group_links
+https://code.bitsoffreedom.nl/groups/*/-/settings/
+https://code.bitsoffreedom.nl/groups/*/-/billings
+https://code.bitsoffreedom.nl/groups/*/-/hooks
+https://code.bitsoffreedom.nl/groups/*/-/projects
+https://code.bitsoffreedom.nl/*/*.git$
+https://code.bitsoffreedom.nl/*/*.git/*
+https://code.bitsoffreedom.nl/*/archive/
+https://code.bitsoffreedom.nl/*/repository/archive*
+https://code.bitsoffreedom.nl/*/activity
+https://code.bitsoffreedom.nl/*/-/project_members
+https://code.bitsoffreedom.nl/*/-/blame/
+https://code.bitsoffreedom.nl/*/-/branches
+https://code.bitsoffreedom.nl/*/-/commits/
+https://code.bitsoffreedom.nl/*/-/commit
+https://code.bitsoffreedom.nl/*/commit/*.patch
+https://code.bitsoffreedom.nl/*/commit/*.diff
+https://code.bitsoffreedom.nl/*/-/compare/
+https://code.bitsoffreedom.nl/*/-/network/
+https://code.bitsoffreedom.nl/*/path_locks
+https://code.bitsoffreedom.nl/*/merge_requests/*.patch
+https://code.bitsoffreedom.nl/*/merge_requests/*.diff
+https://code.bitsoffreedom.nl/*/merge_requests/*/diffs
+https://code.bitsoffreedom.nl/*/services
+https://code.bitsoffreedom.nl/*/uploads/
+https://code.bitsoffreedom.nl/*/-/import
+https://code.bitsoffreedom.nl/*/-/requirements_management/
+https://code.bitsoffreedom.nl/*/-/pipelines
+https://code.bitsoffreedom.nl/*/-/pipeline_schedules
+https://code.bitsoffreedom.nl/*/-/jobs
+https://code.bitsoffreedom.nl/*/-/ci/
+https://code.bitsoffreedom.nl/*/-/quality/
+https://code.bitsoffreedom.nl/*/-/licenses
+https://code.bitsoffreedom.nl/*/-/security/
+https://code.bitsoffreedom.nl/*/-/dependencies
+https://code.bitsoffreedom.nl/*/-/audit_events
+https://code.bitsoffreedom.nl/*/-/on_demand_scans
+https://code.bitsoffreedom.nl/*/-/feature_flags
+https://code.bitsoffreedom.nl/*/-/ml/
+https://code.bitsoffreedom.nl/*/-/environments
+https://code.bitsoffreedom.nl/*/-/clusters
+https://code.bitsoffreedom.nl/*/-/terraform
+https://code.bitsoffreedom.nl/*/-/terraform_module_registry
+https://code.bitsoffreedom.nl/*/-/*/configuration
+https://code.bitsoffreedom.nl/*/-/error_tracking
+https://code.bitsoffreedom.nl/*/-/metrics
+https://code.bitsoffreedom.nl/*/-/alert_management
+https://code.bitsoffreedom.nl/*/-/incidents
+https://code.bitsoffreedom.nl/*/-/oncall_schedules
+https://code.bitsoffreedom.nl/*/-/escalation_policies
+https://code.bitsoffreedom.nl/*/-/*/service_desk
+https://code.bitsoffreedom.nl/*/-/analytics
+https://code.bitsoffreedom.nl/*/-/analytics/
+https://code.bitsoffreedom.nl/*/-/value_stream_analytics
+https://code.bitsoffreedom.nl/*/-/graphs/
+https://code.bitsoffreedom.nl/*/insights/
+https://code.bitsoffreedom.nl/*/-/pipelines/
+https://code.bitsoffreedom.nl/*/-/settings/
+https://code.bitsoffreedom.nl/*/-/hooks
+https://code.bitsoffreedom.nl/*/-/usage_quotas
+https://code.bitsoffreedom.nl/shared
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/97619091.5a8da893.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/pages.groups.show.26fcb281.chunk.js
+https://code.bitsoffreedom.nl/-/manifest.json
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/runtime.ea79027a.bundle.js
+https://code.bitsoffreedom.nl/shared.atom
+https://code.bitsoffreedom.nl/search/opensearch.xml
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--b635524d.b3338b4b.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-b344e337.050faeee.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.groups.index-pages.admin.groups.index.vue3-pages.admin.projects.index-pages.admi-81046c2c.cbf32916.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.groups.index-pages.admin.groups.index.vue3-pages.dashboard.groups.index-pages.da-da3a0313.62b620ad.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-f8003152.f196957a.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/8632254b.bbb48efe.chunk.js
+[url] - [code-200] - https://code.bitsoffreedom.nl/assets/webpack/0dcf7166.fee24f6c.chunk.js

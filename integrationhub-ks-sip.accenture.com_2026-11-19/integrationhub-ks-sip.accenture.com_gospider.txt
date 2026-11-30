@@ -1,0 +1,83 @@
+https://integrationhub-ks-sip.accenture.com/
+https://integrationhub-ks-sip.accenture.com
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/main.js
+
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/@azure_msal-browser.js?v=055e9fbf
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/configureStore.js
+https://integrationhub-ks-sip.accenture.com/i18n
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/@azure_msal-react.js?v=8c4f89be
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/msalConfig.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/reapop.js?v=cbb4017c
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/react-dom_client.js?v=25c58daf
+https://integrationhub-ks-sip.accenture.com/src/containers/App
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/App/index.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/intl_locale-data_jsonp_en__js.js?v=aebe118e
+https://integrationhub-ks-sip.accenture.com/containers/App
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/utils/history.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/react-redux.js?v=e542269c
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/react_jsx-runtime.js?v=27ac9528
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/react.js?v=27ac9528
+https://integrationhub-ks-sip.accenture.com/src/i18n
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/intl.js?v=7861f97a
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/react-intl.js?v=77a03c59
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-AHTXG5XU.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-MQGQPRSX.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/react-router-dom.js?v=5eed9de6
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-IKKZGLYB.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-ZKK54X6N.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/react-dom/client.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-AS2TLWUA.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/rootReducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/rootSaga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/redux-saga.js?v=0c50a33d
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/history.js?v=dca80db6
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/@reduxjs_toolkit.js?v=dca93711
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-AQPNE6L5.js?v=03d11fab
+https://integrationhub-ks-sip.accenture.com/M/d/yy
+https://integrationhub-ks-sip.accenture.com/callback
+https://integrationhub-ks-sip.accenture.com/M/d/y
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/MDM/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ClientServicesClient/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/NewTaxonomy/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/Dashboard/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ClientManagement/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/MDM/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/UserManagement/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/LogDetails/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ConnectorsManagement/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/redux-saga_effects.js?v=060a1fac
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/Login/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/Flowlog/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/DataConfigurations/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/E-forms/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/DataConfigurations/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/E-forms/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/Flowlog/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-4XYZOU6E.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ViewHistory/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/Dashboard/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-H5OMQZK5.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/LogDetails/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/CommonDataStore/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/Login/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-OPJB3NMC.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/UserManagement/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/CommonTaxonomy/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/CommonTaxonomy/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ClientManagement/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-JFT4KCPK.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ClientServicesClient/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/NewFlow/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ConnectorsManagement/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-UV4CDVXE.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/CommonDataStore/reducer.js
+https://integrationhub-ks-sip.accenture.com/reapop/dismissNotification
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-7DGPSZAC.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/ViewHistory/saga.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-O7HCELF6.js?v=03d11fab
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/NewFlow/reducer.js
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-4FNGUSW5.js?v=03d11fab
+https://integrationhub-ks-sip.accenture.com/pure/memoized
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/node_modules/.vite/deps/chunk-Y45ZMLPH.js?v=03d11fab
+https://integrationhub-ks-sip.accenture.com/reapop/upsertNotification
+[url] - [code-200] - https://integrationhub-ks-sip.accenture.com/src/containers/NewTaxonomy/reducer.js

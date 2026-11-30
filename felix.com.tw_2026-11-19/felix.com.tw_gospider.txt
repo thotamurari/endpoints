@@ -1,0 +1,36 @@
+https://felix.com.tw/contact
+https://felix.com.tw/about
+https://felix.com.tw/all-products
+https://felix.com.tw/shop-by-category
+https://felix.com.tw/blog/general/welcome
+https://felix.com.tw/blog/general
+https://felix.com.tw
+[url] - [code-200] - https://felix.com.tw/assets/js/erpnext-web.min.js?ver=1764049908.0
+https://felix.com.tw/
+[url] - [code-200] - https://felix.com.tw/assets/js/bootstrap-4-web.min.js
+
+[url] - [code-200] - https://felix.com.tw/website_script.js?ver=1764049908.0
+[url] - [code-200] - https://felix.com.tw/assets/frappe/js/lib/jquery/jquery.min.js
+[url] - [code-200] - https://felix.com.tw/assets/js/frappe-web.min.js?ver=1764049908.0
+https://felix.com.tw/cart
+https://felix.com.tw/login
+https://felix.com.tw/wishlist
+[url] - [code-200] - https://felix.com.tw/shop-by-category/index.js
+https://felix.com.tw/all-products?field_filters=
+https://felix.com.tw/blog?blogger=admin
+[url] - [code-200] - https://felix.com.tw/assets/js/erpnext-web.min.js?ver={{ build_version }}
+https://felix.com.tw/blog
+[url] - [code-200] - https://felix.com.tw/assets/js/frappe-web.min.js?ver={{ build_version }}
+https://felix.com.tw/login?redirect-to=blog/general/welcome
+[url] - [code-200] - https://felix.com.tw/assets/js/dialog.min.js
+https://felix.com.tw/quotations
+[url] - [code-200] - https://felix.com.tw/assets/js/frappe-web.min.js
+[url] - [code-200] - https://felix.com.tw/assets/js/control.min.js
+https://felix.com.tw/app/
+[url] - [code-200] - https://apis.google.com/js/api.js
+https://felix.com.tw/api/method/frappe.utils.print_format.report_to_pdf
+https://felix.com.tw/printview?doctype=
+https://felix.com.tw/api/method/upload_file
+https://felix.com.tw/api/method/upload_file%5C
+https://felix.com.tw/api/method/frappe.utils.print_format.download_pdf?doctype=None&name=printview&key={{ key }}
+https://felix.com.tw/report/

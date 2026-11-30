@@ -1,0 +1,18 @@
+https://gateway.threema.ch/en/login
+https://gateway.threema.ch/en/terms-of-service
+https://gateway.threema.ch/de/login
+https://gateway.threema.ch/en/signup
+https://gateway.threema.ch/en/forgot-password
+https://gateway.threema.ch/en/contact
+[url] - [code-200] - https://gateway.threema.ch/cache/gateway_public.js?v=96ab934daffe9d63
+https://gateway.threema.ch/en/privacy
+https://gateway.threema.ch/de/signup
+https://gateway.threema.ch/de/forgot-password
+https://gateway.threema.ch/de/datenschutz
+https://gateway.threema.ch/de/contact
+https://gateway.threema.ch/de/nutzungsbedingungen
+https://gateway.threema.ch/en/privacy-policy
+[url] - [code-200] - https://hcaptcha-gateway.threema.ch/1/api.js?endpoint=https%3A%2F%2Fhcaptcha-gateway.threema.ch&assethost=https%3A%2F%2Fhcaptcha-assets.threema.ch&imghost=https%3A%2F%2Fhcaptcha-imgs.threema.ch&reportapi=https%3A%2F%2Fhcaptcha-report.threema.ch&hl=en&tplinks=off&sentry=false
+[url] - [code-200] - https://gateway.threema.ch/cache/gateway.js?v=96ab934daffe9d63
+[url] - [code-200] - https://hcaptcha-gateway.threema.ch/1/api.js?endpoint=https%3A%2F%2Fhcaptcha-gateway.threema.ch&assethost=https%3A%2F%2Fhcaptcha-assets.threema.ch&imghost=https%3A%2F%2Fhcaptcha-imgs.threema.ch&reportapi=https%3A%2F%2Fhcaptcha-report.threema.ch&hl=de&tplinks=off&sentry=false
+https://gateway.threema.ch/de/datenschutzerklaerung

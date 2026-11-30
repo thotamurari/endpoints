@@ -1,0 +1,71 @@
+https://www.blocket.se/map?*
+https://www.blocket.se/map/*
+https://www.blocket.se/profile*
+https://www.blocket.se/contact*
+https://www.blocket.se/report*
+https://www.blocket.se/globalsearchlander*
+https://www.blocket.se/favorite-frontend-api/*
+https://www.blocket.se/report/item/
+https://www.blocket.se/*?sort=
+https://www.blocket.se/*&sort=
+https://www.blocket.se/my-page
+https://www.blocket.se/privacy$
+https://www.blocket.se/backoffice
+https://www.blocket.se/notifications$
+https://www.blocket.se/create-item
+https://www.blocket.se/my-items
+https://www.blocket.se/my-reviews
+https://www.blocket.se/saved-searches
+https://www.blocket.se/favorites
+https://www.blocket.se/messages
+https://www.blocket.se/recommerce/buy/new
+https://www.blocket.se/recommerce/transactions
+https://www.blocket.se/mobility/
+https://www.blocket.se
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Freport%2Fitem%2F
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Frecommerce%2Fbuy%2Fnew
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fmy-reviews
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Frecommerce%2Ftransactions
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fsaved-searches
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fmy-page
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Ffavorites
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fmy-items
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fmessages
+[url] - [code-200] - https://www.blocket.se/auth/bundle/login-redirect-identity-sdk/main.js?cachebuster=27
+[url] - [code-200] - https://static.finncdn.no/_c/cookie-whitelist/v1.0.22/clean.min.js
+[url] - [code-200] - https://log.medietall.no/analytics.js
+[url] - [code-200] - https://static.finncdn.no/_c/polyfill/v2.0.0/polyfills.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.min.js
+[url] - [code-200] - https://cdn.trackjs.com/agent/v3/latest/t.js
+
+[url] - [code-200] - https://assets.finn.no/pkg/topbar/1.0.437/header.js
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.min.js
+https://www.blocket.se/manifest.json
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.js
+https://www.blocket.se/auth/login
+[url] - [code-200] - https://www.blocket.se/sourcepoint/anonymous.js
+[url] - [code-200] - https://assets.blocket.se/pkg/@warp-ds/elements/~2/index.js
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fnotifications
+https://www.blocket.se/for-foretag
+[url] - [code-200] - https://assets.blocket.se/pkg/broadcast-podlet/1.0.62/main.js
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fwww.blocket.se%2Fcreate-item%2Fstart
+[url] - [code-200] - https://assets.blocket.se/pkg/map-podlet/1.0.848/index.js
+https://www.blocket.se/preference-sync
+[url] - [code-200] - https://static.pro.cmp.m10s.io/dist/index.js
+[url] - [code-200] - https://static.pro.cmp.m10s.io/dist/retrieve.js
+[url] - [code-200] - https://assets.blocket.se/pkg/footer/1.1.181/footer.js
+https://www.blocket.se/inspiration
+https://www.blocket.se/blocket-boost/landing
+https://www.blocket.se/om/villkor/annonseringsregler
+https://www.blocket.se/om/villkor
+https://www.blocket.se/om/vend
+https://www.blocket.se/for-foretag/displayannonsering
+https://www.blocket.se/for-foretag/torget
+https://www.blocket.se/for-foretag/fordon
+[url] - [code-200] - https://assets.blocket.se/pkg/cms-b2b-layout-server/1.0.281/client-root.js
+https://www.blocket.se/om
+https://www.blocket.se/om/sakerhet
+https://www.blocket.se/villkor/villkor-for-foretag
+https://www.blocket.se/villkor/villkor-privat/anvandarvillkor
+https://www.blocket.se/villkor/villkor-privat/fraktvillkor

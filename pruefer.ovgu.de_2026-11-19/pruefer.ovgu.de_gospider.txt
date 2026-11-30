@@ -1,0 +1,19 @@
+https://pruefer.ovgu.de
+https://pruefer.ovgu.de/qisserver/rds?state=user&type=0
+https://pruefer.ovgu.de/qisserver/rds?state=user&type=0&topitem=
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub//js/availability.js
+
+https://pruefer.ovgu.de/qisserver/rds?state=verpublish&status=init&vmfile=no&moduleCall=privacy&publishConfFile=privacy&publishSubDir=privacy
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/resources/bower_components/jquery/dist/jquery.min.js
+https://pruefer.ovgu.de/qisserver/rds?state=user&type=0&noDBAction=y&init=y
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub/js/qrCode.js
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub/js/lsfpageobserver_functions.js
+https://pruefer.ovgu.de/qisserver/rds?state=template&template=accessibilityStatement
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub/js/lsfpageobserver.js
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub/js/lsfpageobserver_language_init.js
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub/js/cursor_UMD.js
+[url] - [code-200] - https://pruefer.ovgu.de/qisserver/pub/js/qis-00000001.js
+https://pruefer.ovgu.de/qisserver/rds?state=user&type=0&topitem=&breadCrumbSource=&topitem=functions
+https://pruefer.ovgu.de/qisserver/rds?state=wlogin&login=in&breadCrumbSource=
+https://pruefer.ovgu.de/qisserver/rds?state=user&type=0&topitem=&breadCrumbSource=portal&topitem=functions
+https://pruefer.ovgu.de/qisserver/rds?state=wlogin&login=in&breadCrumbSource=portal

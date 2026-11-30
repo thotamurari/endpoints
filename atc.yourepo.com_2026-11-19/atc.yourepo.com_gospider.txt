@@ -1,0 +1,10 @@
+https://atc.yourepo.com
+https://atc.yourepo.com/
+https://atc.yourepo.com/.well-known/
+https://atc.yourepo.com/Release
+https://atc.yourepo.com/cgi-bin
+https://atc.yourepo.com/payment_endpoint
+https://atc.yourepo.com/*.inc$
+https://atc.yourepo.com/*.cgi
+https://atc.yourepo.com/*.bz2$
+https://atc.yourepo.com/*.deb$

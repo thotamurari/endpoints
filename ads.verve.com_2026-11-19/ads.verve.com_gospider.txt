@@ -1,0 +1,8 @@
+https://ads.verve.com
+https://ads.verve.com/%7B%7BverveApp.services.adm%7D%7D/admin
+https://ads.verve.com/%7B%7Bproduct.url%7D%7D
+https://ads.verve.com/
+https://ads.verve.com/%7B%7Bapp.services.accountUrl%7D%7D
+[url] - [code-200] - https://ads.verve.com/app.js?bust=1627571617455
+[url] - [code-200] - https://ads.verve.com/assets/vendor.js?bust=1627571617455
+[url] - [code-200] - https://ads.verve.com/assets/adm_inferno.js?bust=1627571617455

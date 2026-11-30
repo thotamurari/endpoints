@@ -1,0 +1,87 @@
+https://butler.zendesk.com/children
+https://butler.zendesk.com/groups
+https://butler.zendesk.com/organizations
+https://butler.zendesk.com/requests
+https://butler.zendesk.com/registration
+https://butler.zendesk.com/plans
+https://butler.zendesk.com/accounts
+https://butler.zendesk.com/account
+https://butler.zendesk.com/proxy
+https://butler.zendesk.com/rules
+https://butler.zendesk.com/tags
+https://butler.zendesk.com/ticket_fields
+https://butler.zendesk.com/reports
+https://butler.zendesk.com/search
+https://butler.zendesk.com/slas
+https://butler.zendesk.com/integrations
+https://butler.zendesk.com/users
+https://butler.zendesk.com/suspended_tickets
+https://butler.zendesk.com/events
+https://butler.zendesk.com/console
+https://butler.zendesk.com/requests/*/satisfaction/
+https://butler.zendesk.com/hc/activity
+https://butler.zendesk.com/hc/change_language/
+https://butler.zendesk.com/hc/communities/public/topics/*?*filter=
+https://butler.zendesk.com/hc/communities/public/questions$
+https://butler.zendesk.com/hc/communities/public/questions?*filter=
+https://butler.zendesk.com/hc/communities/public/questions/unanswered
+https://butler.zendesk.com/hc/*/signin
+https://butler.zendesk.com/hc/requests/
+https://butler.zendesk.com/hc/*/requests/
+https://butler.zendesk.com/hc/*/requests/new
+https://butler.zendesk.com/hc/*/search
+https://butler.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://butler.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://butler.zendesk.com/access/normal
+https://butler.zendesk.com/access/sso_bypass
+https://butler.zendesk.com/access/unauthenticated
+https://butler.zendesk.com/theming
+https://butler.zendesk.com/knowledge
+https://butler.zendesk.com/access/
+https://butler.zendesk.com/auth/
+https://butler.zendesk.com/cdn-cgi/
+https://butler.zendesk.com/tickets
+https://butler.zendesk.com
+https://butler.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgerberinformatik.zendesk.com&auth_origin=485719%2Cfalse%2Ctrue&brand_id=485719&locale=8&return_to=https%3A%2F%2Fbutler.zendesk.com%2F&theme=hc
+https://butler.zendesk.com/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/auth/4c5ed517b4440c31232f791bf88ce05cefa76719/v2/host-without-iframe.js
+https://butler.zendesk.com/hc/favicon
+https://butler.zendesk.com/hc
+https://butler.zendesk.com/auth/v3/signin?role=end_user
+https://butler.zendesk.com/auth/v3/signin?brand_id=485719&return_to=https%3A%2F%2Fbutler.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://gerberinformatik.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbutler.zendesk.com%2Forganizations&role=end_user
+https://gerberinformatik.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbutler.zendesk.com%2Fsuspended_tickets&role=end_user
+https://gerberinformatik.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbutler.zendesk.com%2Frules&role=end_user
+https://gerberinformatik.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbutler.zendesk.com%2Ftags&role=end_user
+https://gerberinformatik.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Fbutler.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://butler.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://butler.zendesk.com/_error
+https://butler.zendesk.com/password/forgot
+https://butler.zendesk.com/mfa
+https://butler.zendesk.com/auth/v3/_next/
+https://butler.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://butler.zendesk.com/mfa/setup
+https://butler.zendesk.com/mfa/required
+https://butler.zendesk.com/_app
+https://butler.zendesk.com/mfa/manage
+https://butler.zendesk.com/error
+https://butler.zendesk.com/password/reset
+https://butler.zendesk.com/application/json
+https://butler.zendesk.com/password/set
+https://butler.zendesk.com/sso_bypass
+https://butler.zendesk.com/register
+https://butler.zendesk.com/signin
+https://butler.zendesk.com/tsv
+https://butler.zendesk.com/static/chunks/
+https://butler.zendesk.com/access/token

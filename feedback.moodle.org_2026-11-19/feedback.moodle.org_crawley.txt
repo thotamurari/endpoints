@@ -1,0 +1,69 @@
+https://feedback.moodle.org/tmp/assets/79e0d890/noto.css
+https://feedback.moodle.org/tmp/assets/a6a45051/css/font-awesome.min.css
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.css
+https://feedback.moodle.org/tmp/assets/e50a8b0b/survey.css
+https://feedback.moodle.org/tmp/assets/1a6e213c/build/embeddables.min.css
+https://feedback.moodle.org/tmp/assets/ff77cca7/template-core.css
+https://feedback.moodle.org/tmp/assets/ff77cca7/awesome-bootstrap-checkbox/awesome-bootstrap-checkbox.css
+https://feedback.moodle.org/tmp/assets/cbd0b9cd/css/bootstrap_5.min.css
+https://feedback.moodle.org/tmp/assets/41ec9a82/css/base.css
+https://feedback.moodle.org/tmp/assets/41ec9a82/css/theme.css
+https://feedback.moodle.org/tmp/assets/41ec9a82/css/noTablesOnMobile.css
+https://feedback.moodle.org/tmp/assets/41ec9a82/css/survey-list.css
+https://feedback.moodle.org/tmp/assets/13979df9/css/custom.css
+https://feedback.moodle.org/tmp/assets/2d8bf88a/jquery.min.js
+https://feedback.moodle.org/tmp/assets/3e71631d/jquery-migrate.min.js
+https://feedback.moodle.org/tmp/assets/a6d6db94/moment-with-locales.min.js
+https://feedback.moodle.org/tmp/assets/d92abf12/em_javascript.js
+https://feedback.moodle.org/tmp/assets/26c36289/build/lslog.js
+https://feedback.moodle.org/tmp/assets/7f50b24a/pjax.js
+https://feedback.moodle.org/tmp/assets/e50a8b0b/survey.js
+https://feedback.moodle.org/tmp/assets/ff77cca7/template-core.js
+https://feedback.moodle.org/tmp/assets/cbd0b9cd/js/bootstrap_5.min.js
+https://feedback.moodle.org/tmp/assets/41ec9a82/scripts/theme.js
+https://feedback.moodle.org/tmp/assets/41ec9a82/scripts/ajaxify.js
+https://feedback.moodle.org/tmp/assets/41ec9a82/scripts/custom.js
+https://feedback.moodle.org/tmp/assets/19856776/nojs.js
+https://feedback.moodle.org/tmp/assets/bac88f81/favicon.ico
+https://feedback.moodle.org/tmp/assets/3b323de5/decimal.js
+https://feedback.moodle.org/tmp/assets/ab2a6283/decimalcustom.js
+https://feedback.moodle.org/tmp/assets/28cecf5a/moodle_logo_TM_small.png
+https://feedback.moodle.org/tmp/assets/9e98f833/survey_list_header.png
+https://www.limesurvey.org/
+https://feedback.moodle.org/tmp/assets/9e98f833/poweredby.png
+https://feedback.moodle.org/tmp/assets/1a6e213c/build/embeddables.min.js
+https//connect.facebook.net/${locale}/sdk.js
+https//graph.facebook.com/${version}/oembed_${type}
+https://feedback.moodle.org/
+https://feedback.moodle.org/tmp/assets/a6a45051/fonts/fontawesome-webfont.eot?v=4.7.0
+https://feedback.moodle.org/tmp/assets/a6a45051/fonts/fontawesome-webfont.eot?#iefix&v=4.7.0
+https://feedback.moodle.org/tmp/assets/a6a45051/fonts/fontawesome-webfont.woff2?v=4.7.0
+https://feedback.moodle.org/tmp/assets/a6a45051/fonts/fontawesome-webfont.woff?v=4.7.0
+https://feedback.moodle.org/tmp/assets/a6a45051/fonts/fontawesome-webfont.ttf?v=4.7.0
+https://feedback.moodle.org/tmp/assets/a6a45051/fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular
+https://feedback.moodle.org/tmp/assets/79e0d890/font-src/Noto/NotoSans-Regular.ttf
+https://feedback.moodle.org/tmp/assets/79e0d890/font-src/Noto/NotoSans-Bold.ttf
+https://feedback.moodle.org/tmp/assets/79e0d890/font-src/Noto/NotoSans-Italic.ttf
+https://feedback.moodle.org/tmp/assets/79e0d890/font-src/Noto/NotoSans-BoldItalic.ttf
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.eot?t=1766743011500
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.eot?t=1766743011500#iefix
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.woff2?t=1766743011500
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.woff?t=1766743011500
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.ttf?t=1766743011500
+https://feedback.moodle.org/tmp/assets/d354c842/remixicon.svg?t=1766743011500#remixicon
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='2' fill='%23fff'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='rgba(0, 0, 0, 0.25)'/%3E%3C/svg%3E
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgb%2852.5490196078%, 71.568627451%, 99.6078431373%%29'/%3e%3c/svg%3e
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%23fff'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23198754' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23DC3545'%3E%3Ccircle cx='6' cy='6' r='4.5'/%3E%3Cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3E%3Ccircle cx='6' cy='8.2' r='.6' fill='%23DC3545' stroke='none'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0, 0, 0, 0.55)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 0.55)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='rgb%284.5882352941%, 38.8235294118%, 89.2941176471%%29'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3E%3Cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3E%3Cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3E%3Cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E

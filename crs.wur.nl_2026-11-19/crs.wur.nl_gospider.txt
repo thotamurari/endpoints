@@ -1,0 +1,85 @@
+http://wgs.crs.wur.nl/
+http://wgs.crs.wur.nl/courses/
+http://wgs.crs.wur.nl/courses/details/
+http://wgs.crs.wur.nl/courses/apply/
+http://wgs.crs.wur.nl/courses/confirmation/
+http://wgs.crs.wur.nl/account/changepassword/
+http://wgs.crs.wur.nl/account/passwordchangedsuccessful/
+http://wgs.crs.wur.nl/account/forgotpassword/
+http://wgs.crs.wur.nl/account/forgotpasswordconfirmation/
+http://wgs.crs.wur.nl/account/login/
+http://wgs.crs.wur.nl/account/register/
+http://wgs.crs.wur.nl/account/registrationsuccessful/
+http://wgs.crs.wur.nl/account/confirmemail/
+http://wgs.crs.wur.nl/account/resetpassword/
+http://wgs.crs.wur.nl/account/resetpasswordconfirmation/
+http://wgs.crs.wur.nl/user/
+http://wgs.crs.wur.nl/user/applicationdetails/
+http://wgs.crs.wur.nl/user/editprofile/
+https://wgs.crs.wur.nl/account/resetpasswordconfirmation/
+https://wgs.crs.wur.nl/account/resetpassword/
+https://wgs.crs.wur.nl/account/forgotpassword/
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2Fapply%2F
+https://wgs.crs.wur.nl/account/login/
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Faccount%2Fchangepassword%2F
+https://wgs.crs.wur.nl/account/register/
+https://wgs.crs.wur.nl/account/forgotpasswordconfirmation/
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fuser%2F
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fuser%2Feditprofile%2F
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fuser%2Fapplicationdetails%2F
+https://wgs.crs.wur.nl/courses/
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery.validate.unobtrusive.min.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/globalize/cultures/globalize.culture.en-GB.js
+
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery-1.12.2.min.js
+https://wgs.crs.wur.nl/account/usewuraccount/
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/globalize/globalize.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery.validate.min.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery-ui-1.11.4.min.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery.validate.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery.validate.unobtrusive.js
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Faccount%2Fchangepassword%2F
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fuser%2F
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery.validate.globalize.min.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery.validate.globalize.js
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2Fapply%2F
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fuser%2Feditprofile%2F
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6Lc9QWAsAAAAAHubnhX-lLOVIFZx4Yw4USrxkHEt
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery-1.12.2.js
+[url] - [code-200] - https://wgs.crs.wur.nl/Scripts/jquery-ui-1.11.4.js
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fuser%2Fapplicationdetails%2F
+https://crs.wur.nl/dd/MM/yyyy
+https://wgs.crs.wur.nl/courses/details/49/
+https://wgs.crs.wur.nl/courses/details/80/
+https://wgs.crs.wur.nl/courses/details/1697/
+https://wgs.crs.wur.nl/courses/details/1795/
+https://wgs.crs.wur.nl/courses/details/2867/
+https://wgs.crs.wur.nl/courses/details/117/
+https://wgs.crs.wur.nl/courses/details/295/
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F80%2Fapply%2F9449%2F
+https://wgs.crs.wur.nl/
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F1697%2Fapply%2F10937%2F
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F295%2Fapply%2F10803%2F
+https://wgs.crs.wur.nl/courses/details/1704
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F49%2Fapply%2F7106%2F
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F117%2Fapply%2F10746%2F
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F117%2Fapply%2F10747%2F
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F2867%2Fapply%2F10586%2F
+https://crs.wur.nl/M/d/yyyy
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F80%2Fapply%2F9449%2F
+https://wgs.crs.wur.nl/courses/details/381/
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F117%2Fapply%2F10746%2F
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F295%2Fapply%2F10803%2F
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F2867%2Fapply%2F10586%2F
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F49%2Fapply%2F7106%2F
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F117%2Fapply%2F10747%2F
+https://wgs.crs.wur.nl/Scripts/text/html
+https://wgs.crs.wur.nl/account/usewuraccount/?returnUrl=%2Fcourses%2F1697%2Fapply%2F10937%2F
+https://wgs.crs.wur.nl/Scripts/text/xml
+https://crs.wur.nl/text/xml
+https://wgs.crs.wur.nl/Scripts/application/x-www-form-urlencoded
+https://wgs.crs.wur.nl/Scripts/text/plain
+https://wgs.crs.wur.nl/account/login?ReturnUrl=%2Fcourses%2F1704%2Fapply%2F9523%2F
+https://crs.wur.nl/text/plain
+https://crs.wur.nl/text/html
+https://crs.wur.nl/application/x-www-form-urlencoded

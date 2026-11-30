@@ -1,0 +1,10 @@
+https://henry.yourepo.com/
+https://henry.yourepo.com/.well-known/
+https://henry.yourepo.com/Release
+https://henry.yourepo.com/cgi-bin
+https://henry.yourepo.com/payment_endpoint
+https://henry.yourepo.com/*.inc$
+https://henry.yourepo.com/*.cgi
+https://henry.yourepo.com/*.bz2$
+https://henry.yourepo.com/*.deb$
+https://henry.yourepo.com

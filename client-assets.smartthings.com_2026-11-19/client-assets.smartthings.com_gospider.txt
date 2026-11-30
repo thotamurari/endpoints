@@ -1,0 +1,13 @@
+https://client-assets.smartthings.com
+[url] - [code-200] - https://client-assets.smartthings.com/js/materialize.min.js
+[url] - [code-200] - https://client-assets.smartthings.com/js/capabilities.js
+
+[url] - [code-200] - https://client-assets.smartthings.com/mapping.json
+https://client-assets.smartthings.com/mute/muted
+https://client-assets.smartthings.com/smoke/clear
+https://client-assets.smartthings.com/tamper/detected
+https://client-assets.smartthings.com/tamper/clear
+https://client-assets.smartthings.com/smoke/detected
+https://client-assets.smartthings.com/mute/unmuted
+https://client-assets.smartthings.com/carbonMonoxide/clear
+https://client-assets.smartthings.com/carbonMonoxide/detected

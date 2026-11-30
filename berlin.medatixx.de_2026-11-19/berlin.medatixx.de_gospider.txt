@@ -1,0 +1,22 @@
+https://berlin.medatixx.de/
+https://berlin.medatixx.de/t3lib/
+https://berlin.medatixx.de/typo3/
+https://berlin.medatixx.de/typo3conf/
+https://berlin.medatixx.de/typo3conf/ext/
+https://berlin.medatixx.de/typo3temp/
+https://berlin.medatixx.de/*?id=*               #%20non-realurl%20URLs
+https://berlin.medatixx.de/%2AcHash%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20no%20cHash
+https://berlin.medatixx.de/%2Atx_powermail_pi1%20%20%20%20#%20no%20powermail%20thanks%20pages
+https://berlin.medatixx.de/%2Atx_form_formframework%20%20%20%20#%20no%20forms
+https://berlin.medatixx.de
+[url] - [code-200] - https://berlin.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/es-module-shims.js
+[url] - [code-200] - https://berlin.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/java-script-item-handler.js?1776163892
+https://berlin.medatixx.de/typo3/login/password-reset/forget?loginProvider=1433416747
+
+https://berlin.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/text/css
+https://berlin.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/text/javascript
+https://berlin.medatixx.de/text/json
+https://berlin.medatixx.de/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/text/json
+https://berlin.medatixx.de/text/javascript
+https://berlin.medatixx.de/text/css
+https://berlin.medatixx.de/typo3/login?loginProvider=1433416747

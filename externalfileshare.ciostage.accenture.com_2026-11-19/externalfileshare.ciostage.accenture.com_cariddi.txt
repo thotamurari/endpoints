@@ -1,0 +1,7 @@
+https://externalfileshare.ciostage.accenture.com/robots.txt
+https://externalfileshare.ciostage.accenture.com/sitemap.xml
+https://externalfileshare.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://externalfileshare.ciostage.accenture.com/robots.txt matched!
+[ xml ] https://externalfileshare.ciostage.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.166 --> in https://externalfileshare.ciostage.accenture.com/sitemap.xml

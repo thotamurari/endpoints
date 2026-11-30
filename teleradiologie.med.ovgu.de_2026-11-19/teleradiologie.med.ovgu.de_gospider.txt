@@ -1,0 +1,5 @@
+https://teleradiologie.med.ovgu.de/auth/realms/portal/protocol/openid-connect/auth?response_type=code&client_id=report-order-service&redirect_uri=https%3A%2F%2Fteleradiologie.med.ovgu.de%2Freportorderservice&state=cc1a6610-5d54-48db-86cd-026210bb55e7&login=true&scope=openid
+https://teleradiologie.med.ovgu.de/auth/realms/portal/login-actions/reset-credentials?client_id=report-order-service&tab_id=yu85n8BoRm8
+[url] - [code-200] - https://teleradiologie.med.ovgu.de/auth/resources/60iz2/login/classic/jquery/jquery-3.7.1.min.js
+https://teleradiologie.med.ovgu.de/auth/realms/portal/login-actions/authenticate?tab_id=xDxaBwRFMeQ
+

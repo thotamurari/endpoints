@@ -1,0 +1,23 @@
+https://login-qa.qiagen.com/login
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?onload=onCaptchaLoadCallback
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/eloqua-tracking.js
+
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/head-1.0.3.min.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/hotjar.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/eloqua-polling.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/jquery-1.11.3.min.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/cas.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/one-data-layer.js
+[url] - [code-200] - https://assets.adobedtm.com/a6b2e205f4f8/fdf82842eb0e/launch-38a7fdb6e926-staging.min.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/jquery.cookie-1.4.1.min.js
+[url] - [code-200] - https://login-qa.qiagen.com/themes/qiagen/js/jquery-ui-1.11.4.min.js
+[url] - [code-200] - https://assets.adobedtm.com/a6b2e205f4f8/fdf82842eb0e/launch-38a7fdb6e926-staging.js
+[url] - [code-200] - https://img.en25.com/i/elqCfg.min.js
+https://login-qa.qiagen.com/text/javascript
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js
+https://login-qa.qiagen.com/text/xml
+https://login-qa.qiagen.com/application/x-www-form-urlencoded
+https://login-qa.qiagen.com/text/plain
+https://login-qa.qiagen.com/text/html
+https://login-qa.qiagen.com/mm/dd/yy

@@ -1,0 +1,36 @@
+https://ips.infineon.com
+[url] - [code-200] - https://ips.infineon.com/js/runtime.33db2785.js
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+[url] - [code-200] - https://ips.infineon.com/js/app.e5398ce5.js
+[url] - [code-200] - https://ips.infineon.com/js/chunk-vendors.a7422d15.js
+
+https://ips.infineon.com/oauth2/callback
+https://ips.infineon.com/auth/refresh-token
+https://ips.infineon.com/help.html
+https://ips.infineon.com/:categorySlug/:subcategorySlug/:deviceName
+https://ips.infineon.com/auth?code=
+https://ips.infineon.com/auth/checksession
+https://ips.infineon.com/:categorySlug/:subcategorySlug
+https://ips.infineon.com/categorySlug
+https://ips.infineon.com/transient-thermal-impedance
+https://ips.infineon.com/application/json
+https://ips.infineon.com/auth/logout
+https://ips.infineon.com/feature
+https://ips.infineon.com/healthcheck
+https://ips.infineon.com/:categorySlug
+https://ips.infineon.com/image/png
+https://ips.infineon.com/image/gif
+https://ips.infineon.com/9j/
+https://ips.infineon.com/a/b
+https://ips.infineon.com/image/webp
+https://ips.infineon.com/src/components/Dialog.vue
+https://ips.infineon.com/application/octet-stream
+https://ips.infineon.com/text/css
+https://ips.infineon.com/application/x-www-form-urlencoded
+https://ips.infineon.com/dist/
+https://ips.infineon.com/multipart/form-data
+https://ips.infineon.com/src/components/Resizer.vue
+https://ips.infineon.com/src/components/Modal.vue
+https://ips.infineon.com/
+https://ips.infineon.com/image/jpeg
+https://ips.infineon.com/src/components/ModalsContainer.vue

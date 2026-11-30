@@ -1,0 +1,32 @@
+https://aipolicyforum.mit.edu
+https://aipolicyforum.mit.edu/wp-admin/
+https://aipolicyforum.mit.edu/wp-admin/admin-ajax.php
+https://aipolicyforum.mit.edu/wp-login.php?redirect_to=https%3A%2F%2Faipolicyforum.mit.edu%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-content/themes/aipolicyforum/js/app.js?ver=1795055607
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/wp-embed.js?ver=5.8.18
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-content/themes/aipolicyforum/js/runtime.js?ver=1795055607
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/wp-embed.min.js?ver=5.8.18
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.js?ver=3.6.0
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js?ver=3.6.0
+https://aipolicyforum.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faipolicyforum.mit.edu%2F&format=xml
+https://aipolicyforum.mit.edu/about/people/
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-content/themes/aipolicyforum/js/vendors~app.js?ver=1795055607
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-content/themes/aipolicyforum/js/ajax.js?ver=1795055607
+https://aipolicyforum.mit.edu/wp-includes/wlwmanifest.xml
+https://aipolicyforum.mit.edu/
+https://aipolicyforum.mit.edu/wp-json/
+https://aipolicyforum.mit.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faipolicyforum.mit.edu%2F
+https://aipolicyforum.mit.edu/wp-json/wp/v2/pages/8
+https://aipolicyforum.mit.edu/past-events/
+https://aipolicyforum.mit.edu/ai-policy-topics/
+https://aipolicyforum.mit.edu/news/
+https://aipolicyforum.mit.edu/about/
+https://aipolicyforum.mit.edu/faqs/
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/jquery/jquery-migrate.js?ver=3.3.2
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-admin/js/password-strength-meter.js?ver=5.8.18
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/dist/hooks.min.js?ver=a7edae857aab69d69fa10d5aef23a5de
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.7
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/wp-util.js?ver=5.8.18
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-admin/js/user-profile.min.js?ver=5.8.18
+[url] - [code-200] - https://aipolicyforum.mit.edu/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+

@@ -1,0 +1,13 @@
+https://nextcloud.openproject.org/
+https://nextcloud.openproject.org/login
+[url] - [code-200] - https://nextcloud.openproject.org/dist/core-login.js?v=b074d827-0
+https://nextcloud.openproject.org/apps/theming/favicon?v=55be64d5
+https://nextcloud.openproject.org/core/img/manifest.json
+https://nextcloud.openproject.org/apps/theming/icon?v=55be64d5
+[url] - [code-200] - https://nextcloud.openproject.org/custom_apps/bbb/js/bbb-filelist.js?v=b074d827-0
+[url] - [code-200] - https://nextcloud.openproject.org/dist/core-main.js?v=b074d827-0
+
+[url] - [code-200] - https://nextcloud.openproject.org/dist/core-common.js?v=b074d827-0
+https://nextcloud.openproject.org/login/webauthn/finish
+https://nextcloud.openproject.org/login/webauthn/start
+https://nextcloud.openproject.org/lostpassword/email

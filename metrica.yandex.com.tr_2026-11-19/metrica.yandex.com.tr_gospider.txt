@@ -1,0 +1,11 @@
+https://metrica.yandex.com.tr/*?*
+https://metrica.yandex.com.tr/*/
+https://metrica.yandex.com.tr/$
+https://metrica.yandex.com.tr/r/
+https://metrica.yandex.com.tr/promo
+https://metrica.yandex.com.tr
+https://passport.yandex.com.tr/auth?origin=metrika&retpath=https%3A%2F%2Fmetrica.yandex.com.tr%2Fr%2F
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/b6ee347d5475b76d3c2a.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/baccf8521ce8e88b31b6.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/166168da3e8e80bb42a4.js
+[url] - [code-200] - https://yastatic.net/s3/passport-static/pwl-yandex/_/37a525f5d09ac080d687.js

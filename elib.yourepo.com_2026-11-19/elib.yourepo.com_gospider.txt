@@ -1,0 +1,10 @@
+https://elib.yourepo.com/
+https://elib.yourepo.com/.well-known/
+https://elib.yourepo.com/Release
+https://elib.yourepo.com/cgi-bin
+https://elib.yourepo.com/payment_endpoint
+https://elib.yourepo.com/*.inc$
+https://elib.yourepo.com/*.cgi
+https://elib.yourepo.com/*.bz2$
+https://elib.yourepo.com/*.deb$
+https://elib.yourepo.com

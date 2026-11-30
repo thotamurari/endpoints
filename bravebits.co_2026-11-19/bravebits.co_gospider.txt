@@ -1,0 +1,92 @@
+https://bravebits.co/
+https://bravebits.co/products/account
+https://bravebits.co/products/orders
+https://bravebits.co/products/checkout
+https://bravebits.co/*/products/account
+https://bravebits.co/*/products/orders
+https://bravebits.co/*/products/checkout
+https://bravebits.co/collections/account
+https://bravebits.co/collections/orders
+https://bravebits.co/collections/checkout
+https://bravebits.co/*/collections/account
+https://bravebits.co/*/collections/orders
+https://bravebits.co/*/collections/checkout
+https://bravebits.co/pages/checkout
+https://bravebits.co/*/pages/checkout
+https://bravebits.co/blogs/*account
+https://bravebits.co/blogs/*orders
+https://bravebits.co/blogs/*checkout
+https://bravebits.co/*/blogs/*account
+https://bravebits.co/*/blogs/*orders
+https://bravebits.co/*/blogs/*checkout
+https://bravebits.co/admin
+https://bravebits.co/cart/
+https://bravebits.co/*/cart/
+https://bravebits.co/checkout
+https://bravebits.co/*/checkout
+https://bravebits.co/checkouts/
+https://bravebits.co/*/checkouts/
+https://bravebits.co/orders
+https://bravebits.co/*/orders
+https://bravebits.co/account/login
+https://bravebits.co/*/account/login
+https://bravebits.co/account
+https://bravebits.co/*/account
+https://bravebits.co/45851672729
+https://bravebits.co/cdn/wpm/*.js
+https://bravebits.co/services
+https://bravebits.co/sf_*
+https://bravebits.co/.well-known/shopify/monorail
+https://bravebits.co/cart.js
+https://bravebits.co/*/cart.js
+https://bravebits.co/recommendations/products
+https://bravebits.co/*/recommendations/products
+https://bravebits.co/collections/*sort_by*
+https://bravebits.co/*/collections/*sort_by*
+https://bravebits.co/collections/*+*
+https://bravebits.co/collections/*%2B*
+https://bravebits.co/collections/*%2b*
+https://bravebits.co/*/collections/*+*
+https://bravebits.co/*/collections/*%2B*
+https://bravebits.co/*/collections/*%2b*
+https://bravebits.co/collections/*filter*&*filter*
+https://bravebits.co/*/collections/*filter*&*filter*
+https://bravebits.co/blogs/*+*
+https://bravebits.co/blogs/*%2B*
+https://bravebits.co/blogs/*%2b*
+https://bravebits.co/*/blogs/*+*
+https://bravebits.co/*/blogs/*%2B*
+https://bravebits.co/*/blogs/*%2b*
+https://bravebits.co/*?*ls=*&ls=*
+https://bravebits.co/*?*ls%3*ls%3*
+https://bravebits.co/*?*oseid=*
+https://bravebits.co/*?*preview_theme_id=*
+https://bravebits.co/*?*preview_script_id=*
+https://bravebits.co/products/
+https://bravebits.co/*/products/
+https://bravebits.co/collections/
+https://bravebits.co/*/collections/
+https://bravebits.co/pages/
+https://bravebits.co/*/pages/
+https://bravebits.co/blogs/
+https://bravebits.co/*/blogs/
+https://bravebits.co
+https://bravebits.co/account/login?return_url=%2Faccount
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-helper.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-slideshow-v1-v2.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-product.js
+[url] - [code-200] - https://bravebits.co/cdn/shop/t/6/assets/theme.js?v=110424547589811713441732853171
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-slideshow-v3.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-slideshow-v4.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+https://bravebits.co/pages/company
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-general-helper.js
+https://bravebits.co/pages/jobs
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-snap-slider.js
+https://bravebits.co/pages/benefits
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-glider.js
+https://bravebits.co/pages/product
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1eccc-2468-7921-9b69-d151fc94e634/pagefly-ai-page-builder-395/assets/pagefly-product-media.js
+https://bravebits.co/account/register
+https://bravebits.co/collections
+https://bravebits.co/pages/digital-marketer

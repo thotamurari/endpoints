@@ -1,0 +1,83 @@
+https://forge.typo3.org/
+https://forge.typo3.org/issues/gantt
+https://forge.typo3.org/issues/calendar
+https://forge.typo3.org/issues/auto_complete
+https://forge.typo3.org/activity
+https://forge.typo3.org/search
+https://forge.typo3.org/issues?*sort=
+https://forge.typo3.org/issues?*query_id=
+https://forge.typo3.org/issues?*set_filter=
+https://forge.typo3.org/issues/*.pdf$
+https://forge.typo3.org/projects/*.pdf$
+https://forge.typo3.org/projects/27/
+https://forge.typo3.org/projects/typo3cms-core/activity
+https://forge.typo3.org/projects/typo3cms-core/issues?*sort=
+https://forge.typo3.org/projects/typo3cms-core/issues?*query_id=
+https://forge.typo3.org/projects/typo3cms-core/issues?*set_filter=
+https://forge.typo3.org/projects/typo3cms-core/repository
+https://forge.typo3.org/login
+https://forge.typo3.org/account/register
+https://forge.typo3.org/account/lost_password
+https://forge.typo3.org/projects/typo3cms-core/issues
+https://forge.typo3.org/assets/application-20c5ac24.js
+[url] - [code-200] - https://forge.typo3.org/assets/responsive-aa0cdb6f.js
+https://forge.typo3.org/assets/controllers/application-fab29967.js
+[url] - [code-200] - https://forge.typo3.org/assets/themes/typo3_forge/theme-32d5d58f.js
+[url] - [code-200] - https://forge.typo3.org/assets/tablesort-5.2.1.number.min-8a47560b.js
+https://forge.typo3.org/assets/requestjs-64720317.js
+https://forge.typo3.org/assets/controllers/list_autofill_controller-5f013171.js
+https://forge.typo3.org/assets/controllers/index-dfefe98d.js
+https://forge.typo3.org/assets/controllers/api_key_copy_controller-75f835b3.js
+https://forge.typo3.org/assets/controllers/sticky_issue_header_controller-18502bbe.js
+https://forge.typo3.org/projects
+[url] - [code-200] - https://forge.typo3.org/assets/tablesort-5.2.1.min-c6968762.js
+[url] - [code-200] - https://forge.typo3.org/assets/application-legacy-aa3117da.js
+https://forge.typo3.org/assets/controllers/quote_reply_controller-3e6a21f7.js
+https://forge.typo3.org/assets/turndown-93630580.js
+https://forge.typo3.org/projects?jump=account
+https://forge.typo3.org/projects?jump=search
+[url] - [code-200] - https://forge.typo3.org/assets/rails-ujs-3de06f48.js
+https://forge.typo3.org/assets/stimulus.min-7ea3d58b.js
+[url] - [code-200] - https://forge.typo3.org/assets/tribute-5.1.3.min-6c16c47a.js
+https://forge.typo3.org/issues
+[url] - [code-200] - https://forge.typo3.org/assets/plugin_assets/redmine_oauth/redmine_oauth-701e9098.js
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=subject%2Cid%3Adesc
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=167
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=priority%3Adesc%2Cid%3Adesc
+[url] - [code-200] - https://forge.typo3.org/assets/jquery-3.7.1-ui-1.13.3-3ca148b8.js
+https://forge.typo3.org/assets/stimulus-loading-25917588.js
+https://forge.typo3.org/projects/typo3cms-core/search?scope=subprojects
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=status%2Cid%3Adesc
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=id
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=fixed_version%2Cid%3Adesc
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=category%2Cid%3Adesc
+https://forge.typo3.org/projects/typo3cms-core/issues.atom
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=assigned_to%2Cid%3Adesc
+https://forge.typo3.org/projects/typo3cms-core/issues?set_filter=1&sort=
+https://forge.typo3.org/projects/typo3cms-core/issues?sort=tracker%2Cid%3Adesc
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=682
+https://forge.typo3.org/issues/changes.atom
+https://forge.typo3.org/projects/typo3cms-core
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=750
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=219
+[url] - [code-200] - https://forge.typo3.org/assets/context_menu-78dc3795.js
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=680
+
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=90
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=523
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=637
+https://forge.typo3.org/issues/111506
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=672
+https://forge.typo3.org/issues/111504
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=204
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=723
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=673
+https://forge.typo3.org/versions/3627
+https://forge.typo3.org/issues/111500
+https://forge.typo3.org/projects/typo3cms-core/roadmap
+https://forge.typo3.org/users/36415
+https://forge.typo3.org/issues/111498
+https://forge.typo3.org/issues/111494
+https://forge.typo3.org/projects/typo3cms-core/issues?query_id=738
+https://forge.typo3.org/issues/111503
+https://forge.typo3.org/issues/111497

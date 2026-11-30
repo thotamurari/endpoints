@@ -1,0 +1,10 @@
+https://andrea.yourepo.com/
+https://andrea.yourepo.com/.well-known/
+https://andrea.yourepo.com/Release
+https://andrea.yourepo.com/cgi-bin
+https://andrea.yourepo.com/payment_endpoint
+https://andrea.yourepo.com/*.inc$
+https://andrea.yourepo.com/*.cgi
+https://andrea.yourepo.com/*.bz2$
+https://andrea.yourepo.com/*.deb$
+https://andrea.yourepo.com

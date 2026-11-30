@@ -1,0 +1,10 @@
+https://alma.yourepo.com/
+https://alma.yourepo.com/.well-known/
+https://alma.yourepo.com/Release
+https://alma.yourepo.com/cgi-bin
+https://alma.yourepo.com/payment_endpoint
+https://alma.yourepo.com/*.inc$
+https://alma.yourepo.com/*.cgi
+https://alma.yourepo.com/*.bz2$
+https://alma.yourepo.com/*.deb$
+https://alma.yourepo.com

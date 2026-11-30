@@ -1,0 +1,19 @@
+https://alice.gorgias.com/
+https://alice.gorgias.com/idp/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DmCvVhwg1Og90WBQwfzGx&fresh=true
+https://alice.gorgias.com/idp/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DE2hPLQl2ZU3mobKVSU3k&fresh=true
+https://alice.gorgias.com/idp/confirm
+https://alice.gorgias.com/idp/sso/google/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DmCvVhwg1Og90WBQwfzGx
+https://alice.gorgias.com/idp/forgot?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DmCvVhwg1Og90WBQwfzGx
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://gorgias-assets.gorgias.io/static/public/vendor/jquery-1.4.1.cookie.min.js
+https://alice.gorgias.com/idp/sso/office/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DmCvVhwg1Og90WBQwfzGx
+[url] - [code-200] - https://js.sentry-cdn.com/eeeff82944b99c08698bbdfbf225250d.min.js
+[url] - [code-200] - https://gorgias-assets.gorgias.io/static/public/vendor/jquery-3.7.0.min.js
+[url] - [code-200] - https://js.sentry-cdn.com/eeeff82944b99c08698bbdfbf225250d.js
+https://alice.gorgias.com/idp/sso/google/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DE2hPLQl2ZU3mobKVSU3k
+https://alice.gorgias.com/idp/forgot?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DE2hPLQl2ZU3mobKVSU3k
+https://alice.gorgias.com/idp/login
+https://alice.gorgias.com/idp/sso/office/login?next=%2Fidp%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D68c9cf425472a3175a148eb7%26redirect_uri%3Dhttps%253A%252F%252Falice.gorgias.com%252Flogin%252Fidp%26scope%3Dopenid%2Bemail%2Bprofile%26state%3DeyJyZXRyeS1jb3VudCI6IDB9%26nonce%3DE2hPLQl2ZU3mobKVSU3k
+https://alice.gorgias.com/idp/sso/google/login
+https://alice.gorgias.com/idp/forgot
+https://alice.gorgias.com/idp/sso/office/login

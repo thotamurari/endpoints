@@ -1,0 +1,92 @@
+https://graphics.cs.uni-magdeburg.de
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/main.js
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/jquery.scrolly.min.js
+https://graphics.cs.uni-magdeburg.de/wip.html
+https://graphics.cs.uni-magdeburg.de/attention_new/index.html
+https://graphics.cs.uni-magdeburg.de/legal_notice.html
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/jquery.scrollex.min.js
+https://graphics.cs.uni-magdeburg.de/attention/attention.html
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/jquery.dropotron.min.js
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/breakpoints.min.js
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/browser.min.js
+https://graphics.cs.uni-magdeburg.de/code.html
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/util.js
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/assets/js/jquery.min.js
+https://graphics.cs.uni-magdeburg.de/runs/index.html
+https://graphics.cs.uni-magdeburg.de/index.html
+https://graphics.cs.uni-magdeburg.de/code/create_zarr_new.py
+https://graphics.cs.uni-magdeburg.de/code/mars_era5_download.py
+https://graphics.cs.uni-magdeburg.de/code/plot_forecast.py
+https://graphics.cs.uni-magdeburg.de/code/visualize_atts.py
+https://graphics.cs.uni-magdeburg.de/code/cds_era5_download_surface.py
+[url] - [code-200] - https://graphics.cs.uni-magdeburg.de/attention_new/table.js
+
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/velocity_u_1mngqq0p/index.html
+https://graphics.cs.uni-magdeburg.de/runs//BIAS_CORRECTIONS/188j1rvk/index.html
+https://graphics.cs.uni-magdeburg.de/runs//BIAS_CORRECTIONS/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//DOWNSCALING_FINAL/index.html
+https://graphics.cs.uni-magdeburg.de/runs//DOWNSCALING_FINAL/bias_spatial/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/divergence_1o2nzjcp/rndm/index.html
+https://graphics.cs.uni-magdeburg.de/runs//DOWNSCALING_FINAL/rmse_spatial/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/temperature/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/divergence_1o2nzjcp/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/specific_humidity_1rgt1ppg/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//SEASONAL_PLOTS_2018/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/specific_humidity/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/abs_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/rndm/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/abs_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/abs_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//DOWNSCALING_FINAL/metric_files/index.html
+https://graphics.cs.uni-magdeburg.de/runs//BIAS_CORRECTIONS/tvsc82cn/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/temperature/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/rel_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/velocity_z/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/velocity_v/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/velocity_u/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/divergence/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/velocity_z/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/vorticity/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/fields/index.html
+https://graphics.cs.uni-magdeburg.de/runs//FORECAST_NON_FINE_TUNED_2018_all_year_2_6_overlap/csv/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May26/velocity_u_1yb9avgj/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/rel_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/velocity_z_1exscime/rndm/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TEMPORAL_INTERPOL/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/rel_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May26/velocity_u_1yb9avgj/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/specific_humidity/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/rndm/index.html
+https://graphics.cs.uni-magdeburg.de/runs//FORECAST_FINAL_2018_all_year_2_6_overlap/HIGH_RESOL/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_1xn47ihk/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/fields/velocity_z/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//FORECAST_NON_FINE_TUNED_2018_all_year_2_6_overlap/plots/index.html
+https://graphics.cs.uni-magdeburg.de/runs//FORECAST_NON_FINE_TUNED_2018_all_year_2_6_overlap/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/abs_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/velocity_u/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun12/large_config_23y8h1b4/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//FORECAST_FINAL_2018_all_year_2_6_overlap/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/specific_humidity/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/rel_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/specific_humidity_1rgt1ppg/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2_correct_resol/rel_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_May17/temperature_2k3mwdze/abs_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/temperature/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/abs_err_min/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun20/large_config_2h08em8o/velocity_v/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/abs_err_max/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/rndm/index.html
+https://graphics.cs.uni-magdeburg.de/runs//TRAINING_PROTOCOL/evaluation_Jun27/temperature_1lgnrin2/index.html

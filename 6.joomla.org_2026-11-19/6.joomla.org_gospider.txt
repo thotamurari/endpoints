@@ -1,0 +1,64 @@
+https://6.joomla.org/joomla/administrator/
+https://6.joomla.org/administrator/
+https://6.joomla.org/api/
+https://6.joomla.org/bin/
+https://6.joomla.org/cache/
+https://6.joomla.org/cli/
+https://6.joomla.org/components/
+https://6.joomla.org/includes/
+https://6.joomla.org/installation/
+https://6.joomla.org/language/
+https://6.joomla.org/layouts/
+https://6.joomla.org/libraries/
+https://6.joomla.org/logs/
+https://6.joomla.org/modules/
+https://6.joomla.org/plugins/
+https://6.joomla.org/tmp/
+https://6.joomla.org
+https://6.joomla.org/
+[url] - [code-200] - https://6.joomla.org/media/plg_system_shortcut/js/shortcut.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/hotkeysjs/js/hotkeys.min.js?3.13.15
+[url] - [code-200] - https://6.joomla.org/media/system/js/messages.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/system/js/core.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/dropdown.js?5.3.8
+[url] - [code-200] - https://6.joomla.org/media/system/js/messages.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/templates/administrator/atum/js/template.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/plg_system_shortcut/js/shortcut.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/mod_login/js/admin-login.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/system/js/keepalive.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/templates/administrator/atum/js/template.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/plg_system_webauthn/js/login.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/mod_login/js/admin-login.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/system/js/core.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/dropdown.min.js?5.3.8
+[url] - [code-200] - https://6.joomla.org/media/system/js/fields/validate.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/hotkeysjs/js/hotkeys.js?3.13.15
+[url] - [code-200] - https://6.joomla.org/media/system/js/fields/validate.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/system/js/keepalive.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/plg_system_webauthn/js/login.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/system/js/fields/passwordview.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/skipto/js/skipto.min.js?4.1.7
+[url] - [code-200] - https://6.joomla.org/media/system/js/fields/passwordview.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/skipto/js/skipto.js?4.1.7
+https://identity.joomla.org/sso/module.php/core/error/nocookie?retryURL=https%3A%2F%2Fidentity.joomla.org%2Fsso%2Fmodule.php%2Fsaml%2Fidp%2FsingleSignOnService%3Fspentityid%3Dhttps%253A%252F%252F6.joomla.org%26RelayState%3Dhttps%253A%252F%252F6.joomla.org%252Fadministrator%252Findex.php%253Foption%253Dcom_sso%2526task%253Dlogin.login%2526profile%253Didentity-provider%26cookieTime%3D1795048252
+
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/dom.js?5.3.8
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/dom.min.js?5.3.8
+[url] - [code-200] - https://identity.joomla.org/media/system/js/messages.js
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/collapse.js?5.3.8
+[url] - [code-200] - https://6.joomla.org/media/templates/site/cassiopeia/js/template.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/popper.min.js?5.3.8
+[url] - [code-200] - https://6.joomla.org/media/templates/site/cassiopeia/js/template.min.js?ba2c2b
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/popper.js?5.3.8
+[url] - [code-200] - https://identity.joomla.org/media/vendor/joomla-custom-elements/js/joomla-alert.js
+[url] - [code-200] - https://6.joomla.org/media/vendor/bootstrap/js/collapse.min.js?5.3.8
+[url] - [code-200] - https://identity.joomla.org/media/vendor/bootstrap/js/dropdown.js
+[url] - [code-200] - https://identity.joomla.org/media/vendor/bootstrap/js/collapse.js
+[url] - [code-200] - https://identity.joomla.org/media/templates/site/joomla/js/js.cookie.js
+[url] - [code-200] - https://identity.joomla.org/media/templates/site/joomla/js/template.js
+[url] - [code-200] - https://identity.joomla.org/media/mod_menu/js/menu.js
+[url] - [code-200] - https://identity.joomla.org/media/system/js/core.js
+[url] - [code-200] - https://identity.joomla.org/media/templates/site/joomla/js/blockadblock.js
+[url] - [code-200] - https://identity.joomla.org/media/vendor/jquery/js/jquery.js
+https://identity.joomla.org/sso/module.php/core/error/nocookie?retryURL=https%3A%2F%2Fidentity.joomla.org%2Fsso%2Fmodule.php%2Fsaml%2Fidp%2FsingleSignOnService%3Fspentityid%3Dhttps%253A%252F%252F6.joomla.org%26RelayState%3Dhttps%253A%252F%252F6.joomla.org%252Fadministrator%252Findex.php%253Foption%253Dcom_sso%2526task%253Dlogin.login%2526profile%253Didentity-provider%26cookieTime%3D1795048259
+https://6.joomla.org/index.php

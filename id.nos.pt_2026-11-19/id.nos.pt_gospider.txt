@@ -1,0 +1,5 @@
+https://id.nos.pt/
+https://sso.nos.pt/oauth2/v1/authorize?approval_prompt=force&client_id=0oa10fve3x0wBUdwa418&code_challenge=Dqyez4wgHiLKK1cUeFz-YxG54CY7tEeXLLm7jNK7Cqs&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fid.nos.pt%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=BMTZHQIUo6w3-NWDcm3cxEPn_yD6E9C7FLhr4IaCZ6E%3A%2F
+https://sso.nos.pt/oauth2/v1/authorize?approval_prompt=force&client_id=0oa10fve3x0wBUdwa418&code_challenge=0MnsyRoy7dnCi3c6diTZZoFQ9AyO4RuW5JpmvMtongs&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fid.nos.pt%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=NhDxjjmBegXsB8eELrfeI4Z1Ai9j9wUFizZqPfkH7qg%3A%2F
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

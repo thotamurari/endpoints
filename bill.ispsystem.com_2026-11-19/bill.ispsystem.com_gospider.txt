@@ -1,0 +1,18 @@
+https://bill.ispsystem.com
+[url] - [code-200] - https://bill.ispsystem.com/manimg/common/fplib/polyfill.min.js
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/app-login.min.js
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/utils.min.js
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/lib/jquery-1.12.4.min.js
+https://bill.ispsystem.com/billmgr?func=oauth.redirect&from=logon&newwindow=yes&network=vkontakte
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/rnd_custom/rnd.min.js
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/lib/libs.js
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/lib/libs.min.js
+https://bill.ispsystem.com?func=recovery
+[url] - [code-200] - https://bill.ispsystem.com/manimg/common/fplib/fp.min.js
+[url] - [code-200] - https://smartcaptcha.yandexcloud.net/captcha.js
+https://bill.ispsystem.com/manimg/orion/
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/app-extform.min.js?v=&r=
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/lib/libs.min.js?v=&r=
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/utils.min.js?v=&r=
+[url] - [code-200] - https://bill.ispsystem.com/manimg/orion/lib/libs.js?v=&r=
+

@@ -1,0 +1,44 @@
+https://meeting.zoho.in
+https://meeting.zoho.in/%2A%5C.do
+https://meeting.zoho.in/ExportCalendar.do
+https://meeting.zoho.in/api/*
+https://meeting.zoho.in/a/*
+https://meeting.zoho.in/admin/*
+https://meeting.zoho.in/admin_new/*
+https://meeting.zoho.in/admin_api/*
+https://meeting.zoho.in/zmadmin/*
+https://meeting.zoho.in/meeting-start*
+https://meeting.zoho.in/assist-start*
+https://meeting.zoho.in/viewer*
+https://meeting.zoho.in/join?*
+https://meeting.zoho.in/login/*
+https://meeting.zoho.in/jsp/*
+https://meeting.zoho.in/assist-join*
+https://meeting.zoho.in/presenter*
+https://meeting.zoho.in/participant*
+https://meeting.zoho.in/videoprv*
+https://meeting.zoho.in/public/videoprv*
+https://meeting.zoho.in/meeting/videoprv*
+https://meeting.zoho.in/meeting/public/videoprv*
+https://meeting.zoho.in/
+https://meeting.zoho.in/home.do
+https://meeting.zoho.in/login.do
+https://accounts.zoho.in/signin?servicename=ZohoMeeting&serviceurl=https%3A%2F%2Fmeeting.zoho.in%2Fhome.do&hide_signup=true
+[url] - [code-200] - https://static.zohocdn.com/meeting/javascript/CookieConsentUtil.min.9eb1158880d365c3c779593c3f1e9de7.js?15123892
+[url] - [code-200] - https://static.zohocdn.com/meeting/js/Common.d64899f2d5a6617e099db5aa68293665.js
+[url] - [code-200] - https://static.zohocdn.com/meeting/javascript/i18n/meetingjoin/zohocrm_en_US.9807e9d63438e466c76d0f97c37a21e8.js?15123892
+[url] - [code-200] - https://static.zohocdn.com/meeting/javascript/EventHandlerUtil.bd8ef0f63aeb4eefe53cfbed3c48a431.js
+[url] - [code-200] - https://meeting.zoho.in/meeting/i18n.js?language=en
+[url] - [code-200] - https://static.zohocdn.com/meeting/javascript/webStorageUtil.min.03fb1cebd3ea2fcc0ecb3c85fe6771e9.js?15123892
+[url] - [code-200] - https://static.zohocdn.com/meeting/js/CommonNames.9a3dcdabc942007019174f66a528ad5c.js
+[url] - [code-200] - https://static.zohocdn.com/meeting/js/Utils.f9f1e1fa247bfb2a8fb4fd77e879d9a3.js
+[url] - [code-200] - https://static.zohocdn.com/meeting/javascript/jquery.min.dc5e7f18c8d36ac1d3d4753a87c98d0a.js
+[url] - [code-200] - https://static.zohocdn.com/meeting/js/MeetingJoin.2b81c7b9fadfc9ee16ec17912acbee6b.js
+https://accounts.zoho.in/signin?servicename=ZohoMeeting&serviceurl=https%3A%2F%2Fmeeting.zoho.in%2Fmeeting%2Fjoin%3F*%3D
+[url] - [code-200] - https://static.zohocdn.com/meeting/javascript/zcomponents/zohocomponents-es6.2cd6d9666645fcec73477e1574a95fad.js?env=
+
+[url] - [code-200] - https://static.zohocdn.com/ichat/js/Nov_06_2026_15042617_wmsliteapi.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/js/security.a7a04230db3595a11a1c4472532fc02d.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.min.17207ceac5ac7416f9ceaf6f3d1c1d18.js

@@ -1,0 +1,13 @@
+https://deliveryportal-dev.accenture.com
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.js
+https://deliveryportal-dev.accenture.com/
+[url] - [code-200] - https://deliveryportal-dev.accenture.com/polyfills.0d525f2bb198aba41a1e.js
+[url] - [code-200] - https://cdn.botframework.com/botframework-webchat/4.12.0/webchat.js
+[url] - [code-200] - https://deliveryportal-dev.accenture.com/runtime.8c89dea9a3eb405c9979.js
+[url] - [code-200] - https://deliveryportal-dev.accenture.com/scripts.0ba5e01b3cda200e1fd4.js
+
+https://deliveryportal-dev.accenture.com/text/plain
+https://deliveryportal-dev.accenture.com/text/html
+https://deliveryportal-dev.accenture.com/application/x-www-form-urlencoded
+https://deliveryportal-dev.accenture.com/text/xml

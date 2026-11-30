@@ -1,0 +1,22 @@
+https://acme2-perf.npa.accenture.com/
+https://acme2-perf.npa.accenture.com
+[url] - [code-200] - https://acme2-perf.npa.accenture.com/runtime.cf1bef8b68f8448f.js
+[url] - [code-200] - https://acme2-perf.npa.accenture.com/assets/env.js
+
+[url] - [code-200] - https://acme2-perf.npa.accenture.com/polyfills.7d024fcdf85c5f8f.js
+[url] - [code-200] - https://acme2-perf.npa.accenture.com/main.3c80e3ffb8b8cf7a.js
+https://acme2-perf.npa.accenture.com/core-js/es6/string
+https://acme2-perf.npa.accenture.com/core-js/es6/object
+https://acme2-perf.npa.accenture.com/core-js/es6/parse-float
+https://acme2-perf.npa.accenture.com/core-js/es6/date
+https://acme2-perf.npa.accenture.com/core-js/es6/weak-map
+https://acme2-perf.npa.accenture.com/core-js/es6/number
+https://acme2-perf.npa.accenture.com/core-js/es6/regexp
+https://acme2-perf.npa.accenture.com/core-js/es6/array
+https://acme2-perf.npa.accenture.com/core-js/es6/parse-int
+https://acme2-perf.npa.accenture.com/core-js/es6/set
+https://acme2-perf.npa.accenture.com/core-js/es6/map
+https://acme2-perf.npa.accenture.com/core-js/es6/symbol
+https://acme2-perf.npa.accenture.com/core-js/es6/function
+https://acme2-perf.npa.accenture.com/core-js/es6/math
+https://acme2-perf.npa.accenture.com/core-js/es6/reflect

@@ -1,0 +1,84 @@
+https://cjcc.dc.gov/core/*.css$
+https://cjcc.dc.gov/core/*.css?
+https://cjcc.dc.gov/core/*.js$
+https://cjcc.dc.gov/core/*.js?
+https://cjcc.dc.gov/core/*.gif
+https://cjcc.dc.gov/core/*.jpg
+https://cjcc.dc.gov/core/*.jpeg
+https://cjcc.dc.gov/core/*.png
+https://cjcc.dc.gov/core/*.svg
+https://cjcc.dc.gov/profiles/*.css$
+https://cjcc.dc.gov/profiles/*.css?
+https://cjcc.dc.gov/profiles/*.js$
+https://cjcc.dc.gov/profiles/*.js?
+https://cjcc.dc.gov/profiles/*.gif
+https://cjcc.dc.gov/profiles/*.jpg
+https://cjcc.dc.gov/profiles/*.jpeg
+https://cjcc.dc.gov/profiles/*.png
+https://cjcc.dc.gov/profiles/*.svg
+https://cjcc.dc.gov/core/
+https://cjcc.dc.gov/profiles/
+https://cjcc.dc.gov/README.md
+https://cjcc.dc.gov/composer/Metapackage/README.txt
+https://cjcc.dc.gov/composer/Plugin/ProjectMessage/README.md
+https://cjcc.dc.gov/composer/Plugin/Scaffold/README.md
+https://cjcc.dc.gov/composer/Plugin/VendorHardening/README.txt
+https://cjcc.dc.gov/composer/Template/README.txt
+https://cjcc.dc.gov/modules/README.txt
+https://cjcc.dc.gov/sites/README.txt
+https://cjcc.dc.gov/themes/README.txt
+https://cjcc.dc.gov/web.config
+https://cjcc.dc.gov/admin/
+https://cjcc.dc.gov/comment/reply/
+https://cjcc.dc.gov/filter/tips
+https://cjcc.dc.gov/node/add/
+https://cjcc.dc.gov/search/
+https://cjcc.dc.gov/user/register
+https://cjcc.dc.gov/user/password
+https://cjcc.dc.gov/user/login
+https://cjcc.dc.gov/user/logout
+https://cjcc.dc.gov/media/oembed
+https://cjcc.dc.gov/*/media/oembed
+https://cjcc.dc.gov/index.php/admin/
+https://cjcc.dc.gov/index.php/comment/reply/
+https://cjcc.dc.gov/index.php/filter/tips
+https://cjcc.dc.gov/index.php/node/add/
+https://cjcc.dc.gov/index.php/search/
+https://cjcc.dc.gov/index.php/user/password
+https://cjcc.dc.gov/index.php/user/register
+https://cjcc.dc.gov/index.php/user/login
+https://cjcc.dc.gov/index.php/user/logout
+https://cjcc.dc.gov/index.php/media/oembed
+https://cjcc.dc.gov/index.php/*/media/oembed
+https://cjcc.dc.gov/district-resources
+[url] - [code-200] - https://cjcc.dc.gov/sites/default/files/js/js_eCPqXOKUK3IgjXQO4CrCKNJIA8bLhJlDOfujl_J0to0.js?scope=footer&delta=0&language=en&theme=dc_agency_new&include=eJxLSY5PTE_NS66Mz0st10_PyU9KzNEtTi7KLCgp1ilJrSiJL0otzqxK1Udi60EoAL5xF6M
+https://cjcc.dc.gov/page/contact-agency-directors
+https://cjcc.dc.gov/page/cjcc-public-meetings
+https://cjcc.dc.gov/page/cjcc-juvenile-justice
+https://cjcc.dc.gov/page/training-and-technical-assistance-0
+https://cjcc.dc.gov/page/cjcc-research-and-reports
+[url] - [code-200] - https://cjcc.dc.gov/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+https://cjcc.dc.gov/page/cjcc-members
+[url] - [code-200] - https://cjcc.dc.gov/modules/contrib/seckit/js/seckit.document_write.js
+[url] - [code-200] - https://siteimproveanalytics.com/js/siteanalyze_6002505.js
+https://cjcc.dc.gov/page/cjcc-annual-reports
+[url] - [code-200] - https://cdn1.readspeaker.com/script/6295/webReader/webReader.js?pids=wr
+https://cjcc.dc.gov/page/incarceration-and-community-corrections
+https://cjcc.dc.gov/page/open-government-and-foia-cjcc
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcjcc.dc.gov%2Fuser%2Fpassword
+https://cjcc.dc.gov/page/public-testimonies
+[url] - [code-200] - https://cjcc.dc.gov/core/assets/vendor/jquery/jquery.min.js
+https://cjcc.dc.gov/page/history-cjcc
+
+https://cjcc.dc.gov/biography/kristy-love
+https://cjcc.dc.gov/page/combating-violent-crime
+https://cjcc.dc.gov/page/cjcc-strategic-priorities-and-associated-committees
+https://cjcc.dc.gov/page/publicly-available-data-sources-crime-and-justice-district-columbia
+https://cjcc.dc.gov/page/substance-abuse-treatmentmental-health-services-integration-taskforce-satmhsit
+https://cjcc.dc.gov/page/about-cjcc
+https://cjcc.dc.gov/page/employment-opportunities
+https://cjcc.dc.gov/page/cjcc-justice-information-system-justis
+https://cjcc.dc.gov/
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcjcc.dc.gov%2Ffilter%2Ftips
+[url] - [code-200] - https://cjcc.dc.gov/core/assets/vendor/jquery/jquery.js
+https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6295&lang=en_us&readid=content-start&url=https%3A%2F%2Fcjcc.dc.gov%2Fuser%2Flogin

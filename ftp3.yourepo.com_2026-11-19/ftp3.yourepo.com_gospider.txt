@@ -1,0 +1,10 @@
+https://ftp3.yourepo.com/
+https://ftp3.yourepo.com/.well-known/
+https://ftp3.yourepo.com/Release
+https://ftp3.yourepo.com/cgi-bin
+https://ftp3.yourepo.com/payment_endpoint
+https://ftp3.yourepo.com/*.inc$
+https://ftp3.yourepo.com/*.cgi
+https://ftp3.yourepo.com/*.bz2$
+https://ftp3.yourepo.com/*.deb$
+https://ftp3.yourepo.com

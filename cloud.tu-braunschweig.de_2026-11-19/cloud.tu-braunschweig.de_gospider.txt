@@ -1,0 +1,16 @@
+https://cloud.tu-braunschweig.de/apps/user_saml/saml/selectUserBackEnd?redirectUrl=
+[url] - [code-200] - https://cloud.tu-braunschweig.de/apps/user_saml/l10n/de.js?v=77effd6d-39
+https://cloud.tu-braunschweig.de/apps/theming/favicon?v=4b8157dc
+https://cloud.tu-braunschweig.de/core/img/manifest.json
+[url] - [code-200] - https://cloud.tu-braunschweig.de/dist/files_sharing-main.js?v=77effd6d-39
+[url] - [code-200] - https://cloud.tu-braunschweig.de/core/js/mimetypelist.js?v=77effd6d-39
+[url] - [code-200] - https://cloud.tu-braunschweig.de/apps/collectives/l10n/de.js?v=77effd6d-39
+[url] - [code-200] - https://cloud.tu-braunschweig.de/dist/core-main.js?v=77effd6d-39
+[url] - [code-200] - https://cloud.tu-braunschweig.de/apps/theming/l10n/de.js?v=77effd6d-39
+[url] - [code-200] - https://cloud.tu-braunschweig.de/apps/files_sharing/l10n/de.js?v=77effd6d-39
+https://cloud.tu-braunschweig.de/apps/theming/icon?v=4b8157dc
+https://cloud.tu-braunschweig.de/login?redirect_url=&direct=1
+https://cloud.tu-braunschweig.de/apps/theming_customcss/styles?v=1778045667007
+[url] - [code-200] - https://cloud.tu-braunschweig.de/core/l10n/de.js?v=77effd6d-39
+https://cloud.tu-braunschweig.de/apps/user_saml/saml/login?originalUrl=&idp=1&requesttoken=64jvBL1mZWhHES8qEKRQ0VikNGi1SnlbXaYP6/mE1Rs%3D:hdHEaokUEyIQPmtCVpcHuznhYSbbeT1sPt9hprayl3A%3D&method=get
+

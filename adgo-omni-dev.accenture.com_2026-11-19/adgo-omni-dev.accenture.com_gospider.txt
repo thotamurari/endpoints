@@ -1,0 +1,12 @@
+https://adgo-omni-dev.accenture.com
+[url] - [code-200] - https://adgo-omni-dev.accenture.com/static/js/main.d91b93d1.js
+
+https://adgo-omni-dev.accenture.com/llm/preflight
+https://adgo-omni-dev.accenture.com/batch/skip
+https://adgo-omni-dev.accenture.com/manual/upload
+https://adgo-omni-dev.accenture.com/approve
+https://adgo-omni-dev.accenture.com/feedback
+https://adgo-omni-dev.accenture.com/application/x-www-form-urlencoded
+https://adgo-omni-dev.accenture.com/application/json
+https://adgo-omni-dev.accenture.com/multipart/form-data
+https://adgo-omni-dev.accenture.com/llm/status

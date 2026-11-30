@@ -1,0 +1,85 @@
+https://samplify.dynata.com
+https://samplify.dynata.com/manifest.json
+[url] - [code-200] - https://samplify.dynata.com/static/js/main.3fe23135.chunk.js
+[url] - [code-200] - https://rum-static.pingdom.net/pa-5dcc3f1a9623b000080007d7.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/6.dda43ed6.chunk.js
+[aws-s3] - //s3.amazonaws.com/rnssi-api-resources
+
+https://samplify.dynata.com/downloadreport
+https://samplify.dynata.com/project/:extProjectId
+https://samplify.dynata.com/invoice
+https://samplify.dynata.com/MM/DD/YYYY
+https://samplify.dynata.com/project/:extProjectId/surveytool/:initialSurveyHash
+[url] - [code-200] - https://samplify.dynata.com/service-worker.js
+https://samplify.dynata.com/code
+https://samplify.dynata.com/invoice/summary
+https://samplify.dynata.com/invoices
+https://samplify.dynata.com/project/
+https://samplify.dynata.com/callback
+https://samplify.dynata.com/auth/realms/pe/protocol/openid-connect/auth
+https://samplify.dynata.com/reconcile
+https://samplify.dynata.com/healthy
+https://samplify.dynata.com/surveys
+https://samplify.dynata.com/logout
+https://samplify.dynata.com/graphql
+https://samplify.dynata.com/text/xml
+https://samplify.dynata.com/YYYY/MM/DD
+https://samplify.dynata.com/surveytool
+https://samplify.dynata.com/respondents
+https://samplify.dynata.com/status
+https://samplify.dynata.com/auth/realms/pe/account/password
+[url] - [code-200] - https://samplify.dynata.com/precache-manifest.3080c3d573d45c879b1010923436effc.js
+https://samplify.dynata.com/index.html
+[url] - [code-200] - https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/10.c02f5bad.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/0.202dc0f6.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/runtime~main.6ec83303.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/15.f273a524.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/8.40298d67.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/12.9ab6b0fe.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/7.df81c656.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/11.9b0fe5b6.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/14.c984d93d.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/3.6f07ada8.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/16.591dbad7.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/17.020269e6.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/9.bddea2f0.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/2.e22c1c21.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/1.f4217de2.chunk.js
+[url] - [code-200] - https://samplify.dynata.com/static/js/13.9c862f29.chunk.js
+https://samplify.dynata.com/static/css/
+https://samplify.dynata.com/text/css
+https://samplify.dynata.com/m/d/yy
+https://samplify.dynata.com/static/js/
+https://samplify.dynata.com/surveys/
+https://samplify.dynata.com/static/css/main.5039cb63.chunk.css.map
+https://samplify.dynata.com/surveyreports
+https://samplify.dynata.com/upload
+https://samplify.dynata.com/static/css/11.d8fea935.chunk.css.map
+https://samplify.dynata.com/static/css/2.b084ab43.chunk.css.map
+https://samplify.dynata.com/static/css/6.7501ee5f.chunk.css.map
+https://samplify.dynata.com/static/js/0.202dc0f6.chunk.js.map
+https://samplify.dynata.com/static/css/9.fee6fb9e.chunk.css.map
+https://samplify.dynata.com/static/js/runtime~main.6ec83303.js.map
+https://samplify.dynata.com/static/js/15.f273a524.chunk.js.map
+https://samplify.dynata.com/static/js/17.020269e6.chunk.js.map
+[url] - [code-200] - https://samplify.dynata.com/index.js
+https://samplify.dynata.com/static/js/16.591dbad7.chunk.js.map
+https://samplify.dynata.com/static/js/3.6f07ada8.chunk.js.map
+https://samplify.dynata.com/static/js/14.c984d93d.chunk.js.map
+https://samplify.dynata.com/static/js/12.9ab6b0fe.chunk.js.map
+https://samplify.dynata.com/static/js/13.9c862f29.chunk.js.map
+https://samplify.dynata.com/static/js/10.c02f5bad.chunk.js.map
+https://samplify.dynata.com/static/js/1.f4217de2.chunk.js.map
+https://samplify.dynata.com/static/js/8.40298d67.chunk.js.map
+https://samplify.dynata.com/static/js/2.e22c1c21.chunk.js.map
+https://samplify.dynata.com/static/js/9.bddea2f0.chunk.js.map
+https://samplify.dynata.com/static/js/11.9b0fe5b6.chunk.js.map
+https://samplify.dynata.com/static/js/main.3fe23135.chunk.js.map
+https://samplify.dynata.com/text/javascript
+https://samplify.dynata.com/surveyreports/charts
+https://samplify.dynata.com/surveyreports/individuals
+https://samplify.dynata.com/surveyreports/individuals/:respondentId
+https://samplify.dynata.com/attributes
+https://samplify.dynata.com/surveytool/new/build
+https://samplify.dynata.com/surveytool/

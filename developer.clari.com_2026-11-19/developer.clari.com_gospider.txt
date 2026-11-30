@@ -1,0 +1,149 @@
+https://developer.clari.com/
+https://developer.clari.com/default/emails/account-verification-approved
+https://developer.clari.com/default/guides
+https://developer.clari.com/default/emails/approved-access
+https://developer.clari.com/default/emails/invite
+https://developer.clari.com/default/documentation/webex_copilot_integration_spec
+https://developer.clari.com/default/oauth2-redirect
+https://developer.clari.com/default/guides/testing
+https://developer.clari.com/default/unauthorized
+https://developer.clari.com/default/emails/password-reset
+https://developer.clari.com/default/about
+https://developer.clari.com/default/documentation
+https://developer.clari.com/default/documentation/external_spec
+https://developer.clari.com/default/emails/account-verification
+https://developer.clari.com/default/emails/request-access
+https://developer.clari.com/default/emails/password-reset-success
+https://developer.clari.com/default/portal
+https://developer.clari.com/default/themes/base/theme
+https://developer.clari.com/default/emails/account-verification-pending
+https://developer.clari.com/default
+https://developer.clari.com
+https://developer.clari.com/default/
+https://developer.clari.com/default/emails/%7B%7Bportal.url%7D%7D
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/jquery.js
+https://developer.clari.com/default/emails/%7B%7Bemail.invalidate_url%7D%7D
+https://developer.clari.com/default/emails/%7B%7Bportal.url%7D%7D/login
+
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/jquery.min.js
+https://developer.clari.com/privacy
+[url] - [code-200] - https://developer.clari.com/default/assets/js/kong/kong.js
+https://developer.clari.com/default/emails/%7B%7Bemail.reset_url%7D%7D
+https://developer.clari.com/default/emails/%7B%7Bemail.admin_gui_url%7D%7D/developers/requested
+[url] - [code-200] - https://developer.clari.com/default/assets/js/kong/kong.utils.js
+https://developer.clari.com/documentation/external_spec
+https://developer.clari.com/default/emails/%7B%7Bportal.url%7D%7D/register
+[url] - [code-200] - https://developer.clari.com/default/assets/js/app-0fcefa7.js
+https://developer.clari.com/default/emails/%7B%7Bemail.verify_url%7D%7D
+[url] - [code-200] - https://developer.clari.com/default/assets/js/kong/kong.auth.js
+https://developer.clari.com/default/assets/js/third-party/image/x-icon
+[url] - [code-200] - https://developer.clari.com/assets/js/kong/kong.js
+https://developer.clari.com/image/x-icon
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/js-yaml-3.13.1.min.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/react.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/assets/js/kong/kong.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/swagger-ui-bundle.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/react.min.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/swagger-ui-kong-theme-a07923b.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/parallax/3.1.0/parallax.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/js-yaml-3.13.1.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/assets/js/kong/kong.js
+https://developer.clari.com/default/assets/js/image/x-icon
+[url] - [code-200] - https://developer.clari.com/default/assets/js/swagger-ui-kong-theme-a07923b.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/parallax/3.1.0/parallax.min.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/app-0fcefa7.min.js
+https://developer.clari.com/default/assets/js/assets/js/kong/image/x-icon
+[url] - [code-200] - https://developer.clari.com/default/assets/js/assets/js/kong/assets/js/kong/kong.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/assets/js/kong/assets/js/kong/kong.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/swagger-ui-bundle.min.js
+https://developer.clari.com/default/assets/js/third-party/assets/js/kong/image/x-icon
+[url] - [code-200] - https://developer.clari.com/default/assets/js/assets/js/kong/assets/js/kong/assets/js/kong/kong.js
+https://developer.clari.com/default/assets/js/assets/js/kong/assets/js/kong/image/x-icon
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/assets/js/kong/assets/js/kong/assets/js/kong/kong.js
+https://developer.clari.com/default/assets/js/third-party/assets/js/kong/assets/js/kong/image/x-icon
+[url] - [code-200] - https://developer.clari.com/lib/js-yaml.js
+https://developer.clari.com/default/assets/js/third-party/js-yaml/loader
+https://developer.clari.com/js-yaml/loader
+https://developer.clari.com/default/assets/js/third-party/js-yaml/dumper
+https://developer.clari.com/js-yaml/dumper
+https://developer.clari.com/default_safe
+https://developer.clari.com/schema/default_full
+https://developer.clari.com/default/assets/js/third-party/common
+https://developer.clari.com/default/assets/js/type
+https://developer.clari.com/default/assets/js/type/set
+https://developer.clari.com/default/assets/js/third-party/core
+https://developer.clari.com/default/assets/js/type/js/function
+https://developer.clari.com/default/assets/js/third-party/schema/default_full
+https://developer.clari.com/type/map
+https://developer.clari.com/default/assets/js/third-party/failsafe
+https://developer.clari.com/type/bool
+https://developer.clari.com/core
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/lib/js-yaml.js
+[url] - [code-200] - https://developer.clari.com/default/assets/js/assets/js/kong/assets/js/kong/assets/js/kong/assets/js/kong/kong.js
+https://developer.clari.com/type/js/function
+https://developer.clari.com/default/assets/js/third-party/json
+https://developer.clari.com/default/assets/js/third-party/js-yaml/schema/json
+https://developer.clari.com/type/int
+https://developer.clari.com/type/str
+https://developer.clari.com/default/assets/js/third-party/js-yaml/schema/failsafe
+https://developer.clari.com/type/omap
+https://developer.clari.com/default/assets/js/type/timestamp
+https://developer.clari.com/default/assets/js/third-party/js-yaml/exception
+https://developer.clari.com/type
+https://developer.clari.com/default/assets/js/third-party/js-yaml/schema/core
+https://developer.clari.com/default/assets/js/assets/js/kong/assets/js/kong/assets/js/kong/image/x-icon
+https://developer.clari.com/schema
+https://developer.clari.com/default/assets/js/type/seq
+https://developer.clari.com/default/assets/js/third-party/schema/default_safe
+https://developer.clari.com/type/merge
+https://developer.clari.com/default/assets/js/third-party/default_safe
+https://developer.clari.com/type/null
+https://developer.clari.com/default/assets/js/third-party/js-yaml/type
+https://developer.clari.com/type/js/regexp
+https://developer.clari.com/default/assets/js/type/str
+https://developer.clari.com/default/assets/js/type/js/regexp
+https://developer.clari.com/type/timestamp
+https://developer.clari.com/default/assets/js/third-party/assets/js/kong/assets/js/kong/assets/js/kong/image/x-icon
+https://developer.clari.com/default/assets/js/common
+https://developer.clari.com/schema/default_safe
+https://developer.clari.com/type/seq
+https://developer.clari.com/exception
+https://developer.clari.com/mark
+https://developer.clari.com/js-yaml/schema/default_full
+https://developer.clari.com/type/js/undefined
+https://developer.clari.com/js-yaml/schema/json
+https://developer.clari.com/default/assets/js/type/int
+[url] - [code-200] - https://developer.clari.com/default/assets/js/third-party/assets/js/kong/assets/js/kong/assets/js/kong/assets/js/kong/kong.js
+https://developer.clari.com/default/assets/js/third-party/js-yaml/schema
+https://developer.clari.com/default/assets/js/third-party/mark
+https://developer.clari.com/type/pairs
+https://developer.clari.com/default/assets/js/type/js/undefined
+https://developer.clari.com/default/assets/js/type/null
+https://developer.clari.com/lib/image/x-icon
+https://developer.clari.com/common
+https://developer.clari.com/js-yaml/schema
+https://developer.clari.com/json
+https://developer.clari.com/default/assets/js/third-party/exception
+https://developer.clari.com/type/float
+https://developer.clari.com/js-yaml/exception
+https://developer.clari.com/default/assets/js/third-party/js-yaml/schema/default_full
+https://developer.clari.com/type/binary
+https://developer.clari.com/default/assets/js/type/float
+https://developer.clari.com/default/assets/js/third-party/type
+https://developer.clari.com/type/set
+https://developer.clari.com/js-yaml/schema/failsafe
+https://developer.clari.com/js-yaml/schema/core
+https://developer.clari.com/default/assets/js/type/map
+https://developer.clari.com/js-yaml/type
+https://developer.clari.com/default/assets/js/type/bool
+https://developer.clari.com/js-yaml/schema/default_safe
+https://developer.clari.com/default/assets/js/third-party/js-yaml/schema/default_safe
+https://developer.clari.com/failsafe
+https://developer.clari.com/default/assets/js/type/merge
+https://developer.clari.com/default/assets/js/type/pairs
+https://developer.clari.com/default/assets/js/type/omap
+[url] - [code-200] - https://developer.clari.com/lib/assets/js/kong/kong.js
+https://developer.clari.com/default/assets/type
+https://developer.clari.com/default/assets/js/type/binary
+https://developer.clari.com/default/assets/js/schema
+[url] - [code-200] - https://developer.clari.com/default/assets/js/assets/js/kong/assets/js/kong/assets/js/kong/assets/js/kong/assets/js/kong/kong.js

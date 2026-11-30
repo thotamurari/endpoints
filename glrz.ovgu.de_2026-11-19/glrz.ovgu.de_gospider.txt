@@ -1,0 +1,8 @@
+https://glrz.ovgu.de/login
+https://glrz.ovgu.de/
+[url] - [code-200] - https://glrz.ovgu.de/dist/core-login.js?v=c2436adc-11
+https://glrz.ovgu.de/core/img/manifest.json
+[url] - [code-200] - https://glrz.ovgu.de/dist/core-main.js?v=c2436adc-11
+
+[url] - [code-200] - https://glrz.ovgu.de/dist/core-common.js?v=c2436adc-11
+https://glrz.ovgu.de/login/webauthn/start

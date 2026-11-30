@@ -1,0 +1,5 @@
+https://intranet.kiwa.com/robots.txt
+https://intranet.kiwa.com/sitemap.xml
+https://intranet.kiwa.com/
+[ xml ] https://intranet.kiwa.com/sitemap.xml matched!
+[ txt ] https://intranet.kiwa.com/robots.txt matched!

@@ -1,0 +1,5 @@
+https://isa-fv-dev.accenture.com/login?next=https://isa-fv-dev.accenture.com/
+https://login.microsoftonline.com/5aa2430c-8aa3-487e-acfe-656c72ed0ff8/oauth2/v2.0/authorize?client_id=0e70d8aa-13c9-4358-b1b5-f6b98fca4985&response_type=code&redirect_uri=https%3A%2F%2Fisa-fv-dev.accenture.com%2Fauth%2Fcallback&scope=User.Read+email+offline_access+openid+profile&state=5e43ae2b-ba8d-4a00-9b1a-fa29ee9ba2b0
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+https://login.microsoftonline.com/5aa2430c-8aa3-487e-acfe-656c72ed0ff8/oauth2/v2.0/authorize?client_id=0e70d8aa-13c9-4358-b1b5-f6b98fca4985&response_type=code&redirect_uri=https%3A%2F%2Fisa-fv-dev.accenture.com%2Fauth%2Fcallback&scope=User.Read+email+offline_access+openid+profile&state=9d15386a-a0e0-4235-882b-856166b0cea2
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

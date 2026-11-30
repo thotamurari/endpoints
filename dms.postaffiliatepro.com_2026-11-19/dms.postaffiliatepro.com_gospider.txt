@@ -1,0 +1,40 @@
+https://dms.postaffiliatepro.com/api/
+https://dms.postaffiliatepro.com/accounts/default1/
+https://dms.postaffiliatepro.com/accounts/
+https://dms.postaffiliatepro.com/affiliates/js/
+https://dms.postaffiliatepro.com/include/
+https://dms.postaffiliatepro.com/install/
+https://dms.postaffiliatepro.com/plugins/
+https://dms.postaffiliatepro.com/merchants/js/
+https://dms.postaffiliatepro.com/samples_tests/
+https://dms.postaffiliatepro.com
+https://dms.postaffiliatepro.com/samples_tests/sale_tracking_normal.php
+https://dms.postaffiliatepro.com/samples_tests/cookie_info.php
+https://dms.postaffiliatepro.com/samples_tests/banners_linking.php
+https://dms.postaffiliatepro.com/affiliates/terms-conditions.php
+https://dms.postaffiliatepro.com/samples_tests/banners_sample.php
+https://dms.postaffiliatepro.com/affiliates/privacy-policy.php
+https://dms.postaffiliatepro.com/samples_tests/signup_html.php
+[url] - [code-200] - https://dms.postaffiliatepro.com/scripts/trackjs.js
+https://dms.postaffiliatepro.com/samples_tests/banners_subid.php
+[url] - [code-200] - https://dms.postaffiliatepro.com/themes/signup/Trace/trace.js
+https://dms.postaffiliatepro.com/samples_tests/sale_tracking_docu.php
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php
+https://dms.postaffiliatepro.com/affiliates/login.php
+https://dms.postaffiliatepro.com/affiliates/signup.php
+
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001
+https://dms.postaffiliatepro.com/samples_tests/reftestaff/11110001.html
+https://dms.postaffiliatepro.com/scripts/click.php?a_aid=testaff&a_bid=11110001
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110002
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=mychannel2
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=testchnl
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&data1=somedata&data2=even_more_data
+https://dms.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110004
+https://dms.postaffiliatepro.com/scripts/track.php
+https://dms.postaffiliatepro.com/scripts/get_affinfo.php
+https://dms.postaffiliatepro.com/scripts/clickjs.php
+https://dms.postaffiliatepro.com/scripts/trackjs.php
+https://dms.postaffiliatepro.com/scripts/salejs.php
+[url] - [code-200] - https://dms.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.AffiliateLoginModule.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://dms.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.SignupApplication.nocache.js?ver=5.16.16.0

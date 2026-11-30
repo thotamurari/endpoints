@@ -1,0 +1,23 @@
+/change-password
+/confirm-password
+/500
+/product
+/signup-oauth
+/api-details
+/reports
+/404
+/profile
+/funcional
+/apis
+/api-changelog
+/products
+/reset-password
+/
+/signup
+/signin
+https://devportalonefinancial.accenture.com
+https://devportalonefinancial.accenture.com/signup
+https://devportalonefinancial.accenture.com/
+https://devportalonefinancial.accenture.com/signin
+https://devportalonefinancial.accenture.com/reset-password
+[url] - [code-200] - https://devportalonefinancial.accenture.com/scripts/theme.js

@@ -1,0 +1,123 @@
+https://ap.com.bd/
+https://ap.com.bd/products/account
+https://ap.com.bd/products/orders
+https://ap.com.bd/products/checkout
+https://ap.com.bd/*/products/account
+https://ap.com.bd/*/products/orders
+https://ap.com.bd/*/products/checkout
+https://ap.com.bd/collections/account
+https://ap.com.bd/collections/orders
+https://ap.com.bd/collections/checkout
+https://ap.com.bd/*/collections/account
+https://ap.com.bd/*/collections/orders
+https://ap.com.bd/*/collections/checkout
+https://ap.com.bd/pages/checkout
+https://ap.com.bd/*/pages/checkout
+https://ap.com.bd/blogs/*account
+https://ap.com.bd/blogs/*orders
+https://ap.com.bd/blogs/*checkout
+https://ap.com.bd/*/blogs/*account
+https://ap.com.bd/*/blogs/*orders
+https://ap.com.bd/*/blogs/*checkout
+https://ap.com.bd/admin
+https://ap.com.bd/cart/
+https://ap.com.bd/*/cart/
+https://ap.com.bd/checkout
+https://ap.com.bd/*/checkout
+https://ap.com.bd/checkouts/
+https://ap.com.bd/*/checkouts/
+https://ap.com.bd/orders
+https://ap.com.bd/*/orders
+https://ap.com.bd/account/login
+https://ap.com.bd/*/account/login
+https://ap.com.bd/account
+https://ap.com.bd/*/account
+https://ap.com.bd/69229412665
+https://ap.com.bd/cdn/wpm/*.js
+https://ap.com.bd/services
+https://ap.com.bd/sf_*
+https://ap.com.bd/.well-known/shopify/monorail
+https://ap.com.bd/cart.js
+https://ap.com.bd/*/cart.js
+https://ap.com.bd/recommendations/products
+https://ap.com.bd/*/recommendations/products
+https://ap.com.bd/collections/*sort_by*
+https://ap.com.bd/*/collections/*sort_by*
+https://ap.com.bd/collections/*+*
+https://ap.com.bd/collections/*%2B*
+https://ap.com.bd/collections/*%2b*
+https://ap.com.bd/*/collections/*+*
+https://ap.com.bd/*/collections/*%2B*
+https://ap.com.bd/*/collections/*%2b*
+https://ap.com.bd/collections/*filter*&*filter*
+https://ap.com.bd/*/collections/*filter*&*filter*
+https://ap.com.bd/blogs/*+*
+https://ap.com.bd/blogs/*%2B*
+https://ap.com.bd/blogs/*%2b*
+https://ap.com.bd/*/blogs/*+*
+https://ap.com.bd/*/blogs/*%2B*
+https://ap.com.bd/*/blogs/*%2b*
+https://ap.com.bd/*?*ls=*&ls=*
+https://ap.com.bd/*?*ls%3*ls%3*
+https://ap.com.bd/*?*oseid=*
+https://ap.com.bd/*?*preview_theme_id=*
+https://ap.com.bd/*?*preview_script_id=*
+https://ap.com.bd/products/
+https://ap.com.bd/*/products/
+https://ap.com.bd/collections/
+https://ap.com.bd/*/collections/
+https://ap.com.bd/pages/
+https://ap.com.bd/*/pages/
+https://ap.com.bd/blogs/
+https://ap.com.bd/*/blogs/
+https://www.ap.com.bd/cart.js
+https://www.ap.com.bd/cart
+https://www.ap.com.bd/.well-known/ucp
+[url] - [code-200] - https://www.ap.com.bd/checkouts/internal/preloads.js?locale=en-BD
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1d425-89ac-7b51-a4ae-a6e950bcdd34/version_e4aa988e-2026-11-13_16h03m/assets/bss.bp.index.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1f1b3-4eaa-7e49-be05-3f02bb731883/avada-faqs-214/assets/chatty.js
+
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1e9ab-5342-75d2-865d-20a80919ed7a/ryzo-509/assets/Ryzo-config.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1e9ab-5342-75d2-865d-20a80919ed7a/ryzo-509/assets/Ryzo-image-search-beta.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1d6a5-d039-736e-a72d-ace51d8f2a07/primy-form-builder-292/assets/primy-form-driver.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shop/t/57/assets/theme.min.js?v=177831843888894462121793430801
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/web-components/account.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1e9ab-5342-75d2-865d-20a80919ed7a/ryzo-509/assets/Ryzo-add-to-cart.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shop/t/57/assets/theme.js?v=177831843888894462121793430801
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1b287-7c9b-7c44-887f-a3641caa677d/c355067/assets/embed.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1ef7b-c47f-7590-a206-c3509fe64104/judgeme-866/assets/loader.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.-VbUJtMG.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.BMuumXZR.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.C58Q8M3f.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/4618373b-legacy.CpDGnSf9.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.CpBXmpw2.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.BZ7T4o6R.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.C9OGZRm8.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.BEjpqNo7.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.Gy6JyFPQ.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.BSVgoXho.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.DOlnaZbw.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.CGdFUVOg.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.CGdFUVOg.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.CuSCqDke.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.BqETMBMf.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.CdL-OtbY.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.RbmN2PB3.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.B-mkzOSS.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.D-yi3eFP.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.D8SkiVJ5.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.DOlnaZbw.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy._MEX-4t1.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.Cpo7nhiP.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.CyJFt8Xa.js
+[url] - [code-200] - https://ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.CdL-OtbY.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.BToB20tZ.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/8efef14b-legacy.DyAcOafz.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.ZE-CXg_R.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CSanhAzF.js
+[url] - [code-200] - https://www.ap.com.bd/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.3yqGlI83.js

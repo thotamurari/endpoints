@@ -1,0 +1,22 @@
+https://ips.co.tz
+https://ips.co.tz/manifest.webmanifest
+[url] - [code-200] - https://ips.co.tz/backend/assets/js/ips-install.js?v=7
+https://ips.co.tz/guest/register
+https://ips.co.tz/guest/login
+[url] - [code-200] - https://ips.co.tz/backend/assets/js/ips-theme.js?v=4
+[url] - [code-200] - https://ips.co.tz/backend/assets/vendor/js/bootstrap.js
+[url] - [code-200] - https://ips.co.tz/backend/assets/vendor/libs/jquery/jquery.js
+https://ips.co.tz/login
+https://ips.co.tz/password/reset
+https://ips.co.tz/register
+https://ips.co.tz/admin/login
+[url] - [code-200] - https://ips.co.tz/toastr/toastr.min.js
+[url] - [code-200] - https://ips.co.tz/backend/assets/vendor/js/helpers.js
+[url] - [code-200] - https://ips.co.tz/backend/assets/vendor/libs/popper/popper.js
+https://ips.co.tz/guest/password/reset
+[url] - [code-200] - https://ips.co.tz/backend/assets/js/config.js
+[url] - [code-200] - https://ips.co.tz/backend/assets/vendor/js/menu.js
+[url] - [code-200] - https://ips.co.tz/backend/assets/js/main.js
+
+https://ips.co.tz/backend/assets/vendor/libs/popper/node_modules/@popperjs/core/dist/umd/popper.min.js%5C
+https://ips.co.tz/node_modules/@popperjs/core/dist/umd/popper.min.js%5C

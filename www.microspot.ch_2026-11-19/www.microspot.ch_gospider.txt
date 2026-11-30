@@ -1,0 +1,15 @@
+https://www.microspot.ch/*
+https://www.microspot.ch/*/watchlist
+https://www.microspot.ch/*/cart$
+https://www.microspot.ch/*/checkout
+https://www.microspot.ch/*/checkout/login
+https://www.microspot.ch/*/account/
+https://www.microspot.ch/*/comparison/
+https://www.microspot.ch/*search=*
+https://www.microspot.ch/*sort=*
+https://www.microspot.ch/*/documents
+https://www.microspot.ch/medias/*.jpg
+https://www.microspot.ch/medias/*.jpeg
+https://www.microspot.ch/medias/*.webP
+https://www.microspot.ch/medias/*.png
+https://www.microspot.ch

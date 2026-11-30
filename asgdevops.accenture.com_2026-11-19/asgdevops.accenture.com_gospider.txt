@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=e1421a76-63b1-4f43-9981-477c72e1adad&redirect_uri=https%3A%2F%2Fasgdevops.accenture.com%2F_callback&response_mode=query&response_type=code&scope=openid%20email%20profile&nonce=d91c1c7c22b0c28c23f0f2ba52e8622c8062c49215688a6e026b3b206fe96ce2&state=%2F
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

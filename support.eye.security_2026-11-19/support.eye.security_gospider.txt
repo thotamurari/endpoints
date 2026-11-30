@@ -1,0 +1,54 @@
+https://support.eye.security
+https://support.eye.security/children
+https://support.eye.security/groups
+https://support.eye.security/organizations
+https://support.eye.security/requests
+https://support.eye.security/registration
+https://support.eye.security/plans
+https://support.eye.security/accounts
+https://support.eye.security/account
+https://support.eye.security/proxy
+https://support.eye.security/rules
+https://support.eye.security/tags
+https://support.eye.security/ticket_fields
+https://support.eye.security/reports
+https://support.eye.security/search
+https://support.eye.security/slas
+https://support.eye.security/integrations
+https://support.eye.security/users
+https://support.eye.security/suspended_tickets
+https://support.eye.security/events
+https://support.eye.security/console
+https://support.eye.security/requests/*/satisfaction/
+https://support.eye.security/hc/activity
+https://support.eye.security/hc/change_language/
+https://support.eye.security/hc/communities/public/topics/*?*filter=
+https://support.eye.security/hc/communities/public/questions$
+https://support.eye.security/hc/communities/public/questions?*filter=
+https://support.eye.security/hc/communities/public/questions/unanswered
+https://support.eye.security/hc/*/signin
+https://support.eye.security/hc/requests/
+https://support.eye.security/hc/*/requests/
+https://support.eye.security/hc/*/requests/new
+https://support.eye.security/hc/*/search
+https://support.eye.security/api/v2/help_center/*/articles/*/stats/view
+https://support.eye.security/api/v2/help_center/community/posts/*/stats/view
+https://support.eye.security/access/normal
+https://support.eye.security/access/sso_bypass
+https://support.eye.security/access/unauthenticated
+https://support.eye.security/theming
+https://support.eye.security/knowledge
+https://support.eye.security/access/
+https://support.eye.security/auth/
+https://support.eye.security/cdn-cgi/
+https://support.eye.security/tickets
+https://support.eye.security/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://login.microsoftonline.com/4c1a1e11-a052-4346-9091-807fc856e66e/saml2?RelayState=https%3A%2F%2Fsupport.eye.security%2Ftickets&brand_id=4991790799135&SAMLRequest=jZFPT8JAEMXvfIrN3rfdlkpgQ0saiEkTNAbUg7dlOw2N%2B6fubBH89IYqCR40%0AXmfml%2FfmvfniaDQ5gMfW2ZwmEaeLYjRHaXQnyj7s7QbeesBAjkZbFMMip723%0AwklsUVhpAEVQYlverUUacdF5F5xyml4hfxMSEXxonaWkWuX0DHgmJ%2BN6l80S%0AxhvVsGyScTaVqmZZU4%2BzerbjN5mkpELsobIYpA05TXk6YUnCktljygXnYjx9%0AoeT58l0acUrKi9jSWewN%2BC34Q6vgabPO6T6EDkUcwwkQVO%2FbcNqD7qIPsDXg%0Aa6SciaVSgBifXdJiSEoMLnzxD3oeXwPfOd9LA9XqwelWnUiptXtfepABchp8%0AD5TcOm9k%2BD3DJEqGSVuzZjgVYGSry7r2gEjj4kv1Z6HF6BM%3D%0A
+https://login.microsoftonline.com/4c1a1e11-a052-4346-9091-807fc856e66e/saml2?RelayState=https%3A%2F%2Fsupport.eye.security%2Freports&brand_id=4991790799135&SAMLRequest=jZFPT8JAEMXvforN3rftFqi4oSUNxIQEjQH14G3ZDmHj%2Fqk7WwQ%2FvaFKggeN%0A15n55b15bzI9WEP2EFB7V1KeZHRaXU1QWtOKuos7t4K3DjCSgzUORb8oaRec%0A8BI1CictoIhKrOu7pciTTLTBR6%2B8oRfI34REhBC1d5Qs5iU9AYGNeLPlBSim%0ARgWw4fV4wMabZsgANkUhVcGHckvJArGDhcMoXSxpnuUF45zxm8c8E1kmBuMX%0ASp7P3%2BVJRkl9Fpt5h52FsIaw1wqeVsuS7mJsUaQpHAFBdUHH4w5Mm3yAawBf%0AE%2BVtKpUCxPTkklZ9UqJ3Eap%2F0JP0EvjO%2BV5aWMwfvNHqSGpj%2FPssgIxQ0hg6%0AoOTWByvj7xnyhPcT3bBtfyrASm3qpgmASNPqS%2FVnodXVJw%3D%3D%0A
+https://support.eye.security/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.eye.security/hc
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

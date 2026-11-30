@@ -1,0 +1,109 @@
+https://buliisa.go.ug/misc/*.css$
+https://buliisa.go.ug/misc/*.css?
+https://buliisa.go.ug/misc/*.js$
+https://buliisa.go.ug/misc/*.js?
+https://buliisa.go.ug/misc/*.gif
+https://buliisa.go.ug/misc/*.jpg
+https://buliisa.go.ug/misc/*.jpeg
+https://buliisa.go.ug/misc/*.png
+https://buliisa.go.ug/modules/*.css$
+https://buliisa.go.ug/modules/*.css?
+https://buliisa.go.ug/modules/*.js$
+https://buliisa.go.ug/modules/*.js?
+https://buliisa.go.ug/modules/*.gif
+https://buliisa.go.ug/modules/*.jpg
+https://buliisa.go.ug/modules/*.jpeg
+https://buliisa.go.ug/modules/*.png
+https://buliisa.go.ug/profiles/*.css$
+https://buliisa.go.ug/profiles/*.css?
+https://buliisa.go.ug/profiles/*.js$
+https://buliisa.go.ug/profiles/*.js?
+https://buliisa.go.ug/profiles/*.gif
+https://buliisa.go.ug/profiles/*.jpg
+https://buliisa.go.ug/profiles/*.jpeg
+https://buliisa.go.ug/profiles/*.png
+https://buliisa.go.ug/themes/*.css$
+https://buliisa.go.ug/themes/*.css?
+https://buliisa.go.ug/themes/*.js$
+https://buliisa.go.ug/themes/*.js?
+https://buliisa.go.ug/themes/*.gif
+https://buliisa.go.ug/themes/*.jpg
+https://buliisa.go.ug/themes/*.jpeg
+https://buliisa.go.ug/themes/*.png
+https://buliisa.go.ug/includes/
+https://buliisa.go.ug/misc/
+https://buliisa.go.ug/modules/
+https://buliisa.go.ug/profiles/
+https://buliisa.go.ug/scripts/
+https://buliisa.go.ug/themes/
+https://buliisa.go.ug/CHANGELOG.txt
+https://buliisa.go.ug/cron.php
+https://buliisa.go.ug/INSTALL.mysql.txt
+https://buliisa.go.ug/INSTALL.pgsql.txt
+https://buliisa.go.ug/INSTALL.sqlite.txt
+https://buliisa.go.ug/install.php
+https://buliisa.go.ug/INSTALL.txt
+https://buliisa.go.ug/LICENSE.txt
+https://buliisa.go.ug/MAINTAINERS.txt
+https://buliisa.go.ug/update.php
+https://buliisa.go.ug/UPGRADE.txt
+https://buliisa.go.ug/xmlrpc.php
+https://buliisa.go.ug/admin/
+https://buliisa.go.ug/comment/reply/
+https://buliisa.go.ug/filter/tips/
+https://buliisa.go.ug/node/add/
+https://buliisa.go.ug/search/
+https://buliisa.go.ug/user/register/
+https://buliisa.go.ug/user/password/
+https://buliisa.go.ug/user/login/
+https://buliisa.go.ug/user/logout/
+https://buliisa.go.ug/?q=admin/
+https://buliisa.go.ug/?q=comment/reply/
+https://buliisa.go.ug/?q=filter/tips/
+https://buliisa.go.ug/?q=node/add/
+https://buliisa.go.ug/?q=search/
+https://buliisa.go.ug/?q=user/password/
+https://buliisa.go.ug/?q=user/register/
+https://buliisa.go.ug/?q=user/login/
+https://buliisa.go.ug/?q=user/logout/
+https://buliisa.go.ug
+[url] - [code-200] - https://buliisa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://buliisa.go.ug/misc/jquery-extend-3.4.0.js?v=1.12.4
+[url] - [code-200] - https://buliisa.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.12.4
+[url] - [code-200] - https://buliisa.go.ug/sites/all/modules/jquery_update/replace/jquery/1.12/jquery.min.js?v=1.12.4
+[url] - [code-200] - https://buliisa.go.ug/misc/jquery.once.js?v=1.2
+[url] - [code-200] - https://buliisa.go.ug/misc/drupal.js?s1qjo3
+[url] - [code-200] - https://buliisa.go.ug/sites/all/modules/nivo_slider/js/nivo_slider.js?s1qjo3
+[url] - [code-200] - https://buliisa.go.ug/sites/all/modules/jquery_update/replace/jquery/1.12/jquery.js?v=1.12.4
+[url] - [code-200] - https://buliisa.go.ug/sites/all/themes/professional_responsive_theme/js/custom.js?s1qjo3
+[url] - [code-200] - https://buliisa.go.ug/sites/all/modules/jquery_update/js/jquery_browser.js?v=0.0.1
+[url] - [code-200] - https://buliisa.go.ug/misc/form-single-submit.js?v=7.98
+[url] - [code-200] - https://buliisa.go.ug/sites/all/libraries/nivo-slider/jquery.nivo.slider.pack.js?s1qjo3
+[url] - [code-200] - https://buliisa.go.ug/misc/tableheader.js?s1qjo3
+https://buliisa.go.ug/content/cattle-keeping
+[url] - [code-200] - https://buliisa.go.ug/misc/drupal.js?0
+[url] - [code-200] - https://buliisa.go.ug/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.4.4
+https://buliisa.go.ug/people
+https://buliisa.go.ug/about-us
+[url] - [code-200] - https://buliisa.go.ug/sites/all/modules/jquery_update/replace/ui/external/jquery.cookie.js?v=67fb34f6a866c40d0570
+[url] - [code-200] - https://buliisa.go.ug/misc/jquery.js?v=1.4.4
+[url] - [code-200] - https://buliisa.go.ug/misc/jquery-extend-3.4.0.js?v=1.4.4
+https://buliisa.go.ug/services/finance
+https://buliisa.go.ug/projects
+https://buliisa.go.ug/content/jufifok
+https://buliisa.go.ug/services
+https://buliisa.go.ug/services/pdu
+https://buliisa.go.ug/publications
+https://buliisa.go.ug/news-notices
+[url] - [code-200] - https://buliisa.go.ug/sites/all/modules/custom_search/js/custom_search.js?s1qjo3
+https://buliisa.go.ug/contact
+https://buliisa.go.ug/
+https://buliisa.go.ug/district/buliisa-district-cao%E2%80%99s-message
+https://buliisa.go.ug/content/district-one-oldest-uganda-originally-it-consisted-rakai
+https://buliisa.go.ug/user/register
+https://buliisa.go.ug/services/council-and-statutory-bodies
+https://buliisa.go.ug/user/password
+https://buliisa.go.ug/node/4
+https://buliisa.go.ug/user
+https://buliisa.go.ug/node/22

@@ -1,0 +1,20 @@
+https://agripac.com.ec/wp-content/uploads/wc-logs/
+https://agripac.com.ec/wp-content/uploads/woocommerce_transient_files/
+https://agripac.com.ec/wp-content/uploads/woocommerce_uploads/
+https://agripac.com.ec/*?add-to-cart=
+https://agripac.com.ec/*?*add-to-cart=
+https://agripac.com.ec/wp-admin/
+https://agripac.com.ec/wp-admin/admin-ajax.php
+https://agripac.com.ec
+https://agripac.com.ec/wp-login.php?redirect_to=https%3A%2F%2Fagripac.com.ec%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/dist/dom-ready.js
+[url] - [code-200] - https://agripac.com.ec/wp-admin/js/password-strength-meter.min.js
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/dist/hooks.min.js
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/dist/a11y.js
+[url] - [code-200] - https://agripac.com.ec/wp-admin/js/user-profile.js
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/dist/i18n.js
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/zxcvbn-async.js
+
+https://agripac.com.ec/wp-login.php?action=lostpassword
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/underscore.js
+[url] - [code-200] - https://agripac.com.ec/wp-includes/js/zxcvbn-async.min.js

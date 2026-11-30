@@ -1,0 +1,33 @@
+https://app.efex.pro/*.js
+https://app.efex.pro/*.css
+https://app.efex.pro
+[url] - [code-200] - https://app.efex.pro/.webmcp/bridge.js
+https://app.efex.pro/
+https://app.efex.pro/manifest.json
+[url] - [code-200] - https://app.efex.pro/sql-wasm.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/amcharts/3.21.15/plugins/export/libs/FileSaver.js/FileSaver.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/amcharts/3.21.15/plugins/export/libs/FileSaver.js/FileSaver.min.js
+
+https://app.efex.pro/this.program
+https://app.efex.pro/dev/
+https://app.efex.pro/proc
+https://app.efex.pro/dev/shm/tmp
+https://app.efex.pro/dev
+https://app.efex.pro/dev/stderr
+https://app.efex.pro/dev/stdout
+https://app.efex.pro/home
+https://app.efex.pro/dev/shm
+https://app.efex.pro/dev/stdin
+https://app.efex.pro/proc/self/fd
+https://app.efex.pro/dev/tty1
+https://app.efex.pro/text/event-stream
+https://app.efex.pro/tmp
+https://app.efex.pro/dev/tty
+https://app.efex.pro/tools/call
+https://app.efex.pro/application/json
+https://app.efex.pro/home/web_user
+https://app.efex.pro/proc/self
+https://app.efex.pro/notifications/initialized
+https://app.efex.pro/mcp
+https://app.efex.pro/dev/null
+https://app.efex.pro/tools/list

@@ -1,0 +1,96 @@
+https://cwc.co.th/wp-content/uploads/wc-logs/
+https://cwc.co.th/wp-content/uploads/woocommerce_transient_files/
+https://cwc.co.th/wp-content/uploads/woocommerce_uploads/
+https://cwc.co.th/*?add-to-cart=
+https://cwc.co.th/*?*add-to-cart=
+https://cwc.co.th/wp-admin/
+https://cwc.co.th/wp-admin/admin-ajax.php
+https://www.cwc.co.th/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/js_composer/assets/js/vendors/woocommerce-add-to-cart.js?ver=6.10.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/private-apis.js?ver=eb85f28c4c729bb4f002
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/yith-woocommerce-wishlist/assets/js/jquery.yith-wcwl.min.js?ver=4.21.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/wp-util.min.js?ver=7.1.5
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/api-request.min.js?ver=7.1.5
+https://www.cwc.co.th/xmlrpc.php
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+https://www.cwc.co.th/fitness/
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/wp-util.js?ver=7.1.5
+https://www.cwc.co.th/feed/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/private-apis.min.js?ver=eb85f28c4c729bb4f002
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/api-request.js?ver=7.1.5
+https://www.cwc.co.th/zh/
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/url.js?ver=7b0de086d4ae11d55704
+https://www.cwc.co.th/comments/feed/
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/jquery/jquery.js?ver=3.7.1
+
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/api-fetch.js?ver=6f2a4faeee3c722b1e57
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.6.8
+https://www.cwc.co.th/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cwc.co.th%2F&format=xml&lang=th
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/url.min.js?ver=7b0de086d4ae11d55704
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.6.8
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/api-fetch.min.js?ver=6f2a4faeee3c722b1e57
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+https://www.cwc.co.th/travel-th/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woo-variation-swatches/assets/js/frontend.js?ver=2.6.1
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+https://www.cwc.co.th/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cwc.co.th%2F&lang=th
+https://www.cwc.co.th/en/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/lazysizes.min.js?ver=5.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+https://www.cwc.co.th/other-th/
+https://www.cwc.co.th/bank-finance-insurance-th/
+https://www.cwc.co.th/spa/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/perfect-scrollbar.jquery.min.js?ver=0.8.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/modernizr.min.js?ver=2.8.3
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/mobile-detect.min.js?ver=1.3.2
+https://www.cwc.co.th/beauty-th/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/jquery.magnific-popup.min.js?ver=3.0.1
+https://www.cwc.co.th/xmlrpc.php?rsd
+https://www.cwc.co.th/restaurants/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/slick.min.js?ver=1.8.1
+https://www.cwc.co.th/outbrand-th/
+https://www.cwc.co.th/contact-th/faqs-th/
+https://www.cwc.co.th/product/vip-member-package-10-20-year-copy/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/isInViewport.min.js?ver=3.0.4
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/sticky-kit.min.js?ver=1.1.3
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woo-variation-swatches/assets/js/frontend.min.js?ver=2.6.1
+https://www.cwc.co.th/automotive-industry-th/
+https://www.cwc.co.th/hospital/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.min.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/packery-mode.pkgd.min.js?ver=2.0.1
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/sliding-menu.min.js?ver=0.2.1
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/isotope.pkgd.min.js?ver=3.0.6
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/vendor/arrive.min.js?ver=2.4.1
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js?ver=6.10.0
+https://www.cwc.co.th/hotel-th/
+https://www.cwc.co.th/wp-json/wp/v2/pages/753
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/yith-woocommerce-wishlist/assets/js/jquery.selectBox.min.js?ver=1.2.0
+https://www.cwc.co.th/?add_to_wishlist=4632
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/prettyPhoto/jquery.prettyPhoto.min.js?ver=3.1.6
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+https://www.cwc.co.th/my-account/
+https://www.cwc.co.th/shopping-th/
+https://www.cwc.co.th/car-care/
+[url] - [code-200] - https://www.cwc.co.th/wp-content/themes/goya/assets/js/goya-app.min.js?ver=1.0.8.2
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+https://www.cwc.co.th/?add-to-cart=4631
+[url] - [code-200] - https://www.cwc.co.th/wp-content/plugins/woocommerce/assets/js/prettyPhoto/jquery.prettyPhoto.js?ver=3.1.6

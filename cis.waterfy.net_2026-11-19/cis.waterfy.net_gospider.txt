@@ -1,0 +1,29 @@
+https://cis.waterfy.net
+[aws-s3] - cdn-geoweb.s3.amazonaws.com
+[url] - [code-200] - https://cis.waterfy.net/js/pdfobject.js
+
+[url] - [code-200] - https://cis.waterfy.net/leaflet/dist/leaflet.zoomhome.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js
+[url] - [code-200] - https://ppete2.github.io/Leaflet.PolylineMeasure/Leaflet.PolylineMeasure.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/dist/leaflet.spin.min.js
+[url] - [code-200] - https://cis.waterfy.net/cf/cf.nocache.js
+[url] - [code-200] - https://cis.waterfy.net/js/util.js
+[url] - [code-200] - https://cis.waterfy.net/js/jquery.maskedInput.js
+[url] - [code-200] - https://cdn-geoweb.s3.amazonaws.com/esri-leaflet/0.0.1-beta.5/esri-leaflet.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/src/leaflet-heat.js
+[url] - [code-200] - https://cis.waterfy.net/js/clipboard.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/leaflet.locatecontrol@0.70.0/dist/L.Control.Locate.min.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/dist/L.Control.Layers.Tree.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/mustache.js/2.3.0/mustache.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@elastic/apm-rum@5/dist/bundles/elastic-apm-rum.umd.min.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/dist/leaflet.zoomhome.min.js
+[url] - [code-200] - https://cdn-geoweb.s3.amazonaws.com/esri-leaflet-geocoder/0.0.1-beta.5/esri-leaflet-geocoder.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/src/L.Control.Sidebar.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js
+[url] - [code-200] - https://cis.waterfy.net/js/init.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/dist/spin.min.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/leaflet/leaflet.js
+[url] - [code-200] - https://cis.waterfy.net/leaflet/dist/leaflet.markercluster-src.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@elastic/apm-rum@5/dist/bundles/elastic-apm-rum.umd.js

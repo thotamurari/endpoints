@@ -1,0 +1,8 @@
+https://developers.binance.com/en
+[url] - [code-200] - https://bin.bnbstatic.com/static/runtime/react/react.production.16.14.0.js
+[url] - [code-200] - https://bin.bnbstatic.com/static/runtime/webpack-34540b3033b943c74860.js
+[url] - [code-200] - https://bin.bnbstatic.com/static/runtime/react-dom/react-dom.production.16.14.0.js
+[url] - [code-200] - https://bin.bnbstatic.com/static/runtime/polyfill-e3d5f8ef174594c94b8a.js
+[url] - [code-200] - https://bin.bnbstatic.com/static/chunks/framework.a9e10edd.js
+[url] - [code-200] - https://bin.bnbstatic.com/static/runtime/main-a41c5d0d724ba0b3c1b9.js
+[url] - [code-200] - https://bin.bnbstatic.com/static/chunks/commons.03ea7db1.js

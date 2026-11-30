@@ -1,0 +1,7 @@
+https://mobilitybot.ciostage.accenture.com/robots.txt
+https://mobilitybot.ciostage.accenture.com/sitemap.xml
+https://mobilitybot.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://mobilitybot.ciostage.accenture.com/robots.txt matched!
+[ xml ] https://mobilitybot.ciostage.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://mobilitybot.ciostage.accenture.com/

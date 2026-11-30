@@ -1,0 +1,14 @@
+https://us.qubole.com
+https://us.qubole.com/users/sign_in?saml_login=true
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js
+https://us.qubole.com/users/confirmation/new
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.js
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+https://us.qubole.com/users/password/new
+[url] - [code-200] - https://d1qugffn0awuul.cloudfront.net/68_0_1/v2/qubole.registration_editions_container-b600d644917c63a1a67aea3eddad5cf480906c3772362b7c95310f6836fc669d.js
+https://us.qubole.com/users/sign_up
+https://us.qubole.com/s/awaiting_confirmation
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://du4pg90j806ok.cloudfront.net/js/touch-history/dist/conversionpath-0.3.9.min.js
+https://us.qubole.com/
+https://us.qubole.com/users/sign_up?saml_signup=true

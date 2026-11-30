@@ -1,0 +1,41 @@
+https://boeingpass-pre.boeing.com
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/cookieConsentLib.min.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/credentialProviderHost.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/jquery.base64.min.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/jsClasses.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/globalhandler.js
+
+[url] - [code-200] - https://boeingpass-pre.boeing.com/branding/js/branding.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/jquery-ui.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/libphonenumber.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/jquery-3.6.1.min.js
+[url] - [code-200] - https://boeingpass-pre.boeing.com/scripts/login.js
+[url] - [code-200] - https://js.maxmind.com/js/apis/geoip2/v2.1/geoip2.js
+https://boeingpass-pre.boeing.com/application/x-www-form-urlencoded
+https://boeingpass-pre.boeing.com/scripts/application/x-www-form-urlencoded
+https://boeingpass-pre.boeing.com/auth/interactivemessage
+https://boeingpass-pre.boeing.com/logout/request
+https://boeingpass-pre.boeing.com/scripts/index.jsp
+https://boeingpass-pre.boeing.com/home/sendError
+https://boeingpass-pre.boeing.com/index.jsp
+https://boeingpass-pre.boeing.com/home/extendSSPSessionExpiry
+https://boeingpass-pre.boeing.com/logout.jsp
+https://boeingpass-pre.boeing.com/auth/message
+https://boeingpass-pre.boeing.com/
+https://boeingpass-pre.boeing.com/text/html
+https://boeingpass-pre.boeing.com/text/xml
+https://boeingpass-pre.boeing.com/auth/auth
+https://boeingpass-pre.boeing.com/auth/resetPassword
+https://boeingpass-pre.boeing.com/auth/emailadmin
+https://boeingpass-pre.boeing.com/auth/retrieveUserID
+https://boeingpass-pre.boeing.com/scripts/text/html
+https://boeingpass-pre.boeing.com/auth/createOneTimeForEnrolment
+https://boeingpass-pre.boeing.com/scripts/text/plain
+https://boeingpass-pre.boeing.com/scripts/text/xml
+https://boeingpass-pre.boeing.com/auth/getPasswordRules
+https://boeingpass-pre.boeing.com/auth/getSecurityQuestions
+https://boeingpass-pre.boeing.com/auth/getAgentGUID
+https://boeingpass-pre.boeing.com/auth/verifyOneTimeForEnrolment
+https://boeingpass-pre.boeing.com/text/plain
+https://boeingpass-pre.boeing.com/scripts/mm/dd/yy
+https://boeingpass-pre.boeing.com/mm/dd/yy

@@ -1,0 +1,60 @@
+https://dashboard-rcbcpayportal.xendit.co
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/serviceWorker.js
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/static/js/index.f1ce9841.js
+https://dashboard-rcbcpayportal.xendit.co/manifest.json
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/static/js/8119.56ef5d7c.js
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/remoteEntry.js
+
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/logger.js
+https://dashboard-rcbcpayportal.xendit.co/jotai/utils
+https://dashboard-rcbcpayportal.xendit.co/text/css
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/__mf_require_base__.js
+https://dashboard-rcbcpayportal.xendit.co/text/javascript
+[url] - [code-200] - https://dashboard-apps.xendit.co/xentreasury/remoteEntry.js
+[url] - [code-200] - https://dashboard-apps.xendit.co/checkout/remoteEntry.js
+https://dashboard-rcbcpayportal.xendit.co/ConsentPage
+https://dashboard-rcbcpayportal.xendit.co/i18nResources
+https://dashboard-rcbcpayportal.xendit.co/RecurringDetails
+[url] - [code-200] - https://dashboard-rcbcpayportal.xendit.co/gtm.js
+https://dashboard-rcbcpayportal.xendit.co/InvoiceDetailsV2
+https://dashboard-rcbcpayportal.xendit.co/ServiceAgreement
+https://dashboard-rcbcpayportal.xendit.co/MultiplePaymentLinkDetails
+https://dashboard-rcbcpayportal.xendit.co/OnDemandDetails
+https://dashboard-rcbcpayportal.xendit.co/PaymentLinks
+https://dashboard-rcbcpayportal.xendit.co/PaymentLinksCreate
+https://dashboard-rcbcpayportal.xendit.co/NexBusinessAccountOpened
+https://dashboard-rcbcpayportal.xendit.co/react-syntax-highlighter/refractor-import
+https://dashboard-rcbcpayportal.xendit.co/
+https://dashboard-rcbcpayportal.xendit.co/Invoice
+https://dashboard-rcbcpayportal.xendit.co/Error
+https://dashboard-rcbcpayportal.xendit.co/i18n
+https://dashboard-rcbcpayportal.xendit.co/BatchPaymentLinkDetails
+https://dashboard-rcbcpayportal.xendit.co/BusinessBankings
+https://dashboard-rcbcpayportal.xendit.co/Settings
+[url] - [code-200] - https://www.googletagmanager.com/gtm.js?id=GTM-T75L6CR
+https://dashboard-rcbcpayportal.xendit.co/Recurring
+https://dashboard-rcbcpayportal.xendit.co/Home
+https://dashboard-rcbcpayportal.xendit.co/BatchPaymentLinks
+https://dashboard-rcbcpayportal.xendit.co/AccountOpened
+https://dashboard-rcbcpayportal.xendit.co/api/auth/token/refresh
+https://dashboard-rcbcpayportal.xendit.co/api/v2/users/2fa
+https://dashboard-rcbcpayportal.xendit.co/api/auth/email
+https://dashboard-rcbcpayportal.xendit.co/api/v2/auth/otp-login
+https://dashboard-rcbcpayportal.xendit.co/api/authorize_authenticator_login!
+https://dashboard-rcbcpayportal.xendit.co/api/setup_mfa
+https://dashboard-rcbcpayportal.xendit.co/api/businesses
+https://dashboard-rcbcpayportal.xendit.co/api/v2/accounts-platform/dashboard/users/registration
+https://dashboard-rcbcpayportal.xendit.co/api/v2/auth/authorize-otp-login
+https://dashboard-rcbcpayportal.xendit.co/flash/compiled/FontList.swf
+https://dashboard-rcbcpayportal.xendit.co/api/v2/user/mfa-app
+https://dashboard-rcbcpayportal.xendit.co/api/mfa_backup_code
+https://dashboard-rcbcpayportal.xendit.co/api/auth/token
+https://dashboard-rcbcpayportal.xendit.co/application/json
+https://dashboard-rcbcpayportal.xendit.co/store/engagement/actions
+https://dashboard-rcbcpayportal.xendit.co/store
+https://dashboard-rcbcpayportal.xendit.co/store/customInvoice/actions
+https://dashboard-rcbcpayportal.xendit.co/mfe-config
+https://dashboard-rcbcpayportal.xendit.co/store/recurring/actions
+https://dashboard-rcbcpayportal.xendit.co/store/invoice/actions
+https://dashboard-rcbcpayportal.xendit.co/store/onDemand/actions

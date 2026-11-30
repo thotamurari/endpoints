@@ -1,0 +1,5 @@
+https://performance.api.accredible.com/v1/credentials/*
+https://performance.api.accredible.com/v1/issuer/credentials/*
+https://performance.api.accredible.com/v1/issuer/groups/*
+https://performance.api.accredible.com/
+https://performance.api.accredible.com

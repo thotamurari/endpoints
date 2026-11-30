@@ -1,0 +1,9 @@
+https://secure-drop.ethereum.org
+[url] - [code-200] - https://secure-drop.ethereum.org/static/js/public-keys.js
+[url] - [code-200] - https://secure-drop.ethereum.org/static/js/app.js
+[url] - [code-200] - https://secure-drop.ethereum.org/static/js/dropzone.min.js
+https://secure-drop.ethereum.org/static/site.webmanifest
+
+[url] - [code-200] - https://secure-drop.ethereum.org/static/js/es6-promise.min.js
+[url] - [code-200] - https://secure-drop.ethereum.org/static/js/openpgp.min.js
+https://secure-drop.ethereum.org/submit-encrypted-data

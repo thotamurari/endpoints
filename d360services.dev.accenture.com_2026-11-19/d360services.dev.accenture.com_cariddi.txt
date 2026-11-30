@@ -1,0 +1,7 @@
+https://d360services.dev.accenture.com/robots.txt
+https://d360services.dev.accenture.com/sitemap.xml
+https://d360services.dev.accenture.com/
+https://d360services.dev.accenture.com/NCR/NCRService.svc?singleWsdl
+https://d360services.dev.accenture.com/NCR/NCRService.svc?disco
+https://d360services.dev.accenture.com/NCR/NCRService.svc?wsdl
+[ txt ] https://d360services.dev.accenture.com/robots.txt matched!

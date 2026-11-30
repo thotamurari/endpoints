@@ -1,0 +1,101 @@
+https://touchless-testing.accenture.com
+https://touchless-testing.accenture.com/qe-mesh/
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/ws.js?v=20261117pt
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/theme-switcher.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/persona-labels.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/router.js?v=20261028a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/element-status.js?v=20261029a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_jira.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/mcp_chat.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/ae_test_runs.js?v=20261117pt
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/super_agents.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/llm_providers.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/ae_flak.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/api.js?v=20261119s61
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/agent_chat.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/branding.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/workflow_graph.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_grid.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/mcp_registry.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/defects.js?v=20261118e9
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/confluence_map.js?v=20261113a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/changes.js?v=20261116s57
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/agents.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_smtp.js?v=20261114a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_hub.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/chat.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/signals.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/profile.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/utils.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/simulate.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_servicenow.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/event_bus.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/password_policy.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/artifacts.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_confluence.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/deletion_copies.js?v=20261117d55d
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/token_tracking.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/scoring_thresholds.js?v=20261107a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_git.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/audit.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/settings.js?v=20261113a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/command_center.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_xray.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_outlook.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/init.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/hooks.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/code_features.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/ae_self_heal.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/state.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/mcp.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/maturity.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/integrations_ci.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/run_console.js?v=20261119f3
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/override.js?v=20261119s61
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/notifications.js?v=20261114b
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/rag.js?v=20261115s51
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/classification.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/scenarios.js?v=20261114a
+
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/assistant.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/osm_dataflow.js?v=20261107a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/vendor/codemirror/python.min.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/view_components.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/auth.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/critical_paths.js?v=20261119s61
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/view_summary.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/cp_test_execution.js?v=20261119t4a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/project_context.js?v=20261115s55b3
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/skills.js?v=20261028d
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/ae_test_gen.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/run_history.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/ui/node_canvas.js?v=20261027f
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/page_heatmap.js?v=20261027a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/release_pipeline.js?v=20261104b
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/telemetry.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/user_management.js?v=20261027c
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/trends.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/discovery.js?v=20261102a
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/vendor/codemirror/codemirror.min.js
+https://touchless-testing.accenture.com/api/persona-labels
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/watchtower.js
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/overall_system_map.js?v=20261115s52
+https://touchless-testing.accenture.com/api/personas/custom
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/script_console.js?v=20261119f5
+https://touchless-testing.accenture.com/auth/preferences
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/capability_manager.js?v=20261116s58c
+[url] - [code-200] - https://touchless-testing.accenture.com/qe-mesh/static/js/views/cp_flow.js?v=20261118m17
+https://touchless-testing.accenture.com/api/workflow/element-status
+https://touchless-testing.accenture.com/api/notifications/read
+https://touchless-testing.accenture.com/auth/logout
+https://touchless-testing.accenture.com/api/jira/stories
+https://touchless-testing.accenture.com/login
+https://touchless-testing.accenture.com/api/branding
+https://touchless-testing.accenture.com/api/jira/sprints
+https://touchless-testing.accenture.com/api/custom-code
+https://touchless-testing.accenture.com/api/test/executions?limit=30
+https://touchless-testing.accenture.com/auth/me
+https://touchless-testing.accenture.com/api/custom-code/
+https://touchless-testing.accenture.com/ae/studio?token=
+https://touchless-testing.accenture.com/api/automation/catalogue/compute-page-heatmap
+https://touchless-testing.accenture.com/api/skills

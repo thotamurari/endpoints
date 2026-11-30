@@ -1,0 +1,10 @@
+https://hiphop.yourepo.com/
+https://hiphop.yourepo.com/.well-known/
+https://hiphop.yourepo.com/Release
+https://hiphop.yourepo.com/cgi-bin
+https://hiphop.yourepo.com/payment_endpoint
+https://hiphop.yourepo.com/*.inc$
+https://hiphop.yourepo.com/*.cgi
+https://hiphop.yourepo.com/*.bz2$
+https://hiphop.yourepo.com/*.deb$
+https://hiphop.yourepo.com

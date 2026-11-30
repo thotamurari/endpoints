@@ -1,0 +1,67 @@
+https://helpcenter.galaxus.be/children
+https://helpcenter.galaxus.be/groups
+https://helpcenter.galaxus.be/organizations
+https://helpcenter.galaxus.be/requests
+https://helpcenter.galaxus.be/registration
+https://helpcenter.galaxus.be/plans
+https://helpcenter.galaxus.be/accounts
+https://helpcenter.galaxus.be/account
+https://helpcenter.galaxus.be/proxy
+https://helpcenter.galaxus.be/rules
+https://helpcenter.galaxus.be/tags
+https://helpcenter.galaxus.be/ticket_fields
+https://helpcenter.galaxus.be/reports
+https://helpcenter.galaxus.be/search
+https://helpcenter.galaxus.be/slas
+https://helpcenter.galaxus.be/integrations
+https://helpcenter.galaxus.be/users
+https://helpcenter.galaxus.be/suspended_tickets
+https://helpcenter.galaxus.be/events
+https://helpcenter.galaxus.be/console
+https://helpcenter.galaxus.be/requests/*/satisfaction/
+https://helpcenter.galaxus.be/hc/activity
+https://helpcenter.galaxus.be/hc/change_language/
+https://helpcenter.galaxus.be/hc/communities/public/topics/*?*filter=
+https://helpcenter.galaxus.be/hc/communities/public/questions$
+https://helpcenter.galaxus.be/hc/communities/public/questions?*filter=
+https://helpcenter.galaxus.be/hc/communities/public/questions/unanswered
+https://helpcenter.galaxus.be/hc/*/signin
+https://helpcenter.galaxus.be/hc/requests/
+https://helpcenter.galaxus.be/hc/*/requests/
+https://helpcenter.galaxus.be/hc/*/requests/new
+https://helpcenter.galaxus.be/hc/*/search
+https://helpcenter.galaxus.be/api/v2/help_center/*/articles/*/stats/view
+https://helpcenter.galaxus.be/api/v2/help_center/community/posts/*/stats/view
+https://helpcenter.galaxus.be/access/normal
+https://helpcenter.galaxus.be/access/sso_bypass
+https://helpcenter.galaxus.be/access/unauthenticated
+https://helpcenter.galaxus.be/theming
+https://helpcenter.galaxus.be/knowledge
+https://helpcenter.galaxus.be/access/
+https://helpcenter.galaxus.be/auth/
+https://helpcenter.galaxus.be/cdn-cgi/
+https://helpcenter.galaxus.be/tickets
+https://helpcenter.galaxus.be
+https://helpcenter.galaxus.be/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fdigitec.zendesk.com&auth_origin=7609896231570%2Ctrue%2Ctrue&brand_id=7609896231570&locale=8&return_to=https%3A%2F%2Fhelpcenter.galaxus.be%2F&theme=hc
+https://helpcenter.galaxus.be/agent/admin/ticket_fields
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Ftickets&brand_id=7609896231570&SAMLRequest=fZFRT8IwFIXf%2BRVL37ut22DQsJEFYrIEjQH1wbfa3Unj2mJvh%2BivN0xJMFFf%0A7z0n597vzBdH3QUHcKisKQgLY7IoR3MUutvzqvc7s4HXHtAHR90Z5MOiIL0z%0A3ApUyI3QgNxLvq2u1zwJY7531ltpO3Jh%2Bd8hEMF5ZQ0J6lVBTgZH2zgfs6fx%0AlMqGzWiWTQSdxpDSSZtnAvKsbfOMBDViD7VBL4wvSBInE8oYZbM7lvI05Sx5%0AJMHD%2BbskjElQncOW1mCvwW3BHZSE%2B826IDvv98ijqFHPyoMMP8A0gC%2BhtDoS%0AUgJidLqOlAMhPqS78hf1PLoUfPO8ERrq1a3tlHwPqq6zb0sHwkNBvOuBBFfW%0AaeH%2FZsVCNkxUQ9tBykEL1VVN4wCRROVX6s%2FiytEn%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Frules&brand_id=7609896231570&SAMLRequest=fZHNTsMwEITvfYrI9yR2nP5ZTaqoFVKkglALHLgZZ0stYrt4nVJ4etRApSIB%0A190Zze43s%2FnRtNEBPGpnC8ISSublYIbStHtRdWFn1%2FDaAYboaFqLol8UpPNW%0AOIkahZUGUAQlNtX1SmQJFXvvglOuJReW%2Fx0SEXzQzpKoXhbkZPDxZDwaZ2xM%0A42nO8zhXk2n8tJ3ImHI%2BpLmkfDJUJKoRO6gtBmlDQTKajWLGYja9Y1xwLhh%2F%0AJNHD%2BbssoSSqzmELZ7Ez4DfgD1rB%2FXpVkF0IexRp2uhnHUAlH2AbwJdEOZNK%0ApQAxPV1Hyp6Q6NN9%2BYt6ll4KvnneSAP18ta1Wr1HVdu6t4UHGaAgwXdAoivn%0AjQx%2Fs2IJ6ye6ibe9VICRuq2axgMiScuv1J%2FFlYNP%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Freports&brand_id=7609896231570&SAMLRequest=fZFRT8IwFIXf%2BRVN37ut2xBt2MgCMSFBY0B98K20F2lcW%2BztEP31hikJJurr%0Avefk3Pud8eRgW7KHgMa7ivIko5N6MEZp251ourh1S3jtACM52Nah6BcV7YIT%0AXqJB4aQFFFGJVXOzEHmSiV3w0Svf0jPL%2Fw6JCCEa7yiZzyp6NATGR0UmQY9Y%0AXuhLVkKesTXoDSuHw7K8hHKUDdeUzBE7mDuM0sWK5ll%2BwThn%2FOqeF6IoBC%2Be%0AKHk8fZcnGSXNKWzqHXYWwgrC3ih4WC4quo1xhyJNtXk2EVTyAU4DviTK21Qq%0ABYjp8Tpa94REnx7qX9Tj9FzwzfNWWpjP7nxr1Dtp2ta%2FTQPICBWNoQNKrn2w%0AMv7Niie8nxjNNr1UgJWmbbQOgEjT%2Biv1Z3H14BM%3D%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Fsuspended_tickets&brand_id=7609896231570&SAMLRequest=fZFLT8MwEITv%2FRWR707iPAqxmlRRK6RKBaEWOHAzzpZa%2BFG8Tin8etRApSIB%0A190Zze43k%2BnB6GgPHpWzNWFxSqbNaILC6B1v%2B7C1K3jtAUN0MNoiHxY16b3l%0ATqBCboUB5EHydXu95Fmc8p13wUmnyZnlf4dABB%2BUsyRazGtyNHhaXrKxLNgF%0AzSvIaCELoGLDMlqWomJF%2BQRdV5FogdjDwmIQNtQkS7MxZYyy6o7lPM85yx9J%0A9HD6LotTErWnsJmz2Bvwa%2FB7JeF%2BtazJNoQd8iTp1LMKIOMPsB3gSyydSYSU%0AgJgcryPNQIgP6b75RT1JzgXfPG%2BEgcX81mkl36NWa%2Fc28yAC1CT4Hkh05bwR%0A4W9WLGbDRHV0M0g5GKF023UeEEnSfKX%2BLK4ZfQI%3D%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Forganizations&brand_id=7609896231570&SAMLRequest=fZFRT8IwFIXf%2BRVN37utG7CsYSMLxGQJGgPqg2%2B1u0jj2mJvh%2BivN0xJMFFf%0A7z0n597vzOZH05EDeNTOlpRHCZ1XoxlK0%2B1F3YedXcNrDxjI0XQWxbAoae%2Bt%0AcBI1CisNoAhKbOrrlUijROy9C065jl5Y%2FndIRPBBO0tJsyzpyeDZOEmnMp9s%0AWZZzxcaSp0zmOWcFSGgnRaGekoKSBrGHxmKQNpQ0TdIp45zx4o5nIssEzx4p%0AeTh%2Fl0YJJfU5bOEs9gb8BvxBK7hfr0q6C2GPIo5b%2FawDqOgDbAv4EilnYqkU%0AIMan62g1EBJDuq9%2BUc%2FiS8E3zxtpoFneuk6rd1J3nXtbeJABShp8D5RcOW9k%0A%2BJsVj%2Fgw0S3bDlIBRuqublsPiDSuvlJ%2FFleNPgE%3D%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be&brand_id=7609896231570&SAMLRequest=fZHNasMwEITveQqhu2zLNrEjYgeTUDCkpaQ%2Fh96EvGlELSnVymnapy9xG0ih%0A7XV3htn9Zr44mp4cwKN2tqI8SuiinsxRmn4vmiHs7AZeB8BAjqa3KMZFRQdv%0AhZOoUVhpAEVQ4q65Xos0SsTeu%2BCU6%2BmF5X%2BHRAQftLOUtKuKngyeld20TLdF%0Azopsxlk%2BLSUroSjZLCvzPMmLtISCkhZxgNZikDZUNE3SKeOc8dk9z0SWCZ49%0AUfJ4%2Fi6NEkqac9jSWRwM%2BDvwB63gYbOu6C6EPYo47vSzDqCiD7Ad4EuknIml%0AUoAYn66j9UhIjOm%2B%2FkU9jy8F3zxvpIF2det6rd5J0%2FfubelBBqho8ANQcuW8%0AkeFvVjzi40R3bDtKBRip%2B6brPCDSuP5K%2FVlcPfkE%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Ftags&brand_id=7609896231570&SAMLRequest=fZFPTwIxEMXvfIqm9%2B5uC%2FKnYZdsICaboDGgHryV7iCN2xY7XUQ%2FvWGVBBP1%0AOvNe3szvTWdH25ADBDTe5ZQnGZ0VvSkq2%2Bxl2cadW8FrCxjJ0TYOZbfIaRuc%0A9AoNSqcsoIxarsubpRRJJvfBR699Qy8s%2FzsUIoRovKOkWuT0ZAhsI8QIMj5i%0Am%2BG4ZoOaX7HxECZsONJcDARkgy2npEJsoXIYlYs5FZkYMs4Zn9zzvuz3JRdP%0AlDyevxNJRkl5Dpt7h62FsIZwMBoeVsuc7mLco0zT2jybCDr5AFcDviTa21Rp%0ADYjp6TpadIRklx6KX9TT9FLwzfNWWagWd74x%2Bp2UTePf5gFUhJzG0AIl1z5Y%0AFf9mxRPeTUzNtp1UglWmKes6ACJNi6%2FUn8UVvU8%3D%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be&brand_id=7609896231570&SAMLRequest=fZFPT8JAEMXvfIrN3rfttiiwoSUNxKQJGgPqwduyHWTj%2FsGdLaKf3lA1wUS9%0AzryXN%2FN709nRGnKAgNq7kvIko7NqMEVpzV7UXdy5Fbx0gJEcrXEo%2BkVJu%2BCE%0Al6hROGkBRVRiXV8vRZ5kYh989Mobemb53yERIUTtHSXNoqQnQ2Dj0ZYXF2rE%0Acr4FNszGY7bhXLFhrrLNZNgWko8oaRA7aBxG6WJJ8yy%2FZJwzPrnjhSgKwYtH%0ASh6%2Bv8uTjJL6O2zuHXYWwhrCQSu4Xy1LuotxjyJNW%2F2kI6jkHVwL%2BJwob1Op%0AFCCmp%2Bto1RMSfXqoflFP03PBF88baaFZ3Hqj1RupjfGv8wAyQklj6ICSKx%2Bs%0AjH%2Bz4gnvJ7pl214qwEpt6rYNgEjT6jP1Z3HV4AM%3D%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Ftheming&brand_id=7609896231570&SAMLRequest=fZFRT8IwFIXf%2BRVN37utGwg0bGSBmCxBY0B98K3rLtK4ttjbIfrrDVMSTNTX%0Ae8%2FJufc7s%2FnRtOQAHrWzOeVRQufFYIbStHtRdmFn1%2FDaAQZyNK1F0S9y2nkr%0AnESNwkoDKIISm%2FJmJdIoEXvvglOupReW%2Fx0SEXzQzlJSLXN6Mnim6sloXMua%0ApQkfsaGEmtVQczat%2BZgPR5OGbxtKKsQOKotB2pDTNEmvGOeMT%2B95JrJM8OyJ%0Aksfzd2mUUFKewxbOYmfAb8AftIKH9SqnuxD2KOK40c86gIo%2BwDaAL5FyJpZK%0AAWJ8uo4WPSHRp%2FviF%2FUsvhR887yVBqrlnWu1eidl27q3hQcZIKfBd0DJtfNG%0Ahr9Z8Yj3E92wbS8VYKRuy6bxgEjj4iv1Z3HF4BM%3D%0A
+https://login.microsoftonline.com/35aa8c5b-ac0a-4b15-9788-ff6dfa22901f/saml2?RelayState=https%3A%2F%2Fhelpcenter.galaxus.be%2Fusers&brand_id=7609896231570&SAMLRequest=fZFRT8IwFIXf%2BRVN37ut25jQsJEFYrIEjQH1wbemu0jj2mJvh%2BivN0xJMFFf%0A7z0n597vzOZH05EDeNTOlpRHCZ1XoxlK0%2B1F3YedXcNrDxjI0XQWxbAoae%2Bt%0AcBI1CisNoAhKbOqblUijROy9C065jl5Y%2FndIRPBBO0tJsyzpyeBZkkqVTfMJ%0AS%2FJiy%2FK8vWITSCQb8wlkMJbjothS0iD20FgM0oaSpklaMM4Zn97zTGSZ4NkT%0AJY%2Fn79IooaQ%2Bhy2cxd6A34A%2FaAUP61VJdyHsUcRxq591ABV9gG0BXyLlTCyV%0AAsT4dB2tBkJiSPfVL%2BpZfCn45nkrDTTLO9dp9U7qrnNvCw8yQEmD74GSa%2BeN%0ADH%2Bz4hEfJrpl20EqwEjd1W3rAZHG1Vfqz%2BKq0Sc%3D%0A
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://helpcenter.galaxus.be/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

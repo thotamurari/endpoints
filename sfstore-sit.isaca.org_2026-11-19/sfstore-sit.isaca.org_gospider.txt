@@ -1,0 +1,14 @@
+https://sfstore-sit.isaca.org/
+https://sfstore-sit.isaca.org/?*un=*&pw=*
+https://sfstore-sit.isaca.org/?*pw=*&un=*
+https://sfstore-sit.isaca.org/secur/frontdoor.jsp?*sid=*
+https://sfstore-sit.isaca.org/secur/contentDoor?*sid=*
+https://sfstore-sit.isaca.org/secur/myDomainDoor?*sid=*
+https://sfstore-sit.isaca.org/secur/LoginInterstitial.apexp
+https://sfstore-sit.isaca.org/secur/login_portal.jsp?*pw=*
+https://sfstore-sit.isaca.org/sserv/login.jsp?*pw=*
+https://sfstore-sit.isaca.org/login.jsp?*pw=*
+https://sfstore-sit.isaca.org/login/login.jsp?*pw=*
+https://sfstore-sit.isaca.org/secur/login_page.jsp?*pw=*
+https://sfstore-sit.isaca.org/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://sfstore-sit.isaca.org

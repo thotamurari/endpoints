@@ -1,0 +1,10 @@
+https://energy.yourepo.com/
+https://energy.yourepo.com/.well-known/
+https://energy.yourepo.com/Release
+https://energy.yourepo.com/cgi-bin
+https://energy.yourepo.com/payment_endpoint
+https://energy.yourepo.com/*.inc$
+https://energy.yourepo.com/*.cgi
+https://energy.yourepo.com/*.bz2$
+https://energy.yourepo.com/*.deb$
+https://energy.yourepo.com

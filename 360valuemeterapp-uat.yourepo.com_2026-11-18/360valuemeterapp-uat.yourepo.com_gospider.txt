@@ -1,0 +1,10 @@
+https://360valuemeterapp-uat.yourepo.com/
+https://360valuemeterapp-uat.yourepo.com/.well-known/
+https://360valuemeterapp-uat.yourepo.com/Release
+https://360valuemeterapp-uat.yourepo.com/cgi-bin
+https://360valuemeterapp-uat.yourepo.com/payment_endpoint
+https://360valuemeterapp-uat.yourepo.com/*.inc$
+https://360valuemeterapp-uat.yourepo.com/*.cgi
+https://360valuemeterapp-uat.yourepo.com/*.bz2$
+https://360valuemeterapp-uat.yourepo.com/*.deb$
+https://360valuemeterapp-uat.yourepo.com

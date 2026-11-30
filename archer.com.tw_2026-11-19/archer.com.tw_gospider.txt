@@ -1,0 +1,32 @@
+https://archer.com.tw
+https://archer.com.tw/wp-content/uploads/wc-logs/
+https://archer.com.tw/wp-content/uploads/woocommerce_transient_files/
+https://archer.com.tw/wp-content/uploads/woocommerce_uploads/
+https://archer.com.tw/*?add-to-cart=
+https://archer.com.tw/*?*add-to-cart=
+https://archer.com.tw/wp-admin/
+https://archer.com.tw/wp-admin/admin-ajax.php
+https://archer.com.tw/about/valuation/
+https://archer.com.tw/
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/add-to-any/addtoany.min.js?ver=1.1
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=10.7.0
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.7.0
+[url] - [code-200] - https://archer.com.tw/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.7.0
+[url] - [code-200] - https://archer.com.tw/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.7.0
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/js_composer/assets/js/vendors/woocommerce-add-to-cart.js?ver=6.9.0
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=10.7.0
+[url] - [code-200] - https://archer.com.tw/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.10.7.0
+https://archer.com.tw/about/about-us/
+[url] - [code-200] - https://archer.com.tw/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.5.18
+https://archer.com.tw/portfolio-item/%E6%96%B0%E5%8C%97%E5%B8%82%E9%A8%8E%E6%A8%93%E6%95%B4%E5%B9%B3/
+[url] - [code-200] - https://archer.com.tw/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+[url] - [code-200] - https://archer.com.tw/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.10.7.0
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.5.31
+[url] - [code-200] - https://archer.com.tw/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.10.7.0

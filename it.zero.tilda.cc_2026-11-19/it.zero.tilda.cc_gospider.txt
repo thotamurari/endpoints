@@ -1,0 +1,20 @@
+https://it.zero.tilda.cc/tilda/form*
+https://it.zero.tilda.cc/tilda/rec*
+https://it.zero.tilda.cc/tilda/click*
+https://it.zero.tilda.cc/tilda/scroll*
+https://it.zero.tilda.cc/tilda/popup*
+https://it.zero.tilda.cc/tilda/cart*
+https://it.zero.tilda.cc/tilda/product*
+https://it.zero.tilda.cc/tilda/event*
+https://it.zero.tilda.cc/*_escaped_fragment_*
+https://it.zero.tilda.cc/members/login*
+https://it.zero.tilda.cc/members/signup*
+https://it.zero.tilda.cc/
+https://it.zero.tilda.cc/ru/
+https://it.zero.tilda.cc/ru/templates/
+https://it.zero.tilda.cc/templates
+https://it.zero.tilda.cc
+[url] - [code-200] - https://cdn.weglot.com/weglot.min.js?api_key=wg_280a5b23c7cd274586e86358619f57b96&hide_switcher=true
+[url] - [code-200] - https://cdn.weglot.com/weglot.js?api_key=wg_280a5b23c7cd274586e86358619f57b96&hide_switcher=true
+[url] - [code-200] - https://members.tildaapi.com/frontend/js/tilda-members-init.min.js?t=1795068050
+[url] - [code-200] - https://members.tildaapi.com/frontend/js/tilda-members-init.js?t=1795068050

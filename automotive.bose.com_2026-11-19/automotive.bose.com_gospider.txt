@@ -1,0 +1,146 @@
+https://automotive.bose.com/core/*.css$
+https://automotive.bose.com/core/*.css?
+https://automotive.bose.com/core/*.js$
+https://automotive.bose.com/core/*.js?
+https://automotive.bose.com/core/*.gif
+https://automotive.bose.com/core/*.jpg
+https://automotive.bose.com/core/*.jpeg
+https://automotive.bose.com/core/*.png
+https://automotive.bose.com/core/*.svg
+https://automotive.bose.com/profiles/*.css$
+https://automotive.bose.com/profiles/*.css?
+https://automotive.bose.com/profiles/*.js$
+https://automotive.bose.com/profiles/*.js?
+https://automotive.bose.com/profiles/*.gif
+https://automotive.bose.com/profiles/*.jpg
+https://automotive.bose.com/profiles/*.jpeg
+https://automotive.bose.com/profiles/*.png
+https://automotive.bose.com/profiles/*.svg
+https://automotive.bose.com/core/
+https://automotive.bose.com/profiles/
+https://automotive.bose.com/READ
+https://automotive.bose.com/composer/M
+https://automotive.bose.com/composer/Plugin/ProjectM
+https://automotive.bose.com/composer/Plugin/Sca
+https://automotive.bose.com/composer/Plugin/VendorH
+https://automotive.bose.com/composer/T
+https://automotive.bose.com/modules/R
+https://automotive.bose.com/sites/R
+https://automotive.bose.com/themes/R
+https://automotive.bose.com/web.c
+https://automotive.bose.com/adm
+https://automotive.bose.com/comment/r
+https://automotive.bose.com/filter/t
+https://automotive.bose.com/node/a
+https://automotive.bose.com/sea
+https://automotive.bose.com/user/r
+https://automotive.bose.com/user/p
+https://automotive.bose.com/user/l
+https://automotive.bose.com/media/o
+https://automotive.bose.com/*/media/o
+https://automotive.bose.com/index.php/adm
+https://automotive.bose.com/index.php/comment/r
+https://automotive.bose.com/index.php/filter/t
+https://automotive.bose.com/index.php/node/a
+https://automotive.bose.com/index.php/sea
+https://automotive.bose.com/index.php/user/p
+https://automotive.bose.com/index.php/user/r
+https://automotive.bose.com/index.php/user/l
+https://automotive.bose.com/index.php/media/o
+https://automotive.bose.com/index.php/*/media/o
+https://automotive.bose.com
+https://automotive.bose.com/vehicles
+https://automotive.bose.com/news-stories/bringing-immersive-car-audio-experiences-ces-2025
+https://automotive.bose.com/vehicles/gmc
+https://automotive.bose.com/vehicles/hyundai/ioniq-9
+[url] - [code-200] - https://automotive.bose.com/core/misc/drupal.js?v=10.6.20
+https://automotive.bose.com/vehicles/cadillac
+https://automotive.bose.com/
+[url] - [code-200] - https://automotive.bose.com/core/assets/vendor/once/once.js?v=1.0.1
+https://automotive.bose.com/news-stories/women-automotive-future-cabin-experiences-and-electric-vehicle-leadership
+https://automotive.bose.com/technology-systems/active-sound-management
+https://automotive.bose.com/vehicles/kia
+[url] - [code-200] - https://automotive.bose.com/themes/custom/bose/js/scripts.js?v=1.6.x
+https://automotive.bose.com/vehicles/fiat
+https://automotive.bose.com/vehicles/porsche/macan-ev
+https://automotive.bose.com/news-stories/sound-boses-latest-sustainability-nod-nissan
+[url] - [code-200] - https://automotive.bose.com/modules/custom/bose_forge_auth/js/automotive.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/bose/js/masonry.pkgd.min.js?v=1.6.x
+https://automotive.bose.com/vehicles/mazda
+[url] - [code-200] - https://automotive.bose.com/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://automotive.bose.com/core/misc/drupal.init.js?v=10.6.20
+https://automotive.bose.com/vehicles/chevrolet/colorado
+https://automotive.bose.com/vehicles/hyundai
+https://automotive.bose.com/news-stories
+[url] - [code-200] - https://automotive.bose.com/core/assets/vendor/jquery/jquery.js?v=3.7.1
+https://automotive.bose.com/about
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/pixastic.custom.js?v=1.x
+https://automotive.bose.com/vehicles/honda
+https://automotive.bose.com/sound-power-las-vegas-2023
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/drupal.js?v=1.x
+https://automotive.bose.com/vehicles/chevrolet
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.carouFredSel-6.2.1-packed.js?v=1.x
+https://automotive.bose.com/news-stories/composed-road-bose-audio-comes-volvo-ex60
+https://automotive.bose.com/vehicles/honda/pilot
+https://automotive.bose.com/news-stories/celebrating-60-years-ultimate-rewind
+[url] - [code-200] - https://automotive.bose.com/modules/custom/bose_external_link_alert/js/bose_external_link_alert.js?v=1.1
+[url] - [code-200] - https://automotive.bose.com/modules/custom/nikadevs_cms/support/js/html2canvas.js?tnvxfq
+https://automotive.bose.com/news-stories/engineering-quieter-drive
+https://automotive.bose.com/vehicles/volvo
+https://automotive.bose.com/support-faqs
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.easing.1.3.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/core/misc/debounce.js?v=10.6.20
+[url] - [code-200] - https://automotive.bose.com/themes/custom/bose/js/slick.min.js?v=1.6.x
+https://automotive.bose.com/vehicles/nissan
+[url] - [code-200] - https://automotive.bose.com/modules/custom/bose_cookie_alert/js/bose_cookie_alert.js?v=1
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.selectBox.min.js?v=1.x
+https://automotive.bose.com/technology-systems
+https://automotive.bose.com/technology-systems/music
+https://automotive.bose.com/vehicles/honda/prologue
+[url] - [code-200] - https://automotive.bose.com/core/misc/progress.js?v=10.6.20
+[url] - [code-200] - https://automotive.bose.com/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://automotive.bose.com/modules/custom/nikadevs_cms/support/js/feedback.js?tnvxfq
+https://automotive.bose.com/vehicles/infiniti
+[url] - [code-200] - https://automotive.bose.com/core/misc/drupalSettingsLoader.js?v=10.6.20
+
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.imagesloaded.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.sparkline.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.tubular.1.0.js?v=1.x
+https://automotive.bose.com/technology-systems/seatcentric-experiences
+[url] - [code-200] - https://automotive.bose.com/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/isotope.pkgd.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.easypiechart.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.elevateZoom-3.0.8.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.fancybox.pack.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.stellar.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.knob.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/country.js?v=1.x
+https://automotive.bose.com/news-stories/bose-premium-sound-design-ioniq-9
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.appear.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.touchSwipe.min.js?v=1.x
+https://automotive.bose.com/vehicles/porsche
+https://automotive.bose.com/global-region-selector
+https://automotive.bose.com/vehicles/buick
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/spin.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.royalslider.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/ladda.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/price-regulator/jshashtable-2.1_src.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/main.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/SmoothScroll.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/price-regulator/jquery.dependClass-0.1.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/video.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/core/misc/ajax.js?v=10.6.20
+[url] - [code-200] - https://automotive.bose.com/core/misc/message.js?v=10.6.20
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/price-regulator/draggable-0.1.js?v=1.x
+https://automotive.bose.com/forge-auth
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/price-regulator/tmpl.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/masonry.pkgd.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/core/misc/announce.js?v=10.6.20
+https://automotive.bose.com/forge-auth-passcode
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/bootstrap.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/price-regulator/jquery.slider.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/price-regulator/jquery.numberformatter-1.2.3.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/morris.min.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/jquery.mb.YTPlayer.js?v=1.x
+[url] - [code-200] - https://automotive.bose.com/themes/custom/progressive/js/raphael.min.js?v=1.x

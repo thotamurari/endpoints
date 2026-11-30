@@ -1,0 +1,20 @@
+https://forex.co.th/
+https://forex.co.th:443/login_up.php
+https://forex.co.th:443/manifest.webmanifest?1794382018
+[url] - [code-200] - https://forex.co.th:443/modules/letsencrypt/global.js?1793651771
+[url] - [code-200] - https://forex.co.th:443/modules/notifier/global.js?1782764085
+[url] - [code-200] - https://forex.co.th:443/cp/javascript/externals/prototype.js?1794404139
+
+[url] - [code-200] - https://forex.co.th:443/cp/javascript/externals/require.js?1794404139
+[url] - [code-200] - https://forex.co.th:443/ui-library/plesk-ui-library.min.js?1793599765
+https://forex.co.th/modules/notifier/js/
+https://forex.co.th:443/modules/notifier/styles/
+https://forex.co.th:443/modules/notifier/js/
+https://forex.co.th:443/login_up.php?success_redirect_url=%2Fmodules%2Fnotifier%2Findex.php%2Fnotifications
+https://forex.co.th:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Foverview%2Fid%2F
+https://forex.co.th/modules/notifier/styles/
+https://forex.co.th:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Fview
+[url] - [code-200] - https://forex.co.th:443/cp/javascript/main.js?1794404139
+https://forex.co.th:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Ftext%2Fjavascript
+https://forex.co.th:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fjson
+https://forex.co.th:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fx-www-form-urlencoded

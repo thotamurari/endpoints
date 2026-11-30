@@ -1,0 +1,89 @@
+https://www.merkle.com/
+https://merkle.com/core/*.css$
+https://merkle.com/core/*.css?
+https://merkle.com/core/*.js$
+https://merkle.com/core/*.js?
+https://merkle.com/core/*.gif
+https://merkle.com/core/*.jpg
+https://merkle.com/core/*.jpeg
+https://merkle.com/core/*.png
+https://merkle.com/core/*.svg
+https://merkle.com/profiles/*.css$
+https://merkle.com/profiles/*.css?
+https://merkle.com/profiles/*.js$
+https://merkle.com/profiles/*.js?
+https://merkle.com/profiles/*.gif
+https://merkle.com/profiles/*.jpg
+https://merkle.com/profiles/*.jpeg
+https://merkle.com/profiles/*.png
+https://merkle.com/profiles/*.svg
+https://merkle.com/core/
+https://merkle.com/profiles/
+https://merkle.com/language-masters/
+https://merkle.com/README.txt
+https://merkle.com/web.config
+https://merkle.com/admin/
+https://merkle.com/comment/reply/
+https://merkle.com/filter/tips
+https://merkle.com/node/add/
+https://merkle.com/search/
+https://merkle.com/user/register/
+https://merkle.com/user/password/
+https://merkle.com/user/login/
+https://merkle.com/user/logout/
+https://merkle.com/index.php/admin/
+https://merkle.com/index.php/comment/reply/
+https://merkle.com/index.php/filter/tips
+https://merkle.com/index.php/node/add/
+https://merkle.com/index.php/search/
+https://merkle.com/index.php/user/password/
+https://merkle.com/index.php/user/register/
+https://merkle.com/index.php/user/login/
+https://merkle.com/index.php/user/logout/
+https://merkle.com/
+https://www.merkle.com/en/work.html
+https://www.merkle.com/en/work/case-studies/satair.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/merkle-site/clientlibs/clientlib-base.lc-0f16eef49a55f77050811a289cfdea60-lc.min.js
+https://www.merkle.com/en/capabilities.html
+https://www.merkle.com/en/about-us/location.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/core/wcm/components/commons/datalayer/acdl/core.wcm.components.commons.datalayer.acdl.lc-bf921af342fd2c40139671dbf0920a1f-lc.min.js
+https://www.merkle.com/en/about-us/merkle-dentsu.html
+https://www.merkle.com/en/legal-terms.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/core/wcm/components/commons/datalayer/v2/clientlibs/core.wcm.components.commons.datalayer.v2.lc-1e0136bad0acfb78be509234578e44f9-lc.min.js
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/clientlibs/granite/jquery/granite/csrf.lc-652a558c3774088b61b0530c184710d1-lc.min.js
+[url] - [code-200] - https://www.merkle.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js
+https://www.merkle.com/en/work/case-studies/burger-king.html
+https://www.merkle.com/en/about-us/industry-expertise.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/merkle-site/clientlibs/clientlib-merkle.lc-dca98f1c99cd5a5e569513712dd37844-lc.js
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/cq/testandtarget/clientlibs/testandtarget/atjs-integration.lc-401aa9ea1dd109fe7762186a74ae6c2b-lc.min.js
+https://www.merkle.com/en/about-us/partnerships/movable-ink.html
+https://www.merkle.com/en.html
+https://www.merkle.com/en/ai-expertise.html
+https://www.merkle.com/en/about-us.html
+https://www.merkle.com/en/about-us/partnerships/qualtrics.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js
+
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/merkle-site/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.js
+https://www.merkle.com/en/about-us/history.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/merkle-site/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js
+https://www.merkle.com/en/work/case-studies/novo-nordisk.html
+https://www.merkle.com/en/about-us/partnerships/talon-one.html
+https://www.merkle.com/en/about-us/industry-expertise/media-entertainment.html
+https://www.merkle.com/en/capabilities/engagement-loyalty.html
+https://www.merkle.com/en/work/case-studies/lumen.html
+https://www.merkle.com/en/work/case-studies/husqvarna.html
+https://www.merkle.com/en/disclosure-policy.html
+https://www.merkle.com/en/capabilities/merkle-arc.html
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/cq/personalization/clientlib/personalization/integrations/commons.lc-5370019fd157d93202ac2d6f771f04b8-lc.min.js
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/cq/testandtarget/clientlibs/testandtarget/parameters.lc-775c9eb7ff4c48025fbe3d707bcf5f55-lc.min.js
+[url] - [code-200] - https://www.merkle.com/etc.clientlibs/merkle-site/clientlibs/clientlib-merkle.lc-dca98f1c99cd5a5e569513712dd37844-lc.min.js
+https://www.merkle.com/en/privacy-policy/data-product-privacy-notice/control-your-personal-information.html
+https://www.merkle.com/en/careers.html
+https://www.merkle.com/en/about-us/industry-expertise/nonprofit.html
+https://www.merkle.com/en/about-us/partnerships.html
+https://www.merkle.com/en/email-preferences.html
+https://www.merkle.com/en/sitemap.html
+https://www.merkle.com/en/about-us/partnerships/figma.html
+https://www.merkle.com/en/cookie-notice.html
+https://www.merkle.com/en/capabilities/consulting-business-operations.html
+https://www.merkle.com/en/merkle-now.html

@@ -1,0 +1,123 @@
+https://dev.my.altium.com/
+https://dev.my.altium.com
+https://dev.my.altium.com?page=1
+https://auth.dev1.altium.com/signin?ReturnUrl=https://dev.my.altium.com/login?urlRedirect=/node/1606
+[url] - [code-200] - https://dev.my.altium.com/modules/custom/altium_onetrust/js/altium_onetrust.js
+
+https://dev.my.altium.com?page=0%2C1
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/dialog/dialog.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/message.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/contrib/views_infinite_scroll/js/infinite-scroll.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/jquery-patch-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/jquery.tabbable.shim.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/data-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/displace.js?v=10.6.9
+https://dev.my.altium.com/test-test-test
+[url] - [code-200] - https://cdn-shared.altium.com/development/wds/dist/components/wds-steps/wds-steps.js
+[url] - [code-200] - https://cdn-shared.altium.com/production/altium-user/index.min.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/dialog/dialog-deprecation.js?v=10.6.9
+[url] - [code-200] - https://cdn-shared.altium.com/production/onetrust/onetrust.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_custom/js/dams-customization.js?v=1
+[url] - [code-200] - https://cdn.dev.my.altium.com/themes/contrib/stable/js/ajax.js?v=10.6.9
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+https://dev.my.altium.com?page=0%2C0%2C1
+[url] - [code-200] - https://cdn-shared.altium.com/development/dams/dams.min.js
+[url] - [code-200] - https://cdn-shared.altium.com/production/altium-user/index.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/dialog/dialog.jquery-ui.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/modules/ckeditor5/js/ckeditor5.dialog.fix.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/position.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/debounce.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/plugin-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid_005/js/survey.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/controlgroup-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/mouse-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/ajax.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/dialog/dialog.ajax.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/button-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/unique-id-min.js?v=10.6.9
+https://dev.my.altium.com/discover
+[url] - [code-200] - https://cdn-shared.altium.com/development/wds/dist/components/wds-steps/wds-steps.min.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/draggable-min.js?v=10.6.9
+[url] - [code-200] - https://cdn-shared.altium.com/production/wds/dist/components/wds-sticky/wds-sticky.min.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widget-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/form-reset-mixin-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/labels-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/modules/views/js/ajax_view.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/drupal.init.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/progress.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/drupal.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/checkboxradio-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_bookmarks/js/bookmark_remove_command.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/modules/views/js/base.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/jquery.form.js?v=4.3.0
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/dialog/dialog.position.js?v=10.6.9
+[url] - [code-200] - https://cdn.optimizely.com/js/17860140010.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid_005/js/survey_snid_005.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/drupalSettingsLoader.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid_006/js/survey_snid_006.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/misc/announce.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/contrib/addtoany/js/addtoany.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_nbsp/js/altium_nbsp.js?v=1.x
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_custom/js/global-theme-info.js?top82q
+[url] - [code-200] - https://cdn-shared.altium.com/production/wds/dist/components/wds-sticky/wds-sticky.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid_006/js/survey.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_guide_statistics/js/altiumGuideStatistics.js?v=1.x
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery/jquery.min.js?v=3.7.1upd
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/version-min.js?v=10.6.9
+https://dev.my.altium.com?page=1%2C0%2C0
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_questions/js/altium_questions.js?v=0.2
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_user/js/segment_tracking.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_statistic/js/altium_statistic.js?v=1.x
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/lib/jquery.cookie.min.js
+https://dev.my.altium.com/?utm_source=altium-designer-app&utm_medium=referral&utm_campaign=my-altium&utm_content=article
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_video_share/js/altium-video-share-popup.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_upcoming_webinar/js/altiumUpcomingWebinar.js?v=2
+[url] - [code-200] - https://cdn-shared.altium.com/development/altium-all-pages/dist/main.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/ga_event_custom/js/ga_event_custom.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/contrib/better_exposed_filters/js/bef_select_all_none.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_video_links/js/ajax-links.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_upcoming_webinar/js/app.js?v=2
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_filter/js/altium-filter-statistics.js?top82q
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/lib/simplebar.min.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_bookmarks/js/altium_bookmarks_custom_control.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/dialog-min.js?v=10.6.9
+https://dev.my.altium.com/whats-new
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_filter/js/altium-filter.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery.ui/ui/widgets/resizable-min.js?v=10.6.9
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_video/js/video.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_upcoming_webinar/js/lib/moment-timezone-with-data.min.js?v=1.x
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/contrib/better_exposed_filters/js/better_exposed_filters.js?top82q
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/js.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_bookmarks/js/toaster_command.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid004/js/survey_snid004.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_video/js/video-next-playlist.js?top82q
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid003/js/survey_snid003.js?v=0.3
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/lib/bootstrap-modal.js
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/lib/jquery.cookie.js
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/survey_snid_000/js/survey_snid_000.js?v=0.2
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_upcoming_webinar/js/altiumUpcomingWebinarCommon.js?v=1.x
+[url] - [code-200] - https://cdn.dev.my.altium.com/core/assets/vendor/jquery/jquery.js?v=3.7.1upd
+https://dev.my.altium.com/learning/design-secrets
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/lib/bootstrap-modal.min.js
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/lib/jquery.tabslet.min.js
+[url] - [code-200] - https://files.dev.my.altium.com/themes/develop-1795006304/web/themes/custom/altium/html/public/theme/js/blocks.js
+https://dev.my.altium.com/?page=1
+[url] - [code-200] - https://cdn.dev.my.altium.com/modules/custom/altium_upcoming_webinar/js/lib/moment.min.js?v=1.x
+https://dev.my.altium.com/?page=1%2C0%2C0
+https://dev.my.altium.com/altium-questions2/set-progress
+https://dev.my.altium.com/?page=0%2C0%2C1
+https://dev.my.altium.com/?page=0%2C1
+[url] - [code-200] - https://go.altium.com/js/forms2/js/forms2.js
+https://dev.my.altium.com/altium_statistic/send
+https://dev.my.altium.com/altium-questions2/get-progress
+https://dev.my.altium.com/altium-progress/get

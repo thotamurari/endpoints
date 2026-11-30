@@ -1,0 +1,92 @@
+https://soporte.garena.com/children
+https://soporte.garena.com/groups
+https://soporte.garena.com/organizations
+https://soporte.garena.com/requests
+https://soporte.garena.com/registration
+https://soporte.garena.com/plans
+https://soporte.garena.com/accounts
+https://soporte.garena.com/account
+https://soporte.garena.com/proxy
+https://soporte.garena.com/rules
+https://soporte.garena.com/tags
+https://soporte.garena.com/ticket_fields
+https://soporte.garena.com/reports
+https://soporte.garena.com/search
+https://soporte.garena.com/slas
+https://soporte.garena.com/integrations
+https://soporte.garena.com/users
+https://soporte.garena.com/suspended_tickets
+https://soporte.garena.com/events
+https://soporte.garena.com/console
+https://soporte.garena.com/requests/*/satisfaction/
+https://soporte.garena.com/hc/activity
+https://soporte.garena.com/hc/change_language/
+https://soporte.garena.com/hc/communities/public/topics/*?*filter=
+https://soporte.garena.com/hc/communities/public/questions$
+https://soporte.garena.com/hc/communities/public/questions?*filter=
+https://soporte.garena.com/hc/communities/public/questions/unanswered
+https://soporte.garena.com/hc/*/signin
+https://soporte.garena.com/hc/requests/
+https://soporte.garena.com/hc/*/requests/
+https://soporte.garena.com/hc/*/requests/new
+https://soporte.garena.com/hc/*/search
+https://soporte.garena.com/api/v2/help_center/*/articles/*/stats/view
+https://soporte.garena.com/api/v2/help_center/community/posts/*/stats/view
+https://soporte.garena.com/access/normal
+https://soporte.garena.com/access/sso_bypass
+https://soporte.garena.com/access/unauthenticated
+https://soporte.garena.com/theming
+https://soporte.garena.com/knowledge
+https://soporte.garena.com/access/
+https://soporte.garena.com/auth/
+https://soporte.garena.com/cdn-cgi/
+https://soporte.garena.com/tickets
+https://soporte.garena.com/hc/es-419
+https://soporte.garena.com/auth/v3/signin?return_to=https%3A%2F%2Fsoporte.garena.com%2Freports&role=agent
+https://soporte.garena.com/agent/admin/ticket_fields
+https://zdauth.garena.com/?brand_id=360002627531&return_to=https%3A%2F%2Fsoporte.garena.com%2Frules&timestamp=1795114662
+https://zdauth.garena.com/?brand_id=360002627531&locale_id=1&return_to=https%3A%2F%2Fsoporte.garena.com&timestamp=1795114663
+https://soporte.garena.com/hc/theming_assets/01HZKSEF7BTWFRVBQ4GH33HKJQ
+https://soporte.garena.com/auth/v3/signin?return_to=https%3A%2F%2Fsoporte.garena.com%2Ftickets&role=agent
+https://soporte.garena.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fgarenasoporte.zendesk.com&auth_origin=360002627531%2Ctrue%2Ctrue&brand_id=360002627531&locale=1&return_to=https%3A%2F%2Fsoporte.garena.com%2F&theme=hc
+[url] - [code-200] - https://soporte.garena.com/hc/theming_assets/9357440/360002627531/script.js?digest=58681656776729
+https://zdauth.garena.com/?brand_id=360002627531&locale_id=1&return_to=https%3A%2F%2Fsoporte.garena.com%2Ftheming&timestamp=1795114664
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/hc/assets/jquery-ed472032c65bb4295993684c673d706a.js
+https://zdauth.garena.com/?brand_id=360002627531&locale_id=1194&return_to=https%3A%2F%2Fsoporte.garena.com%2Fhc%2Fes-419&timestamp=1795114665
+https://soporte.garena.com/hc/es-419/sections/360005952332-Juego
+https://zdauth.garena.com/?brand_id=360002627531&return_to=https%3A%2F%2Fsoporte.garena.com%2Fsuspended_tickets&timestamp=1795114663
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://ffsoporte.garena.com/hc/es-419
+[url] - [code-200] - https://static.zdassets.com/hc/assets/moment-3b62525bdab669b7b17d1a9d8b5d46b4.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://zdauth.garena.com/?brand_id=360002627531&return_to=https%3A%2F%2Fsoporte.garena.com%2Fusers&timestamp=1795114663
+https://zdauth.garena.com/?brand_id=360002627531&return_to=https%3A%2F%2Fsoporte.garena.com%2Ftags&timestamp=1795114662
+https://zdauth.garena.com/?brand_id=360002627531&locale_id=1194&return_to=https%3A%2F%2Fsoporte.garena.com%2Fhc%2Fes-419%2Frequests&timestamp=1795114665
+[url] - [code-200] - https://gst-static.garenanow.com/common/zendesk_auth/assets/index.77e81d33.js
+https://zdauth.garena.com/?brand_id=360002627531&return_to=https%3A%2F%2Fsoporte.garena.com%2Forganizations&timestamp=1795114662
+[url] - [code-200] - https://static.zdassets.com/hc/assets/es-419.9515f83b217594fadc22.js
+[url] - [code-200] - https://static.zdassets.com/hc/assets/hc_enduser-f4a04b6285ef8d4fd369deeaf227bdc0.js
+[url] - [code-200] - https://gst-static.garenanow.com/common/zendesk_auth/assets/polyfills-legacy.a1aca178.js
+https://soporte.garena.com/hc/es-419/articles/37908054326809--C%C3%B3mo-descargo-Free-Fire-si-mi-dispositivo-no-tiene-soporte-de-Google-Play-o-App-Store
+https://zdauth.garena.com/?brand_id=360002627531&locale_id=1194&return_to=https%3A%2F%2Fsoporte.garena.com%2Fhc%2Fes-419%2Fsections%2F360005952332-Juego&timestamp=1795114669
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+https://soporte.garena.com/hc/es-419/requests/new
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://zdauth.garena.com/?brand_id=360002627531&locale_id=1194&return_to=https%3A%2F%2Fsoporte.garena.com%2Fhc%2Fes-419%2Farticles%2F37908054326809--C%25C3%25B3mo-descargo-Free-Fire-si-mi-dispositivo-no-tiene-soporte-de-Google-Play-o-App-Store&timestamp=1795114673
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://soporte.garena.com/auth/v3/_next/
+https://soporte.garena.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://soporte.garena.com/auth/v3/password/forgot?brand_id=360002627531&return_to=https%253A%252F%252Fsoporte.garena.com%252Freports%253Fbrand_id%253D360002627531&locale=en-us
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://soporte.garena.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+https://soporte.garena.com/auth/v3/password/forgot?brand_id=360002627531&return_to=https%253A%252F%252Fsoporte.garena.com%252Ftickets%253Fbrand_id%253D360002627531&locale=en-us

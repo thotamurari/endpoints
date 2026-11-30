@@ -1,0 +1,9 @@
+https://api.data.amsterdam.nl/api/
+https://keys.api.data.amsterdam.nl/clients/v1/
+[url] - [code-200] - https://api.data.amsterdam.nl/api/dso_tables.js
+https://api.data.amsterdam.nl/v1/docs/
+
+https://api.data.amsterdam.nl/v1/
+[url] - [code-200] - https://api.data.amsterdam.nl/api/manual_apis.json
+https://api.data.amsterdam.nl/panorama
+[url] - [code-200] - https://t1.data.amsterdam.nl/infrarood2023_WM/tilejson.json

@@ -1,0 +1,28 @@
+https://butler.co.id/wp-admin/
+https://butler.co.id/wp-admin/admin-ajax.php
+https://butler.co.id
+https://butler.co.id/wp-login.php?redirect_to=https%3A%2F%2Fbutler.co.id%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?onload=onloadCallback&render=explicit
+[url] - [code-200] - https://butler.co.id/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+
+https://butler.co.id/feed/
+[url] - [code-200] - https://butler.co.id/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/youzify/includes/public/assets/js/youzify-profile.min.js?ver=3.5.5
+https://butler.co.id/comments/feed/
+[url] - [code-200] - https://butler.co.id/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://butler.co.id/wp-includes/js/jquery/ui/effect-fade.min.js?ver=1.14.2
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/youzify/includes/public/assets/js/youzify-slider.js?ver=3.5.5
+[url] - [code-200] - https://butler.co.id/wp-content/themes/generatepress/assets/js/menu.js?ver=3.6.1
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.1.0
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/youzify/includes/public/assets/js/youzify-slider.min.js?ver=3.5.5
+[url] - [code-200] - https://butler.co.id/wp-includes/js/jquery/ui/effect-fade.js?ver=1.14.2
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/youzify/includes/public/assets/js/youzify-wall.js?ver=3.5.5
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.1.0
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/youzify/includes/public/assets/js/youzify-wall.min.js?ver=3.5.5
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.1.0
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/elementor-pro/assets/js/frontend.js?ver=4.1.0
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/indonesia-butler-academy/assets/js/app.js?ver=2.0.1
+[url] - [code-200] - https://butler.co.id/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.1.0
+[url] - [code-200] - https://butler.co.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://butler.co.id/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://butler.co.id/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.6.1

@@ -1,0 +1,391 @@
+https://university.scylladb.com/wp-admin/admin-ajax.php
+https://university.scylladb.com/
+https://university.scylladb.com/university-reporting-metrics/
+https://university.scylladb.com/setup-a-scylla-cluster/
+https://university.scylladb.com/lab-basic-cql-operations-part-2-of-2/
+https://university.scylladb.com/lab-install-and-start-scylladb-part-1-of-2/
+https://university.scylladb.com/your-certificate/
+https://university.scylladb.com/lessons-report/
+https://university.scylladb.com/scylla-cloud-landing-page/
+https://university.scylladb.com/course-unavailable/
+https://university.scylladb.com/available-courses/
+https://university.scylladb.com/contact-us/
+https://university.scylladb.com/courses/
+https://university.scylladb.com/courses/s901-monster-scale-training-day-2025/lessons/mss-training-feedback/
+https://university.scylladb.com/courses/scylla-operations/lessons/scylla-manager-repair-and-tombstones/topic/monitoring-and-manager-version-2-0-lab/
+https://university.scylladb.com/courses/using-scylla-drivers/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/quick-wins-install-and-run-scylla/topic/quick-wins-lab/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/quick-wins-install-and-run-scylla/topic/quick-wins-labs-walkthrough/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/quick-wins-install-and-run-scylla/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/introduction/topic/the-read-write-path-2/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/introduction/topic/basic-concepts-and-intro-to-architecture-part-2/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/introduction/topic/basic-concepts-and-intro-to-architecture-part-1/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/introduction/topic/design-decisions-and-scylladb-flavors/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/introduction/topic/intro-and-overview/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/architecture/topic/snitch/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/architecture/topic/token-ranges/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/architecture/topic/cluster-node-ring/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/architecture/topic/keyspace-and-table/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/architecture/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/high-availability/topic/high-availability-lab/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/high-availability/
+https://university.scylladb.com/courses/data-modeling/
+https://university.scylladb.com/courses/scylla-essentials-overview/
+https://university.scylladb.com/courses/scylla-alternator/
+https://university.scylladb.com/courses/scylla-alternator/lessons/migrating-from-dynamodb-to-scylladb/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/topic/dynamodb-cost-calculator/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/
+https://university.scylladb.com/courses/scylla-alternator/lessons/summary-alternator-in-action/
+https://university.scylladb.com/courses/scylla-alternator/lessons/getting-started-with-alternator-lab/
+https://university.scylladb.com/courses/scylla-alternator/lessons/alternator-load-balancing-lab/
+https://university.scylladb.com/courses/scylla-alternator/lessons/scylladb-alternator-overview-and-how-to-use-it/
+https://university.scylladb.com/courses/scylla-alternator/lessons/scylladb-alternator-overview-and-how-to-use-it/topic/inside-scylladb-alternator-and-how-to-use-it/
+https://university.scylladb.com/topic/scylladb-alternator-load-balancing-lab/
+https://university.scylladb.com/courses/scylla-alternator/lessons/alternator-load-balancing-lab/topic/alternator-load-balancing-lab-walkthrough/
+https://university.scylladb.com/courses/scylla-alternator/lessons/scylladb-alternator-overview-and-how-to-use-it/topic/scylladb-alternator-overview/
+https://university.scylladb.com/topic/scylladb-alternator-load-balancing/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/topic/example-use-case-overview/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/topic/example-use-case-dynamdb-cost/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/topic/example-use-case-scylladb-cost/
+https://university.scylladb.com/courses/scylla-alternator/lessons/migrating-from-dynamodb-to-scylladb/topic/migrating-from-dynamodb-to-scylladb/
+https://university.scylladb.com/courses/scylla-alternator/lessons/migrating-from-dynamodb-to-scylladb/topic/dynamodb-migration-tools-and-best-practices/
+https://university.scylladb.com/courses/scylla-alternator/lessons/getting-started-with-alternator-lab/topic/getting-started-with-alternator-lab/
+https://university.scylladb.com/courses/scylla-alternator/lessons/alternator-load-balancing-lab/topic/alternator-load-balancing-lab/
+https://university.scylladb.com/courses/scylla-alternator/lessons/migrating-from-dynamodb-to-scylladb/topic/alternator-best-practices/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/topic/dynamodb-cost-gotchas/
+https://university.scylladb.com/courses/scylla-alternator/lessons/dynamodb-pricing-compared-to-scylladb-pricing/topic/understanding-the-cost-of-running-dynamodb/
+https://university.scylladb.com/courses/scylla-alternator/lessons/getting-started-with-alternator-lab/topic/getting-started-with-alternator-lab-walkthrough/
+https://university.scylladb.com/courses/scylla-alternator/lessons/scylladb-alternator-overview-and-how-to-use-it/topic/scylladb-alternator-compared-to-dynamodb/
+https://university.scylladb.com/courses/scylla-alternator/lessons/scylladb-alternator-overview-and-how-to-use-it/topic/why-workloads-move-out-of-dynamodb/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/data-modeling-hands-on/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/architecture-hands-on/
+https://university.scylladb.com/topic/compaction/
+https://university.scylladb.com/topic/partition-and-clustering-keys/
+https://university.scylladb.com/topic/rows/
+https://university.scylladb.com/topic/cql-shell-data-structure-keyspace/
+https://university.scylladb.com/topic/scylla-components/
+https://university.scylladb.com/topic/data-replication-and-consistency-level/
+https://university.scylladb.com/topic/terminology/
+https://university.scylladb.com/topic/columns/
+https://university.scylladb.com/topic/tables-clustering-key/
+https://university.scylladb.com/topic/collections-user-defined-types/
+https://university.scylladb.com/topic/compound-partition-key-large-partition/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/security-features/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/migrating-to-scylla-1/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/advanced-monitoring/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/day-2-hands-on/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/cluster-management/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/compaction-strategies/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/admin-tools/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/materialized-views-and-secondary-indexes-1/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/admin-procedures/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/data-modeling/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/architecture/
+https://university.scylladb.com/topic/introduction-2/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/installation/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/architecture/topic/summary/
+https://university.scylladb.com/courses/the-mutant-monitoring-system-training-course/lessons/using-spark-with-scylla/topic/spark-hands-on-intro/
+https://university.scylladb.com/courses/the-mutant-monitoring-system-training-course/lessons/using-spark-with-scylla/topic/spark-scylla-migrator/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/onboarding/
+https://university.scylladb.com/topic/make-scylla-fast-again/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/scylla-3-0-highlights/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/open-discussion-feedback/
+https://university.scylladb.com/topic/monitoring-and-manager-lab-2-2/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/architecture-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/data-modeling-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/installation-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/topic/admin-procedures-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/advanced-data-modeling-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/materialized-views-and-secondary-indexes-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/admin-tools-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/compaction-strategies-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/topic/cluster-management-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/advanced-monitoring-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/security-features-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/troubleshooting-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/migrating-to-scylla-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/onboarding-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/topic/scylla-3-0-highlights-feedback/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/course-feedback-3/topic/topic/
+https://university.scylladb.com/topic/time-to-live-ttl/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/architecture-2/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/data-modeling-2/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/admin-procedures-and-monitoring/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/advanced-topics-advanced-data-modeling-mv-2i-compaction/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/advanced-data-modeling/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/compaction-strategies-2/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/advanced-data-modeling-hands-on/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/cluster-management-repair-and-scylla-manager-hands-on/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/scylla-summit-architecture-lesson-feedback/
+https://university.scylladb.com/topic/scylla-summit-data-modeling-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/scylla-summit-data-modeling-lesson-feedback-2/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/scylla-summit-migrating-to-scylla-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/scylla-summit-admin-procedures-and-monitoring-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/scylla-summit-repair-tombstones-and-scylla-manager-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/topic/scylla-summit-advanced-topics-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/scylla-summit-advanced-data-modeling-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/scylla-summit-materialized-views-and-secondary-indexes-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/scylla-summit-compaction-strategies-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/scylla-summit-cluster-management-repair-and-scylla-manager-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/scylla-summit-advanced-monitoring-and-how-to-maximize-performance-lesson-feedback/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/topic/scylla-summit-k8-kubernetes-scylla-operator-lesson-feedback/
+https://university.scylladb.com/topic/scyllas-source-available-monitoring-solution/
+https://university.scylladb.com/topic/whats-new-in-scylla-monitoring/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/introduction/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-1/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-2/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/day-3/
+https://university.scylladb.com/courses/scylla-onsite-administration-training/lessons/course-feedback-3/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/
+https://university.scylladb.com/courses/data-modeling/lessons/advanced-data-modeling/
+https://university.scylladb.com/lessons/admin-procedures-and-basic-monitoring/
+https://university.scylladb.com/courses/scylla-operations/lessons/compaction-strategies/
+https://university.scylladb.com/lessons/troubleshooting/
+https://university.scylladb.com/lessons/onboarding/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/cpp-driver-part-1/
+https://university.scylladb.com/courses/scylla-operations/lessons/kubernetes-operator/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/cpp-driver-part-2-prepared-statements/
+https://university.scylladb.com/courses/scylla-essentials-overview/lessons/course-feedback-2/
+https://university.scylladb.com/lessons/basic-data-modeling/
+https://university.scylladb.com/lessons/scylla-architecture/
+https://university.scylladb.com/lessons/summary-quiz/
+https://university.scylladb.com/lessons/course-feedback/
+https://university.scylladb.com/lessons/setup-a-scylla-cluster/
+https://university.scylladb.com/courses/data-modeling/lessons/course-feedback-5/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/novice-track/
+https://university.scylladb.com/courses/scylla-summit-training-day/lessons/advanced-track/
+https://university.scylladb.com/courses/scylla-operations/lessons/installation/
+https://university.scylladb.com/lessons/cluster-management-repair-and-scylla-manager/
+https://university.scylladb.com/lessons/security-features/
+https://university.scylladb.com/lessons/advanced-monitoring-and-how-to-maximize-performance/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/coding-with-python-part-3-data-types-lab/
+https://university.scylladb.com/courses/the-mutant-monitoring-system-training-course/
+https://university.scylladb.com/courses/scylla-operations/
+https://university.scylladb.com/courses/p99-all-things-performance-training/lessons/vector-search/topic/vector-search-demo/quizzes/vector-search/
+https://university.scylladb.com/courses/p99-all-things-performance-training/lessons/tablets-elasticity-and-xcloud/topic/scylladb-x-cloud-introduction/quizzes/tablets-elasticity-x-cloud-quiz/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/basic-data-modeling-lab/
+https://university.scylladb.com/courses/s901-monster-scale-training-day-2025/lessons/mss-training/topic/mss-training/
+https://university.scylladb.com/topic/labs-2024-intro-lab/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/scylla-and-node-js/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/golang-and-scylla-part-3-gocqlx/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/golang-and-scylla-part-2-data-types/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/golang-and-scylla-part-1/
+https://university.scylladb.com/topic/elasticity-and-third-party-integrations-lab/
+https://university.scylladb.com/courses/s905-scylla-university-live-summer-2021-essentials-track/lessons/extreme-elasticity-performance/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/coding-with-java-part-3/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/coding-with-java-part-2/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/coding-with-java-part-1/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/rust-and-scylla-prepared-statements-paging-and-retries/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/rust-and-scylla-2/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/coding-with-python-part-2-prepared-statements-lab/
+https://university.scylladb.com/courses/using-scylla-drivers/lessons/coding-with-python-part-1-lab/
+https://university.scylladb.com/courses/s908-scylladb-labs-2025/lessons/labs-2025-part-1/
+https://university.scylladb.com/topic/advanced-data-modeling-lab-2/
+https://university.scylladb.com/courses/s901-monster-scale-training-day-2025/lessons/mss-training/
+https://university.scylladb.com/courses/the-mutant-monitoring-system-training-course/lessons/kafka-and-scylla/topic/scylladb-cdc-source-connector-with-kafka-lab/
+https://university.scylladb.com/lessons/tic-tac-toe-alternator-lab/
+https://university.scylladb.com/courses/s907-distributed-data-systems-masterclass/lessons/topic-3-todo/topic/masterclass-part-3/quizzes/dds-masterclass-quiz-part-3/
+https://university.scylladb.com/courses/data-modeling/lessons/materialized-views-secondary-indexes-and-filtering/topic/secondary-indexes-hands-on-lab/
+https://university.scylladb.com/lessons/project-alternator-basics-lab/
+https://university.scylladb.com/courses/data-modeling/lessons/materialized-views-secondary-indexes-and-filtering/topic/materialized-views-hands-on-lab/
+https://university.scylladb.com/topic/labs-2024-building-an-application-with-scylladb/
+https://university.scylladb.com/topic/labs-intro-to-scylladb/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/primary-key-partition-key-clustering-key-part-two/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/primary-key-partition-key-clustering-key/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/partition-and-clustering-key/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/data-modeling-overview-and-key-terms/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/table-and-basic-concepts/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/cql-cqlsh-and-data-types/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/cql-cqlsh-and-basic-cql-syntax/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/data-modeling-lab-walkthrough-part-3-key-selection-sorting-order/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/data-modeling-lab-walkthrough-part-2-composite-primary-key-clustering-key/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/data-modeling-lab-walkthrough-part-1-simple-primary-key/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/keyspace/
+https://university.scylladb.com/courses/data-modeling/lessons/basic-data-modeling-2/topic/importance-of-key-selection/
+https://university.scylladb.com
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/keycodes.min.js?ver=d0b4204e4bbeb412df6e
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/f44cf8177779.cpt-ajax-filter.min.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/dom.js?ver=c95f94cbbc1ac3fde84f
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/148004f7cb46.common.min.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-gdpr.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.js?ver=1794226708
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/api-fetch.min.js?ver=6f2a4faeee3c722b1e57
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/moment.min.js?ver=2.30.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/escape-html.min.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/react-jsx-runtime.min.js?ver=18.3.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/private-apis.min.js?ver=eb85f28c4c729bb4f002
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/escape-html.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/um-learndash/assets/js/um-learndash.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/deprecated.js?ver=fe587bac92b7d0ef760e
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-date-filters.js?ver=1788177130
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/react-jsx-runtime.js?ver=18.3.1
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/418ca1fdfd0e.multi-select.min.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/um-learndash/assets/js/um-learndash.min.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/uncanny-learndash-toolkit/src/assets/frontend/dist/bundle.min.js?ver=1793624656
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/url.js?ver=7b0de086d4ae11d55704
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/priority-queue.js?ver=6c0aa59b65d55dfd509b
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/url.min.js?ver=7b0de086d4ae11d55704
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/81450fb6bc40.wp-h5p-xapi.min.js?ver=1794226878
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/deprecated.min.js?ver=fe587bac92b7d0ef760e
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-pending-assignments.js?ver=1788177126
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-total-courses.js?ver=1788177126
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/is-shallow-equal.js?ver=7ad271045c1fe60f5496
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/moment.js?ver=2.30.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://cmp.osano.com/AzqQI7U96xOXu7ZBM/6964ea41-151a-4fd8-8597-06ea0666abcd/osano.js
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/cb8c4b1bc313.admin-settings.min.js?ver=1788177131
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-gdpr.min.js?ver=1793714883
+https://university.scylladb.com/login/
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/keycodes.js?ver=d0b4204e4bbeb412df6e
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=1794226708
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/private-apis.js?ver=eb85f28c4c729bb4f002
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/react.js?ver=18.3.1.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/undo-manager.js?ver=4554fce6276d8910a4ae
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/priority-queue.min.js?ver=6c0aa59b65d55dfd509b
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/api-fetch.js?ver=6f2a4faeee3c722b1e57
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-total-learners.js?ver=1788177131
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/element.min.js?ver=4a4370b2b349066fd440
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/dom.min.js?ver=c95f94cbbc1ac3fde84f
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/60abdae821a2.common-functions.min.js?ver=1788177127
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/element.js?ver=4a4370b2b349066fd440
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-revenue-from-courses.js?ver=1788177126
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-total-revenue-earned.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/compose.min.js?ver=0e8bde2a499ea6073b42
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/8c7b352c3894.public.min.js?ver=3.1.2
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/html-entities.js?ver=a976ff3a0f00bc2999a3
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/date.js?ver=8173fc0fc12b7bb7eaf0
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1
+
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-learner-activity-log.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/theme.js?ver=56a75cc08ae66c1fcb7a
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/b334c8f02680.script.min.js?ver=1794226787
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/is-shallow-equal.min.js?ver=7ad271045c1fe60f5496
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/rich-text.js?ver=3e5852e42cee1c239bae
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/date.min.js?ver=8173fc0fc12b7bb7eaf0
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-daily-enrollments.js?ver=1788177132
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/undo-manager.min.js?ver=4554fce6276d8910a4ae
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/primitives.js?ver=44cc5a35c7b9fe07a838
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-student-profile.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/html-entities.min.js?ver=a976ff3a0f00bc2999a3
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/data.js?ver=14a216e0932d72c22976
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/wp-util.min.js?ver=8dad2b64385d01ab96491d832e5208d6
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-report-filters.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/redux-routine.js?ver=acca2b4857d83ad1790e
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/d8be9e5d725b.script.min.js?ver=1794226787
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/bf89e8de8cc1.elementor.min.js?ver=1794226787
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/redux-routine.min.js?ver=acca2b4857d83ad1790e
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/uncanny-toolkit-pro/src/assets/dist/frontend/bundle.min.js?ver=1794226912
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.js?ver=1.6.1
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/primitives.min.js?ver=44cc5a35c7b9fe07a838
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.js?ver=1794227121
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-inactive-users.js?ver=1788177125
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/compose.js?ver=0e8bde2a499ea6073b42
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/wp-util.js?ver=8dad2b64385d01ab96491d832e5208d6
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/theme.min.js?ver=56a75cc08ae66c1fcb7a
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress-child/js/jquery-match-height.js?ver=1788177121
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.js?ver=1.0
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/91027ab3e211.scripts.min.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/menu.js?ver=1788177125
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/warning.min.js?ver=a0978839debc564a6608
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/307490e3da3b.logout-menu.min.js?ver=1788177124
+https://university.scylladb.com/courses/s908-scylladb-labs-2025/
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-course-list.js?ver=1788177127
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/rich-text.min.js?ver=3e5852e42cee1c239bae
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/menu.min.js?ver=1788177125
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.3.6
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/back-to-top.min.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.js?ver=1.0
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/data.min.js?ver=14a216e0932d72c22976
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.js?ver=3.6.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/select2/select2.full.min.js?ver=4.0.13
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.min.js?ver=3.6.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/common-frontend.min.js?ver=2.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/common-frontend.js?ver=2.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/sfwd-lms/src/assets/dist/js/main.js?ver=5.2.1
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.js?ver=1.0.0a
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/dropdown.min.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.js?ver=3.6.2
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/select2/i18n/en.js?ver=4.0.13
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.js?ver=2.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-scripts.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-average-quiz-attempts.js?ver=1788177126
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/fileupload/jquery.uploadfile.min.js?ver=3.1.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/a11y.js?ver=1788177127
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-course-completion-rate.js?ver=1788177125
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-quiz-reports.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-account.min.js?ver=1793714883
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit&ver=4.3.3
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-time-spent-on-a-course.js?ver=1788177123
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-functions.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.3.6
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/js/frontend.js?ver=1794226708
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-quiz-completion-time-per-course.js?ver=1788177122
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.js?ver=1.0
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=1794226708
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-profile.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-learner-pass-fail-rate-per-course.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-functions.min.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-modal.min.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.js?ver=1.0
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.js?ver=2.6.0
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-account.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-profile.min.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-course-progress-rate.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.js?ver=3.6.2
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/components.min.js?ver=9b751f17060211272a5c
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.3.3
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min.js?ver=2.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/back-to-top.js?ver=1788177129
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.3.3
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/perfmatters/js/lazyload.js?ver=1794226802
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/common.js?ver=2.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/common.min.js?ver=2.14.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-responsive.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.min.js?ver=3.6.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor-pro/assets/js/frontend.js?ver=4.3.3
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/warning.js?ver=a0978839debc564a6608
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1794227121
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.3.6
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-modal.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/a11y.min.js?ver=1788177127
+[url] - [code-200] - https://university.scylladb.com/wp-content/themes/generatepress/js/dropdown.js?ver=1788177124
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-student-table.js?ver=1788177131
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-responsive.min.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/select2/select2.full.js?ver=4.0.13
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/f006e0b7fdca.learndash.min.js?ver=1794226787
+[url] - [code-200] - https://university.scylladb.com/wp-includes/js/dist/vendor/react-dom.js?ver=18.3.1.1
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min.js?ver=3.6.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.js?ver=1.0.0a
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/sfwd-lms/src/assets/dist/js/breakpoints.js?ver=1794226788
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.js?ver=1.6.1
+[url] - [code-200] - https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/486ea0ded8a3.frontend.min.js?ver=1794226767
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/fileupload/jquery.uploadfile.js?ver=3.1.2
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-conditional.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.js?ver=2.6.0
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.js?ver=4.3.3
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=4.3.6
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/learndash-propanel/includes/reports-base/includes/blocks/builds/index-quiz-completion-rate-per-course.js?ver=1788177126
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/perfmatters/js/lazyload.min.js?ver=1794226802
+[url] - [code-200] - https://kit.fontawesome.com/312f4bd74f.js?ver=4.3.3
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-conditional.min.js?ver=1793714883
+[url] - [code-200] - https://university.scylladb.com/wp-content/plugins/ultimate-member/assets/js/um-scripts.min.js?ver=1793714883
+https://university.scylladb.com/wp-content/cache/perfmatters/university.scylladb.com/minify/application/json

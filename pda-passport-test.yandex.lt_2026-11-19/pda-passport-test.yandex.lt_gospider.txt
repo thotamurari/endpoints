@@ -1,0 +1,6 @@
+https://passport.yandex-team.ru/pwl/auth?retpath=https%3A%2F%2Foauth.yandex-team.ru%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D50136e798c0f440b864d606fcdb8d7b4%26state%3Dhttps%25253A%2F%2Fpda-passport-test.yandex.lt%2F%253AfpI22t15g38N2Sf2x9jAFz%2FpEUKPy35PfKLSsr31Zig%25253D&noreturn=1&origin=oauth
+[url] - [code-200] - https://passport.yandex-team.ru/pwl/client/pages-main-login.js?v=2-56-0
+[url] - [code-200] - https://passport.yandex-team.ru/pwl/client/js/react-with-dom.min.js?v=2-56-0
+[url] - [code-200] - https://passport.yandex-team.ru/pwl/client/91627.js?v=2-56-0
+[url] - [code-200] - https://passport.yandex-team.ru/pwl/client/62411.js?v=2-56-0
+[url] - [code-200] - https://passport.yandex-team.ru/pwl/client/main.js?v=2-56-0

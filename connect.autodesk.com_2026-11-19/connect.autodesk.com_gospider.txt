@@ -1,0 +1,14 @@
+https://connect.autodesk.com
+[url] - [code-200] - https://connect.autodesk.com/static/js/main.7eaf402c.chunk.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://cdn.jsdelivr.net/bluebird/3.5.0/bluebird.min.js
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.0.0/polyfill.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.0.0/polyfill.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/fetch/2.0.3/fetch.js
+[url] - [code-200] - https://cdn.jsdelivr.net/bluebird/3.5.0/bluebird.js
+[url] - [code-200] - https://connect.autodesk.com/static/js/2.2e07fabb.chunk.js
+https://connect.autodesk.com/manifest.json
+https://connect.autodesk.com/queuecallback
+https://connect.autodesk.com/queuecounter
+https://connect.autodesk.com/userinfo

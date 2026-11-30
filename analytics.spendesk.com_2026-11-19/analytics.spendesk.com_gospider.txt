@@ -1,0 +1,10 @@
+https://analytics.spendesk.com
+[url] - [code-200] - https://analytics.spendesk.com/static/js/main.1b39d7cf.chunk.js
+[url] - [code-200] - https://kit.fontawesome.com/0483e7c44e.js
+https://analytics.spendesk.com/manifest.json
+
+[url] - [code-200] - https://analytics.spendesk.com/static/js/2.f2df65c7.chunk.js
+https://analytics.spendesk.com/spend_trends/
+https://analytics.spendesk.com/control/
+https://analytics.spendesk.com/:dashboard_type/:entity_id/
+https://analytics.spendesk.com/spendesk-analytics-dashboard?

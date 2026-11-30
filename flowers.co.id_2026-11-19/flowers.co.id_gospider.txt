@@ -1,0 +1,306 @@
+https://flowers.co.id/
+https://flowers.co.id/products/account
+https://flowers.co.id/products/orders
+https://flowers.co.id/products/checkout
+https://flowers.co.id/*/products/account
+https://flowers.co.id/*/products/orders
+https://flowers.co.id/*/products/checkout
+https://flowers.co.id/collections/account
+https://flowers.co.id/collections/orders
+https://flowers.co.id/collections/checkout
+https://flowers.co.id/*/collections/account
+https://flowers.co.id/*/collections/orders
+https://flowers.co.id/*/collections/checkout
+https://flowers.co.id/pages/checkout
+https://flowers.co.id/*/pages/checkout
+https://flowers.co.id/blogs/*account
+https://flowers.co.id/blogs/*orders
+https://flowers.co.id/blogs/*checkout
+https://flowers.co.id/*/blogs/*account
+https://flowers.co.id/*/blogs/*orders
+https://flowers.co.id/*/blogs/*checkout
+https://flowers.co.id/admin
+https://flowers.co.id/cart/
+https://flowers.co.id/*/cart/
+https://flowers.co.id/checkout
+https://flowers.co.id/*/checkout
+https://flowers.co.id/checkouts/
+https://flowers.co.id/*/checkouts/
+https://flowers.co.id/orders
+https://flowers.co.id/*/orders
+https://flowers.co.id/account/login
+https://flowers.co.id/*/account/login
+https://flowers.co.id/account
+https://flowers.co.id/*/account
+https://flowers.co.id/7392362569
+https://flowers.co.id/cdn/wpm/*.js
+https://flowers.co.id/services
+https://flowers.co.id/sf_*
+https://flowers.co.id/.well-known/shopify/monorail
+https://flowers.co.id/cart.js
+https://flowers.co.id/*/cart.js
+https://flowers.co.id/recommendations/products
+https://flowers.co.id/*/recommendations/products
+https://flowers.co.id/collections/*sort_by*
+https://flowers.co.id/*/collections/*sort_by*
+https://flowers.co.id/collections/*+*
+https://flowers.co.id/collections/*%2B*
+https://flowers.co.id/collections/*%2b*
+https://flowers.co.id/*/collections/*+*
+https://flowers.co.id/*/collections/*%2B*
+https://flowers.co.id/*/collections/*%2b*
+https://flowers.co.id/collections/*filter*&*filter*
+https://flowers.co.id/*/collections/*filter*&*filter*
+https://flowers.co.id/blogs/*+*
+https://flowers.co.id/blogs/*%2B*
+https://flowers.co.id/blogs/*%2b*
+https://flowers.co.id/*/blogs/*+*
+https://flowers.co.id/*/blogs/*%2B*
+https://flowers.co.id/*/blogs/*%2b*
+https://flowers.co.id/*?*ls=*&ls=*
+https://flowers.co.id/*?*ls%3*ls%3*
+https://flowers.co.id/*?*oseid=*
+https://flowers.co.id/*?*preview_theme_id=*
+https://flowers.co.id/*?*preview_script_id=*
+https://flowers.co.id/products/
+https://flowers.co.id/*/products/
+https://flowers.co.id/collections/
+https://flowers.co.id/*/collections/
+https://flowers.co.id/pages/
+https://flowers.co.id/*/pages/
+https://flowers.co.id/blogs/
+https://flowers.co.id/*/blogs/
+https://flowers.co.id/cdn/shop/t/7/assets/section-hydration.js?v=108434990705342316311782556190
+https://flowers.co.id/cdn/shop/t/7/assets/morph.js?v=182601902166245204061782556191
+https://flowers.co.id/cdn/shop/t/7/assets/utilities.js?v=59721549236175535191782556182
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/fly-to-cart.js?v=48483246440248933081782556212
+https://flowers.co.id/.well-known/ucp
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/product-form.js?v=75424241456978697291782556200
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/product-inventory.js?v=7173209571153411411782556183
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/anchored-popover.js?v=143987075196095667371782556198
+https://flowers.co.id/cdn/shop/t/7/assets/events.js?v=99399773727497444581782556210
+
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/dialog.js?v=144816527575655702281782556180
+https://flowers.co.id/cdn/shop/t/7/assets/section-renderer.js?v=44511745960026958271782556205
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/header-drawer.js?v=121243031541024704371782556184
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/variant-picker.js?v=21977969907998071131782556180
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/video-background.js?v=25237992823806706551782556182
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/importmap-polyfill/es-modules-shim.2.4.0.js
+https://flowers.co.id/cdn/shop/t/7/assets/recently-viewed-products.js?v=94729125001750262651782556189
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/component-cart-quantity-selector.js?v=168493463479860323171782556219
+https://flowers.co.id/cdn/shop/t/7/assets/scrolling.js?v=162288454571026455011782556185
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/overflow-list.js?v=46858356770684902511782556187
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/theme-drawer.js?v=155110645205299884131782556203
+https://flowers.co.id/cart
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/slideshow.js?v=28306258147874261831782556188
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/quick-add.js?v=43065342542833269571782556198
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/product-price.js?v=179333985604099329921782556206
+https://flowers.co.id/cdn/shop/t/7/assets/component.js?v=175690430936884589731782556179
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/product-sku.js?v=28741104639155857071782556211
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/cart-discount.js?v=138990160074728809221782556194
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/page-view-event.js?v=12823247316348680231782556215
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/popover-polyfill.js?v=119029313658895111201782556226
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/header-menu.js?v=95929844569485293131782556225
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/standard-actions-override.js?v=171683365447094389611782556188
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/layered-slideshow.js?v=30135417790894624731782556192
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/component-cart-items.js?v=14476580701730542761782556228
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/media-gallery.js?v=154207211298275592001782556178
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/localization.js?v=15585934801240115691782556220
+[url] - [code-200] - https://flowers.co.id/checkouts/internal/preloads.js?locale=en-ID
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/show-more.js?v=94563802205717136101782556190
+https://flowers.co.id/cdn/shop/t/7/assets/focus.js?v=60436577539430446401782556212
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/header.js?v=183210491532312943441782556212
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/cart-icon.js?v=109428858171217037751782556186
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/volume-pricing-info.js?v=94479640769665442661782556209
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/price-per-item.js?v=115937180292451397851782556224
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/product-card.js?v=37238785082130356571782556214
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/component-quantity-selector.js?v=67906657287482036641782556208
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/view-transitions.js?v=92646219599560127141782556183
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/rte-formatter.js?v=40306132146590816021782556207
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/floating-panel.js?v=151277338116891310371782556205
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/volume-pricing.js?v=15442793518842484731782556201
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/header-actions.js?v=157135685635924702181782556189
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/auto-close-details.js?v=58350291535404441581782556179
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/media.js?v=37825095869491791421782556226
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/accordion-custom.js?v=105323356731531709191782556196
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://flowers.co.id/cdn/shop/t/7/assets/predictive-search.js?v=162722252387887966571782556192
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.DOtH3esM.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/486c3fda-legacy.DvbP73xj.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.hDw6osgr.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DyvgNADa.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DlPgLuKp.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.Cls9aDMV.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968-legacy.Se3hy2Za.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.M79NwgDG.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d-legacy.Dwsmruq6.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.R4_me9ZI.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/94493b3a-legacy.C1DPlSKY.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b01c110b-legacy.CMNHcKTI.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.DUsl_Rco.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.D2IxiHg8.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.BtcB9HiX.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.LULKpHMw.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/651bb548-legacy.BWXvVikC.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/cc41c36d-legacy.DNpF3M2d.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/7aefefff-legacy.BtOQy4aF.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2-legacy.ki8DRZP_.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a1157422-legacy.Bfdor9AV.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5f07060a-legacy.8ZfDoQTm.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67-legacy.D8CtT9UB.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9-legacy.C5AET_n2.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8-legacy.8Vta7N8I.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.zToUVEHW.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.Bw6tn1jv.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f-legacy.sJP_o5ca.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0d85278a-legacy.BTJCAVkt.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.ldYaSd_v.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c0466e46-legacy.DLKuZ5QQ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e6980119-legacy.EAymr-U4.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf-legacy.CBkbnm9M.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0-legacy.NWRaJSwE.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3-legacy.C2OTaorp.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a56386a6-legacy.Cvwfs4DZ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.BkJXiHWh.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.D6two9i1.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/7bd337ea-legacy.43k55lFS.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.CZ6riTKA.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a7ef2c81-legacy.DJrQbajW.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/dfb65aab-legacy.CREXm1Bv.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.SjW_qmz8.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/402b40d8-legacy.T-BdjNA9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e-legacy.CeaLe3Ho.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79-legacy.CY-dTnx2.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.DjcLieVu.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f4d0afee-legacy.D6fdiWMf.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e1177f6f-legacy.IwLCaDIt.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54-legacy.BDXej-sl.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/62a11d3e-legacy.B5W3mh85.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/64c3067d-legacy.drFH0six.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.Cp-SYh0N.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/91e796b6-legacy.Kx6zlbhA.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.aT8fmRMH.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5d731017-legacy.B5G8H7rI.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/114cc9d1-legacy.BvFx2qFg.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a541bc81-legacy.DZak6t-G.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc-legacy.BbA9jrAW.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/bbe16958-legacy.CQT-61x9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/53e8828a-legacy.CfwgNy0A.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a012ee00-legacy.CYV012Mm.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/72fde58e-legacy.BVC571xr.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7-legacy.BEWZchXL.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/674595ba-legacy.BQNNsbUE.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c-legacy.DURRdQM7.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337-legacy.CQ8RWpqZ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/9e556116-legacy.CbBX27_i.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/55432860-legacy.CS_jf79-.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.DVskTZ80.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4205169c-legacy.Dxkj68a0.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.CtVw_r23.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25-legacy.7wtjuSsJ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0b704646-legacy.CKtb9hRT.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/542b75cf-legacy.g9Stxh_S.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.CzaS2fM_.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/35185bee-legacy.BC-AQp18.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2b0d1656-legacy.pYfaCa9p.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36-legacy.hj2RQ1r5.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/16138b9e-legacy.BH5I9h2p.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b2ef26e8-legacy.Dv7ioBv_.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/abf134e3-legacy.BPiDsRE6.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/70565d02-legacy.MxALu7vs.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.BzCjKrgJ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a222330e-legacy.CAuX5aBl.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7-legacy.B77j0qLD.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291-legacy.0QwA866F.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74-legacy.D5vdZmt9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5a1effbb-legacy.Dl0Q5RLQ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/71b36506-legacy.C_UB8NIF.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c380a132-legacy.BITme9Q2.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/9a493f3d-legacy.C88ngjbW.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/3839d836-legacy.CxgBP3S4.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded-legacy.BmJ-AYpX.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5-legacy.DNCOAvYT.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0d8691fc-legacy.BfD8JXvk.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0be192b6-legacy.BGHQDRls.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/polyfills-legacy.BeqLU2Yo.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/7e9c6d7c-legacy.QckHmkZ3.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/ea392d18-legacy.Dh-QAzEc.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/071c0ba4-legacy.smLAbNwe.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/99bfe9cf-legacy.CRnGYq8f.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4431ba3a-legacy.CVTTBmSB.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a735741f-legacy.BRqAjW6J.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8efef14b-legacy.DsY7Lf7w.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/74e5a557-legacy.YeTckPRj.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/67e8c664-legacy.D8KTLAcm.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/394584e5-legacy.BWnIpQJG.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/7ee3a05c-legacy.CUHGW-XP.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/3c7ea602-legacy.B81-n25B.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4b77f49a-legacy.DkPuqC1E.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2d034bf2-legacy.C3fBeqZ7.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b290e37f-legacy.ahiMyODu.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c4303b96-legacy.meFyOfis.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/139f607b-legacy.BGl2FiMW.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/565bff04-legacy.CPHkeBc7.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e29daa9a-legacy.vIpBWxdG.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/30df5a02-legacy.CdpoUozk.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5677c11b-legacy.CBhj_EQU.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/40bf165a-legacy.Du0xyG6b.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/842452fd-legacy.BE8DAl7H.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/972590c9-legacy.BG3lcwdd.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/3cbb1bee-legacy.Cnk0H05o.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5f1fce8b-legacy.Dffn7rn9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2692118b-legacy.CceUSI2Y.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/ed37d3c3-legacy.CqRrZscp.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8d9b1fe6-legacy.RXnPzjC1.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/10dab80e-legacy.DiWfKEnJ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/3c46c6f5-legacy.Bhsd5eJH.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/53feb4a7-legacy.CXiYzDpF.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b2371320-legacy.BnUK4MxF.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/70676095-legacy.C4gluZJt.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/bc751930-legacy.BWMKq7FD.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/33cd60c3-legacy.C0WyT7ze.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/eb0f242a-legacy.Wd1q_uTO.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/41038fc5-legacy.11geltsF.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2bff2525-legacy.C1A4zaoW.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4db11b69-legacy.DU0h79bn.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a70a5b74-legacy.DhbeSQsz.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/045c921f-legacy.BYxn9-B9.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/69f8f26d-legacy.C5ukl4Nf.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/5d5cabdf-legacy.Drjk_TUI.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/a0df1226-legacy.fgg2cXaJ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/def19bdd-legacy.3Yhgg8et.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/eec09ba3-legacy.trecnryC.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/729daf6a-legacy.BWpAKSc6.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/4bb32466-legacy.DcGaLh0r.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/6073d960-legacy.C_6e_Zz5.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/49758c58-legacy.BnIQfBIf.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c1adaf81-legacy.d2qyryhJ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/2bce9289-legacy.D4I5rvFL.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8b7d6012-legacy.D4eJrN22.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/58f88e89-legacy.DB4WM-wy.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/68101692-legacy.DR6OPoCh.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/21162507-legacy.DqWwuS7k.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/109c16d9-legacy.DzT3Ky9-.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/bdb60128-legacy.0_zmopSQ.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/0754daa8-legacy.BEczJM8s.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8b1d1f25-legacy.Cl34W2xp.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e72406f8-legacy.gQBMYPUA.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/c1e3be47-legacy.C7hk7IDA.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b0920c52-legacy.BvDAv11A.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/b0923a20-legacy.UES5eTej.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/sandbox.BQwfqULl.worker.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/8e2be3f2-legacy.B_Qbrbdh.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/bace9a08-legacy.P1glPwVn.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/sandbox-2025-07.CUjOAfdv.worker.js
+[url] - [code-200] - https://flowers.co.id/cdn/shopifycloud/checkout-web/assets/c1/e32a8416-legacy.BYDGg62e.js
+[url] - [code-200] - https://extensions.shopifycdn.com/shopifycloud/checkout-web/assets/c1/polyfills-entry-legacy.BIogXjpg.worker.js

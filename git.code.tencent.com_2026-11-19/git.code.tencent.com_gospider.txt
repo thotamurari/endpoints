@@ -1,0 +1,20 @@
+https://git.code.tencent.com/users/sign_in
+[url] - [code-200] - https://git.code.tencent.com/assets/webpack/1724146837328/tgit-aegis.cef1c604.chunk.js
+[url] - [code-200] - https://git.code.tencent.com/assets/webpack/1724146837328/runtime.26933640.bundle.js
+[url] - [code-200] - https://git.code.tencent.com/assets/webpack/1724146837328/commons~pages.agreement~pages.session.sign_in.index.a4108336.chunk.js
+
+[url] - [code-200] - https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.js
+[url] - [code-200] - https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.min.js
+[url] - [code-200] - https://git.code.tencent.com/assets/webpack/1724146837328/base.5c0f7dda.chunk.js
+https://git.code.tencent.com/assets/webpack/1724146837328/
+[url] - [code-200] - https://git.code.tencent.com/assets/webpack/1724146837328/main.889e9154.chunk.js
+[url] - [code-200] - https://git.code.tencent.com/assets/webpack/1724146837328/pages.session.sign_in.index.6fb732fb.chunk.js
+https://git.code.tencent.com/profile/cancel
+https://git.code.tencent.com/users/register/verify_email_captcha_code
+https://git.code.tencent.com/users/register/mail_captcha_code
+https://git.code.tencent.com/profile/check_username
+https://git.code.tencent.com/profile/password/forget/email_exists
+https://git.code.tencent.com/profile/password/retrieve
+https://git.code.tencent.com/user_agreement/sign_agreements
+https://git.code.tencent.com/user_agreement/global_agreements
+https://git.code.tencent.com/profile/update_username

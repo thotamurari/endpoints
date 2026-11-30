@@ -1,0 +1,74 @@
+https://academy.meandu.com/children
+https://academy.meandu.com/groups
+https://academy.meandu.com/organizations
+https://academy.meandu.com/requests
+https://academy.meandu.com/registration
+https://academy.meandu.com/plans
+https://academy.meandu.com/accounts
+https://academy.meandu.com/account
+https://academy.meandu.com/proxy
+https://academy.meandu.com/rules
+https://academy.meandu.com/tags
+https://academy.meandu.com/ticket_fields
+https://academy.meandu.com/reports
+https://academy.meandu.com/search
+https://academy.meandu.com/slas
+https://academy.meandu.com/integrations
+https://academy.meandu.com/users
+https://academy.meandu.com/suspended_tickets
+https://academy.meandu.com/events
+https://academy.meandu.com/console
+https://academy.meandu.com/requests/*/satisfaction/
+https://academy.meandu.com/hc/activity
+https://academy.meandu.com/hc/change_language/
+https://academy.meandu.com/hc/communities/public/topics/*?*filter=
+https://academy.meandu.com/hc/communities/public/questions$
+https://academy.meandu.com/hc/communities/public/questions?*filter=
+https://academy.meandu.com/hc/communities/public/questions/unanswered
+https://academy.meandu.com/hc/*/signin
+https://academy.meandu.com/hc/requests/
+https://academy.meandu.com/hc/*/requests/
+https://academy.meandu.com/hc/*/requests/new
+https://academy.meandu.com/hc/*/search
+https://academy.meandu.com/api/v2/help_center/*/articles/*/stats/view
+https://academy.meandu.com/api/v2/help_center/community/posts/*/stats/view
+https://academy.meandu.com/access/normal
+https://academy.meandu.com/access/sso_bypass
+https://academy.meandu.com/access/unauthenticated
+https://academy.meandu.com/theming
+https://academy.meandu.com/knowledge
+https://academy.meandu.com/access/
+https://academy.meandu.com/auth/
+https://academy.meandu.com/cdn-cgi/
+https://academy.meandu.com/tickets
+https://academy.meandu.com
+https://academy.meandu.com/agent/admin/ticket_fields
+https://academy.meandu.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fmryumsupport.zendesk.com&auth_origin=9964112421391%2Ctrue%2Ctrue&brand_id=9964112421391&locale=1176&return_to=https%3A%2F%2Facademy.meandu.com%2F&theme=hc
+https://help.meandu.com/auth/v3/signin?return_to=https%3A%2F%2Facademy.meandu.com%2Freports&role=agent
+https://help.meandu.com/auth/v3/signin?return_to=https%3A%2F%2Facademy.meandu.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/b30d147eacdb1dc3fe4c1a2718f037de433cd392/v2/host-without-iframe.js
+https://academy.meandu.com/hc/favicon
+https://academy.meandu.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://academy.meandu.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://academy.meandu.com/auth/v3/_next/
+https://academy.meandu.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://help.meandu.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js

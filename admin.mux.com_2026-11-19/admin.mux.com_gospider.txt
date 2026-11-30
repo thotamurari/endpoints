@@ -1,0 +1,4 @@
+https://mux.okta.com/oauth2/v1/authorize?client_id=0oa2mms1yfOq66Sc4697&redirect_uri=https%3A%2F%2Fauth.aws-us-east-1-dop1.mux.com%2F_oauth&response_type=code&scope=openid+profile+email&state=6634efdfb306b94b899ee0081f9dcabc%3Aoidc%3Ahttps%3A%2F%2Fadmin.mux.com%2F
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

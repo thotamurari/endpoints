@@ -1,0 +1,10 @@
+https://qa-uat.ciotest.accenture.com
+https://qa-uat.ciotest.accenture.com/
+[url] - [code-200] - https://qa-uat.ciotest.accenture.com/assets/planqmark.js
+[url] - [code-200] - https://qa-uat.ciotest.accenture.com/main.js
+[url] - [code-200] - https://qa-uat.ciotest.accenture.com/polyfills.js
+[url] - [code-200] - https://qa-uat.ciotest.accenture.com/styles.js
+[url] - [code-200] - https://datadogrum-sdk.ciostage.accenture.com/datadog_rum_sdk.js
+[url] - [code-200] - https://qa-uat.ciotest.accenture.com/scripts.js
+
+https://qa-uat.ciotest.accenture.com/zone-flags.ts

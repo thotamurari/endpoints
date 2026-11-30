@@ -1,0 +1,18 @@
+https://field.com.ar/robots.txt
+https://field.com.ar/
+https://field.com.ar/sitemap.xml
+https://www.field.com.ar/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+https://www.field.com.ar/favicon.ico
+https://www.field.com.ar/favicon-32x32.png
+https://www.field.com.ar/favicon-16x16.png
+https://www.field.com.ar/apple-touch-icon.png
+https://www.field.com.ar/site.webmanifest
+https://www.field.com.ar/cdn-cgi/l/email-protection#0e676068614e68676b626a206d6163206f7c
+[ txt ] https://field.com.ar/robots.txt matched!
+[ xml ] https://www.field.com.ar/sitemap.xml matched!
+[ js ] https://www.field.com.ar/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js matched!
+[ HTML comment ] <!-- Open Graph --> in https://www.field.com.ar/
+[ HTML comment ] <!-- Twitter Card --> in https://www.field.com.ar/
+[ HTML comment ] <!-- Favicons --> in https://www.field.com.ar/
+[ Email address ] info@field.com.ar in https://www.field.com.ar/
+[ Email address ] wght@9..40 in https://www.field.com.ar/

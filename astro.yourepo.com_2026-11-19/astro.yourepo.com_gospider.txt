@@ -1,0 +1,10 @@
+https://astro.yourepo.com/
+https://astro.yourepo.com/.well-known/
+https://astro.yourepo.com/Release
+https://astro.yourepo.com/cgi-bin
+https://astro.yourepo.com/payment_endpoint
+https://astro.yourepo.com/*.inc$
+https://astro.yourepo.com/*.cgi
+https://astro.yourepo.com/*.bz2$
+https://astro.yourepo.com/*.deb$
+https://astro.yourepo.com

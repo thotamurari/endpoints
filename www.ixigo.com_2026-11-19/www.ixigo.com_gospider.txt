@@ -1,0 +1,53 @@
+https://www.ixigo.com/search/result/
+https://www.ixigo.com/flights/search
+https://www.ixigo.com/flights/review
+https://www.ixigo.com/*.pdf$
+https://www.ixigo.com/add-a-place/
+https://www.ixigo.com/ask/
+https://www.ixigo.com/action/content*
+https://www.ixigo.com/api/
+https://www.ixigo.com/cdn-cgi/
+https://www.ixigo.com/checkbox/
+https://www.ixigo.com/crossselldeal
+https://www.ixigo.com/hotels/search/result
+https://www.ixigo.com/html/help/enabling-javascript.ixi
+https://www.ixigo.com/html/home.ixi
+https://www.ixigo.com/important-security-update/FAQ.html
+https://www.ixigo.com/ixi-api/tracker/track
+https://www.ixigo.com/ixigoer/
+https://www.ixigo.com/m/
+https://www.ixigo.com/mytrips/
+https://www.ixigo.com/q/
+https://www.ixigo.com/redirect.ixi
+https://www.ixigo.com/review-edit/
+https://www.ixigo.com/tp/
+https://www.ixigo.com/track/
+https://www.ixigo.com/trains/v1/search/
+https://www.ixigo.com/*-lp-*
+https://www.ixigo.com/*-ne-*
+https://www.ixigo.com/*-fq-*
+https://www.ixigo.com/from-by-road/*
+https://www.ixigo.com/by-air-flight/
+https://www.ixigo.com/airports/
+https://www.ixigo.com/plan/itinerary
+https://www.ixigo.com/hotels/*/details
+https://www.ixigo.com/hotels/*/room-selection
+https://www.ixigo.com/trains/booking/
+https://www.ixigo.com/trains/search-pwa/*
+https://www.ixigo.com/pwa/initialpage*
+https://www.ixigo.com/logs/ui
+https://www.ixigo.com/seo-pages/_next/data/
+https://www.ixigo.com/seo-pages/_next/data/*
+https://www.ixigo.com/
+https://www.ixigo.com/ixi-api/img/
+https://www.ixigo.com
+https://www.ixigo.com/hotels
+[url] - [code-200] - https://www.ixigo.com/ltc-resource/is.min.js
+[url] - [code-200] - https://www.ixigo.com/trains/search-pwa/assets/index-X-hbocS1.js
+https://www.ixigo.com/flights
+[url] - [code-200] - https://cdn.ravenjs.com/3.1.1/raven.js
+[url] - [code-200] - https://code.jquery.com/jquery-migrate-1.2.1.min.js
+[url] - [code-200] - https://edge.ixigo.com/js/19d4a083957b901d81812a73501584a0/libs/jquery.util.js
+[url] - [code-200] - https://cdn.ravenjs.com/3.1.1/raven.min.js
+[url] - [code-200] - https://edge.ixigo.com/js/dd8c855b8d79def2c1640cba7239ae20/common-resources/login/statusHandler.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js

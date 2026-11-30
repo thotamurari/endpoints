@@ -1,0 +1,15 @@
+https://dolby-vision-pqwebportal-stg.dolby.com/Identity/Account/Login_no_signin-uat?ReturnUrl=%2F
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/day.js-1.11.9/plugin/timezone.min.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/js/utils.js?v=s-xjte2Aw7XYnz2xvMrwClKpMv6Gjc_1q5XU-ZzkWIY
+
+https://dolby-vision-pqwebportal-stg.dolby.com/SAML/SingleSignOn?returnUrl=%2F&useInternalSso=true
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/js/signalr/dist/browser/signalr.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/driver.js-1.3.0/driver.js.iife.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/jquery/dist/jquery.min.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/day.js-1.11.9/dayjs.min.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/jquery/dist/jquery.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/js/site.js?v=rhqz0k98Ce-iEM4kPGi9OCqVTJZXQawKZTMbxqChXOs
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/day.js-1.11.9/plugin/utc.min.js
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/bootstrap/dist/js/bootstrap.bundle.min.js
+https://dolby-vision-pqwebportal-stg.dolby.com/IcmManagement/SaveModel
+[url] - [code-200] - https://dolby-vision-pqwebportal-stg.dolby.com/lib/bootstrap/dist/js/bootstrap.bundle.js

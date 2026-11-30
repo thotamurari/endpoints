@@ -1,0 +1,38 @@
+https://forum.codingame.com/
+https://forum.codingame.com/admin/
+https://forum.codingame.com/auth/
+https://forum.codingame.com/assets/browser-update*.js
+https://forum.codingame.com/email/
+https://forum.codingame.com/session
+https://forum.codingame.com/user-api-key
+https://forum.codingame.com/*?api_key*
+https://forum.codingame.com/*?*api_key*
+https://forum.codingame.com/badges
+https://forum.codingame.com/my
+https://forum.codingame.com/search
+https://forum.codingame.com/tag/*/l
+https://forum.codingame.com/g
+https://forum.codingame.com/t/*/*.rss
+https://forum.codingame.com/c/*.rss
+https://forum.codingame.com
+https://forum.codingame.com/manifest.webmanifest
+https://forum.codingame.com/assets/start-discourse-e14b1a44.js
+[url] - [code-200] - https://forum.codingame.com/assets/browser-detect-781232db.js
+https://forum.codingame.com/assets/browser-update-296c1fea.js
+https://forum.codingame.com/opensearch.xml
+[url] - [code-200] - https://forum.codingame.com/assets/vendor.04c4d6cdd3f339a9a42b3c5d7faa825e-74acb2ee.js
+[url] - [code-200] - https://forum.codingame.com/theme-javascripts/7bc91b34aaa8e5ea63ef28cf5a4a2979e3d622b2.js?__ws=forum.codingame.com
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/discourse-local-dates-ed66ea27.js
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://forum.codingame.com/assets/chunk.a09a24a7b75c8c91962f.d41d8cd9.js
+
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/poll-648394d3.js
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/footnote-7d19e154.js
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/checklist-3eb43233.js
+[url] - [code-200] - https://forum.codingame.com/extra-locales/79a84a037ba0d60c7c72922c671fe5839637be8c/en/main.js
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/discourse-presence-1e4dd55c.js
+[url] - [code-200] - https://forum.codingame.com/extra-locales/ca382c69f8e6b85162b2ba58f2ce100bfe741966/en/mf.js?__ws=forum.codingame.com
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/discourse-details-d9e5e7d6.js
+[url] - [code-200] - https://forum.codingame.com/theme-javascripts/894f4252c068ff1b19bb13a99431030428fb8f70.js?__ws=forum.codingame.com
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/spoiler-alert-d667102f.js
+[url] - [code-200] - https://forum.codingame.com/assets/plugins/discourse-lazy-videos-c9aba0d3.js

@@ -1,0 +1,107 @@
+https://swag.windscribe.com/
+https://swag.windscribe.com/products/account
+https://swag.windscribe.com/products/orders
+https://swag.windscribe.com/products/checkout
+https://swag.windscribe.com/*/products/account
+https://swag.windscribe.com/*/products/orders
+https://swag.windscribe.com/*/products/checkout
+https://swag.windscribe.com/collections/account
+https://swag.windscribe.com/collections/orders
+https://swag.windscribe.com/collections/checkout
+https://swag.windscribe.com/*/collections/account
+https://swag.windscribe.com/*/collections/orders
+https://swag.windscribe.com/*/collections/checkout
+https://swag.windscribe.com/pages/checkout
+https://swag.windscribe.com/*/pages/checkout
+https://swag.windscribe.com/blogs/*account
+https://swag.windscribe.com/blogs/*orders
+https://swag.windscribe.com/blogs/*checkout
+https://swag.windscribe.com/*/blogs/*account
+https://swag.windscribe.com/*/blogs/*orders
+https://swag.windscribe.com/*/blogs/*checkout
+https://swag.windscribe.com/admin
+https://swag.windscribe.com/cart/
+https://swag.windscribe.com/*/cart/
+https://swag.windscribe.com/checkout
+https://swag.windscribe.com/*/checkout
+https://swag.windscribe.com/checkouts/
+https://swag.windscribe.com/*/checkouts/
+https://swag.windscribe.com/orders
+https://swag.windscribe.com/*/orders
+https://swag.windscribe.com/account/login
+https://swag.windscribe.com/*/account/login
+https://swag.windscribe.com/account
+https://swag.windscribe.com/*/account
+https://swag.windscribe.com/69230723224
+https://swag.windscribe.com/cdn/wpm/*.js
+https://swag.windscribe.com/services
+https://swag.windscribe.com/sf_*
+https://swag.windscribe.com/.well-known/shopify/monorail
+https://swag.windscribe.com/cart.js
+https://swag.windscribe.com/*/cart.js
+https://swag.windscribe.com/recommendations/products
+https://swag.windscribe.com/*/recommendations/products
+https://swag.windscribe.com/collections/*sort_by*
+https://swag.windscribe.com/*/collections/*sort_by*
+https://swag.windscribe.com/collections/*+*
+https://swag.windscribe.com/collections/*%2B*
+https://swag.windscribe.com/collections/*%2b*
+https://swag.windscribe.com/*/collections/*+*
+https://swag.windscribe.com/*/collections/*%2B*
+https://swag.windscribe.com/*/collections/*%2b*
+https://swag.windscribe.com/collections/*filter*&*filter*
+https://swag.windscribe.com/*/collections/*filter*&*filter*
+https://swag.windscribe.com/blogs/*+*
+https://swag.windscribe.com/blogs/*%2B*
+https://swag.windscribe.com/blogs/*%2b*
+https://swag.windscribe.com/*/blogs/*+*
+https://swag.windscribe.com/*/blogs/*%2B*
+https://swag.windscribe.com/*/blogs/*%2b*
+https://swag.windscribe.com/*?*ls=*&ls=*
+https://swag.windscribe.com/*?*ls%3*ls%3*
+https://swag.windscribe.com/*?*oseid=*
+https://swag.windscribe.com/*?*preview_theme_id=*
+https://swag.windscribe.com/*?*preview_script_id=*
+https://swag.windscribe.com/products/
+https://swag.windscribe.com/*/products/
+https://swag.windscribe.com/collections/
+https://swag.windscribe.com/*/collections/
+https://swag.windscribe.com/pages/
+https://swag.windscribe.com/*/pages/
+https://swag.windscribe.com/blogs/
+https://swag.windscribe.com/*/blogs/
+https://swag.windscribe.com
+https://swag.windscribe.com/.well-known/ucp
+https://swag.windscribe.com/customer_authentication/redirect?locale=en&region_country=CA
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/constants.js?v=132983761750457495441773338236
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-CA&shop_id=69230723224
+[url] - [code-200] - https://swag.windscribe.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/animations.js?v=88693664871331136111773338236
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/search-form.js?v=133129549252120666541773338236
+https://swag.windscribe.com/collections
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/details-modal.js?v=25581673532751508451773338236
+[url] - [code-200] - https://swag.windscribe.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/pubsub.js?v=158357773527763999511773338236
+[url] - [code-200] - https://swag.windscribe.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/cart-notification.js?v=133508293167896966491773338236
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/global.js?v=152862011079830610291773338236
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/predictive-search.js?v=57209189334897115771773338236
+https://swag.windscribe.com/cart
+https://swag.windscribe.com/collections/all-products
+[url] - [code-200] - https://swag.windscribe.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://swag.windscribe.com/policies/refund-policy
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/compiled_assets/scripts.js?v=184325197989695213571773338250
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/details-disclosure.js?v=13653116266235556501773338236
+[url] - [code-200] - https://swag.windscribe.com/checkouts/internal/preloads.js?locale=en-CA
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/quantity-popover.js?v=987015268078116491773338236
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/localization-form.js?v=144176611646395275351773338236
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://swag.windscribe.com/cdn/shop/t/164/assets/cart.js?v=53973376719736494311773338236
+https://swag.windscribe.com/pages/contact
+https://swag.windscribe.com/collections/all
+https://swag.windscribe.com/policies/privacy-policy
+
+https://swag.windscribe.com/policies/terms-of-service
+https://swag.windscribe.com/pages/about-us

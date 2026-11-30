@@ -1,0 +1,23 @@
+https://kart.finn.no/?mapType=norge&tab=soek_i_annonser&searchKey=search_id_realestate_homes&mapTitle=Kart+over+bolig+til+salgs+&
+https://kart.finn.no/?mapType=normap&activetab=iad&searchKey=search_id_realestate_homes_sold&layers=10002&showSold=true&showActive=false&tab=iad
+https://kart.finn.no/?tab=feedback&zoom=15&mapType=normap&activetab=feedback
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_boat_motor
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_realestate_homes
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_realestate_lettings
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_realestate_lettings&location=0/20061&location=0/20061&location=1/20061/20511
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_bap_all
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_bap_wanted
+https://kart.finn.no/?tab=iad&ztr=1&searchKey=search_id_job_fulltime
+https://kart.finn.no/bolig-i-kart
+https://kart.finn.no/finn/
+https://kart.finn.no/pal/
+https://kart.finn.no/ajax
+https://kart.finn.no/map/
+https://kart.finn.no/map/user/details
+https://kart.finn.no/
+https://kart.finn.no
+https://kart.finn.no/manifest.json
+[url] - [code-200] - https://kart.finn.no/rel/7e3772/pkg/js/loader.min.js
+[url] - [code-200] - https://kart.finn.no/rel/7e3772/pkg/js/loader.js
+[url] - [code-200] - https://maptiles.finn.no/tags.js
+

@@ -1,0 +1,20 @@
+https://disk.rws.nl
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js
+https://disk.rws.nl/
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.js
+[url] - [code-200] - https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.js
+[url] - [code-200] - https://disk.rws.nl/site.js
+[url] - [code-200] - https://disk.rws.nl/BlazorDownloadFile.js
+[url] - [code-200] - https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js
+[url] - [code-200] - https://disk.rws.nl/_framework/blazor.server.js
+
+https://disk.rws.nl/_framework/application/octet-stream
+https://disk.rws.nl/negotiate
+https://disk.rws.nl/negotiate?
+https://disk.rws.nl/_framework/_blazor/initializers
+https://disk.rws.nl/_blazor/disconnect
+https://disk.rws.nl/application/octet-stream
+https://disk.rws.nl/_blazor/initializers
+https://disk.rws.nl/_framework/_blazor/disconnect

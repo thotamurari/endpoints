@@ -1,0 +1,72 @@
+https://support.freeagent.com/children
+https://support.freeagent.com/groups
+https://support.freeagent.com/organizations
+https://support.freeagent.com/requests
+https://support.freeagent.com/registration
+https://support.freeagent.com/plans
+https://support.freeagent.com/accounts
+https://support.freeagent.com/account
+https://support.freeagent.com/proxy
+https://support.freeagent.com/rules
+https://support.freeagent.com/tags
+https://support.freeagent.com/ticket_fields
+https://support.freeagent.com/reports
+https://support.freeagent.com/search
+https://support.freeagent.com/slas
+https://support.freeagent.com/integrations
+https://support.freeagent.com/users
+https://support.freeagent.com/suspended_tickets
+https://support.freeagent.com/events
+https://support.freeagent.com/console
+https://support.freeagent.com/requests/*/satisfaction/
+https://support.freeagent.com/hc/activity
+https://support.freeagent.com/hc/change_language/
+https://support.freeagent.com/hc/communities/public/topics/*?*filter=
+https://support.freeagent.com/hc/communities/public/questions$
+https://support.freeagent.com/hc/communities/public/questions?*filter=
+https://support.freeagent.com/hc/communities/public/questions/unanswered
+https://support.freeagent.com/hc/*/signin
+https://support.freeagent.com/hc/requests/
+https://support.freeagent.com/hc/*/requests/
+https://support.freeagent.com/hc/*/requests/new
+https://support.freeagent.com/hc/*/search
+https://support.freeagent.com/api/v2/help_center/*/articles/*/stats/view
+https://support.freeagent.com/api/v2/help_center/community/posts/*/stats/view
+https://support.freeagent.com/access/normal
+https://support.freeagent.com/access/sso_bypass
+https://support.freeagent.com/access/unauthenticated
+https://support.freeagent.com/theming
+https://support.freeagent.com/knowledge
+https://support.freeagent.com/access/
+https://support.freeagent.com/auth/
+https://support.freeagent.com/cdn-cgi/
+https://support.freeagent.com/tickets
+https://support.freeagent.com
+https://support.freeagent.com/agent/admin/ticket_fields
+https://support.freeagent.com/auth/v3/signin?role=end_user
+https://support.freeagent.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Ffreeagent.zendesk.com&auth_origin=3267676%2Ctrue%2Ctrue&brand_id=3267676&locale=1176&return_to=https%3A%2F%2Fsupport.freeagent.com%2F&theme=hc
+https://support.freeagent.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.freeagent.com%2Ftags&role=end_user
+https://support.freeagent.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.freeagent.com%2Forganizations&role=end_user
+https://support.freeagent.com/hc/favicon
+https://support.freeagent.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.freeagent.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.freeagent.com/auth/v3/signin?brand_id=3267676&return_to=https%3A%2F%2Fsupport.freeagent.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.freeagent.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.freeagent.com%2Frules&role=end_user
+https://support.freeagent.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.freeagent.com%2Fsuspended_tickets&role=end_user
+https://support.freeagent.com/hc
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.freeagent.com/tickets%26brand_id%3D3267676%26idpid%3DC022mdrbi%26SAMLRequest%3DfZHNTsMwEITvfQrLdydxCGljNamiVkiRCkItcOBmnC2N8E/xOqXw9KiBSkUC%250Arrszmt1vprOD0WQPHjtnS8qjhM6q0RSl0TtR92FrV/DaAwZyMNqiGBYl7b0V%250ATmKHwkoDKIIS6/p6KdIoETvvglNO0zPL/w6JCD50zlLSLEp6NHimJnxSqMuU%250ATUBKll0Uisl2nLJ8I/OnJIOkSDglDWIPjcUgbShpmqQ545zx4o4XIstFNn6k%250A5OH0XRollNSnsLmz2Bvwa/D7TsH9alnSbQg7FHG88QDyGWyIPsC2gC%252BRciaW%250ASgFifLyPVgMjMeT76lf9ND6XfDO9kQaaxa3TnXontdbube5BBihp8D1QcuW8%250AkeFvXjziw6Rr2WaQCjCy03XbekCkcfWV%252BrO8avQJ%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.freeagent.com/tickets%26brand_id%3D3267676%26idpid%3DC022mdrbi%26SAMLRequest%3DfZHNTsMwEITvfQrLdydxCGljNamiVkiRCkItcOBmnC2N8E/xOqXw9KiBSkUC%250Arrszmt1vprOD0WQPHjtnS8qjhM6q0RSl0TtR92FrV/DaAwZyMNqiGBYl7b0V%250ATmKHwkoDKIIS6/p6KdIoETvvglNO0zPL/w6JCD50zlLSLEp6NHimJnxSqMuU%250ATUBKll0Uisl2nLJ8I/OnJIOkSDglDWIPjcUgbShpmqQ545zx4o4XIstFNn6k%250A5OH0XRollNSnsLmz2Bvwa/D7TsH9alnSbQg7FHG88QDyGWyIPsC2gC%252BRciaW%250ASgFifLyPVgMjMeT76lf9ND6XfDO9kQaaxa3TnXontdbube5BBihp8D1QcuW8%250AkeFvXjziw6Rr2WaQCjCy03XbekCkcfWV%252BrO8avQJ%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S403759490:1795117609907909
+https://accounts.google.com/v3/signin/identifier?continue=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.freeagent.com/reports%26brand_id%3D3267676%26idpid%3DC022mdrbi%26SAMLRequest%3DfZHNTsMwEITvfQrLdydxGhViNamiVkiRCkLl58DNsTc0IraL1ymFp0cNVCoS%250AcN2d0ex%252BM18cTE/24LFztqA8SuiinMxRmn4nqiFs7QZeB8BADqa3KMZFQQdv%250AhZPYobDSAIqgxF11vRZplIidd8Ep19Mzy/8OiQg%252BdM5SUq8KejR4pvMsbVTD%250A2bSVLcsa2bBGTnPGNSQXWjezNOGU1IgD1BaDtKGgaZLOGOeM5/c8F9lMZJdP%250AlDyevkujhJLqFLZ0FgcD/g78vlPwsFkXdBvCDkUctx5APoMN0QdYDfgSKWdi%250AqRQgxsf7aDkyEmO%252BL3/Vz%252BNzyTfTG2mgXt26vlPvpOp797b0IAMUNPgBKLly%250A3sjwNy8e8XHSadaOUgFGdn2ltQdEGpdfqT/LKyef%250A%26omethod%3DGET&faa=1&followup=https://accounts.google.com/o/saml2/continue?RelayState%3Dhttps://support.freeagent.com/reports%26brand_id%3D3267676%26idpid%3DC022mdrbi%26SAMLRequest%3DfZHNTsMwEITvfQrLdydxGhViNamiVkiRCkLl58DNsTc0IraL1ymFp0cNVCoS%250AcN2d0ex%252BM18cTE/24LFztqA8SuiinMxRmn4nqiFs7QZeB8BADqa3KMZFQQdv%250AhZPYobDSAIqgxF11vRZplIidd8Ep19Mzy/8OiQg%252BdM5SUq8KejR4pvMsbVTD%250A2bSVLcsa2bBGTnPGNSQXWjezNOGU1IgD1BaDtKGgaZLOGOeM5/c8F9lMZJdP%250AlDyevkujhJLqFLZ0FgcD/g78vlPwsFkXdBvCDkUctx5APoMN0QdYDfgSKWdi%250AqRQgxsf7aDkyEmO%252BL3/Vz%252BNzyTfTG2mgXt26vlPvpOp797b0IAMUNPgBKLly%250A3sjwNy8e8XHSadaOUgFGdn2ltQdEGpdfqT/LKyef%250A%26omethod%3DGET&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S406249987:1795117610036499
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://support.freeagent.com/auth/v3/_next/
+[url] - [code-200] - https://support.freeagent.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://support.freeagent.com/auth/v3/_next/static/chunks/static/chunks/

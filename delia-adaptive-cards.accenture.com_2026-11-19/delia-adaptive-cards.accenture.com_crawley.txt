@@ -1,0 +1,8 @@
+https://unpkg.com/adaptivecards@latest/dist/adaptivecards.min.js
+https://unpkg.com/adaptive-expressions@4/lib/browser.js
+https://unpkg.com/adaptivecards-templating@latest/dist/adaptivecards-templating.min.js
+https://unpkg.com/markdown-it@8.4.0/dist/markdown-it.min.js
+https://unpkg.com/adaptivecards-designer@latest/dist/adaptivecards-designer.min.js
+https://unpkg.com/monaco-editor@0.17.1/min/vs/loader.js
+https://unpkg.com/adaptivecards-designer@latest/dist
+https://unpkg.com/monaco-editor@0.17.1/min/vs

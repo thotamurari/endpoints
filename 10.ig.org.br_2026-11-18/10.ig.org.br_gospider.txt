@@ -1,0 +1,21 @@
+https://10.ig.org.br:443/login_up.php
+https://10.ig.org.br:443/manifest.webmanifest?1794400401
+[url] - [code-200] - https://10.ig.org.br:443/modules/letsencrypt/global.js?1793699399
+[url] - [code-200] - https://10.ig.org.br:443/cp/javascript/externals/prototype.js?1794400401
+[url] - [code-200] - https://10.ig.org.br:443/cp/javascript/externals/require.js?1794400401
+[url] - [code-200] - https://10.ig.org.br:443/modules/notifier/global.js?1782726374
+[url] - [code-200] - https://10.ig.org.br:443/cp/javascript/main.js?1794400401
+[url] - [code-200] - https://10.ig.org.br:443/ui-library/plesk-ui-library.min.js?1794400401
+
+[url] - [code-200] - https://10.ig.org.br:443/ui-library/plesk-ui-library.js?1794400401
+[url] - [code-200] - https://10.ig.org.br:443/cp/javascript/vendors.js?1794400401
+https://10.ig.org.br:443/modules/notifier/js/
+https://10.ig.org.br/modules/notifier/js/
+https://10.ig.org.br:443/modules/notifier/styles/
+https://10.ig.org.br:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Foverview%2Fid%2F
+https://10.ig.org.br:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Fview
+https://10.ig.org.br/modules/notifier/styles/
+https://10.ig.org.br:443/login_up.php?success_redirect_url=%2Fmodules%2Fnotifier%2Findex.php%2Fnotifications
+https://10.ig.org.br:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Ftext%2Fjavascript
+https://10.ig.org.br:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fx-www-form-urlencoded
+https://10.ig.org.br:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fjson

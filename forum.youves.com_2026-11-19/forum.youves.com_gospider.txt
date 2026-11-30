@@ -1,0 +1,42 @@
+https://forum.youves.com/
+https://forum.youves.com/admin/
+https://forum.youves.com/auth/
+https://forum.youves.com/assets/browser-update*.js
+https://forum.youves.com/email/
+https://forum.youves.com/session
+https://forum.youves.com/user-api-key
+https://forum.youves.com/*?api_key*
+https://forum.youves.com/*?*api_key*
+https://forum.youves.com/badges
+https://forum.youves.com/my
+https://forum.youves.com/search
+https://forum.youves.com/tag/*/l
+https://forum.youves.com/g
+https://forum.youves.com/t/*/*.rss
+https://forum.youves.com/c/*.rss
+https://forum.youves.com
+https://forum.youves.com/assets/browser-update-296c1fea.js
+https://forum.youves.com/manifest.webmanifest
+https://forum.youves.com/assets/start-discourse-6f03a463.js
+[url] - [code-200] - https://forum.youves.com/assets/browser-detect-eda0902d.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/footnote-a13826d7.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-details-39803aaa.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-lazy-videos-527df160.js
+[url] - [code-200] - https://forum.youves.com/extra-locales/03ccfdef355fdcfa142facd9bd30464c253307ee/en/mf.js?__ws=forum.youves.com
+[url] - [code-200] - https://forum.youves.com/theme-javascripts/fc240127e2dbd07c91624e3f3bcf5d8b6b5d760e.js?__ws=forum.youves.com
+
+[url] - [code-200] - https://forum.youves.com/assets/plugins/spoiler-alert-8a3ada44.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-topic-voting-12e128be.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-narrative-bot-6e08aa35.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-templates-4f82dc88.js
+[url] - [code-200] - https://forum.youves.com/theme-javascripts/8f64b71e16c278147124e28b7dc38680958002ba.js?__ws=forum.youves.com
+[url] - [code-200] - https://forum.youves.com/assets/chunk.a9c7e9b189cd18b7c018.d41d8cd9.js
+[url] - [code-200] - https://forum.youves.com/assets/vendor.e88f223d0d762988ef824a5858da619a-08f85438.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://forum.youves.com/extra-locales/13b0860cf2740365bc3edfdddb1d6ae85b03eb28/en/main.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-local-dates-66e5e65a.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-presence-da4999d8.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/discourse-solved-b2c5aa1c.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/poll-0a5e6e6f.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/checklist-dcb3a339.js
+[url] - [code-200] - https://forum.youves.com/assets/plugins/chat-436af878.js

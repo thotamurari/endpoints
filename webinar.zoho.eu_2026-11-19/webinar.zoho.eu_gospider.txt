@@ -1,0 +1,44 @@
+https://webinar.zoho.eu/%2A%5C.do
+https://webinar.zoho.eu/ExportCalendar.do
+https://webinar.zoho.eu/api/*
+https://webinar.zoho.eu/a/*
+https://webinar.zoho.eu/admin/*
+https://webinar.zoho.eu/admin_new/*
+https://webinar.zoho.eu/admin_api/*
+https://webinar.zoho.eu/zmadmin/*
+https://webinar.zoho.eu/meeting-start*
+https://webinar.zoho.eu/assist-start*
+https://webinar.zoho.eu/viewer*
+https://webinar.zoho.eu/join?*
+https://webinar.zoho.eu/login/*
+https://webinar.zoho.eu/jsp/*
+https://webinar.zoho.eu/assist-join*
+https://webinar.zoho.eu/presenter*
+https://webinar.zoho.eu/participant*
+https://webinar.zoho.eu/videoprv*
+https://webinar.zoho.eu/public/videoprv*
+https://webinar.zoho.eu/meeting/videoprv*
+https://webinar.zoho.eu/meeting/public/videoprv*
+https://webinar.zoho.eu/
+https://webinar.zoho.eu/home.do
+https://webinar.zoho.eu/login.do
+https://webinar.zoho.eu
+https://accounts.zoho.eu/signin?servicename=ZohoWebinar&serviceurl=https%3A%2F%2Fwebinar.zoho.eu%2Fhome.do&hide_signup=true
+[url] - [code-200] - https://static.zohocdn.com/webinar/js/MeetingJoin.2b81c7b9fadfc9ee16ec17912acbee6b.js
+[url] - [code-200] - https://static.zohocdn.com/webinar/javascript/i18n/meetingjoin/zohocrm_en_US.9807e9d63438e466c76d0f97c37a21e8.js?15123892
+[url] - [code-200] - https://static.zohocdn.com/webinar/javascript/jquery.min.dc5e7f18c8d36ac1d3d4753a87c98d0a.js
+[url] - [code-200] - https://webinar.zoho.eu/meeting/i18n.js?language=en
+[url] - [code-200] - https://static.zohocdn.com/webinar/js/Utils.f9f1e1fa247bfb2a8fb4fd77e879d9a3.js
+[url] - [code-200] - https://static.zohocdn.com/webinar/js/Common.d64899f2d5a6617e099db5aa68293665.js
+[url] - [code-200] - https://static.zohocdn.com/webinar/javascript/EventHandlerUtil.bd8ef0f63aeb4eefe53cfbed3c48a431.js
+[url] - [code-200] - https://static.zohocdn.com/webinar/javascript/webStorageUtil.min.03fb1cebd3ea2fcc0ecb3c85fe6771e9.js?15123892
+[url] - [code-200] - https://static.zohocdn.com/webinar/js/CommonNames.9a3dcdabc942007019174f66a528ad5c.js
+https://accounts.zoho.eu/signin?servicename=ZohoWebinar&serviceurl=https%3A%2F%2Fwebinar.zoho.eu%2Fmeeting%2Fjoin%3F*%3D
+[url] - [code-200] - https://static.zohocdn.com/webinar/javascript/CookieConsentUtil.min.9eb1158880d365c3c779593c3f1e9de7.js?15123892
+[url] - [code-200] - https://static.zohocdn.com/webinar/javascript/zcomponents/zohocomponents-es6.2cd6d9666645fcec73477e1574a95fad.js?env=
+
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js
+[url] - [code-200] - https://static.zohocdn.com/ichat/js/Oct_30_2026_14976116_wmsliteapi.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/js/security.a7a04230db3595a11a1c4472532fc02d.js
+[url] - [code-200] - https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.min.17207ceac5ac7416f9ceaf6f3d1c1d18.js

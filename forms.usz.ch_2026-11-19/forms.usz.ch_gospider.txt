@@ -1,0 +1,35 @@
+https://forms.usz.ch/user/login
+[url] - [code-200] - https://forms.usz.ch/core/misc/touchevents-test.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/misc/drupalSettingsLoader.js?v=11.4.13
+
+[url] - [code-200] - https://forms.usz.ch/core/themes/claro/js/messages.js?topq17
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/dist/js/init.js?topq17
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.dom.umd.js?topq17
+[url] - [code-200] - https://forms.usz.ch/modules/contrib/google_tag/js/gtag.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/misc/announce.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/dist/js/sticky.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0
+[url] - [code-200] - https://forms.usz.ch/modules/contrib/google_tag/js/gtag.ajax.js?topq17
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/dist/js/accent.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/misc/debounce.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/misc/displace.js?v=11.4.13
+https://forms.usz.ch/user/password
+[url] - [code-200] - https://forms.usz.ch/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/dist/js/tooltip.js?topq17
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/js/navigation/vendor/floating-ui/floating-ui.core.umd.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/themes/claro/js/ajax.js?topq17
+[url] - [code-200] - https://forms.usz.ch/modules/contrib/google_tag/js/gtm.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+[url] - [code-200] - https://forms.usz.ch/core/misc/drupal.init.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/misc/message.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/modules/contrib/antibot/js/antibot.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/misc/progress.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/themes/claro/js/nav-tabs.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://forms.usz.ch/modules/contrib/stripe/js/stripe.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/misc/drupal.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://forms.usz.ch/themes/contrib/gin/dist/js/messages.js?topq17
+[url] - [code-200] - https://forms.usz.ch/sites/default/files/languages/de_Pj--c7cquGEJ80kR_-Y-YMZxwvfLd23eT9W3brjYUFE.js?topq17
+[url] - [code-200] - https://forms.usz.ch/core/misc/ajax.js?v=11.4.13
+[url] - [code-200] - https://forms.usz.ch/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0

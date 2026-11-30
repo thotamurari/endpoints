@@ -1,0 +1,131 @@
+https://copenhagen.mofa.go.ug/
+https://copenhagen.mofa.go.ug/core/*.css$
+https://copenhagen.mofa.go.ug/core/*.css?
+https://copenhagen.mofa.go.ug/core/*.js$
+https://copenhagen.mofa.go.ug/core/*.js?
+https://copenhagen.mofa.go.ug/core/*.gif
+https://copenhagen.mofa.go.ug/core/*.jpg
+https://copenhagen.mofa.go.ug/core/*.jpeg
+https://copenhagen.mofa.go.ug/core/*.png
+https://copenhagen.mofa.go.ug/core/*.svg
+https://copenhagen.mofa.go.ug/profiles/*.css$
+https://copenhagen.mofa.go.ug/profiles/*.css?
+https://copenhagen.mofa.go.ug/profiles/*.js$
+https://copenhagen.mofa.go.ug/profiles/*.js?
+https://copenhagen.mofa.go.ug/profiles/*.gif
+https://copenhagen.mofa.go.ug/profiles/*.jpg
+https://copenhagen.mofa.go.ug/profiles/*.jpeg
+https://copenhagen.mofa.go.ug/profiles/*.png
+https://copenhagen.mofa.go.ug/profiles/*.svg
+https://copenhagen.mofa.go.ug/core/
+https://copenhagen.mofa.go.ug/profiles/
+https://copenhagen.mofa.go.ug/README.md
+https://copenhagen.mofa.go.ug/composer/Metapackage/README.txt
+https://copenhagen.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://copenhagen.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://copenhagen.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://copenhagen.mofa.go.ug/composer/Template/README.txt
+https://copenhagen.mofa.go.ug/modules/README.txt
+https://copenhagen.mofa.go.ug/sites/README.txt
+https://copenhagen.mofa.go.ug/themes/README.txt
+https://copenhagen.mofa.go.ug/web.config
+https://copenhagen.mofa.go.ug/admin/
+https://copenhagen.mofa.go.ug/comment/reply/
+https://copenhagen.mofa.go.ug/filter/tips
+https://copenhagen.mofa.go.ug/node/add/
+https://copenhagen.mofa.go.ug/search/
+https://copenhagen.mofa.go.ug/user/register
+https://copenhagen.mofa.go.ug/user/password
+https://copenhagen.mofa.go.ug/user/login
+https://copenhagen.mofa.go.ug/user/logout
+https://copenhagen.mofa.go.ug/media/oembed
+https://copenhagen.mofa.go.ug/*/media/oembed
+https://copenhagen.mofa.go.ug/index.php/admin/
+https://copenhagen.mofa.go.ug/index.php/comment/reply/
+https://copenhagen.mofa.go.ug/index.php/filter/tips
+https://copenhagen.mofa.go.ug/index.php/node/add/
+https://copenhagen.mofa.go.ug/index.php/search/
+https://copenhagen.mofa.go.ug/index.php/user/password
+https://copenhagen.mofa.go.ug/index.php/user/register
+https://copenhagen.mofa.go.ug/index.php/user/login
+https://copenhagen.mofa.go.ug/index.php/user/logout
+https://copenhagen.mofa.go.ug/index.php/media/oembed
+https://copenhagen.mofa.go.ug/index.php/*/media/oembed
+https://copenhagen.mofa.go.ug
+https://copenhagen.mofa.go.ug/index.php/
+https://copenhagen.mofa.go.ug/node/1
+https://copenhagen.mofa.go.ug/mofa
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.2.9
+https://copenhagen.mofa.go.ug/technical-leadership
+https://copenhagen.mofa.go.ug/index.php/publications/mofa-news-letter-volume-20
+https://copenhagen.mofa.go.ug/node/153
+https://copenhagen.mofa.go.ug/node/126
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.2.9
+https://copenhagen.mofa.go.ug/basic-page/about-us
+https://copenhagen.mofa.go.ug/basic-page/location
+[url] - [code-200] - https://copenhagen.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.2.9
+
+https://copenhagen.mofa.go.ug/node/127
+https://copenhagen.mofa.go.ug/article/president-museveni-urges-european-investors-tap-ugandas-economic-opportunities
+https://copenhagen.mofa.go.ug/service/diaspora-services-0
+[url] - [code-200] - https://copenhagen.mofa.go.ug/core/misc/drupal.js?v=10.2.9
+https://copenhagen.mofa.go.ug/node/142
+https://copenhagen.mofa.go.ug/node/154
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.2.9
+https://copenhagen.mofa.go.ug/node/156
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.2.9
+https://copenhagen.mofa.go.ug/photo-gallery
+https://copenhagen.mofa.go.ug/index.php/publications/mofa-newsletter-volume-18
+[url] - [code-200] - https://copenhagen.mofa.go.ug/core/misc/drupal.init.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+https://copenhagen.mofa.go.ug/article/uganda-denmark-tvet-exchange-programme-promotes-agricultural-engineering-and-technology
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.2.9
+https://copenhagen.mofa.go.ug/news-and-updates
+https://copenhagen.mofa.go.ug/opportunities
+https://copenhagen.mofa.go.ug/service/consular-services
+[url] - [code-200] - https://copenhagen.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+https://copenhagen.mofa.go.ug/article/uganda-and-denmark-strengthen-business-partnerships-ahead-presidential-engagement-eu-uganda
+https://copenhagen.mofa.go.ug/service/visas
+https://copenhagen.mofa.go.ug/departments/history-and-politics
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.2.9
+https://copenhagen.mofa.go.ug/publication
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.2.9
+https://copenhagen.mofa.go.ug/node/144
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.2.9
+https://copenhagen.mofa.go.ug/article/uganda-breaks-ground-karuma-tororo-400kv-power-transmission-line
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.js?v=10.2.9
+https://copenhagen.mofa.go.ug/consularservices
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/extlink/js/extlink.js?tfravb
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.js?v=10.2.9
+https://copenhagen.mofa.go.ug/service/national-id
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+https://copenhagen.mofa.go.ug/node/140
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+https://copenhagen.mofa.go.ug/index.php/publications/mofa-newsletter-volume-19
+https://copenhagen.mofa.go.ug/service/certificationauthentication-documents
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.2.9
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://copenhagen.mofa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://copenhagen.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+https://copenhagen.mofa.go.ug/blogs-grid

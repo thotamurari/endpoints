@@ -1,0 +1,2 @@
+https://login.microsoftonline.com:443/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?response_type=code&client_id=f3ca37f2-ca60-4f13-bca6-9c5b3989a4b5&redirect_uri=https%3a%2f%2fcionow-serv.accenture.com&scope=api%3a%2f%2ff3ca37f2-ca60-4f13-bca6-9c5b3989a4b5%2fCIOStats.Read.Default
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

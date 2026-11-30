@@ -1,0 +1,88 @@
+https://cards.zetes.com/core/*.css$
+https://cards.zetes.com/core/*.css?
+https://cards.zetes.com/core/*.js$
+https://cards.zetes.com/core/*.js?
+https://cards.zetes.com/core/*.avif
+https://cards.zetes.com/core/*.gif
+https://cards.zetes.com/core/*.jpg
+https://cards.zetes.com/core/*.jpeg
+https://cards.zetes.com/core/*.png
+https://cards.zetes.com/core/*.svg
+https://cards.zetes.com/core/*.webp
+https://cards.zetes.com/profiles/*.css$
+https://cards.zetes.com/profiles/*.css?
+https://cards.zetes.com/profiles/*.js$
+https://cards.zetes.com/profiles/*.js?
+https://cards.zetes.com/profiles/*.avif
+https://cards.zetes.com/profiles/*.gif
+https://cards.zetes.com/profiles/*.jpg
+https://cards.zetes.com/profiles/*.jpeg
+https://cards.zetes.com/profiles/*.png
+https://cards.zetes.com/profiles/*.svg
+https://cards.zetes.com/profiles/*.webp
+https://cards.zetes.com/core/
+https://cards.zetes.com/profiles/
+https://cards.zetes.com/README.md
+https://cards.zetes.com/composer/Metapackage/README.txt
+https://cards.zetes.com/composer/Plugin/ProjectMessage/README.md
+https://cards.zetes.com/composer/Plugin/Scaffold/README.md
+https://cards.zetes.com/composer/Plugin/VendorHardening/README.txt
+https://cards.zetes.com/composer/Template/README.txt
+https://cards.zetes.com/modules/README.txt
+https://cards.zetes.com/sites/README.txt
+https://cards.zetes.com/themes/README.txt
+https://cards.zetes.com/admin/
+https://cards.zetes.com/comment/reply/
+https://cards.zetes.com/filter/tips
+https://cards.zetes.com/node/add/
+https://cards.zetes.com/search/
+https://cards.zetes.com/search?
+https://cards.zetes.com/user/register
+https://cards.zetes.com/user/password
+https://cards.zetes.com/user/login
+https://cards.zetes.com/user/logout
+https://cards.zetes.com/media/oembed
+https://cards.zetes.com/*/media/oembed
+https://cards.zetes.com/index.php/admin/
+https://cards.zetes.com/index.php/comment/reply/
+https://cards.zetes.com/index.php/filter/tips
+https://cards.zetes.com/index.php/node/add/
+https://cards.zetes.com/index.php/search/
+https://cards.zetes.com/index.php/search?
+https://cards.zetes.com/index.php/user/password
+https://cards.zetes.com/index.php/user/register
+https://cards.zetes.com/index.php/user/login
+https://cards.zetes.com/index.php/user/logout
+https://cards.zetes.com/index.php/media/oembed
+https://cards.zetes.com/index.php/*/media/oembed
+https://cards.zetes.com/nl
+https://cards.zetes.com/nl/user/password
+https://cards.zetes.com/fr
+https://cards.zetes.com/nl/search/node
+https://cards.zetes.com/nl/user/login
+https://cards.zetes.com/nl/filter/tips
+https://cards.zetes.com/nl/contacts
+https://cards.zetes.com/nl/technologien
+https://cards.zetes.com/nl/materialen
+https://cards.zetes.com/nl/news/galeria-inno-trouwe-klant-van-zetescards
+[url] - [code-200] - https://use.fontawesome.com/releases/v5.10.0/js/v4-shims.js
+https://cards.zetes.com/nl/kwaliteit
+https://cards.zetes.com/fr/schemas-transport
+[url] - [code-200] - https://cards.zetes.com/core/misc/drupal.init.js?v=11.4.10
+https://cards.zetes.com/nl/snel
+https://cards.zetes.com/nl/personalisatie
+[url] - [code-200] - https://cards.zetes.com/themes/custom/zetescards/js/popper.min.js?v=11.4.10
+[url] - [code-200] - https://cards.zetes.com/themes/custom/zetescards/js/bootstrap.min.js?v=11.4.10
+https://cards.zetes.com/nl/veilig
+[url] - [code-200] - https://cards.zetes.com/core/misc/drupal.js?v=11.4.10
+https://cards.zetes.com/nl/over-zetes-cards
+[url] - [code-200] - https://cards.zetes.com/themes/custom/zetescards/js/global.js?v=11.4.10
+[url] - [code-200] - https://consent.cookiebot.com/uc.js
+https://cards.zetes.com/nl/mailing-fulfillment
+[url] - [code-200] - https://cards.zetes.com/core/misc/drupalSettingsLoader.js?v=11.4.10
+https://cards.zetes.com/nl/news/UCLouvain-rekent-op-Zetes-Cards-voor-sterke-toegangscontrole
+[url] - [code-200] - https://cards.zetes.com/sites/default/files/languages/nl_hxX5cFLLqbrb9OG1T6DiIXB8o27BGzHUQUWUFYmnlsk.js?tn7sd7
+
+[url] - [code-200] - https://cards.zetes.com/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://cards.zetes.com/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+https://cards.zetes.com/nl/milieuvriendelijk

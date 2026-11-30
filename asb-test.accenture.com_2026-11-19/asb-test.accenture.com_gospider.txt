@@ -1,0 +1,6 @@
+https://asb-test.accenture.com/Account/SignIn?ReturnUrl=%2F
+[url] - [code-200] - https://asb-test.accenture.com/js/signin.js
+[url] - [code-200] - https://asb-test.accenture.com/lib/bootstrap/dist/js/bootstrap.bundle.min.js
+
+https://asb-test.accenture.com/Account/Callback
+https://asb-test.accenture.com/Account/SignIn?ReturnUrl=%2FHome%2FIndex

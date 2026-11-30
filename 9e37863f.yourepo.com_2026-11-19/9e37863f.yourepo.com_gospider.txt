@@ -1,0 +1,10 @@
+https://9e37863f.yourepo.com/
+https://9e37863f.yourepo.com/.well-known/
+https://9e37863f.yourepo.com/Release
+https://9e37863f.yourepo.com/cgi-bin
+https://9e37863f.yourepo.com/payment_endpoint
+https://9e37863f.yourepo.com/*.inc$
+https://9e37863f.yourepo.com/*.cgi
+https://9e37863f.yourepo.com/*.bz2$
+https://9e37863f.yourepo.com/*.deb$
+https://9e37863f.yourepo.com

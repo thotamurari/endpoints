@@ -1,0 +1,67 @@
+https://bird.zendesk.com/children
+https://bird.zendesk.com/groups
+https://bird.zendesk.com/organizations
+https://bird.zendesk.com/requests
+https://bird.zendesk.com/registration
+https://bird.zendesk.com/plans
+https://bird.zendesk.com/accounts
+https://bird.zendesk.com/account
+https://bird.zendesk.com/proxy
+https://bird.zendesk.com/rules
+https://bird.zendesk.com/tags
+https://bird.zendesk.com/ticket_fields
+https://bird.zendesk.com/reports
+https://bird.zendesk.com/search
+https://bird.zendesk.com/slas
+https://bird.zendesk.com/integrations
+https://bird.zendesk.com/users
+https://bird.zendesk.com/suspended_tickets
+https://bird.zendesk.com/events
+https://bird.zendesk.com/console
+https://bird.zendesk.com/requests/*/satisfaction/
+https://bird.zendesk.com/hc/activity
+https://bird.zendesk.com/hc/change_language/
+https://bird.zendesk.com/hc/communities/public/topics/*?*filter=
+https://bird.zendesk.com/hc/communities/public/questions$
+https://bird.zendesk.com/hc/communities/public/questions?*filter=
+https://bird.zendesk.com/hc/communities/public/questions/unanswered
+https://bird.zendesk.com/hc/*/signin
+https://bird.zendesk.com/hc/requests/
+https://bird.zendesk.com/hc/*/requests/
+https://bird.zendesk.com/hc/*/requests/new
+https://bird.zendesk.com/hc/*/search
+https://bird.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://bird.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://bird.zendesk.com/access/normal
+https://bird.zendesk.com/access/sso_bypass
+https://bird.zendesk.com/access/unauthenticated
+https://bird.zendesk.com/theming
+https://bird.zendesk.com/knowledge
+https://bird.zendesk.com/access/
+https://bird.zendesk.com/auth/
+https://bird.zendesk.com/cdn-cgi/
+https://bird.zendesk.com/tickets
+https://bird.zendesk.com
+https://bird.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbird.zendesk.com&auth_origin=114094143232%2Cfalse%2Ctrue&brand_id=114094143232&locale=1&return_to=https%3A%2F%2Fbird.zendesk.com%2F&theme=hc
+https://bird.zendesk.com/agent/admin/ticket_fields
+https://bird.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/66c727c077c7cff92f1061c76db85974224bd49c/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://bird.zendesk.com/hc
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://bird.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://bird.zendesk.com/auth/v3/_next/
+https://bird.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://bird.zendesk.com/static/chunks/
+https://bird.zendesk.com/access/token
+https://bird.zendesk.com/sso_bypass
+https://bird.zendesk.com/_error

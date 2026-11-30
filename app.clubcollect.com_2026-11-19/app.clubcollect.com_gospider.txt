@@ -1,0 +1,69 @@
+https://app.clubcollect.com/admin/*
+https://app.clubcollect.com/member/*
+https://app.clubcollect.com/member/*/signin/code/*
+https://app.clubcollect.com/member/signin/code/*
+https://app.clubcollect.com/member/invoices/*
+https://app.clubcollect.com/treasurer/*
+https://app.clubcollect.com/member/signin/code
+https://app.clubcollect.com/member/*/signin/code
+https://app.clubcollect.com/member/signin/letter
+https://app.clubcollect.com/member/*/signin/letter
+https://app.clubcollect.com/treasurer/signin
+https://app.clubcollect.com/treasurer/*/signin
+https://app.clubcollect.com/member/fr/signin/letter/
+[url] - [code-200] - https://app.clubcollect.com/assets/shared-e285a1ef48dfa4f273602ffa140318c6f22e065198195a7541edb82b33f3db55.js
+https://app.clubcollect.com/android-chrome-manifest.json
+https://app.clubcollect.com/member/signin
+https://app.clubcollect.com/member/nl-BE/signin/letter/
+[url] - [code-200] - https://assets.clubcollect.com/hitman/1.3.4/vendor/stimulus.min.js
+[url] - [code-200] - https://app.clubcollect.com/assets/member-04024382391bb910584145d8113cf35ef376b55d125bb4516cebeb14ce788597.js
+https://app.clubcollect.com/member/de/signin/letter/
+https://app.clubcollect.com/member/en/signin/letter/
+[url] - [code-200] - https://assets.clubcollect.com/hitman/1.3.4/hitman.core.js
+https://app.clubcollect.com/member/fr-BE/signin/letter/
+[url] - [code-200] - https://assets.clubcollect.com/hitman/1.3.4/hitman.rails.js
+[url] - [code-200] - https://assets.clubcollect.com/hitman/1.3.4/vendor/stimulus.js
+[url] - [code-200] - https://assets.clubcollect.com/hitman/1.3.4/hitman.core.min.js
+[url] - [code-200] - https://assets.clubcollect.com/hitman/1.3.4/hitman.rails.min.js
+https://app.clubcollect.com/member/en/signin/code/*
+https://app.clubcollect.com/member/de/signin/code/*
+https://app.clubcollect.com/member/nl-BE/signin/code/*
+https://app.clubcollect.com/member/en/signin/code/
+https://app.clubcollect.com/member/fr/signin/code/
+https://app.clubcollect.com/member/fr/signin/code/*
+https://app.clubcollect.com/member/fr-BE/signin/code/*
+[url] - [code-200] - https://app.clubcollect.com/assets/treasurer-15661c0482a68d81e3cd30dba550e4cb89fa68d1d9c2ff69bbdcf125b717ff71.js
+https://app.clubcollect.com/member/nl-BE/signin/code/
+https://app.clubcollect.com/member/fr-BE/signin/code/
+https://app.clubcollect.com/member/fr-BE/signin/
+https://app.clubcollect.com/member/nl-BE/signin/
+https://app.clubcollect.com/member/en/signin/
+https://app.clubcollect.com/treasurer/fr/signin
+https://app.clubcollect.com/treasurer/en/signin
+https://app.clubcollect.com/member/de/signin/code/
+https://app.clubcollect.com/treasurer/fr-BE/signin
+https://app.clubcollect.com/treasurer/reset_password
+https://app.clubcollect.com/member/de/signin/
+https://app.clubcollect.com/member/nl/signin/letter/
+https://app.clubcollect.com/treasurer/de/signin
+https://app.clubcollect.com/member/nl/signin/code/*
+https://app.clubcollect.com/member/fr/signin/
+https://app.clubcollect.com/treasurer/nl-BE/signin
+https://app.clubcollect.com/member/nl/signin/code/
+https://app.clubcollect.com/member/nl-BE/signin/letter
+https://app.clubcollect.com/treasurer/nl/signin
+https://app.clubcollect.com/member/nl/signin/
+https://app.clubcollect.com/member/fr/signin/letter
+https://app.clubcollect.com/treasurer/de/reset_password
+https://app.clubcollect.com/treasurer/en/reset_password
+https://app.clubcollect.com/treasurer/nl-BE/reset_password
+https://app.clubcollect.com/member/en/signin/letter
+https://app.clubcollect.com/member/fr-BE/signin/letter
+https://app.clubcollect.com/treasurer/fr/reset_password
+https://app.clubcollect.com/treasurer/fr-BE/reset_password
+https://app.clubcollect.com/member/de/signin/letter
+
+https://app.clubcollect.com/treasurer/nl/reset_password
+https://app.clubcollect.com/member/nl/signin/letter
+https://app.clubcollect.com/treasurer/signin?path=%2Ftreasurer%2Fforms
+https://app.clubcollect.com/treasurer/signin?path=%2Ftreasurer%2Fcommunications

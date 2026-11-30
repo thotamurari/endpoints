@@ -1,0 +1,40 @@
+https://eli-eric.atlassian.net/
+https://eli-eric.atlassian.net/wiki/
+https://eli-eric.atlassian.net/sr/
+https://eli-eric.atlassian.net/si/
+https://eli-eric.atlassian.net/charts
+https://eli-eric.atlassian.net/secure/ConfigureReport.jspa
+https://eli-eric.atlassian.net/secure/ConfigureReport!default.jspa
+https://eli-eric.atlassian.net/secure/admin/
+https://eli-eric.atlassian.net/l/cx/
+https://eli-eric.atlassian.net/login
+https://eli-eric.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Feli-eric.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fbb135c9c-7917-41cd-a149-14001faa3cf8%26continue%3Dhttps%253A%252F%252Feli-eric.atlassian.net&application=jira&orgId=kk308a7a-5735-13ab-j317-31223djj0ad6
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fbb135c9c-7917-41cd-a149-14001faa3cf8%26continue%3Dhttps%253A%252F%252Feli-eric.atlassian.net%252F&application=jira&orgId=kk308a7a-5735-13ab-j317-31223djj0ad6
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fbb135c9c-7917-41cd-a149-14001faa3cf8%26continue%3Dhttps%253A%252F%252Feli-eric.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=kk308a7a-5735-13ab-j317-31223djj0ad6
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fbb135c9c-7917-41cd-a149-14001faa3cf8%26continue%3Dhttps%253A%252F%252Feli-eric.atlassian.net%252Fwiki%252F&application=confluence&orgId=kk308a7a-5735-13ab-j317-31223djj0ad6
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-fragment-navigation-skeleton-empty.1acfa802.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.runtime.c8396c08.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.ad31426a.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.runtime.dd331a47.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.7a11b389.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.runtime.b49d46a3.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.runtime.bea6052b.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.runtime.f84ccd45.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.runtime.04345ee2.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.da73d45d.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.runtime.b9055d3d.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.03b58ab3.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~stable~ar.d2bd2dd4.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.74465843.js
+[url] - [code-200] - https://d3d8mbqdq9l2om.cloudfront.net/eli-eric.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/87c487a95a577892841d6dc5e5e75ce0/_/download/contextbatch/js/atl.global,jira.global,-_super/batch.js?locale=en-US
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.55360afa.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.bd685032.js
+https://eli-eric.atlassian.net/osd.jsp
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~stable~ar.05fd2121.js
+
+[url] - [code-200] - https://d3d8mbqdq9l2om.cloudfront.net/eli-eric.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~ar.85882cbf.js
+[url] - [code-200] - https://d3d8mbqdq9l2om.cloudfront.net/eli-eric.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js.js
+[url] - [code-200] - https://d3d8mbqdq9l2om.cloudfront.net/eli-eric.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/1/d92cffc45baffc167edf089db7a8d24d/_/download/contextbatch/js/_super/batch.js?locale=en-US

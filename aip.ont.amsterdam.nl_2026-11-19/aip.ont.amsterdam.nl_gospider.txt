@@ -1,0 +1,12 @@
+https://aip.ont.amsterdam.nl
+[url] - [code-200] - https://aip.ont.amsterdam.nl/api/env.js?v=2026.4.2.2
+
+https://aip.ont.amsterdam.nl/
+[url] - [code-200] - https://aip.ont.amsterdam.nl/runtime.js
+https://aip.ont.amsterdam.nl/rest
+https://aip.ont.amsterdam.nl/graphql
+[url] - [code-200] - https://aip.ont.amsterdam.nl/main.js
+https://aip.ont.amsterdam.nl/text/css
+[url] - [code-200] - https://aip.ont.amsterdam.nl/rest/swagger-ui-init.js
+[url] - [code-200] - https://aip.ont.amsterdam.nl/rest/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://aip.ont.amsterdam.nl/rest/swagger-ui-bundle.js

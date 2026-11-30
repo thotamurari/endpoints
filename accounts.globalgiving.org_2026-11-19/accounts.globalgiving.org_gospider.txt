@@ -1,0 +1,11 @@
+https://accounts.globalgiving.org/
+https://accounts.globalgiving.org/login?return_url=/settings
+[url] - [code-200] - https://accounts.globalgiving.org/static/auth.js?v=44e8e2ba
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/api.js?onload=onRecaptchaLoad&render=explicit
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=Promise,fetch,URLSearchParams,Array.from,Object.assign,String.prototype.includes,Array.prototype.includes
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.js?features=Promise,fetch,URLSearchParams,Array.from,Object.assign,String.prototype.includes,Array.prototype.includes
+https://accounts.globalgiving.org/create-account/confirm
+https://accounts.globalgiving.org/login

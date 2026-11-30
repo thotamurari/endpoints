@@ -1,0 +1,39 @@
+https://archives.jenkins-ci.org
+https://archives.jenkins-ci.org/
+https://archives.jenkins-ci.org/windows/
+https://archives.jenkins-ci.org/war/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js
+https://archives.jenkins-ci.org/windows-stable/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery@3.6.3/dist/jquery.js
+https://archives.jenkins-ci.org/redhat-stable/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/lit@3.3.1/polyfill-support.js
+https://archives.jenkins-ci.org/debian/
+https://archives.jenkins-ci.org/opensuse/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.8.0/webcomponents-loader.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery@3.6.3/dist/jquery.min.js
+https://archives.jenkins-ci.org/art/
+https://archives.jenkins-ci.org/war-stable/
+https://archives.jenkins-ci.org/redhat/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.js
+https://archives.jenkins-ci.org/opensuse-stable/
+https://archives.jenkins-ci.org/debian-stable/
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/lit@3.3.3/polyfill-support.js
+[url] - [code-200] - https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.min.js
+https://archives.jenkins-ci.org/art/jenkins-logo/
+https://archives.jenkins-ci.org/art/?C=N;O=D
+https://archives.jenkins-ci.org/art/?C=M;O=A
+https://archives.jenkins-ci.org/plugins/
+https://archives.jenkins-ci.org/art/art/
+https://archives.jenkins-ci.org/art/?C=D;O=A
+[url] - [code-200] - https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.js
+https://archives.jenkins-ci.org/art/?C=S;O=A
+https://archives.jenkins-ci.org/art/jenkins_colors.pdf
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.js
+https://archives.jenkins-ci.org/art/?C=N;O=A
+https://archives.jenkins-ci.org/art/?C=M;O=D
+https://archives.jenkins-ci.org/art/jenkins-logo/?C=N;O=D
+https://archives.jenkins-ci.org/art/jenkins-logo/make.sh
+https://archives.jenkins-ci.org/art/jenkins-logo/?C=M;O=A
+https://archives.jenkins-ci.org/art/jenkins-logo/?C=D;O=A
+https://archives.jenkins-ci.org/art/jenkins-logo/?C=S;O=A

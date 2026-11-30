@@ -1,0 +1,89 @@
+https://support.bitpay.com/children
+https://support.bitpay.com/groups
+https://support.bitpay.com/organizations
+https://support.bitpay.com/requests
+https://support.bitpay.com/registration
+https://support.bitpay.com/plans
+https://support.bitpay.com/accounts
+https://support.bitpay.com/account
+https://support.bitpay.com/proxy
+https://support.bitpay.com/rules
+https://support.bitpay.com/tags
+https://support.bitpay.com/ticket_fields
+https://support.bitpay.com/reports
+https://support.bitpay.com/search
+https://support.bitpay.com/slas
+https://support.bitpay.com/integrations
+https://support.bitpay.com/users
+https://support.bitpay.com/suspended_tickets
+https://support.bitpay.com/events
+https://support.bitpay.com/console
+https://support.bitpay.com/requests/*/satisfaction/
+https://support.bitpay.com/hc/activity
+https://support.bitpay.com/hc/change_language/
+https://support.bitpay.com/hc/communities/public/topics/*?*filter=
+https://support.bitpay.com/hc/communities/public/questions$
+https://support.bitpay.com/hc/communities/public/questions?*filter=
+https://support.bitpay.com/hc/communities/public/questions/unanswered
+https://support.bitpay.com/hc/*/signin
+https://support.bitpay.com/hc/requests/
+https://support.bitpay.com/hc/*/requests/
+https://support.bitpay.com/hc/*/requests/new
+https://support.bitpay.com/hc/*/search
+https://support.bitpay.com/api/v2/help_center/*/articles/*/stats/view
+https://support.bitpay.com/api/v2/help_center/community/posts/*/stats/view
+https://support.bitpay.com/access/normal
+https://support.bitpay.com/access/sso_bypass
+https://support.bitpay.com/access/unauthenticated
+https://support.bitpay.com/theming
+https://support.bitpay.com/knowledge
+https://support.bitpay.com/access/
+https://support.bitpay.com/auth/
+https://support.bitpay.com/cdn-cgi/
+https://support.bitpay.com/tickets
+https://support.bitpay.com
+https://support.bitpay.com/agent/admin/ticket_fields
+https://support.bitpay.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbitpay.zendesk.com&auth_origin=2354896%2Ctrue%2Ctrue&brand_id=2354896&locale=1&return_to=https%3A%2F%2Fsupport.bitpay.com%2F&theme=hc
+https://support.bitpay.com/auth/v3/signin?role=end_user
+https://support.bitpay.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.bitpay.com%2Forganizations&role=end_user
+https://support.bitpay.com/auth/v3/signin?brand_id=2354896&return_to=https%3A%2F%2Fsupport.bitpay.com%2Ftheming&role=end_user
+https://support.bitpay.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.bitpay.com%2Fusers&role=end_user
+https://support.bitpay.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.bitpay.com%2Fsuspended_tickets&role=end_user
+https://support.bitpay.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.bitpay.com%2Frules&role=end_user
+https://support.bitpay.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport.bitpay.com%2Ftags&role=end_user
+https://support.bitpay.com/hc
+https://support.bitpay.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://support.bitpay.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.bitpay.com/auth/v3/_next/
+https://support.bitpay.com/access/request_oauth?profile=facebook&brand_id=2354896
+https://support.bitpay.com/auth/v3/register?brand_id=2354896&return_to=null&locale=en-us
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+https://support.bitpay.com/auth/v3/password/forgot?brand_id=2354896&return_to=null&locale=en-us
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.bitpay.com/api/v2/users/me.json
+https://support.bitpay.com/auth/v3/api/v1/login/magic
+https://support.bitpay.com/mobile/redirect
+https://support.bitpay.com/access/login
+https://support.bitpay.com/auth/v3/_next/image
+https://support.bitpay.com/auth/v3/signin
+https://support.bitpay.com/auth/v3/password/forgot
+[url] - [code-200] - https://support.bitpay.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://support.bitpay.com/mobile/switcher?is_mobile=false
+https://support.bitpay.com/password/validate_password
+https://support.bitpay.com/auth/v3/register
+https://support.bitpay.com/auth/v3/api/v1/password/forgot

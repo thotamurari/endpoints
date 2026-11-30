@@ -1,0 +1,36 @@
+https://suporte.garena.com/
+https://suporte.garena.com/support/search
+https://suporte.garena.com/support/tickets/
+https://suporte.garena.com/support/login
+https://suporte.garena.com/support/login-verification
+https://suporte.garena.com/login/normal/
+https://suporte.garena.com/helpdesk/attachments
+https://suporte.garena.com/helpdesk/
+https://suporte.garena.com/public/tickets/
+https://suporte.garena.com/*/hit$
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+https://garena656833875964484159.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fgarena656833875964484159.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fsuporte.garena.com
+https://suporte.garena.com/sso/facebook
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/lang/pt-br-5ecf95f4c56c3f802bd21bfc0b657bf7aa9ff79f2f67d5ba62975e266a72bc4e.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/i18n/pt-BR-b7480787789d9ba3d02cf011fe4866879c0b5b35dd73cd83cb14c1b7f50a0c25.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/frameworks-c88a824bbb2bde9ff8a5cdeb9805a21b3b81f0389c8cab84f8ad7b0ae1c087c9.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-349825036%3A1795117631657269&access_type=online&client_id=367378856688.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Flogin.freshdesk.com%2Fauth%2Fgoogle_login%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=portal_domain%253Dsuporte.garena.com%2526identifier%253DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkb21haW4iOiJzdXBvcnRlLmdhcmVuYS5jb20iLCJpYXQiOjE3OTUxMTc2MzAzNzJ9.eAKyd_m1G_UsKQEukd74sbr26Df4OoklWB2W5pht_3Q%2526at%253DUE5jR1ZkTERWODhIZjlsUU9FUkwrdWdqaDBHNWtNL0FNMkxlVFdRVmcrZz0%3D%0A%2526referer_path%253D%2Flogin%2Fnormal%2F&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAM3Zib7mH0VIzCGEc5CGWFLwUD4RVPJGeyaEMszywzTlntLmyXW37FKItZ6Vjx_GW2lipzoZIG2spf3FEtYmrfoOjwRKqyFzIi7-bCMv67Hpb1e-Jvrp4UUaEgS-oSG1m_qmj3BtBts8ahkqxpmonSIuCBUPCGVtOhO7kqIpf1opvi-63F5GcwjECgDQXDdcdsTlB8wbT9MCLc9rY__HNUIF0rCC_UXkbqIY4NGWfT-jrNpOaVpSoa9njwS2Mx3f7WcN_e2anyJ-TusCPtX6uSsn4CBBjXqw9e8v0xyzkFCXcU5XeeG0wOmktqq2loOAVSvMXkihzWXPJqVlf4oe-61EE3P1akdl1w7GiwpDdvvtApgJ9xO5KMcF7swoT9jE4aRjPC48UaFPgz6DSLzZpFAUhcipiKJt9OSHRiYt1SDeWluswE%26flowName%3DGeneralOAuthFlow%26as%3DS-349825036%253A1795117631657269%26client_id%3D367378856688.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Flogin.freshdesk.com&rart=ANgoxccm2r-Dseg6GksPx2UrsP3TJrIL3AfhSuJ9wcSI2sFIdJ9CtnxklYTTMjcwLUmqmBdLVG9Rm5MWDVvbyuEfXj1pPRFnOey6ZWjcN0v3aDNDyuF4HGY
+[url] - [code-200] - https://dash.freshworks.com/us-login/static/js/main.34291b1f.js
+[url] - [code-200] - https://assets8.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/lang/pt-br-5ecf95f4c56c3f802bd21bfc0b657bf7aa9ff79f2f67d5ba62975e266a72bc4e.js
+[url] - [code-200] - https://assets2.freshdesk.com/assets/cdn/i18n/pt-BR-b7480787789d9ba3d02cf011fe4866879c0b5b35dd73cd83cb14c1b7f50a0c25.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/froala_editor-f136a3c806ef0ed8a222925b2a1ff1b7850848772287824531ba9c299e401893.js
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/frameworks-c88a824bbb2bde9ff8a5cdeb9805a21b3b81f0389c8cab84f8ad7b0ae1c087c9.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S286124926%3A1795118074639048&access_type=online&client_id=367378856688.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Flogin.freshdesk.com%2Fauth%2Fgoogle_login%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=portal_domain%253Dsuporte.garena.com%2526identifier%253DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkb21haW4iOiJzdXBvcnRlLmdhcmVuYS5jb20iLCJpYXQiOjE3OTUxMTgwNzMyNjZ9.hxP5I0cThEaLWFigMzVZqCTVx8EftctYU_s-ofhXgbI%2526at%253DQVl5WVpjOXBXYUdEK0FSZ3lHcG1DWnIyUnl4MkluTE44TWlwUk9ua1Z4bz0%3D%0A%2526referer_path%253D%2Flogin%2Fnormal%2F&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hANLshgsiOBnHc8Lx4HR1NBSH8yj-6Maf-cPBeFc_vXALj7KYVPxy6k52p_JeTs15CMCKUIHBIfR_VTUAvdp0XpCAmmyd_8rXaop7S5bp2kc-h7Vly-G8Z8flhePplaZ9yHsufoXWtM7-XZhztv9PIokOK9krXuI3OaofNRkpPtl7GW8qFWkK_jbFXinOaUdofOr9CP_n2XU88DF0iqB15awwVedmcmJ9OwDRdunJXCKtIuby9cOrqGEsCafZP9O2Yxr2E4p97zCCbt3YdGGIObJnR8VJQKxPgE1-6CZwbstIksIGeowYXGZL3lB1JG_sLVQJTill-CsUMbA3kxtuNZZUm-YStCr1ZdkhOAGD1Fn6c2aT5XySggpwlfd3XrMY7md8gm2Aw-xniHxnnnn_AJAtyE5mcXefhQihf7qDsYtK10pBvc%26flowName%3DGeneralOAuthFlow%26as%3DS286124926%253A1795118074639048%26client_id%3D367378856688.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Flogin.freshdesk.com&rart=ANgoxccQDHfedhD9EqmfWTzytL9DEa7WedIpplQZEtFP57jZ71vOT-xqwpydR628jAM1CkSy4qsTXY7ZUEwzaQq-vl5UVsSYzKdK-zA0GWn2_MMmz9rwomM

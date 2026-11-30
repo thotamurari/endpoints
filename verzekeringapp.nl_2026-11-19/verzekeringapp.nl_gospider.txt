@@ -1,0 +1,24 @@
+www.verzekeringapp.nl/-1
+www.verzekeringapp.nl/over-de-app
+www.verzekeringapp.nl/functies
+www.verzekeringapp.nl/ondersteuning
+www.verzekeringapp.nl/faq
+www.verzekeringapp.nl/veelgestelde-vragen
+www.verzekeringapp.nl/contact
+www.verzekeringapp.nl/404-page-not-found
+www.verzekeringapp.nl/bedankt-contact
+www.verzekeringapp.nl/master-configuration
+www.verzekeringapp.nl/backgroundconfig
+www.verzekeringapp.nl/button-configuration
+www.verzekeringapp.nl/master-configuration-1
+www.verzekeringapp.nl/bottombar/cookie-verklaring
+www.verzekeringapp.nl/topmenu
+https://verzekeringapp.nl/*?cartcmd=*
+https://www.verzekeringapp.nl/
+[url] - [code-200] - https://www.verzekeringapp.nl/Files/Templates/Designs/VerzekeringApp_generated/dist/polyfills.bundle.js
+https://www.verzekeringapp.nl/cookie-verklaring
+https://www.verzekeringapp.nl/-1
+https://www.verzekeringapp.nl/veelgestelde-vragen
+[url] - [code-200] - https://www.verzekeringapp.nl/Files/Templates/Designs/VerzekeringApp_generated/dist/app.bundle.js
+[url] - [code-200] - https://www.verzekeringapp.nl/Files/Templates/Designs/VerzekeringApp_generated/dist/vue.bundle.js
+

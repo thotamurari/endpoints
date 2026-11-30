@@ -1,0 +1,10 @@
+https://craft.yourepo.com/
+https://craft.yourepo.com/.well-known/
+https://craft.yourepo.com/Release
+https://craft.yourepo.com/cgi-bin
+https://craft.yourepo.com/payment_endpoint
+https://craft.yourepo.com/*.inc$
+https://craft.yourepo.com/*.cgi
+https://craft.yourepo.com/*.bz2$
+https://craft.yourepo.com/*.deb$
+https://craft.yourepo.com

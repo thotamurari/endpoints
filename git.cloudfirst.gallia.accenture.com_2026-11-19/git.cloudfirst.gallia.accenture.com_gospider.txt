@@ -1,0 +1,97 @@
+https://git.cloudfirst.gallia.accenture.com/
+https://git.cloudfirst.gallia.accenture.com/autocomplete/users
+https://git.cloudfirst.gallia.accenture.com/autocomplete/projects
+https://git.cloudfirst.gallia.accenture.com/search
+https://git.cloudfirst.gallia.accenture.com/admin
+https://git.cloudfirst.gallia.accenture.com/profile
+https://git.cloudfirst.gallia.accenture.com/dashboard
+https://git.cloudfirst.gallia.accenture.com/users
+https://git.cloudfirst.gallia.accenture.com/api/v*
+https://git.cloudfirst.gallia.accenture.com/help
+https://git.cloudfirst.gallia.accenture.com/s/
+https://git.cloudfirst.gallia.accenture.com/-/profile
+https://git.cloudfirst.gallia.accenture.com/-/user_settings/profile
+https://git.cloudfirst.gallia.accenture.com/-/ide/
+https://git.cloudfirst.gallia.accenture.com/-/experiment
+https://git.cloudfirst.gallia.accenture.com/users/sign_in
+https://git.cloudfirst.gallia.accenture.com/users/sign_up
+https://git.cloudfirst.gallia.accenture.com/users/*/snippets
+https://git.cloudfirst.gallia.accenture.com/*/new
+https://git.cloudfirst.gallia.accenture.com/*/edit
+https://git.cloudfirst.gallia.accenture.com/*/raw
+https://git.cloudfirst.gallia.accenture.com/*/realtime_changes
+https://git.cloudfirst.gallia.accenture.com/groups/*/analytics
+https://git.cloudfirst.gallia.accenture.com/groups/*/contribution_analytics
+https://git.cloudfirst.gallia.accenture.com/groups/*/group_members
+https://git.cloudfirst.gallia.accenture.com/groups/*/-/saml/sso
+https://git.cloudfirst.gallia.accenture.com/*/*.git$
+https://git.cloudfirst.gallia.accenture.com/*/archive/
+https://git.cloudfirst.gallia.accenture.com/*/repository/archive*
+https://git.cloudfirst.gallia.accenture.com/*/activity
+https://git.cloudfirst.gallia.accenture.com/*/blame
+https://git.cloudfirst.gallia.accenture.com/*/commits
+https://git.cloudfirst.gallia.accenture.com/*/commit
+https://git.cloudfirst.gallia.accenture.com/*/commit/*.patch
+https://git.cloudfirst.gallia.accenture.com/*/commit/*.diff
+https://git.cloudfirst.gallia.accenture.com/*/compare
+https://git.cloudfirst.gallia.accenture.com/*/network
+https://git.cloudfirst.gallia.accenture.com/*/graphs
+https://git.cloudfirst.gallia.accenture.com/*/merge_requests/*.patch
+https://git.cloudfirst.gallia.accenture.com/*/merge_requests/*.diff
+https://git.cloudfirst.gallia.accenture.com/*/merge_requests/*/diffs
+https://git.cloudfirst.gallia.accenture.com/*/deploy_keys
+https://git.cloudfirst.gallia.accenture.com/*/hooks
+https://git.cloudfirst.gallia.accenture.com/*/services
+https://git.cloudfirst.gallia.accenture.com/*/protected_branches
+https://git.cloudfirst.gallia.accenture.com/*/uploads/
+https://git.cloudfirst.gallia.accenture.com/*/project_members
+https://git.cloudfirst.gallia.accenture.com/*/settings
+https://git.cloudfirst.gallia.accenture.com/*/-/import
+https://git.cloudfirst.gallia.accenture.com/*/-/environments
+https://git.cloudfirst.gallia.accenture.com/*/-/jobs
+https://git.cloudfirst.gallia.accenture.com/*/-/requirements_management
+https://git.cloudfirst.gallia.accenture.com/*/-/pipelines
+https://git.cloudfirst.gallia.accenture.com/*/-/pipeline_schedules
+https://git.cloudfirst.gallia.accenture.com/*/-/dependencies
+https://git.cloudfirst.gallia.accenture.com/*/-/licenses
+https://git.cloudfirst.gallia.accenture.com/*/-/metrics
+https://git.cloudfirst.gallia.accenture.com/*/-/incidents
+https://git.cloudfirst.gallia.accenture.com/*/-/value_stream_analytics
+https://git.cloudfirst.gallia.accenture.com/*/-/analytics
+https://git.cloudfirst.gallia.accenture.com/*/insights
+https://git.cloudfirst.gallia.accenture.com
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/pages.registrations.new.eeecf790.chunk.js
+https://git.cloudfirst.gallia.accenture.com/-/manifest.json
+https://git.cloudfirst.gallia.accenture.com/search/opensearch.xml
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/commons-pages.groups.new-pages.import.gitlab_projects.new-pages.import.manifest.new-pages.projects.n-44c6c18e.5760769e.chunk.js
+
+https://git.cloudfirst.gallia.accenture.com/explore
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/commons-pages.admin.broadcast_messages.edit-pages.admin.broadcast_messages.index-pages.projects.page-f31f2d9a.61af2b36.chunk.js
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/super_sidebar.802161b8.chunk.js
+https://git.cloudfirst.gallia.accenture.com/reference/git/gitlabdoc/wikis/home
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/commons-pages.registrations.new-pages.sessions.new-pages.user_settings.profiles.show.9cae34eb.chunk.js
+https://git.cloudfirst.gallia.accenture.com/users/sign_in?redirect_to_referer=yes
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/commons-pages.search.show-super_sidebar.dff8699c.chunk.js
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/commons-pages.projects.blob.show-pages.projects.branches.new-pages.projects.commits.show-pages.proje-81161c0b.f4a7a399.chunk.js
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/runtime.10f6acf2.bundle.js
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/graphql.e1f11a07.chunk.js
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/ruxitagentjs_ICA7NVfqrux_10349261020121938.js
+https://git.cloudfirst.gallia.accenture.com/reference/gitlabdoc/wikis/home
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/pages.search.show.be6a01a2.chunk.js
+[url] - [code-200] - https://git.cloudfirst.gallia.accenture.com/assets/webpack/main.4e9cbf4e.chunk.js
+https://git.cloudfirst.gallia.accenture.com/development/i18n/translation.md
+https://git.cloudfirst.gallia.accenture.com/lV4
+https://git.cloudfirst.gallia.accenture.com/option.html
+https://git.cloudfirst.gallia.accenture.com/wvS
+https://git.cloudfirst.gallia.accenture.com/eF7
+https://git.cloudfirst.gallia.accenture.com/text/html
+https://git.cloudfirst.gallia.accenture.com/user/search/exact_code_search
+https://git.cloudfirst.gallia.accenture.com/NDV
+https://git.cloudfirst.gallia.accenture.com/refs/tags/
+https://git.cloudfirst.gallia.accenture.com/drawers/drawers/advanced_search_syntax.md
+https://git.cloudfirst.gallia.accenture.com/drawers/drawers/exact_code_search_syntax.md
+https://git.cloudfirst.gallia.accenture.com/user/search/advanced_search
+https://git.cloudfirst.gallia.accenture.com/refs/heads/
+https://git.cloudfirst.gallia.accenture.com/application/octet-stream
+https://git.cloudfirst.gallia.accenture.com/text/css
+https://git.cloudfirst.gallia.accenture.com/text/javascript

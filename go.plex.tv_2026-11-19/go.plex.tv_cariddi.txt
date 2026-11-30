@@ -1,0 +1,6 @@
+https://go.plex.tv/robots.txt
+https://go.plex.tv/sitemap.xml
+https://go.plex.tv/
+[ redirect_uri - OpenRedir SSRF ]  in https://slack.com/oauth/v2/authorize?client_id=2647184991333.2925660014610&redirect_uri=https%3A%2F%2Floquendo.solvitur.dev%2Fgo%2Fauth%2Fcallback&scope=&state=%2Fgo%2Fr%2FT024S39S2%2Frobots.txt&team=T024S39S2&user_scope=identity.basic
+[ redirect_uri - OpenRedir SSRF ]  in https://slack.com/oauth/v2/authorize?client_id=2647184991333.2925660014610&redirect_uri=https%3A%2F%2Floquendo.solvitur.dev%2Fgo%2Fauth%2Fcallback&scope=&state=%2Fgo%2Fr%2FT024S39S2%2Fsitemap.xml&team=T024S39S2&user_scope=identity.basic
+[ IPv4 address ] 172.212.106.148 in https://slack.com/oauth/v2/authorize?client_id=2647184991333.2925660014610&redirect_uri=https%3A%2F%2Floquendo.solvitur.dev%2Fgo%2Fauth%2Fcallback&scope=&state=%2Fgo%2Fr%2FT024S39S2%2Fsitemap.xml&team=T024S39S2&user_scope=identity.basic

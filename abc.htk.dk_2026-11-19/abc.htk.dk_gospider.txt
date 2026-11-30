@@ -1,0 +1,63 @@
+https://abc.htk.dk/app_browsers/
+https://abc.htk.dk/app_code/
+https://abc.htk.dk/app_data/
+https://abc.htk.dk/app_plugins/
+https://abc.htk.dk/bin/
+https://abc.htk.dk/cdn-cgi/
+https://abc.htk.dk/config/
+https://abc.htk.dk/controllers/
+https://abc.htk.dk/css/
+https://abc.htk.dk/images/
+https://abc.htk.dk/obj/
+https://abc.htk.dk/properties/
+https://abc.htk.dk/robots/
+https://abc.htk.dk/scripts/
+https://abc.htk.dk/umbraco/
+https://abc.htk.dk/umbraco_client/
+https://abc.htk.dk/views/
+https://abc.htk.dk/pdfversion
+https://abc.htk.dk/
+https://abc.htk.dk/tilsynsrapport-for-boernehuset-abc-december-2024
+https://abc.htk.dk/fokuspunkter-for-boernehuset-abc
+https://abc.htk.dk/aarets-gang
+https://abc.htk.dk/velkommen
+https://abc.htk.dk/tilsynsrapport-for-boernehuset-abc-januar-2026
+https://abc.htk.dk/paedagogik
+https://abc.htk.dk/om-os
+https://abc.htk.dk/job-hos-os
+https://abc.htk.dk/foraeldresamarbejde
+https://abc.htk.dk/aula-nyheder-og-beskeder-til-foraeldrene
+https://abc.htk.dk
+[url] - [code-200] - https://abc.htk.dk/dist/AppInsights.js?v=hKXcabstd1INELKvXFRpDeYoho4swhqZ45nKLrUP1Ew
+[url] - [code-200] - https://abc.htk.dk/dist/CaptchaFunctions.js
+[url] - [code-200] - https://abc.htk.dk/dist/moliri-toast.js?v=AyHNGcf7ksAjTKB6ovkpAD4PlUofFSpm835soK8PEGA
+[url] - [code-200] - https://abc.htk.dk/dist/ui/ui-components.js?v=V8WEoNNRiNXBFmkuBq4xMJT6Nb0nLZCSI_N41mG27wI
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@duetds/date-picker@1.4.0/dist/duet/duet.esm.js
+[url] - [code-200] - https://static.moliri.dk/moliripublic/plugins/accordion/accordion.js?v=206
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@duetds/date-picker@1.4.0/dist/duet/duet.js
+[url] - [code-200] - https://static.moliri.dk/moliripublic/plugins/componentUtils.js?v=206
+[url] - [code-200] - https://abc.htk.dk/dist/appInsightsFunctions.js?v=7i-7dX7nKlVFEvbTPfcukdzwmjnj-BX6JZgOk07huNs
+[url] - [code-200] - https://static.moliri.dk/moliripublic/plugins/smoothscroll/smoothscroll.js?v=206
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.5.0/webcomponents-bundle.min.js
+
+[url] - [code-200] - https://abc.htk.dk/dist/moliri-confirm.js?v=KpZ1TX1Z26hbLArUyhTIK2U4fp3Dcw03EdY5krfRmW8
+[url] - [code-200] - https://abc.htk.dk/dist/heartbeat.js?v=cvMEGoacvtcX5np1jU55sSYNOs8FmlcMyIHTuhtjdws
+[url] - [code-200] - https://static.moliri.dk/moliripublic/dist/scroll-animation.js
+https://www.was.digst.dk/abc-htk-dk
+[url] - [code-200] - https://static.moliri.dk/moliripublic/plugins/filterBuilder/filterBuilder.js?v=206
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2.5.0/webcomponents-bundle.js
+[url] - [code-200] - https://abc.htk.dk/dist/scrollDepthTracking.js?v=z15bC1XWavMdUPghQBZqTHx5DcGxDM61KmWtozHy6T8
+https://abc.htk.dk/captchaMiddelware/new
+[url] - [code-200] - https://cookiecontrol.bleau.dk/scripts/cookieconsent.js
+[url] - [code-200] - https://abc.htk.dk/form/form-wrapper.js?v=4BiGFccKjbkDhE_KCz1Ndisb3n_1v2hOg8zzFP5bPeA
+https://abc.htk.dk/api/HeartbeatTracking/beat
+https://abc.htk.dk/captchaMiddelware/check/
+[url] - [code-200] - https://cookiecontrol.bleau.dk/scripts/Cookiecontrolfunctions.js
+https://abc.htk.dk/api/linktracking/click
+[url] - [code-200] - https://static.moliri.dk/moliripublic/latest/dist/module.index.js?v=206
+[url] - [code-200] - https://js.monitor.azure.com/scripts/b/ai.2.min.js
+[url] - [code-200] - https://js.monitor.azure.com/scripts/b/ai.2.js
+https://abc.htk.dk/api/ScrollDepthTracking/scroll
+https://abc.htk.dk/p/Dokumenter%20Dagtilbud/Dagtilbud/Evaluering-ABC.pdf
+https://abc.htk.dk/p/Dokumenter%20Dagtilbud/Dagtilbud/ABC-P%C3%A6dagogisk-l%C3%A6replan.pdf
+[url] - [code-200] - https://static.moliri.dk/moliripublic/plugins/swiper@7/swiper-bundle.min.js

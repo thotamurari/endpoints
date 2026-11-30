@@ -1,0 +1,17 @@
+https://help.pulseln.com/backup/
+https://help.pulseln.com/bin/
+https://help.pulseln.com/cache/
+https://help.pulseln.com/grav/
+https://help.pulseln.com/logs/
+https://help.pulseln.com/system/
+https://help.pulseln.com/vendor/
+https://help.pulseln.com/user/
+https://help.pulseln.com/admin/
+https://help.pulseln.com/user/pages/
+https://help.pulseln.com/user/themes/
+https://help.pulseln.com/user/images/
+https://help.pulseln.com/
+https://help.pulseln.com/*.css$
+https://help.pulseln.com/*.js$
+https://help.pulseln.com/system/*.js$
+https://help.pulseln.com

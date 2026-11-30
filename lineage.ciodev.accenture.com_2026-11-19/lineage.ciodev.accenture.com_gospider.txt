@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=a6bf9f02-1a7f-4b29-8743-05d5df0e628d&response_type=code&redirect_uri=https://lineage.ciodev.accenture.com/auth/callback&scope=openid%20profile%20api://102c42c1-5c71-4898-9797-145be4d08c41/user_impersonation&state=G4A8K4XKXyVbZb4JwOSWgQ
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

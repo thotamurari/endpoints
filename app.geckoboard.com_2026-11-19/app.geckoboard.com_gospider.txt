@@ -1,0 +1,10 @@
+https://app.geckoboard.com/
+https://app.geckoboard.com/login
+https://app.geckoboard.com/web-manifest-production.json
+[aws-s3] - //s3.amazonaws.com/gecko.static
+[url] - [code-200] - https://d1iac3m7xufrx4.cloudfront.net/assets/4274.30f17d732bc7fe66.js
+[url] - [code-200] - https://d1iac3m7xufrx4.cloudfront.net/assets/8937.3c5ddb0e31aade9f.js
+[url] - [code-200] - https://d2wy8f7a9ursnm.cloudfront.net/v6/bugsnag.min.js
+[url] - [code-200] - https://d1iac3m7xufrx4.cloudfront.net/assets/login-pages.92a33a226c76899d.js
+[url] - [code-200] - https://d1iac3m7xufrx4.cloudfront.net/assets/35.19cae61319bc16d7.js
+[url] - [code-200] - https://d2wy8f7a9ursnm.cloudfront.net/v6/bugsnag.js

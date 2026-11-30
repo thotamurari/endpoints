@@ -1,0 +1,18 @@
+https://help.bankera.com/sitemap_en-US.xml
+https://help.bankera.com/sitemap_ar.xml
+https://help.bankera.com/sitemap_en-GB.xml
+https://help.bankera.com/sitemap_et-EE.xml
+https://help.bankera.com/sitemap_pt-BR.xml
+https://help.bankera.com/sitemap_tr.xml
+https://help.bankera.com/sitemap_uk.xml
+https://help.bankera.com/id/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%2520profile%2520customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fhelp.bankera.com%252Fcallback%26state%3DCfDJ8Okdn0QFg9NKvO46qnJz7w21LSLnTRbKy7z1PUKDpMaQ6C45ymhbcbBXuRJz5HRyItxudw7MvuAYlPuIwI5XVT6oc98ugTfmtmShXMXDuwrgCeGU2j-I0YnbPDpoSstsuh7PG4pS-mY0hqyxc9GV2X1dNVo9g7RuzvR-TMLxB1PDJYpqdci4vSbjnezf-VgOpzk7A4OA5E_qYKlHrGnxwgFjYv6RRBfABTNexUpWDELsTOOXZrgbLXDmmZYp3K7HZQ
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?hl=en-US
+https://help.bankera.com/id/login
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/login.min.js
+https://help.bankera.com/id/challenge?locale=en-US&provider=Google&returnUrl=%2F
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/layout.min.js
+https://help.bankera.com/id/forgotpassword?locale=en-US&ReturnUrl=%2f
+https://help.bankera.com/id/challenge?locale=en-US&provider=Bankera202609241035422&returnUrl=%2F
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/common.min.js
+[url] - [code-200] - https://storage.googleapis.com/cdn-bolddesk/customer-id-app/2026/11/17/mztsno77tfglwcygc38a/js/account/forgotpassword.min.js
+https://help.bankera.com/id/forgotpassword

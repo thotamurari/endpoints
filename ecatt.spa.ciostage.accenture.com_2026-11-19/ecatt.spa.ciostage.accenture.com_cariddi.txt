@@ -1,0 +1,7 @@
+https://ecatt.spa.ciostage.accenture.com/robots.txt
+https://ecatt.spa.ciostage.accenture.com/sitemap.xml
+https://ecatt.spa.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://ecatt.spa.ciostage.accenture.com/sitemap.xml matched!
+[ txt ] https://ecatt.spa.ciostage.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://ecatt.spa.ciostage.accenture.com/sitemap.xml

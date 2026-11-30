@@ -1,0 +1,42 @@
+https://kundenservice.mydays.at/
+https://kundenservice.mydays.at/support/search
+https://kundenservice.mydays.at/support/tickets/
+https://kundenservice.mydays.at/support/login
+https://kundenservice.mydays.at/support/login-verification
+https://kundenservice.mydays.at/login/normal/
+https://kundenservice.mydays.at/helpdesk/attachments
+https://kundenservice.mydays.at/helpdesk/
+https://kundenservice.mydays.at/public/tickets/
+https://kundenservice.mydays.at/*/hit$
+https://kundenservice.mydays.at/support/home
+[aws-s3] - //s3-eu-central-1.amazonaws.com/euc-cdn.freshdesk.com
+https://kundenservice.mydays.at/support/tickets/new
+https://kundenservice.mydays.at/support/solutions
+[url] - [code-200] - https://app.usercentrics.eu/browser-ui/latest/loader.js
+https://kundenservice.mydays.at/support/solutions/203000043600
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/scripts/nonce.js
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/scripts/integrations.js
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/scripts/head.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/scripts/marketplace.js
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/scripts/locales/de.js
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/scripts/bottom.js
+https://kundenservice.mydays.at/support/search/solutions
+
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.js
+https://kundenservice.mydays.at/sso/facebook
+https://jochenschweizermydaysholdinggmbh-org.myfreshworks.com/login?client_id=451980218021503405&redirect_uri=https%3A%2F%2Fjochenschweizermydayshold.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fkundenservice.mydays.at
+https://kundenservice.mydays.at/support/solutions/articles/203000028129-kann-ich-meinen-mydays-gutschein-in-ein-anderes-erlebnis-umtauschen-
+https://kundenservice.mydays.at/support/solutions/articles/203000028125-wie-kann-ich-die-g%C3%BCltigkeit-meines-mydays-gutscheins-pr%C3%BCfen-
+https://kundenservice.mydays.at/support/solutions/articles/203000026601-wo-%C3%BCberall-kann-ich-mydays-gutscheine-kaufen-
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://euc-assets5.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://euc-assets7.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+https://kundenservice.mydays.at/support/solutions/articles/203000028040-wie-l%C3%B6se-ich-meinen-mydays-gutschein-ein-und-buche-einen-termin-
+[url] - [code-200] - https://euc-assets9.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://euc-assets5.freshdesk.com/assets/cdn/lang/de-249b90e767ca789f085d1b55e074ebf184867f7913ab9f960c5a5590fa4687bd.js
+[url] - [code-200] - https://euc-assets8.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://euc-assets4.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+[url] - [code-200] - https://euc-assets1.freshdesk.com/assets/cdn/i18n/de-d5723f3637f4a86af88667ae7b89f43d1e42cd2cd62f630a20fdef9cb9d28ea7.js
+[url] - [code-200] - https://euc-assets5.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+[url] - [code-200] - https://kundenservice.mydays.at/assets/cdn/portal/vendor.js

@@ -1,0 +1,23 @@
+https://vx.tubantia.nl
+https://vx.tubantia.nl/register/submitRegistration*
+https://vx.tubantia.nl/home/register*
+https://vx.tubantia.nl/register
+https://vx.tubantia.nl/member
+https://vx.tubantia.nl/member/*
+https://vx.tubantia.nl/admin
+https://vx.tubantia.nl/admin/*
+https://vx.tubantia.nl/consumer
+https://vx.tubantia.nl/consumer/*
+https://vx.tubantia.nl/publisher
+https://vx.tubantia.nl/publisher/*
+https://vx.tubantia.nl/id/api/v1/identity/userinfo
+[url] - [code-200] - https://vx.tubantia.nl/js/bootstrap-modern.min.js
+https://vx.tubantia.nl/manifest.json
+[url] - [code-200] - https://vx.tubantia.nl/js/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://vx.tubantia.nl/js/jquery-postmessage.min.js
+[url] - [code-200] - https://vx.tubantia.nl/js/captcha-utils.js
+
+[url] - [code-200] - https://vx.tubantia.nl/js/mother-modern-2.0.js?v=17.37.0
+[url] - [code-200] - https://vx.tubantia.nl/js/jquery/jquery-3.6.0.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=
+https://vx.tubantia.nl/js/ZeroClipboard.swf

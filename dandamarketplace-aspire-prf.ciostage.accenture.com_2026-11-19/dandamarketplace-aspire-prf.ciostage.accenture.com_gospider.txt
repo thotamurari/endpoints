@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/f3211d0e-125b-42c3-86db-322b19a65a22/oauth2/v2.0/authorize?client_id=c076c035-7272-4359-8614-8b969de8d406&response_type=id_token&redirect_uri=https%3A%2F%2Fdandamarketplace-aspire-prf.ciostage.accenture.com%2Faspire%2F_api%2Flogin%2Fsso&response_mode=form_post&scope=openid+email+profile&state=Lw%3D%3D&nonce=1665c5644a0e93b3fd76711e1a8728db3277ab9568ee38f950f4a9a1d7efa87c
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,82 @@
+https://webwinkel.pzc.nl/
+https://webwinkel.pzc.nl/products/account
+https://webwinkel.pzc.nl/products/orders
+https://webwinkel.pzc.nl/products/checkout
+https://webwinkel.pzc.nl/*/products/account
+https://webwinkel.pzc.nl/*/products/orders
+https://webwinkel.pzc.nl/*/products/checkout
+https://webwinkel.pzc.nl/collections/account
+https://webwinkel.pzc.nl/collections/orders
+https://webwinkel.pzc.nl/collections/checkout
+https://webwinkel.pzc.nl/*/collections/account
+https://webwinkel.pzc.nl/*/collections/orders
+https://webwinkel.pzc.nl/*/collections/checkout
+https://webwinkel.pzc.nl/pages/checkout
+https://webwinkel.pzc.nl/*/pages/checkout
+https://webwinkel.pzc.nl/blogs/*account
+https://webwinkel.pzc.nl/blogs/*orders
+https://webwinkel.pzc.nl/blogs/*checkout
+https://webwinkel.pzc.nl/*/blogs/*account
+https://webwinkel.pzc.nl/*/blogs/*orders
+https://webwinkel.pzc.nl/*/blogs/*checkout
+https://webwinkel.pzc.nl/admin
+https://webwinkel.pzc.nl/cart/
+https://webwinkel.pzc.nl/*/cart/
+https://webwinkel.pzc.nl/checkout
+https://webwinkel.pzc.nl/*/checkout
+https://webwinkel.pzc.nl/checkouts/
+https://webwinkel.pzc.nl/*/checkouts/
+https://webwinkel.pzc.nl/orders
+https://webwinkel.pzc.nl/*/orders
+https://webwinkel.pzc.nl/account/login
+https://webwinkel.pzc.nl/*/account/login
+https://webwinkel.pzc.nl/account
+https://webwinkel.pzc.nl/*/account
+https://webwinkel.pzc.nl/105383297349
+https://webwinkel.pzc.nl/cdn/wpm/*.js
+https://webwinkel.pzc.nl/services
+https://webwinkel.pzc.nl/sf_*
+https://webwinkel.pzc.nl/.well-known/shopify/monorail
+https://webwinkel.pzc.nl/cart.js
+https://webwinkel.pzc.nl/*/cart.js
+https://webwinkel.pzc.nl/recommendations/products
+https://webwinkel.pzc.nl/*/recommendations/products
+https://webwinkel.pzc.nl/collections/*sort_by*
+https://webwinkel.pzc.nl/*/collections/*sort_by*
+https://webwinkel.pzc.nl/collections/*+*
+https://webwinkel.pzc.nl/collections/*%2B*
+https://webwinkel.pzc.nl/collections/*%2b*
+https://webwinkel.pzc.nl/*/collections/*+*
+https://webwinkel.pzc.nl/*/collections/*%2B*
+https://webwinkel.pzc.nl/*/collections/*%2b*
+https://webwinkel.pzc.nl/collections/*filter*&*filter*
+https://webwinkel.pzc.nl/*/collections/*filter*&*filter*
+https://webwinkel.pzc.nl/blogs/*+*
+https://webwinkel.pzc.nl/blogs/*%2B*
+https://webwinkel.pzc.nl/blogs/*%2b*
+https://webwinkel.pzc.nl/*/blogs/*+*
+https://webwinkel.pzc.nl/*/blogs/*%2B*
+https://webwinkel.pzc.nl/*/blogs/*%2b*
+https://webwinkel.pzc.nl/*?*ls=*&ls=*
+https://webwinkel.pzc.nl/*?*ls%3*ls%3*
+https://webwinkel.pzc.nl/*?*oseid=*
+https://webwinkel.pzc.nl/*?*preview_theme_id=*
+https://webwinkel.pzc.nl/*?*preview_script_id=*
+https://webwinkel.pzc.nl/products/
+https://webwinkel.pzc.nl/*/products/
+https://webwinkel.pzc.nl/collections/
+https://webwinkel.pzc.nl/*/collections/
+https://webwinkel.pzc.nl/pages/
+https://webwinkel.pzc.nl/*/pages/
+https://webwinkel.pzc.nl/blogs/
+https://webwinkel.pzc.nl/*/blogs/
+[url] - [code-200] - https://webwinkel.pzc.nl/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://webwinkel.pzc.nl/cdn/shop/t/2/assets/nf-sso.js?v=16110255977580173361793608110
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.nl.esm.js
+[url] - [code-200] - https://webwinkel.pzc.nl/cdn/shop/t/2/assets/theme.js?v=49833631371821815251793193500
+https://webwinkel.pzc.nl/.well-known/ucp
+[url] - [code-200] - https://webwinkel.pzc.nl/cdn/shop/t/2/assets/nf-sso.min.js?v=16110255977580173361793608110
+[url] - [code-200] - https://myprivacy-static.dpgmedia.net/consent.js
+[url] - [code-200] - https://webwinkel.pzc.nl/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://webwinkel.pzc.nl/cdn/shop/t/2/assets/nf-sso-append-klaviyo-id.min.js?v=53686710594893862621792337780
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js

@@ -1,0 +1,109 @@
+https://www.belastingdienst.nl/config/
+https://www.belastingdienst.nl/data/
+https://www.belastingdienst.nl/monitor/
+https://www.belastingdienst.nl/wps/wcm/connect/bldsysteem/belastingdienst/foutmeldingen/
+https://www.belastingdienst.nl/wps/wcm/connect/bldontwerp/
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/toeslagen/
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/redirects/
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/proevenonlinedienstverlening/
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/inloggen_op/
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/bijzondere_situaties/
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/rss/nieuwsfeed_actueel_douane.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/rss/nieuwsfeed_actueel_intermediairs.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/rss/nieuwsfeed_actueel_particulier.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/rss/nieuwsfeed_actueel_zakelijk.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/berichten.json
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentde/themaoverstijgend/nachrichten/rss/newsfeed_privatpersonen.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentde/themaoverstijgend/nachrichten/rss/newsfeed_unternehmen.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/news/rss/newsfeed_individuals.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/news/rss/newsfeed_business.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/news/rss/newsfeed_customs.xml
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentde/themaoverstijgend/programme_und_formulare/f_42.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentde/themaoverstijgend/programme_und_formulare/g_42.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentde/themaoverstijgend/programme_und_formulare/g_52.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/applications_and_forms/f_41.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/applications_and_forms/g_41.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/applications_and_forms/g_51.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/themaoverstijgend/programmas_en_formulieren/f_40.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/themaoverstijgend/programmas_en_formulieren/g_40.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/themaoverstijgend/programmas_en_formulieren/g_50.html
+https://www.belastingdienst.nl/wps/wcm/connect/bldontwerp/bld/npg-next/video_data.json
+https://www.belastingdienst.nl/wps/wcm/connect/bldontwerp/bld/npg-next-v1/video_data.json
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/berichten_uitgebreid.json
+https://www.belastingdienst.nl/wps/wcm/connect/nl/ab/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/instagram/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/layouts/menu
+https://www.belastingdienst.nl/wps/wcm/connect/en/layouts/menu
+https://www.belastingdienst.nl/wps/wcm/connect/de/layouts/menu
+https://www.belastingdienst.nl/wps/wcm/connect/nl/test_compleet
+https://www.belastingdienst.nl/bibliotheek/handboeken/html/boeken/HD/
+https://www.belastingdienst.nl/common/maa/
+https://www.belastingdienst.nl/common/mkt/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/home/home
+https://www.belastingdienst.nl/wps/wcm/connect/nl/handig-helpende-hand/steeds-meer-online
+https://www.belastingdienst.nl/wps/wcm/connect/nl/home/content/betaaldatums-voorlopige-aanslag
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bld/bld-search/bld-searchOnErrorPage.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/betalenenontvangen/content/problemen-met-betalen
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/packery/packery.pkgd.min.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/toeslagen
+https://www.belastingdienst.nl/wps/wcm/connect/nl/auto-en-vervoer/auto-en-vervoer
+https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/aftrek-en-kortingen
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/help/help
+https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=4329&lang=nl_nl&readid=read-themalaag&url=//www.belastingdienst.nl/wps/wcm/connect/nl/home/home
+https://www.belastingdienst.nl/wps/wcm/connect/nl/home/content/inloggen-mijn-belastingdienst
+https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=4329&lang=nl_nl&readid=read-uitgelicht-home&url=//www.belastingdienst.nl/wps/wcm/connect/nl/home/home
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/prive/copyright
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bootstrap/popper.min.js
+[url] - [code-200] - https://www.belastingdienst.nl/common/maa/js/app.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/erfbelasting
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/prive/cookies
+https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/schenken-en-schenkbelasting
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bld/belastingdienst.js
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/jquery/ui/jquery-ui.1.13.2.custom.min.js
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/sitemap/sitemap
+https://www.belastingdienst.nl/wps/wcm/connect/nl/jongeren/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/koopwoning
+https://www.belastingdienst.nl/wps/wcm/connect/nl/ondernemers/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/btw
+https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/belastingaangifte
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bold/bold-service-loader-5.9.0.js
+
+https://www.belastingdienst.nl/wps/wcm/connect/nl/betalenenontvangen/
+[url] - [code-200] - https://www.belastingdienst.nl/common_ext/js/bld_next.js
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bootstrap/bootstrap.min.js
+[url] - [code-200] - https://www.belastingdienst.nl/common_ext/js/surveys/bld_efm_default.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/
+[url] - [code-200] - https://download.belastingdienst.nl/assets/bold/bldc-components/5.9.0/dist/esm/bldc-components.js
+https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=4329&lang=nl_nl&readid=read-campagne-steeds-meer-online-regelen&url=//www.belastingdienst.nl/wps/wcm/connect/nl/home/home
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bld/bld-scripts-loader/bld-scripts-loader.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/contact
+https://www.belastingdienst.nl/wps/wcm/connect/nl/personeel-en-loon/personeel-en-loon
+https://www.belastingdienst.nl/wps/wcm/connect/bldsysteem/belastingdienst/foutmeldingen/404
+https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/inloggen-op-mijn-toeslagen
+https://www.belastingdienst.nl/wps/wcm/connect/nl/nieuwe-huisbank/
+https://www.belastingdienst.nl/wps/wcm/connect/en/home/home
+https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/betalenenontvangen/betalen-en-ontvangen
+https://www.belastingdienst.nl/wps/wcm/connect/nl/ondernemers/content/inloggen-voor-ondernemers
+[url] - [code-200] - https://www.belastingdienst.nl/common/maa/js/language-script.js
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/prive/privacy
+https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/
+https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=4329&lang=nl_nl&readid=read-actueel_home&url=//www.belastingdienst.nl/wps/wcm/connect/nl/home/home
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentde/belastingdienst/unternehmen/
+https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/
+https://www.belastingdienst.nl/wps/wcm/connect/de/privatpersonen/privatpersonen
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/niet_in_enig_menu/prive/digitale_toegankelijkheid/digitale-toegankelijkheid
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/smartbanner/smartbanner.js
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bld/webcomponents/bld-webcomponents.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/
+[url] - [code-200] - https://download.belastingdienst.nl/assets/bold/bldc-components/4.4.1/dist/esm/bldc-components.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/ondernemers/ondernemers
+https://www.belastingdienst.nl/wps/wcm/connect/nl/startende-ondernemer/
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bold/icon-scripts/icon-loader.js
+https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/voorlopige-aanslag
+[url] - [code-200] - https://download.belastingdienst.nl/assets/bold/bldc-components/5.9.0/dist/esm/index.js
+[url] - [code-200] - https://download.belastingdienst.nl/assets/bold/bldc-icons-belastingdienst/1.0.0/dist/js/icons.js
+https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/vennootschapsbelasting
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bold/translate-scripts/translate-loader.js
+[url] - [code-200] - https://www.belastingdienst.nl/bld-assets/bold/translate-scripts/de.const.js

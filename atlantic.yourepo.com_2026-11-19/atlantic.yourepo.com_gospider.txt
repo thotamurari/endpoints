@@ -1,0 +1,10 @@
+https://atlantic.yourepo.com/
+https://atlantic.yourepo.com/.well-known/
+https://atlantic.yourepo.com/Release
+https://atlantic.yourepo.com/cgi-bin
+https://atlantic.yourepo.com/payment_endpoint
+https://atlantic.yourepo.com/*.inc$
+https://atlantic.yourepo.com/*.cgi
+https://atlantic.yourepo.com/*.bz2$
+https://atlantic.yourepo.com/*.deb$
+https://atlantic.yourepo.com

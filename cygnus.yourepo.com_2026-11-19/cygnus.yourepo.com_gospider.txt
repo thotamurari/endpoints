@@ -1,0 +1,10 @@
+https://cygnus.yourepo.com/
+https://cygnus.yourepo.com/.well-known/
+https://cygnus.yourepo.com/Release
+https://cygnus.yourepo.com/cgi-bin
+https://cygnus.yourepo.com/payment_endpoint
+https://cygnus.yourepo.com/*.inc$
+https://cygnus.yourepo.com/*.cgi
+https://cygnus.yourepo.com/*.bz2$
+https://cygnus.yourepo.com/*.deb$
+https://cygnus.yourepo.com

@@ -1,0 +1,7 @@
+https://mmo.accenture.com/robots.txt
+https://mmo.accenture.com/sitemap.xml
+https://mmo.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://mmo.accenture.com/robots.txt matched!
+[ xml ] https://mmo.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://mmo.accenture.com/robots.txt

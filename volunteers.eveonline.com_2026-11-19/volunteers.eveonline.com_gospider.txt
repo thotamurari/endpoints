@@ -1,0 +1,109 @@
+https://volunteers.eveonline.com
+[aws-s3] - //s3-eu-west-1.amazonaws.com/ccp.cdn.shared
+https://volunteers.eveonline.com/home/teams
+[url] - [code-200] - https://volunteers.eveonline.com/assets/js/components/bootstrap.js
+https://volunteers.eveonline.com/home/teams/
+[url] - [code-200] - https://cdn.datatables.net/1.10.11/js/jquery.dataTables.min.js
+[url] - [code-200] - https://volunteers.eveonline.com/assets/js/components/bootstrap.min.js
+[url] - [code-200] - https://volunteers.eveonline.com/assets/js/components/dataTables.bootstrap.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.3.js
+https://volunteers.eveonline.com/
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.3.min.js
+[url] - [code-200] - https://volunteers.eveonline.com/assets/js/main.js
+[url] - [code-200] - https://volunteers.eveonline.com/assets/js/components/jquery.dataTables.min.js
+[url] - [code-200] - https://volunteers.eveonline.com/assets/js/components/select2.full.min.js
+[url] - [code-200] - https://cdn.datatables.net/1.10.11/js/jquery.dataTables.js
+https://login.eveonline.com/account/logon?ReturnUrl=%2Fv2%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fvolunteers.eveonline.com%2Fsso%2Fssocallback%26client_id%3DVMS%26state%3D70051bd4-54d3-4e56-899e-d322c5aa6236
+
+https://volunteers.eveonline.com/Application/team/STAR
+https://volunteers.eveonline.com/Application/team/ECAID
+https://volunteers.eveonline.com/Application/team/CCL
+https://volunteers.eveonline.com/settings/
+https://login.eveonline.com/account/external?provider=EpicGames&returnUrl=%2Fv2%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fvolunteers.eveonline.com%2Fsso%2Fssocallback%26client_id%3DVMS%26state%3D70051bd4-54d3-4e56-899e-d322c5aa6236&intellectualProperty=EVE
+[url] - [code-200] - https://sso-assets.eveonline.com/dist/lib-BKwMjlp5.prod.js
+https://volunteers.eveonline.com/services/
+https://login.eveonline.com/account/external?provider=Steam&returnUrl=%2Fv2%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fvolunteers.eveonline.com%2Fsso%2Fssocallback%26client_id%3DVMS%26state%3D70051bd4-54d3-4e56-899e-d322c5aa6236&intellectualProperty=EVE
+https://volunteers.eveonline.com/select2/utils
+https://volunteers.eveonline.com/select2/dropdown/search
+https://volunteers.eveonline.com/select2/data/tokenizer
+https://volunteers.eveonline.com/select2/data/array
+https://volunteers.eveonline.com/select2/selection/base
+https://volunteers.eveonline.com/select2/dropdown
+https://volunteers.eveonline.com/dropdown/attachBody
+https://volunteers.eveonline.com/array
+https://volunteers.eveonline.com/select2/dropdown/attachBody
+https://volunteers.eveonline.com/selection/single
+https://volunteers.eveonline.com/select2/selection/eventRelay
+https://volunteers.eveonline.com/defaults
+https://volunteers.eveonline.com/assets/js/keys
+https://volunteers.eveonline.com/select2/dropdown/closeOnSelect
+https://volunteers.eveonline.com/select
+https://volunteers.eveonline.com/dropdown/selectOnClose
+https://volunteers.eveonline.com/select2/translation
+https://volunteers.eveonline.com/select2/data/base
+https://volunteers.eveonline.com/utils
+https://volunteers.eveonline.com/select2/dropdown/hidePlaceholder
+https://volunteers.eveonline.com/select2/data/maximumInputLength
+https://volunteers.eveonline.com/select2/data/maximumSelectionLength
+https://volunteers.eveonline.com/select2/results
+https://volunteers.eveonline.com/select2/selection/placeholder
+https://volunteers.eveonline.com/base
+https://volunteers.eveonline.com/select2/dropdown/infiniteScroll
+https://volunteers.eveonline.com/select2/diacritics
+https://volunteers.eveonline.com/select2/keys
+https://volunteers.eveonline.com/select2/data/minimumInputLength
+https://volunteers.eveonline.com/dropdown/infiniteScroll
+https://volunteers.eveonline.com/select2/dropdown/minimumResultsForSearch
+https://volunteers.eveonline.com/select2/data/ajax
+https://volunteers.eveonline.com/select2/selection/allowClear
+https://volunteers.eveonline.com/select2/selection/single
+https://volunteers.eveonline.com/dropdown/minimumResultsForSearch
+https://volunteers.eveonline.com/keys
+https://volunteers.eveonline.com/select2/selection/multiple
+https://volunteers.eveonline.com/assets/js/utils
+https://volunteers.eveonline.com/select2/dropdown/selectOnClose
+https://volunteers.eveonline.com/select2/data/tags
+https://volunteers.eveonline.com/selection/multiple
+https://volunteers.eveonline.com/dropdown/closeOnSelect
+https://volunteers.eveonline.com/select2/data/select
+https://volunteers.eveonline.com/select2/selection/search
+https://volunteers.eveonline.com/results
+https://volunteers.eveonline.com/select2/i18n/en
+https://volunteers.eveonline.com/compat/containerCss
+https://volunteers.eveonline.com/i18n/en
+https://volunteers.eveonline.com/selection/search
+https://volunteers.eveonline.com/select2/options
+https://volunteers.eveonline.com/selection/allowClear
+https://volunteers.eveonline.com/compat/initSelection
+https://volunteers.eveonline.com/selection/placeholder
+https://volunteers.eveonline.com/select2/defaults
+https://volunteers.eveonline.com/select2/compat/inputData
+https://volunteers.eveonline.com/translation
+https://volunteers.eveonline.com/compat/dropdownCss
+https://volunteers.eveonline.com/compat/query
+https://volunteers.eveonline.com/i18n/
+https://volunteers.eveonline.com/selection/eventRelay
+https://volunteers.eveonline.com/options
+https://volunteers.eveonline.com/data/array
+https://volunteers.eveonline.com/select2/compat/containerCss
+https://volunteers.eveonline.com/select2/compat/initSelection
+https://volunteers.eveonline.com/diacritics
+https://volunteers.eveonline.com/dropdown
+https://volunteers.eveonline.com/compat/inputData
+https://volunteers.eveonline.com/select2/selection/stopPropagation
+https://volunteers.eveonline.com/select2/core
+https://volunteers.eveonline.com/dropdown/search
+https://volunteers.eveonline.com/data/ajax
+https://volunteers.eveonline.com/data/tags
+https://volunteers.eveonline.com/data/select
+https://volunteers.eveonline.com/data/tokenizer
+https://volunteers.eveonline.com/data/maximumSelectionLength
+https://volunteers.eveonline.com/select2/compat/query
+https://volunteers.eveonline.com/select2/compat/matcher
+https://volunteers.eveonline.com/data/minimumInputLength
+https://volunteers.eveonline.com/select2/compat/utils
+https://volunteers.eveonline.com/select2/compat/dropdownCss
+https://volunteers.eveonline.com/dropdown/hidePlaceholder
+https://volunteers.eveonline.com/select2/dropdown/attachContainer
+https://volunteers.eveonline.com/data/maximumInputLength
+https://volunteers.eveonline.com/select2/dropdown/stopPropagation

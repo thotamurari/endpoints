@@ -1,0 +1,16 @@
+https://devbridge.atlassian.net/
+https://devbridge.atlassian.net/wiki/
+https://devbridge.atlassian.net/sr/
+https://devbridge.atlassian.net/si/
+https://devbridge.atlassian.net/charts
+https://devbridge.atlassian.net/secure/ConfigureReport.jspa
+https://devbridge.atlassian.net/secure/ConfigureReport!default.jspa
+https://devbridge.atlassian.net/secure/admin/
+https://devbridge.atlassian.net/l/cx/
+https://devbridge.atlassian.net/login
+https://devbridge.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdevbridge.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe1d3723d-5602-4ce0-8891-2836e8eabef8%26continue%3Dhttps%253A%252F%252Fdevbridge.atlassian.net%252F&application=jira&orgId=7b16dde7-92a9-4fbc-96ec-9453113db8a7
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe1d3723d-5602-4ce0-8891-2836e8eabef8%26continue%3Dhttps%253A%252F%252Fdevbridge.atlassian.net&application=jira&orgId=7b16dde7-92a9-4fbc-96ec-9453113db8a7
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fe1d3723d-5602-4ce0-8891-2836e8eabef8%26continue%3Dhttps%253A%252F%252Fdevbridge.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=7b16dde7-92a9-4fbc-96ec-9453113db8a7
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252Fe1d3723d-5602-4ce0-8891-2836e8eabef8%26continue%3Dhttps%253A%252F%252Fdevbridge.atlassian.net%252Fwiki%252F&application=confluence&orgId=7b16dde7-92a9-4fbc-96ec-9453113db8a7

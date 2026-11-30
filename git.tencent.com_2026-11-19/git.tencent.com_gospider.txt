@@ -1,0 +1,3 @@
+https://tai.it.tencent.com/odc-login/login?from=gongfeng&redirect_url=https://tai.it.tencent.com/api/auth-center/oauth2/authorize?response_type%3Dcode%26client_id%3Dgit-tencent-m8my4y6bth%26scope%3Doffline%2520openid%26redirect_uri%3Dhttps://git.tencent.com/users/auth/tai%26state%3D67e1f9bb-2b6f-4318-8749-2c5d6564857e
+[url] - [code-200] - https://captcha.gtimg.com/TCaptcha.js
+[url] - [code-200] - https://tai.it.tencent.com/odc-login/static/js/vendors.f92b7380.js

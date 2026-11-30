@@ -1,0 +1,33 @@
+https://account.fusionauth.io
+https://account.fusionauth.io/*
+https://account.fusionauth.io/account/
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/ActionMenu-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/Select-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/SelectTabs-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/OptionToggle-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/Checkable-0.1.1.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/TextEditor-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/codemirror-min-5.17.0.js
+https://account.fusionauth.io/images/manifest.json
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/Form-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/account/MobileNav-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/CopyToClipboard-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/Dismissable-0.1.0.js
+[url] - [code-200] - https://account.fusionauth.io/js/popperjs-min-2.11.8.js
+https://login.fusionauth.io/oauth2/authorize?client_id=c50329fa-93e5-4618-8d9f-73d0ab069a54&scope=offline_access+profile&response_type=code&redirect_uri=https%3A%2F%2Faccount.fusionauth.io%2Flogin&state=Fs7BL1RRJq98iFUlRgwlDq5ial5HaVKfnSfIVkd_4aY
+[url] - [code-200] - https://login.fusionauth.io/js/identityProvider/Redirect.js?version=1.70.0
+[url] - [code-200] - https://login.fusionauth.io/js/prime-min-1.6.4.js
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/SubMenu-0.1.0.js
+[url] - [code-200] - https://login.fusionauth.io/js/jstz-min-1.0.6.js
+https://login.fusionauth.io/password/forgot?tenantId=f32a81a4-e5be-93f2-cb34-ec605ed7f708&client_id=c50329fa-93e5-4618-8d9f-73d0ab069a54&nonce=&pendingIdPLinkId=&redirect_uri=https%3A%2F%2Faccount.fusionauth.io%2Flogin&response_mode=&response_type=code&scope=offline_access%20profile&state=Fs7BL1RRJq98iFUlRgwlDq5ial5HaVKfnSfIVkd_4aY&timezone=&metaData.device.name=&metaData.device.type=&code_challenge=&code_challenge_method=&user_code=
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/ShowPasswordToggle-0.1.0.js
+[url] - [code-200] - https://login.fusionauth.io/js/oauth2/Captcha.js?version=1.70.0
+[url] - [code-200] - https://login.fusionauth.io/js/identityProvider/Helper.js?version=1.70.0
+[url] - [code-200] - https://login.fusionauth.io/js/oauth2/Authorize.js?version=1.70.0
+[url] - [code-200] - https://apis.google.com/js/api:client.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://login.fusionauth.io/js/identityProvider/Google.js?version=1.70.0
+https://login.fusionauth.io/oauth2/register?tenantId=f32a81a4-e5be-93f2-cb34-ec605ed7f708&client_id=c50329fa-93e5-4618-8d9f-73d0ab069a54&nonce=&pendingIdPLinkId=&redirect_uri=https%3A%2F%2Faccount.fusionauth.io%2Flogin&response_mode=&response_type=code&scope=offline_access%20profile&state=Fs7BL1RRJq98iFUlRgwlDq5ial5HaVKfnSfIVkd_4aY&timezone=&metaData.device.name=&metaData.device.type=&code_challenge=&code_challenge_method=&user_code=
+https://login.fusionauth.io/oauth2/authorize?tenantId=f32a81a4-e5be-93f2-cb34-ec605ed7f708&client_id=c50329fa-93e5-4618-8d9f-73d0ab069a54&nonce=&pendingIdPLinkId=&redirect_uri=https%3A%2F%2Faccount.fusionauth.io%2Flogin&response_mode=&response_type=code&scope=offline_access%20profile&state=Fs7BL1RRJq98iFUlRgwlDq5ial5HaVKfnSfIVkd_4aY&timezone=&metaData.device.name=&metaData.device.type=&code_challenge=&code_challenge_method=&user_code=
+[url] - [code-200] - https://account.fusionauth.io/js/widgets/PasswordChecker-0.1.0.js
+[url] - [code-200] - https://login.fusionauth.io/js/identityProvider/InProgress.js?version=1.70.0

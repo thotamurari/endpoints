@@ -1,0 +1,10 @@
+https://podporte.denikn.cz/
+https://podporte.denikn.cz/subscriptions/subscriptions/my*
+https://podporte.denikn.cz/api-simple/*
+https://podporte.denikn.cz/podcasts/podcasts/*
+https://podporte.denikn.cz/novy-denik/podcasts/*
+https://podporte.denikn.cz/sales-funnel/sales-funnel-frontend/inactive
+[url] - [code-200] - https://podporte.denikn.cz/layouts/default/js/iframeResizer.contentWindow.min.js
+[url] - [code-200] - https://denikn.cz/wp-content/plugins/dn-ads-cz/build/cpex.js
+[url] - [code-200] - https://podporte.denikn.cz/layouts/novydenik/js/jquery/jquery-1.11.2.js
+

@@ -1,0 +1,18 @@
+https://wetten.overheid.nl
+[url] - [code-200] - https://wetten.overheid.nl/js/lido-aantallen.js?v128
+
+[url] - [code-200] - https://wetten.overheid.nl/App_Themes/Algemeen/js/sessionStorage.min.js?v128
+https://wetten.overheid.nl/zoeken_op_eu-richtlijn
+[url] - [code-200] - https://wetten.overheid.nl/App_Themes/Algemeen/js/sessionStorage.js?v128
+https://wetten.overheid.nl/zoeken
+https://wetten.overheid.nl/toekomstig_zoeken
+[url] - [code-200] - https://wetten.overheid.nl/js/aangevinkte-elementen.js?v128
+[url] - [code-200] - https://wetten.overheid.nl/App_Themes/Algemeen/js/jquery.min.js?v128
+[url] - [code-200] - https://wetten.overheid.nl/js/bwb.js?v128
+[url] - [code-200] - https://wetten.overheid.nl/App_Themes/Algemeen/js/jquery.js?v128
+[url] - [code-200] - https://wetten.overheid.nl/js/wetten.js?v128
+https://wetten.overheid.nl/service/get-aantal?ext-id=
+https://wetten.overheid.nl/uitgebreid_zoeken
+[url] - [code-200] - https://wetten.overheid.nl/js/wti-geraakte-onderdelen.js?v128
+[url] - [code-200] - https://wetten.overheid.nl/js/main.js?v128
+https://wetten.overheid.nl/selectie?${qs}

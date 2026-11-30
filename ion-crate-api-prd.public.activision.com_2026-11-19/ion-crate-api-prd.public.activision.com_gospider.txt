@@ -1,0 +1,7 @@
+https://ion-crate-api-prd.public.activision.com
+https://ion-crate-api-prd.public.activision.com/whoami
+https://ion-crate-api-prd.public.activision.com/readyz
+https://ion-crate-api-prd.public.activision.com/metrics
+https://ion-crate-api-prd.public.activision.com/api/ping
+https://ion-crate-api-prd.public.activision.com/api/items
+https://ion-crate-api-prd.public.activision.com/healthz

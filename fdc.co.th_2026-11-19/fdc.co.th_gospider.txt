@@ -1,0 +1,10 @@
+https://fdc.co.th
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.js
+https://fdc.co.th/
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js
+[url] - [code-200] - https://fdc.co.th/js/script.js
+[url] - [code-200] - https://fdc.co.th/js/libs/modernizr-2.5.3.min.js
+
+[url] - [code-200] - https://fdc.co.th/js/plugins.js
+[aws-s3] - //s3.amazonaws.com/twitter_production
+https://fdc.co.th/twitter/

@@ -1,0 +1,8 @@
+https://mycasavi.com/app/login?t=*
+https://mycasavi.com
+https://mycasavi.com/app/login
+[url] - [code-200] - https://browser.sentry-cdn.com/9.47.1/bundle.min.js
+[url] - [code-200] - https://static.mycasavi.com/community/master/33.148.0/runtime.bundle.js
+
+[url] - [code-200] - https://browser.sentry-cdn.com/9.47.1/bundle.js
+[url] - [code-200] - https://static.mycasavi.com/community/master/33.148.0/translations.bundle.js

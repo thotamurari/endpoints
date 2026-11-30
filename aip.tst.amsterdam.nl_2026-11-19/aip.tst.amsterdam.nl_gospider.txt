@@ -1,0 +1,89 @@
+https://aip.tst.amsterdam.nl
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js
+https://aip.tst.amsterdam.nl/
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery/jquery-3.7.1.min.js
+[url] - [code-200] - https://aip.tst.amsterdam.nl/runtime.js
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery-ui/jquery-ui-1.14.1.js
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery/jquery-3.7.1.js
+
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery-ui/jquery-ui-1.14.1.min.js
+[url] - [code-200] - https://aip.tst.amsterdam.nl/api/env.js?v=2026.3.4.3-hotfix-2
+[url] - [code-200] - https://aip.tst.amsterdam.nl/main.js
+https://aip.tst.amsterdam.nl/sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd
+https://aip.tst.amsterdam.nl/text/css
+https://aip.tst.amsterdam.nl/font/woff2
+https://aip.tst.amsterdam.nl/font/ttf
+https://aip.tst.amsterdam.nl/font/woff
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/font/eot
+https://aip.tst.amsterdam.nl/font/eot
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/font/ttf
+https://aip.tst.amsterdam.nl/vendor/jquery/font/eot
+https://aip.tst.amsterdam.nl/vendor/jquery/image/png
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/font/woff2
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery-ui/runtime.js
+https://aip.tst.amsterdam.nl/graphql
+https://aip.tst.amsterdam.nl/image/png
+https://aip.tst.amsterdam.nl/vendor/jquery/font/woff
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery-ui/main.js
+https://aip.tst.amsterdam.nl/font/svg
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/text/css
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/font/svg
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/image/png
+https://aip.tst.amsterdam.nl/vendor/jquery/font/ttf
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery/main.js
+https://aip.tst.amsterdam.nl/vendor/jquery/font/woff2
+https://aip.tst.amsterdam.nl/vendor/jquery/font/svg
+https://aip.tst.amsterdam.nl/vendor/jquery/text/css
+https://aip.tst.amsterdam.nl/rest
+https://aip.tst.amsterdam.nl/vendor/jquery/sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd
+[url] - [code-200] - https://aip.tst.amsterdam.nl/vendor/jquery/runtime.js
+https://aip.tst.amsterdam.nl/vendor/jquery-ui/font/woff
+[url] - [code-200] - https://aip.tst.amsterdam.nl/rest/swagger-ui-init.js
+[url] - [code-200] - https://aip.tst.amsterdam.nl/rest/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://aip.tst.amsterdam.nl/rest/swagger-ui-bundle.js
+https://aip.tst.amsterdam.nl/application/x-www-form-urlencoded
+https://aip.tst.amsterdam.nl/text/plain
+https://aip.tst.amsterdam.nl/vendor/jquery/text/xml
+https://aip.tst.amsterdam.nl/vendor/jquery/text/html
+https://aip.tst.amsterdam.nl/text/html
+https://aip.tst.amsterdam.nl/vendor/jquery/application/x-www-form-urlencoded
+https://aip.tst.amsterdam.nl/vendor/jquery/text/plain
+https://aip.tst.amsterdam.nl/text/xml
+https://aip.tst.amsterdam.nl/health
+https://aip.tst.amsterdam.nl/rest/survey/%7BsurveyId%7D
+https://aip.tst.amsterdam.nl/rest/mjop-export/survey/%7BsurveyId%7D
+https://aip.tst.amsterdam.nl/application/json
+https://aip.tst.amsterdam.nl/rest/audit-events/export
+https://aip.tst.amsterdam.nl/rest/job/queue/%7BjobType%7D
+https://aip.tst.amsterdam.nl/rest/job/download-export/%7BjobId%7D
+https://aip.tst.amsterdam.nl/rest/ark-data/%7BobjectCode%7D
+https://aip.tst.amsterdam.nl/rest/defect/%7BdefectId%7D
+https://aip.tst.amsterdam.nl/rest/defect
+https://aip.tst.amsterdam.nl/rest/object
+https://aip.tst.amsterdam.nl/rest/measuring-bolt/by-dates
+https://aip.tst.amsterdam.nl/rest/span-installation-export/export-by-batch/%7BbatchId%7D
+https://aip.tst.amsterdam.nl/rest/decomposition-export
+https://aip.tst.amsterdam.nl/rest/measuring-bolt/%7BsurveyId%7D
+https://aip.tst.amsterdam.nl/rest/element/%7BelementId%7D
+https://aip.tst.amsterdam.nl/rest/unit/%7BunitId%7D
+https://aip.tst.amsterdam.nl/rest/object-passport/field-options/%7Bfield%7D
+https://aip.tst.amsterdam.nl/rest/manifestation
+https://aip.tst.amsterdam.nl/rest/condition
+https://aip.tst.amsterdam.nl/rest/measuring-bolt/validate-by-first-measurement
+https://aip.tst.amsterdam.nl/rest/measure
+https://aip.tst.amsterdam.nl/rest/further-investigation/export
+https://aip.tst.amsterdam.nl/rest/object-passport/%7Bid%7D
+https://aip.tst.amsterdam.nl/rest/span-installation-export/export-by-object/%7BobjectId%7D
+https://aip.tst.amsterdam.nl/rest/measure/%7BmeasureId%7D
+https://aip.tst.amsterdam.nl/rest/object/%7BobjectId%7D
+https://aip.tst.amsterdam.nl/rest/survey
+https://aip.tst.amsterdam.nl/rest/element
+https://aip.tst.amsterdam.nl/rest/street-names
+https://aip.tst.amsterdam.nl/rest/mjop-export/object/%7BobjectId%7D
+https://aip.tst.amsterdam.nl/rest/job/status/%7BjobId%7D
+https://aip.tst.amsterdam.nl/rest/manifestation/%7BmanifestationId%7D
+https://aip.tst.amsterdam.nl/rest/condition/%7BconditionId%7D
+https://aip.tst.amsterdam.nl/rest/asset
+https://aip.tst.amsterdam.nl/rest/unit

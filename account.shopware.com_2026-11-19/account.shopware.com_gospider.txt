@@ -1,0 +1,9 @@
+https://account.shopware.com
+https://account.shopware.com/
+[url] - [code-200] - https://account.shopware.com/polyfills.js
+[url] - [code-200] - https://account.shopware.com/main.js
+https://account.shopware.com/pwa-manifest.json
+[url] - [code-200] - https://account.shopware.com/scripts.js
+[url] - [code-200] - https://app.usercentrics.eu/browser-ui/latest/bundle.js
+[url] - [code-200] - https://js.hsforms.net/forms/v2.js
+

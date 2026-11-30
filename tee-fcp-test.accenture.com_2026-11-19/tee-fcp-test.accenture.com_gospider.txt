@@ -1,0 +1,3 @@
+https://tee-fcp-test.accenture.com/login?next=https://tee-fcp-test.accenture.com/
+https://login.microsoftonline.com/5aa2430c-8aa3-487e-acfe-656c72ed0ff8/oauth2/v2.0/authorize?client_id=57d0bf88-51c9-480f-a7cf-a6f6e1818249&response_type=code&redirect_uri=https%3A%2F%2Ftee-fcp-test.accenture.com%2Fauth%2Fcallback&scope=User.Read+offline_access+openid+profile&state=fknvdYQzRHIuOqLG&code_challenge=JztmvX7AHAQVzXoGHROdOyAcPuqz6PA8_dgyE58alJs&code_challenge_method=S256&nonce=b88565535874fe18d8bb1f0ecd27bdbebe6369dc17cdeab6b7000334bf2ad60c&client_info=1
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

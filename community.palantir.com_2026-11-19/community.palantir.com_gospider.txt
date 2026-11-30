@@ -1,0 +1,17 @@
+https://community.palantir.com/
+https://community.palantir.com/admin/
+https://community.palantir.com/auth/
+https://community.palantir.com/assets/js/browser-update*.js
+https://community.palantir.com/email/
+https://community.palantir.com/session
+https://community.palantir.com/user-api-key
+https://community.palantir.com/*?api_key*
+https://community.palantir.com/*?*api_key*
+https://community.palantir.com/badges
+https://community.palantir.com/my
+https://community.palantir.com/search
+https://community.palantir.com/tag/*/l
+https://community.palantir.com/g
+https://community.palantir.com/t/*/*.rss
+https://community.palantir.com/c/*.rss
+https://community.palantir.com

@@ -1,0 +1,64 @@
+https://support-sandbox-wr.riotgames.com/children
+https://support-sandbox-wr.riotgames.com/groups
+https://support-sandbox-wr.riotgames.com/organizations
+https://support-sandbox-wr.riotgames.com/requests
+https://support-sandbox-wr.riotgames.com/registration
+https://support-sandbox-wr.riotgames.com/plans
+https://support-sandbox-wr.riotgames.com/accounts
+https://support-sandbox-wr.riotgames.com/account
+https://support-sandbox-wr.riotgames.com/proxy
+https://support-sandbox-wr.riotgames.com/rules
+https://support-sandbox-wr.riotgames.com/tags
+https://support-sandbox-wr.riotgames.com/ticket_fields
+https://support-sandbox-wr.riotgames.com/reports
+https://support-sandbox-wr.riotgames.com/search
+https://support-sandbox-wr.riotgames.com/slas
+https://support-sandbox-wr.riotgames.com/integrations
+https://support-sandbox-wr.riotgames.com/users
+https://support-sandbox-wr.riotgames.com/suspended_tickets
+https://support-sandbox-wr.riotgames.com/events
+https://support-sandbox-wr.riotgames.com/console
+https://support-sandbox-wr.riotgames.com/requests/*/satisfaction/
+https://support-sandbox-wr.riotgames.com/hc/activity
+https://support-sandbox-wr.riotgames.com/hc/change_language/
+https://support-sandbox-wr.riotgames.com/hc/communities/public/topics/*?*filter=
+https://support-sandbox-wr.riotgames.com/hc/communities/public/questions$
+https://support-sandbox-wr.riotgames.com/hc/communities/public/questions?*filter=
+https://support-sandbox-wr.riotgames.com/hc/communities/public/questions/unanswered
+https://support-sandbox-wr.riotgames.com/hc/*/signin
+https://support-sandbox-wr.riotgames.com/hc/requests/
+https://support-sandbox-wr.riotgames.com/hc/*/requests/
+https://support-sandbox-wr.riotgames.com/hc/*/requests/new
+https://support-sandbox-wr.riotgames.com/hc/*/search
+https://support-sandbox-wr.riotgames.com/api/v2/help_center/*/articles/*/stats/view
+https://support-sandbox-wr.riotgames.com/api/v2/help_center/community/posts/*/stats/view
+https://support-sandbox-wr.riotgames.com/access/normal
+https://support-sandbox-wr.riotgames.com/access/sso_bypass
+https://support-sandbox-wr.riotgames.com/access/unauthenticated
+https://support-sandbox-wr.riotgames.com/theming
+https://support-sandbox-wr.riotgames.com/knowledge
+https://support-sandbox-wr.riotgames.com/access/
+https://support-sandbox-wr.riotgames.com/auth/
+https://support-sandbox-wr.riotgames.com/cdn-cgi/
+https://support-sandbox-wr.riotgames.com/tickets
+https://support-sandbox-wr.riotgames.com
+https://support-sandbox-wr.riotgames.com/agent/admin/ticket_fields
+https://support-sandbox-wr.riotgames.com/hc/favicon
+https://support-sandbox-lol.riotgames.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport-sandbox-wr.riotgames.com%2Freports&role=agent
+https://support-sandbox-lol.riotgames.com/auth/v3/signin?return_to=https%3A%2F%2Fsupport-sandbox-wr.riotgames.com%2Ftickets&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support-sandbox-wr.riotgames.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/pages/signin-8d03bdadeb227962.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/605-3d8163366f5cb37a.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support-sandbox-lol.riotgames.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

@@ -1,0 +1,12 @@
+https://status.library.universiteitleiden.nl
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.js
+[url] - [code-200] - https://status.library.universiteitleiden.nl/js/datatable.js
+[url] - [code-200] - https://cdn.datatables.net/v/bs4/dt-1.10.22/r-2.2.6/datatables.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js
+https://status.library.universiteitleiden.nl/img/manifest.json
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.min.js
+[url] - [code-200] - https://cdn.datatables.net/v/bs4/dt-1.10.22/r-2.2.6/datatables.js
+[url] - [code-200] - https://use.fontawesome.com/releases/v5.4.1/js/all.js

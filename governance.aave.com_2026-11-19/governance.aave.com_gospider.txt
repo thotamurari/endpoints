@@ -1,0 +1,17 @@
+https://governance.aave.com/
+https://governance.aave.com/admin/
+https://governance.aave.com/auth/
+https://governance.aave.com/assets/js/browser-update*.js
+https://governance.aave.com/email/
+https://governance.aave.com/session
+https://governance.aave.com/user-api-key
+https://governance.aave.com/*?api_key*
+https://governance.aave.com/*?*api_key*
+https://governance.aave.com/badges
+https://governance.aave.com/my
+https://governance.aave.com/search
+https://governance.aave.com/tag/*/l
+https://governance.aave.com/g
+https://governance.aave.com/t/*/*.rss
+https://governance.aave.com/c/*.rss
+https://governance.aave.com

@@ -1,0 +1,39 @@
+https://beta.blocket.se/map?*
+https://beta.blocket.se/map/*
+https://beta.blocket.se/profile*
+https://beta.blocket.se/contact*
+https://beta.blocket.se/report*
+https://beta.blocket.se/globalsearchlander*
+https://beta.blocket.se/favorite-frontend-api/*
+https://beta.blocket.se/report/item/
+https://beta.blocket.se/*?sort=
+https://beta.blocket.se/*&sort=
+https://beta.blocket.se/my-page
+https://beta.blocket.se/privacy$
+https://beta.blocket.se/backoffice
+https://beta.blocket.se/notifications$
+https://beta.blocket.se/create-item
+https://beta.blocket.se/my-items
+https://beta.blocket.se/my-reviews
+https://beta.blocket.se/saved-searches
+https://beta.blocket.se/favorites
+https://beta.blocket.se/messages
+https://beta.blocket.se/recommerce/buy/new
+https://beta.blocket.se/recommerce/transactions
+https://beta.blocket.se/mobility/
+https://beta.blocket.se
+https://www.blocket.se/auth/login?redirectUrl=https%3A%2F%2Fbeta.blocket.se%2Freport%2Fitem%2F
+[url] - [code-200] - https://log.medietall.no/analytics.js
+[url] - [code-200] - https://www.blocket.se/auth/bundle/login-redirect-identity-sdk/main.js?cachebuster=27
+[url] - [code-200] - https://static.finncdn.no/_c/cookie-whitelist/v1.0.22/clean.min.js
+[url] - [code-200] - https://cdn.trackjs.com/agent/v3/latest/t.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.min.js
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.js
+[url] - [code-200] - https://static.finncdn.no/_c/polyfill/v2.0.0/polyfills.js
+[url] - [code-200] - https://static.finncdn.no/_c/common-browserbundle/v5.0.0/main.min.js
+[url] - [code-200] - https://sdk-cdn.pulse.m10s.io/versioned/3/loader.js
+https://beta.blocket.se/manifest.json
+[url] - [code-200] - https://assets.blocket.se/pkg/map-podlet/1.0.848/index.js
+[url] - [code-200] - https://assets.finn.no/pkg/topbar/1.0.437/header.js
+[url] - [code-200] - https://assets.blocket.se/pkg/@warp-ds/elements/~2/index.js
+[url] - [code-200] - https://assets.blocket.se/pkg/broadcast-podlet/1.0.62/main.js

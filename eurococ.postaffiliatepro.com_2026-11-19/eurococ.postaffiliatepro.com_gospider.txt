@@ -1,0 +1,41 @@
+https://eurococ.postaffiliatepro.com/api/
+https://eurococ.postaffiliatepro.com/accounts/default1/
+https://eurococ.postaffiliatepro.com/accounts/
+https://eurococ.postaffiliatepro.com/affiliates/js/
+https://eurococ.postaffiliatepro.com/include/
+https://eurococ.postaffiliatepro.com/install/
+https://eurococ.postaffiliatepro.com/plugins/
+https://eurococ.postaffiliatepro.com/merchants/js/
+https://eurococ.postaffiliatepro.com/samples_tests/
+https://eurococ.postaffiliatepro.com
+[url] - [code-200] - https://eurococ.postaffiliatepro.com/scripts/trackjs.js
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php
+
+https://eurococ.postaffiliatepro.com/
+https://eurococ.postaffiliatepro.com/samples_tests/sale_tracking_normal.php
+https://eurococ.postaffiliatepro.com/affiliates/
+https://eurococ.postaffiliatepro.com/samples_tests/banners_linking.php
+https://eurococ.postaffiliatepro.com/samples_tests/cookie_info.php
+https://eurococ.postaffiliatepro.com/samples_tests/banners_sample.php
+https://eurococ.postaffiliatepro.com/samples_tests/banners_subid.php
+https://eurococ.postaffiliatepro.com/samples_tests/signup_html.php
+https://eurococ.postaffiliatepro.com/samples_tests/sale_tracking_docu.php
+https://eurococ.postaffiliatepro.com/affiliates/signup.php
+https://eurococ.postaffiliatepro.com/affiliates/login.php
+https://eurococ.postaffiliatepro.com/scripts/get_affinfo.php
+https://eurococ.postaffiliatepro.com/merchants/login.php
+https://eurococ.postaffiliatepro.com/scripts/clickjs.php
+https://eurococ.postaffiliatepro.com/scripts/track.php
+https://eurococ.postaffiliatepro.com/scripts/trackjs.php
+https://eurococ.postaffiliatepro.com/scripts/salejs.php
+https://eurococ.postaffiliatepro.com/scripts/click.php?a_aid=testaff&a_bid=11110001
+https://eurococ.postaffiliatepro.com/samples_tests/reftestaff/11110001.html
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=mychannel2
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110004
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&data1=somedata&data2=even_more_data
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110001&chan=testchnl
+https://eurococ.postaffiliatepro.com/samples_tests/sample_homepage.php?a_aid=testaff&a_bid=11110002
+[url] - [code-200] - https://eurococ.postaffiliatepro.com/merchants/js/com.qualityunit.pap.MerchantLoginModule.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://eurococ.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.AffiliateLoginModule.nocache.js?ver=5.16.16.0
+[url] - [code-200] - https://eurococ.postaffiliatepro.com/affiliates/js/com.qualityunit.pap.SignupApplication.nocache.js?ver=5.16.16.0

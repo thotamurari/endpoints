@@ -1,0 +1,5 @@
+https://analytics.nextiva.com
+https://analytics.nextiva.com/manifest.json
+[url] - [code-200] - https://analytics.nextiva.com/env.js
+[url] - [code-200] - https://www.datadoghq-browser-agent.com/datadog-rum.js
+[url] - [code-200] - https://analytics.nextiva.com/static/js/main.7e6583e0.js

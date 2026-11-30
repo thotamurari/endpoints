@@ -1,0 +1,24 @@
+https://zumiez.com/lib/
+https://zumiez.com/*.php$
+https://zumiez.com/pkginfo/
+https://zumiez.com/errors/
+https://zumiez.com/report/
+https://zumiez.com/var/
+https://zumiez.com/catalog/
+https://zumiez.com/checkout/
+https://zumiez.com/customer/
+https://zumiez.com/sendfriend/
+https://zumiez.com/review/
+https://zumiez.com/*SID=
+https://zumiez.com/graphql
+https://zumiez.com/catalogsearch/
+https://zumiez.com/*?customFilters=promotion_flag*Sale
+https://zumiez.com/*?customFilters=en.att_lifestage*
+https://zumiez.com/*?customFilters=brand*
+https://zumiez.com/*?customFilters=promo_text*
+https://zumiez.com/*?*customFilters=
+https://zumiez.com/
+https://www.zumiez.com/
+https://www.zumiez.com/checkout/
+https://www.zumiez.com/media/webmanifest/manifest.json
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js

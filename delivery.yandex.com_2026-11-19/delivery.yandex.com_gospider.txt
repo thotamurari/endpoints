@@ -1,0 +1,45 @@
+https://delivery.yandex.com/ping
+https://delivery.yandex.com/route/*
+https://delivery.yandex.com/*?utm
+https://delivery.yandex.com/*?ncrnd=
+https://delivery.yandex.com/email_approved
+https://delivery.yandex.com/
+https://delivery.yandex.com/am-en/
+https://delivery.yandex.com/am-ru/
+https://delivery.yandex.com/am-hy/
+https://delivery.yandex.com/ge-en/
+https://delivery.yandex.com/ge-ka/
+https://delivery.yandex.com/am-en/for-courier/
+https://delivery.yandex.com/am-ru/for-courier/
+https://delivery.yandex.com/am-hy/for-courier/
+https://delivery.yandex.com/ge-en/for-courier/
+https://delivery.yandex.com/ge-ka/for-courier/
+https://delivery.yandex.com/am-en/express-delivery/
+https://delivery.yandex.com/am-ru/express-delivery/
+https://delivery.yandex.com/am-hy/express-delivery/
+https://delivery.yandex.com/ge-en/express-delivery/
+https://delivery.yandex.com/ge-ka/express-delivery/
+https://delivery.yandex.com/am-en/cargo/
+https://delivery.yandex.com/am-ru/cargo/
+https://delivery.yandex.com/am-hy/cargo/
+https://delivery.yandex.com/ge-en/cargo/
+https://delivery.yandex.com/ge-ka/cargo/
+https://delivery.yandex.com
+https://delivery.yandex.com/manifest.json
+[url] - [code-200] - https://yastatic.net/s3/newbiz-logistics-frontend/v2/route/static/js/rum.d4f82735.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/webpack-93bc792d7d0d47b0.js
+[url] - [code-200] - https://yastatic.net/s3/newbiz-logistics-frontend/v2/route/static/js/lib-router.83677bcc.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/1731-81712380fc669679.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/main-app-6a4955eb8ea8e4f4.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/4667-78bf694eab0aaaa3.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/1867-9745359031142122.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/app/(main)/layout-e0d38be20a56b185.js
+[url] - [code-200] - https://yastatic.net/s3/newbiz-logistics-frontend/v2/route/static/js/lib-react.83f580cb.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/app/layout-248dd2972a68c225.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/437-05ffcc1ced05b84d.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/app/(main)/page-9863c2948f7144e9.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/7818-898aa652ff69b3f8.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/e2ff916a-22c84f63cbfcfbc2.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://yastatic.net/s3/newbiz-logistics-frontend/v2/route/static/js/route.cb76c8ca.js
+[url] - [code-200] - https://static.yandexcom.net/s3/newbiz-static-com/v2_yandexcom/_next/static/chunks/715-245f8db847187ec6.js

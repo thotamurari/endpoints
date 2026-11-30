@@ -1,0 +1,96 @@
+https://craft.co.th/
+https://craft.co.th/products/account
+https://craft.co.th/products/orders
+https://craft.co.th/products/checkout
+https://craft.co.th/*/products/account
+https://craft.co.th/*/products/orders
+https://craft.co.th/*/products/checkout
+https://craft.co.th/collections/account
+https://craft.co.th/collections/orders
+https://craft.co.th/collections/checkout
+https://craft.co.th/*/collections/account
+https://craft.co.th/*/collections/orders
+https://craft.co.th/*/collections/checkout
+https://craft.co.th/pages/checkout
+https://craft.co.th/*/pages/checkout
+https://craft.co.th/blogs/*account
+https://craft.co.th/blogs/*orders
+https://craft.co.th/blogs/*checkout
+https://craft.co.th/*/blogs/*account
+https://craft.co.th/*/blogs/*orders
+https://craft.co.th/*/blogs/*checkout
+https://craft.co.th/admin
+https://craft.co.th/cart/
+https://craft.co.th/*/cart/
+https://craft.co.th/checkout
+https://craft.co.th/*/checkout
+https://craft.co.th/checkouts/
+https://craft.co.th/*/checkouts/
+https://craft.co.th/orders
+https://craft.co.th/*/orders
+https://craft.co.th/account/login
+https://craft.co.th/*/account/login
+https://craft.co.th/account
+https://craft.co.th/*/account
+https://craft.co.th/24675155
+https://craft.co.th/cdn/wpm/*.js
+https://craft.co.th/services
+https://craft.co.th/sf_*
+https://craft.co.th/.well-known/shopify/monorail
+https://craft.co.th/cart.js
+https://craft.co.th/*/cart.js
+https://craft.co.th/recommendations/products
+https://craft.co.th/*/recommendations/products
+https://craft.co.th/collections/*sort_by*
+https://craft.co.th/*/collections/*sort_by*
+https://craft.co.th/collections/*+*
+https://craft.co.th/collections/*%2B*
+https://craft.co.th/collections/*%2b*
+https://craft.co.th/*/collections/*+*
+https://craft.co.th/*/collections/*%2B*
+https://craft.co.th/*/collections/*%2b*
+https://craft.co.th/collections/*filter*&*filter*
+https://craft.co.th/*/collections/*filter*&*filter*
+https://craft.co.th/blogs/*+*
+https://craft.co.th/blogs/*%2B*
+https://craft.co.th/blogs/*%2b*
+https://craft.co.th/*/blogs/*+*
+https://craft.co.th/*/blogs/*%2B*
+https://craft.co.th/*/blogs/*%2b*
+https://craft.co.th/*?*ls=*&ls=*
+https://craft.co.th/*?*ls%3*ls%3*
+https://craft.co.th/*?*oseid=*
+https://craft.co.th/*?*preview_theme_id=*
+https://craft.co.th/*?*preview_script_id=*
+https://craft.co.th/products/
+https://craft.co.th/*/products/
+https://craft.co.th/collections/
+https://craft.co.th/*/collections/
+https://craft.co.th/pages/
+https://craft.co.th/*/pages/
+https://craft.co.th/blogs/
+https://craft.co.th/*/blogs/
+https://craft.co.th
+https://craft.co.th/.well-known/ucp
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/cart-notification.js?v=133508293167896966491764058021
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/constants.js?v=132983761750457495441764058021
+
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/localization-form.js?v=144176611646395275351764058021
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/global.js?v=7301445359237545521764058021
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/pubsub.js?v=25310214064522200911764058021
+[url] - [code-200] - https://craft.co.th/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/details-disclosure.js?v=13653116266235556501764058021
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/search-form.js?v=133129549252120666541764058021
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/predictive-search.js?v=57209189334897115771764058021
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.th.esm.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/details-modal.js?v=25581673532751508451764058021
+[url] - [code-200] - https://craft.co.th/checkouts/internal/preloads.js?locale=th-TH
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/compiled_assets/scripts.js?v=90487813905515327061764058021
+[url] - [code-200] - https://craft.co.th/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/quantity-popover.js?v=987015268078116491764058021
+[url] - [code-200] - https://cdn.shopify.com/extensions/01a1cf0d-a602-707f-b687-51871cfd3a1f/form-builder-by-hulkapps-85/assets/form-builder-script.js
+https://craft.co.th/cart
+[url] - [code-200] - https://craft.co.th/cdn/shop/t/12/assets/cart.js?v=25986244538023964561764058021
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+https://craft.co.th/en/cart

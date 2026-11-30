@@ -1,0 +1,72 @@
+https://irc.zendesk.com/children
+https://irc.zendesk.com/groups
+https://irc.zendesk.com/organizations
+https://irc.zendesk.com/requests
+https://irc.zendesk.com/registration
+https://irc.zendesk.com/plans
+https://irc.zendesk.com/accounts
+https://irc.zendesk.com/account
+https://irc.zendesk.com/proxy
+https://irc.zendesk.com/rules
+https://irc.zendesk.com/tags
+https://irc.zendesk.com/ticket_fields
+https://irc.zendesk.com/reports
+https://irc.zendesk.com/search
+https://irc.zendesk.com/slas
+https://irc.zendesk.com/integrations
+https://irc.zendesk.com/users
+https://irc.zendesk.com/suspended_tickets
+https://irc.zendesk.com/events
+https://irc.zendesk.com/console
+https://irc.zendesk.com/requests/*/satisfaction/
+https://irc.zendesk.com/hc/activity
+https://irc.zendesk.com/hc/change_language/
+https://irc.zendesk.com/hc/communities/public/topics/*?*filter=
+https://irc.zendesk.com/hc/communities/public/questions$
+https://irc.zendesk.com/hc/communities/public/questions?*filter=
+https://irc.zendesk.com/hc/communities/public/questions/unanswered
+https://irc.zendesk.com/hc/*/signin
+https://irc.zendesk.com/hc/requests/
+https://irc.zendesk.com/hc/*/requests/
+https://irc.zendesk.com/hc/*/requests/new
+https://irc.zendesk.com/hc/*/search
+https://irc.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://irc.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://irc.zendesk.com/access/normal
+https://irc.zendesk.com/access/sso_bypass
+https://irc.zendesk.com/access/unauthenticated
+https://irc.zendesk.com/theming
+https://irc.zendesk.com/knowledge
+https://irc.zendesk.com/access/
+https://irc.zendesk.com/auth/
+https://irc.zendesk.com/cdn-cgi/
+https://irc.zendesk.com/tickets
+https://irc.zendesk.com/auth/v3/signin?brand_id=948505&role=end_user
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Ftickets&role=agent
+https://irc.zendesk.com/agent/admin/ticket_fields
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Ftags&role=end_user
+https://irc.zendesk.com/auth/v3/signin?role=end_user
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Frules&role=end_user
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Fsuspended_tickets&role=end_user
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Fusers&role=end_user
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Forganizations&role=end_user
+https://irc.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Firc.zendesk.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+https://irc.zendesk.com/auth/v3/signin?brand_id=948505&return_to=https%3A%2F%2Firc.zendesk.com%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://irc.zendesk.com/auth/v3/password/forgot?brand_id=948505&return_to=null&locale=fi
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://irc.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://irc.zendesk.com/auth/v3/_next/static/chunks/static/chunks/

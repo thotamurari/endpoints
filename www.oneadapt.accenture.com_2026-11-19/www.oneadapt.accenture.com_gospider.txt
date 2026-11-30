@@ -1,0 +1,14 @@
+https://www.oneadapt.accenture.com
+[url] - [code-200] - https://www.oneadapt.accenture.com/main.js
+[url] - [code-200] - https://www.oneadapt.accenture.com/runtime.js
+https://www.oneadapt.accenture.com/
+[url] - [code-200] - https://www.oneadapt.accenture.com/polyfills.js
+[url] - [code-200] - https://www.oneadapt.accenture.com/vendor.js
+
+https://www.oneadapt.accenture.com/zone-flags
+[url] - [code-200] - https://www.oneadapt.accenture.com/classlist.js
+https://www.oneadapt.accenture.com/auth
+https://www.oneadapt.accenture.com/welcome
+[url] - [code-200] - https://www.oneadapt.accenture.com/app/appConfig/environment-variable-config.json
+https://www.oneadapt.accenture.com/login
+https://www.oneadapt.accenture.com/image/x-icon

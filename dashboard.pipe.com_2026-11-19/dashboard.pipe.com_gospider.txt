@@ -1,0 +1,97 @@
+https://dashboard.pipe.com
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/webpack-50eafbb695e03cd8.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/framework-5eea1441e4815169.js
+https://dashboard.pipe.com/api/env
+
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/6183-c45ed6fa9f10a93d.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/ICrXFxcU-llnubbBux2jM/_ssgManifest.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/main-3188341544ac68d4.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/642-b8c304174547a19d.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/6148-234646479cf563e7.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/458-fa12b63445b52ac5.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/7239-1d03f7d2f4637ff3.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/index-b9a8528a66f89ac6.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/ICrXFxcU-llnubbBux2jM/_buildManifest.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/1021-b28fa97378c8d11a.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/9025-0cce44741dbc1dab.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/_app-ab5f803b0e8431bd.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/3230-52a10d6bf9876f6a.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/3990-bfef44fe989eded8.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/9832-dd9f5cec8340277e.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/2100-10686a2ae8762a08.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/119-2b0f2ed30b1b27e7.js
+https://dashboard.pipe.com/_next/static/chunks/static/chunks/
+https://dashboard.pipe.com/static/chunks/
+https://dashboard.pipe.com/_next/
+https://dashboard.pipe.com/revenue-share/all-advances
+https://dashboard.pipe.com/developers/events
+https://dashboard.pipe.com/login
+https://dashboard.pipe.com/developers/api-logs/[apiLogID]
+https://dashboard.pipe.com/401
+https://dashboard.pipe.com/password-reset/set
+https://dashboard.pipe.com/cards
+https://dashboard.pipe.com/developers/api-keys
+https://dashboard.pipe.com/data-share
+https://dashboard.pipe.com/developers/webhooks/[subscriptionID]
+https://dashboard.pipe.com/developers/api-logs
+https://dashboard.pipe.com/settings/company
+https://dashboard.pipe.com/password-reset
+https://dashboard.pipe.com/revenue-share/all-payouts
+https://dashboard.pipe.com/merchant-activity/funnel
+https://dashboard.pipe.com/developers/objects/[objectID]
+https://dashboard.pipe.com/settings/banking
+https://dashboard.pipe.com/merchant-activity/eligibility
+https://dashboard.pipe.com/developers/webhooks
+https://dashboard.pipe.com/settings/brand
+https://dashboard.pipe.com/merchant-activity/advances
+https://dashboard.pipe.com/merchant-activity/advances/all-advances
+https://dashboard.pipe.com/settings/password
+https://dashboard.pipe.com/invite/accept
+https://dashboard.pipe.com/merchant-activity/balances
+https://dashboard.pipe.com/revenue-share
+https://dashboard.pipe.com/server-error
+https://dashboard.pipe.com/settings/members
+https://dashboard.pipe.com/logout
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/8891-11333f09dfea186e.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/revenue-share/all-advances-2397f7d6844dc507.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/1143-02024dedd29fc225.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/events-bdfb05a04147c54e.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/login-950ee89f650442e0.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/9560-870be01a22eefc82.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/2498-f43ae11fd30550ec.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/settings/company-8df491aaf06f9b93.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/api-keys-7793dff3467d85d1.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/3415-51c0d93102945d7d.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/7372-4edff38781598f62.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/55-f50a485370381307.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/api-logs-43976bdbdea7b9d9.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/401-de0ed57e4c958633.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/revenue-share/all-payouts-d6085d0b5c0e690c.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/merchant-activity/advances-e76185c3a3a7fc78.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/merchant-activity/eligibility-2019e0ba2f697f01.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/password-reset-6f5546e2598daf6f.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/3381-4e64cd4b29230ab5.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/cards-8cba296576fd8718.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/api-logs/%5BapiLogID%5D-be4a2442ef396489.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/data-share-02637e6d6927d243.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/invite/accept-f08c29d0f8ffb227.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/settings/banking-5f47a8ba320f4727.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/password-reset/set-a80858f953ede555.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/merchant-activity/advances/all-advances-00c86ae602b22d79.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/logout-b09490a3eeab2bb5.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/7770-281751ddeee67c61.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/webhooks/%5BsubscriptionID%5D-5b4e8308306f5ffb.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/webhooks-e25f8fbeb3b48c5c.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/revenue-share-681104f145deb283.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/settings/brand-849e1434794bfed1.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/merchant-activity/funnel-d233beab58f4f8cc.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/5747-9481527dfd185e37.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/settings/members-4dcfdcaf52f41397.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/settings/password-64d5f48a1396891a.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/developers/objects/%5BobjectID%5D-77de0b327eddeb91.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/server-error-260a2136a69823b6.js
+[url] - [code-200] - https://dashboard.pipe.com/_next/static/chunks/pages/merchant-activity/balances-4178ef4aacabed90.js
+https://dashboard.pipe.com/v1/dashboard/export/
+https://dashboard.pipe.com/developers/webhooks/
+https://dashboard.pipe.com/developers/api-logs/

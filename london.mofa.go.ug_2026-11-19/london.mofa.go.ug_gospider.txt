@@ -1,0 +1,111 @@
+https://london.mofa.go.ug/
+https://london.mofa.go.ug/core/*.css$
+https://london.mofa.go.ug/core/*.css?
+https://london.mofa.go.ug/core/*.js$
+https://london.mofa.go.ug/core/*.js?
+https://london.mofa.go.ug/core/*.gif
+https://london.mofa.go.ug/core/*.jpg
+https://london.mofa.go.ug/core/*.jpeg
+https://london.mofa.go.ug/core/*.png
+https://london.mofa.go.ug/core/*.svg
+https://london.mofa.go.ug/profiles/*.css$
+https://london.mofa.go.ug/profiles/*.css?
+https://london.mofa.go.ug/profiles/*.js$
+https://london.mofa.go.ug/profiles/*.js?
+https://london.mofa.go.ug/profiles/*.gif
+https://london.mofa.go.ug/profiles/*.jpg
+https://london.mofa.go.ug/profiles/*.jpeg
+https://london.mofa.go.ug/profiles/*.png
+https://london.mofa.go.ug/profiles/*.svg
+https://london.mofa.go.ug/core/
+https://london.mofa.go.ug/profiles/
+https://london.mofa.go.ug/README.md
+https://london.mofa.go.ug/composer/Metapackage/README.txt
+https://london.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://london.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://london.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://london.mofa.go.ug/composer/Template/README.txt
+https://london.mofa.go.ug/modules/README.txt
+https://london.mofa.go.ug/sites/README.txt
+https://london.mofa.go.ug/themes/README.txt
+https://london.mofa.go.ug/web.config
+https://london.mofa.go.ug/admin/
+https://london.mofa.go.ug/comment/reply/
+https://london.mofa.go.ug/filter/tips
+https://london.mofa.go.ug/node/add/
+https://london.mofa.go.ug/search/
+https://london.mofa.go.ug/user/register
+https://london.mofa.go.ug/user/password
+https://london.mofa.go.ug/user/login
+https://london.mofa.go.ug/user/logout
+https://london.mofa.go.ug/media/oembed
+https://london.mofa.go.ug/*/media/oembed
+https://london.mofa.go.ug/index.php/admin/
+https://london.mofa.go.ug/index.php/comment/reply/
+https://london.mofa.go.ug/index.php/filter/tips
+https://london.mofa.go.ug/index.php/node/add/
+https://london.mofa.go.ug/index.php/search/
+https://london.mofa.go.ug/index.php/user/password
+https://london.mofa.go.ug/index.php/user/register
+https://london.mofa.go.ug/index.php/user/login
+https://london.mofa.go.ug/index.php/user/logout
+https://london.mofa.go.ug/index.php/media/oembed
+https://london.mofa.go.ug/index.php/*/media/oembed
+https://london.mofa.go.ug
+https://london.mofa.go.ug/search/node
+[url] - [code-200] - https://london.mofa.go.ug/core/misc/drupal.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+https://london.mofa.go.ug/index.php/search/node
+[url] - [code-200] - https://london.mofa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://london.mofa.go.ug/core/misc/drupal.init.js?v=10.5.0
+https://london.mofa.go.ug/index.php/
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+https://london.mofa.go.ug/basic-page/london-uk
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+https://london.mofa.go.ug/basic-page/about-high-commission
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+https://london.mofa.go.ug/basic-page/opening-hours
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+https://london.mofa.go.ug/node/1
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.5.0
+
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.5.0
+https://london.mofa.go.ug/photo-gallery
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.5.0
+https://london.mofa.go.ug/node/143
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.5.0
+https://london.mofa.go.ug/node/145
+https://london.mofa.go.ug/opportunitiesnotice-board/notice-best-evaluated-bidder
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.5.0
+https://london.mofa.go.ug/basic-page/location
+https://london.mofa.go.ug/node/164
+https://london.mofa.go.ug/contact-us
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.5.0
+https://london.mofa.go.ug/opportunities
+[url] - [code-200] - https://london.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.5.0
+https://london.mofa.go.ug/index.php/publications/record-opening-techinical-proposals
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.5.0
+https://london.mofa.go.ug/node/127
+https://london.mofa.go.ug/high-commissioners-message
+https://london.mofa.go.ug/blogs-grid
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.5.0
+https://london.mofa.go.ug/Publice%20Notice
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.5.0
+[url] - [code-200] - https://london.mofa.go.ug/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://london.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.5.0
+https://london.mofa.go.ug/publication
+https://london.mofa.go.ug/opportunities/scholarships
+https://london.mofa.go.ug/news-and-updates
+[url] - [code-200] - https://london.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x
+[url] - [code-200] - https://london.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.5.0

@@ -1,0 +1,21 @@
+https://fotobank.amsterdam.nl
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/jquery.general.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-migrate-3.4.1.min.js
+https://fotobank.amsterdam.nl/home.pp
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/autocomplete.js
+[url] - [code-200] - https://code.jquery.com/jquery-migrate-3.4.1.js
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/accounts.js
+https://fotobank.amsterdam.nl/search.pp?flush=1
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/selection.js
+https://fotobank.amsterdam.nl/misc.pp?code=294
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/modernizr.custom.04948.js
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/init.js?version=3.0.9602.14615.0
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/supersized.3.2.7.min.js
+https://fotobank.amsterdam.nl/misc.pp?code=300
+https://fotobank.amsterdam.nl/misc.pp?code=301
+https://fotobank.amsterdam.nl/register.pp
+
+https://fotobank.amsterdam.nl/downloadxml.pp
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/init-cropper.js
+https://fotobank.amsterdam.nl/downloadpicturepreview.pp?id=
+[url] - [code-200] - https://fotobank.amsterdam.nl/js/cropper.js

@@ -1,0 +1,123 @@
+https://director.zendesk.com/children
+https://director.zendesk.com/groups
+https://director.zendesk.com/organizations
+https://director.zendesk.com/requests
+https://director.zendesk.com/registration
+https://director.zendesk.com/plans
+https://director.zendesk.com/accounts
+https://director.zendesk.com/account
+https://director.zendesk.com/proxy
+https://director.zendesk.com/rules
+https://director.zendesk.com/tags
+https://director.zendesk.com/ticket_fields
+https://director.zendesk.com/reports
+https://director.zendesk.com/search
+https://director.zendesk.com/slas
+https://director.zendesk.com/integrations
+https://director.zendesk.com/users
+https://director.zendesk.com/suspended_tickets
+https://director.zendesk.com/events
+https://director.zendesk.com/console
+https://director.zendesk.com/requests/*/satisfaction/
+https://director.zendesk.com/hc/activity
+https://director.zendesk.com/hc/change_language/
+https://director.zendesk.com/hc/communities/public/topics/*?*filter=
+https://director.zendesk.com/hc/communities/public/questions$
+https://director.zendesk.com/hc/communities/public/questions?*filter=
+https://director.zendesk.com/hc/communities/public/questions/unanswered
+https://director.zendesk.com/hc/*/signin
+https://director.zendesk.com/hc/requests/
+https://director.zendesk.com/hc/*/requests/
+https://director.zendesk.com/hc/*/requests/new
+https://director.zendesk.com/hc/*/search
+https://director.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://director.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://director.zendesk.com/access/normal
+https://director.zendesk.com/access/sso_bypass
+https://director.zendesk.com/access/unauthenticated
+https://director.zendesk.com/theming
+https://director.zendesk.com/knowledge
+https://director.zendesk.com/access/
+https://director.zendesk.com/auth/
+https://director.zendesk.com/cdn-cgi/
+https://director.zendesk.com/tickets
+https://director.zendesk.com
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Freports&brand_id=567064&SAMLRequest=fZFLT8MwEITv%2FRWW787DaUlrNamiVkiRCkIUOHAzzlaN8CN4nVL661EDlYoE%0AXHfn08zOzhcHo8kePLbOFjSNErooR3OURnei6sPO3sNbDxjIwWiLYlgUtPdW%0AOIktCisNoAhKbKqbteBRIjrvglNO0wvkf0Iigg%2Bts5TUq4KeAM%2ByNGuy7XjK%0AxluVs3HGp2zGYcImnPNc5Vk%2BSTJKasQeaotB2lBQnvArlqYsnT0kU5FNBc%2Bf%0AKXk6X8ejhJLqbLZ0FnsDfgN%2B3yp4vF8XdBdChyKOX%2BSxx875gNERbAP4Giln%0AYqkUIMangLQcShJDAF%2F%2BDszjS813q7fSQL26c7pVH6TS2r0vPcgABQ2%2BB0qu%0AnTcy%2FN1YGqXDpG3YdpAKMLLVVdN4QKRx%2BeX6833l6BM%3D%0A
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com&brand_id=567064&SAMLRequest=fZFLT8MwEITv%2FRWW787DLSWxmlRRK6RIBaEWOHAzzlaN8CN4nVL661EDlYoE%0AXHfn08zOzuYHo8kePLbOFjSNEjovRzOURnei6sPOruGtBwzkYLRFMSwK2nsr%0AnMQWhZUGUAQlNtXtSvAoEZ13wSmn6QXyPyERwYfWWUrqZUFPgGeQbbmaNsAS%0ALq%2FYBHjDMshTBkpt%2BTiXucwnlNSIPdQWg7ShoDzhU5amLM0fkkyMM8Gvnyl5%0AOl%2FHo4SS6my2cBZ7A34Dft8qeFyvCroLoUMRxy%2Fy2GPnfMDoCLYBfI2UM7FU%0AChDjU0BaDiWJIYAvfwdm8aXmu9U7aaBe3jvdqg9Sae3eFx5kgIIG3wMlN84b%0AGf5uLI3SYdI2bDtIBRjZ6qppPCDSuPxy%2Ffm%2BcvQJ%0A
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Forganizations&brand_id=567064&SAMLRequest=fZFPT8JAEMXvfIrN3rftViywoSUNxKQJGiPqwduynYbG%2FVN3toh8ekOVBBP1%0AOvN%2BeW%2FezBcHo8kePLbO5pRHCV0UozlKoztR9mFnH%2BCtBwzkYLRFMSxy2nsr%0AnMQWhZUGUAQlNuXtWqRRIjrvglNO0wvkf0Iigg%2Bts5RUq5yeAM9qaDJ%2BzSVT%0ANTRsnMkxm%2FGmZhnnGWyTyTZRipIKsYfKYpA25DRN0oxxzvjsMZmKq6lIJy%2BU%0APJ%2BvS6OEkvJstnQWewN%2BA37fKnh6WOd0F0KHIo638thj53zA6Ai2BnyNlDOx%0AVAoQ41NAWgwliSGAL34H5vGl5rvVO2mgWt073aoPUmrt3pceZICcBt8DJTfO%0AGxn%2BboxHfJi0NWsGqQAjW13WtQdEGhdfrj%2FfV4w%2BAQ%3D%3D%0A
+https://director.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fbazusports.zendesk.com&auth_origin=567064%2Cfalse%2Ctrue&brand_id=567064&locale=1&return_to=https%3A%2F%2Fdirector.zendesk.com%2F&theme=hc
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Ftheming&brand_id=567064&SAMLRequest=fZFPT8JAEMXvfIrN3rfdFmxhQ0saiAkJGiPqwdt2O4bG%2FVN3toh8ekOVBBP1%0AOvN%2BeW%2FezBcHo8kePLbOFjSJOF2UozlKoztR9WFn7%2BGtBwzkYLRFMSwK2nsr%0AnMQWhZUGUAQlttXNRqQRF513wSmn6QXyPyERwYfWWUrWq4KeAM%2ByPIOmySZM%0A5vWYTZJ6wuRMKjbmkjc8zbO8vqJkjdjD2mKQNhQ05WnGkoQlswc%2BFeOpSPNn%0ASp7O16URp6Q6my2dxd6A34Lftwoe7zcF3YXQoYjjWh577JwPGB3BNoCvkXIm%0AlkoBYnwKSMuhJDEE8OXvwDy%2B1Hy3eisNrFd3Trfqg1Rau%2FelBxmgoMH3QMm1%0A80aGvxtLomSYtA17GaQCjGx11TQeEGlcfrn%2BfF85%2BgQ%3D%0A
+https://director.zendesk.com/hc/favicon
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Fsuspended_tickets&brand_id=567064&SAMLRequest=fZFbT8JAEIXf%2BRWbfd9eFih0Q0saiAkJGiPqg2%2FLdgiNe6k7W0R%2BvaFKgon6%0AOnO%2BnDNnZvOj0eQAHhtnC5pGCZ2XgxlKo1tRdWFvH%2BCtAwzkaLRF0S8K2nkr%0AnMQGhZUGUAQlNtXtWvAoEa13wSmn6RXyPyERwYfGWUpWy4KeAc%2FGw0mW8WnO%0AxpNRzkZjlbFtzYeMJyOe7fguT1VOyQqxg5XFIG0oKE94xtKUpfljMhXDqeCT%0AF0qeL9fxKKGkupgtnMXOgN%2BAPzQKnh7WBd2H0KKI4608ddg6HzA6ga0BXyPl%0ATCyVAsT4HJCWfUmiD%2BDL34FZfK35bvVOGlgt751u1AeptHbvCw8yQEGD74CS%0AG%2BeNDH83lkZpP2lqtuulAoxsdFXXHhBpXH65%2FnxfOfgE%0A
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Ftags&brand_id=567064&SAMLRequest=fZFbSwMxEIXf%2BytC3rOX9B66W5YWoVBFWvXBtzSZ0sVc1ky21v566WpBQX2d%0AOR%2FnzJnZ%2FGQNOULA2ruC5klG52VvhtKaRlRtPLgNvLaAkZyscSi6RUHb4ISX%0AWKNw0gKKqMS2ul0LnmSiCT565Q39hvxPSEQIsfaOktWyoBcgsJ1W%2Bz4HzSRo%0AzgZS7pjcDznLB%2F3RUOvpOJuMKVkhtrByGKWLBeUZH7E8Z%2Fn0IZuI%2FkTw8TMl%0AT9freJJRUl3NFt5hayFsIRxrBY%2BbdUEPMTYo0nQnzy02PkRMzuA04EuivE2l%0AUoCYXgLSsitJdAFC%2BTswS79rvlq9kxZWy3tvavVOKmP82yKAjFDQGFqg5MYH%0AK%2BPfjeVJ3k1qzfadVICVtam0DoBI0%2FLT9ef7yt4H%0A
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Frules&brand_id=567064&SAMLRequest=fZFLT8MwEITv%2FRWW707i9EFqNamiVkiVCkItcODmOFs1wo%2FgdUrpr0cNVCoS%0AcN2dTzM7O5sfjSYH8Ng4m1MeJXReDGYojW5F2YW93cBbBxjI0WiLol%2FktPNW%0AOIkNCisNoAhKbMu7tUijRLTeBaecplfI%2F4REBB8aZylZLXN6BjybwLCq64li%0A9TAbsdE4q5lUIBnseJqNKzlVFadkhdjBymKQNuQ0TdIJ45zx6WOSiWEm0psX%0ASp4v16VRQkl5MVs4i50BvwV%2FaBQ8bdY53YfQoojjSp46bJ0PGJ3A1oCvkXIm%0AlkoBYnwOSIu%2BJNEH8MXvwCy%2B1ny3ei8NrJYPTjfqg5Rau%2FeFBxkgp8F3QMmt%0A80aGvxvjEe8nTc12vVSAkY0u69oDIo2LL9ef7ysGnw%3D%3D%0A
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Ftickets&brand_id=567064&SAMLRequest=fZFPS8NAEMXv%2FRTL3jfZTUsalyYltAiFKmLVg7d1M6XB%2FRN3NrX200ujhQrq%0Adeb9eG%2FezOYHa8geArbelVQknM6r0QyVNZ2s%2B7hz9%2FDWA0ZysMahHBYl7YOT%0AXmGL0ikLKKOWm%2FpmLbOEyy746LU39AL5n1CIEGLrHSWrZUlPQGCaT3QBec7E%0AVm%2FZRMOUFTwv2AREAzlXMC4ySlaIPawcRuViSTOe5UwIJq4eeCHHhcymz5Q8%0Ana%2FLEk5JfTZbeIe9hbCBsG81PN6vS7qLsUOZpi%2Fq2GPnQ8TkCK4BfE20t6nS%0AGhDTU0BaDSXJIUCofgdm6aXmu9VbZWG1vPOm1R%2BkNsa%2FLwKoCCWNoQdKrn2w%0AKv7dmEjEMGkbth2kEqxqTd00ARBpWn25%2FnxfNfoE%0A
+https://director.zendesk.com/agent/admin/ticket_fields
+https://sso.chronotrack.com/auth/realms/chronotrack/protocol/saml/?RelayState=https%3A%2F%2Fdirector.zendesk.com%2Fusers&brand_id=567064&SAMLRequest=fZFRT8IwFIXf%2BRVN37utG8Js2MgCMSFBY0R98K1rL2FxbWdvh8ivN0xJMFFf%0A7z1fzrnnzuYH05I9eGycLSiPEjovRzOUpu1E1YedfYC3HjCQg2ktimFR0N5b%0A4SQ2KKw0gCIosalu1yKNEtF5F5xyLb1A%2FickIvjQOEvJalnQE%2BCZTlNe65qz%0A6VWm2TiTwHKlt2ySyyTfjpM645qSFWIPK4tB2lDQNEknjHPGrx%2BTXGS5SKcv%0AlDyfr0ujhJLqbLZwFnsDfgN%2B3yh4elgXdBdChyKOa3nssXM%2BYHQEqwFfI%2BVM%0ALJUCxPgUkJZDSWII4MvfgVl8qflu9U4aWC3vXduoD1K1rXtfeJABChp8D5Tc%0AOG9k%2BLsxHvFh0mi2HaQCjGzaSmsPiDQuv1x%2Fvq8cfQI%3D%0A
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://sso.chronotrack.com/auth/resources/tzewo/login/chronotrack-theme/js/password.js?t=1615911120
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://director.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://director.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://director.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://director.zendesk.com/auth/v3/_next/
+https://director.zendesk.com/YY/MM/DD
+https://director.zendesk.com/access/token
+https://director.zendesk.com/sso_bypass
+https://director.zendesk.com/application/json
+https://director.zendesk.com/api
+https://director.zendesk.com/YYYY/MM/DD
+https://director.zendesk.com/:path*
+https://director.zendesk.com/i18next/PATH_KEY
+https://director.zendesk.com/image/webp
+https://director.zendesk.com/
+https://director.zendesk.com/404
+https://director.zendesk.com/_not-found
+https://director.zendesk.com/static/chunks/
+https://director.zendesk.com/fantasy-land/equals
+https://director.zendesk.com/a/i
+https://director.zendesk.com/a/b
+https://director.zendesk.com/500
+https://director.zendesk.com/_next/development/request-insights
+https://director.zendesk.com/next/router
+https://director.zendesk.com/fantasy-land/reduce
+https://director.zendesk.com/_error
+https://director.zendesk.com/text/partytown
+https://director.zendesk.com/public/locales
+https://director.zendesk.com/_next/image
+https://director.zendesk.com/api/
+https://director.zendesk.com/_document
+https://director.zendesk.com/index/
+https://director.zendesk.com/_global-error
+https://director.zendesk.com/_app
+https://director.zendesk.com/fantasy-land/map
+https://director.zendesk.com/fantasy-land/filter
+https://director.zendesk.com/text/plain
+https://director.zendesk.com/_next/data/
+https://director.zendesk.com/text/css
+https://director.zendesk.com/tsv
+https://director.zendesk.com/mfa
+https://director.zendesk.com/auth/v3/_next/image
+https://director.zendesk.com/#?
+https://director.zendesk.com/mfa/manage
+https://director.zendesk.com/index
+https://director.zendesk.com/error
+https://director.zendesk.com/_next
+https://director.zendesk.com/password/forgot
+https://director.zendesk.com/_next/
+https://director.zendesk.com/mfa/setup
+https://director.zendesk.com/password/set
+https://director.zendesk.com/mfa/required
+https://director.zendesk.com/signin
+https://director.zendesk.com/register
+https://director.zendesk.com/password/reset

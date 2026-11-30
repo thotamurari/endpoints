@@ -1,0 +1,185 @@
+https://locondo.jp/*.pdf
+https://locondo.jp/*.swf
+https://locondo.jp/*displayMode=
+https://locondo.jp/*commercialType=2&
+https://locondo.jp/shop/contents/mail/
+https://locondo.jp/shop/catalog/review-edit
+https://locondo.jp/shop/customer
+https://locondo.jp/shop/mypage
+https://locondo.jp/shop/cart
+https://locondo.jp/shop/order
+https://locondo.jp/shop/login
+https://locondo.jp/shop/logout
+https://locondo.jp/llms.txt
+https://locondo.jp/shop/*searchBraSize=
+https://locondo.jp/shop/*groupByModel=
+https://www.locondo.jp/llms.txt
+https://www.locondo.jp/shop/cart
+https://www.locondo.jp/shop/
+https://www.locondo.jp/shop/login
+https://www.locondo.jp/shop/logout
+https://x.com/locondo_jp
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/search/search-history.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/information_261028
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.js
+https://www.locondo.jp/shop/contents/entry_coupon261120
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/locondo-cookie.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.20.1/dist/jquery.validate.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/locondo_gnavCategoryList.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://media.aws.locondo.jp/contents/common/js/content-guide-locondo.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/return
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/jquery-validation@1.20.1/dist/jquery.validate.min.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/lazyload/lazyload.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/recommend-draw.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/customer/customer-register
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.js
+https://www.locondo.jp/shop/contents/point
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/menu/categoryMenu.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/analysis/tracker.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/Remodal/remodal.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/affiliate/click.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/gift
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/lazyload/lazyload.min.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/guide
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/store.legacy.min.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/cart/
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/pc/common.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/h.no-moment.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/lazyload/lazyload.instance.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/locomaison
+https://www.locondo.jp/shop/contents/attention
+https://www.locondo.jp/shop/contents/order
+https://www.locondo.jp/shop/contents/privacy
+https://www.locondo.jp/shop/contents/shipping
+https://www.locondo.jp/shop/contents/payment
+https://www.locondo.jp/shop/customer/customer-sendpassword
+https://www.locondo.jp/shop/contents/register
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js
+https://www.locondo.jp/shop/contents/about
+https://www.locondo.jp/shop/contents/information_mobacolle
+https://www.locondo.jp/shop/contents/lease
+https://www.locondo.jp/shop/cart/?commercialType=0
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js
+
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.11.1/dist/js/uikit.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/suggestSearch/pc-suggest.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/refund
+https://www.locondo.jp/shop/contents/items
+https://www.locondo.jp/shop/contents/terms
+https://www.locondo.jp/shop/contents/locolet
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/templates/measurement.template.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.11.1/dist/js/uikit.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/js/uikit-icons.js
+https://www.locondo.jp/shop/contents/legal
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/awesomplete@1.1.7/awesomplete.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/customer/jquery.autoKana.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/catalogList_template.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/pc/pc-tcb.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/login/password-visiblization.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/js/uikit-icons.min.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/awesomplete@1.1.7/awesomplete.min.js
+https://www.locondo.jp/shop/category/cosme_ladies/?commercialType=1&hiderc=1
+[url] - [code-200] - https://media.aws.locondo.jp/_assets/js/jadeFixedBnr.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@12.1.3/swiper-bundle.js
+https://www.locondo.jp/shop/category/apparel_k_b/?commercialType=1&hiderc=1
+https://www.locondo.jp/shop/contents/ranking?top_special=top_left_ranking
+https://www.locondo.jp/shop/category/apparel_k_g/?commercialType=1&hiderc=1
+https://www.locondo.jp/shop/category/home_fashion/?commercialType=1&hiderc=1
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/ga4/datalayer/common.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/contents/makecathouse/
+https://www.locondo.jp/shop/category/happybag_l%7Chappybag_m
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/common/jquery.notification-badge.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/swiper@12.1.3/swiper-bundle.min.js
+https://www.locondo.jp/shop/contents/tolonco
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/ios/jquery.cart.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/cart/jquery.cart-multicart.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/shopop/shopop-api-client.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/locondo-ai-faq.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/js.cookie.js
+https://www.locondo.jp/shop/category/M/?commercialType=1&hiderc=1
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/commodity/commodity-history.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/shopop/shopop-util.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/in-view@0.6.1/dist/in-view.min.js
+https://www.locondo.jp/shop/category/apparel_k_b
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/js.cookie.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/tippy/index.all.min.js
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/shopop/shopop-tracker.js
+https://www.locondo.jp/shop/category/home_fashion/
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/shopop/shopop-timeline.js
+https://www.locondo.jp/shop/contents/ranking/
+https://www.locondo.jp/shop/shopop/timeline?top_special=pc_shopop
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/app/modal_notification_inApp.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/category/home_fashion
+https://www.locondo.jp/shop/contents/rezard_collab_2026
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/libs/tippy/popper.min.js
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/fnLoading.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/category/apparel_k_g/
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/api-commodityranking.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/commodity/commodity-history.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/search?commercialType=2&currentPage=1&alignmentSequence=recommend_commodity_rank%20asc&relationalContentKeyword=mil
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/pc/shopop.js
+https://www.locondo.jp/shop/category/cosme_ladies/
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/cartAddDirectly.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://s.yimg.jp/images/listing/tool/cv/ytag.js
+https://www.locondo.jp/shop/login/
+[url] - [code-200] - https://resources-locondo.aws.locondo.jp/resources/js/customer/jquery.customer-register-efo.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+[url] - [code-200] - https://media.aws.locondo.jp/contents/js/cartAdditionalItems.js?rev=84068b17737520594bf0e9212a52f88b932f4358_1795077668_498639
+https://www.locondo.jp/shop/category/L/?commercialType=1&hiderc=1
+https://www.locondo.jp/shop/shopop/timeline
+https://www.locondo.jp/shop/category/apparel_k_g
+https://www.locondo.jp/shop/category/sports_gear/?commercialType=1&hiderc=1
+https://www.locondo.jp/shop/category/M
+https://www.locondo.jp/shop/category/sports_gear
+https://www.locondo.jp/shop/category/sports_gear/
+https://www.locondo.jp/shop/search?alignmentSearch=2&top_special=top_left_new
+https://www.locondo.jp/shop/category/apparel_k_b/
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/util/utils
+https://www.locondo.jp/shop/category/ladies?searchShoeWidth=3E%EF%BC%88%E3%82%86%E3%81%A3%E3%81%9F%E3%82%8A%EF%BC%89%7C4E%EF%BC%88%E3%82%86%E3%81%A3%E3%81%9F%E3%82%8A%EF%BC%89%7CF%EF%BC%88%E3%81%8B%E3%81%AA%E3%82%8A%E3%82%86%E3%81%A3%E3%81%9F%E3%82%8A%EF%BC%89&top_special=top_left_wide
+https://www.locondo.jp/shop/category/L
+https://www.locondo.jp/shop/category/L/
+https://www.locondo.jp/shop/search?searchCouponCode=ALL&top_special=top_left_coupon
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/util/utils
+https://media.aws.locondo.jp/contents/js/pc/shopop/api/mybrand
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/helpers/html
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/helpers/math
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.js
+https://media.aws.locondo.jp/shop/commodity/add-multiple-cart-json
+https://media.aws.locondo.jp/bestsellers.jsonp
+https://locondo.jp/shop/notification/read
+https://media.aws.locondo.jp/shop/api/header/info
+https://media.aws.locondo.jp/shop/cart
+https://media.aws.locondo.jp/contents/js/pc/shopop/api/account
+https://www.locondo.jp/shop/search?alignmentSearch=3&commercialType=0|1&top_special=top_left_sale
+https://media.aws.locondo.jp/contents/js/cartAdditionalItemsGift.jsonp
+https://www.locondo.jp/shop/common/suggest/v3/json?commercial_type=
+https://media.aws.locondo.jp/commodity/
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/helpers/datetime
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/helpers/strings
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/helpers/formatters
+https://www.locondo.jp/shop/api/header/info
+https://media.aws.locondo.jp/commodities.jsonp?commodity_codes=
+https://locondo.jp/shop/common/auto-complete?commercialType=
+https://media.aws.locondo.jp/shop
+https://www.locondo.jp/shop/search/jsonp?
+https://media.aws.locondo.jp/contents/js/libs/just-handlebars-helpers@1.0.19/dist/helpers/conditionals
+https://www.locondo.jp/shop/search/jsonp?searchWord=
+https://locondo.jp/shop/common/search-address
+https://media.aws.locondo.jp/shop/api/tcb/jsonp
+https://locondo.jp/shop
+https://media.aws.locondo.jp/shop/commodity/
+https://www.locondo.jp/shop/brand/DIANA%7CDIANA%2520WELL%2520FIT
+https://media.aws.locondo.jp/stockInfo
+https://www.locondo.jp/shop/api/tcb/jsonp
+https://locondo.jp/shop/commodity/add-multiple-cart-json
+https://api.aws.locondo.jp/bestsellers.jsonp
+https://media.aws.locondo.jp/search/json?currentPage=1&pageSize=4&
+https://media.aws.locondo.jp/contents/js/application/json
+https://api.aws.locondo.jp/loconnya

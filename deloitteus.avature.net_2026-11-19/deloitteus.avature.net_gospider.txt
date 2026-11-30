@@ -1,0 +1,124 @@
+https://deloitteus.avature.net/favicon.ico
+https://deloitteus.avature.net/$
+https://deloitteus.avature.net/timeslots
+https://deloitteus.avature.net/timeslots/*qtvc=
+https://deloitteus.avature.net/docusign
+https://deloitteus.avature.net/docusign/*qtvc=
+https://deloitteus.avature.net/careers
+https://deloitteus.avature.net/careers/*qtvc=
+https://deloitteus.avature.net/portal/7
+https://deloitteus.avature.net/*/careers
+https://deloitteus.avature.net/*/careers/*qtvc=
+https://deloitteus.avature.net/EmployeeRecruiting
+https://deloitteus.avature.net/EmployeeRecruiting/*qtvc=
+https://deloitteus.avature.net/volunteereventslisting
+https://deloitteus.avature.net/volunteereventslisting/*qtvc=
+https://deloitteus.avature.net/onsite
+https://deloitteus.avature.net/onsite/*qtvc=
+https://deloitteus.avature.net/CustomAgreement
+https://deloitteus.avature.net/CustomAgreement/*qtvc=
+https://deloitteus.avature.net/hiringmanager
+https://deloitteus.avature.net/hiringmanager/*qtvc=
+https://deloitteus.avature.net/ManagerDocusign
+https://deloitteus.avature.net/ManagerDocusign/*qtvc=
+https://deloitteus.avature.net/careersDOT
+https://deloitteus.avature.net/careersDOT/*qtvc=
+https://deloitteus.avature.net/referrals
+https://deloitteus.avature.net/referrals/*qtvc=
+https://deloitteus.avature.net/agency
+https://deloitteus.avature.net/agency/*qtvc=
+https://deloitteus.avature.net/docusignWithSSO
+https://deloitteus.avature.net/docusignWithSSO/*qtvc=
+https://deloitteus.avature.net/hiringmanagerusi
+https://deloitteus.avature.net/hiringmanagerusi/*qtvc=
+https://deloitteus.avature.net/ManagerDocusignUSI
+https://deloitteus.avature.net/ManagerDocusignUSI/*qtvc=
+https://deloitteus.avature.net/eventlisting
+https://deloitteus.avature.net/eventlisting/*qtvc=
+https://deloitteus.avature.net/_cms/7
+https://deloitteus.avature.net/sitemap.xml
+https://deloitteus.avature.net/
+https://deloitteus.avature.net
+https://deloitteus.avature.net/docusignWithSSO/Login/
+https://deloitteus.avature.net/referrals/Login/
+https://deloitteus.avature.net/ManagerDocusignUSI/Login/
+https://deloitteus.avature.net/hiringmanagerusi/Login/
+https://deloitteus.avature.net/ManagerDocusign/Login/
+https://deloitteus.avature.net/EmployeeRecruiting/Login/
+https://deloitteus.avature.net/hiringmanager/Login/
+https://deloitteus.avature.net/volunteereventslisting/Login/
+https://deloitteus.avature.net/docusign/Login
+[url] - [code-200] - https://deloitteus.avature.net/ASSET/authentication/saml-post.js
+https://deloitteus.avature.net/onsite/Login/
+[url] - [code-200] - https://deloitteus.avature.net/portal/14/js/tptMenu.js?v=1592352090
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/session-popup.WVrc18Ac.js
+https://deloitteus.avature.net/CustomAgreement/ResetPassword
+[url] - [code-200] - https://deloitteus.avature.net/portal/14/js/tptCore.js?v=1592352090
+[url] - [code-200] - https://deloitteus.avature.net/ASSET/portal/pjquery/pjQueryDeclaration.js?version=10.87.107-stable
+[url] - [code-200] - https://deloitteus.avature.net/portal/14/js/tptAttachmentsManager.js?v=1592352090
+[url] - [code-200] - https://deloitteus.avature.net/portal/14/js/tptLists.js?v=1592352090
+[url] - [code-200] - https://deloitteus.avature.net/portal/14/js/tptImplementation.js?v=1592352090
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/head/head.BpZTdvRC.iife.js
+[url] - [code-200] - https://deloitteus.avature.net/portal/14/js/tptBrowserTests.js?v=1592352090
+[url] - [code-200] - https://deloitteus.avature.net/ASSET/portal/jquery/UI/1.13.2/jquery-ui.min.js?version=10.87.107-stable
+[url] - [code-200] - https://deloitteus.avature.net/ASSET/portal/jquery/jquerycore/3.7.1/jquery.min.js?version=10.87.107-stable
+[url] - [code-200] - https://deloitteus.avature.net/portal/6/js/tptLists.js?v=1592351899
+[url] - [code-200] - https://deloitteus.avature.net/portal/6/js/tptCore.js?v=1592351899
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/body.CQAHioNw.js
+[url] - [code-200] - https://deloitteus.avature.net/portal/6/js/tptBrowserTests.js?v=1592351899
+[url] - [code-200] - https://deloitteus.avature.net/portal/6/js/tptAttachmentsManager.js?v=1592351899
+
+[url] - [code-200] - https://deloitteus.avature.net/portal/6/js/tptImplementation.js?v=1592579931
+[url] - [code-200] - https://deloitteus.avature.net/portal/6/js/tptMenu.js?v=1592351899
+https://deloitteus.avature.net/docusign/ResetPassword
+https://deloitteus.avature.net/CustomAgreement/Login
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-react-C3GcutQQ.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-react-CcTwpDuQ.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-sheet-gUyxtmJr.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/focus-trap-react-compat-DPVLLFGl.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-serialize-BTq4sc4a.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-hash-WldOFDRm.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-utils-BijCJQMc.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/MetaDataManager-CZr0V9dW.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-tanstack-react-query-DKlqeaDH.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/EventManager-DdE0GSwc.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-cache-Cih8k2n6.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/index-KZUTBEFa.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/ApiRoute-B0Mu7Cyg.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/index-DLLTmOdF.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-memoize-3S_6p140.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/ApiRouteHelper-D77uw4RX.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/globalSingleton-dVHOQSGY.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-tanstack-query-core-CVvfRsjt.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-stylis-BqmD5Vow.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-classnames-DHL_iXYv.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-focus-trap-react-2_WT4bl3.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-use-sync-external-store-DlrdC0Uq.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-react-is-CHJPnZJb.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/PortalDataManager-BA4iOVtj.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-tabbable-8bNhtQr1.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-hoist-non-react-statics-C0CBQ6BH.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-preact-signals-safe-react-CNTaBkl1.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-use-insertion-effect-with-fallbacks-B-A9WE2R.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-tslib-9k7AwCpt.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/UrlResolver-BfcwQRf2.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-emotion-unitless-x5IvBceT.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-scheduler-Cvj96rM0.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/Date-Bh4I_Fmd.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/Emitter-DdvZc8hS.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-preact-signals-core-B2hHFcW0.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-focus-trap-DPyl8d7N.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-rxjs-DUFUhm0G.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-react-dom-BILKhulW.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/formToken-D3lmIR8H.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/ChartRenderer-CBq7s4m8.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/GoogleDriveApiService-DRf5mbOz.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/vendor-fortawesome-fontawesome-svg-core-BzZaYD8j.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/ServiceFactory-CF_77Ons.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/AnalyticsServiceFactory-CZgE6TPn.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/SubmitManager-CpDbj-6L.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/filepicker.esm-CXxNEgV0.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/IntegrationService-IVKMjjXR.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/DateUtils-Cqas-NxU.js
+[url] - [code-200] - https://deloitteus.avature.net/portalpacks/web/js/TemplateVariablesService-B1Z0fHBw.js
+https://deloitteus.avature.net/apiRequest/

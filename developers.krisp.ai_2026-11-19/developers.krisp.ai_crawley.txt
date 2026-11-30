@@ -1,0 +1,65 @@
+https://developers.krisp.ai/
+https://developers.krisp.ai/favicon.ico
+https://developers.krisp.ai/manifest.json
+https://developers.krisp.ai/assets/index-Bu4ovnS-.js
+https://developers.krisp.ai/assets/rolldown-runtime-BWaJ3C7D.js
+https://developers.krisp.ai/assets/host-BP02NRPy.js
+https://developers.krisp.ai/assets/vendor-react-DU-teErA.js
+https://developers.krisp.ai/assets/preload-helper-DxNCjybV.js
+https://developers.krisp.ai/assets/vendor-ui-B4Z3tX3t.js
+https://developers.krisp.ai/assets/vendor-framework-00wimfVw.js
+https://developers.krisp.ai/assets/vendor-kr-ui-BW-xgpRE.js
+https://developers.krisp.ai/assets/connectors-B4kxPWsK.js
+https://developers.krisp.ai/assets/interfaces-Bt7dNgwh.js
+https://developers.krisp.ai/assets/casters-CGosN0UF.js
+https://developers.krisp.ai/assets/profileApi-BEGCh0lZ.js
+https://developers.krisp.ai/assets/CustomToast-WE4vS7or.js
+https://developers.krisp.ai/assets/interfaces-CopVV46c.js
+https://developers.krisp.ai/assets/useHasRole-aigO8pgZ.js
+https://developers.krisp.ai/assets/products-DL0r_qkH.js
+https://developers.krisp.ai/assets/vendor-ui-Ca5l81ST.css
+https://developers.krisp.ai/assets/vendor-kr-ui-DKxRNjUT.css
+https://developers.krisp.ai/assets/index-BTxTLYZM.css
+https://developers.krisp.ai/assets/Inter-latin-8kRkwJBP.woff2
+https://developers.krisp.ai/assets/Inter-latin-ext-B_-bZUTo.woff2
+https://developers.krisp.ai/assets/Inter-cyrillic-ext-Cpd2YT5r.woff2
+https://developers.krisp.ai/assets/Inter-cyrillic-C5ekK6td.woff2
+https://developers.krisp.ai/assets/Inter-greek-ext-Ai74Rjx-.woff2
+https://developers.krisp.ai/assets/Inter-greek-BQL42Lnq.woff2
+https://developers.krisp.ai/assets/Inter-vietnamese-YEzCLjIM.woff2
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none' viewBox='0 0 1440 800'%3E%3Crect width='100%25' height='100%25' fill='url(%23a)'/%3E%3Cdefs%3E%3CradialGradient id='a' cx='0' cy='0' r='10' gradientTransform='matrix(179.05 12.55 -5.1604 73.623 128 400)' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%23F3F0FF'/%3E%3Cstop offset='.495' stop-color='%23FEFEFE'/%3E%3Cstop offset='1' stop-color='%23F3F0FF'/%3E%3C/radialGradient%3E%3C/defs%3E%3C/svg%3E
+data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none' viewBox='0 0 1440 800'%3E%3Crect width='100%25' height='100%25' fill='url(%23a)'/%3E%3Cdefs%3E%3CradialGradient id='a' cx='0' cy='0' r='10' gradientTransform='matrix(-164.3 72.85 -29.955 -67.558 1469 0)' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%232D2560'/%3E%3Cstop offset='.151' stop-color='%23292645'/%3E%3Cstop offset='.303' stop-color='%23242729'/%3E%3Cstop offset='.63' stop-color='%231C1F20'/%3E%3Cstop offset='1' stop-color='%231C1B16'/%3E%3C/radialGradient%3E%3C/defs%3E%3C/svg%3E
+Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23dee2e6' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%280, 0, 0, 0.25%29'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgb%2852.5490196078%, 71.568627451%, 99.6078431373%%29'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28255, 255, 255, 0.25%29'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23212529' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='rgb%282.0392156863%, 17.2549019608%, 39.6862745098%%29' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='m2 5 6 6 6-6'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='rgb%2843.0588235294%, 65.8823529412%, 99.5294117647%%29'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/%3e%3c/svg%3e
+https://developers.krisp.ai/assets/GTWalsheimPro-Thin-C0hwjGs6.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-ThinOblique-Dkk_8xTd.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-Light-BiNYuLps.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-LightOblique-DcSYn3ik.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-Regular-CjD3zlnz.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-RegularOblique-pSG36mOW.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-Medium-BYWnpI-D.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-MediumOblique-BuhzxIHU.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-Bold-qcCWgEPh.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-BoldOblique-bzdnwWE3.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-Black-DPRDK3wX.woff2
+https://developers.krisp.ai/assets/GTWalsheimPro-BlackOblique-B82b-2WK.woff2
+data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M1.29289%204.62624C1.68342%204.23571%202.31658%204.23571%202.70711%204.62624L8%209.91913L13.2929%204.62624C13.6834%204.23571%2014.3166%204.23571%2014.7071%204.62624C15.0976%205.01676%2015.0976%205.64993%2014.7071%206.04045L8%2012.7476L1.29289%206.04045C0.902369%205.64993%200.902369%205.01676%201.29289%204.62624Z'%20fill='%23ABBDCF'/%3e%3c/svg%3e
+data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M14.7071%2011.3738C14.3166%2011.7643%2013.6834%2011.7643%2013.2929%2011.3738L8%206.08087L2.70711%2011.3738C2.31658%2011.7643%201.68342%2011.7643%201.29289%2011.3738C0.902369%2010.9832%200.902369%2010.3501%201.29289%209.95955L8%203.25244L14.7071%209.95955C15.0976%2010.3501%2015.0976%2010.9832%2014.7071%2011.3738Z'%20fill='%236D8297'/%3e%3c/svg%3e

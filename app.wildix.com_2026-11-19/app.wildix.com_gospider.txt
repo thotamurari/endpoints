@@ -1,0 +1,15 @@
+https://app.wildix.com/$
+https://app.wildix.com/*
+https://app.wildix.com
+[url] - [code-200] - https://res.cdn.office.net/teams-js/2.47.2/js/MicrosoftTeams.min.js
+https://app.wildix.com/site.webmanifest
+[url] - [code-200] - https://app.wildix.com/app-mode-loader.js
+[url] - [code-200] - https://app.wildix.com/url-get-parameters-persist.js
+
+[url] - [code-200] - https://res.cdn.office.net/teams-js/2.47.2/js/MicrosoftTeams.js
+[url] - [code-200] - https://app.wildix.com/entry.json
+https://app.wildix.com/__branch/
+https://app.wildix.com/image/png
+https://app.wildix.com/font/woff2
+https://app.wildix.com/__closed_beta/
+https://app.wildix.com/__open_beta/

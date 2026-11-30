@@ -1,0 +1,136 @@
+https://flume.zendesk.com/children
+https://flume.zendesk.com/groups
+https://flume.zendesk.com/organizations
+https://flume.zendesk.com/requests
+https://flume.zendesk.com/registration
+https://flume.zendesk.com/plans
+https://flume.zendesk.com/accounts
+https://flume.zendesk.com/account
+https://flume.zendesk.com/proxy
+https://flume.zendesk.com/rules
+https://flume.zendesk.com/tags
+https://flume.zendesk.com/ticket_fields
+https://flume.zendesk.com/reports
+https://flume.zendesk.com/search
+https://flume.zendesk.com/slas
+https://flume.zendesk.com/integrations
+https://flume.zendesk.com/users
+https://flume.zendesk.com/suspended_tickets
+https://flume.zendesk.com/events
+https://flume.zendesk.com/console
+https://flume.zendesk.com/requests/*/satisfaction/
+https://flume.zendesk.com/hc/activity
+https://flume.zendesk.com/hc/change_language/
+https://flume.zendesk.com/hc/communities/public/topics/*?*filter=
+https://flume.zendesk.com/hc/communities/public/questions$
+https://flume.zendesk.com/hc/communities/public/questions?*filter=
+https://flume.zendesk.com/hc/communities/public/questions/unanswered
+https://flume.zendesk.com/hc/*/signin
+https://flume.zendesk.com/hc/requests/
+https://flume.zendesk.com/hc/*/requests/
+https://flume.zendesk.com/hc/*/requests/new
+https://flume.zendesk.com/hc/*/search
+https://flume.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://flume.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://flume.zendesk.com/access/normal
+https://flume.zendesk.com/access/sso_bypass
+https://flume.zendesk.com/access/unauthenticated
+https://flume.zendesk.com/theming
+https://flume.zendesk.com/knowledge
+https://flume.zendesk.com/access/
+https://flume.zendesk.com/auth/
+https://flume.zendesk.com/cdn-cgi/
+https://flume.zendesk.com/tickets
+https://flume.zendesk.com
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Fsuspended_tickets&role=end_user
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Fusers&role=end_user
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Ftickets&role=agent
+https://flume.zendesk.com/agent/admin/ticket_fields
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Forganizations&role=end_user
+https://flume.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fflume.zendesk.com&auth_origin=360005283313%2Cfalse%2Ctrue&brand_id=360005283313&locale=1&return_to=https%3A%2F%2Fflume.zendesk.com%2F&theme=hc
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Frules&role=end_user
+https://zendesk.vitorihealth.com/auth/v3/signin?brand_id=360005283313&return_to=https%3A%2F%2Fflume.zendesk.com%2Ftheming&role=end_user
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Freports&role=agent
+https://zendesk.vitorihealth.com/auth/v3/signin?return_to=https%3A%2F%2Fflume.zendesk.com%2Ftags&role=end_user
+https://flume.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/f0e5a567bd1e9ebfbdf9402689b7dbe89c7e54a2/v2/host-without-iframe.js
+https://flume.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://flume.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://flume.zendesk.com/auth/v3/_next/
+https://flume.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://flume.zendesk.com/_error
+https://flume.zendesk.com/mfa/setup
+https://flume.zendesk.com/mfa/manage
+https://flume.zendesk.com/password/forgot
+https://flume.zendesk.com/error
+https://flume.zendesk.com/static/chunks/
+https://flume.zendesk.com/password/reset
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+https://flume.zendesk.com/mfa/required
+https://flume.zendesk.com/application/json
+https://flume.zendesk.com/password/set
+https://flume.zendesk.com/_app
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://flume.zendesk.com/register
+https://flume.zendesk.com/signin
+https://flume.zendesk.com/mfa
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://flume.zendesk.com/access/token
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://flume.zendesk.com/sso_bypass
+https://flume.zendesk.com/tsv
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://zendesk.vitorihealth.com/auth/v3/password/forgot?brand_id=360005283313&return_to=https%253A%252F%252Fflume.zendesk.com%252Ftickets%253Fbrand_id%253D360005283313&locale=en-us
+https://zendesk.vitorihealth.com/auth/v3/password/forgot?brand_id=360005283313&return_to=https%253A%252F%252Fflume.zendesk.com%252Freports%253Fbrand_id%253D360005283313&locale=en-us
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://flume.zendesk.com/a/i
+[url] - [code-200] - https://zendesk.vitorihealth.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://flume.zendesk.com/
+https://flume.zendesk.com/a/b
+https://flume.zendesk.com/YYYY/MM/DD
+https://flume.zendesk.com/YY/MM/DD
+https://flume.zendesk.com/api
+https://flume.zendesk.com/api/
+https://flume.zendesk.com/:path*
+https://flume.zendesk.com/_not-found
+https://flume.zendesk.com/_global-error
+https://flume.zendesk.com/text/plain
+https://flume.zendesk.com/_next/
+https://flume.zendesk.com/404
+https://flume.zendesk.com/500
+https://flume.zendesk.com/text/css
+https://flume.zendesk.com/index/
+https://flume.zendesk.com/#?
+https://flume.zendesk.com/_next/data/
+https://flume.zendesk.com/_next
+https://flume.zendesk.com/auth/v3/_next/image
+https://flume.zendesk.com/_document
+https://flume.zendesk.com/index
+https://flume.zendesk.com/_next/development/request-insights
+https://flume.zendesk.com/image/webp
+https://flume.zendesk.com/next/router
+https://flume.zendesk.com/text/partytown
+https://flume.zendesk.com/_next/image
+https://flume.zendesk.com/fantasy-land/reduce
+https://flume.zendesk.com/fantasy-land/equals
+https://flume.zendesk.com/i18next/PATH_KEY
+https://flume.zendesk.com/fantasy-land/filter
+https://flume.zendesk.com/public/locales
+https://flume.zendesk.com/fantasy-land/map

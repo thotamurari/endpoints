@@ -1,0 +1,9 @@
+https://go.sbb.ch
+https://go.sbb.ch/site.webmanifest
+[url] - [code-200] - https://go.sbb.ch/js/vendor/capture-button.js
+[url] - [code-200] - https://go.sbb.ch/js/vendor/custom-look-controls.js
+[url] - [code-200] - https://go.sbb.ch/js/vendor/html2canvas.min.js
+[url] - [code-200] - https://aframe.io/releases/1.2.0/aframe.min.js
+
+[url] - [code-200] - https://go.sbb.ch/js/app.js
+[url] - [code-200] - https://aframe.io/releases/1.2.0/aframe.js

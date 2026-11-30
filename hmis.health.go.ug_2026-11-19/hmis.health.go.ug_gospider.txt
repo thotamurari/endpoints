@@ -1,0 +1,25 @@
+https://hmis.health.go.ug/login/
+https://hmis.health.go.ug/login/manifest.json
+[url] - [code-200] - https://hmis.health.go.ug/login/assets/main-Cdde16Q7.js
+
+https://hmis.health.go.ug/login/assets/synchronization/metadataPull
+https://hmis.health.go.ug/login/assets/application/json
+https://hmis.health.go.ug/login/assets/api/fileResources
+https://hmis.health.go.ug/login/assets/text/css
+https://hmis.health.go.ug/login/assets/multipart/form-data
+[url] - [code-200] - https://hmis.health.go.ug/login/
+https://hmis.health.go.ug/login/assets/messageConversations/attachments
+https://hmis.health.go.ug/login/assets/staticContent/logo_banner
+https://hmis.health.go.ug/api/ping
+https://hmis.health.go.ug/login/assets/application/x-www-form-urlencoded
+[url] - [code-200] - https://hmis.health.go.ug/login/assets/app-5xT9c-9H.js
+https://hmis.health.go.ug/login/assets/systemSettings/applicationTitle
+https://hmis.health.go.ug/login/assets/systemSettings/helpPageLink
+https://hmis.health.go.ug/dhis-web-commons-security/logout.action
+https://hmis.health.go.ug/login/assets/messageConversations/feedback
+https://hmis.health.go.ug/login/assets/MM/DD/YYYY
+https://hmis.health.go.ug/login/assets/dataValues/file
+https://hmis.health.go.ug/login/assets/me/dashboard
+https://hmis.health.go.ug/login/assets/text/plain
+[url] - [code-200] - https://hmis.health.go.ug/login/browserconfig.xml
+https://hmis.health.go.ug/login/image/png

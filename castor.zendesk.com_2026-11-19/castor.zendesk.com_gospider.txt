@@ -1,0 +1,73 @@
+https://castor.zendesk.com
+https://castor.zendesk.com/children
+https://castor.zendesk.com/groups
+https://castor.zendesk.com/organizations
+https://castor.zendesk.com/requests
+https://castor.zendesk.com/registration
+https://castor.zendesk.com/plans
+https://castor.zendesk.com/accounts
+https://castor.zendesk.com/account
+https://castor.zendesk.com/proxy
+https://castor.zendesk.com/rules
+https://castor.zendesk.com/tags
+https://castor.zendesk.com/ticket_fields
+https://castor.zendesk.com/reports
+https://castor.zendesk.com/search
+https://castor.zendesk.com/slas
+https://castor.zendesk.com/integrations
+https://castor.zendesk.com/users
+https://castor.zendesk.com/suspended_tickets
+https://castor.zendesk.com/events
+https://castor.zendesk.com/console
+https://castor.zendesk.com/requests/*/satisfaction/
+https://castor.zendesk.com/hc/activity
+https://castor.zendesk.com/hc/change_language/
+https://castor.zendesk.com/hc/communities/public/topics/*?*filter=
+https://castor.zendesk.com/hc/communities/public/questions$
+https://castor.zendesk.com/hc/communities/public/questions?*filter=
+https://castor.zendesk.com/hc/communities/public/questions/unanswered
+https://castor.zendesk.com/hc/*/signin
+https://castor.zendesk.com/hc/requests/
+https://castor.zendesk.com/hc/*/requests/
+https://castor.zendesk.com/hc/*/requests/new
+https://castor.zendesk.com/hc/*/search
+https://castor.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://castor.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://castor.zendesk.com/access/normal
+https://castor.zendesk.com/access/sso_bypass
+https://castor.zendesk.com/access/unauthenticated
+https://castor.zendesk.com/theming
+https://castor.zendesk.com/knowledge
+https://castor.zendesk.com/access/
+https://castor.zendesk.com/auth/
+https://castor.zendesk.com/cdn-cgi/
+https://castor.zendesk.com/tickets
+https://castor.zendesk.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/101c04b6-b2b2-49ad-9a7b-9fffdc4958d8/saml2?RelayState=https%3A%2F%2Fcastor.zendesk.com%2Ftickets&brand_id=26127057381661&SAMLRequest=fZFNT8JAEIbv%2ForN3rftliK4oSUNxIQEjQH14G3cDqFxP3Bni%2BivN1RJ8IDX%0AmXnyzLwzmR6sYXsM1HpXcplkfFpdTQis2am6i1u3wvcOKbKDNY5U3yh5F5zy%0AQC0pBxZJRa3W9d1S5UmmdsFHr73hZ8j%2FBBBhiK13nC3mJT8CQWQFwHg82AhZ%0ANCCKgR4L0AACRq8DwAK0RsnZgqjDhaMILpY8z%2FJrIaWQN4%2FZUA2lkqMXzp5P%0A1%2BVJxll9ks28o85iWGPYtxqfVsuSb2PckUpTDRR9SL7QNUhvifY2PQqJ0uNy%0AvOoDUr08VJehSXo%2B95vqPVhczB%2B8afUnq43xH7OAELHkMXTI2a0PFuLlxGQi%0A%2B0rbiE0%2FqtBCa%2BqmCUjE0%2BrH%2Bvd91dU3%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://castor.zendesk.com/hc/favicon
+https://helpdesk.castoredc.com/auth/v3/signin?return_to=https%3A%2F%2Fcastor.zendesk.com%2Fusers&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://helpdesk.castoredc.com/auth/v3/signin?brand_id=26127057381661&return_to=https%3A%2F%2Fcastor.zendesk.com%2Ftheming&role=end_user
+https://helpdesk.castoredc.com/auth/v3/signin?return_to=https%3A%2F%2Fcastor.zendesk.com%2Forganizations&role=end_user
+https://castor.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://login.microsoftonline.com/101c04b6-b2b2-49ad-9a7b-9fffdc4958d8/saml2?RelayState=https%3A%2F%2Fcastor.zendesk.com%2Freports&brand_id=26127057381661&SAMLRequest=fZFLT8MwEITv%2FRWW707iKOnDSlJFrZAiFYRa4MDNdbZqhB%2FF65TCr0cNVCqH%0Act2dT7M7U8xPRpMjeOycLSmPEjqvRgVKow%2Bi7sPeruG9BwzkZLRFMSxK2nsr%0AnMQOhZUGUAQlNvX9SqRRIg7eBaecplfI%2F4REBB86ZylpliU9A56pdMrb8U6x%0ANkvHLJOKs22eZ2y65XK2a7cTngElDWIPjcUgbShpmqRjxjnjs6ckFzkXfPJK%0AycvluzRKKKkvZgtnsTfgN%2BCPnYLn9aqk%2BxAOKOJYSQzOR19gW8C3SDkTS6UA%0AMT4fR6shIDGY%2B%2Bo2VMTXut9UH6SBZvnodKc%2BSa21%2B1h4kAFKGnwPlNw5b2S4%0AnRiP%2BDDpWrYbpAKM7HTdth4QaVz9uP6trxp9Aw%3D%3D%0A
+https://helpdesk.castoredc.com/auth/v3/signin?return_to=https%3A%2F%2Fcastor.zendesk.com%2Ftags&role=end_user
+https://helpdesk.castoredc.com/auth/v3/signin?return_to=https%3A%2F%2Fcastor.zendesk.com%2Fsuspended_tickets&role=end_user
+https://helpdesk.castoredc.com/auth/v3/signin?return_to=https%3A%2F%2Fcastor.zendesk.com%2Frules&role=end_user
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://login.microsoftonline.com/101c04b6-b2b2-49ad-9a7b-9fffdc4958d8/saml2?RelayState=https%3A%2F%2Fcastor.zendesk.com&brand_id=26127057381661&SAMLRequest=fZFPT8JAEMXvfIrN3rfdrRTohpY0EBMSNAbUg7dlO4TG%2FYM7W0Q%2FvaFqgge8%0Azrxf3sx709nJGnKEgK13JRUJp7NqMEVlzUHWXdy7Nbx1gJGcrHEo%2B0VJu%2BCk%0AV9iidMoCyqjlpr5bySzh8hB89NobeoH8TyhECLH1jpLloqRnIDCeg%2BK7RjEx%0A4cCG%2BVazAnYjNm6G4xsYbseTYkTJErGDpcOoXCxpxrMRE4KJ4pHnMhcyK14o%0Aef79Lks4JfWv2dw77CyEDYRjq%2BFpvSrpPsYDyjTVCqMPySe4BvA10d6mSmtA%0ATM%2FH0aoPSPbmoboOTdNL3U%2Bq98rCcvHgTas%2FSG2Mf58HUBFKGkMHlNz6YFW8%0AnphIRD9pG7brpRKsak3dNAEQaVp9u%2F6trxp8AQ%3D%3D%0A
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://helpdesk.castoredc.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://login.microsoftonline.com/101c04b6-b2b2-49ad-9a7b-9fffdc4958d8/saml2?RelayState=https%3A%2F%2Fcastor.zendesk.com&brand_id=26127057381661&SAMLRequest=fZFLT8MwEITv%2FRWW787DSdrGalJFrZAiFYRa4MDNchY1wo%2FidUrh16MGkMqh%0AXHfn0%2BzOLJYno8kRPPbOVjSNErqsJwuURh9EM4S93cLbABjIyWiLYlxUdPBW%0AOIk9CisNoAhK7JrbjeBRIg7eBaecphfI%2F4REBB96Zylp1xU9A56pIuv4bFoy%0AJWdTlmfzks35lDNe5pks86wou5ySFnGA1mKQNlSUJ3zK0pSl5UNSiCIVWfJM%0AydPvdzxKKGl%2BzVbO4mDA78AfewWP201F9yEcUMSxkhicjz7BdoCvkXImlkoB%0AYnw%2BjtZjQGI09%2FV1aBFf6n5SvZMG2vW90736II3W7n3lQQaoaPADUHLjvJHh%0AemJplI6TvmMvo1SAkb1uus4DIo3rb9e%2F9dWTLw%3D%3D%0A

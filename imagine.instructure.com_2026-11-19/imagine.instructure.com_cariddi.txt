@@ -1,0 +1,9 @@
+https://imagine.instructure.com/robots.txt
+https://imagine.instructure.com/sitemap.xml
+https://imagine.instructure.com/
+https://imagine.instructure.com/web-app-manifest/manifest.json
+[ AWS S3 Bucket ] instructure-uploads.s3.amazonaws.com in https://imagine.instructure.com/login/canvas
+[ txt ] https://imagine.instructure.com/robots.txt matched!
+[ json ] https://imagine.instructure.com/web-app-manifest/manifest.json matched!
+[ Email address ] 355a1d96717e4038ac25aa852fa79a8f@relay-iad.sentry.insops.net in https://imagine.instructure.com/login/canvas
+[ Email address ] canvas-lms@20261118.350 in https://imagine.instructure.com/login/canvas

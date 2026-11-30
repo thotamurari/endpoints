@@ -1,0 +1,32 @@
+https://forum.storj.io/
+https://forum.storj.io/admin/
+https://forum.storj.io/auth/
+https://forum.storj.io/assets/js/browser-update*.js
+https://forum.storj.io/email/
+https://forum.storj.io/session
+https://forum.storj.io/user-api-key
+https://forum.storj.io/*?api_key*
+https://forum.storj.io/*?*api_key*
+https://forum.storj.io/badges
+https://forum.storj.io/my
+https://forum.storj.io/search
+https://forum.storj.io/tag/*/l
+https://forum.storj.io/g
+https://forum.storj.io/t/*/*.rss
+https://forum.storj.io/c/*.rss
+https://forum.storj.io
+https://forum.storj.io/opensearch.xml
+https://forum.storj.io/latest.md
+https://forum.storj.io/manifest.webmanifest
+[url] - [code-200] - https://storj-s3.bcdn.literatehosting.net/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://storj.bcdn.literatehosting.com/extra-locales/32eb00c8fd59642833038aa2261a93e28e872ce0/en/overrides.js?__ws=forum.storj.io
+[url] - [code-200] - https://storj-s3.bcdn.literatehosting.net/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://storj-s3.bcdn.literatehosting.net/assets/js/browser-detect-47cf9e6d.js
+
+[url] - [code-200] - https://storj.bcdn.literatehosting.com/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=forum.storj.io
+https://storj.bcdn.literatehosting.com/theme-javascripts/b8ba8a4d9a0777ff5e8af5017e6fd5212a75b0ca.js?__ws=forum.storj.io
+[url] - [code-200] - https://storj.bcdn.literatehosting.com/extra-locales/67ae00b70963bc0a240334aeca88908688d0dc92/en/main.js
+https://forum.storj.io/faq
+[url] - [code-200] - https://storj-s3.bcdn.literatehosting.net/assets/js/discourse-cke9s9z9.digested.js
+https://forum.storj.io/u/
+https://forum.storj.io/u

@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?response_type=code&client_id=3ba36373-2645-48ac-8617-7fed22f25570&redirect_uri=https%3A%2F%2Fairefinery-mc.accenture.com%2Fapi%2Fauth%2Fcallback%2Fentra&scope=openid+email+profile+offline_access+https%3A%2F%2Fgraph.microsoft.com%2F.default&code_challenge=AjtUJj1V8-N8_QtlYGE_KlSbyxgEkORbjKpIMOmb8Vo&code_challenge_method=S256
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

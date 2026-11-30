@@ -1,0 +1,70 @@
+https://support.particle.io/children
+https://support.particle.io/groups
+https://support.particle.io/organizations
+https://support.particle.io/requests
+https://support.particle.io/registration
+https://support.particle.io/plans
+https://support.particle.io/accounts
+https://support.particle.io/account
+https://support.particle.io/proxy
+https://support.particle.io/rules
+https://support.particle.io/tags
+https://support.particle.io/ticket_fields
+https://support.particle.io/reports
+https://support.particle.io/search
+https://support.particle.io/slas
+https://support.particle.io/integrations
+https://support.particle.io/users
+https://support.particle.io/suspended_tickets
+https://support.particle.io/events
+https://support.particle.io/console
+https://support.particle.io/requests/*/satisfaction/
+https://support.particle.io/hc/activity
+https://support.particle.io/hc/change_language/
+https://support.particle.io/hc/communities/public/topics/*?*filter=
+https://support.particle.io/hc/communities/public/questions$
+https://support.particle.io/hc/communities/public/questions?*filter=
+https://support.particle.io/hc/communities/public/questions/unanswered
+https://support.particle.io/hc/*/signin
+https://support.particle.io/hc/requests/
+https://support.particle.io/hc/*/requests/
+https://support.particle.io/hc/*/requests/new
+https://support.particle.io/hc/*/search
+https://support.particle.io/api/v2/help_center/*/articles/*/stats/view
+https://support.particle.io/api/v2/help_center/community/posts/*/stats/view
+https://support.particle.io/access/normal
+https://support.particle.io/access/sso_bypass
+https://support.particle.io/access/unauthenticated
+https://support.particle.io/theming
+https://support.particle.io/knowledge
+https://support.particle.io/access/
+https://support.particle.io/auth/
+https://support.particle.io/cdn-cgi/
+https://support.particle.io/tickets
+https://support.particle.io
+https://support.particle.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.particle.io%2Frules&role=end_user
+https://support.particle.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.particle.io%2Fsuspended_tickets&role=end_user
+https://support.particle.io/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fparticle.zendesk.com&auth_origin=964%2Ctrue%2Ctrue&brand_id=964&locale=1&return_to=https%3A%2F%2Fsupport.particle.io%2F&theme=hc
+https://support.particle.io/agent/admin/ticket_fields
+https://particle.okta.com/app/zendesk/exkjtgtd3bmmHfFIe4x6/sso/saml?RelayState=https%3A%2F%2Fsupport.particle.io%2Ftickets&brand_id=964&SAMLRequest=fZFLT8MwEITv%2FRWW73k5pDRWkypqhRSpINQCB26us6gWfgSvUwq%2FHjWAVCTg%0Aujuj2f1mvjgaTQ7gUTlb0SxO6aKezFEY3fNmCHu7gZcBMJCj0Rb5uKjo4C13%0AAhVyKwwgD5Jvm%2Bs1Z3HKe%2B%2BCk07TM8v%2FDoEIPihnKWlXFT0ZfNRdpnleAIsY%0AK7PoIu%2BKaFZIFomyLHa7VALMZpS0iAO0FoOwoaIsZdMoy6KsvMtKnjOeTh8p%0Aefj%2BjsUpJc132NJZHAz4LfiDknC%2FWVd0H0KPPEl64YOSGuJ3sB3gcyydSYSU%0AgJiczqP1iIiP8b7%2BTT5PzhVfRG%2BEgXZ167SSb6TR2r0uPYgAFQ1%2BAEqunDci%0A%2FE0ri7NxorroaZRyMELppus8INKk%2Fkz9WV09%2BQA%3D%0A
+https://support.particle.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.particle.io%2Ftags&role=end_user
+https://support.particle.io/hc
+https://support.particle.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.particle.io%2Forganizations&role=end_user
+https://support.particle.io/auth/v3/signin?role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.particle.io/auth/v3/signin?return_to=https%3A%2F%2Fsupport.particle.io%2Fusers&role=end_user
+https://support.particle.io/hc/favicon
+https://particle.okta.com/app/zendesk/exkjtgtd3bmmHfFIe4x6/sso/saml?RelayState=https%3A%2F%2Fsupport.particle.io%2Freports&brand_id=964&SAMLRequest=fZFbS8NAEIXf%2ByuWfc9l0zY1S5MSWoRAFWnVB9%2BWzYQu7iXubGr110ujBQX1%0AdeYczsx3lquT0eQIHpWzJWVxSlfVZInC6J7XQzjYHbwMgIGcjLbIx0VJB2%2B5%0AE6iQW2EAeZB8X99seRanvPcuOOk0%2FWb53yEQwQflLCXNpqRng49mQsKiK9Jo%0ALnMWzbo0j4rF%2FCpapPm0mxY5A1ZQ0iAO0FgMwoaSZmmWR4xFrLhnBZ9mPF08%0AUfJ4%2BS6LU0rqS9jaWRwM%2BD34o5LwsNuW9BBCjzxJeuGDkhrid7At4HMsnUmE%0AlICYnM%2Bj1YiIj%2FG%2B%2Bk2%2BTL4rvojeCgPN5s5pJd9IrbV7XXsQAUoa%2FACUXDtv%0ARPibFovZOFFt1I1SDkYoXbetB0SaVJ%2BpP6urJh8%3D%0A
+https://support.particle.io/auth/v3/signin?brand_id=964&return_to=https%3A%2F%2Fsupport.particle.io%2Ftheming&role=end_user
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.particle.io/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js

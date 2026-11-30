@@ -1,0 +1,9 @@
+https://app.growthloop.com
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://cdn.auth0.com/js/auth0/9.28/auth0.min.js
+[url] - [code-200] - https://cdn.auth0.com/js/auth0/9.28/auth0.js
+[url] - [code-200] - https://assets.growthloop.com/production/assets/application-1a903f16619a5cd076268bbdd9a2a74d33552405224de2b0fea015260a4013cc.js
+[url] - [code-200] - https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://cdn.auth0.com/js/lock/13.0.0/lock.min.js
+[url] - [code-200] - https://cdn.auth0.com/js/lock/13.0.0/lock.js
+[url] - [code-200] - https://assets.growthloop.com/js/vortex/dist/v2.585692224a2ce57e.bundle.js

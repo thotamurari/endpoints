@@ -1,0 +1,43 @@
+https://help.zebpay.com/
+https://help.zebpay.com/support/search
+https://help.zebpay.com/support/tickets/
+https://help.zebpay.com/support/login
+https://help.zebpay.com/support/login-verification
+https://help.zebpay.com/login/normal/
+https://help.zebpay.com/helpdesk/attachments
+https://help.zebpay.com/helpdesk/
+https://help.zebpay.com/public/tickets/
+https://help.zebpay.com/*/hit$
+https://help.zebpay.com/support/home
+[aws-s3] - //s3.amazonaws.com/cdn.freshdesk.com
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/integrations.js
+
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/locales/en.js
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/bottom.js
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/nonce.js
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/head.js
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/marketplace.js
+https://help.zebpay.com/support/search/solutions
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/scripts/search.js
+https://help.zebpay.com/sso/facebook
+https://help.zebpay.com/support/solutions
+https://zebpayhelp.myfreshworks.com/login?client_id=451979510707337272&redirect_uri=https%3A%2F%2Fzebpayhelp.freshdesk.com%2Ffreshid%2Fauthorize_callback%3Fhd%3Dhttps%3A%2F%2Fhelp.zebpay.com
+https://help.zebpay.com/support/solutions/44000422023
+https://help.zebpay.com/support/solutions/articles/44001868168-signing-up-with-us-let-s-go-through-the-kyc-journey-together-
+https://help.zebpay.com/support/solutions/articles/44000886049-how-to-send-crypto-to-another-address-
+https://help.zebpay.com/support/tickets/new
+https://help.zebpay.com/support/solutions/articles/44000886927-contact-us-we-re-always-here-for-you-
+[url] - [code-200] - https://static.freshdev.io/js/common-0.6.0.min.js
+[url] - [code-200] - https://assets9.freshdesk.com/assets/cdn/plugins/fileupload-a1ea82dfab229bbf4d03018dc67319fe152bfb7eb65559dd6ce8d0af44e33fc5.js
+https://help.zebpay.com/support/search/solutions?term=
+https://help.zebpay.com/support/solutions/articles/44001954616-how-to-add-inr-funds-to-your-zebpay-wallet-
+[url] - [code-200] - https://assets7.freshdesk.com/assets/cdn/helpkit_theme_postmessage-37d2abdd0fc2abb6d4b27c44e92aeeb0746c919bb960d516cc08a1036252a597.js
+[url] - [code-200] - https://assets10.freshdesk.com/assets/cdn/livechat_helper-328f4cc4ea9287e94ef54de511b1779e578321b7ac40a4446aaba686d3c0823d.js
+[url] - [code-200] - https://assets1.freshdesk.com/assets/cdn/i18n/en-12a32aa34c315fb0fc9e31edbf7cc2237f4884f93a5e31ada4ef12012a16e4e1.js
+[url] - [code-200] - https://assets6.freshdesk.com/assets/cdn/lang/en-4a75f878b88f0e355c2d9c4c8856e16e0e8e74807c9787aaba7ef13f18c8d691.js
+[url] - [code-200] - https://help.zebpay.com/assets/cdn/portal/vendor.js
+[url] - [code-200] - https://assets3.freshdesk.com/assets/cdn/pattern-e0d4d7e608b32bb04c4e7a6a0631d86c2687f1486f6a69a025aa80668a96bb5d.js
+[url] - [code-200] - https://assets5.freshdesk.com/assets/cdn/defaults-20f2d53c5d13395a70b9d27a1a67c806df009f52771039d540271e05e519be5e.js
+[url] - [code-200] - https://assets4.freshdesk.com/assets/cdn/workspace-1cc643c71e99d1a40f2f8c48d58ac5a6edeed19bcef112504957d6259d023c17.js
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S2116266065%3A1795095616196585&access_type=online&client_id=367378856688.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Flogin.freshdesk.com%2Fauth%2Fgoogle_login%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=portal_domain%253Dhelp.zebpay.com%2526identifier%253DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkb21haW4iOiJoZWxwLnplYnBheS5jb20iLCJpYXQiOjE3OTUwOTU2MTM4NzJ9.vue9RdSGzBJsncWtoYkMz25ozVTQia0d2kYSdL-7Zoo%2526at%253DVTAwbnU5c0VWcjM1bnI2ckFkdWlxM3o2a0lldWpPa25GTnI1QWZobVdmbz0%3D%0A%2526referer_path%253D%2Flogin%2Fnormal%2F&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAP4_tYJGemUpst6hRa3N0MIzTJnahGGT0A-o2nE4lxgTa2FQufoz8UHKTS1pH8-zpIunVeBdWD-A34UJ0HDsrvKtTAL1N7zZQnC-ruFhQQRr4315LYz-oF-dI5NapeH509jS_iD_H_Rk8QE-OxWP2QgsKVoBFyKW-JsW1ZTjbJWscu1RYu7QAx736XRbV2ytVMdErLvC18FT9S5Jn9ZqiVTjB2CKPLquHlwKpCevDsdKjUuPSesR4e0Bksxk5-joVP8uLeIKPFvfpQGmGJXxj8E75wp_AMOwQT632Xjutv2cUuyYtQeDzxXI9zhdDTGMlGs5Sj65X__gJ2t2FrWVWv3DXCfypknmNpu7GAamF2YpDBWr50pmX0ottO_w_J9ZVqlpMkBygOHLlepbVi90-b9YZS1vdDqDduyTkLw8Q-Vxx0FyEU%26flowName%3DGeneralOAuthFlow%26as%3DS2116266065%253A1795095616196585%26client_id%3D367378856688.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Flogin.freshdesk.com&rart=ANgoxceuQstHjhVPOHcW_99CErqfugKov5D4L-5JZ-jZStK9r1ICRIRs4U-0xWjgzrF-ZDGWOPtPS5S_3NsS9OsyA04AriV_624HYwdQmNBZmwPkOqdNj-g
+https://help.zebpay.com/support/search?term=

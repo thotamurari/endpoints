@@ -1,0 +1,8 @@
+https://httpbin.konghq.com
+https://httpbin.konghq.com/deny
+https://httpbin.konghq.com/forms/post
+[url] - [code-200] - https://httpbin.konghq.com/flasgger_static/lib/jquery.min.js
+[url] - [code-200] - https://httpbin.konghq.com/flasgger_static/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://httpbin.konghq.com/flasgger_static/swagger-ui-bundle.js
+
+https://httpbin.konghq.com/

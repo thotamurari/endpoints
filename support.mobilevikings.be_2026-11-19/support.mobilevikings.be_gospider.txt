@@ -1,0 +1,59 @@
+https://support.mobilevikings.be/children
+https://support.mobilevikings.be/groups
+https://support.mobilevikings.be/organizations
+https://support.mobilevikings.be/requests
+https://support.mobilevikings.be/registration
+https://support.mobilevikings.be/plans
+https://support.mobilevikings.be/accounts
+https://support.mobilevikings.be/account
+https://support.mobilevikings.be/proxy
+https://support.mobilevikings.be/rules
+https://support.mobilevikings.be/tags
+https://support.mobilevikings.be/ticket_fields
+https://support.mobilevikings.be/reports
+https://support.mobilevikings.be/search
+https://support.mobilevikings.be/slas
+https://support.mobilevikings.be/integrations
+https://support.mobilevikings.be/users
+https://support.mobilevikings.be/suspended_tickets
+https://support.mobilevikings.be/events
+https://support.mobilevikings.be/console
+https://support.mobilevikings.be/requests/*/satisfaction/
+https://support.mobilevikings.be/hc/activity
+https://support.mobilevikings.be/hc/change_language/
+https://support.mobilevikings.be/hc/communities/public/topics/*?*filter=
+https://support.mobilevikings.be/hc/communities/public/questions$
+https://support.mobilevikings.be/hc/communities/public/questions?*filter=
+https://support.mobilevikings.be/hc/communities/public/questions/unanswered
+https://support.mobilevikings.be/hc/*/signin
+https://support.mobilevikings.be/hc/requests/
+https://support.mobilevikings.be/hc/*/requests/
+https://support.mobilevikings.be/hc/*/requests/new
+https://support.mobilevikings.be/hc/*/search
+https://support.mobilevikings.be/api/v2/help_center/*/articles/*/stats/view
+https://support.mobilevikings.be/api/v2/help_center/community/posts/*/stats/view
+https://support.mobilevikings.be/access/normal
+https://support.mobilevikings.be/access/sso_bypass
+https://support.mobilevikings.be/access/unauthenticated
+https://support.mobilevikings.be/theming
+https://support.mobilevikings.be/knowledge
+https://support.mobilevikings.be/access/
+https://support.mobilevikings.be/auth/
+https://support.mobilevikings.be/cdn-cgi/
+https://support.mobilevikings.be/tickets
+https://support.mobilevikings.be
+https://support.mobilevikings.be/auth/v3/signin?return_to=https%3A%2F%2Fsupport.mobilevikings.be%2Freports&role=agent
+https://support.mobilevikings.be/agent/admin/ticket_fields
+https://support.mobilevikings.be/auth/v3/signin?return_to=https%3A%2F%2Fsupport.mobilevikings.be%2Ftickets&role=agent
+https://support.mobilevikings.be/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fmobilevikingsbe.zendesk.com&auth_origin=66652%2Ctrue%2Ctrue&brand_id=66652&locale=1&return_to=https%3A%2F%2Fsupport.mobilevikings.be%2F&theme=hc
+https://support.mobilevikings.be/hc/favicon
+https://support.mobilevikings.be/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.mobilevikings.be/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://support.mobilevikings.be/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.mobilevikings.be/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.mobilevikings.be/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.mobilevikings.be/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js

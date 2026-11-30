@@ -1,0 +1,10 @@
+https://bills.parliament.nz
+[url] - [code-200] - https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js
+[url] - [code-200] - https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js
+[url] - [code-200] - https://staticcdn.co.nz/embed/embed.js
+[url] - [code-200] - https://bills.parliament.nz/_framework/blazor.web.js
+https://bills.parliament.nz/
+[url] - [code-200] - https://bills.parliament.nz/Scripts/scriptLoader.js
+
+https://bills.parliament.nz/site.webmanifest
+[url] - [code-200] - https://www.google.com/recaptcha/api.js

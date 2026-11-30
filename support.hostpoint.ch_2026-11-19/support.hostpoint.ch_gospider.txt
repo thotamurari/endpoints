@@ -1,0 +1,115 @@
+https://support.hostpoint.ch/joomla/administrator/
+https://support.hostpoint.ch/*.js*
+https://support.hostpoint.ch/*.css*
+https://support.hostpoint.ch/*.png*
+https://support.hostpoint.ch/*.jpg*
+https://support.hostpoint.ch/*.gif*
+https://support.hostpoint.ch/administrator/
+https://support.hostpoint.ch/bin/
+https://support.hostpoint.ch/cache/
+https://support.hostpoint.ch/cli/
+https://support.hostpoint.ch/includes/
+https://support.hostpoint.ch/installation/
+https://support.hostpoint.ch/language/
+https://support.hostpoint.ch/layouts/
+https://support.hostpoint.ch/libraries/
+https://support.hostpoint.ch/logs/
+https://support.hostpoint.ch/tmp/
+https://support.hostpoint.ch/de/
+https://support.hostpoint.ch/fr/
+https://support.hostpoint.ch/de/technisches
+[url] - [code-200] - https://ctlive.voice.hostpoint.ch/livechat/default/lib/livechatsdk.js
+https://support.hostpoint.ch/en/
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/tab.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/toast.js?5.3.8
+https://support.hostpoint.ch/it/
+[url] - [code-200] - https://support.hostpoint.ch/media/com_finder/js/finder.js?755761
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/modal.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/com_finder/js/finder.min.js?755761
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/wow.min.js
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/offcanvas.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/popover.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/modal.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/collapse.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/scrollspy.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/mod_menu/js/menu.js?234b7e
+[url] - [code-200] - https://support.hostpoint.ch/media/legacy/js/jquery-noconflict.js?504da4
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/jquery.easing.min.js
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/button.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/status-widget.js
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/main.js
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/offcanvas.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/system/js/core.js?a3d8f8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/popover.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/toc.js
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/jquery.sticky.js
+[url] - [code-200] - https://support.hostpoint.ch/media/system/js/core.min.js?a3d8f8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/dropdown.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/dropdown.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/bootstrap.min.js
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/alert.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/carousel.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/frontend-edit.js
+[url] - [code-200] - https://support.hostpoint.ch/media/legacy/js/jquery-noconflict.min.js?504da4
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/custom.js
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/alert.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/scrollspy.js?5.3.8
+https://support.hostpoint.ch/de/kontakt
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/jquery/js/jquery.min.js?3.7.1
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/carousel.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/tab.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/collapse.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/jquery/js/jquery.js?3.7.1
+https://support.hostpoint.ch/de/produkte
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/button.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/retina.js
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/toast.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/templates/etporen/js/prism.js
+https://support.hostpoint.ch/de/administratives
+
+[url] - [code-200] - https://support.hostpoint.ch/media/mod_menu/js/menu.min.js?234b7e
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/dom.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/dom.min.js?5.3.8
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/popper.js?5.3.8
+https://support.hostpoint.ch/application/x-www-form-urlencoded
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/bootstrap/js/popper.min.js?5.3.8
+https://support.hostpoint.ch/media/system/js/application/x-www-form-urlencoded
+https://support.hostpoint.ch/templates/etporen/js/text/html
+https://support.hostpoint.ch/media/system/js/text/html
+https://support.hostpoint.ch/text/html
+https://support.hostpoint.ch/index.php?option=com_example&view=example
+https://support.hostpoint.ch/media/system/js/index.php
+https://support.hostpoint.ch/media/system/js/index.php?option=com_example&view=example
+https://support.hostpoint.ch/fr/technique
+https://support.hostpoint.ch/fr/produits
+https://support.hostpoint.ch/fr/contacter-l-assistance
+[url] - [code-200] - https://support.hostpoint.ch/media/mod_menu/js/menu.js?751fe5
+https://support.hostpoint.ch/fr/administration
+[url] - [code-200] - https://support.hostpoint.ch/media/mod_menu/js/menu.min.js?751fe5
+https://support.hostpoint.ch/it/tecnico
+https://support.hostpoint.ch/de/technisches/dns
+https://support.hostpoint.ch/en/technical
+https://support.hostpoint.ch/de/technisches/remote-support
+https://support.hostpoint.ch/en/products
+https://support.hostpoint.ch/de/technisches/news
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7
+https://support.hostpoint.ch/it/prodotti
+https://support.hostpoint.ch/de/technisches/analytics
+https://support.hostpoint.ch/media/vendor/bootstrap/js/text/html
+[url] - [code-200] - https://support.hostpoint.ch/media/mod_menu/js/menu.min.js?e37a6d
+[url] - [code-200] - https://support.hostpoint.ch/media/mod_menu/js/menu.js?e37a6d
+https://support.hostpoint.ch/it/amministrativo
+https://support.hostpoint.ch/de/technisches/abuse
+https://support.hostpoint.ch/de/technisches/control-panel
+https://support.hostpoint.ch/de/technisches/e-mail
+https://support.hostpoint.ch/en/administrative
+[url] - [code-200] - https://support.hostpoint.ch/media/vendor/awesomplete/js/awesomplete.js?1.1.7
+https://support.hostpoint.ch/it/contatta-l-assistenza
+https://support.hostpoint.ch/en/contact-support
+https://support.hostpoint.ch/de/technisches/cms
+https://support.hostpoint.ch/de/administratives/schweizer-dsg
+https://support.hostpoint.ch/de/administratives/dsgvo
+https://support.hostpoint.ch/de/administratives/buchhaltung
+https://support.hostpoint.ch/de/administratives/hostpoint-id
+https://support.hostpoint.ch/de/produkte/sicherheit
+https://support.hostpoint.ch/de/produkte/news

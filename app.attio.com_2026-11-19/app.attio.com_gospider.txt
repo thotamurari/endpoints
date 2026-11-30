@@ -1,0 +1,42 @@
+https://app.attio.com
+[url] - [code-200] - https://app.attio.com/web-assets/lib-motion.bundle.a47e4fef3dbf632b.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-video.bundle.2c7b1cb02e180fe6.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-datadog.bundle.7b2fafa6c21239db.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-sentry.bundle.e4dad15f78cecbd8.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-floating.bundle.28b02dccb16aec7d.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-dnd-kit.bundle.94a34add69daf9c7.js
+[url] - [code-200] - https://app.attio.com/web-assets/runtime.bundle.493af27d9dc974cc.js
+[url] - [code-200] - https://app.attio.com/web-assets/main-rich-text.bundle.ddb9e39e40047e2e.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-rive.bundle.5b62375079f92d00.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-yjs.bundle.d419a342d824596c.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-otel.bundle.9cd44cdbeac293d5.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-lexical.bundle.cda344f7834784d2.js
+[url] - [code-200] - https://app.attio.com/web-assets/main-web-containers.bundle.2da16cb2757c30ae.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-react-aria.bundle.f04b3599e27ea52a.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-radix.bundle.0f57e1bb9589cdc2.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-react.bundle.b1e5f286138a2b2b.js
+[url] - [code-200] - https://app.attio.com/web-assets/main-picasso.bundle.3033949a331b9bf8.js
+[url] - [code-200] - https://app.attio.com/web-assets/lib-pdf.bundle.b409387a313e419d.js
+[url] - [code-200] - https://app.attio.com/web-assets/main-attio-nexus.bundle.34f1d246f31d353d.js
+[url] - [code-200] - https://app.attio.com/web-assets/main-attio-web.bundle.60e4d75441a0dc97.js
+[url] - [code-200] - https://app.attio.com/web-assets/main-web-features.bundle.9679ca820343d1d2.js
+
+[url] - [code-200] - https://app.attio.com/web-assets/lib-vendors.bundle.d3dc98e5750d6ba7.js
+https://app.attio.com/text/css
+[url] - [code-200] - https://app.attio.com/web-assets/main.bundle.2f6c7c3bc3732093.js
+https://app.attio.com/v1/traces
+https://app.attio.com/v1/metrics
+https://app.attio.com/text/javascript
+https://app.attio.com/dev/
+https://app.attio.com/home/web_user
+https://app.attio.com/application/json
+https://app.attio.com/dev/tty
+[url] - [code-200] - https://app.attio.com/event.json
+https://app.attio.com/dev/tty1
+https://app.attio.com/tmp
+https://app.attio.com/text/plain
+https://app.attio.com/this.program
+https://app.attio.com/dev
+https://app.attio.com/proc/self
+https://app.attio.com/rive_fallback.wasm
+https://app.attio.com/TLS/SSL

@@ -1,0 +1,10 @@
+https://api-test.yourepo.com/
+https://api-test.yourepo.com/.well-known/
+https://api-test.yourepo.com/Release
+https://api-test.yourepo.com/cgi-bin
+https://api-test.yourepo.com/payment_endpoint
+https://api-test.yourepo.com/*.inc$
+https://api-test.yourepo.com/*.cgi
+https://api-test.yourepo.com/*.bz2$
+https://api-test.yourepo.com/*.deb$
+https://api-test.yourepo.com

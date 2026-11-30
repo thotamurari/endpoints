@@ -1,0 +1,14 @@
+https://jobs.infstones.com
+[url] - [code-200] - https://jobs.infstones.com/assets/index-Lle9-LGr.js
+
+https://jobs.infstones.com/assets/application/json
+https://jobs.infstones.com/feedback/:applicationId/:stageId
+https://jobs.infstones.com/application/json
+https://jobs.infstones.com/careers
+https://jobs.infstones.com/api/careers/apply
+https://jobs.infstones.com/multipart/form-data
+https://jobs.infstones.com/assets/application/x-www-form-urlencoded
+https://jobs.infstones.com/exam/:token
+https://jobs.infstones.com/api/careers/jobs
+https://jobs.infstones.com/application/x-www-form-urlencoded
+https://jobs.infstones.com/assets/multipart/form-data

@@ -1,0 +1,25 @@
+https://ads-stg.samsungapps.com
+[url] - [code-200] - https://ads-stg.samsungapps.com/bundle.js
+
+https://ads-stg.samsungapps.com/api/v1/adunits
+https://ads-stg.samsungapps.com/api/v1/reportfilters/adunits
+https://ads-stg.samsungapps.com/reports
+https://ads-stg.samsungapps.com/api/v1/reportfilters/adapps
+https://ads-stg.samsungapps.com/api/v1/adunits/:id
+https://ads-stg.samsungapps.com/apps
+https://ads-stg.samsungapps.com/multipart/form-data
+https://ads-stg.samsungapps.com/policy/adstnc
+https://ads-stg.samsungapps.com/#?
+https://ads-stg.samsungapps.com/login/:authToken
+https://ads-stg.samsungapps.com/api/v1/reports
+https://ads-stg.samsungapps.com/api/v1/adapps
+https://ads-stg.samsungapps.com/apps/:packageName/adunits
+https://ads-stg.samsungapps.com/text/plain
+https://ads-stg.samsungapps.com/api/v1/login
+https://ads-stg.samsungapps.com/api/v1/apps
+https://ads-stg.samsungapps.com/application/x-www-form-urlencoded
+https://ads-stg.samsungapps.com/policy/adspolicy
+https://ads-stg.samsungapps.com/api/v1/user
+https://ads-stg.samsungapps.com/application/json
+https://ads-stg.samsungapps.com/api/v1/adapps/:packageName
+https://ads-stg.samsungapps.com/apps/:packageName

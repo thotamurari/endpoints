@@ -1,0 +1,38 @@
+https://api.pics.io/docs/
+[url] - [code-200] - https://api.pics.io/docs/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://api.pics.io/docs/initPages.js
+
+[url] - [code-200] - https://api.pics.io/docs/swagger-ui-init.js
+[url] - [code-200] - https://api.pics.io/docs/swagger-ui-bundle.js
+[url] - [code-200] - https://api.pics.io/docs/swagger.json
+https://api.pics.io/docs/application/json
+https://api.pics.io/docs/text/csv
+https://api.pics.io/images/search
+[url] - [code-200] - https://api.pics.io/docs/application/initPages.js
+[url] - [code-200] - https://api.pics.io/docs/application/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://api.pics.io/docs/application/swagger-ui-init.js
+https://api.pics.io/docs/multipart/form-data
+[url] - [code-200] - https://api.pics.io/docs/application/swagger-ui-bundle.js
+[url] - [code-200] - https://api.pics.io/docs/text/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://api.pics.io/docs/text/swagger-ui-init.js
+[url] - [code-200] - https://api.pics.io/docs/text/initPages.js
+[url] - [code-200] - https://api.pics.io/docs/text/swagger-ui-bundle.js
+[url] - [code-200] - https://api.pics.io/docs/multipart/swagger-ui-bundle.js
+https://api.pics.io/docs/application/text/css
+[url] - [code-200] - https://api.pics.io/docs/multipart/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://api.pics.io/docs/multipart/swagger-ui-init.js
+[url] - [code-200] - https://api.pics.io/docs/multipart/initPages.js
+https://api.pics.io/docs/text/text/css
+[url] - [code-200] - https://api.pics.io/docs/application/text/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://api.pics.io/docs/application/text/initPages.js
+[url] - [code-200] - https://api.pics.io/docs/application/text/swagger-ui-bundle.js
+https://api.pics.io/docs/multipart/text/css
+[url] - [code-200] - https://api.pics.io/docs/text/text/initPages.js
+[url] - [code-200] - https://api.pics.io/docs/text/text/swagger-ui-bundle.js
+[url] - [code-200] - https://api.pics.io/docs/application/text/swagger-ui-init.js
+[url] - [code-200] - https://api.pics.io/docs/text/text/swagger-ui-standalone-preset.js
+https://api.pics.io/docs/application/text/text/css
+[url] - [code-200] - https://api.pics.io/docs/text/text/swagger-ui-init.js
+[url] - [code-200] - https://api.pics.io/docs/multipart/text/swagger-ui-bundle.js
+[url] - [code-200] - https://api.pics.io/docs/multipart/text/initPages.js
+[url] - [code-200] - https://api.pics.io/docs/multipart/text/swagger-ui-standalone-preset.js

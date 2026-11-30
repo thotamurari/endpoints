@@ -1,0 +1,70 @@
+https://appsdev.mentraglass.com
+https://appsdev.mentraglass.com/assets/auth-DsHEI_z1.js
+https://appsdev.mentraglass.com/assets/vendor-_BDwDGCC.js
+https://appsdev.mentraglass.com/assets/utils-IdXluAJl.js
+https://appsdev.mentraglass.com/assets/ui-y5odjC5N.js
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/index-CM7IinOS.js
+
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/ui-y5odjC5N.js
+https://appsdev.mentraglass.com/api/v3/generate-link-extidp-url
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/AppStore-DU7LZ7m6.js
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/errorHandling-DGH46gjE.js
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/AppStore-DU7LZ7m6.js
+[url] - [code-200] - https://appsdev.mentraglass.com/NotFound-BMvym3M6.js
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/LoginPage-BqH1tKj1.js
+https://appsdev.mentraglass.com/api/v2/users/unlink
+https://appsdev.mentraglass.com/signin
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/NotFound-BMvym3M6.js
+https://appsdev.mentraglass.com/assets/application/x-www-form-urlencoded
+https://appsdev.mentraglass.com/api/v2/mfa/authenticator
+[url] - [code-200] - https://appsdev.mentraglass.com/index-D-XFbCjg.js
+[url] - [code-200] - https://appsdev.mentraglass.com/ui-y5odjC5N.js
+[url] - [code-200] - https://appsdev.mentraglass.com/utils-IdXluAJl.js
+https://appsdev.mentraglass.com/cas/session
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/button-DssWnrKg.js
+https://appsdev.mentraglass.com/api/v2/qrcode/userinfo
+https://appsdev.mentraglass.com/npm-monitoring
+https://appsdev.mentraglass.com/logout?appId=
+https://appsdev.mentraglass.com/api/v2/mfa/totp/associate/confirm
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/LoginPage-BqH1tKj1.js
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/errorHandling-DGH46gjE.js
+https://appsdev.mentraglass.com/connections/social/
+https://appsdev.mentraglass.com/api/v3/unlink-extidp
+https://appsdev.mentraglass.com/api/v2/upload?folder=face-photo&private=true
+https://appsdev.mentraglass.com/login/profile/logout?redirect_uri=
+https://appsdev.mentraglass.com/api/v2/logout?app_id=
+https://appsdev.mentraglass.com/api/v2/ldap/verify-user
+https://appsdev.mentraglass.com/api/v2/upload?folder=avatar
+https://appsdev.mentraglass.com/cas-idp/logout?url=
+https://appsdev.mentraglass.com/serviceValidate
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/vendor-_BDwDGCC.js
+https://appsdev.mentraglass.com/api/v2/saml-idp/
+https://appsdev.mentraglass.com/oidc/token/revocation
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/AppDetailsV2-5Z38mNPu.js
+https://appsdev.mentraglass.com/oidc/me
+https://appsdev.mentraglass.com/login/profile/logout
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/index-D-XFbCjg.js
+[url] - [code-200] - https://appsdev.mentraglass.com/AppStore-DU7LZ7m6.js
+https://appsdev.mentraglass.com/oidc/auth?
+[url] - [code-200] - https://appsdev.mentraglass.com/auth-DsHEI_z1.js
+https://appsdev.mentraglass.com/api/v2/applications/
+https://appsdev.mentraglass.com/api/v2/oidc/validate_token
+https://appsdev.mentraglass.com/oauth/token/revocation
+https://appsdev.mentraglass.com/api/v2/users/me/applications/allowed?page=
+https://appsdev.mentraglass.com/dashboard
+https://appsdev.mentraglass.com/api/v2/mfa/totp/verify
+https://appsdev.mentraglass.com/oidc/session/end?id_token_hint=
+https://appsdev.mentraglass.com/api/v2/mfa/face/verify
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/assets/LoginUI-5274Ckbt.js
+https://appsdev.mentraglass.com/api/v2/users/principal_authentication
+https://appsdev.mentraglass.com/api/v3/mydevices/unbind
+https://appsdev.mentraglass.com/api/v2/qrcode/gene
+https://appsdev.mentraglass.com/api/v3/signin
+[url] - [code-200] - https://appsdev.mentraglass.com/vendor-_BDwDGCC.js
+[url] - [code-200] - https://appsdev.mentraglass.com/AppDetailsV2-5Z38mNPu.js
+https://appsdev.mentraglass.com/oidc/token
+https://appsdev.mentraglass.com/api/v3/get-identities
+[url] - [code-200] - https://appsdev.mentraglass.com/assets/NotFound-BMvym3M6.js
+https://appsdev.mentraglass.com/oidc/token/introspection
+https://appsdev.mentraglass.com/oauth/me
+https://appsdev.mentraglass.com/login

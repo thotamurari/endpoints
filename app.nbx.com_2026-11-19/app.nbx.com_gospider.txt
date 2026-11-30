@@ -1,0 +1,41 @@
+https://app.nbx.com/$
+https://app.nbx.com/faq
+https://app.nbx.com/developers
+https://app.nbx.com
+https://app.nbx.com/static/site.webmanifest
+https://app.nbx.com/configs/microfrontends.json
+[url] - [code-200] - https://app.nbx.com/assets/trading-view/charting_library.standalone.js
+[url] - [code-200] - https://app.nbx.com/static/browsercheck/index.js
+
+https://app.nbx.com/configs/config.json
+[url] - [code-200] - https://app.nbx.com/developers/main/main.b707d6c60c5d57ab49d3.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/@finsweet/cookie-consent@1.8.5/fs-cc.js
+https://app.nbx.com/configs/microfrontends-routes.json
+https://app.nbx.com/en/privacy
+[url] - [code-200] - https://app.nbx.com/static/wrapper.ca0ef3c4229fef102930.js
+[url] - [code-200] - https://app.nbx.com/static/browsercheck/async-import-detection.js
+[url] - [code-200] - https://app.nbx.com/static/browsercheck/mock-module.js
+[url] - [code-200] - https://app.nbx.com/developers/redoc.standalone.js
+[url] - [code-200] - https://app.nbx.com/mock-module.js
+https://app.nbx.com/text/html
+https://app.nbx.com/text/css
+https://app.nbx.com/Etc/UTC
+https://app.nbx.com/BTC/NOK
+https://app.nbx.com/markets
+https://app.nbx.com/accounts/%7Baccount_id%7D/api_keys/%7Bkey_id%7D/tokens%5C
+https://app.nbx.com/application/json
+https://app.nbx.com/accounts/%7Baccount_id%7D/orders
+https://app.nbx.com/accounts/%7Baccount_id%7D/assets/%7Basset_id%7D
+https://app.nbx.com/markets/%7Bmarket_id%7D/orders
+https://app.nbx.com/markets/%7Bmarket_id%7D
+https://app.nbx.com/orderservice/order_get_by_id
+https://app.nbx.com/accounts/%7Baccount_id%7D/orders/%7Border_id%7D
+https://app.nbx.com/tickers
+https://app.nbx.com/accounts/%7Baccount_id%7D/assets/%7Basset_id%7D/ledger
+https://app.nbx.com/accounts/%7Baccount_id%7D/markets/%7Bmarket_id%7D/orders
+https://app.nbx.com/accounts/%7Baccount_id%7D/trades
+https://app.nbx.com/markets/%7Bmarket_id%7D/trades
+https://app.nbx.com/markets/%7Bmarket_id%7D/events
+https://app.nbx.com/accounts/%7Baccount_id%7D/assets
+https://app.nbx.com/accounts/%7Baccount_id%7D/api_keys/%7Bkey_id%7D/tokens
+https://app.nbx.com/markets/%7Bmarket_id%7D/orders/%7Border_id%7D

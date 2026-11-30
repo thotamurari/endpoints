@@ -1,0 +1,98 @@
+https://customerservice.qmusic.be/children
+https://customerservice.qmusic.be/groups
+https://customerservice.qmusic.be/organizations
+https://customerservice.qmusic.be/requests
+https://customerservice.qmusic.be/registration
+https://customerservice.qmusic.be/plans
+https://customerservice.qmusic.be/accounts
+https://customerservice.qmusic.be/account
+https://customerservice.qmusic.be/proxy
+https://customerservice.qmusic.be/rules
+https://customerservice.qmusic.be/tags
+https://customerservice.qmusic.be/ticket_fields
+https://customerservice.qmusic.be/reports
+https://customerservice.qmusic.be/search
+https://customerservice.qmusic.be/slas
+https://customerservice.qmusic.be/integrations
+https://customerservice.qmusic.be/users
+https://customerservice.qmusic.be/suspended_tickets
+https://customerservice.qmusic.be/events
+https://customerservice.qmusic.be/console
+https://customerservice.qmusic.be/requests/*/satisfaction/
+https://customerservice.qmusic.be/hc/activity
+https://customerservice.qmusic.be/hc/change_language/
+https://customerservice.qmusic.be/hc/communities/public/topics/*?*filter=
+https://customerservice.qmusic.be/hc/communities/public/questions$
+https://customerservice.qmusic.be/hc/communities/public/questions?*filter=
+https://customerservice.qmusic.be/hc/communities/public/questions/unanswered
+https://customerservice.qmusic.be/hc/*/signin
+https://customerservice.qmusic.be/hc/requests/
+https://customerservice.qmusic.be/hc/*/requests/
+https://customerservice.qmusic.be/hc/*/requests/new
+https://customerservice.qmusic.be/hc/*/search
+https://customerservice.qmusic.be/api/v2/help_center/*/articles/*/stats/view
+https://customerservice.qmusic.be/api/v2/help_center/community/posts/*/stats/view
+https://customerservice.qmusic.be/access/normal
+https://customerservice.qmusic.be/access/sso_bypass
+https://customerservice.qmusic.be/access/unauthenticated
+https://customerservice.qmusic.be/theming
+https://customerservice.qmusic.be/knowledge
+https://customerservice.qmusic.be/access/
+https://customerservice.qmusic.be/auth/
+https://customerservice.qmusic.be/cdn-cgi/
+https://customerservice.qmusic.be/tickets
+https://customerservice.qmusic.be/auth/v3/signin?role=end_user
+https://customerservice.qmusic.be/agent/admin/ticket_fields
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2Frules&role=end_user
+https://customerservice.qmusic.be
+https://customerservice.qmusic.be/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcustomerservicedpgmedia.zendesk.com&auth_origin=1086109%2Ctrue%2Ctrue&brand_id=1086109&locale=1005&return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2F&theme=hc
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2Forganizations&role=end_user
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2Ftags&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://customerservice.qmusic.be/hc/favicon
+https://customerservice.qmusic.be/auth/v3/signin?brand_id=1086109&return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2Ftheming&role=end_user
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2Fusers&role=end_user
+https://customerservice.dpgmedia.be/auth/v3/signin?return_to=https%3A%2F%2Fcustomerservice.qmusic.be%2Fsuspended_tickets&role=end_user
+https://customerservice.qmusic.be/hc
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+
+https://customerservice.qmusic.be/access/request_oauth?profile=facebook&brand_id=1086109
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://customerservice.qmusic.be/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://customerservice.qmusic.be/auth/v3/register?brand_id=1086109&return_to=null&locale=nl
+https://customerservice.qmusic.be/auth/v3/_next/
+https://customerservice.qmusic.be/auth/v3/_next/static/chunks/static/chunks/
+https://customerservice.qmusic.be/auth/v3/_next/image
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://customerservice.qmusic.be/api/v2/users/me.json
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://customerservice.qmusic.be/auth/v3/api/v1/login/magic
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://customerservice.qmusic.be/access/login
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://customerservice.qmusic.be/mobile/redirect
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+https://customerservice.qmusic.be/auth/v3/signin
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+https://customerservice.qmusic.be/auth/v3/password/forgot
+[url] - [code-200] - https://customerservice.dpgmedia.be/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://customerservice.qmusic.be/mobile/switcher?is_mobile=false
+https://customerservice.qmusic.be/
+https://customerservice.qmusic.be/_next/image

@@ -1,0 +1,10 @@
+https://defender.yourepo.com/
+https://defender.yourepo.com/.well-known/
+https://defender.yourepo.com/Release
+https://defender.yourepo.com/cgi-bin
+https://defender.yourepo.com/payment_endpoint
+https://defender.yourepo.com/*.inc$
+https://defender.yourepo.com/*.cgi
+https://defender.yourepo.com/*.bz2$
+https://defender.yourepo.com/*.deb$
+https://defender.yourepo.com

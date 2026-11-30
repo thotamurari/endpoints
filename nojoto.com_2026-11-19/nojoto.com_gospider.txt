@@ -1,0 +1,38 @@
+https://nojoto.com
+https://nojoto.com/
+[url] - [code-200] - https://nojoto.com/_next/static/1fdfsdkkk3we34sdf/_middlewareManifest.js
+https://nojoto.com/nojoto-saathi/
+https://nojoto.com/purchasePolicy/
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/563-d982939ab1c7ebfe.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/500-4c7e6d8822c74aaa.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/c0d53ec4-fbc60d50d3c14983.js
+https://nojoto.com/contact-us/
+[url] - [code-200] - https://nojoto.com/_next/static/1fdfsdkkk3we34sdf/_buildManifest.js
+https://nojoto.com/privacyPolicy/
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/pages/_app-9d58a545df456352.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/682-ebe0aa8b0f9e1ef2.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/890-387384e7556cbb5d.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/bd1a647f-b62f98b83c9f5ce6.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/pages/index-fdc51d77c123ce5c.js
+[url] - [code-200] - https://storage.googleapis.com/public-assets-websdk/nojotoSDK.min.js
+[url] - [code-200] - https://nojoto.com/_next/static/1fdfsdkkk3we34sdf/_ssgManifest.js
+https://api.nojoto.com
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/framework-e93c3b8fe4e1946e.js
+https://nojoto.com/guidelines/
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/webpack-33d2cbd5f54a3e1a.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/polyfills-5cd94c89d3acac5f.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/main-01ca18f6900766be.js
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/988-023acebb0c4d939d.js
+
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/918-146d5f5243ac2b31.js
+https://nojoto.com/dmca-policy/
+[url] - [code-200] - https://nojoto.com/_next/static/chunks/b637e9a5-eacab412be5fbe37.js
+https://nojoto.com/termsCondition/
+https://nojoto.com/api/v1/:path*
+https://nojoto.com/profile/[...slug]
+https://nojoto.com/_app
+https://nojoto.com/404
+https://nojoto.com/_error
+https://nojoto.com/guidelines
+https://nojoto.com/contact-us
+https://nojoto.com/privacyPolicy

@@ -1,0 +1,8 @@
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/login/keycloak.v2/img/favicon.ico
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/common/keycloak/vendor/patternfly-v5/patternfly.min.css
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/common/keycloak/vendor/patternfly-v5/patternfly-addons.css
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/login/keycloak.v2/css/styles.css
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/common/keycloak/vendor/rfc4648/rfc4648.js
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/login/keycloak.v2/js/passwordVisibility.js
+https://ui.cdat-s2c-stage.accenture.com/resources/rfs0h/login/keycloak.v2/js/authChecker.js
+https://ui.cdat-s2c-stage.accenture.com/realms/CDATS2CStage/login-actions/restart?client_id=cdats2cstage-oauth-server-ui&skip_logout=true

@@ -1,0 +1,11 @@
+https://account.paymenttools.com
+https://account.paymenttools.com/*
+https://account.paymenttools.com/npm/single-spa@5.9.0/lib/system/single-spa.min.js
+[url] - [code-200] - https://account.paymenttools.com/npm/systemjs@6.8.3/dist/system.min.js
+[url] - [code-200] - https://account.paymenttools.com/importmap-prod-v2.json
+[url] - [code-200] - https://cdn.mouseflow.com/projects/696e0c65-3219-4c40-8d1a-f080dcf670b2.js
+
+[url] - [code-200] - https://account.paymenttools.com/npm/systemjs@6.8.3/dist/extras/amd.min.js
+[url] - [code-200] - https://account.paymenttools.com/npm/import-map-overrides@2.2.0/dist/import-map-overrides.js
+[url] - [code-200] - https://account.paymenttools.com/npm/regenerator-runtime@0.13.7/runtime.min.js
+[url] - [code-200] - https://account.paymenttools.com/paymenttools-root-config.js

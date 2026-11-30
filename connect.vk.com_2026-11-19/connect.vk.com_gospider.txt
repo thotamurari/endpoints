@@ -1,0 +1,20 @@
+https://connect.vk.com/auth*
+https://connect.vk.com/restore/?*
+https://connect.vk.com/about/business/go/docs/ru/vkid/archive*
+https://connect.vk.com/*?p=Home*
+https://connect.vk.com/about/business/go/accounts*
+https://connect.vk.com/button_one_tap_auth*
+https://connect.vk.com/authorize*
+https://connect.vk.com/floating_one_tap_auth*
+https://connect.vk.com/disable_page
+https://connect.vk.com/mail_auth
+https://connect.vk.com/messenger
+https://connect.vk.com/not_robot_captcha
+https://connect.vk.com/qr_auth
+https://connect.vk.com
+[url] - [code-200] - https://connect.vk.com/restore/static/restore.runtime.52431f0604f988e37df1.js
+[url] - [code-200] - https://connect.vk.com/restore/static/restore.polyfills.e96261609bda30061810.js
+
+[url] - [code-200] - https://connect.vk.com/restore/static/restore.vendors.28bcf8275535722905f0.js
+[url] - [code-200] - https://connect.vk.com/restore/static/restore.bundle.abaf09f6c7f44de277d3.js
+[url] - [code-200] - https://static.vk.com/vkid/1.1.1434/mail_auth.js

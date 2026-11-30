@@ -1,0 +1,22 @@
+https://titan.sharktech.net/
+https://titan.sharktech.net:443/login_up.php
+https://titan.sharktech.net:443/manifest.webmanifest?1795068901
+[url] - [code-200] - https://titan.sharktech.net:443/cp/javascript/externals/prototype.js?1795068901
+[url] - [code-200] - https://titan.sharktech.net:443/modules/letsencrypt/global.js?1793889871
+[url] - [code-200] - https://titan.sharktech.net:443/cp/javascript/externals/require.js?1795068901
+[url] - [code-200] - https://titan.sharktech.net:443/modules/notifier/global.js?1782828165
+[url] - [code-200] - https://titan.sharktech.net:443/cp/javascript/main.js?1795068901
+[url] - [code-200] - https://titan.sharktech.net:443/ui-library/plesk-ui-library.min.js?1795068901
+
+[url] - [code-200] - https://titan.sharktech.net:443/ui-library/plesk-ui-library.js?1795068901
+https://titan.sharktech.net:443/modules/notifier/styles/
+https://titan.sharktech.net:443/modules/notifier/js/
+https://titan.sharktech.net/modules/notifier/styles/
+https://titan.sharktech.net/modules/notifier/js/
+[url] - [code-200] - https://titan.sharktech.net:443/cp/javascript/vendors.js?1795068901
+https://titan.sharktech.net:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Foverview%2Fid%2F
+https://titan.sharktech.net:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Ftext%2Fjavascript
+https://titan.sharktech.net:443/login_up.php?success_redirect_url=%2Fsmb%2Fweb%2Fview
+https://titan.sharktech.net:443/login_up.php?success_redirect_url=%2Fmodules%2Fnotifier%2Findex.php%2Fnotifications
+https://titan.sharktech.net:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fx-www-form-urlencoded
+https://titan.sharktech.net:443/login_up.php?success_redirect_url=%2Fcp%2Fjavascript%2Fexternals%2Fapplication%2Fjson

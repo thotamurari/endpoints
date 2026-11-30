@@ -1,0 +1,10 @@
+https://4f36e64f.yourepo.com/
+https://4f36e64f.yourepo.com/.well-known/
+https://4f36e64f.yourepo.com/Release
+https://4f36e64f.yourepo.com/cgi-bin
+https://4f36e64f.yourepo.com/payment_endpoint
+https://4f36e64f.yourepo.com/*.inc$
+https://4f36e64f.yourepo.com/*.cgi
+https://4f36e64f.yourepo.com/*.bz2$
+https://4f36e64f.yourepo.com/*.deb$
+https://4f36e64f.yourepo.com

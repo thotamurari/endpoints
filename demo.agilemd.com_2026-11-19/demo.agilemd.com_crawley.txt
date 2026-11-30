@@ -1,0 +1,9 @@
+https://demo.agilemd.com/
+https://www.agilemd.com/auth/realms/agilemd-core/login-actions/authenticate?session_code=pHOQUgjJfJxOdFdcwIgOA4C066Xpg5hqIWIkJYaR3Q4&execution=53ba20b1-b11c-48ea-923c-05655a369c07&client_id=demo&tab_id=Dg_My1rgtUI&client_data=eyJydSI6Imh0dHBzOi8vZGVtby5hZ2lsZW1kLmNvbS9hdXRoL29pZGMtY2FsbGJhY2siLCJydCI6ImNvZGUiLCJybSI6ImZvcm1fcG9zdCJ9
+https://demo-internal.agilemd.com##https://demo.agilemd.com
+http://org-demo-app.org-demo-prod.svc.cluster.local:9060/auth/oidc-backchannel-logout
+https://5f5c5cf2350647fda7d47eaeadd96e34@errors-ingest.agilemd.com/4504764304785408
+https://demo.agilemd.com/auth/resources/iqgza/login/agilemd
+https://demo.agilemd.com/resources-common
+https://d2p53dh3qxfm0x.cloudfront.net/assets/logo/favicon.ico
+https://demo.agilemd.com/auth/resources/iqgza/login/agilemd/dist/assets/index-ucg_kgJw.js

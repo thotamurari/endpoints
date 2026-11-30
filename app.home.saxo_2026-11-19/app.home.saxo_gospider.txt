@@ -1,0 +1,7 @@
+https://app.home.saxo/oapi/*
+https://app.home.saxo/sim/oapi/*
+https://app.home.saxo/native-app-blocked
+https://app.home.saxo/sim/native-app-blocked
+https://app.home.saxo/showapp
+https://app.home.saxo/sim/showapp
+https://app.home.saxo

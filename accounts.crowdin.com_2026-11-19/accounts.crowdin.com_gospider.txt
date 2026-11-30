@@ -1,0 +1,20 @@
+https://accounts.crowdin.com/
+https://accounts.crowdin.com
+https://accounts.crowdin.com/workspace/create
+https://accounts.crowdin.com/login
+https://accounts.crowdin.com/workspace/choose
+[url] - [code-200] - https://d2gma3rgtloi6d.cloudfront.net/auth/98e3b920/js/gtm.js
+[url] - [code-200] - https://d2gma3rgtloi6d.cloudfront.net/auth/98e3b920/js/gtag.js
+https://accounts.crowdin.com/register
+[url] - [code-200] - https://d2gma3rgtloi6d.cloudfront.net/auth/98e3b920/l10n_cache/en.js
+[url] - [code-200] - https://cdn-cookieyes.com/client_data/2dabfbbec8b71e267115f6a5/script.js
+[url] - [code-200] - https://d2gma3rgtloi6d.cloudfront.net/auth/98e3b920/js/lib/webauthn.js
+[url] - [code-200] - https://d2gma3rgtloi6d.cloudfront.net/auth/98e3b920/js/app.js
+https://accounts.crowdin.com/magic-link
+https://accounts.crowdin.com/workspace/find
+https://accounts.crowdin.com/authorize/gitlab
+https://accounts.crowdin.com/authorize/twitter
+https://accounts.crowdin.com/password/reset
+https://accounts.crowdin.com/authorize/github
+https://accounts.crowdin.com/authorize/facebook
+https://accounts.crowdin.com/authorize/google

@@ -1,0 +1,9 @@
+https://api.coosto.com
+[url] - [code-200] - https://api.coosto.com/main.js
+
+https://api.coosto.com/migration-guide.pdf
+[url] - [code-200] - https://api.coosto.com/vendor/rapidoc.min.js
+[url] - [code-200] - https://api.coosto.com/vendor/rapipdf.min.js
+[url] - [code-200] - https://api.coosto.com/shared/states.js
+[url] - [code-200] - https://api.coosto.com/shared/menu.js
+[url] - [code-200] - https://api.coosto.com/shared/copy.js

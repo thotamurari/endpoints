@@ -1,0 +1,16 @@
+https://fastbill.atlassian.net/
+https://fastbill.atlassian.net/wiki/
+https://fastbill.atlassian.net/sr/
+https://fastbill.atlassian.net/si/
+https://fastbill.atlassian.net/charts
+https://fastbill.atlassian.net/secure/ConfigureReport.jspa
+https://fastbill.atlassian.net/secure/ConfigureReport!default.jspa
+https://fastbill.atlassian.net/secure/admin/
+https://fastbill.atlassian.net/l/cx/
+https://fastbill.atlassian.net/login
+https://fastbill.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F5d30ab6b-5731-4dec-9506-6cef8d36d176%26continue%3Dhttps%253A%252F%252Ffastbill.atlassian.net&application=jira&orgId=703674c8-9cfe-4a08-b864-cc6388aac7aa
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Aconfluence%253A%253Asite%252F5d30ab6b-5731-4dec-9506-6cef8d36d176%26continue%3Dhttps%253A%252F%252Ffastbill.atlassian.net%252Fwiki%252F&application=confluence&orgId=703674c8-9cfe-4a08-b864-cc6388aac7aa
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F5d30ab6b-5731-4dec-9506-6cef8d36d176%26continue%3Dhttps%253A%252F%252Ffastbill.atlassian.net%252F&application=jira&orgId=703674c8-9cfe-4a08-b864-cc6388aac7aa
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F5d30ab6b-5731-4dec-9506-6cef8d36d176%26continue%3Dhttps%253A%252F%252Ffastbill.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=703674c8-9cfe-4a08-b864-cc6388aac7aa
+https://id.atlassian.com/logout?continue=https%3A%2F%2Ffastbill.atlassian.net

@@ -1,0 +1,4 @@
+https://clickup.okta.com/oauth2/v1/authorize?client_id=0oa2ndu5z4S0utdjc697&redirect_uri=https%3A%2F%2Fcrm.clickup.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=D%2BxzMbDFhpkyjhUY4YKsg%2Fo1PA3ELJoNH7sPjpLPg7GBy0iR3IBnHWR2js2ylNSkc3r2rpkqzUwjsfL8RMivsyhUGqRPEqZcjHmVbLSbxcGB1RHY%2BdQnUHG35h7Y4tHrac6IUPnZXXVCpVorqOtOoyJYbWCmCtFR6JOn3yaRTEPIWNTjxQQyYPBO7374C7HdVPXpIFNOmfwKYDDwXBzifzfS9rpRuDqWrULYybdNyctNelkONQ%3D%3D
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

@@ -1,0 +1,55 @@
+https://houston.com.ar/clientes/
+https://houston.com.ar/utilidades/
+https://houston.com.ar/noticias/
+https://houston.com.ar/utils/
+https://houston.com.ar/cgi-bin/
+https://houston.com.ar/admin/
+https://houston.com.ar/*.sql$
+https://houston.com.ar/*?
+https://houston.com.ar/?s=
+https://houston.com.ar/search
+https://houston.com.ar/trackback
+https://houston.com.ar/*trackback
+https://houston.com.ar/*trackback*
+https://houston.com.ar/*/trackback
+https://houston.com.ar/*.js$
+https://houston.com.ar/*.css$
+https://houston.com.ar
+https://houston.com.ar/index.html
+[url] - [code-200] - https://houston.com.ar/js/page_index.js
+
+https://houston.com.ar/proyecto-biaconsult.html
+[url] - [code-200] - https://houston.com.ar/js/moment.min.js
+[url] - [code-200] - https://houston.com.ar/js/typed.min.js
+[url] - [code-200] - https://houston.com.ar/js/main.js
+https://houston.com.ar/nosotros.html
+https://houston.com.ar/proyecto-nosso.html
+https://houston.com.ar/portfolio.html
+[url] - [code-200] - https://houston.com.ar/js/jquery-3.1.0.min.js
+[url] - [code-200] - https://houston.com.ar/js/jquery-3.1.0.js
+https://houston.com.ar/contacto.html
+https://houston.com.ar/proyecto-produsem.html
+https://houston.com.ar/proyecto-mariapolis.html
+[url] - [code-200] - https://houston.com.ar/js/bootstrap.min.js
+https://houston.com.ar/proyecto-santander.html
+[url] - [code-200] - https://houston.com.ar/js/page_about.js
+[url] - [code-200] - https://houston.com.ar/js/page_contact.js
+[url] - [code-200] - https://houston.com.ar/js/jquery.validate.js
+[url] - [code-200] - https://houston.com.ar/js/jquery.easing.min.js
+https://www.houston.com.ar/contacto.html
+[url] - [code-200] - https://www.houston.com.ar/js/jquery.easing.min.js
+https://www.houston.com.ar/index.html
+https://www.houston.com.ar/nosotros.html
+https://www.houston.com.ar/portfolio.html
+[url] - [code-200] - https://www.houston.com.ar/js/page_contact.js
+[url] - [code-200] - https://www.houston.com.ar/js/jquery.validate.js
+[url] - [code-200] - https://www.houston.com.ar/js/main.js
+[url] - [code-200] - https://www.houston.com.ar/js/bootstrap.min.js
+[url] - [code-200] - https://www.houston.com.ar/js/jquery-3.1.0.min.js
+[url] - [code-200] - https://www.houston.com.ar/js/jquery-3.1.0.js
+[url] - [code-200] - https://www.houston.com.ar/js/moment.min.js
+[url] - [code-200] - https://www.houston.com.ar/js/page_about.js
+[url] - [code-200] - https://www.houston.com.ar/js/page_index.js
+https://www.houston.com.ar/proyecto-nosso.html
+https://www.houston.com.ar/proyecto-santander.html
+https://www.houston.com.ar/proyecto-biaconsult.html

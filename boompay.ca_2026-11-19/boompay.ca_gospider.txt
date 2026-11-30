@@ -1,0 +1,38 @@
+https://boompay.ca/
+https://boompay.ca/contact.html
+https://boompay.ca/platform.html
+https://boompay.ca/capital-markets.html
+https://boompay.ca/customers.html
+https://boompay.ca/garages.html
+https://boompay.ca/privacy.html
+https://boompay.ca/security
+https://boompay.ca/terms-of-service.html
+https://boompay.ca
+https://boompay.ca/index.html
+[url] - [code-200] - https://boompay.ca/js/notomo-loader.min.js
+
+[url] - [code-200] - https://boompay.ca/js/site-menu.min.js
+https://boost.boompay.ca/auth/login?rd=%2Fwallet
+[url] - [code-200] - https://boompay.ca/js/contact.min.js
+https://boompay.ca/contact.html?topic=garage
+[url] - [code-200] - https://notomo.colinknapp.com/n.js
+https://boompay.ca/contact.html?topic=account
+[url] - [code-200] - https://boost.boompay.ca/static/phone-input.js?v=d8aca51b723022333e35d554a8142e49719f4c410000b7d8a21e4e6f2e9600c4
+https://boompay.ca/contact.html?topic=capital
+[url] - [code-200] - https://boompay.ca/js/calculator.min.js
+https://boompay.ca/contact.html?topic=paperwork
+[url] - [code-200] - https://boompay.ca/js/document-navigation.min.js
+https://boompay.ca/.well-known/pgp-key.txt
+https://boompay.ca/contact.html?topic=borrower
+https://sign.boompay.ca/public_pdf_verification
+https://auth.boompay.ca/if/flow/boompay-garage-authentication-flow/?client_id=boompay-garage&code_challenge=yyL0mKxVYV0cpQZh_2M72Spc_Nv601QfsEYcYjXrHo0&code_challenge_method=S256&nonce=F0-VeICB-wfROilpnmyyP5HgyFOmfSrC4EZvc7NqaFY&redirect_uri=https%3A%2F%2Fgarage.boompay.ca%2Fauth%2Fcallback&response_type=code&scope=openid+email+profile+groups+boompay_identity&state=K8e3thaTM7n2HfzDvJGSJ8SGX3xGhD0pE-NP4qShd-Y&next=%2Fapplication%2Fo%2Fauthorize%2F%3Fclient_id%3Dboompay-garage%26code_challenge%3DyyL0mKxVYV0cpQZh_2M72Spc_Nv601QfsEYcYjXrHo0%26code_challenge_method%3DS256%26nonce%3DF0-VeICB-wfROilpnmyyP5HgyFOmfSrC4EZvc7NqaFY%26redirect_uri%3Dhttps%253A%252F%252Fgarage.boompay.ca%252Fauth%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bemail%2Bprofile%2Bgroups%2Bboompay_identity%26state%3DK8e3thaTM7n2HfzDvJGSJ8SGX3xGhD0pE-NP4qShd-Y
+[url] - [code-200] - https://boost.boompay.ca/static/site-ui.js?v=7d2f5926bf6aa6f5be371416b8d9591ce8d27a9e985149fa040521b9bccb81be
+https://boompay.ca/contact.html?topic=privacy
+[url] - [code-200] - https://boost.boompay.ca/static/notomo-loader.js?v=cbb8fb17db920e54c7fba523b4c56acd935aa0f6df5f1cbd33f4bbca80271b77
+https://auth.boompay.ca/if/flow/boompay-garage-enrollment/?client_id=boompay-garage&code_challenge=9eYJ7LR6yrTRFmoACSFYwVARLn5IWtMOOZVcINVdBiE&code_challenge_method=S256&next=%2Fapplication%2Fo%2Fauthorize%2F%3Fclient_id%3Dboompay-garage%26code_challenge%3D9eYJ7LR6yrTRFmoACSFYwVARLn5IWtMOOZVcINVdBiE%26code_challenge_method%3DS256%26nonce%3DEtM7kli2pK3e0DCV3PZf5EWhbXc0LXq788FiJ8_qI0s%26redirect_uri%3Dhttps%253A%252F%252Fgarage.boompay.ca%252Fauth%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bemail%2Bprofile%2Bgroups%2Bboompay_identity%26state%3DLVL-a4JfvTxjJ2_ZqJUqdmvxsSc6P43T75bXpdf6eQ0&nonce=EtM7kli2pK3e0DCV3PZf5EWhbXc0LXq788FiJ8_qI0s&redirect_uri=https%3A%2F%2Fgarage.boompay.ca%2Fauth%2Fcallback&response_type=code&scope=openid+email+profile+groups+boompay_identity&state=LVL-a4JfvTxjJ2_ZqJUqdmvxsSc6P43T75bXpdf6eQ0
+[url] - [code-200] - https://sign.boompay.ca/public-menu.js
+https://sign.boompay.ca/manifest.json
+[url] - [code-200] - https://sign.boompay.ca/packs/js/application-a9f884a804efad9f242e.js
+[url] - [code-200] - https://sign.boompay.ca/packs/js/119-09cbafe183cb30031b8e.js
+[url] - [code-200] - https://auth.boompay.ca/static/dist/flow/FlowInterface-2026.5.3.js
+[url] - [code-200] - https://auth.boompay.ca/static/dist/poly-2026.5.3.js

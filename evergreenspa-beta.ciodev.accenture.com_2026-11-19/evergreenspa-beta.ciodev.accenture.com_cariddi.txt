@@ -1,0 +1,7 @@
+https://evergreenspa-beta.ciodev.accenture.com/robots.txt
+https://evergreenspa-beta.ciodev.accenture.com/
+https://evergreenspa-beta.ciodev.accenture.com/sitemap.xml
+https://portal.accenture.com/images/favicon.ico
+[ txt ] https://evergreenspa-beta.ciodev.accenture.com/robots.txt matched!
+[ xml ] https://evergreenspa-beta.ciodev.accenture.com/sitemap.xml matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://evergreenspa-beta.ciodev.accenture.com/sitemap.xml

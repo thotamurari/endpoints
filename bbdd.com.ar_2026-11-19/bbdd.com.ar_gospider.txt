@@ -1,0 +1,9 @@
+https://bbdd.com.ar
+http://bbdd.com.ar:2082/login
+[url] - [code-200] - http://bbdd.com.ar:2082/application/assets/built/login.hosting.js
+
+http://bbdd.com.ar:2082/application/assets/built/text/xml
+http://bbdd.com.ar:2082/application/assets/built/text/plain
+http://bbdd.com.ar:2082/application/assets/built/text/html
+http://bbdd.com.ar:2082/application/assets/built/application/x-www-form-urlencoded
+http://bbdd.com.ar:2082/application/assets/built/application/json

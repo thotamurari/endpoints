@@ -1,0 +1,11 @@
+https://mijn.huurcommissie.nl/
+https://mijn.huurcommissie.nl/auth/login
+[url] - [code-200] - https://mijn.huurcommissie.nl/tpl/zaak_v1/nl_NL/js/jquery.ui.datepicker-nl.js
+[url] - [code-200] - https://mijn.huurcommissie.nl/js/components.js
+[url] - [code-200] - https://mijn.huurcommissie.nl/tpl/zaak_v1/nl_NL/js/wymeditor/lang/en.js
+[url] - [code-200] - https://mijn.huurcommissie.nl/js/csp.js
+https://mijn.huurcommissie.nl/auth/saml/7?success_endpoint=https%3A%2F%2Fmijn.huurcommissie.nl%2Fauth%2Flogin_saml&failure_endpoint=https%3A%2F%2Fmijn.huurcommissie.nl%2Fauth%2Fsaml%2Ffailure
+[url] - [code-200] - https://mijn.huurcommissie.nl/tpl/zaak_v1/nl_NL/js/wymeditor/jquery.wymeditor.js
+https://mijn.huurcommissie.nl/auth/saml/7?failure_endpoint=https%3A%2F%2Fmijn.huurcommissie.nl%2Fauth%2Fsaml%2Ffailure&success_endpoint=https%3A%2F%2Fmijn.huurcommissie.nl%2Fauth%2Flogin_saml
+[url] - [code-200] - https://mijn.huurcommissie.nl/js/zs.bundle.js
+[url] - [code-200] - https://mijn.huurcommissie.nl/js/zaaksysteem.js

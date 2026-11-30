@@ -1,0 +1,10 @@
+https://bambi.yourepo.com
+https://bambi.yourepo.com/
+https://bambi.yourepo.com/.well-known/
+https://bambi.yourepo.com/Release
+https://bambi.yourepo.com/cgi-bin
+https://bambi.yourepo.com/payment_endpoint
+https://bambi.yourepo.com/*.inc$
+https://bambi.yourepo.com/*.cgi
+https://bambi.yourepo.com/*.bz2$
+https://bambi.yourepo.com/*.deb$

@@ -1,0 +1,20 @@
+https://mysoftware.esko.com
+https://mysoftware.esko.com/
+https://mysoftware.esko.com/Styles?v=bg_-A7haDGYfrdivasLebhgzoMlMz4boIPuHdd7bbqQ1
+https://mysoftware.esko.com/Hotfixes/Details/202603032/26.03
+https://mysoftware.esko.com/Hotfixes/Details/202607024/26.07
+https://mysoftware.esko.com/Hotfixes/Details/202607029/26.07
+https://mysoftware.esko.com/Hotfixes/Details/202607015/26.07
+https://esko.okta.com/oauth2/default/v1/authorize?client_id=0oa1yu82dwjXZXCGc0h8&redirect_uri=https%3A%2F%2Fmysoftware.esko.com%2Fauthorization-code%2Fcallback&response_type=code&scope=openid%20profile%20email&code_challenge=GjPmTN_T0AmiSYjxuDhQJngGoRfrvzY4qXVIbn9WZOo&code_challenge_method=S256&state=OpenIdConnect.AuthenticationProperties%3Da0wVMbErEq1VuviMKGICR_WCe9p6a204gOXYNToo_Wje_U4WvAqFwoaxHpSYr_-z1FDWpAIrLkePBrGPTo01Hp5-OWGYRYZZOrnxz49iIkfmq_BGbktHDV9DZKVP2XlX43F23gYKV9WgTBPaw5zyWAx1Ceewyc3rOpp9VXTerCf7JjHQ5XdiFlt0TijXi87rt30BjWMadAlUoyq-CgIDXAOYd-jNpFlzhuP3QfLJsCYm-q7C6W5eN2wT4RTmwFdpa1bnGbXXC0TW6OSacA_LcOESrbAz8QRAoy86xy3dNaCNIIzZ6HVPCRgZ5TQ-X_8aC33CSAadaTZWKFV61KfvpxfSOGkp3xh5ZWwVB0KFA2SZ2BO-THUsOQasuzs4WcIaseuxwJo_Ce7Vy0kZXz781BiNBrvIoRRJ9Lz78TIBAjA&response_mode=form_post&nonce=639307036627346342.NTUzYmMzNzctZjc1NC00ZjdlLWExODktYmE1NmE4Y2IyMzEwMjYxZDM2MWEtN2FjNy00ZjgwLWFiOWQtYjBjYjIxYzUzMTQ0&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0
+https://esko.okta.com/oauth2/default/v1/authorize?client_id=0oa1yu82dwjXZXCGc0h8&redirect_uri=https%3A%2F%2Fmysoftware.esko.com%2Fauthorization-code%2Fcallback&response_type=code&scope=openid%20profile%20email&code_challenge=n7xuh2eDeBKHENIKgYV6_opmkB1pGTBa4nx16PpjgTg&code_challenge_method=S256&state=OpenIdConnect.AuthenticationProperties%3D7WbPT_0PIsn9KdCw_BXpARDo-gHq7TR-rDMBa30fS_LzlAR2jup5Pwk8XpLPls1QpPUgZamFJb0qowMqWpeTjaSK6_rnjAKlAgW9VA61pzP4b3yAH1ulXt-1Djm62lT-NNKZbTwy7irjerdw1hVNbwiINc58ZnEJKDl7751sVZSWRggyPqBnesWBy8bDCMP7A2JU2IEd5QIDXHGKjyppcM-FnMXl5R6Of2dnE6XIM-aw5A0hlW687SZ7EXl5eXKH8lVOIJPqf_oTJ-Dse_fdR9F6O5j2mPBlXOw0lPUXDljVEIzXOX03yMHKtzaDnIQj2yAo6OSE5AuZHvHFnL0Dae-zyRg_Y6Iw8LgKDp4L_pgRnQtcMlqhcw8K-jeJ-dl09_Sv4brpVoIS_EgCUnJYdpmek0LfEW4KXYHb_wYfGj0&response_mode=form_post&nonce=639307036626942730.ODcwNjBhZDYtNWE5MC00OTgwLWI5MGQtZWZmOGYzZmY5NGI4YmExOGM0ODMtMGE4ZS00YmJhLWIxMDUtNDU3MmE3ZGY3MTY2&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0
+https://mysoftware.esko.com/Hotfixes
+https://mysoftware.esko.com/Hotfixes/Download/4243
+[url] - [code-200] - https://mysoftware.esko.com/JS/hotfixes.js?v=638695129440000000
+https://mysoftware.esko.com/Hotfixes/Download/4240
+https://mysoftware.esko.com/Hotfixes/Download/4242
+
+https://mysoftware.esko.com/Hotfixes/Download/4241
+[url] - [code-200] - https://esko.okta.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://esko.okta.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+[url] - [code-200] - https://esko.okta.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://esko.okta.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

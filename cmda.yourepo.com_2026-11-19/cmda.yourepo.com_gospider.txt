@@ -1,0 +1,10 @@
+https://cmda.yourepo.com/
+https://cmda.yourepo.com/.well-known/
+https://cmda.yourepo.com/Release
+https://cmda.yourepo.com/cgi-bin
+https://cmda.yourepo.com/payment_endpoint
+https://cmda.yourepo.com/*.inc$
+https://cmda.yourepo.com/*.cgi
+https://cmda.yourepo.com/*.bz2$
+https://cmda.yourepo.com/*.deb$
+https://cmda.yourepo.com

@@ -1,0 +1,14 @@
+https://api.genetec.com
+https://api.genetec.com/DomainService/
+https://api.genetec.com/Web.config
+https://api.genetec.com/CrmService.svc
+https://api.genetec.com/DomainService/SalesService.svc
+https://api.genetec.com/DomainService/OBSService.svc
+https://api.genetec.com/DomainService/FileService.svc
+https://api.genetec.com/DomainService/SupportService.svc
+https://api.genetec.com/CrmService.svc?disco
+https://api.genetec.com/
+https://api.genetec.com/CrmService.svc?wsdl
+https://api.genetec.com/DomainService/FinanceService.svc
+https://api.genetec.com/CrmService.svc?singleWsdl
+https://api.genetec.com/DomainService/LicensingService.svc

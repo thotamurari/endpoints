@@ -1,0 +1,28 @@
+https://auth.celtra.com
+[url] - [code-200] - https://auth.celtra.com/js/app.9b0b6723.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=explicit
+[url] - [code-200] - https://auth.celtra.com/js/chunk-vendors.773340d6.js
+
+https://auth.celtra.com/settings
+https://auth.celtra.com/emailChangeRequest
+https://auth.celtra.com/api
+https://auth.celtra.com/clients
+https://auth.celtra.com/session
+https://auth.celtra.com/js/settings/resetState
+https://auth.celtra.com/recentlyUsedClients
+https://auth.celtra.com/settings/resetState
+https://auth.celtra.com/confirmEmailChangeRequest
+https://auth.celtra.com/login
+https://auth.celtra.com/passwordResetRequest
+https://auth.celtra.com/users
+https://auth.celtra.com/js/login/resetState
+https://auth.celtra.com/login/initialize
+https://auth.celtra.com/passwordUpdateRequest
+https://auth.celtra.com/js/login/initialize
+https://auth.celtra.com/js/settings/initialize
+https://auth.celtra.com/login?
+https://auth.celtra.com/login/resetState
+https://auth.celtra.com/me
+https://auth.celtra.com/settings/initialize
+https://auth.celtra.com/logout
+https://auth.celtra.com/passwordClaimRequest

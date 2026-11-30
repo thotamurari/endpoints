@@ -1,0 +1,22 @@
+https://cool.skullcandy.com/Account/Login?ReturnUrl=%2F
+https://cool.skullcandy.com/Account/Login
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/jquery.validate.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/kendo/2018.1.221/jszip.min.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/jquery.validate.unobtrusive.js
+[url] - [code-200] - https://cool.skullcandy.com/resources/js/bootstrap.js
+https://cool.skullcandy.com/Account/ForgotPassword
+https://cool.skullcandy.com/Account/Register
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/bootstrap-datepicker.js
+[url] - [code-200] - https://cool.skullcandy.com/resources/js/om-common.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/kendo.modernizr.custom.js
+[url] - [code-200] - https://cool.skullcandy.com/resources/js/respond.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/jquery.validate.min.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/jquery.validate.unobtrusive.min.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/DatePickerReady.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/kendo/2018.1.221/jquery.min.js
+https://cool.skullcandy.com/Account/Login?ReturnUrl=%2FOrder%2FVersionHistory
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/kendo/2018.1.221/kendo.aspnetmvc.min.js
+[url] - [code-200] - https://cool.skullcandy.com/resources/js/modernizr-2.6.2.js
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/jquery-ui-1.12.1.js
+
+[url] - [code-200] - https://cool.skullcandy.com/Scripts/kendo/2018.1.221/kendo.all.min.js

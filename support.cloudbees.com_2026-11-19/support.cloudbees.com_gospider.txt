@@ -1,0 +1,67 @@
+https://support.cloudbees.com
+https://support.cloudbees.com/children
+https://support.cloudbees.com/groups
+https://support.cloudbees.com/organizations
+https://support.cloudbees.com/requests
+https://support.cloudbees.com/registration
+https://support.cloudbees.com/plans
+https://support.cloudbees.com/accounts
+https://support.cloudbees.com/account
+https://support.cloudbees.com/proxy
+https://support.cloudbees.com/rules
+https://support.cloudbees.com/tags
+https://support.cloudbees.com/ticket_fields
+https://support.cloudbees.com/reports
+https://support.cloudbees.com/search
+https://support.cloudbees.com/slas
+https://support.cloudbees.com/integrations
+https://support.cloudbees.com/users
+https://support.cloudbees.com/suspended_tickets
+https://support.cloudbees.com/events
+https://support.cloudbees.com/console
+https://support.cloudbees.com/requests/*/satisfaction/
+https://support.cloudbees.com/hc/activity
+https://support.cloudbees.com/hc/change_language/
+https://support.cloudbees.com/hc/communities/public/topics/*?*filter=
+https://support.cloudbees.com/hc/communities/public/questions$
+https://support.cloudbees.com/hc/communities/public/questions?*filter=
+https://support.cloudbees.com/hc/communities/public/questions/unanswered
+https://support.cloudbees.com/hc/*/signin
+https://support.cloudbees.com/hc/requests/
+https://support.cloudbees.com/hc/*/requests/
+https://support.cloudbees.com/hc/*/requests/new
+https://support.cloudbees.com/hc/*/search
+https://support.cloudbees.com/api/v2/help_center/*/articles/*/stats/view
+https://support.cloudbees.com/api/v2/help_center/community/posts/*/stats/view
+https://support.cloudbees.com/access/normal
+https://support.cloudbees.com/access/sso_bypass
+https://support.cloudbees.com/access/unauthenticated
+https://support.cloudbees.com/theming
+https://support.cloudbees.com/knowledge
+https://support.cloudbees.com/access/
+https://support.cloudbees.com/auth/
+https://support.cloudbees.com/cdn-cgi/
+https://support.cloudbees.com/tickets
+https://cloudbees.okta.com/app/zendesk/exkmnj4o1wKGoR5KU5d7/sso/saml?RelayState=https%3A%2F%2Fsupport.cloudbees.com%2Ftickets&brand_id=201144&SAMLRequest=fZFPS8NAEMXv%2FRTL3jfJJrG0S5MSWoRCFWnVg7ft7oQG90%2Fd2dTqp5dGhQrq%0AdeY93szvzeYna8gRAnbeVZQnGZ3XoxlKaw6i6ePebeClB4zkZI1DMSwq2gcn%0AvMQOhZMWUEQlts3NWuRJJg7BR6%2B8oReW%2Fx0SEULsvKNktazo2RCYvoJS83zC%0AdDvNWFnIlk1yWbCyLGTW5pN2t%2BOUrBB7WDmM0sWK5lk%2BZpwzPr3nU1GOBS%2Be%0AKHn8%2Fi5PMkqa77CFd9hbCFsIx07Bw2Zd0X2MBxRpqozv9Q4Ak3dwGvA5Ud6m%0AUilATM%2F30XpgJIb8UP%2Bqn6WXki%2Bmt9LCannnTafeSGOMf10EkBEqGkMPlFz7%0AYGX8mxdP%2BDDpNGsHqQArO9NoHQCRpvVn6s%2Fy6tEH%0A
+https://support.cloudbees.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcloudbees.zendesk.com&auth_origin=201144%2Ctrue%2Ctrue&brand_id=201144&locale=1&return_to=https%3A%2F%2Fsupport.cloudbees.com%2F&theme=hc
+https://support.cloudbees.com/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://support.cloudbees.com/hc/favicon
+https://cloudbees.okta.com/app/zendesk/exkmnj4o1wKGoR5KU5d7/sso/saml?RelayState=https%3A%2F%2Fsupport.cloudbees.com%2Freports&brand_id=201144&SAMLRequest=fZFLT8MwEITv%2FRWW707s9EFjNamiVkiVCkItcODmOhs1wo%2FidUrh16MGkIoE%0AXHdnNLvfzOYna8gRArbeFVQknM7LwQyVNQdZdXHvNvDSAUZyssah7BcF7YKT%0AXmGL0ikLKKOW2%2BpmLbOEy0Pw0Wtv6IXlf4dChBBb7yhZLQt6NgSW8UY0ohmz%0A0STnbMSnnE0BcjbeqazOh1e51jklK8QOVg6jcrGgGc8mTAgm8nuRy9FEiuET%0AJY%2Ff32UJp6T6Dlt4h52FsIVwbDU8bNYF3cd4QJmm2viu3gFg8g6uBnxOtLep%0A0hoQ0%2FN9tOwZyT4%2FlL%2FqZ%2Bml5IvprbKwWt550%2Bo3UhnjXxcBVISCxtABJdc%2B%0AWBX%2F5iUS0U%2FamjW9VIJVranqOgAiTcvP1J%2FllYMP%0A
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.cloudbees.com/hc
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.cloudbees.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://support.cloudbees.com/auth/v3/_next/
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+https://support.cloudbees.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://ok12static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js

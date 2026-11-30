@@ -1,0 +1,17 @@
+https://community.eufy.com/
+https://community.eufy.com/admin/
+https://community.eufy.com/auth/
+https://community.eufy.com/assets/js/browser-update*.js
+https://community.eufy.com/email/
+https://community.eufy.com/session
+https://community.eufy.com/user-api-key
+https://community.eufy.com/*?api_key*
+https://community.eufy.com/*?*api_key*
+https://community.eufy.com/badges
+https://community.eufy.com/my
+https://community.eufy.com/search
+https://community.eufy.com/tag/*/l
+https://community.eufy.com/g
+https://community.eufy.com/t/*/*.rss
+https://community.eufy.com/c/*.rss
+https://community.eufy.com

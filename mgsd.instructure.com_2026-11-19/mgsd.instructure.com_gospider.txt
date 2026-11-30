@@ -1,0 +1,11 @@
+https://mgsd.instructure.com/page_views/
+https://mgsd.instructure.com/login/canvas
+[aws-s3] - instructure-uploads.s3.amazonaws.com
+https://mgsd.instructure.com/privacy_policy
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/40b24042a0c372d2486cb731b4f3f7b2/variables-9dec371ad57e3dd0396f0b2eddb63479.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/en_US-72c7f8f463.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/48040-entry-b20e46e1b948effa.js
+https://mgsd.instructure.com/web-app-manifest/manifest.json
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/timezone/America/New_York-c54723a191.js
+[url] - [code-200] - https://instructure-uploads.s3.amazonaws.com/account_44400000000000001/attachments/3471324/atomicsearch.js
+[url] - [code-200] - https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/main-entry-b968b8188d95ff26.js

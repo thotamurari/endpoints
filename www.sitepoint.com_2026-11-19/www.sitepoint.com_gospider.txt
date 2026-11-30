@@ -1,0 +1,108 @@
+https://www.sitepoint.com/ads.txt
+https://www.sitepoint.com/premium/admin/
+https://www.sitepoint.com/premium/cert/
+https://www.sitepoint.com/premium/search/
+https://www.sitepoint.com/*.json
+https://www.sitepoint.com/*.php
+https://www.sitepoint.com/*.srt
+https://www.sitepoint.com/examples/
+https://www.sitepoint.com/*/community/*?api_key*
+https://www.sitepoint.com/*/community/admin/
+https://www.sitepoint.com/*/community/assets/browser-update*.js
+https://www.sitepoint.com/*/community/auth/
+https://www.sitepoint.com/*/community/badges/
+https://www.sitepoint.com/*/community/c/*.rss
+https://www.sitepoint.com/*/community/email/
+https://www.sitepoint.com/*/community/groups/
+https://www.sitepoint.com/*/community/my
+https://www.sitepoint.com/*/community/search
+https://www.sitepoint.com/*/community/session/
+https://www.sitepoint.com/*/community/t/*/*.rss
+https://www.sitepoint.com/*/community/tag/*/l*
+https://www.sitepoint.com/*/community/tags
+https://www.sitepoint.com/*/community/u/
+https://www.sitepoint.com/*/community/user-api-key/
+https://www.sitepoint.com/*/community/users/
+https://www.sitepoint.com/*/clkg/*
+https://www.sitepoint.com/*/clkn/*
+https://www.sitepoint.com/*?*no_definitions*=*
+https://www.sitepoint.com/*?*no_subcategories*=*
+https://www.sitepoint.com/*?TB_iframe*=*
+https://www.sitepoint.com/*?gp*
+https://www.sitepoint.com/*?period*=*
+https://www.sitepoint.com/*?q*=*
+https://www.sitepoint.com/*?replytocom*=*
+https://www.sitepoint.com/*?time*=*
+https://www.sitepoint.com/*?topic*=*
+https://www.sitepoint.com/*/forums/
+https://www.sitepoint.com/*/premium/
+https://www.sitepoint.com/
+https://www.sitepoint.com
+https://www.sitepoint.com/premium/library/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/8232-29a4a5f887691109.js
+https://www.sitepoint.com/sitepoint.rss
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/pages/search-188f9a402c9a5e23.js
+https://www.sitepoint.com/contact-us/
+https://www.sitepoint.com/premium/pricing/?ref_source=sitepoint&unlock=true&ref_medium=hp-footer
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/VjkkyxUXsGw7ScFMMaqpF/_buildManifest.js
+https://www.sitepoint.com/newsletters/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/webpack-ace08a9798d6463f.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/VjkkyxUXsGw7ScFMMaqpF/_ssgManifest.js
+https://www.sitepoint.com/premium/pricing/
+https://www.sitepoint.com/premium/legals/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/framework-2645a99191cfc5e9.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/5916-de5883960ed9cf4b.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/2388-273fe0a4a63a1dcd.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/9513-9a7e7406138d2654.js
+https://www.sitepoint.com/partnerships/
+https://www.sitepoint.com/premium/library/paths/
+[url] - [code-200] - https://script.tapfiliate.com/tapfiliate.js
+https://www.sitepoint.com/premium/privacy-policy/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/789-0b771d87e7b9170f.js
+https://www.sitepoint.com/premium/sign-in/
+https://www.sitepoint.com/premium-for-teams/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/pages/_app-1e93ded9f2593c2c.js
+https://www.sitepoint.com/save-on-saas/
+[url] - [code-200] - https://www.sitepoint.com/premium/_next/static/chunks/main-c648b7b1b60f81e4.js
+https://www.sitepoint.com/write-for-us/
+https://www.sitepoint.com/community/
+https://www.sitepoint.com/about-us/
+
+https://www.sitepoint.com/404
+https://www.sitepoint.com/account/membership
+https://www.sitepoint.com/account/membership/pause
+https://www.sitepoint.com/account
+https://www.sitepoint.com/_error
+https://www.sitepoint.com/_code-editor
+https://www.sitepoint.com/account/settings
+https://www.sitepoint.com/search
+https://www.sitepoint.com/account/linked-account
+https://www.sitepoint.com/account/membership/cancel
+https://www.sitepoint.com/paths/[slug]
+https://www.sitepoint.com/account/change-password
+https://www.sitepoint.com/articles/new
+https://www.sitepoint.com/account/payments
+https://www.sitepoint.com/assessments/[slug]/take
+https://www.sitepoint.com/dashboard/[slug]
+https://www.sitepoint.com/forgot-password
+https://www.sitepoint.com/onboarding/[step]
+https://www.sitepoint.com/account/credit_card/new
+https://www.sitepoint.com/almost-done
+https://www.sitepoint.com/account/update-profile
+https://www.sitepoint.com/articles
+https://www.sitepoint.com/thankyou
+https://www.sitepoint.com/dashboard
+https://www.sitepoint.com/articles/[id]/edit
+https://www.sitepoint.com/books/[slug]
+https://www.sitepoint.com/tech-talks/[conference]/[talk]
+https://www.sitepoint.com/toolbox
+https://www.sitepoint.com/products/[gid]
+https://www.sitepoint.com/pricing
+https://www.sitepoint.com/sign-in
+https://www.sitepoint.com/books/[slug]/read/1
+https://www.sitepoint.com/courses/[slug]
+https://www.sitepoint.com/sign-up
+https://www.sitepoint.com/forgot-password/reset
+https://www.sitepoint.com/_app
+https://www.sitepoint.com/upgrade

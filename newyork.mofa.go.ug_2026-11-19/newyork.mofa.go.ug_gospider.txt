@@ -1,0 +1,126 @@
+https://newyork.mofa.go.ug/
+https://newyork.mofa.go.ug/core/*.css$
+https://newyork.mofa.go.ug/core/*.css?
+https://newyork.mofa.go.ug/core/*.js$
+https://newyork.mofa.go.ug/core/*.js?
+https://newyork.mofa.go.ug/core/*.gif
+https://newyork.mofa.go.ug/core/*.jpg
+https://newyork.mofa.go.ug/core/*.jpeg
+https://newyork.mofa.go.ug/core/*.png
+https://newyork.mofa.go.ug/core/*.svg
+https://newyork.mofa.go.ug/profiles/*.css$
+https://newyork.mofa.go.ug/profiles/*.css?
+https://newyork.mofa.go.ug/profiles/*.js$
+https://newyork.mofa.go.ug/profiles/*.js?
+https://newyork.mofa.go.ug/profiles/*.gif
+https://newyork.mofa.go.ug/profiles/*.jpg
+https://newyork.mofa.go.ug/profiles/*.jpeg
+https://newyork.mofa.go.ug/profiles/*.png
+https://newyork.mofa.go.ug/profiles/*.svg
+https://newyork.mofa.go.ug/core/
+https://newyork.mofa.go.ug/profiles/
+https://newyork.mofa.go.ug/README.md
+https://newyork.mofa.go.ug/composer/Metapackage/README.txt
+https://newyork.mofa.go.ug/composer/Plugin/ProjectMessage/README.md
+https://newyork.mofa.go.ug/composer/Plugin/Scaffold/README.md
+https://newyork.mofa.go.ug/composer/Plugin/VendorHardening/README.txt
+https://newyork.mofa.go.ug/composer/Template/README.txt
+https://newyork.mofa.go.ug/modules/README.txt
+https://newyork.mofa.go.ug/sites/README.txt
+https://newyork.mofa.go.ug/themes/README.txt
+https://newyork.mofa.go.ug/web.config
+https://newyork.mofa.go.ug/admin/
+https://newyork.mofa.go.ug/comment/reply/
+https://newyork.mofa.go.ug/filter/tips
+https://newyork.mofa.go.ug/node/add/
+https://newyork.mofa.go.ug/search/
+https://newyork.mofa.go.ug/user/register
+https://newyork.mofa.go.ug/user/password
+https://newyork.mofa.go.ug/user/login
+https://newyork.mofa.go.ug/user/logout
+https://newyork.mofa.go.ug/media/oembed
+https://newyork.mofa.go.ug/*/media/oembed
+https://newyork.mofa.go.ug/index.php/admin/
+https://newyork.mofa.go.ug/index.php/comment/reply/
+https://newyork.mofa.go.ug/index.php/filter/tips
+https://newyork.mofa.go.ug/index.php/node/add/
+https://newyork.mofa.go.ug/index.php/search/
+https://newyork.mofa.go.ug/index.php/user/password
+https://newyork.mofa.go.ug/index.php/user/register
+https://newyork.mofa.go.ug/index.php/user/login
+https://newyork.mofa.go.ug/index.php/user/logout
+https://newyork.mofa.go.ug/index.php/media/oembed
+https://newyork.mofa.go.ug/index.php/*/media/oembed
+https://newyork.mofa.go.ug
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/particles/particles.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/js/imagesloader.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/jquery.appear.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easypiechart.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/owl-carousel/owl.carousel.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/waypoint.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/jquery.easing.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/js/bootstrap.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/core/assets/vendor/jquery/jquery.min.js?v=3.7.1
+[url] - [code-200] - https://newyork.mofa.go.ug/core/misc/drupal.init.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.2.9
+https://newyork.mofa.go.ug/service/mobilization-external-resources-ugandas-development
+[url] - [code-200] - https://newyork.mofa.go.ug/core/misc/drupalSettingsLoader.js?v=10.2.9
+https://newyork.mofa.go.ug/mofa
+https://newyork.mofa.go.ug/node/234
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/masonry.pkgd.min.js?v=10.2.9
+https://newyork.mofa.go.ug/service/attracting-diaspora-direct-investment
+https://newyork.mofa.go.ug/node/241
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/jquery.typer/src/jquery.typer.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/jquery-migrate.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/modernizr.custom.js?v=10.2.9
+https://newyork.mofa.go.ug/basic-page/about-us
+https://newyork.mofa.go.ug/node/242
+https://newyork.mofa.go.ug/taxonomy/term/3
+https://newyork.mofa.go.ug/node/1
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/count-to.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/aos.js?v=10.2.9
+https://newyork.mofa.go.ug/article/permanent-representative-rwanda-un-pays-courtsy-call
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/magnific/jquery.magnific-popup.min.js?v=10.2.9
+https://newyork.mofa.go.ug/basic-page/about-us-2
+https://newyork.mofa.go.ug/search/node
+https://newyork.mofa.go.ug/node/235
+https://newyork.mofa.go.ug/basic-page/how-contact-us
+https://newyork.mofa.go.ug/publications/mofa-newsletter-august-2024-vol-6
+https://newyork.mofa.go.ug/publications/mofa-newsletter-may-2024-vol-3
+https://newyork.mofa.go.ug/basic-page/location
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/isotope.pkgd.min.js?v=10.2.9
+https://newyork.mofa.go.ug/publications/mofa-newsletter-june-2024-vol-4
+[url] - [code-200] - https://newyork.mofa.go.ug/core/misc/drupal.js?v=10.2.9
+https://newyork.mofa.go.ug/service/diaspora-services
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/js/main.js?v=10.2.9
+
+https://newyork.mofa.go.ug/contact-us
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/popup-gallery/js/lightgallery.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x
+https://newyork.mofa.go.ug/blogs-grid
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_content_builder/vendor/main.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/quotes_rotator/js/jquery.cbpQTRotator.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/extlink/js/extlink.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/slick/slick.min.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/core/assets/vendor/jquery/jquery.js?v=3.7.1
+https://newyork.mofa.go.ug/node/243
+https://newyork.mofa.go.ug/article/deputy-speaker-11th-parliament-rt-hon-thomas-tayebwa-pays-visit-mission
+[url] - [code-200] - https://newyork.mofa.go.ug/themes/gavias_winnex/vendor/jquery.nicescroll.min.js?v=10.2.9
+https://newyork.mofa.go.ug/service/mobilization-diaspora-improving-image-uganda
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js,qv=1.x.pagespeed.jm.q0YfARnNfj.js
+[url] - [code-200] - https://newyork.mofa.go.ug/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/facebook_block/facebook_block.js?v=10.2.9
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x
+[url] - [code-200] - https://newyork.mofa.go.ug/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x

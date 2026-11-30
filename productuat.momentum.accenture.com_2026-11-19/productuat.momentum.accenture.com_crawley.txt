@@ -1,0 +1,28 @@
+https://productuat.momentum.accenture.com/
+https://productuat.momentum.accenture.com/images/favicon.ico
+https://productuat.momentum.accenture.com/envconf.js
+https://productuat.momentum.accenture.com/js/version-loader.js
+https://productuat.momentum.accenture.com/build-version
+https://productuat.momentum.accenture.com/uive/build-version
+https://productuat.momentum.accenture.com/uivd/build-version
+https://productuat.momentum.accenture.com/uiins/build-version
+https://productuat.momentum.accenture.com/js/react.development.min.js
+https://productuat.momentum.accenture.com/js/react-dom.development.min.js
+https://productuat.momentum.accenture.com/js/single-spa.min.js
+https://productuat.momentum.accenture.com/app-root-config.js?v=
+https://productuat.momentum.accenture.com/app-tofv25.js?v=
+https://productuat.momentum.accenture.com/uive/app-tove25.js?v=
+https://productuat.momentum.accenture.com/uivd/app-tovd25.js?v=
+https://productuat.momentum.accenture.com/uiins/app-moins25.js?v=
+https://productuat.momentum.accenture.com/js/import-map-overrides.js
+https://productuat.momentum.accenture.com/js/system.min.js
+https://productuat.momentum.accenture.com/js/amd.min.js
+https://productuat.momentum.accenture.com/app-bootstrap.js
+https//
+ (SystemJS https://git.io/JvFET#
+See https://single-spa.js.org/error/?code=
+ https://git.io/JvFET#
+Refactor your code to use setState instead (see https://github.com/facebook/react/issues/3236).
+%s: `key` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)
+%s: `ref` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)
+Component "%s" contains the string ref "%s". Support for string refs will be removed in a future major release. This case cannot be automatically converted to an arrow function. We ask you to manually fix this case by using useRef() or createRef() instead. Learn more about using refs safely here: https://reactjs.org/link/strict-mode-string-ref

@@ -1,0 +1,138 @@
+https://vccourses.cs.ovgu.de/
+https://vccourses.cs.ovgu.de/autocomplete/users
+https://vccourses.cs.ovgu.de/autocomplete/projects
+https://vccourses.cs.ovgu.de/search
+https://vccourses.cs.ovgu.de/admin
+https://vccourses.cs.ovgu.de/profile
+https://vccourses.cs.ovgu.de/dashboard
+https://vccourses.cs.ovgu.de/users
+https://vccourses.cs.ovgu.de/api/v*
+https://vccourses.cs.ovgu.de/help
+https://vccourses.cs.ovgu.de/s/
+https://vccourses.cs.ovgu.de/-/profile
+https://vccourses.cs.ovgu.de/-/profile/
+https://vccourses.cs.ovgu.de/-/user_settings/
+https://vccourses.cs.ovgu.de/-/ide/
+https://vccourses.cs.ovgu.de/-/experiment
+https://vccourses.cs.ovgu.de/users/sign_in
+https://vccourses.cs.ovgu.de/users/sign_up
+https://vccourses.cs.ovgu.de/users/*/snippets
+https://vccourses.cs.ovgu.de/*/new
+https://vccourses.cs.ovgu.de/*/edit
+https://vccourses.cs.ovgu.de/*/raw
+https://vccourses.cs.ovgu.de/*/realtime_changes
+https://vccourses.cs.ovgu.de/groups/*/-/analytics
+https://vccourses.cs.ovgu.de/groups/*/-/analytics/
+https://vccourses.cs.ovgu.de/groups/*/-/insights/
+https://vccourses.cs.ovgu.de/groups/*/-/issues_analytics
+https://vccourses.cs.ovgu.de/groups/*/-/contribution_analytics
+https://vccourses.cs.ovgu.de/groups/*/-/group_members
+https://vccourses.cs.ovgu.de/groups/*/-/saml/
+https://vccourses.cs.ovgu.de/groups/*/-/saml_group_links
+https://vccourses.cs.ovgu.de/groups/*/-/settings/
+https://vccourses.cs.ovgu.de/groups/*/-/billings
+https://vccourses.cs.ovgu.de/groups/*/-/hooks
+https://vccourses.cs.ovgu.de/groups/*/-/projects
+https://vccourses.cs.ovgu.de/*/*.git$
+https://vccourses.cs.ovgu.de/*/*.git/*
+https://vccourses.cs.ovgu.de/*/archive/
+https://vccourses.cs.ovgu.de/*/repository/archive*
+https://vccourses.cs.ovgu.de/*/activity
+https://vccourses.cs.ovgu.de/*/-/project_members
+https://vccourses.cs.ovgu.de/*/-/blame/
+https://vccourses.cs.ovgu.de/*/-/branches
+https://vccourses.cs.ovgu.de/*/-/commits/
+https://vccourses.cs.ovgu.de/*/-/commit
+https://vccourses.cs.ovgu.de/*/commit/*.patch
+https://vccourses.cs.ovgu.de/*/commit/*.diff
+https://vccourses.cs.ovgu.de/*/-/compare/
+https://vccourses.cs.ovgu.de/*/-/network/
+https://vccourses.cs.ovgu.de/*/path_locks
+https://vccourses.cs.ovgu.de/*/merge_requests/*.patch
+https://vccourses.cs.ovgu.de/*/merge_requests/*.diff
+https://vccourses.cs.ovgu.de/*/merge_requests/*/diffs
+https://vccourses.cs.ovgu.de/*/services
+https://vccourses.cs.ovgu.de/*/uploads/
+https://vccourses.cs.ovgu.de/*/-/import
+https://vccourses.cs.ovgu.de/*/-/requirements_management/
+https://vccourses.cs.ovgu.de/*/-/pipelines
+https://vccourses.cs.ovgu.de/*/-/pipeline_schedules
+https://vccourses.cs.ovgu.de/*/-/jobs
+https://vccourses.cs.ovgu.de/*/-/ci/
+https://vccourses.cs.ovgu.de/*/-/quality/
+https://vccourses.cs.ovgu.de/*/-/licenses
+https://vccourses.cs.ovgu.de/*/-/security/
+https://vccourses.cs.ovgu.de/*/-/dependencies
+https://vccourses.cs.ovgu.de/*/-/audit_events
+https://vccourses.cs.ovgu.de/*/-/on_demand_scans
+https://vccourses.cs.ovgu.de/*/-/feature_flags
+https://vccourses.cs.ovgu.de/*/-/ml/
+https://vccourses.cs.ovgu.de/*/-/environments
+https://vccourses.cs.ovgu.de/*/-/clusters
+https://vccourses.cs.ovgu.de/*/-/terraform
+https://vccourses.cs.ovgu.de/*/-/terraform_module_registry
+https://vccourses.cs.ovgu.de/*/-/*/configuration
+https://vccourses.cs.ovgu.de/*/-/error_tracking
+https://vccourses.cs.ovgu.de/*/-/metrics
+https://vccourses.cs.ovgu.de/*/-/alert_management
+https://vccourses.cs.ovgu.de/*/-/incidents
+https://vccourses.cs.ovgu.de/*/-/oncall_schedules
+https://vccourses.cs.ovgu.de/*/-/escalation_policies
+https://vccourses.cs.ovgu.de/*/-/*/service_desk
+https://vccourses.cs.ovgu.de/*/-/analytics
+https://vccourses.cs.ovgu.de/*/-/analytics/
+https://vccourses.cs.ovgu.de/*/-/value_stream_analytics
+https://vccourses.cs.ovgu.de/*/-/graphs/
+https://vccourses.cs.ovgu.de/*/insights/
+https://vccourses.cs.ovgu.de/*/-/pipelines/
+https://vccourses.cs.ovgu.de/*/-/settings/
+https://vccourses.cs.ovgu.de/*/-/hooks
+https://vccourses.cs.ovgu.de/*/-/usage_quotas
+https://vccourses.cs.ovgu.de/search/opensearch.xml
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-graphql_explorer-pages.admin.application_settings.service_accounts-pages.admin.applications--b635524d.b3338b4b.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.deploy_keys.index-pages.admin.deploy_keys.index.vue3-pages.admin.groups.index-pa-95f4ca76.204c76b4.chunk.js
+https://vccourses.cs.ovgu.de/-/manifest.json
+https://vccourses.cs.ovgu.de/explore
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/tracker.1eb446cb.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-5ffc317d.0bcd8c23.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.issues.vue3-pages.dash-f8003152.f196957a.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.application_settings.service_accounts-pages.explore.analytics_dashboards-pages.e-306889d5.8b0f4475.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/0dcf7166.fee24f6c.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.dashboard.home-pages.registrations.new-pages.root-pages.root.vue3-pages.sessions.new-p-a41aff06.d68c093a.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.e1736b7d.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.dashboard.home-pages.projects.snippets.show-pages.projects.snippets.show.vue3-pages.ro-3e3d840b.db458a62.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.abuse_reports.show-pages.dashboard.issues-pages.dashboard.work_items-pages.group-b344e337.050faeee.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.admin.application_settings.general-pages.admin.application_settings.service_accounts-p-03200518.ed8822a6.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/pages.sessions.new.1980aed2.chunk.js
+https://vccourses.cs.ovgu.de/help/user/_index.md
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/runtime.ea79027a.bundle.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.search.show-super_sidebar.e41625fd.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.registrations.new-pages.sessions.new.e2ddcfe6.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.search.show-pages.search.show.vue3-super_sidebar-super_sidebar.vue3.e1ab1d65.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/pages.help.index.6a599929.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/super_sidebar.ff1bc863.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-super_sidebar-super_sidebar.vue3.e38d27a4.chunk.js
+https://vccourses.cs.ovgu.de/help/subscriptions/_index.md
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.search.show-pages.search.show.vue3.10db9ce8.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.groups.saved_views.show-pages.groups.work_items-pages.groups.work_items.show-pages.pro-164ac21d.01932e06.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/pages.search.show.4d445baf.chunk.js
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.dashboard.home-pages.projects.wikis-pages.projects.wikis.diff-pages.projects.wikis.dif-f71a1250.0b5e3635.chunk.js
+https://vccourses.cs.ovgu.de/help/administration/_index.md
+https://vccourses.cs.ovgu.de/help/install/_index.md
+[url] - [code-200] - https://vccourses.cs.ovgu.de/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.sh-4ce70f9d.15dca315.chunk.js
+https://vccourses.cs.ovgu.de/help/user/gitlab_duo/_index.md
+https://vccourses.cs.ovgu.de/help/
+https://vccourses.cs.ovgu.de/help/user/profile/account/two_factor_authentication.md
+https://vccourses.cs.ovgu.de/help/administration/backup_restore/_index.md
+https://vccourses.cs.ovgu.de/help/tutorials/_index.md
+https://vccourses.cs.ovgu.de/help/user/profile/_index.md
+https://vccourses.cs.ovgu.de/help/api/rest/_index.md
+https://vccourses.cs.ovgu.de/help/instance_configuration
+https://vccourses.cs.ovgu.de/help/administration/reference_architectures/_index.md
+https://vccourses.cs.ovgu.de/help/ci/runners/configure_runners.md
+https://vccourses.cs.ovgu.de/help/update/_index.md
+https://vccourses.cs.ovgu.de/help/administration/auth/_index.md
+https://vccourses.cs.ovgu.de/help/policy/maintenance.md
+https://vccourses.cs.ovgu.de/help/user/ssh.md
+
+https://vccourses.cs.ovgu.de/help/ci/environments/_index.md

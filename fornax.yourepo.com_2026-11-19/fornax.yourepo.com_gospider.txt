@@ -1,0 +1,10 @@
+https://fornax.yourepo.com/
+https://fornax.yourepo.com/.well-known/
+https://fornax.yourepo.com/Release
+https://fornax.yourepo.com/cgi-bin
+https://fornax.yourepo.com/payment_endpoint
+https://fornax.yourepo.com/*.inc$
+https://fornax.yourepo.com/*.cgi
+https://fornax.yourepo.com/*.bz2$
+https://fornax.yourepo.com/*.deb$
+https://fornax.yourepo.com

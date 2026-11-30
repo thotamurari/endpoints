@@ -1,0 +1,73 @@
+https://data.nwo.nl/core/*.css$
+https://data.nwo.nl/core/*.css?
+https://data.nwo.nl/core/*.js$
+https://data.nwo.nl/core/*.js?
+https://data.nwo.nl/core/*.gif
+https://data.nwo.nl/core/*.jpg
+https://data.nwo.nl/core/*.jpeg
+https://data.nwo.nl/core/*.png
+https://data.nwo.nl/core/*.svg
+https://data.nwo.nl/profiles/*.css$
+https://data.nwo.nl/profiles/*.css?
+https://data.nwo.nl/profiles/*.js$
+https://data.nwo.nl/profiles/*.js?
+https://data.nwo.nl/profiles/*.gif
+https://data.nwo.nl/profiles/*.jpg
+https://data.nwo.nl/profiles/*.jpeg
+https://data.nwo.nl/profiles/*.png
+https://data.nwo.nl/profiles/*.svg
+https://data.nwo.nl/core/
+https://data.nwo.nl/profiles/
+https://data.nwo.nl/README.md
+https://data.nwo.nl/composer/Metapackage/README.txt
+https://data.nwo.nl/composer/Plugin/ProjectMessage/README.md
+https://data.nwo.nl/composer/Plugin/Scaffold/README.md
+https://data.nwo.nl/composer/Plugin/VendorHardening/README.txt
+https://data.nwo.nl/composer/Template/README.txt
+https://data.nwo.nl/modules/README.txt
+https://data.nwo.nl/sites/README.txt
+https://data.nwo.nl/themes/README.txt
+https://data.nwo.nl/web.config
+https://data.nwo.nl/admin/
+https://data.nwo.nl/comment/reply/
+https://data.nwo.nl/filter/tips
+https://data.nwo.nl/node/add/
+https://data.nwo.nl/search/
+https://data.nwo.nl/user/register
+https://data.nwo.nl/user/password
+https://data.nwo.nl/user/login
+https://data.nwo.nl/user/logout
+https://data.nwo.nl/media/oembed
+https://data.nwo.nl/*/media/oembed
+https://data.nwo.nl/index.php/admin/
+https://data.nwo.nl/index.php/comment/reply/
+https://data.nwo.nl/index.php/filter/tips
+https://data.nwo.nl/index.php/node/add/
+https://data.nwo.nl/index.php/search/
+https://data.nwo.nl/index.php/user/password
+https://data.nwo.nl/index.php/user/register
+https://data.nwo.nl/index.php/user/login
+https://data.nwo.nl/index.php/user/logout
+https://data.nwo.nl/index.php/media/oembed
+https://data.nwo.nl/index.php/*/media/oembed
+https://data.nwo.nl/search
+https://data.nwo.nl/zoeken
+https://data.nwo.nl/zoeken/
+https://data.nwo.nl/en/search
+https://data.nwo.nl/en/search/
+https://data.nwo.nl
+[url] - [code-200] - https://cdn-eu.readspeaker.com/script/4583/webReader/webReader.js?pids=wr
+[url] - [code-200] - https://data.nwo.nl/modules/contrib/cookies/js/cookiesjsr.conf.js?v=10.6.20
+[url] - [code-200] - https://data.nwo.nl/sites/dataportaal/files/js/js_7P3BDKd5cUD2zqHEYq3m6rnLyewq-3oJoi39JAVGAis.js?scope=footer&delta=0&language=nl&theme=dataportaal&include=eJx1keFuwyAMhF8oGY-EjOMSNy5G2FG2t1-UUDVdtR_ouO-k4yTSFmF1RX1UIacokEgsACKZcRJ6i4e0RVRdmCxmhxz--KGb0PVubaBvFy5LmNpaQb66HcqmEQrO2sIpB0lgFNLqroVRi71gFk0g4_2CbONKbZw5z7IfH014orPoOcQ3du-sal1rwJlwGREEHuw_R9AIJqsEC7WwNzN-0H3LjfMHvtyPzAgazmEvl2gOvlq8AZJfQyq-v3uMEWjPCT08JZo255KHbqHy2zeEf_gvzwe3DQ
+[url] - [code-200] - https://data.nwo.nl/sites/dataportaal/files/js/js_iXkouMrxXIIq4FQ9z2n-Gbo1Os2CfsSULeoHDyIT5Ms.js?scope=header&delta=0&language=nl&theme=dataportaal&include=eJx1keFuwyAMhF8oGY-EjOMSNy5G2FG2t1-UUDVdtR_ouO-k4yTSFmF1RX1UIacokEgsACKZcRJ6i4e0RVRdmCxmhxz--KGb0PVubaBvFy5LmNpaQb66HcqmEQrO2sIpB0lgFNLqroVRi71gFk0g4_2CbONKbZw5z7IfH014orPoOcQ3du-sal1rwJlwGREEHuw_R9AIJqsEC7WwNzN-0H3LjfMHvtyPzAgazmEvl2gOvlq8AZJfQyq-v3uMEWjPCT08JZo255KHbqHy2zeEf_gvzwe3DQ
+[url] - [code-200] - https://data.nwo.nl/libraries/cookiesjsr/dist/cookiesjsr-preloader.min.js?v=10.6.20
+[url] - [code-200] - https://data.nwo.nl/sites/dataportaal/files/js/js_857ZstUTYfvGqmHGw8wf50y_PiVRSDnfNCyLzan36mQ.js?scope=header&delta=4&language=nl&theme=dataportaal&include=eJx1keFuwyAMhF8oGY-EjOMSNy5G2FG2t1-UUDVdtR_ouO-k4yTSFmF1RX1UIacokEgsACKZcRJ6i4e0RVRdmCxmhxz--KGb0PVubaBvFy5LmNpaQb66HcqmEQrO2sIpB0lgFNLqroVRi71gFk0g4_2CbONKbZw5z7IfH014orPoOcQ3du-sal1rwJlwGREEHuw_R9AIJqsEC7WwNzN-0H3LjfMHvtyPzAgazmEvl2gOvlq8AZJfQyq-v3uMEWjPCT08JZo255KHbqHy2zeEf_gvzwe3DQ
+
+[url] - [code-200] - https://data.nwo.nl/sites/dataportaal/files/js/js_608dk-4CVEYJMqSvWkeeFGekjIv4UrVr4O8mweUulME.js?scope=header&delta=0&language=en&theme=dataportaal&include=eJx1Uu2SwyAIfCFTH8lBQ42NFUfIJXn7M8ZOv-7-BHaXWRBiUQSLwS0T42iuIVbIGhYhw4u9B1H27xKPCQtEZVdzVDu654iCJoLFWB2cQ-ZgI77JR7kjmgOy8QJef2DVge7xxkXhJjGkWY9lyRAvHaorOBR-sCe6_ARceYAbbCqtZCC5iYo-Q2MsMGq7iFAKjhI_yeYwCHkf8cn6SBbicDsLH9PJGo6lNC5TXrJ2E7p5cBCh7mxvQkEYOSPMWHT1Cu6LrQNcg_-iX_KmMUJxk67m0bCALGzasK8iJql92zARymOELp7BMBUJyb8pe6K033k4cZPaDnVfaCWG9jZL27CG0fe2vaj9DGYMDMelj7uw6t0gh7fT6394dVq176VdrqXmSM0UWKjsusdf_9kQkA
+[url] - [code-200] - https://data.nwo.nl/sites/dataportaal/files/js/js_857ZstUTYfvGqmHGw8wf50y_PiVRSDnfNCyLzan36mQ.js?scope=header&delta=4&language=en&theme=dataportaal&include=eJx1Uu2SwyAIfCFTH8lBQ42NFUfIJXn7M8ZOv-7-BHaXWRBiUQSLwS0T42iuIVbIGhYhw4u9B1H27xKPCQtEZVdzVDu654iCJoLFWB2cQ-ZgI77JR7kjmgOy8QJef2DVge7xxkXhJjGkWY9lyRAvHaorOBR-sCe6_ARceYAbbCqtZCC5iYo-Q2MsMGq7iFAKjhI_yeYwCHkf8cn6SBbicDsLH9PJGo6lNC5TXrJ2E7p5cBCh7mxvQkEYOSPMWHT1Cu6LrQNcg_-iX_KmMUJxk67m0bCALGzasK8iJql92zARymOELp7BMBUJyb8pe6K033k4cZPaDnVfaCWG9jZL27CG0fe2vaj9DGYMDMelj7uw6t0gh7fT6394dVq176VdrqXmSM0UWKjsusdf_9kQkA
+[url] - [code-200] - https://data.nwo.nl/sites/dataportaal/files/js/js_VB63wT9p-_CqJ_XfrO_boFywCgY6henq3CTrHEbaEHM.js?scope=footer&delta=0&language=en&theme=dataportaal&include=eJx1Uu2SwyAIfCFTH8lBQ42NFUfIJXn7M8ZOv-7-BHaXWRBiUQSLwS0T42iuIVbIGhYhw4u9B1H27xKPCQtEZVdzVDu654iCJoLFWB2cQ-ZgI77JR7kjmgOy8QJef2DVge7xxkXhJjGkWY9lyRAvHaorOBR-sCe6_ARceYAbbCqtZCC5iYo-Q2MsMGq7iFAKjhI_yeYwCHkf8cn6SBbicDsLH9PJGo6lNC5TXrJ2E7p5cBCh7mxvQkEYOSPMWHT1Cu6LrQNcg_-iX_KmMUJxk67m0bCALGzasK8iJql92zARymOELp7BMBUJyb8pe6K033k4cZPaDnVfaCWG9jZL27CG0fe2vaj9DGYMDMelj7uw6t0gh7fT6394dVq176VdrqXmSM0UWKjsusdf_9kQkA
+https://data.nwo.nl/calamity/check
+https://data.nwo.nl/sites/dataportaal/files/js/version
+https://data.nwo.nl/entity_popularity/beacon
+https://data.nwo.nl/sites/dataportaal/files/js/menu
+[url] - [code-200] - https://platform.twitter.com/widgets.js

@@ -1,0 +1,17 @@
+https://auth.green.ch/robots.txt
+https://auth.green.ch/sitemap.xml
+https://auth.green.ch/
+https://auth.green.ch/js/core/forms.js
+https://auth.green.ch/css/tailwind.css
+https://auth.green.ch/account/login?returnUrl=https%3A%2F%2Fmy.green.ch%2FSecure%2FLogin.aspx
+https://auth.green.ch/Home/GetLogo
+https://auth.green.ch/js/features/password-validation.js
+https://auth.green.ch/js/core/notifications.js
+https://auth.green.ch/js/core/ajax.js
+https://auth.green.ch/js/core/focus-management.js
+https://auth.green.ch/Account/SetLanguage
+https://auth.green.ch/js/features/captcha.js
+https://auth.green.ch/js/features/account-forms.js
+https://auth.green.ch/js/features/language-selector.js
+https://auth.green.ch/js/app.js
+https://auth.green.ch/js/features/input-formatting.js

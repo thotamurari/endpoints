@@ -1,0 +1,60 @@
+https://cameofameo.atlassian.net/
+https://cameofameo.atlassian.net/wiki/
+https://cameofameo.atlassian.net/sr/
+https://cameofameo.atlassian.net/si/
+https://cameofameo.atlassian.net/charts
+https://cameofameo.atlassian.net/secure/ConfigureReport.jspa
+https://cameofameo.atlassian.net/secure/ConfigureReport!default.jspa
+https://cameofameo.atlassian.net/secure/admin/
+https://cameofameo.atlassian.net/l/cx/
+https://cameofameo.atlassian.net/login
+https://cameofameo.atlassian.net/logout
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F741c09d8-6b5a-49d8-81c8-453b7bd258b9%26continue%3Dhttps%253A%252F%252Fcameofameo.atlassian.net%252F&application=jira&orgId=da3d4f71-03fe-4e7d-a15a-24bb8a604c12
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fcameofameo.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F741c09d8-6b5a-49d8-81c8-453b7bd258b9%26continue%3Dhttps%253A%252F%252Fcameofameo.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=da3d4f71-03fe-4e7d-a15a-24bb8a604c12
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F741c09d8-6b5a-49d8-81c8-453b7bd258b9%26continue%3Dhttps%253A%252F%252Fcameofameo.atlassian.net&application=jira&orgId=da3d4f71-03fe-4e7d-a15a-24bb8a604c12
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.runtime.5b03e86f.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.27ed6286.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-fragment-navigation-skeleton-empty.1acfa802.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.74465843.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.48292ae7.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.runtime.dd331a47.js
+https://cameofameo.atlassian.net/osd.jsp
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.runtime.62bfe7f0.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~atlaskit~ar.runtime.039fca12.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~stable~ar.05fd2121.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~atlassian~ar.7a11b389.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.runtime.bea6052b.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/global-single-fragment.runtime.a38b124b.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~stable~ar.d2bd2dd4.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~ar.85882cbf.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~commons~ar.55360afa.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js.js
+
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlaskit~ar.runtime.3afdab02.js
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~vendor~atlassian~ar.03b58ab3.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/87c487a95a577892841d6dc5e5e75ce0/_/download/contextbatch/js/atl.global,jira.global,-_super/batch.js?locale=en-US
+[url] - [code-200] - https://jira-fe.prod-east.frontend.public.atl-paas.net/assets/shared~atlassian-navigation~vendor~ar.a0765cb8.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/d92cffc45baffc167edf089db7a8d24d/_/download/contextbatch/js/_super/batch.js?locale=en-US
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+https://cameofameo.atlassian.net/rest/menu/latest/appswitcher
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/atlassian-plugins-webresource-plugin/js/bigpipe/bigpipe.js
+https://cameofameo.atlassian.net/admin/billing/addapplication
+https://cameofameo.atlassian.net/wiki
+https://cameofameo.atlassian.net/rest/menu/latest/userdata/
+https://cameofameo.atlassian.net/admin/billing/addapplication?product=confluence.ondemand
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/bigpipe.js
+https://cameofameo.atlassian.net/jira/flag
+https://cameofameo.atlassian.net/jira/ajs/ajax/smart-ajax
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F741c09d8-6b5a-49d8-81c8-453b7bd258b9%26continue%3Dhttps%253A%252F%252Fcameofameo.atlassian.net%252Fplugins%252Fservlet%252Fcustomize-application-navigator&application=jira&orgId=da3d4f71-03fe-4e7d-a15a-24bb8a604c12
+https://cameofameo.atlassian.net/jira/util/logger
+https://cameofameo.atlassian.net/jira/analytics
+https://cameofameo.atlassian.net/jira/util/data/meta
+https://cameofameo.atlassian.net/jira/skate
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/bigpipe.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/34fe461144f62d8b3eb7b74d1b2294cd/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-js/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/bigpipe.js
+[url] - [code-200] - https://d13qk5ebwzswiw.cloudfront.net/cameofameo.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-CDN/ayfoie/b/0/827490b7b225b9b9dcc1791bf339fc8b/_/download/batch/com.atlassian.plugins.atlassian-plugins-webresource-plugin:bigpipe-init/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/atlassian-plugins-webresource-plugin/js/bigpipe/initBigpipe.js

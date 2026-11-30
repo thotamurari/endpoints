@@ -1,0 +1,57 @@
+https://bronze.com.ar/wp-content/uploads/wc-logs/
+https://bronze.com.ar/wp-content/uploads/woocommerce_transient_files/
+https://bronze.com.ar/wp-content/uploads/woocommerce_uploads/
+https://bronze.com.ar/*?add-to-cart=
+https://bronze.com.ar/*?*add-to-cart=
+https://bronze.com.ar/wp-admin/
+https://bronze.com.ar/wp-admin/admin-ajax.php
+https://bronze.com.ar
+https://bronze.com.ar/wp-login.php?redirect_to=https%3A%2F%2Fbronze.com.ar%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/user-profile.min.js?ver=7.0.9
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/user-profile.js?ver=7.0.9
+
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/clipboard.min.js?ver=2.0.11
+https://bronze.com.ar/wp-login.php?action=lostpassword
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/wp-util.min.js?ver=7.0.9
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/a11y.js?ver=af934e5259bc51b8718e
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/i18n.js?ver=781d11515ad3d91786ec
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/hooks.js?ver=7496969728ca0f95732d
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/password-strength-meter.js?ver=7.0.9
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/wp-util.js?ver=7.0.9
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/password-strength-meter.min.js?ver=7.0.9
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/dist/dom-ready.js?ver=a06281ae5cf5500e9317
+https://bronze.com.ar/
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/underscore.js?ver=1.13.8
+https://bronze.com.ar/contactanos/
+https://bronze.com.ar/como-comprar/
+https://bronze.com.ar/f-a-q/
+https://bronze.com.ar/cart/
+https://bronze.com.ar/mantenimiento/
+https://bronze.com.ar/mi-cuenta/
+https://bronze.com.ar/formas-de-envio/
+https://bronze.com.ar/my-account/
+https://bronze.com.ar/checkout/
+https://bronze.com.ar/politicas-de-cambio/
+https://bronze.com.ar/password-recovery/
+https://bronze.com.ar/rm_login/
+https://bronze.com.ar/tienda/
+https://bronze.com.ar/finalizar-compra/
+https://bronze.com.ar/wp-login.php
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/password-strength-meter.js?ver=7.0.8
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/user-profile.min.js?ver=7.0.8
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/wp-util.min.js?ver=7.0.8
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/user-profile.js?ver=7.0.8
+[url] - [code-200] - https://bronze.com.ar/wp-includes/js/wp-util.js?ver=7.0.8
+[url] - [code-200] - https://bronze.com.ar/wp-admin/js/password-strength-meter.min.js?ver=7.0.8

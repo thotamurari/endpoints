@@ -1,0 +1,3 @@
+https://idm.cabify.id/realms/cabify/protocol/openid-connect/auth?approval_prompt=force&client_id=valkyrie-admin-production&redirect_uri=https%3A%2F%2Fvalkyrie.cabify.com%2Fvalkyrie%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=4ZtwZxvMR4jrVV7r7X2jR41mnO4Z02i78gWw-tr2XQA%3A%2F
+[url] - [code-200] - https://idm.cabify.id/resources/kg6wd/login/cabify/js/userHelp.js
+[url] - [code-200] - https://idm.cabify.id/resources/kg6wd/login/cabify/js/passwordVisibility.js

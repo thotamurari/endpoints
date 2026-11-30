@@ -1,0 +1,22 @@
+https://audiomack.com/*-password
+https://audiomack.com/*?*key=
+https://audiomack.com/edit/*
+https://audiomack.com/email/*
+https://audiomack.com/embed/*
+https://audiomack.com/oembed
+https://audiomack.com/oembed/
+https://audiomack.com/join
+https://audiomack.com/login
+https://audiomack.com/notifications
+https://audiomack.com/oauth/*
+https://audiomack.com/rss/*
+https://audiomack.com/search
+https://audiomack.com/switch-account
+https://audiomack.com/upload
+https://audiomack.com/upload/*
+https://audiomack.com
+https://audiomack.com/_next/static/chunks/webpack-f31e99eed600b1b7.js
+https://audiomack.com/manifest.json
+https://i.audiomack.com
+[url] - [code-200] - https://audiomack.com/_next/static/chunks/2967-8abd7d490d299dae.js
+[url] - [code-200] - https://audiomack.com/_next/static/chunks/main-app-18cf7b89bf39f973.js

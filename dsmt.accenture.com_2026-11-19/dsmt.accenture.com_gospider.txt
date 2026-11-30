@@ -1,0 +1,2 @@
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/authorize?resource=458f90a9-e3be-48d2-aa56-3ba0691c643c&response_type=code&client_id=458f90a9-e3be-48d2-aa56-3ba0691c643c&scope=user_profile%20offline_access&state=Sd_4Ljq2U2L2WTfnAhdXvUU9snFeYrF59ePlOv5z7zY%3D&redirect_uri=https://dsmt.accenture.com/api/oauth
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

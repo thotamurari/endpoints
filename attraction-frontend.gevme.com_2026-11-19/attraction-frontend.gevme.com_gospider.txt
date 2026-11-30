@@ -1,0 +1,23 @@
+https://attraction-frontend.gevme.com
+[url] - [code-200] - https://attraction-frontend.gevme.com/static/js/main.d9398ce8.chunk.js
+[url] - [code-200] - https://attraction-frontend.gevme.com/static/js/2.48331c1a.chunk.js
+
+https://attraction-frontend.gevme.com/static/js/application/json
+https://attraction-frontend.gevme.com/api/internal/calLegends
+https://attraction-frontend.gevme.com/api/internal/promoCode
+https://attraction-frontend.gevme.com/chooseTimeSlot
+https://attraction-frontend.gevme.com/cart
+https://attraction-frontend.gevme.com/entry
+https://attraction-frontend.gevme.com/application/json
+https://attraction-frontend.gevme.com/chooseTickets
+https://attraction-frontend.gevme.com/api/internal/attractions/
+https://attraction-frontend.gevme.com/api/internal/reserve
+https://attraction-frontend.gevme.com/api/internal/gsi/events/page
+https://attraction-frontend.gevme.com/chooseDate
+https://attraction-frontend.gevme.com/api/internal/gsi/events/currency
+https://attraction-frontend.gevme.com/entry/82127602
+https://attraction-frontend.gevme.com/api/internal/gsi/events/tickets
+https://attraction-frontend.gevme.com/api/internal/gsi/events/meta
+https://attraction-frontend.gevme.com/entry/:eventId
+https://attraction-frontend.gevme.com/dateInstances
+https://attraction-frontend.gevme.com/api/internal/attractions

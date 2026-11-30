@@ -1,0 +1,11 @@
+https://api.spanningbackup.com/index.html
+[url] - [code-200] - https://api.spanningbackup.com/resources/handlebars/handlebars.js
+[url] - [code-200] - https://api.spanningbackup.com/javascript/handlebarHelpers.js
+
+[url] - [code-200] - https://api.spanningbackup.com/javascript/config.js
+[url] - [code-200] - https://api.spanningbackup.com/javascript/api.js
+[url] - [code-200] - https://api.spanningbackup.com/resources/highlight/highlight.pack.js
+[url] - [code-200] - https://api.spanningbackup.com/resources/jquery/jquery.js
+https://api.spanningbackup.com/webapp/reference/response-object-template.html
+https://api.spanningbackup.com/webapp/reference/service-definition-template.html
+https://api.spanningbackup.com/webapp/reference/method-template.html

@@ -1,0 +1,21 @@
+https://debug.qualys.com
+https://debug.qualys.com/qglogin/index.html
+[url] - [code-200] - https://debug.qualys.com/qglogin/login.js
+[url] - [code-200] - https://debug.qualys.com/qglogin/browser-check.js
+[url] - [code-200] - https://debug.qualys.com/js/password_eye.js
+
+[url] - [code-200] - https://debug.qualys.com/qglogin/login-form.js
+[url] - [code-200] - https://debug.qualys.com/js/login_redirection.js
+[url] - [code-200] - https://debug.qualys.com/qglogin/time-zone.js
+https://debug.qualys.com/fo/forceChangePassword.php
+[url] - [code-200] - https://www.qualys.com/platform-login-ui/platform-banner.json
+[url] - [code-200] - https://www.qualys.com/company/events/fullcalendar.json
+[url] - [code-200] - https://www.qualys.com/company/events/webcasts.json
+[url] - [code-200] - https://www.qualys.com/platform-login-ui/platform-feature-releases.json
+[url] - [code-200] - https://www.qualys.com/platform-login-ui/platform-notifications.json
+https://debug.qualys.com/fo/reset/index.php?
+[url] - [code-200] - https://debug.qualys.com/js/prototype.js
+[url] - [code-200] - https://debug.qualys.com/js/qx/qx-all.js
+[url] - [code-200] - https://debug.qualys.com/js/ext-js-3.4.3/adapter/ext/ext-base.js
+[url] - [code-200] - https://debug.qualys.com/js/ext-js-3.4.3/ext-all.js
+https://debug.qualys.com/fo/tools/bundler.php?t=1&f=MTExLDExNywxMDgsMzgsNCw1LDYsMTAsMTYsMjI=

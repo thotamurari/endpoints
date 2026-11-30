@@ -1,0 +1,55 @@
+https://frank.com.ar/wp-admin/
+https://frank.com.ar/wp-admin/admin-ajax.php
+https://www.frank.com.ar/
+https://www.frank.com.ar/wp-login.php?redirect_to=https%3A%2F%2Ffrank.com.ar%2Fwp-admin%2F&reauth=1
+https://www.frank.com.ar/comments/feed/
+https://www.frank.com.ar/xmlrpc.php?rsd
+https://www.frank.com.ar/wp-includes/wlwmanifest.xml
+https://www.frank.com.ar/administracion-de-infraestructuras/
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/blocks/navigation/view.min.js?ver=009e29110e016c14bac4ba0ecc809fcd
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/hooks.min.js?ver=7c7c64c1a380ae3538b979fca8879698
+https://www.frank.com.ar/feed/
+https://www.frank.com.ar/wp-json/wp/v2/pages/2
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/blocks/navigation/view.js?ver=009e29110e016c14bac4ba0ecc809fcd
+[url] - [code-200] - https://www.frank.com.ar/wp-admin/js/user-profile.min.js?ver=6.0.18
+https://www.frank.com.ar/tasaciones/
+[url] - [code-200] - https://www.frank.com.ar/wp-admin/js/user-profile.js?ver=6.0.18
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.6.0
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2
+https://www.frank.com.ar/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/jquery/jquery.js?ver=3.6.0
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/vendor/regenerator-runtime.js?ver=0.13.9
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/i18n.min.js?ver=697b2b06517cf39185c74b01457a19bd
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/underscore.js?ver=1.13.3
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/hooks.js?ver=7c7c64c1a380ae3538b979fca8879698
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/underscore.min.js?ver=1.13.3
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.9
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2F&format=xml
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2F
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/wp-util.js?ver=6.0.18
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/wp-util.min.js?ver=6.0.18
+[url] - [code-200] - https://www.frank.com.ar/wp-admin/js/password-strength-meter.min.js?ver=6.0.18
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/dist/i18n.js?ver=697b2b06517cf39185c74b01457a19bd
+https://www.frank.com.ar/factibilidad/
+[url] - [code-200] - https://www.frank.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.3.2
+https://www.frank.com.ar/wp-json/
+https://www.frank.com.ar/proyectos/
+[url] - [code-200] - https://www.frank.com.ar/wp-admin/js/password-strength-meter.js?ver=6.0.18
+https://www.frank.com.ar/wp-login.php
+https://www.frank.com.ar/wp-json/wp/v2/pages/84
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Fadministracion-de-infraestructuras%2F&format=xml
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Fadministracion-de-infraestructuras%2F
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Ftasaciones%2F&format=xml
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Fproyectos%2F&format=xml
+https://www.frank.com.ar/wp-json/wp/v2/pages/79
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Ftasaciones%2F
+https://www.frank.com.ar/wp-json/wp/v2/pages/73
+https://www.frank.com.ar/wp-json/wp/v2/pages/76
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Fproyectos%2F
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Ffactibilidad%2F&format=xml
+https://www.frank.com.ar/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.frank.com.ar%2Ffactibilidad%2F

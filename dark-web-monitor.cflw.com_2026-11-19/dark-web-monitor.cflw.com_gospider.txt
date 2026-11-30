@@ -1,0 +1,5 @@
+https://dark-web-monitor.cflw.com/
+https://iam.cflw.com/realms/cflw-platform/protocol/openid-connect/auth?response_type=code&client_id=dwm&redirect_uri=https%3A%2F%2Fdark-web-monitor.cflw.com%2Foauth2-kc%2Fcallback&scope=profile+openid&state=kml0X0UN8mYxXNusWLIvdoRz1eu7Tc&nonce=qeR54IvwxtwRlmUEa0MQ
+https://iam.cflw.com/realms/cflw-platform/protocol/openid-connect/auth?response_type=code&client_id=dwm&redirect_uri=https%3A%2F%2Fdark-web-monitor.cflw.com%2Foauth2-kc%2Fcallback&scope=profile+openid&state=KhzSjiciJFBHiMtUjivHeSGVRdNI2d&nonce=zjnR5wia8TH0SJFNsqy6
+[url] - [code-200] - https://iam.cflw.com/resources/d3483/login/cflw/js/passwordVisibility.js
+[url] - [code-200] - https://iam.cflw.com/resources/d3483/login/cflw/js/menu-button-links.js

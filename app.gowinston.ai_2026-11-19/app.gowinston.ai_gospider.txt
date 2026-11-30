@@ -1,0 +1,14 @@
+https://app.gowinston.ai/login
+https://app.gowinston.ai/share/
+https://app.gowinston.ai/oauth/
+https://app.gowinston.ai/share/image/
+[aws-s3] - winston-app-production-public.s3.amazonaws.com
+https://app.gowinston.ai/register
+https://app.gowinston.ai/forgot-password
+[url] - [code-200] - https://app.gowinston.ai/livewire-b22821e5/livewire.min.js?id=a964a3c8
+[url] - [code-200] - https://messenger.getfernand.com/client.js
+[url] - [code-200] - https://app.gowinston.ai/flux/flux.min.js?id=fc69b0c5
+[url] - [code-200] - https://d2bxp9q9224yh5.cloudfront.net/1429e787-96c4-437d-b78f-7bf3d72d68c1/build/assets/app-DsHfUHXL.js
+[url] - [code-200] - https://app.gowinston.ai/flux/flux.js?id=fc69b0c5
+https://www.facebook.com/login.php?skip_api_login=1&api_key=899155221207137&kid_directed_site=0&app_id=899155221207137&signed_next=1&next=https%3A%2F%2Fwww.facebook.com%2Fv23.0%2Fdialog%2Foauth%3Fclient_id%3D899155221207137%26redirect_uri%3Dhttps%253A%252F%252Fapp.gowinston.ai%252Foauth%252Ffacebook%252Fcallback%26scope%3Demail%26response_type%3Dcode%26state%3DMRHgj6AsyBaUghIWcwkPRYcxRQ4BsubwCoQuarGa%26ret%3Dlogin%26fbapp_pres%3D0%26logger_id%3D62594842-1001-4a3a-b513-ca2fed541895%26tp%3Dunspecified&cancel_url=https%3A%2F%2Fapp.gowinston.ai%2Foauth%2Ffacebook%2Fcallback%3Ferror%3Daccess_denied%26error_code%3D200%26error_description%3DPermissions%2Berror%26error_reason%3Duser_denied%26state%3DMRHgj6AsyBaUghIWcwkPRYcxRQ4BsubwCoQuarGa%23_%3D_&display=page&locale=en_US&pl_dbl=0&is_business_login=0
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S671859258%3A1795059813760574&client_id=914663974789-bp1u6kqe6l4m8l1ko1mbgaubldve0lbv.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fapp.gowinston.ai%2Foauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=4NMgRv0nDxKIifFHuhPH2sckqfT6SQbtZ7eUOZkC&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAObkSUHIaqxFTOSOwe4KBBaCCMzksH6GzMJ9AlwbOKB1jeT8y4iY_oLtycJGKYhySreum70QPbeDDSCa4N6guzEWbB3NuJwbOnjVLcur7V6BoMOPq_2IdqRtyfQudWrWGNJyaLc3YPaxLT7RSMbBy8z44YolVYQZcf2OtB-nTio4OHeetUlh52ZDcQmj86HSjVRPoMpJ5koCDU7sDqoOmbqU8De_UwsUBAW6_P63uCSua0xRXO9Ee2aZ_eMbr-wraMh0At_31wL7iihNhoDs4UQTOZU0df0KQXFVbMGsg6LDbjFyEAqwjrw3N9xg-4n-jVNWTXNW2FFy1LF7A2boUcYzMIGvQwRk4c1HmcM_shOJebiIzoZhNGS1RblxHxRcCfnDmUs4fiFDO7uNKqLmq0PFNxD-hQu06a7GYQMcJAuBhszdWfMTifScrSBC8geilpIMPlju5lrtrjN4-OW3Ojvm7o7lA%26flowName%3DGeneralOAuthFlow%26as%3DS671859258%253A1795059813760574%26client_id%3D914663974789-bp1u6kqe6l4m8l1ko1mbgaubldve0lbv.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fapp.gowinston.ai&rart=ANgoxce48tv_t8JFqjspGI7akzUc3s45Mx5j5_Kw2WfvbIGui_RmWgYMWOIu1xr5NzPh9idJ2ww_B7LJAtQtAZwJY3ezjkF_8KDCZk0wevaTdvSc-CPM4aA

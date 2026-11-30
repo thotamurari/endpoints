@@ -1,0 +1,5 @@
+https://example.itglue.com/
+https://example.itglue.com
+[url] - [code-200] - https://itglue-cdn-prod.itglue.com/react/ui-1.11.116/login.bundle.js
+[url] - [code-200] - https://itglue-cdn-prod.itglue.com/react/ui-1.11.116/forgotPassword.bundle.js
+[url] - [code-200] - https://itglue-cdn-prod.itglue.com/react/ui-1.11.116/vendor.bundle.js

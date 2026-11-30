@@ -1,0 +1,39 @@
+https://browsercheck.qualys.com/
+https://browsercheck.qualys.com
+http://twitter.com/home?status=Is your browser up to date? Use Qualys BrowserCheck to find out: https://browsercheck.qualys.com/
+[url] - [code-200] - https://browsercheck.qualys.com/js/qbc_agent_api.js?2,3,64,1
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.min.js
+https://browsercheck.qualys.com/?scan_type=js
+[url] - [code-200] - https://browsercheck.qualys.com/js/init.js?2,3,64,1
+
+[url] - [code-200] - https://browsercheck.qualys.com/js/base64.js
+[url] - [code-200] - https://browsercheck.qualys.com/js/scan.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/eula.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/browser_detect.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/md5.js
+[url] - [code-200] - https://browsercheck.qualys.com/js/dialog.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/common.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/top4.js?2,3,64,1
+[url] - [code-200] - https://code.jquery.com/jquery-3.4.1.js
+[url] - [code-200] - https://browsercheck.qualys.com/js/jquery-ui.min.js
+https://browsercheck.qualys.com/sua.php
+[url] - [code-200] - https://browsercheck.qualys.com/js/json2.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/ddslick.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/plugin_detect.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/qbc_filter.js?2,3,64,1
+https://browsercheck.qualys.com/unsupported.php
+https://browsercheck.qualys.com/captcha/captcha_lib/captcha_show.php?guid=
+https://browsercheck.qualys.com/api/feedback/
+https://browsercheck.qualys.com/captcha/api/generate_captcha_guid.php
+https://browsercheck.qualys.com/api/email-friend/
+https://browsercheck.qualys.com/npqbc.xpi
+https://browsercheck.qualys.com/qbcmac.xpi
+https://browsercheck.qualys.com/images/products/
+https://browsercheck.qualys.com/npqbc.crx?qbc_crx_
+https://browsercheck.qualys.com/api/sig/getsig.php
+[url] - [code-200] - https://browsercheck.qualys.com/js/qbc_js_scan.js?2,3,64,1
+[url] - [code-200] - https://browsercheck.qualys.com/js/json2.js
+https://browsercheck.qualys.com/QualysBrowserCheck.dmg?pkg_
+https://browsercheck.qualys.com/admin/images/plugin/
+https://browsercheck.qualys.com/api/scan/
+https://browsercheck.qualys.com/dl_ce_msi.php

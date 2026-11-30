@@ -1,0 +1,21 @@
+https://forms.treasury.gov/treasuryforms/
+[url] - [code-200] - https://forms.treasury.gov/treasuryforms/static/111213/js/perf/stub.js
+[url] - [code-200] - https://forms.treasury.gov/treasuryforms/jslibrary/1746634855264/sfdc/IframeThirdPartyContextLogging.js
+[url] - [code-200] - https://forms.treasury.gov/treasuryforms/jslibrary/1647410351264/sfdc/NetworkTracking.js
+
+https://forms.treasury.gov/vf/ThirdPartyContext
+https://forms.treasury.gov/
+https://forms.treasury.gov/?*un=*&pw=*
+https://forms.treasury.gov/?*pw=*&un=*
+https://forms.treasury.gov/secur/frontdoor.jsp?*sid=*
+https://forms.treasury.gov/secur/contentDoor?*sid=*
+https://forms.treasury.gov/secur/myDomainDoor?*sid=*
+https://forms.treasury.gov/secur/LoginInterstitial.apexp
+https://forms.treasury.gov/secur/login_portal.jsp?*pw=*
+https://forms.treasury.gov/sserv/login.jsp?*pw=*
+https://forms.treasury.gov/login.jsp?*pw=*
+https://forms.treasury.gov/login/login.jsp?*pw=*
+https://forms.treasury.gov/secur/login_page.jsp?*pw=*
+https://forms.treasury.gov/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://forms.treasury.gov/treasuryforms/?*un=*&pw=*
+https://forms.treasury.gov/treasuryforms/?*pw=*&un=*

@@ -1,0 +1,16 @@
+https://auth.standoff365.com
+https://auth.standoff365.com/account/2fa
+https://auth.standoff365.com/account/login
+https://auth.standoff365.com/account/registration
+https://auth.standoff365.com/account/restore-password
+https://auth.standoff365.com/*?*
+https://auth.standoff365.com/battlefield/
+https://auth.standoff365.com/conferences/
+https://auth.standoff365.com/media/
+https://auth.standoff365.com/phdays10/
+https://auth.standoff365.com/user/
+https://auth.standoff365.com/*.css
+https://auth.standoff365.com/*.js
+https://auth.standoff365.com/*.jpg
+https://auth.standoff365.com/*.png
+https://auth.standoff365.com/*.svg

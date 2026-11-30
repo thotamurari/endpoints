@@ -1,0 +1,10 @@
+https://evolution.yourepo.com/
+https://evolution.yourepo.com/.well-known/
+https://evolution.yourepo.com/Release
+https://evolution.yourepo.com/cgi-bin
+https://evolution.yourepo.com/payment_endpoint
+https://evolution.yourepo.com/*.inc$
+https://evolution.yourepo.com/*.cgi
+https://evolution.yourepo.com/*.bz2$
+https://evolution.yourepo.com/*.deb$
+https://evolution.yourepo.com

@@ -1,0 +1,10 @@
+https://img02.yourepo.com/
+https://img02.yourepo.com/.well-known/
+https://img02.yourepo.com/Release
+https://img02.yourepo.com/cgi-bin
+https://img02.yourepo.com/payment_endpoint
+https://img02.yourepo.com/*.inc$
+https://img02.yourepo.com/*.cgi
+https://img02.yourepo.com/*.bz2$
+https://img02.yourepo.com/*.deb$
+https://img02.yourepo.com

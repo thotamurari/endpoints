@@ -1,0 +1,41 @@
+https://api.jotform.com/test/
+https://api.jotform.com/formuser/*/combinedinfo
+https://api.jotform.com/form/*/event/
+https://api.jotform.com/sacl/*/isNewSaclAllowed
+https://api.jotform.com/sacl/*/draft
+https://api.jotform.com/docs/
+https://api.jotform.com/user?apiKey={APIKey}&callback=myCallBackFunction
+https://www.jotform.com/enterprise/?jtm_medium=referral&jtm_source=api.jotform.com/docs/&jtm_content=unlimited_api_calls&jtm_campaign=enterprise_cta
+https://api.jotform.com/integrations/
+https://api.jotform.com/integrations/category/payment-processing
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/bootstrap-datepicker.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/html-sanitizer.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/headerapp/aa6ca2a9474/static/js/jotform.css.b0e32d17.js
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/underscore-min.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/request-models.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/jquery-1.9.1.min.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/bootstrap-scrollspy.js?3.1.{REV}
+https://api.jotform.com/website-widgets/
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/template-loader.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/dev_auth.js?rev=4545545
+[url] - [code-200] - https://cdn.jotfor.ms/languages/locale.js?ver=4.1.8951
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/StageModel.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/jquery.cookie.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/highlight.min.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/bootstrap-tab.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/p/_lib/modules/assets/js/jfActions.js?v=1.0.0.0
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/MethodSectionView.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/p/_lib/modules/assets/js/CommonLanding.js?v=1794298874
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/apidocs/v1/backbone-min.js?3.1.{REV}
+[url] - [code-200] - https://cdn.jotfor.ms/s/umd/aa6ca2a9474/for-tracking.js
+[url] - [code-200] - https://cdn.jotfor.ms/p/_lib/modules/assets/js/jfActions.min.js?v=1.0.0.0
+[url] - [code-200] - https://cdn.jotfor.ms/s/static/aa6ca2a9474/js/jf.js
+[url] - [code-200] - https://cdn.jotfor.ms/p/_lib/modules/assets/js/CommonLanding.min.js?v=1794298874
+[url] - [code-200] - https://cdn.jotfor.ms/s/headerapp/aa6ca2a9474/static/js/3047.e10005bc.js
+[url] - [code-200] - https://cdn.jotfor.ms/s/headerapp/aa6ca2a9474/static/js/index.d245f301.js
+[url] - [code-200] - https://cdn.jotfor.ms/p/_lib/modules/assets/js/jfActions.js?v=1.0.0.0.b
+[url] - [code-200] - https://cdn.jotfor.ms/p/enterprise-v2/assets/js/site/main.js
+[url] - [code-200] - https://cdn.jotfor.ms/s/umd/aa6ca2a9474/for-jotstory-recorder.js
+[url] - [code-200] - https://cdn.jotfor.ms/s/umd/latest/for-abtest-manager.js
+[url] - [code-200] - https://cdn.jotfor.ms/p/_lib/modules/assets/js/jfActions.min.js?v=1.0.0.0.b
+[url] - [code-200] - https://cdn.jotfor.ms/s/umd/aa6ca2a9474/for-enterprise-promotions.js

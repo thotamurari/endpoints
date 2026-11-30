@@ -1,0 +1,67 @@
+https://smallcases.groww.in/leprechaun/
+https://smallcases.groww.in/__dev__/
+https://smallcases.groww.in/*.js
+https://smallcases.groww.in/*.js.map
+https://smallcases.groww.in/*.LICENSE.txt
+https://smallcases.groww.in
+https://smallcases.groww.in/assets/favicon/manifest.json
+[url] - [code-200] - https://smallcases.groww.in/polyfill.a6febebdaf06266f12b9.bundle.js
+[url] - [code-200] - https://smallcases.groww.in/main.0d287084f08f70b9d210.bundle.js
+[url] - [code-200] - https://smallcases.groww.in/vendors.98046ef889cd770e4ba0.bundle.js
+
+[url] - [code-200] - https://smallcases.groww.in/adhocConfig/production/adhocConfig.json
+https://smallcases.groww.in/brokerLogin
+https://smallcases.groww.in/user/sc/cancelAmo
+https://smallcases.groww.in/nativeBrokerLogin
+https://smallcases.groww.in/auth/brokerLogin
+https://smallcases.groww.in/user/sc/sst/cancelOrders
+https://smallcases.groww.in/market/priceAndStockInfo
+https://smallcases.groww.in/gatewaytransaction/:transactionId
+https://smallcases.groww.in/user/sc/funds/checkFundsWithBrokerage
+https://smallcases.groww.in/common-blocking-announcements
+https://smallcases.groww.in/user/sc/completeReconFlow
+https://smallcases.groww.in/checkSession
+https://smallcases.groww.in/user/sc/subscription/cancel
+https://smallcases.groww.in/leprechaun
+https://smallcases.groww.in/smallcases/blogProxy?type=postweek
+https://smallcases.groww.in/user/sc/smallcase/access
+https://smallcases.groww.in/groww-blocking-announcements
+https://smallcases.groww.in/user/sc/checkBrokerSession
+https://smallcases.groww.in/user/sc/dt/downloadFix
+https://smallcases.groww.in/user/sc/cancelBatch
+https://smallcases.groww.in/buy-order-flow-nudges
+https://smallcases.groww.in/user/sc/addReminder
+https://smallcases.groww.in/user/sc/gateway/checkConnectedBroker
+https://smallcases.groww.in/user/sc/actions/im/create
+https://smallcases.groww.in/redirectTest
+[url] - [code-200] - https://config.smallcase.com/allowedSellMargin/production/groww/allowedSellMargin.json
+https://smallcases.groww.in/user/sc/investments/meta
+https://smallcases.groww.in/smallcases/publishers
+https://smallcases.groww.in/user/sc/dt/confirmOrders
+https://smallcases.groww.in/auth/gateway/login
+https://smallcases.groww.in/user/sc/investments/classifyAumAndNonAumInvestments
+https://smallcases.groww.in/smallcases/collections/getCollection
+https://smallcases.groww.in/smallcases/publisher
+https://smallcases.groww.in/user/sc/actions/sip/create
+https://smallcases.groww.in/user/sc/funds
+https://smallcases.groww.in/explore/discover/v1/manager
+https://smallcases.groww.in/user/sc/actions/im/delete
+https://smallcases.groww.in/user/sc/subscription/cancelFeedback
+https://smallcases.groww.in/auth/publisher/exchangeDealerSubscriptionToken
+https://smallcases.groww.in/smallcases/collections
+https://smallcases.groww.in/subscription/v1/resume
+https://smallcases.groww.in/user/sc/brokerage
+https://smallcases.groww.in/orders
+https://smallcases.groww.in/user/sc/fees
+https://smallcases.groww.in/user/sc/actions/sip/end
+https://smallcases.groww.in/auth/fivepaisa/getAuthCookies
+https://smallcases.groww.in/smallcases/blogProxy
+https://smallcases.groww.in/smallcases/rebalances/export
+https://smallcases.groww.in/auth/gateway/connect
+https://smallcases.groww.in/smallcases/publishers/profile
+https://smallcases.groww.in/user/sc/dt/downloadOrders
+https://smallcases.groww.in/smallcases/discover
+https://smallcases.groww.in/explore/discover/v1/stock
+https://smallcases.groww.in/offers-listings
+https://smallcases.groww.in/auth/publisher/connectToken
+https://smallcases.groww.in/user/sc/orders/status

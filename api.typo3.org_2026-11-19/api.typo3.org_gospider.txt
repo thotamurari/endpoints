@@ -1,0 +1,105 @@
+https://api.typo3.org
+[url] - [code-200] - https://cdn.typo3.com/typo3documentation/theme/typo3-docs-theme/0.47.3/js/bootstrap.min.js
+https://api.typo3.org/main/
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/typo3-universe.js
+https://api.typo3.org/14.3/
+https://api.typo3.org/11.5/
+https://api.typo3.org/
+[url] - [code-200] - https://cdn.typo3.com/typo3documentation/theme/typo3-docs-theme/0.47.3/js/theme.min.js
+[url] - [code-200] - https://cdn.typo3.com/typo3infrastructure/universe/dist/webcomponents-loader.js
+https://api.typo3.org/12.4/
+https://api.typo3.org/13.4/
+https://forge.typo3.org/login?back_url=https%3A%2F%2Fforge.typo3.org%2Fprojects%2Ftypo3cms-core%2Fissues%2Fnew%3Fissue%5Bcategory_id%5D%3D1004%26issue%5Bsubject%5D%3DProblem%2520on%2520https%253A%252F%252Fapi.typo3.org%252F%26issue%5Bcustom_field_values%5D%5B4%5D%3D15
+https://api.typo3.org/main/namespaces/typo3-cms-backend.html
+https://api.typo3.org/main/namespaces/typo3-cms-belog.html
+https://api.typo3.org/main/namespaces/typo3-cms-reports.html
+https://forge.typo3.org/login?back_url=https%3A%2F%2Fforge.typo3.org%2Fprojects%2Ftypo3cms-core%2Fissues%2Fnew%3Fissue%5Bcategory_id%5D%3D1004%26issue%5Bsubject%5D%3DProblem%2520on%2520https%253A%252F%252Fapi.typo3.org%252Fmain%252F%26issue%5Bcustom_field_values%5D%5B4%5D%3D15
+https://api.typo3.org/main/namespaces/typo3-cms-scheduler.html
+[url] - [code-200] - https://forge.typo3.org/assets/themes/typo3_forge/theme-32d5d58f.js
+https://api.typo3.org/main/namespaces/typo3-cms-indexedsearch.html
+https://api.typo3.org/main/namespaces/typo3-cms-fluid.html
+[url] - [code-200] - https://forge.typo3.org/assets/rails-ujs-3de06f48.js
+https://api.typo3.org/main/namespaces/typo3-cms-rteckeditor.html
+https://api.typo3.org/main/namespaces/typo3-cms-styleguide.html
+https://api.typo3.org/main/namespaces/typo3-cms-lowlevel.html
+https://api.typo3.org/main/namespaces/typo3-cms-linkvalidator.html
+https://api.typo3.org/main/namespaces/typo3-cms-dashboard.html
+https://api.typo3.org/main/namespaces/typo3-cms-extensionmanager.html
+https://api.typo3.org/main/namespaces/typo3-cms-tstemplate.html
+https://api.typo3.org/main/namespaces/typo3-cms-filelist.html
+https://api.typo3.org/main/namespaces/typo3-cms-frontendlogin.html
+https://api.typo3.org/main/namespaces/typo3-cms-form.html
+[url] - [code-200] - https://forge.typo3.org/assets/plugin_assets/redmine_oauth/redmine_oauth-701e9098.js
+[url] - [code-200] - https://forge.typo3.org/assets/tribute-5.1.3.min-6c16c47a.js
+https://api.typo3.org/main/namespaces/typo3-cms-adminpanel.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-indexedsearch.html
+https://api.typo3.org/main/namespaces/typo3-cms-extbase.html
+https://api.typo3.org/main/namespaces/default.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-styleguide.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-fluid.html
+https://api.typo3.org/main/namespaces/typo3-cms-beuser.html
+https://api.typo3.org/main/namespaces/typo3-cms-core.html
+https://api.typo3.org/main/namespaces/typo3-cms-frontend.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-filelist.html
+https://api.typo3.org/13.4/namespaces/default.html
+https://api.typo3.org/main/namespaces/typo3-cms-info.html
+https://api.typo3.org/main/namespaces/typo3-cms-recycler.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-form.html
+[url] - [code-200] - https://forge.typo3.org/assets/application-legacy-aa3117da.js
+https://api.typo3.org/main/namespaces/typo3-cms-seo.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-scheduler.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-setup.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-dashboard.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-reactions.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-viewpage.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-frontend.html
+https://api.typo3.org/main/namespaces/typo3-cms-reactions.html
+https://api.typo3.org/main/namespaces/typo3-cms-opendocs.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-fluidstyledcontent.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-extensionmanager.html
+[url] - [code-200] - https://forge.typo3.org/assets/tablesort-5.2.1.min-c6968762.js
+https://api.typo3.org/14.3/namespaces/typo3-cms-frontendlogin.html
+https://api.typo3.org/main/namespaces/typo3-cms-sysnote.html
+https://api.typo3.org/main/namespaces/typo3-cms-fluidstyledcontent.html
+https://api.typo3.org/main/namespaces/typo3-cms-impexp.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-redirects.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-info.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-webhooks.html
+[url] - [code-200] - https://forge.typo3.org/assets/responsive-aa0cdb6f.js
+https://api.typo3.org/14.3/namespaces/typo3-cms-sysnote.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-styleguide.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-backend.html
+https://api.typo3.org/main/namespaces/typo3-cms-viewpage.html
+https://api.typo3.org/main/namespaces/typo3-cms-webhooks.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-recycler.html
+https://api.typo3.org/14.3/namespaces/default.html
+https://api.typo3.org/main/namespaces/typo3-cms-install.html
+https://api.typo3.org/main/namespaces/typo3-cms-workspaces.html
+[url] - [code-200] - https://forge.typo3.org/assets/tablesort-5.2.1.number.min-8a47560b.js
+https://api.typo3.org/main/namespaces/typo3-cms-redirects.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-tstemplate.html
+https://forge.typo3.org/login?back_url=https%3A%2F%2Fforge.typo3.org%2Fprojects%2Ftypo3cms-core%2Fissues%2Fnew%3Fissue%5Bcategory_id%5D%3D1004%26issue%5Bsubject%5D%3DProblem%2520on%2520https%253A%252F%252Fapi.typo3.org%252F14.3%252F%26issue%5Bcustom_field_values%5D%5B4%5D%3D14
+https://api.typo3.org/14.3/namespaces/typo3-cms-install.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-workspaces.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-extbase.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-recycler.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-adminpanel.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-rteckeditor.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-sysnote.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-redirects.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-beuser.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-viewpage.html
+https://api.typo3.org/12.4/namespaces/default.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-reports.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-workspaces.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-belog.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-lowlevel.html
+https://api.typo3.org/12.4/namespaces/typo3-cms-belog.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-scheduler.html
+https://api.typo3.org/13.4/namespaces/typo3-cms-belog.html
+https://api.typo3.org/12.4/namespaces/typo3-cms-recordlist.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-setup.html
+https://api.typo3.org/12.4/namespaces/typo3-cms-core.html
+[url] - [code-200] - https://forge.typo3.org/assets/jquery-3.7.1-ui-1.13.3-3ca148b8.js
+https://api.typo3.org/13.4/namespaces/typo3-cms-reports.html
+https://api.typo3.org/14.3/namespaces/typo3-cms-seo.html

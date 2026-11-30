@@ -1,0 +1,5 @@
+https://api.pixels.xyz/robots.txt
+https://api.pixels.xyz/
+https://api.pixels.xyz/sitemap.xml
+[ xml ] https://api.pixels.xyz/sitemap.xml matched!
+[ txt ] https://api.pixels.xyz/robots.txt matched!

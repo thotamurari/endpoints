@@ -1,0 +1,10 @@
+https://cust81.yourepo.com/
+https://cust81.yourepo.com/.well-known/
+https://cust81.yourepo.com/Release
+https://cust81.yourepo.com/cgi-bin
+https://cust81.yourepo.com/payment_endpoint
+https://cust81.yourepo.com/*.inc$
+https://cust81.yourepo.com/*.cgi
+https://cust81.yourepo.com/*.bz2$
+https://cust81.yourepo.com/*.deb$
+https://cust81.yourepo.com

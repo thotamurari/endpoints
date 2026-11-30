@@ -1,0 +1,29 @@
+https://account.mongodb.com/account/
+https://account.mongodb.com/links/
+https://account.mongodb.com/host/
+https://account.mongodb.com/events/
+https://account.mongodb.com/alerts/
+https://account.mongodb.com/settings/
+https://account.mongodb.com/dashboard/
+https://account.mongodb.com/backup/
+https://account.mongodb.com/help-hosted/
+https://account.mongodb.com/user/resetPassword
+https://account.mongodb.com/ecosystem?filter
+https://account.mongodb.com/ecosystem/?filter
+http://cloud.mongodb.com/
+https://cloud.mongodb.com/links/terms-of-service
+https://cloud.mongodb.com/links/privacy-policy
+https://account.mongodb.com
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Fbackup%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Fhost%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Fhelp-hosted%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Flinks%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Fevents%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Fsettings%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Fdashboard%2F
+https://account.mongodb.com/account/login?signedOut=true&fromURI=https%3A%2F%2Faccount.mongodb.com%2Falerts%2F
+[url] - [code-200] - https://assets.mongodb-cdn.com/mms/static/dist/runtime.a468815a87b90d54.js
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/enterprise.js?onload=reCaptchaOnload&render=6Lc29rwlAAAAAJptGFZvZDUg48E5BVcqa1QVxeXG
+[url] - [code-200] - https://assets.mongodb-cdn.com/mms/static/dist/auth.9ec01ac30747f491.js
+[url] - [code-200] - https://assets.mongodb-cdn.com/mms/static/dist/common-vendors.3eb9dd38d4655f3f.js
+[url] - [code-200] - https://assets.mongodb-cdn.com/mms/static/dist/0.d3231d9886684a52.js

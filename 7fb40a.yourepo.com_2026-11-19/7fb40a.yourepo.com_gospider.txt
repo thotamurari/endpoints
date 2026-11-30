@@ -1,0 +1,10 @@
+https://7fb40a.yourepo.com/
+https://7fb40a.yourepo.com/.well-known/
+https://7fb40a.yourepo.com/Release
+https://7fb40a.yourepo.com/cgi-bin
+https://7fb40a.yourepo.com/payment_endpoint
+https://7fb40a.yourepo.com/*.inc$
+https://7fb40a.yourepo.com/*.cgi
+https://7fb40a.yourepo.com/*.bz2$
+https://7fb40a.yourepo.com/*.deb$
+https://7fb40a.yourepo.com

@@ -1,0 +1,12 @@
+https://app.whaly.io
+[url] - [code-200] - https://app.whaly.io/frame-guard.js
+[url] - [code-200] - https://app.whaly.io/conf/app-configuration.js
+
+[url] - [code-200] - https://app.whaly.io/start.js
+https://app.whaly.io/manifest.webmanifest
+[url] - [code-200] - https://app.whaly.io/analytics.js
+https://app.whaly.io/auth
+https://app.whaly.io/text/javascript
+[url] - [code-200] - https://app.whaly.io/analytics.min.js
+[url] - [code-200] - https://app.whaly.io/assets/index-R1jPuLXi.js
+[url] - [code-200] - https://app.whaly.io/manifest.json

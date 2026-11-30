@@ -1,0 +1,4 @@
+https://derive.accenture.com/
+https://derive.accenture.com
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?client_id=ae837132-fc95-4d39-97ec-eb7a91fb13d1&response_type=code&redirect_uri=https%3A%2F%2Fderive.accenture.com%2Fauth%2Fcallback&scope=email+offline_access+openid+profile&state=Lkw6THbmrwt7eXSfpBwHwg&response_mode=form_post&code_challenge=On9zAHd-ob9rdtbXKZW-YJDQgrIwmVRzDaltIjUMEUo&code_challenge_method=S256&nonce=6146977412ab88e27b1e6feeebc51c525624c1c3f3dfb71eed915ba8c13cf119&client_info=1
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

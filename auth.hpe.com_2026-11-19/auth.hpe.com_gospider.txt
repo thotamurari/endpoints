@@ -1,0 +1,11 @@
+https://auth.hpe.com/
+https://auth.hpe.com/$
+https://auth.hpe.com/login/login.htm
+https://auth.hpe.com/router?appRedirect=true
+https://auth.hpe.com/router
+[url] - [code-200] - https://h50007.www5.hpe.com/hfws-static/js/framework/jquery/v-3-6-0/jquery.js
+https://auth.hpe.com/router/manifest.json
+[url] - [code-200] - https://auth.hpe.com/router/static/js/main.50a613d4.js
+
+https://auth.hpe.com/router/static/js/Asia/Krasnoyarsk
+https://auth.hpe.com/router/static/js/Asia/Irkutsk

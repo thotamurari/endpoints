@@ -1,0 +1,1 @@
+https://iasauthentication.bhp.com/oauth2/authorize?response_type=code&client_id=03989fd3-0f03-44b6-a6d5-ea371a449b48&redirect_uri=https%3A%2F%2Ferp.bhp.com%2Flogin%2Fcallback%3FauthType%3Dias&scope=openid&app_tid=083e01c2-5953-4096-a745-f94e3fdc000a&state=c518c8dc-4112-4a4c-8517-56a23a246682&code_challenge=38yD8lUieQLvpQbxccAQt-nnlizi45bYqCXH86zDStM&code_challenge_method=S256

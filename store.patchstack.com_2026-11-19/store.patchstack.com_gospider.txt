@@ -1,0 +1,128 @@
+https://store.patchstack.com/
+https://store.patchstack.com/products/account
+https://store.patchstack.com/products/orders
+https://store.patchstack.com/products/checkout
+https://store.patchstack.com/*/products/account
+https://store.patchstack.com/*/products/orders
+https://store.patchstack.com/*/products/checkout
+https://store.patchstack.com/collections/account
+https://store.patchstack.com/collections/orders
+https://store.patchstack.com/collections/checkout
+https://store.patchstack.com/*/collections/account
+https://store.patchstack.com/*/collections/orders
+https://store.patchstack.com/*/collections/checkout
+https://store.patchstack.com/pages/checkout
+https://store.patchstack.com/*/pages/checkout
+https://store.patchstack.com/blogs/*account
+https://store.patchstack.com/blogs/*orders
+https://store.patchstack.com/blogs/*checkout
+https://store.patchstack.com/*/blogs/*account
+https://store.patchstack.com/*/blogs/*orders
+https://store.patchstack.com/*/blogs/*checkout
+https://store.patchstack.com/admin
+https://store.patchstack.com/cart/
+https://store.patchstack.com/*/cart/
+https://store.patchstack.com/checkout
+https://store.patchstack.com/*/checkout
+https://store.patchstack.com/checkouts/
+https://store.patchstack.com/*/checkouts/
+https://store.patchstack.com/orders
+https://store.patchstack.com/*/orders
+https://store.patchstack.com/account/login
+https://store.patchstack.com/*/account/login
+https://store.patchstack.com/account
+https://store.patchstack.com/*/account
+https://store.patchstack.com/84654981404
+https://store.patchstack.com/cdn/wpm/*.js
+https://store.patchstack.com/services
+https://store.patchstack.com/sf_*
+https://store.patchstack.com/.well-known/shopify/monorail
+https://store.patchstack.com/cart.js
+https://store.patchstack.com/*/cart.js
+https://store.patchstack.com/recommendations/products
+https://store.patchstack.com/*/recommendations/products
+https://store.patchstack.com/collections/*sort_by*
+https://store.patchstack.com/*/collections/*sort_by*
+https://store.patchstack.com/collections/*+*
+https://store.patchstack.com/collections/*%2B*
+https://store.patchstack.com/collections/*%2b*
+https://store.patchstack.com/*/collections/*+*
+https://store.patchstack.com/*/collections/*%2B*
+https://store.patchstack.com/*/collections/*%2b*
+https://store.patchstack.com/collections/*filter*&*filter*
+https://store.patchstack.com/*/collections/*filter*&*filter*
+https://store.patchstack.com/blogs/*+*
+https://store.patchstack.com/blogs/*%2B*
+https://store.patchstack.com/blogs/*%2b*
+https://store.patchstack.com/*/blogs/*+*
+https://store.patchstack.com/*/blogs/*%2B*
+https://store.patchstack.com/*/blogs/*%2b*
+https://store.patchstack.com/*?*ls=*&ls=*
+https://store.patchstack.com/*?*ls%3*ls%3*
+https://store.patchstack.com/*?*oseid=*
+https://store.patchstack.com/*?*preview_theme_id=*
+https://store.patchstack.com/*?*preview_script_id=*
+https://store.patchstack.com/products/
+https://store.patchstack.com/*/products/
+https://store.patchstack.com/collections/
+https://store.patchstack.com/*/collections/
+https://store.patchstack.com/pages/
+https://store.patchstack.com/*/pages/
+https://store.patchstack.com/blogs/
+https://store.patchstack.com/*/blogs/
+https://store.patchstack.com/cart
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/cart-notification.js?v=133508293167896966491703281553
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/details-disclosure.js?v=13653116266235556501703281569
+[url] - [code-200] - https://store.patchstack.com/checkouts/internal/preloads.js?locale=en-EE
+https://store.patchstack.com/.well-known/ucp
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/privacy-banner/privacy-banner.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/pubsub.js?v=158357773527763999511703281576
+
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/localization-form.js?v=161644695336821385561703281571
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/predictive-search.js?v=162273246065392412141703281574
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/cart.js?v=56933888273975671431703281554
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/compiled_assets/scripts.js?v=184325197989695213571787734727
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/constants.js?v=58251544750838685771703281568
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/details-modal.js?v=25581673532751508451703281570
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/search-form.js?v=133129549252120666541703281579
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/quantity-popover.js?v=19455713230017000861703281577
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/animations.js?v=88693664871331136111703281552
+[url] - [code-200] - https://store.patchstack.com/cdn/shop/t/1/assets/global.js?v=40820548392383841591703281570
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/83f74304-legacy.DOkhNfxV.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0-legacy.C3ORHIAZ.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6-legacy.BP0P6gRk.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/app-legacy.DCLcgI9-.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3-legacy.-4NYCmO6.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094-legacy.BV_lN6fH.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a-legacy.BD6bFdg3.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/faece749-legacy.DXfvruNx.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/19286c78-legacy.RKCxT5nr.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71-legacy.COhr9KGK.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/c328865d-legacy.FwqGJurL.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8-legacy.cO2thyk-.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5-legacy.CQFLeGfZ.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/77821758-legacy.C3AWBOmI.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1-legacy.Bstf5jMp.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/3c88b112-legacy.DwGWHBeW.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/a45fed45-legacy.D2o-soJf.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97-legacy.BGyzLcQi.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/77d9e668-legacy.DDKMvf0u.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/9c33421f-legacy.C-lVvdUl.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/928dbd30-legacy.B5279uxj.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987-legacy.D4fDGLnY.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/4ddb1a76-legacy.DXZ7xHBP.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/83dfec2b-legacy.DYnkSx5L.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/ce604576-legacy.DDPEvKlV.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5-legacy.CkD8jKU1.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786-legacy.CgMnwayY.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/a8202753-legacy.hK5_HL50.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/f1754c88-legacy.DJxcjBa9.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/f00fed33-legacy.t3ZLRUVn.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5-legacy.RcvRykY_.js
+[url] - [code-200] - https://store.patchstack.com/cdn/shopifycloud/checkout-web/assets/c1/0b39f19a-legacy.R8pRleqa.js

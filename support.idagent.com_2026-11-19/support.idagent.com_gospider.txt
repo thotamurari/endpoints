@@ -1,0 +1,68 @@
+https://support.idagent.com/children
+https://support.idagent.com/groups
+https://support.idagent.com/organizations
+https://support.idagent.com/requests
+https://support.idagent.com/registration
+https://support.idagent.com/plans
+https://support.idagent.com/accounts
+https://support.idagent.com/account
+https://support.idagent.com/proxy
+https://support.idagent.com/rules
+https://support.idagent.com/tags
+https://support.idagent.com/ticket_fields
+https://support.idagent.com/reports
+https://support.idagent.com/search
+https://support.idagent.com/slas
+https://support.idagent.com/integrations
+https://support.idagent.com/users
+https://support.idagent.com/suspended_tickets
+https://support.idagent.com/events
+https://support.idagent.com/console
+https://support.idagent.com/requests/*/satisfaction/
+https://support.idagent.com/hc/activity
+https://support.idagent.com/hc/change_language/
+https://support.idagent.com/hc/communities/public/topics/*?*filter=
+https://support.idagent.com/hc/communities/public/questions$
+https://support.idagent.com/hc/communities/public/questions?*filter=
+https://support.idagent.com/hc/communities/public/questions/unanswered
+https://support.idagent.com/hc/*/signin
+https://support.idagent.com/hc/requests/
+https://support.idagent.com/hc/*/requests/
+https://support.idagent.com/hc/*/requests/new
+https://support.idagent.com/hc/*/search
+https://support.idagent.com/api/v2/help_center/*/articles/*/stats/view
+https://support.idagent.com/api/v2/help_center/community/posts/*/stats/view
+https://support.idagent.com/access/normal
+https://support.idagent.com/access/sso_bypass
+https://support.idagent.com/access/unauthenticated
+https://support.idagent.com/theming
+https://support.idagent.com/knowledge
+https://support.idagent.com/access/
+https://support.idagent.com/auth/
+https://support.idagent.com/cdn-cgi/
+https://support.idagent.com/tickets
+https://support.idagent.com
+https://support.idagent.com/agent/admin/ticket_fields
+https://support.idagent.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fkaseya.zendesk.com&auth_origin=360002704132%2Ctrue%2Ctrue&brand_id=360002704132&locale=1&return_to=https%3A%2F%2Fsupport.idagent.com%2F&theme=hc
+https://one.kaseya.com/helpdesk?brand_id=360002704132&locale_id=1&return_to=https%3A%2F%2Fsupport.idagent.com&timestamp=1795118473
+https://one.kaseya.com/helpdesk?brand_id=360002704132&return_to=https%3A%2F%2Fsupport.idagent.com%2Frules&timestamp=1795118473
+https://one.kaseya.com/helpdesk?brand_id=360002704132&return_to=https%3A%2F%2Fsupport.idagent.com%2Ftags&timestamp=1795118473
+https://one.kaseya.com/helpdesk?brand_id=360002704132&return_to=https%3A%2F%2Fsupport.idagent.com%2Fusers&timestamp=1795118473
+https://one.kaseya.com/helpdesk?brand_id=360002704132&return_to=https%3A%2F%2Fsupport.idagent.com%2Fsuspended_tickets&timestamp=1795118472
+https://one.kaseya.com/helpdesk?brand_id=360002704132&return_to=https%3A%2F%2Fsupport.idagent.com%2Forganizations&timestamp=1795118472
+https://one.kaseya.com/helpdesk?brand_id=360002704132&locale_id=1&return_to=https%3A%2F%2Fsupport.idagent.com%2Ftheming&timestamp=1795118474
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://one.kaseya.com/polyfills-TKX23P4F.js
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://one.kaseya.com/main-X6DOVCLO.js
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+https://support.idagent.com/auth/v3/_next/
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://support.idagent.com/static/chunks/
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.idagent.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+https://support.idagent.com/auth/v3/_next/static/chunks/static/chunks/

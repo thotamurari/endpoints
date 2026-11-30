@@ -1,0 +1,32 @@
+https://githubactionsworkflowgenerator.octopus.com
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/static/js/main.86c63e66.chunk.js
+https://githubactionsworkflowgenerator.octopus.com/manifest.json
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/static/js/2.78cd17f1.chunk.js
+
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/static/js/Node.js
+https://githubactionsworkflowgenerator.octopus.com/template
+https://githubactionsworkflowgenerator.octopus.com/DD/MM/yyyy
+https://githubactionsworkflowgenerator.octopus.com/settings
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/static/js/gtm.js
+https://githubactionsworkflowgenerator.octopus.com/health
+https://githubactionsworkflowgenerator.octopus.com/api/audits:GET
+https://githubactionsworkflowgenerator.octopus.com/api
+https://githubactionsworkflowgenerator.octopus.com/api/audits/**:GET
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/config.json
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/gtm.js
+https://githubactionsworkflowgenerator.octopus.com/reports
+[url] - [code-200] - https://githubactionsworkflowgenerator.octopus.com/Node.js
+https://githubactionsworkflowgenerator.octopus.com/multipart/form-data
+https://githubactionsworkflowgenerator.octopus.com/index.html
+https://githubactionsworkflowgenerator.octopus.com/audits
+https://githubactionsworkflowgenerator.octopus.com/static/js/multipart/form-data
+https://githubactionsworkflowgenerator.octopus.com/githublogin
+https://githubactionsworkflowgenerator.octopus.com/static/js/DD/MM/yyyy
+https://githubactionsworkflowgenerator.octopus.com/audits/x/GET
+https://githubactionsworkflowgenerator.octopus.com/audits/POST
+https://githubactionsworkflowgenerator.octopus.com/static/js/application/json
+https://githubactionsworkflowgenerator.octopus.com/application/json
+https://githubactionsworkflowgenerator.octopus.com/audits/GET
+https://githubactionsworkflowgenerator.octopus.com/branching
+https://githubactionsworkflowgenerator.octopus.com/api/pipeline/jenkins/generate
+https://content-team-octopus-production.auth.us-west-1.amazoncognito.com/login?client_id=44099ejdg4jgiko2cpfv9pun11&response_type=token&scope=email openid profile&redirect_uri=https://githubactionsworkflowgenerator.octopus.com

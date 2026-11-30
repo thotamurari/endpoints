@@ -1,0 +1,8 @@
+https://cloud.tencent.com/login?s_url=https%3A%2F%2Fconsole.cloud.tencent.com%2F
+[url] - [code-200] - https://aegis.cdn-go.cn/aegis-sdk-v2/2.6.13/aegis.min.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.min.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/react/react.17.0.1.min.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/react/react-dom.17.0.1.min.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/main/scripts/release/common/vendors/babel/polyfill.6.26.js
+[url] - [code-200] - https://cloudcache.tencent-cloud.com/qcloud/qcloud-passport/login.e10f16cd76.js
+[url] - [code-200] - https://dscache.tencent-cloud.cn/ecache/qcstat/qcloud/qcloudStatApi.js

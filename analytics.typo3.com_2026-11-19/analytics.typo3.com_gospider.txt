@@ -1,0 +1,21 @@
+https://analytics.typo3.com/
+https://analytics.typo3.com/typo3/
+https://analytics.typo3.com/typo3temp/
+https://analytics.typo3.com/*?type=
+https://analytics.typo3.com/*&type=
+https://analytics.typo3.com
+https://analytics.typo3.com/index.md
+https://analytics.typo3.com/_assets/d1e01514e4c4a5b3147940fa2ec50682/Icons/manifest.json?1794923879
+https://demo.analytics.typo3.com/typo3/
+https://analytics.typo3.com/de/
+[url] - [code-200] - https://app.usercentrics.eu/latest/main.js
+[url] - [code-200] - https://analytics.typo3.com/_assets/d1e01514e4c4a5b3147940fa2ec50682/JavaScript/scrolling-highlights.js?1794923879
+[url] - [code-200] - https://analytics.typo3.com/typo3temp/assets/compressed/merged-11e957bbb4a7767dacf70213cbf15ade-043b6e220648c1928e65a50c76534203.js?1794923975
+https://analytics.typo3.com/typo3/login/password-reset/forget?loginProvider=1433416747
+[url] - [code-200] - https://analytics.typo3.com/_assets/081fa96a07de1dccb64a8a83e1567439/JavaScript/user-pass-login.js?bust=736db1670f675d4a3a6e8b157f03604fb8240d7a
+[url] - [code-200] - https://analytics.typo3.com/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/Contrib/bootstrap.js?bust=736db1670f675d4a3a6e8b157f03604fb8240d7a
+[url] - [code-200] - https://analytics.typo3.com/_assets/081fa96a07de1dccb64a8a83e1567439/JavaScript/login.js?bust=736db1670f675d4a3a6e8b157f03604fb8240d7a
+[url] - [code-200] - https://analytics.typo3.com/typo3temp/assets/compressed/merged-fa9f169102c4a05a4fd562bf740a8d71-e7c2e0ecd9b3c72e54b72da2559e1025.js?1794923976
+
+[url] - [code-200] - https://demo.analytics.typo3.com/_assets/1ee1d3e909b58d32e30dcea666dd3224/JavaScript/referrer-refresh.js?1794912853
+https://demo.analytics.typo3.com/typo3/?referrer-refresh=1795057397

@@ -1,0 +1,25 @@
+https://community.letsencrypt.org/
+https://community.letsencrypt.org/admin/
+https://community.letsencrypt.org/auth/
+https://community.letsencrypt.org/assets/browser-update*.js
+https://community.letsencrypt.org/email/
+https://community.letsencrypt.org/session
+https://community.letsencrypt.org/user-api-key
+https://community.letsencrypt.org/*?api_key*
+https://community.letsencrypt.org/*?*api_key*
+https://community.letsencrypt.org/badges
+https://community.letsencrypt.org/my
+https://community.letsencrypt.org/search
+https://community.letsencrypt.org/tag/*/l
+https://community.letsencrypt.org/g
+https://community.letsencrypt.org/t/*/*.rss
+https://community.letsencrypt.org/c/*.rss
+https://community.letsencrypt.org
+[url] - [code-200] - https://sea3.discourse-cdn.com/letsencrypt/theme-javascripts/63eac37ad419c040b80096ca68341658a7b09bb2.js?__ws=community.letsencrypt.org
+https://community.letsencrypt.org/opensearch.xml
+[url] - [code-200] - https://global.discourse-cdn.com/letsencrypt/assets/plugins/footnote_extra-95ffab71.js
+
+https://community.letsencrypt.org/manifest.webmanifest
+[url] - [code-200] - https://global.discourse-cdn.com/letsencrypt/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://sea3.discourse-cdn.com/letsencrypt/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.letsencrypt.org
+[url] - [code-200] - https://global.discourse-cdn.com/letsencrypt/assets/js/browser-detect-47cf9e6d.js

@@ -1,0 +1,53 @@
+https://gate.zendesk.com/children
+https://gate.zendesk.com/groups
+https://gate.zendesk.com/organizations
+https://gate.zendesk.com/requests
+https://gate.zendesk.com/registration
+https://gate.zendesk.com/plans
+https://gate.zendesk.com/accounts
+https://gate.zendesk.com/account
+https://gate.zendesk.com/proxy
+https://gate.zendesk.com/rules
+https://gate.zendesk.com/tags
+https://gate.zendesk.com/ticket_fields
+https://gate.zendesk.com/reports
+https://gate.zendesk.com/search
+https://gate.zendesk.com/slas
+https://gate.zendesk.com/integrations
+https://gate.zendesk.com/users
+https://gate.zendesk.com/suspended_tickets
+https://gate.zendesk.com/events
+https://gate.zendesk.com/console
+https://gate.zendesk.com/requests/*/satisfaction/
+https://gate.zendesk.com/hc/activity
+https://gate.zendesk.com/hc/change_language/
+https://gate.zendesk.com/hc/communities/public/topics/*?*filter=
+https://gate.zendesk.com/hc/communities/public/questions$
+https://gate.zendesk.com/hc/communities/public/questions?*filter=
+https://gate.zendesk.com/hc/communities/public/questions/unanswered
+https://gate.zendesk.com/hc/*/signin
+https://gate.zendesk.com/hc/requests/
+https://gate.zendesk.com/hc/*/requests/
+https://gate.zendesk.com/hc/*/requests/new
+https://gate.zendesk.com/hc/*/search
+https://gate.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://gate.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://gate.zendesk.com/access/normal
+https://gate.zendesk.com/access/sso_bypass
+https://gate.zendesk.com/access/unauthenticated
+https://gate.zendesk.com/theming
+https://gate.zendesk.com/knowledge
+https://gate.zendesk.com/access/
+https://gate.zendesk.com/auth/
+https://gate.zendesk.com/cdn-cgi/
+https://gate.zendesk.com/tickets
+https://gate.zendesk.com
+https://gate.zendesk.com/agent/admin/ticket_fields
+https://login.microsoftonline.com/c0654d45-7462-48e5-a5ea-09b9588cbe84/saml2?RelayState=https%3A%2F%2Fgate.zendesk.com%2Ftickets&brand_id=346285&SAMLRequest=fZFLT8MwEITv%2FArLdyexoS%2BrSRW1QopUEGqBAzfHWdQIP4rX6YNfjxqoVCTg%0Aujuj2f1mOjtYQ3YQsPUupzzJ6Ky4mqKyZivLLm7cCt47wEgO1jiU%2FSKnXXDS%0AK2xROmUBZdRyXd4tpUgyuQ0%2Beu0NvbD871CIEGLrHSXVIqcnQ2AN1DUM6zHj%0AWZaxGyGAqZEQbJLVtb4eNaPhpKakQuygchiVizkVmRgyzhmfPHIhxVgOBi%2BU%0APJ%2B%2FE0lGSXkOm3uHnYWwhrBrNTytljndxLhFmaYbj3GvjskHuAbwLdHepkpr%0AQExP19GiJyT79FD8op6ml4JvnvfKQrV48KbVR1Ia4%2FfzACpCTmPogJJbH6yK%0Af7PiCe8nbcNee6kEq1pTNk0ARJoWX6k%2FiyuuPgE%3D%0A
+https://login.microsoftonline.com/c0654d45-7462-48e5-a5ea-09b9588cbe84/saml2?RelayState=https%3A%2F%2Fgate.zendesk.com%2Freports&brand_id=346285&SAMLRequest=fZFba8JAEIXf%2FRXLvm%2BSTVKNi4kEpRCwpWjbh76tyYihe7E7Gy%2F99cVYwULb%0A15lzODPfmUyPWpE9OGytySkPIjotBhOUWu1E2fmtWcJHB%2BjJUSuDol%2FktHNG%0AWIktCiM1oPC1WJUPCxEHkdg5621tFb2x%2FO%2BQiOB8aw0l1TynZ4NjSZONktE6%0AZRvIEpbCes1kFnGWJuM45RuAUSQpqRA7qAx6aXxO4ygeMs4ZHz%2FzWMSZuBu%2B%0AUfJ6%2FS4OIkrKa9jMGuw0uBW4fVvDy3KR0633OxRhuLXoD%2FIUfIJpAN%2BD2upQ%0A1jUghufraNETEn26K35RT8JbwTfPR6mhmj9Z1dYnUiplDzMH0kNOveuAknvr%0AtPR%2Fs%2BIB7ydtwza9VICWrSqbxgEiDYtL6s%2FiisEX%0A
+[url] - [code-200] - https://static.zdassets.com/auth/32e54b5ed7eab4597097f938d4c27b2a256296c6/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://gate.zendesk.com/hc/favicon
+https://gate.zendesk.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://aadcdn.msftauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

@@ -1,0 +1,50 @@
+https://www.opera.com/help/tutorials/
+https://www.opera.com/browser/tutorials/
+https://www.opera.com/support/tutorials/
+https://www.opera.com/lp/br-themes
+https://www.opera.com/pt-br/lp/br-themes
+https://www.opera.com/lp/video-streaming
+https://www.opera.com/*/lp/video-streaming
+https://www.opera.com/o/
+https://www.opera.com/*/o/
+https://www.opera.com/abtest/
+https://www.opera.com/*/abtest/
+https://www.opera.com/api/
+https://www.opera.com/client/
+https://www.opera.com/downloadassets/
+https://www.opera.com/*/downloadassets/
+https://www.opera.com/download/get*
+https://www.opera.com/get$
+https://www.opera.com/get/
+https://www.opera.com/promoassets/
+https://www.opera.com/*/promoassets/
+https://www.opera.com/campaign/
+https://www.opera.com/*/campaign/
+https://www.opera.com/suite/
+https://www.opera.com/*/suite/
+https://www.opera.com/info/
+https://www.opera.com/*/info/
+https://www.opera.com/computer/thanks
+https://www.opera.com/*/computer/thanks
+https://www.opera.com/computer/thanks-partner
+https://www.opera.com/*/computer/thanks-partner
+https://www.opera.com/ofa/
+https://www.opera.com/*/ofa/
+https://www.opera.com/oma/
+https://www.opera.com/*/oma/
+https://www.opera.com/*/tlp/*
+https://www.opera.com/*/lp/*
+https://www.opera.com/tutorials
+https://www.opera.com/*/tutorials
+https://www.opera.com/opera/features
+https://www.opera.com/*/opera/features
+https://www.opera.com/opera-coupons-uninstall
+https://www.opera.com
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/traffic.918cbd863b9c.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/mainHomepage.a6312febb0df.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/runtime-homepage.33ed592e016d.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/vendors-homepage.ae01b481d5f7.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/main.fa20afec7480.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/vendors-opera.b0e96d929f8f.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/common-opera.184646519e1b.js
+[url] - [code-200] - https://cdn-production-opera-website.operacdn.com/staticfiles/runtime-opera.83952d9f01dc.js

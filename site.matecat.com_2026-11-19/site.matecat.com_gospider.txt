@@ -1,0 +1,21 @@
+http://localhost:8080/
+http://localhost:8080/benefits/
+http://localhost:8080/contact-us/
+http://localhost:8080/installation-guide/
+http://localhost:8080/404/
+http://localhost:8080/open-source/
+http://localhost:8080/outsourcing/
+http://localhost:8080/terms/
+https://site.matecat.com
+https://site.matecat.com/outsourcing
+https://site.matecat.com/open-source
+https://site.matecat.com/terms
+https://site.matecat.com/benefits
+https://site.matecat.com/
+[url] - [code-200] - https://site.matecat.com/js/main.e8d64ed0ba54b4fc7a724749b08fd683c37009fdf7c6a43cc7bceca0dbfc0aa1.js
+https://site.matecat.com/installation-guide
+
+https://site.matecat.com/MyComponent
+https://site.matecat.com/react-dom/client
+https://site.matecat.com/js/MyComponent
+https://site.matecat.com/js/react-dom/client

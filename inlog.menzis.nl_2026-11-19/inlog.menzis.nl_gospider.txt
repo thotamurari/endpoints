@@ -1,0 +1,9 @@
+https://inlog.menzis.nl/login
+https://inlog.menzis.nl/static/res-2025-02-10/Foundation/Branding/content/images/menzis/Favicons/site.webmanifest
+[url] - [code-200] - https://www.menzis.nl/Resources/feature/thirdparty/js/cookie-external.js
+https://inlog.menzis.nl/sessions/new/digid/001ce23a-50f1-407b-9ca8-3e6d06425d48
+[url] - [code-200] - https://inlog.menzis.nl/static/res-2025-02-10/js/bundles/script.min.js
+
+[url] - [code-200] - https://inlog.menzis.nl/static/res-2025-02-10/js/bundles/vendors.min.js
+https://inlog.menzis.nl/connect/mobile-auth/completed
+https://inlog.menzis.nl/connect/auth/digid

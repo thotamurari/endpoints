@@ -1,0 +1,38 @@
+https://qa.verify.accredible.com
+https://qa.verify.accredible.com/
+[url] - [code-200] - https://qa.verify.accredible.com/main-BHJB5XAJ.js
+
+https://qa.verify.accredible.com/chunk-EAZNNQTT.js
+[url] - [code-200] - https://qa.verify.accredible.com/polyfills-PBIBZ6FR.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-4TRVNNDW.js
+https://qa.verify.accredible.com/chunk-TYLZLHRQ.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-RQPNX5N5.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-SITKJBF5.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-K5B4DRIS.js
+https://qa.verify.accredible.com/error/404
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-2VUUDANK.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-IK5U74DX.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-XAZLOLJU.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-R7WA74XK.js
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-GDFMAL6X.js
+https://qa.verify.accredible.com/result
+https://qa.verify.accredible.com/private
+https://qa.verify.accredible.com/v1/verify/verify_credential
+https://qa.verify.accredible.com/assets/mock-json
+[url] - [code-200] - https://qa.verify.accredible.com/chunk-B3OB5MGT.js
+https://qa.verify.accredible.com/text/xml
+https://qa.verify.accredible.com/image/png
+https://qa.verify.accredible.com/credential-net/s3_policy/evidence_item/
+https://qa.verify.accredible.com/issuer/s3_policies/organizations/
+https://qa.verify.accredible.com/issuer/s3_policies/templates
+https://qa.verify.accredible.com/credential-net/s3_policy/credential_builder?credential_type=badge
+https://qa.verify.accredible.com/image/gif
+https://qa.verify.accredible.com/issuer/s3_policies/spotlight
+https://qa.verify.accredible.com/application/octet-stream
+https://qa.verify.accredible.com/credential-net/s3_policy/credential_builder
+https://qa.verify.accredible.com/application/pdf
+https://qa.verify.accredible.com/image/jpeg
+https://qa.verify.accredible.com/text/plain
+https://qa.verify.accredible.com/text/csv
+https://qa.verify.accredible.com/application/json
+https://qa.verify.accredible.com/assets/images/

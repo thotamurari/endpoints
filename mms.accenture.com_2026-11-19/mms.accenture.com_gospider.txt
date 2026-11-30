@@ -1,0 +1,14 @@
+https://mms.accenture.com/
+https://mms.accenture.com/?*un=*&pw=*
+https://mms.accenture.com/?*pw=*&un=*
+https://mms.accenture.com/secur/frontdoor.jsp?*sid=*
+https://mms.accenture.com/secur/contentDoor?*sid=*
+https://mms.accenture.com/secur/myDomainDoor?*sid=*
+https://mms.accenture.com/secur/LoginInterstitial.apexp
+https://mms.accenture.com/secur/login_portal.jsp?*pw=*
+https://mms.accenture.com/sserv/login.jsp?*pw=*
+https://mms.accenture.com/login.jsp?*pw=*
+https://mms.accenture.com/login/login.jsp?*pw=*
+https://mms.accenture.com/secur/login_page.jsp?*pw=*
+https://mms.accenture.com/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://mms.accenture.com

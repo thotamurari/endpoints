@@ -1,0 +1,68 @@
+https://api.rootly.com/
+https://api.rootly.com/account
+https://api.rootly.com/admin
+https://api.rootly.com/teams
+https://api.rootly.com/auth/
+https://api.rootly.com/oauth/
+https://api.rootly.com/users/
+https://api.rootly.com/sso
+https://api.rootly.com/saml/
+https://api.rootly.com/api/
+https://api.rootly.com/api-mobile/
+https://api.rootly.com/internal/
+https://api.rootly.com/scim/
+https://api.rootly.com/webhooks/
+https://api.rootly.com/callbacks/
+https://api.rootly.com/slack/
+https://api.rootly.com/mattermost/
+https://api.rootly.com/microsoft-teams/
+https://api.rootly.com/healthz
+https://api.rootly.com/*?*_page=
+https://api.rootly.com/*?search=
+https://api.rootly.com/*?q=
+https://api.rootly.com/*?sort=
+https://api.rootly.com/*?filter=
+https://api.rootly.com/404
+https://api.rootly.com/500
+https://api.rootly.com/422
+https://api.rootly.com/search
+https://api.rootly.com/search/
+https://api.rootly.com/tag/
+https://api.rootly.com/category/
+https://api.rootly.com/rails/
+https://api.rootly.com/assets/
+https://api.rootly.com/packs/
+https://api.rootly.com/*.pdf
+https://api.rootly.com/*.doc
+https://api.rootly.com/*.docx
+https://api.rootly.com/*.xls
+https://api.rootly.com/*.xlsx
+https://api.rootly.com/*.ppt
+https://api.rootly.com/*.pptx
+https://api.rootly.com/*.zip
+https://api.rootly.com/*.rar
+https://api.rootly.com/*.csv
+https://api.rootly.com/*.json
+https://api.rootly.com/*.xml
+https://api.rootly.com/*.svg
+https://api.rootly.com/resources/*.pdf
+https://api.rootly.com/sitemap.xml
+https://api.rootly.com/$
+https://api.rootly.com
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/parsley.js/2.9.2/parsley.min.js
+[url] - [code-200] - https://cdn.prod.website-files.com/gsap/3.14.2/gsap.min.js
+[url] - [code-200] - https://code.jquery.com/jquery-3.6.0.min.js
+[url] - [code-200] - https://cdn.prod.website-files.com/65eb28a668c15a253c5417a6%2F67c09b20b86d062b55a6cbd6%2F68beb6f9ba87cab896defb1c%2Ftepowerups20250401-1.0.0.js
+[url] - [code-200] - https://cdn.prod.website-files.com/65eb28a668c15a253c5417a6/js/rootlyhq-staging.2507aa93.d6e0e5e9b9e2d346.js
+[url] - [code-200] - https://hubspotonwebflow.com/assets/js/form-124.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/parsley.js/2.9.2/parsley.js
+[url] - [code-200] - https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=65eb28a668c15a253c5417a6
+[url] - [code-200] - https://cdn.prod.website-files.com/gsap/3.14.2/ScrollTrigger.min.js
+[url] - [code-200] - https://cdn.prod.website-files.com/65eb28a668c15a253c5417a6/js/rootlyhq-staging.schunk.36b8fb49256177c8.js
+[url] - [code-200] - https://cdn.prod.website-files.com/65eb28a668c15a253c5417a6/js/rootlyhq-staging.schunk.06dc5bdd91947cf7.js
+[url] - [code-200] - https://cdn.prod.website-files.com/65eb28a668c15a253c5417a6%2F6470f5217e03b0faa8a404de%2F66aa3b44218096f18bc56e90%2Fhs_trackcode_46741286-1.0.6.js
+https://api.rootly.com/demo
+[url] - [code-200] - https://cdn.prod.website-files.com/gsap/3.14.2/SplitText.min.js
+[url] - [code-200] - https://cdn.prod.website-files.com/65eb28a668c15a253c5417a6%2F6544eda5f000985a163a8687%2F67a9536fa7bf46e2d2dc3030%2Ffinsweetcomponentsconfig-1.0.0.js
+https://api.rootly.com/integrations

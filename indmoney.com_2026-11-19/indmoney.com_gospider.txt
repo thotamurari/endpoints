@@ -1,0 +1,55 @@
+https://indmoney.com
+https://indmoney.com/dashboard
+https://indmoney.com/stencil/
+https://indmoney.com/cdn-cgi/
+https://indmoney.com/.well-known/
+https://indmoney.com/api/
+https://indmoney.com/investments/
+https://indmoney.com/app/
+https://indmoney.com/widget/
+https://indmoney.com/onboarding/
+https://indmoney.com/pay/
+https://indmoney.com/lumpsum/
+https://indmoney.com/futures-and-options/options/*-call-price$
+https://indmoney.com/futures-and-options/options/*-put-price$
+https://indmoney.com/futures-and-options/futures/*-fut-price$
+https://indmoney.com/setup-auto-pay/
+https://indmoney.com/setup-new-auto-pay/
+https://indmoney.com/rebalance/
+https://indmoney.com/family-dashboard
+https://indmoney.com/webview
+https://www.indmoney.com:443/.well-known/
+https://www.indmoney.com:443/api/
+https://www.indmoney.com:443/manifest.json
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/bootstrap.min.js
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/popper.min.js
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/onelink.js
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/jquery.min.js
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/bootstrap.js
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/popper.js
+[url] - [code-200] - https://www.indmoney.com:443/assets/scripts/jquery.js
+
+[url] - [code-200] - https://www.indmoney.com:443/static/js/main.6b312f3e.js
+https://indmoney.com/application/json
+https://www.indmoney.com:443/assets/scripts/text/javascript
+https://www.indmoney.com:443/assets/scripts/application/json
+https://www.indmoney.com:443/assets/scripts/Ajax/DataUrl/Excluded
+https://indmoney.com/Ajax/DataUrl/Excluded
+https://indmoney.com/API/noticeError/called
+https://indmoney.com/called
+https://www.indmoney.com:443/called
+https://indmoney.com/text/javascript
+https://www.indmoney.com:443/assets/scripts/API/noticeError/called
+https://www.indmoney.com:443/assets/scripts/text/html
+[url] - [code-200] - https://www.indmoney.com:443/popper.js
+https://indmoney.com/text/html
+https://www.indmoney.com:443/assets/scripts/text/xml
+https://indmoney.com/text/plain
+https://indmoney.com/application/x-www-form-urlencoded
+https://indmoney.com/text/xml
+https://www.indmoney.com:443/assets/scripts/text/plain
+https://www.indmoney.com:443/assets/scripts/application/x-www-form-urlencoded
+https://www.indmoney.com:443/text/javascript
+https://www.indmoney.com:443/API/noticeError/called
+https://www.indmoney.com:443/application/json
+https://www.indmoney.com:443/Ajax/DataUrl/Excluded

@@ -1,0 +1,84 @@
+https://support.contentsquare.com/children
+https://support.contentsquare.com/groups
+https://support.contentsquare.com/organizations
+https://support.contentsquare.com/requests
+https://support.contentsquare.com/registration
+https://support.contentsquare.com/plans
+https://support.contentsquare.com/accounts
+https://support.contentsquare.com/account
+https://support.contentsquare.com/proxy
+https://support.contentsquare.com/rules
+https://support.contentsquare.com/tags
+https://support.contentsquare.com/ticket_fields
+https://support.contentsquare.com/reports
+https://support.contentsquare.com/search
+https://support.contentsquare.com/slas
+https://support.contentsquare.com/integrations
+https://support.contentsquare.com/users
+https://support.contentsquare.com/suspended_tickets
+https://support.contentsquare.com/events
+https://support.contentsquare.com/console
+https://support.contentsquare.com/requests/*/satisfaction/
+https://support.contentsquare.com/hc/activity
+https://support.contentsquare.com/hc/change_language/
+https://support.contentsquare.com/hc/communities/public/topics/*?*filter=
+https://support.contentsquare.com/hc/communities/public/questions$
+https://support.contentsquare.com/hc/communities/public/questions?*filter=
+https://support.contentsquare.com/hc/communities/public/questions/unanswered
+https://support.contentsquare.com/hc/*/signin
+https://support.contentsquare.com/hc/requests/
+https://support.contentsquare.com/hc/*/requests/
+https://support.contentsquare.com/hc/*/requests/new
+https://support.contentsquare.com/hc/*/search
+https://support.contentsquare.com/api/v2/help_center/*/articles/*/stats/view
+https://support.contentsquare.com/api/v2/help_center/community/posts/*/stats/view
+https://support.contentsquare.com/access/normal
+https://support.contentsquare.com/access/sso_bypass
+https://support.contentsquare.com/access/unauthenticated
+https://support.contentsquare.com/theming
+https://support.contentsquare.com/knowledge
+https://support.contentsquare.com/access/
+https://support.contentsquare.com/auth/
+https://support.contentsquare.com/cdn-cgi/
+https://support.contentsquare.com/tickets
+https://support.contentsquare.com
+https://support.contentsquare.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fcontentsquare.zendesk.com&auth_origin=360001589437%2Ctrue%2Ctrue&brand_id=360001589437&locale=1&return_to=https%3A%2F%2Fsupport.contentsquare.com%2F&theme=hc
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Forganizations&timestamp=1795117314
+https://support.contentsquare.com/agent/admin/ticket_fields
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&locale_id=1&return_to=https%3A%2F%2Fsupport.contentsquare.com&timestamp=1795117314
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&locale_id=1&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Ftheming&timestamp=1795117314
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Fusers&timestamp=1795117314
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Ftags&timestamp=1795117314
+https://contentsquare.okta.com/app/zendesk/0oan5lax00v9qJI9W417/login?brand_id=360001589437&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Ftickets&timestamp=1795117314
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Fsuspended_tickets&timestamp=1795117314
+https://login.contentsquare.com/one?brand_id=360001589437&kind=jwt&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Frules&timestamp=1795117314
+https://contentsquare.okta.com/app/zendesk/0oan5lax00v9qJI9W417/login?brand_id=360001589437&return_to=https%3A%2F%2Fsupport.contentsquare.com%2Freports&timestamp=1795117314
+https://support.contentsquare.com/hc/favicon
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://support.contentsquare.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://login.contentsquare.com/assets/index-CXmPiemf.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.contentsquare.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://support.contentsquare.com/auth/v3/_next/
+https://support.contentsquare.com/auth/v3/_next/static/chunks/static/chunks/
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok9static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js
+https://support.contentsquare.com/_next/image
+https://support.contentsquare.com/auth/v3/_next/image
+https://support.contentsquare.com/404
+https://support.contentsquare.com/
+https://support.contentsquare.com/500
+https://support.contentsquare.com/#?

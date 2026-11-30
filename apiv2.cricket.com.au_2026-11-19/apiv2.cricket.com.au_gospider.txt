@@ -1,0 +1,4 @@
+https://apiv2.cricket.com.au/swagger/
+[url] - [code-200] - https://cdn.jsdeliver.net/npm/swagger-ui-dist@5.7.2/swagger-ui-standalone-preset.js
+[url] - [code-200] - https://cdn.jsdeliver.net/npm/swagger-ui-dist@5.7.2/swagger-ui-bundle.js
+[url] - [code-200] - https://apiv2.cricket.com.au/swagger/swagger/swagger-ui-init.js

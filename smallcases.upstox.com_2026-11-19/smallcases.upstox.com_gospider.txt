@@ -1,0 +1,64 @@
+https://smallcases.upstox.com/leprechaun/
+https://smallcases.upstox.com/__dev__/
+https://smallcases.upstox.com/*.js
+https://smallcases.upstox.com/*.js.map
+https://smallcases.upstox.com/*.LICENSE.txt
+https://smallcases.upstox.com
+[url] - [code-200] - https://smallcases.upstox.com/main.19a5c11ff58f12b22268.bundle.js
+https://smallcases.upstox.com/assets/favicon/manifest.json
+[url] - [code-200] - https://smallcases.upstox.com/polyfill.a6febebdaf06266f12b9.bundle.js
+[url] - [code-200] - https://smallcases.upstox.com/vendors.98046ef889cd770e4ba0.bundle.js
+
+https://smallcases.upstox.com/user/sc/sstGateway/checkHoldings
+https://smallcases.upstox.com/brokerLogin
+[url] - [code-200] - https://smallcases.upstox.com/adhocConfig/production/adhocConfig.json
+https://smallcases.upstox.com/subscription/offerClaim/v1
+https://smallcases.upstox.com/bam/user/smallcases/offers
+https://smallcases.upstox.com/smallcases/blogProxy
+https://smallcases.upstox.com/user/sc/completeReconFlow
+https://smallcases.upstox.com/market/stocks/similar
+https://smallcases.upstox.com/news/getNews
+https://smallcases.upstox.com/user/sc/investments/smallcase/convert
+https://smallcases.upstox.com/user/sc/gateway/checkConnectedBroker
+https://smallcases.upstox.com/leprechaun
+https://smallcases.upstox.com/smallcases/chart/v2
+https://smallcases.upstox.com/smallcases/methodology
+https://smallcases.upstox.com/user/sc/dt/downloadFix
+https://smallcases.upstox.com/user/sc/actions/im/get
+https://smallcases.upstox.com/smallcases/smallcaseLite
+https://smallcases.upstox.com/user/sc/checkBrokerSession
+https://smallcases.upstox.com/user/sc/dt/downloadOrders
+https://smallcases.upstox.com/user/sc/getNews
+https://smallcases.upstox.com/market/lbesPayoutDate
+https://smallcases.upstox.com/user/sc/smallcase/access
+https://smallcases.upstox.com/smallcases/publishers
+https://smallcases.upstox.com/buy-order-flow-nudges
+https://smallcases.upstox.com/user/sc/actions/sip/get
+https://smallcases.upstox.com/market/priceandchange
+https://smallcases.upstox.com/user/sc/reconIntend
+https://smallcases.upstox.com/explore/discover/v1/stock
+https://smallcases.upstox.com/user/sc/addReminder
+https://smallcases.upstox.com/user/sc/orders
+https://smallcases.upstox.com/user/sc/shortfall
+https://smallcases.upstox.com/bam/consent/publisher
+https://smallcases.upstox.com/auth/brokerLogin
+https://smallcases.upstox.com/redirectTest
+https://smallcases.upstox.com/brokerLogout
+https://smallcases.upstox.com/user/sc/subscription/cancel
+[url] - [code-200] - https://config.smallcase.com/allowedSellMargin/production/upstox/allowedSellMargin.json
+https://smallcases.upstox.com/gatewaytransaction/:transactionId
+https://smallcases.upstox.com/user/sc/cancelAmo
+https://smallcases.upstox.com/user/sc/brokerage
+https://smallcases.upstox.com/smallcases/dismissAnnouncement
+https://smallcases.upstox.com/user/sc/investmentInsights
+https://smallcases.upstox.com/smallcases/discover
+https://smallcases.upstox.com/user/sc/drafts/delete
+https://smallcases.upstox.com/smallcases/publisher
+https://smallcases.upstox.com/user/sc/cancelBatch
+https://smallcases.upstox.com/user/sc/actions/im/create
+https://smallcases.upstox.com/user/sc/actions/sip/create
+https://smallcases.upstox.com/orders
+https://smallcases.upstox.com/smallcases/blogProxy?type=postweek
+https://smallcases.upstox.com/user/sc/auto-recon/nudge/dismiss
+https://smallcases.upstox.com/auth/publisher/exchangeDealerSubscriptionToken
+https://smallcases.upstox.com/nativeBrokerLogin

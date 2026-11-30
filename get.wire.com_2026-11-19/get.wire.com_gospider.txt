@@ -1,0 +1,28 @@
+https://get.wire.com/
+https://get.wire.com
+[url] - [code-200] - https://get.wire.com/config.js?v=2.11.2
+[url] - [code-200] - https://get.wire.com/script/runtime.js?v=2.11.2
+
+[url] - [code-200] - https://get.wire.com/libs/wire/telemetry/embed.js
+[url] - [code-200] - https://get.wire.com/script/script.js?v=2.11.2
+https://get.wire.com/text/javascript
+https://get.wire.com/libs/wire/telemetry/text/javascript
+https://get.wire.com/o/sdk/content
+https://get.wire.com/text/css
+https://get.wire.com/application/x-www-form-urlencoded
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/boomerang.min.js
+https://get.wire.com/libs/wire/telemetry/application/x-www-form-urlencoded
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/countly-sdk-web@latest/plugin/boomerang/countly_boomerang.js
+https://get.wire.com/feedback/survey
+https://get.wire.com/o/surveys/rating/widget
+https://get.wire.com/me
+https://get.wire.com/libs/wire/telemetry/text/css
+https://get.wire.com/feedback/nps
+https://get.wire.com/o/surveys/survey/widget
+https://get.wire.com/o/feedback/multiple-widgets-by-id
+https://get.wire.com/feedback/rating
+https://get.wire.com/o/sdk
+https://get.wire.com/o/surveys/nps/widget
+https://get.wire.com/feedback?widget_id=
+[url] - [code-200] - https://get.wire.com/views/heatmap.js
+https://get.wire.com/o/feedback/widget

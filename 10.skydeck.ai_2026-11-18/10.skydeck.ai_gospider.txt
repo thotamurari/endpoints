@@ -1,0 +1,143 @@
+https://10.skydeck.ai
+[aws-s3] - skydeck-public-assets.s3.amazonaws.com
+https://10.skydeck.ai/assets/react_vendor-4XxhGkMF.js
+https://10.skydeck.ai/assets/ext_libs_2-BinSBJDd.js
+https://10.skydeck.ai/assets/ext_libs_1-C2LUKCG9.js
+[url] - [code-200] - https://10.skydeck.ai/assets/index-Ce93doRU.js
+https://10.skydeck.ai/assets/carbon_design-CMyfBnON.js
+https://10.skydeck.ai/assets/ext_libs-84babWxD.js
+https://10.skydeck.ai/assets/markdown-CDMJ4JwO.js
+https://10.skydeck.ai/assets/react-syntax-highlighter-C0D5wlG1.js
+
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/WorkspaceV4-BkXqOmRD.js
+https://10.skydeck.ai/api/v1/conversations/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/react_vendor-4XxhGkMF.js
+[url] - [code-200] - https://10.skydeck.ai/ext_libs_2-BinSBJDd.js
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/ext_libs_1-C2LUKCG9.js
+https://10.skydeck.ai/multipart/form-data
+https://10.skydeck.ai/assets/text/plain
+[url] - [code-200] - https://10.skydeck.ai/assets/useI18nFormatters-Cygzi6a0.js
+https://10.skydeck.ai/api/v1/integrations/apps/slack/add/
+https://10.skydeck.ai/api/v1/integrations/apps/user-rememberizer-integrations/:id/
+https://10.skydeck.ai/api/v1/integrations/apps/slack/link/:conversationId/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/useI18nFormatters-Cygzi6a0.js
+[url] - [code-200] - https://10.skydeck.ai/markdown-CDMJ4JwO.js
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/moment-timezone-Cd8S6TAB.js
+[url] - [code-200] - https://10.skydeck.ai/carbon_design-CMyfBnON.js
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/PublicPodView-rBIIlQT2.js
+https://10.skydeck.ai/api/v1/integrations/apps/user-rememberizer-integrations/:id/deactivate/
+[url] - [code-200] - https://10.skydeck.ai/assets/StandalonePageV4-DoV_40tY.js
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/SettingsV4-LrgFAv4s.js
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/StandalonePageV4-DoV_40tY.js
+https://10.skydeck.ai/text/plain
+https://10.skydeck.ai/api/v1/tools/:id/star/
+https://10.skydeck.ai/api/v1/models/
+https://10.skydeck.ai/api/v1/conversations/:id/cost
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/carbon_design-CMyfBnON.js
+https://10.skydeck.ai/api/v1/integrations/apps/user-rememberizer-integrations/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/MyCollaborationsV4-BRVIMYJ2.js
+https://10.skydeck.ai/api/v1/integrations/apps/rememberizer/oauth-initiate/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/TrialBannerV4-DhMj5z66.js
+https://10.skydeck.ai/api/v1/conversations/:id/messages?from_id=:fromMessageId&limit=:limit
+[url] - [code-200] - https://10.skydeck.ai/ext_libs-84babWxD.js
+https://10.skydeck.ai/api/v1/pods/instances/
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/:sid/
+https://10.skydeck.ai/api/v1/tools/:id
+[url] - [code-200] - https://10.skydeck.ai/assets/SettingsV4-LrgFAv4s.js
+https://10.skydeck.ai/api/v1/pods/instances/:id/shortcuts/:sid/
+https://10.skydeck.ai/api/v1/members/behavior_settings/
+https://10.skydeck.ai/api/v1/conversations/chat_v2/
+https://10.skydeck.ai/api/v1/integrations/apps/user-rememberizer-integrations/:id/activate/
+https://10.skydeck.ai/api/v1/payments/features/
+https://10.skydeck.ai/api/v1/pods/instances/:id/schedule/
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/:sid/attach/
+[url] - [code-200] - https://10.skydeck.ai/assets/PublicPodView-rBIIlQT2.js
+[url] - [code-200] - https://10.skydeck.ai/assets/WorkspaceV4-BkXqOmRD.js
+https://10.skydeck.ai/api/v1/pods/instances/:id/ports/:port/
+https://10.skydeck.ai/api/v1/tools/
+[url] - [code-200] - https://10.skydeck.ai/assets/WorkspaceV4-AtBYP3eB.js
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/
+https://10.skydeck.ai/api/v1/pods/instances/:id/ports/
+https://10.skydeck.ai/api/v1/pods/instances/:id/preview/:port/
+[url] - [code-200] - https://10.skydeck.ai/react_vendor-4XxhGkMF.js
+https://10.skydeck.ai/application/x-www-form-urlencoded
+https://10.skydeck.ai/api/v1/integrations/apps/slack/channels/
+https://10.skydeck.ai/api/v1/pods/instances/:id/ssh/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/ext_libs_2-BinSBJDd.js
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/react-syntax-highlighter-C0D5wlG1.js
+https://10.skydeck.ai/assets/multipart/form-data
+https://10.skydeck.ai/api/v1/pods/instances/:id/sessions/
+[url] - [code-200] - https://10.skydeck.ai/ext_libs_1-C2LUKCG9.js
+https://10.skydeck.ai/assets/application/x-www-form-urlencoded
+[url] - [code-200] - https://10.skydeck.ai/recaptcha/api.js?onload=
+[url] - [code-200] - https://10.skydeck.ai/react-syntax-highlighter-C0D5wlG1.js
+https://10.skydeck.ai/api/v1/notifications/mark_seen/
+https://10.skydeck.ai/api/v1/conversations/:id
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/busy/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/ext_libs-84babWxD.js
+https://10.skydeck.ai/api/v1/conversations/streaming/
+https://10.skydeck.ai/api/v1/pods/instances/:id/tokens/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/pod-terminal-ikGwVKyT.js
+https://10.skydeck.ai/api/v1/pods/instances/:id/definition-notice/dismiss/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/WorkspaceV4-AtBYP3eB.js
+https://10.skydeck.ai/api/v1/pods/instances/:id/
+[url] - [code-200] - https://10.skydeck.ai/assets/assets/markdown-CDMJ4JwO.js
+https://10.skydeck.ai/api/v1/conversations/messages/:messageId/stop-streaming/
+https://10.skydeck.ai/api/v1/conversations/messages/:messageId
+[url] - [code-200] - https://10.skydeck.ai/assets/TrialBannerV4-DhMj5z66.js
+https://10.skydeck.ai/api/v1/pods/templates/
+https://10.skydeck.ai/api/v1/pods/instances/:id/shortcuts/
+[url] - [code-200] - https://10.skydeck.ai/assets/MyCollaborationsV4-BRVIMYJ2.js
+https://10.skydeck.ai/api/v1/pods/instances/:id/memory/
+https://10.skydeck.ai/api/v1/members/model_settings/:id/
+https://10.skydeck.ai/api/v1/pods/instances/:id/metrics/
+[url] - [code-200] - https://10.skydeck.ai/assets/moment-timezone-Cd8S6TAB.js
+[url] - [code-200] - https://10.skydeck.ai/assets/pod-terminal-ikGwVKyT.js
+https://10.skydeck.ai/api/v1/pods/snapshots/saves/
+https://10.skydeck.ai/api/v1/notifications/:id/read/
+https://10.skydeck.ai/api/v1/pods/snapshots/saves/:id/retry/
+https://10.skydeck.ai/api/v1/pods/meshes/:id/members/:podId/
+https://10.skydeck.ai/api/v1/tools/upload/
+https://10.skydeck.ai/api/v1/mcp/permissions/gs/tools/:id/
+https://10.skydeck.ai/api/v1/pods/meshes/invites/:id/:action/
+https://10.skydeck.ai/api/v1/mcp/account-mcp/gs/:id/
+https://10.skydeck.ai/api/v1/pods/instances/:id/public-shares/
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/:sid/state/
+https://10.skydeck.ai/api/v1/pods/instances/:id/tasks/:pid/resume/
+https://10.skydeck.ai/api/v1/pods/meshes/:id/
+https://10.skydeck.ai/api/v1/mcp/permissions/gs/server/:id/
+https://10.skydeck.ai/api/v1/pods/instances/:id/collaborators/:userId/
+https://10.skydeck.ai/api/v1/tools/:id/export/
+https://10.skydeck.ai/api/v1/notifications/
+https://10.skydeck.ai/api/v1/pods/instances/:id/workspaces/:wid/
+https://10.skydeck.ai/api/v1/pods/templates/base-images/
+https://10.skydeck.ai/api/v1/members/roster/
+https://10.skydeck.ai/api/v1/security/passkeys/:id/
+https://10.skydeck.ai/api/v1/pods/meshes/
+https://10.skydeck.ai/api/v1/members/request_reset_password/
+https://10.skydeck.ai/api/v1/pods/meshes/invites/incoming/
+https://10.skydeck.ai/api/v1/accounts/:subdomain
+https://10.skydeck.ai/api/v1/mcp/account-mcp/gs/
+https://10.skydeck.ai/api/v1/notifications/unread_count/
+https://10.skydeck.ai/api/v1/pods/instances/:id/snapshot/
+https://10.skydeck.ai/ws/pod/:id/ssh/
+https://10.skydeck.ai/api/v1/conversations/snapshot/:uuid
+https://10.skydeck.ai/api/v1/pods/instances/:id/tasks/:pid/kill/
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/:sid/upload/
+https://10.skydeck.ai/api/v1/core/gs-version
+https://10.skydeck.ai/api/v1/authentication/email-otp/verify/
+https://10.skydeck.ai/api/v1/conversations/collaborations/shared/
+https://10.skydeck.ai/api/v1/pods/snapshots/saves/:id/
+https://10.skydeck.ai/api/v1/authentication/password/
+https://10.skydeck.ai/api/v1/core/feedback
+https://10.skydeck.ai/api/v1/pods/instances/:id/public-shares/:shareId/
+https://10.skydeck.ai/api/v1/pods/instances/:id/workspaces/
+https://10.skydeck.ai/api/v1/pods/instances/:id/collaborators/
+https://10.skydeck.ai/api/v1/notifications/read_all/
+https://10.skydeck.ai/api/v1/pods/templates/mine/
+https://10.skydeck.ai/api/v1/pods/snapshots/:id/share/
+https://10.skydeck.ai/api/v1/authentication/passkey/options/
+https://10.skydeck.ai/api/v1/conversations/:conversationId/create_snapshot
+https://10.skydeck.ai/api/v1/authentication/passkey/login/
+https://10.skydeck.ai/api/v1/members/change_password/
+https://10.skydeck.ai/api/v1/pods/instances/:id/terminals/:sid/activity/

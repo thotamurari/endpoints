@@ -1,0 +1,40 @@
+https://test.app.ens.domains/
+https://test.app.ens.domains
+[url] - [code-200] - https://test.app.ens.domains/_next/static/chunks/webpack-4abb52a4b7a2cf6b.js
+[url] - [code-200] - https://test.app.ens.domains/_next/static/826f1a085511af5cd57b38da181d253248022333/_buildManifest.js
+https://test.app.ens.domains/manifest.json
+[url] - [code-200] - https://test.app.ens.domains/_next/static/chunks/pages/index-4f0c20c0dde1ac81.js
+[url] - [code-200] - https://test.app.ens.domains/_next/static/chunks/main-8c69950a9f5ea2a3.js
+[url] - [code-200] - https://plausible.io/js/script.outbound-links.js
+
+[url] - [code-200] - https://test.app.ens.domains/_next/static/826f1a085511af5cd57b38da181d253248022333/_ssgManifest.js
+[url] - [code-200] - https://test.app.ens.domains/_next/static/chunks/framework-1ae29d6ab2128c9d.js
+[url] - [code-200] - https://test.app.ens.domains/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+https://test.app.ens.domains/manifest.webmanifest
+[url] - [code-200] - https://static.cloudflareinsights.com/beacon.min.js
+https://test.app.ens.domains/legacyFavourites
+https://test.app.ens.domains/my/profile
+https://test.app.ens.domains/profile?connected=true
+https://test.app.ens.domains/names/:address
+https://test.app.ens.domains/register?name=:name
+https://test.app.ens.domains/ens-v2
+https://test.app.ens.domains/profile?name=:name&expired=true
+https://test.app.ens.domains/import
+https://test.app.ens.domains/tld/:tld/expired-profile
+https://test.app.ens.domains/tld/:tld/import
+https://test.app.ens.domains/import?name=:name
+https://test.app.ens.domains/my/names
+https://test.app.ens.domains/tld/:tld
+https://test.app.ens.domains/address?address=:address
+https://test.app.ens.domains/register?name=:tld
+https://test.app.ens.domains/address
+https://test.app.ens.domains/profile?name=:tld
+https://test.app.ens.domains/register
+https://test.app.ens.domains/404
+https://test.app.ens.domains/my/names?address=:address
+https://test.app.ens.domains/profile?name=:name
+https://test.app.ens.domains/profile
+https://test.app.ens.domains/import?name=:tld
+https://test.app.ens.domains/profile?name=:tld&expired=true
+https://test.app.ens.domains/my/settings
+https://test.app.ens.domains/tld/:tld/register

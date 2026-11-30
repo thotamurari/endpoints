@@ -1,0 +1,84 @@
+https://dealer.zendesk.com/children
+https://dealer.zendesk.com/groups
+https://dealer.zendesk.com/organizations
+https://dealer.zendesk.com/requests
+https://dealer.zendesk.com/registration
+https://dealer.zendesk.com/plans
+https://dealer.zendesk.com/accounts
+https://dealer.zendesk.com/account
+https://dealer.zendesk.com/proxy
+https://dealer.zendesk.com/rules
+https://dealer.zendesk.com/tags
+https://dealer.zendesk.com/ticket_fields
+https://dealer.zendesk.com/reports
+https://dealer.zendesk.com/search
+https://dealer.zendesk.com/slas
+https://dealer.zendesk.com/integrations
+https://dealer.zendesk.com/users
+https://dealer.zendesk.com/suspended_tickets
+https://dealer.zendesk.com/events
+https://dealer.zendesk.com/console
+https://dealer.zendesk.com/requests/*/satisfaction/
+https://dealer.zendesk.com/hc/activity
+https://dealer.zendesk.com/hc/change_language/
+https://dealer.zendesk.com/hc/communities/public/topics/*?*filter=
+https://dealer.zendesk.com/hc/communities/public/questions$
+https://dealer.zendesk.com/hc/communities/public/questions?*filter=
+https://dealer.zendesk.com/hc/communities/public/questions/unanswered
+https://dealer.zendesk.com/hc/*/signin
+https://dealer.zendesk.com/hc/requests/
+https://dealer.zendesk.com/hc/*/requests/
+https://dealer.zendesk.com/hc/*/requests/new
+https://dealer.zendesk.com/hc/*/search
+https://dealer.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://dealer.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://dealer.zendesk.com/access/normal
+https://dealer.zendesk.com/access/sso_bypass
+https://dealer.zendesk.com/access/unauthenticated
+https://dealer.zendesk.com/theming
+https://dealer.zendesk.com/knowledge
+https://dealer.zendesk.com/access/
+https://dealer.zendesk.com/auth/
+https://dealer.zendesk.com/cdn-cgi/
+https://dealer.zendesk.com/tickets
+https://dealer.zendesk.com
+https://dealer.zendesk.com/agent/admin/ticket_fields
+https://support.scantool.denso.info/auth/v3/signin?return_to=https%3A%2F%2Fdealer.zendesk.com%2Freports&role=agent
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&locale_id=67&return_to=https%3A%2F%2Fdealer.zendesk.com&timestamp=1795074270
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&return_to=https%3A%2F%2Fdealer.zendesk.com%2Ftags&timestamp=1795074271
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&return_to=https%3A%2F%2Fdealer.zendesk.com%2Frules&timestamp=1795074270
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://support.scantool.denso.info/auth/v3/signin?return_to=https%3A%2F%2Fdealer.zendesk.com%2Ftickets&role=agent
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&locale_id=67&return_to=https%3A%2F%2Fdealer.zendesk.com%2Ftheming&timestamp=1795074271
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&return_to=https%3A%2F%2Fdealer.zendesk.com%2Fusers&timestamp=1795074271
+https://dealer.zendesk.com/hc/favicon
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&locale_id=67&return_to=https%3A%2F%2Fdealer.zendesk.com&timestamp=1795074271
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&return_to=https%3A%2F%2Fdealer.zendesk.com%2Forganizations&timestamp=1795074270
+https://usr.scantool.denso.info/product_user/external/zendesk?brand_id=900000467963&return_to=https%3A%2F%2Fdealer.zendesk.com%2Fsuspended_tickets&timestamp=1795074271
+https://dealer.zendesk.com/hc
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/js/project.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/datatables/jquery.dataTables.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/bootstrap/js/popper.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/datatables/dataTables.bootstrap4.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/bootstrap/js/popper.min.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/bootstrap/js/bootstrap.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/datatables/jquery-3.3.1.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/datatables/jquery.dataTables.min.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/datatables/dataTables.bootstrap4.min.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/bootstrap/js/bootstrap.min.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/slick/slick.js
+[url] - [code-200] - https://usr.scantool.denso.info/product_user/static/lib/slick/slick.min.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://support.scantool.denso.info/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js

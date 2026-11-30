@@ -1,0 +1,13 @@
+https://epivac.health.go.ug/dhis-web-login/
+https://epivac.health.go.ug/dhis-web-login/manifest.json
+[url] - [code-200] - https://epivac.health.go.ug/dhis-web-login/assets/main-Cdde16Q7.js
+
+https://epivac.health.go.ug/dhis-web-commons/security/login.action
+[url] - [code-200] - https://epivac.health.go.ug/dhis-web-login/
+https://epivac.health.go.ug/api/ping
+https://epivac.health.go.ug/api/files/style/external
+[url] - [code-200] - https://epivac.health.go.ug/dhis-web-login/assets/app-5xT9c-9H.js
+https://epivac.health.go.ug/dhis-web-commons/security/recovery.action
+[url] - [code-200] - https://epivac.health.go.ug/dhis-web-commons/javascripts/login.js
+[url] - [code-200] - https://epivac.health.go.ug/dhis-web-login/browserconfig.xml
+[url] - [code-200] - https://epivac.health.go.ug/dhis-web-commons/javascripts/jQuery/jquery-3.6.3.min.js

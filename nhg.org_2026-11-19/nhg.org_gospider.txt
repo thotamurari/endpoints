@@ -1,0 +1,70 @@
+https://nhg.org/wp-content/uploads/wc-logs/
+https://nhg.org/wp-content/uploads/woocommerce_transient_files/
+https://nhg.org/wp-content/uploads/woocommerce_uploads/
+https://nhg.org/*?add-to-cart=
+https://nhg.org/*?*add-to-cart=
+https://nhg.org/wp-admin/
+https://nhg.org/wp-admin/admin-ajax.php
+https://nhg.org/wp-content/uploads/_pda/*
+https://www.nhg.org/
+https://www.nhg.org/wp-content/uploads/wc-logs/
+https://www.nhg.org/wp-content/uploads/woocommerce_uploads/
+https://www.nhg.org/wp-login.php?redirect_to=https%3A%2F%2Fwww.nhg.org%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/pda-multisite/admin/js/pda-multisite-admin.js?ver=1.1.0
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0
+https://www.nhg.org/feed/
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/escape-html.min.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/element.js?ver=4a4370b2b349066fd440
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/element.min.js?ver=4a4370b2b349066fd440
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.0
+https://www.nhg.org/actueel/nhg-wetenschapsdag/
+[url] - [code-200] - https://www.nhg.org/wp-content/themes/theme-fusion/assets/dist/build/frontend.js?ver=8f067507ae029a1371cc
+https://www.nhg.org/over/thuisarts-nl/
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.5.9
+https://www.nhg.org/praktijkvoering/infectieziekten/
+https://www.nhg.org/actueel/visie-huisartsenzorg-2035-samen-continuiteit-bieden/
+https://www.nhg.org/themas/
+https://www.nhg.org/kennisvraag-2647/
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.js?ver=11.3.0
+https://www.nhg.org
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0
+https://www.nhg.org/manifest.webmanifest/
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/escape-html.js?ver=87ebe53e97bba59805a5
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.3.0
+https://www.nhg.org/thema/psychische-huisartsenzorg/visie-huisartsenzorg-voor-patienten-met-psychische-problematiek/
+https://www.nhg.org/over/
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0
+https://www.nhg.org/contact/
+https://www.nhg.org/lid-worden/
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/jquery/jquery.js?ver=3.7.1
+https://www.nhg.org/actueel/duurzamer-werken-in-de-huisartsenpraktijk-dit-kun-je-nu-al-doen/
+https://richtlijnen.nhg.org
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1
+https://www.nhg.org/nascholing-huisartsen/
+https://www.nhg.org/over/huisartsgeneeskundig-onderzoek-stimuleren/kennisagenda-huisartsgeneeskunde/
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.3.0
+https://www.nhg.org/aanmelden-nieuwsbrief/
+https://www.nhg.org/actueel/eerst-randvoorwaarden-voor-post-covid-zorg/
+https://www.nhg.org/webwinkel/
+
+[url] - [code-200] - https://kit.fontawesome.com/3a0780555e.js
+https://www.nhg.org/contact/pers/
+https://www.nhg.org/privacyverklaring/
+https://www.nhg.org/algemene-verkoopvoorwaarden/
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/vendor/react.js?ver=18.3.1.1
+[url] - [code-200] - https://www.nhg.org/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1
+https://www.nhg.org/actueel/
+https://www.nhg.org/instructiefilms/
+https://www.nhg.org/disclaimer/
+https://www.nhg.org/actueel/spiegelinformatie-helpt-huisartsen-de-kwaliteit-van-uitstrijkjes-te-verbeteren/
+https://www.nhg.org/winkelwagen/
+https://vacatures.nhg.org/
+[url] - [code-200] - https://www.nhg.org/wp-content/plugins/cookie-law-info/lite/frontend/js/script.js?ver=3.5.9

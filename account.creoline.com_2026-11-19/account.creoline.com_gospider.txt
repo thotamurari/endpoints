@@ -1,0 +1,5 @@
+https://account.creoline.com/public/pricing/projects/*
+https://account.creoline.com/auth/login
+https://account.creoline.com/auth/recover
+https://account.creoline.com/auth/signup
+[url] - [code-200] - https://account.creoline.com/assets/dist/script.js?v=f2cb8ba1

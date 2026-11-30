@@ -1,0 +1,22 @@
+https://lifecycle-quality.accenture.com/Account/Login?ReturnUrl=%2F
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Scripts/login.js
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Scripts/plugins/bootstrap-datetimepicker/bootstrap-datetimepicker.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jsencrypt/3.3.2/jsencrypt.min.js
+https://lifecycle-quality.accenture.com/Home/ChangeCurrentCulture?culture=0&returnUrl=%2FAccount%2FLogin%3FReturnUrl%3D%252F
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Scripts/pt-br.js
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Content/o2m-ui-frontend/assets/js/app.min.js
+
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Scripts/plugins/bootstrap-datetimepicker/moment.js
+https://lifecycle-quality.accenture.com/Home/ChangeCurrentCulture?culture=2&returnUrl=%2FAccount%2FLogin%3FReturnUrl%3D%252F
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Scripts/jquery/jquery-3.6.0.min.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jsencrypt/3.3.2/jsencrypt.js
+https://lifecycle-quality.accenture.com/Home/ChangeCurrentCulture?culture=1&returnUrl=%2FAccount%2FLogin%3FReturnUrl%3D%252F
+[url] - [code-200] - https://lifecycle-quality.accenture.com/Content/o2m-ui-frontend/assets/js/vendors.min.js
+https://lifecycle-quality.accenture.com/DD/MM/YYYY
+https://lifecycle-quality.accenture.com/moment
+https://lifecycle-quality.accenture.com/text/plain
+https://lifecycle-quality.accenture.com/application/x-www-form-urlencoded
+https://lifecycle-quality.accenture.com/text/xml
+https://lifecycle-quality.accenture.com/text/html
+https://lifecycle-quality.accenture.com/locale/
+https://lifecycle-quality.accenture.com/MM/DD/YYYY

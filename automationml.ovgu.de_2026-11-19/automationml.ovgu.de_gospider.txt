@@ -1,0 +1,12 @@
+https://automationml.ovgu.de/
+https://automationml.ovgu.de/index.php/login
+https://automationml.ovgu.de/index.php/apps/theming/icon?v=5edeb53b
+[url] - [code-200] - https://automationml.ovgu.de/dist/core-login.js?v=c9d27553-28
+https://automationml.ovgu.de/index.php/apps/theming/favicon?v=5edeb53b
+https://automationml.ovgu.de/core/img/manifest.json
+[url] - [code-200] - https://automationml.ovgu.de/dist/core-main.js?v=c9d27553-28
+
+[url] - [code-200] - https://automationml.ovgu.de/dist/core-common.js?v=c9d27553-28
+https://automationml.ovgu.de/login/webauthn/start
+https://automationml.ovgu.de/login/webauthn/finish
+https://automationml.ovgu.de/lostpassword/email

@@ -1,0 +1,79 @@
+https://andromeda.com.ar
+https://andromeda.com.ar/wp-content/uploads/wc-logs/
+https://andromeda.com.ar/wp-content/uploads/woocommerce_transient_files/
+https://andromeda.com.ar/wp-content/uploads/woocommerce_uploads/
+https://andromeda.com.ar/*?add-to-cart=
+https://andromeda.com.ar/*?*add-to-cart=
+https://andromeda.com.ar/wp-admin/
+https://andromeda.com.ar/wp-admin/admin-ajax.php
+https://andromeda.com.ar/index.php/feed/
+https://andromeda.com.ar/index.php/comments/feed/
+https://andromeda.com.ar/index.php/product-category/seguridad/
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/url.js?ver=7b0de086d4ae11d55704
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.min.js?ver=891
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/yith-woocommerce-request-a-quote/assets/js/frontend.js?ver=2.56.0
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/vendor/wp-polyfill.js?ver=3.15.0
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/wp-util.min.js?ver=7.1.4
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/api-fetch.js?ver=6f2a4faeee3c722b1e57
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/astra-sites/inc/lib/onboarding/assets/dist/template-preview/main.js?ver=089983451e6a251a0ab9
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.2.2
+https://andromeda.com.ar/
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/api-request.min.js?ver=7.1.4
+[url] - [code-200] - https://andromeda.com.ar/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.14.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woo-variation-swatches/assets/js/frontend.js?ver=2.6.1
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/api-fetch.min.js?ver=6f2a4faeee3c722b1e57
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.3.6
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/fields/address.min.js?ver=2.0.4
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.3.6
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/yith-woocommerce-request-a-quote/assets/js/frontend.min.js?ver=2.56.0
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/elementor/assets/js/webpack.runtime.js?ver=4.3.6
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/jquery/ui/core.js?ver=1.14.2
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/elementor/assets/js/frontend.js?ver=4.3.6
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/private-apis.min.js?ver=eb85f28c4c729bb4f002
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woo-variation-swatches/assets/js/frontend.min.js?ver=2.6.1
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=11.2.2
+https://andromeda.com.ar/index.php/product-category/espacios-publicos/
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/elementor/assets/js/frontend-modules.js?ver=4.3.6
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/wp-util.js?ver=7.1.4
+https://andromeda.com.ar/index.php/product-category/electricidad/
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.js?ver=891
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/wpforms.min.js?ver=2.0.4
+https://andromeda.com.ar/index.php/product-category/iluminacion/
+
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/wpforms-lite/assets/lib/punycode.min.js?ver=1.0.0
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/add-search-to-menu/public/js/ivory-search.min.js?ver=5.5.20
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.2.2
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/underscore.js?ver=1.13.8
+https://andromeda.com.ar/index.php/tienda/
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.3.6
+https://andromeda.com.ar/index.php/product-category/juegos-bancas-varios/
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/url.min.js?ver=7b0de086d4ae11d55704
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/add-search-to-menu/public/js/ivory-search.js?ver=5.5.20
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/wpforms-lite/assets/js/share/utils.min.js?ver=2.0.4
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/private-apis.js?ver=eb85f28c4c729bb4f002
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://andromeda.com.ar/wp-includes/js/api-request.js?ver=7.1.4
+https://andromeda.com.ar/index.php/catalogos/
+[url] - [code-200] - https://andromeda.com.ar/wp-content/plugins/wpforms-lite/assets/js/frontend/wpforms-modern.min.js?ver=2.0.4

@@ -1,0 +1,6 @@
+https://atlassian.whistic.com/v2/console/dashboard
+[aws-s3] - //s3-us-west-2.amazonaws.com/whistic
+[url] - [code-200] - https://cf.whistic.com/runtime.a8ea95a86c5821da.js
+https://atlassian.whistic.com/v2/
+[url] - [code-200] - https://static.zdassets.com/ekr/snippet.js?key=8a385196-0a5b-4a12-aed8-8fbdb7a42347
+[url] - [code-200] - https://cf.whistic.com/polyfills.1e1c52322d88eb22.js

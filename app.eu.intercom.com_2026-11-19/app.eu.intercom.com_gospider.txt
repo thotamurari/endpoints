@@ -1,0 +1,26 @@
+https://app.eu.intercom.com/
+https://app.eu.intercom.com/admins/sign_in
+[url] - [code-200] - https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+[url] - [code-200] - https://dp3rct5vic41c.cloudfront.net/gtm.latest.js
+https://app.eu.intercom.com/admins/password/new
+[url] - [code-200] - https://www.recaptcha.net/recaptcha/enterprise.js
+https://app.eu.intercom.com/a/saml
+[url] - [code-200] - https://static.intercomassets.eu/assets/application-b4369b84.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.f4cbe60285deaa77e7df.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.a1c09294c52a3ffcb13d.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.bb39de96661ad6fe812e.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.e36963be227ab8f37cef.js
+https://app.eu.intercom.com/manifest-production.json
+[aws-s3] - //s3.amazonaws.com/static.intercomcdn.com
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.4f9bc59187558e020a94.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.badbbdc367ef4a9bf2cf.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.7bda5a0ab88986c232cc.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.2ae699120c467d133333.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.b3e3a86de0e283679bc9.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.ac48dbff982e5ed3b5ab.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.095bf9e4d93236e8df31.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.6d4b61c5b83f4111714b.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.12d69750ad4906f99ac7.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.627d1306544544363055.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.ca9b0549d824233f78f8.js
+[url] - [code-200] - https://static.intercomassets.com/ember/chunk.804af4f8a7bef0f2d7d8.js

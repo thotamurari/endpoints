@@ -1,0 +1,5 @@
+https://echo.infobip.com/sitemap.xml
+https://echo.infobip.com/robots.txt
+https://echo.infobip.com/
+[ xml ] https://echo.infobip.com/sitemap.xml matched!
+[ txt ] https://echo.infobip.com/robots.txt matched!

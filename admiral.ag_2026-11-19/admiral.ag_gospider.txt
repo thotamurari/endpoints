@@ -1,0 +1,43 @@
+https://admiral.ag/%20
+https://admiral.ag/t3lib/
+https://admiral.ag/typo3/
+https://admiral.ag/typo3conf/
+https://admiral.ag/typo3conf/ext/
+https://admiral.ag/typo3temp/
+https://admiral.ag/typo3/sysext/frontend/Resources/Public/*
+https://admiral.ag/typo3temp/var/*
+https://admiral.ag/typo3temp/Cache/
+https://admiral.ag/typo3temp/compressor/
+https://admiral.ag/typo3temp/core-update/
+https://admiral.ag/typo3temp/cs/
+https://admiral.ag/typo3temp/InstallToolSessions/
+https://admiral.ag/typo3temp/locks/
+https://admiral.ag/typo3temp/logs/
+https://admiral.ag/typo3temp/pics/
+https://admiral.ag/typo3temp/sprites/
+https://admiral.ag/*?id=* #%20non-realurl%20URLs
+https://admiral.ag/%2AcHash%20#%20no%20cHash%20in%20general
+https://admiral.ag/*?sitemap=*&cHash=* #%20allow%20cHash%20in%20sitemap%20url
+https://admiral.ag/%2Atx_powermail_pi1%20#%20no%20powermail%20thanks%20pages
+https://admiral.ag/%2Atx_form_formframework%20#%20no%20forms
+https://admiral.ag/*&type=80
+https://admiral.ag/*/Private/*
+https://admiral.ag/*/Configuration/*
+https://admiral.ag/*.sql
+https://admiral.ag/*.sql.gz
+https://www.admiral.ag/
+https://www.admiral.ag/typo3conf/ext/wvier_speciality/Resources/Public/Icons/Favicons/adm/site.webmanifest
+https://www.admiral.ag/kontakt/hinweisgeberportal/
+[url] - [code-200] - https://www.admiral.ag/typo3conf/ext/wvier_speciality/Resources/Public/Scripts/Production/headerslider.min.1758637018.js
+[url] - [code-200] - https://www.admiral.ag/typo3conf/ext/wvier_speciality/Resources/Public/Contrib/Swiper/swiper-bundle.min.1758637023.js
+https://www.admiral.ag/ueber-uns/
+https://www.admiral.ag/karriere/karriere-bei-admiral/
+[url] - [code-200] - https://www.admiral.ag/typo3conf/ext/wvier_speciality/Resources/Public/Scripts/Production/facts-adm.min.1758637018.js
+[url] - [code-200] - https://locator.uberall.com/locator-assets/storeFinderWidget-v2.js
+[url] - [code-200] - https://www.admiral.ag/typo3conf/ext/wvier_speciality/Resources/Public/Scripts/Production/bootstrap.min.1758637018.js
+https://www.admiral.ag/verantwortung/broschueren-downloads/
+https://www.admiral.ag/impressum/
+[url] - [code-200] - https://www.admiral.ag/typo3conf/ext/wvier_speciality/Resources/Public/Scripts/Libraries/jquery-3.4.1.min.1758637018.js
+https://www.admiral.ag/kontakt/responsible-disclosure/
+https://www.admiral.ag/barrierefreiheit/
+https://www.admiral.ag/promotions/aktuelle-promotions/

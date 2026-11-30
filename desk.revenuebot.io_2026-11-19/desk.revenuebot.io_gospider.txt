@@ -1,0 +1,40 @@
+https://desk.revenuebot.io/en/oauth
+https://desk.revenuebot.io/ru/oauth
+https://desk.revenuebot.io/es/oauth
+https://desk.revenuebot.io/en/register
+https://desk.revenuebot.io/ru/register
+https://desk.revenuebot.io/es/register
+https://desk.revenuebot.io/en/login
+https://desk.revenuebot.io/ru/login
+https://desk.revenuebot.io/es/login
+https://desk.revenuebot.io/en/tickets/track
+https://desk.revenuebot.io/ru/tickets/track
+https://desk.revenuebot.io/es/tickets/track
+https://desk.revenuebot.io
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/preload.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/lang.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/routes.min.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/frontend/js/main.js?v=6.1.2
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=gRecaptchaOnLoadCallback&hl=es
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/lang.min.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/main.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/routes.js?v=6.1.2
+https://desk.revenuebot.io/es
+https://desk.revenuebot.io/en
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=gRecaptchaOnLoadCallback&hl=en
+
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/libs/common.min.js?v=6.1.2
+https://desk.revenuebot.io/en/reset
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/libs/common.js?v=6.1.2
+https://desk.revenuebot.io/ru/reset
+https://desk.revenuebot.io/ru
+https://desk.revenuebot.io/es/reset
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/customfields.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/libs/intltelinput/js/intl-tel-input.js?v=6.1.2
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/general/js/phonenumbers.js?v=6.1.2
+https://www.facebook.com/login.php?skip_api_login=1&api_key=457181982708625&kid_directed_site=0&app_id=457181982708625&signed_next=1&next=https%3A%2F%2Fwww.facebook.com%2Fv6.0%2Fdialog%2Foauth%3Fstate%3D9c598f6815e52b345998597b45d2febb%26scope%3Dpublic_profile%252Cemail%26response_type%3Dcode%26approval_prompt%3Dauto%26redirect_uri%3Dhttps%253A%252F%252Fdesk.revenuebot.io%252Foauth%252Ffacebook%252Fcallback%26client_id%3D457181982708625%26ret%3Dlogin%26fbapp_pres%3D0%26logger_id%3Dbe8fca8e-b56c-4a41-b72f-5843a76bea58%26tp%3Dunspecified&cancel_url=https%3A%2F%2Fdesk.revenuebot.io%2Foauth%2Ffacebook%2Fcallback%3Ferror%3Daccess_denied%26error_code%3D200%26error_description%3DPermissions%2Berror%26error_reason%3Duser_denied%26state%3D9c598f6815e52b345998597b45d2febb%23_%3D_&display=page&locale=en_US&pl_dbl=0&is_business_login=0
+[url] - [code-200] - https://desk.revenuebot.io/resources/assets/libs/intltelinput/js/intl-tel-input.min.js?v=6.1.2
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?onload=gRecaptchaOnLoadCallback&hl=ru
+https://www.facebook.com/login.php?skip_api_login=1&api_key=457181982708625&kid_directed_site=0&app_id=457181982708625&signed_next=1&next=https%3A%2F%2Fwww.facebook.com%2Fv6.0%2Fdialog%2Foauth%3Fstate%3Df6923b194b4882641772da659228e428%26scope%3Dpublic_profile%252Cemail%26response_type%3Dcode%26approval_prompt%3Dauto%26redirect_uri%3Dhttps%253A%252F%252Fdesk.revenuebot.io%252Foauth%252Ffacebook%252Fcallback%26client_id%3D457181982708625%26ret%3Dlogin%26fbapp_pres%3D0%26logger_id%3D915e099b-98e6-4c58-97ef-2fb021298bf9%26tp%3Dunspecified&cancel_url=https%3A%2F%2Fdesk.revenuebot.io%2Foauth%2Ffacebook%2Fcallback%3Ferror%3Daccess_denied%26error_code%3D200%26error_description%3DPermissions%2Berror%26error_reason%3Duser_denied%26state%3Df6923b194b4882641772da659228e428%23_%3D_&display=page&locale=en_US&pl_dbl=0&is_business_login=0
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S1446767423%3A1795076334447711&client_id=44446389062-8krjo0s144g9qej7981kcad27lkimo5k.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fdesk.revenuebot.io%2Foauth%2Fgoogle%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=eb8ecc4b6a04a8e86901aa15d7fbb17f&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOnY_sfnMYc21Mx8Xzj0acV6hcG8Ai_hl2rSFEfSKpFZwHOtzu3ts4dbM901WGmkE6j5uhjO7Lsntl-r7wMS2Ec7ylGHLFyJWj-mtBGJOq3KCbH3HtKZ7RA1oqhuvu33EoH2IA0iT3pU-e96-DL6yvth3CFaqSfP0LseK5dYOkgwccGVHBxpSSJJ7fk3o_RVjbYIvGMYMTi-MDRvPG61JcdtLLjh41-nJrKENjmIvHlBtvkIG4xF4g_dk1Ag79quU3FBKpB5e5zPNy_J5xNh-9dCCyd0ssekD9LYpBlNxkkr9cY5g7XY8QT3qJOkDJSDdcI-G4kDAEZBBuQfnh2mjvI3WJ6XVDhWFzcXwGaKmwlWVW46wdKM-KHA9z7_H6_CahqrxMbjIH2yXisBq_M1Y4t1fgR8vN05sX-hQXQUaU5JbNdzcU4RYNNHT6STa1yreSlogxjQZXhfPsewWNv7x3vOQWOfQ%26flowName%3DGeneralOAuthFlow%26as%3DS1446767423%253A1795076334447711%26client_id%3D44446389062-8krjo0s144g9qej7981kcad27lkimo5k.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fdesk.revenuebot.io&rart=ANgoxcfJFqToPyhQElh0x8QxmxX_mtim6W-njKANUVppMcJEJoYQHdHJMd6zfg_IVQ-F0AVsOuHb3WtWzTP9TjTrPsA7G3rzJ4_tKNnHDHm8-rJndUfx3ZE
+https://www.facebook.com/login.php?skip_api_login=1&api_key=457181982708625&kid_directed_site=0&app_id=457181982708625&signed_next=1&next=https%3A%2F%2Fwww.facebook.com%2Fv6.0%2Fdialog%2Foauth%3Fstate%3D0eabc241b1a816fa43c16c8fd925c214%26scope%3Dpublic_profile%252Cemail%26response_type%3Dcode%26approval_prompt%3Dauto%26redirect_uri%3Dhttps%253A%252F%252Fdesk.revenuebot.io%252Foauth%252Ffacebook%252Fcallback%26client_id%3D457181982708625%26ret%3Dlogin%26fbapp_pres%3D0%26logger_id%3D6f30dd46-564f-45b3-b025-32ab32e5483c%26tp%3Dunspecified&cancel_url=https%3A%2F%2Fdesk.revenuebot.io%2Foauth%2Ffacebook%2Fcallback%3Ferror%3Daccess_denied%26error_code%3D200%26error_description%3DPermissions%2Berror%26error_reason%3Duser_denied%26state%3D0eabc241b1a816fa43c16c8fd925c214%23_%3D_&display=page&locale=en_US&pl_dbl=0&is_business_login=0

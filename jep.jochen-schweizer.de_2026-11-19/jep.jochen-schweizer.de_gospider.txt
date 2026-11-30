@@ -1,0 +1,30 @@
+https://jep.jochen-schweizer.de/
+https://jep.jochen-schweizer.de/portal/
+https://jep.jochen-schweizer.de/portal/w/
+https://jep.jochen-schweizer.de/portal/w/*/finish
+https://jep.jochen-schweizer.de/*.pdf
+https://jep.jochen-schweizer.de/mydays/
+https://jep.jochen-schweizer.de/mydays/w/
+https://jep.jochen-schweizer.de/mydays/w/*/finish
+https://jep.jochen-schweizer.de/mydays/voucher/
+https://jep.jochen-schweizer.de/l/*/mydays/voucher/
+https://jep.jochen-schweizer.de/login
+https://jep.jochen-schweizer.de/portal/login
+https://jep.jochen-schweizer.de/mydays/login
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/script/form/user/login.js
+
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/script/error_logging.js
+https://jep.jochen-schweizer.de/user/password/change
+https://jep.jochen-schweizer.de/user/password/forgotten
+https://jep.jochen-schweizer.de/imprint
+https://jep.jochen-schweizer.de/portal/user/password/change
+https://jep.jochen-schweizer.de/mydays/user/password/change
+https://jep.jochen-schweizer.de/mydays/user/password/forgotten
+https://jep.jochen-schweizer.de/portal/user/password/forgotten
+https://jep.jochen-schweizer.de/jslog?
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/script/form/user/password/change_renew.js
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/cache/default/jep_1780469035.js
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/script/controller/search/index.js
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/cache/mydays/jep_1766148996.js
+https://jep.jochen-schweizer.de/voucher/status/_complete_code
+[url] - [code-200] - https://jep.jochen-schweizer.de/static/cache/portal/jep_1766148996.js

@@ -1,0 +1,75 @@
+https://abuse.zendesk.com/children
+https://abuse.zendesk.com/groups
+https://abuse.zendesk.com/organizations
+https://abuse.zendesk.com/requests
+https://abuse.zendesk.com/registration
+https://abuse.zendesk.com/plans
+https://abuse.zendesk.com/accounts
+https://abuse.zendesk.com/account
+https://abuse.zendesk.com/proxy
+https://abuse.zendesk.com/rules
+https://abuse.zendesk.com/tags
+https://abuse.zendesk.com/ticket_fields
+https://abuse.zendesk.com/reports
+https://abuse.zendesk.com/search
+https://abuse.zendesk.com/slas
+https://abuse.zendesk.com/integrations
+https://abuse.zendesk.com/users
+https://abuse.zendesk.com/suspended_tickets
+https://abuse.zendesk.com/events
+https://abuse.zendesk.com/console
+https://abuse.zendesk.com/requests/*/satisfaction/
+https://abuse.zendesk.com/hc/activity
+https://abuse.zendesk.com/hc/change_language/
+https://abuse.zendesk.com/hc/communities/public/topics/*?*filter=
+https://abuse.zendesk.com/hc/communities/public/questions$
+https://abuse.zendesk.com/hc/communities/public/questions?*filter=
+https://abuse.zendesk.com/hc/communities/public/questions/unanswered
+https://abuse.zendesk.com/hc/*/signin
+https://abuse.zendesk.com/hc/requests/
+https://abuse.zendesk.com/hc/*/requests/
+https://abuse.zendesk.com/hc/*/requests/new
+https://abuse.zendesk.com/hc/*/search
+https://abuse.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://abuse.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://abuse.zendesk.com/access/normal
+https://abuse.zendesk.com/access/sso_bypass
+https://abuse.zendesk.com/access/unauthenticated
+https://abuse.zendesk.com/theming
+https://abuse.zendesk.com/knowledge
+https://abuse.zendesk.com/access/
+https://abuse.zendesk.com/auth/
+https://abuse.zendesk.com/cdn-cgi/
+https://abuse.zendesk.com/tickets
+https://abuse.zendesk.com
+https://abuse.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fabuse.zendesk.com&auth_origin=2090488%2Cfalse%2Ctrue&brand_id=2090488&locale=1&return_to=https%3A%2F%2Fabuse.zendesk.com%2F&theme=hc
+https://abuse.zendesk.com/agent/admin/ticket_fields
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://abuse.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://abuse.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://abuse.zendesk.com/auth/v3/_next/
+https://abuse.zendesk.com/static/chunks/
+https://abuse.zendesk.com/_error
+https://abuse.zendesk.com/application/json
+https://abuse.zendesk.com/register
+https://abuse.zendesk.com/mfa
+https://abuse.zendesk.com/mfa/manage
+https://abuse.zendesk.com/_app
+https://abuse.zendesk.com/sso_bypass
+https://abuse.zendesk.com/mfa/required
+https://abuse.zendesk.com/mfa/setup
+https://abuse.zendesk.com/password/set
+https://abuse.zendesk.com/access/token
+https://abuse.zendesk.com/password/forgot
+https://abuse.zendesk.com/password/reset
+https://abuse.zendesk.com/signin
+https://abuse.zendesk.com/tsv
+https://abuse.zendesk.com/error

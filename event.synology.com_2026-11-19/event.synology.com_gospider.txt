@@ -1,0 +1,12 @@
+https://event.synology.com/filter*
+https://event.synology.com/event*
+https://event.synology.com/*/js/*
+https://event.synology.com/*/*/js/*
+https://event.synology.com/en-global
+[url] - [code-200] - https://event.synology.com/forestage/assets/index-l0w6n6q1.js
+[url] - [code-200] - https://event.synology.com/js/syno/syno_cookie_element.min.js?v=v2.34.1
+
+[url] - [code-200] - https://event.synology.com/js/vendor/jquery-3.5.1.min.js
+[url] - [code-200] - https://event.synology.com/js/syno/syno_cookie_element.js?v=v2.34.1
+https://event.synology.com/js/vendor/text/html
+https://event.synology.com/text/html

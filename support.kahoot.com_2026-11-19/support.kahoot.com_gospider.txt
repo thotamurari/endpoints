@@ -1,0 +1,73 @@
+https://support.kahoot.com/children
+https://support.kahoot.com/groups
+https://support.kahoot.com/organizations
+https://support.kahoot.com/requests
+https://support.kahoot.com/registration
+https://support.kahoot.com/plans
+https://support.kahoot.com/accounts
+https://support.kahoot.com/account
+https://support.kahoot.com/proxy
+https://support.kahoot.com/rules
+https://support.kahoot.com/tags
+https://support.kahoot.com/ticket_fields
+https://support.kahoot.com/reports
+https://support.kahoot.com/search
+https://support.kahoot.com/slas
+https://support.kahoot.com/integrations
+https://support.kahoot.com/users
+https://support.kahoot.com/suspended_tickets
+https://support.kahoot.com/events
+https://support.kahoot.com/console
+https://support.kahoot.com/requests/*/satisfaction/
+https://support.kahoot.com/hc/activity
+https://support.kahoot.com/hc/change_language/
+https://support.kahoot.com/hc/communities/public/topics/*?*filter=
+https://support.kahoot.com/hc/communities/public/questions$
+https://support.kahoot.com/hc/communities/public/questions?*filter=
+https://support.kahoot.com/hc/communities/public/questions/unanswered
+https://support.kahoot.com/hc/*/signin
+https://support.kahoot.com/hc/requests/
+https://support.kahoot.com/hc/*/requests/
+https://support.kahoot.com/hc/*/requests/new
+https://support.kahoot.com/hc/*/search
+https://support.kahoot.com/api/v2/help_center/*/articles/*/stats/view
+https://support.kahoot.com/api/v2/help_center/community/posts/*/stats/view
+https://support.kahoot.com/access/normal
+https://support.kahoot.com/access/sso_bypass
+https://support.kahoot.com/access/unauthenticated
+https://support.kahoot.com/theming
+https://support.kahoot.com/knowledge
+https://support.kahoot.com/access/
+https://support.kahoot.com/auth/
+https://support.kahoot.com/cdn-cgi/
+https://support.kahoot.com/tickets
+https://support.kahoot.com
+https://create.kahoot.it/auth/login?brand_id=3330647&return_to=https%3A%2F%2Fsupport.kahoot.com%2Ftags&timestamp=1795115479
+https://support.kahoot.com/agent/admin/ticket_fields
+https://create.kahoot.it/auth/login?brand_id=3330647&return_to=https%3A%2F%2Fsupport.kahoot.com%2Frules&timestamp=1795115480
+https://create.kahoot.it/auth/login?brand_id=3330647&return_to=https%3A%2F%2Fsupport.kahoot.com%2Forganizations&timestamp=1795115480
+https://support.kahoot.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fkahoot.zendesk.com&auth_origin=3330647%2Ctrue%2Ctrue&brand_id=3330647&locale=1&return_to=https%3A%2F%2Fsupport.kahoot.com%2F&theme=hc
+https://create.kahoot.it/auth/login?brand_id=3330647&return_to=https%3A%2F%2Fsupport.kahoot.com%2Fsuspended_tickets&timestamp=1795115481
+https://create.kahoot.it/auth/login?brand_id=3330647&locale_id=1&return_to=https%3A%2F%2Fsupport.kahoot.com%2Ftheming&timestamp=1795115481
+https://create.kahoot.it/auth/login?brand_id=3330647&locale_id=1&return_to=https%3A%2F%2Fsupport.kahoot.com&timestamp=1795115480
+https://create.kahoot.it/auth/login?brand_id=3330647&return_to=https%3A%2F%2Fsupport.kahoot.com%2Fusers&timestamp=1795115480
+https://create.kahoot.it/auth/login?brand_id=3330647&locale_id=1&return_to=https%3A%2F%2Fsupport.kahoot.com&timestamp=1795115481
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/auth/4d762ceb2bdbf5f134d96d42cc9008d0b24123d4/v2/host-without-iframe.js
+https://support.kahoot.com/hc/favicon
+https://support.kahoot.com/hc
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+[url] - [code-200] - https://assets-cdn.kahoot.it/auth/assets/index-CJPPFMvi.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.kahoot.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+https://support.kahoot.com/auth/v3/_next/
+https://support.kahoot.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.kahoot.com/

@@ -1,0 +1,76 @@
+https://mgmt-tech.unibocconi.eu/core/*.css$
+https://mgmt-tech.unibocconi.eu/core/*.css?
+https://mgmt-tech.unibocconi.eu/core/*.js$
+https://mgmt-tech.unibocconi.eu/core/*.js?
+https://mgmt-tech.unibocconi.eu/core/*.avif
+https://mgmt-tech.unibocconi.eu/core/*.gif
+https://mgmt-tech.unibocconi.eu/core/*.jpg
+https://mgmt-tech.unibocconi.eu/core/*.jpeg
+https://mgmt-tech.unibocconi.eu/core/*.png
+https://mgmt-tech.unibocconi.eu/core/*.svg
+https://mgmt-tech.unibocconi.eu/core/*.webp
+https://mgmt-tech.unibocconi.eu/profiles/*.css$
+https://mgmt-tech.unibocconi.eu/profiles/*.css?
+https://mgmt-tech.unibocconi.eu/profiles/*.js$
+https://mgmt-tech.unibocconi.eu/profiles/*.js?
+https://mgmt-tech.unibocconi.eu/profiles/*.avif
+https://mgmt-tech.unibocconi.eu/profiles/*.gif
+https://mgmt-tech.unibocconi.eu/profiles/*.jpg
+https://mgmt-tech.unibocconi.eu/profiles/*.jpeg
+https://mgmt-tech.unibocconi.eu/profiles/*.png
+https://mgmt-tech.unibocconi.eu/profiles/*.svg
+https://mgmt-tech.unibocconi.eu/profiles/*.webp
+https://mgmt-tech.unibocconi.eu/core/
+https://mgmt-tech.unibocconi.eu/profiles/
+https://mgmt-tech.unibocconi.eu/README.md
+https://mgmt-tech.unibocconi.eu/composer/Metapackage/README.txt
+https://mgmt-tech.unibocconi.eu/composer/Plugin/ProjectMessage/README.md
+https://mgmt-tech.unibocconi.eu/composer/Plugin/Scaffold/README.md
+https://mgmt-tech.unibocconi.eu/composer/Plugin/VendorHardening/README.txt
+https://mgmt-tech.unibocconi.eu/composer/Template/README.txt
+https://mgmt-tech.unibocconi.eu/modules/README.txt
+https://mgmt-tech.unibocconi.eu/sites/README.txt
+https://mgmt-tech.unibocconi.eu/themes/README.txt
+https://mgmt-tech.unibocconi.eu/admin/
+https://mgmt-tech.unibocconi.eu/comment/reply/
+https://mgmt-tech.unibocconi.eu/filter/tips
+https://mgmt-tech.unibocconi.eu/node/add/
+https://mgmt-tech.unibocconi.eu/search/
+https://mgmt-tech.unibocconi.eu/search?
+https://mgmt-tech.unibocconi.eu/user/register
+https://mgmt-tech.unibocconi.eu/user/password
+https://mgmt-tech.unibocconi.eu/user/login
+https://mgmt-tech.unibocconi.eu/user/logout
+https://mgmt-tech.unibocconi.eu/media/oembed
+https://mgmt-tech.unibocconi.eu/*/media/oembed
+https://mgmt-tech.unibocconi.eu/index.php/admin/
+https://mgmt-tech.unibocconi.eu/index.php/comment/reply/
+https://mgmt-tech.unibocconi.eu/index.php/filter/tips
+https://mgmt-tech.unibocconi.eu/index.php/node/add/
+https://mgmt-tech.unibocconi.eu/index.php/search/
+https://mgmt-tech.unibocconi.eu/index.php/search?
+https://mgmt-tech.unibocconi.eu/index.php/user/password
+https://mgmt-tech.unibocconi.eu/index.php/user/register
+https://mgmt-tech.unibocconi.eu/index.php/user/login
+https://mgmt-tech.unibocconi.eu/index.php/user/logout
+https://mgmt-tech.unibocconi.eu/index.php/media/oembed
+https://mgmt-tech.unibocconi.eu/index.php/*/media/oembed
+https://mgmt-tech.unibocconi.eu
+https://mgmt-tech.unibocconi.eu/search
+https://mgmt-tech.unibocconi.eu/
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/modules/contrib/google_tag/js/gtag.js?toqp6q
+https://mgmt-tech.unibocconi.eu/future-events
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/sites/default/files/js/js_BIgHFu_DcBxh5B4MmHKIDGMGdVXbwFvPVW2i4L-CFdA.js?scope=header&delta=0&language=en&theme=bocconi_departments&include=eJxdiEsKgDAMBS9U7ZHKkybxVwNJQL294kZ0M8wMT0YesCArA5wyGxrtaksSVVmpBCTLjX_3mHF8Z0vOxUcYZdQaiu18j3P3yAUDHywV
+https://mgmt-tech.unibocconi.eu/research
+https://mgmt-tech.unibocconi.eu/latest-news-department
+[url] - [code-200] - https://static.addtoany.com/menu/page.js
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/sites/default/files/js/js_YAoA7ZLuHl0RzIt4r_soDu2E0ZzvJEG1TzxfVvwFYzE.js?scope=footer&delta=3&language=en&theme=bocconi_departments&include=eJxdiEsKgDAMBS9U7ZHKkybxVwNJQL294kZ0M8wMT0YesCArA5wyGxrtaksSVVmpBCTLjX_3mHF8Z0vOxUcYZdQaiu18j3P3yAUDHywV
+
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/modules/contrib/google_tag/js/gtm.js?toqp6q
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/sites/default/files/js/js_RvgQkrlD4dYoXDDwHEDQDGfYOR6pyjnkOVDfpOEnYUo.js?scope=footer&delta=1&language=en&theme=bocconi_departments&include=eJxdiEsKgDAMBS9U7ZHKkybxVwNJQL294kZ0M8wMT0YesCArA5wyGxrtaksSVVmpBCTLjX_3mHF8Z0vOxUcYZdQaiu18j3P3yAUDHywV
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/core/assets/vendor/jquery/jquery.min.js?v=4.0.0
+https://mgmt-tech.unibocconi.eu/about
+https://mgmt-tech.unibocconi.eu/people
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/core/assets/vendor/jquery/jquery.js?v=4.0.0
+[url] - [code-200] - https://mgmt-tech.unibocconi.eu/modules/contrib/google_tag/js/gtm.js
+https://mgmt-tech.unibocconi.eu/saml_login

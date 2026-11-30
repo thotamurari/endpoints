@@ -1,0 +1,15 @@
+https://help.yahooinc.com
+https://help.yahooinc.com/
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js
+[url] - [code-200] - https://cdn.us.document360.io/site2/browser/20261118.12/polyfills-3TLW3ZEZ.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://help.yahooinc.com/assets/js/kb-site-head-69AEF9037B.js
+
+[url] - [code-200] - https://cdn.us.document360.io/site2/browser/20261118.12/main-T3TGBIDE.js
+https://help.yahooinc.com/dsp-api/docs/dsp-api-help-home/
+https://help.yahooinc.com/llms.txt
+https://help.yahooinc.com/datax/docs/yahoo-ad-tech-datax-api-specifications
+https://identity.us.document360.io/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3DKbSiteAngular%26scope%3Dopenid%2520email%2520profile%2520kbSiteAdmin%2520offline_access%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fhelp.yahooinc.com%252Fsignin-oidc%26state%3Dreturn_to%253D%25252Fdsp%25252Fdocs%25252Fhelp-home%25252F%26session%3Dtrue%26property%3Duser%26defaultStrategy%3Doidc%26code_challenge%3DV3LGn_bOzxw0hkF7GdGGGSqC7iYRShQ2iNnBp11uYao%26code_challenge_method%3DS256
+https://identity.us.document360.io/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3DKbSiteAngular%26scope%3Dopenid%2520email%2520profile%2520kbSiteAdmin%2520offline_access%26response_type%3Dcode%26redirect_uri%3Dhttps%253A%252F%252Fhelp.yahooinc.com%252Fsignin-oidc%26state%3Dreturn_to%253D%25252Fbackstage%25252Fdocs%25252F%26session%3Dtrue%26property%3Duser%26defaultStrategy%3Doidc%26code_challenge%3DO2KlblwrQtF9Xzfm1Gul073FlswWUfHGDoPhG_NcYGI%26code_challenge_method%3DS256
+https://help.yahooinc.com/identity/docs/identity-developer-documentation-help-home
+https://help.yahooinc.com/connect-id/docs/integrating-with-yahoo-connectid

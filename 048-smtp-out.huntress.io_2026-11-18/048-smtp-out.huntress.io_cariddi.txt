@@ -1,0 +1,11 @@
+https://048-smtp-out.huntress.io/sitemap.xml
+https://048-smtp-out.huntress.io/robots.txt
+https://048-smtp-out.huntress.io/
+https://048-smtp-out.huntress.io/sso
+https://048-smtp-out.huntress.io/register
+https://048-smtp-out.huntress.io/policies/platform
+https://048-smtp-out.huntress.io/login
+[ txt ] https://048-smtp-out.huntress.io/robots.txt matched!
+[ Email address ] legal@huntresslabs.com in https://048-smtp-out.huntress.io/policies/platform
+[ Email address ] legal@huntress.com in https://048-smtp-out.huntress.io/policies/platform
+[ Email address ] support@huntress.com in https://048-smtp-out.huntress.io/policies/platform

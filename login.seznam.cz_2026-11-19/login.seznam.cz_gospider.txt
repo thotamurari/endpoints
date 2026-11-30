@@ -1,0 +1,17 @@
+https://login.seznam.cz
+https://login.seznam.cz/
+https://login.seznam.cz/static/img/favicon.ico
+https://login.seznam.cz/$
+https://login.seznam.cz/.well-known/
+https://login.seznam.cz/?service=ucet&return_url=https%3A%2F%2Fucet.seznam.cz
+[url] - [code-200] - https://login.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+[url] - [code-200] - https://login.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+
+[url] - [code-200] - https://gacz.hit.gemius.pl/xgemius.js
+https://login.seznam.cz/logout
+https://login.seznam.cz/refresh-secure
+https://login.seznam.cz/?serviceId=ucet&returnURL=https%3A%2F%2Flogin.seznam.cz%2Fsecure
+https://login.seznam.cz/?idp-error=mismatch
+https://login.seznam.cz/recover
+https://login.seznam.cz/tfa

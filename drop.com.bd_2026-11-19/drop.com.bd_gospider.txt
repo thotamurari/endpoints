@@ -1,0 +1,42 @@
+https://drop.com.bd/wp-content/uploads/wc-logs/
+https://drop.com.bd/wp-content/uploads/woocommerce_transient_files/
+https://drop.com.bd/wp-content/uploads/woocommerce_uploads/
+https://drop.com.bd/*?add-to-cart=
+https://drop.com.bd/*?*add-to-cart=
+https://drop.com.bd/wp-admin/
+https://drop.com.bd/wp-admin/admin-ajax.php
+https://drop.com.bd
+https://drop.com.bd/wp-login.php?redirect_to=https%3A%2F%2Fdrop.com.bd%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://drop.com.bd/wp-admin/js/password-strength-meter.min.js?ver=6.9.12
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1
+https://drop.com.bd/wp-login.php?action=register
+[url] - [code-200] - https://drop.com.bd/wp-admin/js/user-profile.js?ver=6.9.12
+https://drop.com.bd/wp-login.php?action=lostpassword
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/wp-util.min.js?ver=6.9.12
+[url] - [code-200] - https://drop.com.bd/wp-admin/js/user-profile.min.js?ver=6.9.12
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/i18n.js?ver=c26c3dc7bed366793375
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/dom-ready.js?ver=f77871ff7694fffea381
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/a11y.min.js?ver=cb460b4676c94bd228ed
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/underscore.js?ver=1.13.7
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/jquery/jquery.js?ver=3.7.1
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/wp-util.js?ver=6.9.12
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375
+https://drop.com.bd/
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/hooks.js?ver=dd5603f07f9220ed27f1
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/underscore.min.js?ver=1.13.7
+[url] - [code-200] - https://drop.com.bd/wp-admin/js/password-strength-meter.js?ver=6.9.12
+https://drop.com.bd/privacy-policy/
+[url] - [code-200] - https://drop.com.bd/wp-includes/js/dist/a11y.js?ver=cb460b4676c94bd228ed
+https://drop.com.bd/wp-login.php
+https://drop.com.bd/my-account/lost-password/
+https://drop.com.bd/product/imu-ranger-3-mega-ip-camera/
+[url] - [code-200] - https://drop.com.bd/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.7.0

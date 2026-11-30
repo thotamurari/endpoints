@@ -1,0 +1,47 @@
+https://community.monzo.com/
+https://community.monzo.com/admin/
+https://community.monzo.com/auth/
+https://community.monzo.com/assets/browser-update*.js
+https://community.monzo.com/email/
+https://community.monzo.com/session
+https://community.monzo.com/user-api-key
+https://community.monzo.com/*?api_key*
+https://community.monzo.com/*?*api_key*
+https://community.monzo.com/badges
+https://community.monzo.com/my
+https://community.monzo.com/search
+https://community.monzo.com/tag/*/l
+https://community.monzo.com/g
+https://community.monzo.com/t/*/*.rss
+https://community.monzo.com/c/*.rss
+https://community.monzo.com/t/monzo-and-cryptocurrency-trading*
+https://community.monzo.com/t//t/do-not-trade-in-crypto-message*
+https://community.monzo.com/t/experiences-of-crypto-monzo*
+https://community.monzo.com/t/monzo-binance*
+https://community.monzo.com/t/cryptocurrencychat/32699*
+https://community.monzo.com/t/abc*
+https://community.monzo.com/docs/
+https://community.monzo.com
+https://community.monzo.com/manifest.webmanifest
+[url] - [code-200] - https://global.discourse-cdn.com/monzo/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/monzo/theme-javascripts/d1e7f6b6c326c23bede32497a186dcd0ba8bc78c.js?__ws=community.monzo.com
+
+[url] - [code-200] - https://dub1.discourse-cdn.com/monzo/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en_GB/mf.js?__ws=community.monzo.com
+[url] - [code-200] - https://community.monzo.com/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://dub1.discourse-cdn.com/monzo/theme-javascripts/a45b8245ec1984995d87cd0976b1a32dab3055a6.js?__ws=community.monzo.com
+https://community.monzo.com/opensearch.xml
+[url] - [code-200] - https://global.discourse-cdn.com/monzo/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/monzo/extra-locales/c06b132c9141e0c98ab36761f6aea3031711a480/en_GB/main.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/monzo/extra-locales/8b3e4777205f4160a8c933f34d92fe0d374613f5/en_GB/overrides.js?__ws=community.monzo.com
+[url] - [code-200] - https://global.discourse-cdn.com/monzo/assets/js/browser-detect-47cf9e6d.js
+https://community.monzo.com/t/community-code-of-conduct/31411
+https://community.monzo.com/t/eu-digital-services-act/187071
+https://community.monzo.com/t/monzo-terms-of-service-ireland/187070
+https://community.monzo.com/t/community-code-of-conduct/31411#p-123706-how-to-report-content-or-complain-15
+https://community.monzo.com/t/monzo-community-forum-privacy-policy/49251
+https://community.monzo.com/u/
+[url] - [code-200] - https://global.discourse-cdn.com/monzo/assets/js/discourse-ddwyyiws.digested.js
+https://community.monzo.com/posts.rss
+https://community.monzo.com/latest.md
+https://community.monzo.com/latest?no_definitions=true&page=1
+https://community.monzo.com/latest.rss

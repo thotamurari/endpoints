@@ -1,0 +1,6 @@
+https://ide.aergo.io
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/ace.js
+[url] - [code-200] - https://ide.aergo.io/ace/mode-lua.js
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/ext-language_tools.js
+[url] - [code-200] - https://ide.aergo.io/bundle.js
+

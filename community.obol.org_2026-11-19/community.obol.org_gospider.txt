@@ -1,0 +1,29 @@
+https://community.obol.org/
+https://community.obol.org/admin/
+https://community.obol.org/auth/
+https://community.obol.org/assets/js/browser-update*.js
+https://community.obol.org/email/
+https://community.obol.org/session
+https://community.obol.org/user-api-key
+https://community.obol.org/*?api_key*
+https://community.obol.org/*?*api_key*
+https://community.obol.org/badges
+https://community.obol.org/my
+https://community.obol.org/search
+https://community.obol.org/tag/*/l
+https://community.obol.org/g
+https://community.obol.org/t/*/*.rss
+https://community.obol.org/c/*.rss
+https://community.obol.org
+[url] - [code-200] - https://community.obol.org/plugins/discourse-client-performance/javascripts/discourse-client-performance.js?v=a7b922e8787e07682fc55636ddbe93c4307c315489def4c7a44d5d46bf814e3c
+https://community.obol.org/opensearch.xml
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex013/assets/plugins/footnote_extra-95ffab71.js
+https://community.obol.org/manifest.webmanifest
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex013/assets/js/browser-update-91688f13.js
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex013/extra-locales/0ffe7a21317d2af4f704e60d5a6802a6b9fa84f4/en/mf.js?__ws=community.obol.org
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex013/assets/js/browser-detect-47cf9e6d.js
+https://community.obol.org/latest.md
+
+[url] - [code-200] - https://dub1.discourse-cdn.com/flex013/extra-locales/94ce2b780f3d91456643d1c09946552227eb939b/en/main.js
+https://community.obol.org/u/
+[url] - [code-200] - https://europe1.discourse-cdn.com/flex013/assets/js/discourse-k5hqqv3v.digested.js

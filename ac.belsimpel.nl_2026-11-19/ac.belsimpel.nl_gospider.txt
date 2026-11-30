@@ -1,0 +1,12 @@
+https://ac.belsimpel.nl/admin/
+[url] - [code-200] - https://platform-cdn.app-us1.com/ac-frontend/maestro/assets/zendesk-widget.js
+[url] - [code-200] - https://ac.belsimpel.nl/admin/js/ac-pendo.js?v=eb1e6bd312e341c5
+
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js
+[url] - [code-200] - https://ac.belsimpel.nl/dist/csrf.min.js?v=eb1e6bd312e341c5
+[url] - [code-200] - https://ac.belsimpel.nl/admin/js/ehawk6-init.js?v=eb1e6bd312e341c5
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js
+https://ac.belsimpel.nl/admin/index.php?action=account_lookup
+[url] - [code-200] - https://ac.belsimpel.nl/admin/js/jq/notification.js?v=eb1e6bd312e341c5
+https://ac.belsimpel.nl/admin
+[url] - [code-200] - https://ac.belsimpel.nl/admin/js/EHawkTalon6.js

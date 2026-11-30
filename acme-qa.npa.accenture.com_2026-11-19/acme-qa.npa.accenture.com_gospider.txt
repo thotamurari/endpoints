@@ -1,0 +1,24 @@
+https://acme-qa.npa.accenture.com/
+https://acme-qa.npa.accenture.com
+[url] - [code-200] - https://acme-qa.npa.accenture.com/runtime.js
+[url] - [code-200] - https://acme-qa.npa.accenture.com/assets/env.js
+
+[url] - [code-200] - https://acme-qa.npa.accenture.com/main.js
+[url] - [code-200] - https://acme-qa.npa.accenture.com/polyfills.js
+https://acme-qa.npa.accenture.com/mod-sro
+https://acme-qa.npa.accenture.com/dro
+https://acme-qa.npa.accenture.com/core-js/es6/date
+https://acme-qa.npa.accenture.com/core-js/es6/reflect
+https://acme-qa.npa.accenture.com/core-js/es6/symbol
+https://acme-qa.npa.accenture.com/core-js/es6/parse-int
+https://acme-qa.npa.accenture.com/core-js/es6/object
+https://acme-qa.npa.accenture.com/core-js/es6/set
+https://acme-qa.npa.accenture.com/core-js/es6/string
+https://acme-qa.npa.accenture.com/core-js/es6/number
+https://acme-qa.npa.accenture.com/core-js/es6/function
+https://acme-qa.npa.accenture.com/core-js/es6/array
+https://acme-qa.npa.accenture.com/core-js/es6/regexp
+https://acme-qa.npa.accenture.com/core-js/es6/parse-float
+https://acme-qa.npa.accenture.com/core-js/es6/map
+https://acme-qa.npa.accenture.com/core-js/es6/math
+https://acme-qa.npa.accenture.com/core-js/es6/weak-map

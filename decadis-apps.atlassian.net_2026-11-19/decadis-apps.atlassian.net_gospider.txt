@@ -1,0 +1,15 @@
+https://decadis-apps.atlassian.net/
+https://decadis-apps.atlassian.net/wiki/
+https://decadis-apps.atlassian.net/sr/
+https://decadis-apps.atlassian.net/si/
+https://decadis-apps.atlassian.net/charts
+https://decadis-apps.atlassian.net/secure/ConfigureReport.jspa
+https://decadis-apps.atlassian.net/secure/ConfigureReport!default.jspa
+https://decadis-apps.atlassian.net/secure/admin/
+https://decadis-apps.atlassian.net/l/cx/
+https://decadis-apps.atlassian.net/login
+https://decadis-apps.atlassian.net/logout
+https://id.atlassian.com/logout?continue=https%3A%2F%2Fdecadis-apps.atlassian.net
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fcbd81ae3-4936-4868-8d00-eaa0e5a0805d%26continue%3Dhttps%253A%252F%252Fdecadis-apps.atlassian.net%252F&application=jira&orgId=075db9df-1175-45ce-b1b6-442e322e6629
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fcbd81ae3-4936-4868-8d00-eaa0e5a0805d%26continue%3Dhttps%253A%252F%252Fdecadis-apps.atlassian.net&application=jira&orgId=075db9df-1175-45ce-b1b6-442e322e6629
+https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252Fcbd81ae3-4936-4868-8d00-eaa0e5a0805d%26continue%3Dhttps%253A%252F%252Fdecadis-apps.atlassian.net%252Fsecure%252Fadmin%252Fdefault.jsp&application=jira&orgId=075db9df-1175-45ce-b1b6-442e322e6629

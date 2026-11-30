@@ -1,0 +1,5 @@
+https://login.ov-chipkaart.nl/authenticationendpoint/
+[url] - [code-200] - https://login.ov-chipkaart.nl/authenticationendpoint/js/scripts.js
+https://login.ov-chipkaart.nl/authenticationendpoint/samlsso_request.do?login=true
+[url] - [code-200] - https://login.ov-chipkaart.nl/authenticationendpoint/assets/js/jquery.min.js
+

@@ -1,0 +1,37 @@
+https://privacy.tunein.com
+https://privacy.tunein.com/embed*
+https://privacy.tunein.com/tuner*
+https://privacy.tunein.com/search*
+https://privacy.tunein.com/api*
+https://privacy.tunein.com/gemini*
+https://privacy.tunein.com/version
+https://privacy.tunein.com/user*
+https://privacy.tunein.com/station*
+https://privacy.tunein.com/topic*
+https://privacy.tunein.com/album*
+https://privacy.tunein.com/artist*
+https://privacy.tunein.com/radio/options/*
+https://privacy.tunein.com/*?*locale=*
+https://privacy.tunein.com/*?*attributes=*
+https://privacy.tunein.com/*?*topicId=*
+https://privacy.tunein.com/*?*lang=es-ES*
+https://privacy.tunein.com/*?*lang=es-es*
+https://privacy.tunein.com/*?*lang=es-US*
+https://privacy.tunein.com/*?*lang=es-us*
+https://privacy.tunein.com/status-json.xsl*
+https://privacy.tunein.com/errors*
+https://privacy.tunein.com/pagead*
+https://privacy.tunein.com/wp-login.php*
+https://privacy.tunein.com/program*
+https://privacy.tunein.com/profiles*
+https://privacy.tunein.com/desc*
+https://privacy.tunein.com/popout*
+https://privacy.tunein.com/%E2%80%A6*
+https://privacy.tunein.com/seIvw*
+https://privacy.tunein.com/authorize*
+https://privacy.tunein.com/localhost_dump.rar*
+https://privacy.tunein.com/popout.players*
+https://privacy.tunein.com/tktPQh*
+[aws-s3] - prod-backend-company-uploads-transcend-io.s3.amazonaws.com
+[url] - [code-200] - https://privacy.tunein.com/inlineHeadMetadataCore.js
+[url] - [code-200] - https://privacy.tunein.com/main.573259bbdcb8ae09abcd.js

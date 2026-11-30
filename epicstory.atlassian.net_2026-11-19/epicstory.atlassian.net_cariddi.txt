@@ -1,0 +1,5 @@
+https://epicstory.atlassian.net/sitemap.xml
+https://epicstory.atlassian.net/robots.txt
+https://epicstory.atlassian.net/
+[ continue - OpenRedir SSRF ]  in https://id.atlassian.com/login?continue=https%3A%2F%2Fid.atlassian.com%2Fjoin%2Fuser-access%3Fresource%3Dari%253Acloud%253Ajira%253A%253Asite%252F0af380c8-b473-4ff1-9459-e602c491889d%26continue%3Dhttps%253A%252F%252Fnightmarketgames.atlassian.net%252F&application=jira&orgId=cddb0179-e5df-4794-8d4c-3629c7fb0679
+[ txt ] https://epicstory.atlassian.net/robots.txt matched!

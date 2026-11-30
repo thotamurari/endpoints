@@ -1,0 +1,76 @@
+https://support.itglue.com/children
+https://support.itglue.com/groups
+https://support.itglue.com/organizations
+https://support.itglue.com/requests
+https://support.itglue.com/registration
+https://support.itglue.com/plans
+https://support.itglue.com/accounts
+https://support.itglue.com/account
+https://support.itglue.com/proxy
+https://support.itglue.com/rules
+https://support.itglue.com/tags
+https://support.itglue.com/ticket_fields
+https://support.itglue.com/reports
+https://support.itglue.com/search
+https://support.itglue.com/slas
+https://support.itglue.com/integrations
+https://support.itglue.com/users
+https://support.itglue.com/suspended_tickets
+https://support.itglue.com/events
+https://support.itglue.com/console
+https://support.itglue.com/requests/*/satisfaction/
+https://support.itglue.com/hc/activity
+https://support.itglue.com/hc/change_language/
+https://support.itglue.com/hc/communities/public/topics/*?*filter=
+https://support.itglue.com/hc/communities/public/questions$
+https://support.itglue.com/hc/communities/public/questions?*filter=
+https://support.itglue.com/hc/communities/public/questions/unanswered
+https://support.itglue.com/hc/*/signin
+https://support.itglue.com/hc/requests/
+https://support.itglue.com/hc/*/requests/
+https://support.itglue.com/hc/*/requests/new
+https://support.itglue.com/hc/*/search
+https://support.itglue.com/api/v2/help_center/*/articles/*/stats/view
+https://support.itglue.com/api/v2/help_center/community/posts/*/stats/view
+https://support.itglue.com/access/normal
+https://support.itglue.com/access/sso_bypass
+https://support.itglue.com/access/unauthenticated
+https://support.itglue.com/theming
+https://support.itglue.com/knowledge
+https://support.itglue.com/access/
+https://support.itglue.com/auth/
+https://support.itglue.com/cdn-cgi/
+https://support.itglue.com/tickets
+https://support.itglue.com
+https://support.itglue.com/agent/admin/ticket_fields
+https://support.itglue.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2Fkaseya.zendesk.com&auth_origin=360002715931%2Ctrue%2Ctrue&brand_id=360002715931&locale=1&return_to=https%3A%2F%2Fsupport.itglue.com%2F&theme=hc
+https://one.kaseya.com/helpdesk?brand_id=360002715931&return_to=https%3A%2F%2Fsupport.itglue.com%2Ftags&timestamp=1795118469
+https://one.kaseya.com/helpdesk?brand_id=360002715931&return_to=https%3A%2F%2Fsupport.itglue.com%2Fsuspended_tickets&timestamp=1795118470
+https://one.kaseya.com/helpdesk?brand_id=360002715931&locale_id=1&return_to=https%3A%2F%2Fsupport.itglue.com&timestamp=1795118470
+https://one.kaseya.com/helpdesk?brand_id=360002715931&return_to=https%3A%2F%2Fsupport.itglue.com%2Forganizations&timestamp=1795118470
+https://one.kaseya.com/helpdesk?brand_id=360002715931&return_to=https%3A%2F%2Fsupport.itglue.com%2Frules&timestamp=1795118470
+https://one.kaseya.com/helpdesk?brand_id=360002715931&return_to=https%3A%2F%2Fsupport.itglue.com%2Fusers&timestamp=1795118470
+https://one.kaseya.com/helpdesk?brand_id=360002715931&locale_id=1&return_to=https%3A%2F%2Fsupport.itglue.com&timestamp=1795118469
+https://one.kaseya.com/helpdesk?brand_id=360002715931&locale_id=1&return_to=https%3A%2F%2Fsupport.itglue.com%2Ftheming&timestamp=1795118472
+[url] - [code-200] - https://one.kaseya.com/main-X6DOVCLO.js
+[url] - [code-200] - https://one.kaseya.com/polyfills-TKX23P4F.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_ssgManifest.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/Oqhrb3grDwO9spj1pWNBM/_buildManifest.js
+https://support.itglue.com/static/chunks/
+[url] - [code-200] - https://support.itglue.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+https://support.itglue.com/auth/v3/_next/
+https://support.itglue.com/auth/v3/_next/static/chunks/static/chunks/
+https://support.itglue.com/mfa
+https://support.itglue.com/signin
+https://support.itglue.com/_error
+https://support.itglue.com/error
+https://support.itglue.com/register
+https://support.itglue.com/sso_bypass
+https://support.itglue.com/password/reset

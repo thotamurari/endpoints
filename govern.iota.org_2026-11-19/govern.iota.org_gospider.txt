@@ -1,0 +1,17 @@
+https://govern.iota.org/
+https://govern.iota.org/admin/
+https://govern.iota.org/auth/
+https://govern.iota.org/assets/js/browser-update*.js
+https://govern.iota.org/email/
+https://govern.iota.org/session
+https://govern.iota.org/user-api-key
+https://govern.iota.org/*?api_key*
+https://govern.iota.org/*?*api_key*
+https://govern.iota.org/badges
+https://govern.iota.org/my
+https://govern.iota.org/search
+https://govern.iota.org/tag/*/l
+https://govern.iota.org/g
+https://govern.iota.org/t/*/*.rss
+https://govern.iota.org/c/*.rss
+https://govern.iota.org

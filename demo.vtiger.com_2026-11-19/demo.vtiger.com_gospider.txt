@@ -1,0 +1,69 @@
+https://demo.vtiger.com/
+https://demo.vtiger.com/vtigercrm/
+https://demo.vtiger.com
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery-validation/jquery.validate.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery-migrate-1.4.1.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/daterangepicker/jquery.daterangepicker.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/select2/select2.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/purl.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/select2/select2.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery.qtip.custom/jquery.qtip.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery.class.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/csrf-magic/csrf-magic.js
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/autoComplete/jquery.textcomplete.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/malihu-custom-scrollbar/jquery.mousewheel.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/todc/js/popper.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/bootstrap/js/less.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/Popup.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/defunkt-jquery-pjax/jquery.pjax.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery-ui-1.12.0.custom/jquery-ui.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/resources/jquery.additions.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery-validation/jquery.validate.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/todc/js/bootstrap.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery.timeago.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/websockets/reconnecting-websocket.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/daterangepicker/moment.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/jquery.ba-outside-events.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/DOMPurify/dist/purify.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/bootstrap-notify/bootstrap-notify.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Emails/resources/EmailPreview.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Google/resources/Settings.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/momentjs/moment.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/multiplefileupload/jquery_MultiFile.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/malihu-custom-scrollbar/jquery.mCustomScrollbar.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/bootstrap-notify/bootstrap-notify.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery-play-sound/jquery.playSound.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/resources/v7_client_compat.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Documents/resources/Documents.js?v=8.4.0
+
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/jquery-visibility.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/todc/js/bootstrap.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/posabsolute-jQuery-Validation-Engine/js/languages/jquery.validationEngine-en.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/resources/helper.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/anchorme_js/anchorme.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/List.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/Base.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/boxslider/jquery.bxslider.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/CkEditor.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Import/resources/Import.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/jstorage.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/anchorme_js/anchorme.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/ckeditor/adapters/jquery.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/jquery/jquery.slimscroll.min.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/resources/application.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/validation.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/boxslider/jquery.bxslider.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/Class.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/Vtiger.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/lib/bootbox/bootbox.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Calendar/resources/TaskManagement.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/layouts/v7/modules/Vtiger/resources/Utils.js?v=8.4.0
+[url] - [code-200] - https://demo.vtiger.com/vtigercrm/libraries/jquery/ckeditor/ckeditor.js?v=8.4.0
+https://demo.vtiger.com/index.php?
+https://demo.vtiger.com/index.php
+https://demo.vtiger.com/index.php?module=Documents&view=QuickCreateAjax&operation=CreateDocument&type=
+https://demo.vtiger.com/index.php?module=Documents&view=QuickCreateAjax&service=Vtiger&operation=UploadToVtiger&type=I
+https://demo.vtiger.com/index.php?module=
+https://demo.vtiger.com/index.php?module=Calendar&view=Detail&record=
+https://demo.vtiger.com/index.php?view=Detail&mode=showRecentActivities&page=1&module=

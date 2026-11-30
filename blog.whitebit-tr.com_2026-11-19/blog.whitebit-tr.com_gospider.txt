@@ -1,0 +1,41 @@
+https://blog.whitebit-tr.com/*/cgi-bin
+https://blog.whitebit-tr.com/*/wp
+https://blog.whitebit-tr.com/*/author
+https://blog.whitebit-tr.com/*/embed
+https://blog.whitebit-tr.com/*/xmlrpc.php
+https://blog.whitebit-tr.com/*openstat=
+https://blog.whitebit-tr.com/*/feed
+https://blog.whitebit-tr.com/*/wp/
+https://blog.whitebit-tr.com/users
+https://blog.whitebit-tr.com/*/trackback
+https://blog.whitebit-tr.com/*/zrz/t
+https://blog.whitebit-tr.com/*/uploads
+https://blog.whitebit-tr.com/*.css
+https://blog.whitebit-tr.com/*.png
+https://blog.whitebit-tr.com/*.jpg
+https://blog.whitebit-tr.com/*.js
+https://blog.whitebit-tr.com/*.webp
+https://blog.whitebit-tr.com/*/images
+https://blog.whitebit-tr.com/*/themes
+https://blog.whitebit-tr.com/*/admin-ajax.php
+https://blog.whitebit-tr.com
+https://blog.whitebit-tr.com/wp-content/themes/WhiteBIT/assets/img/favicon_new/site.webmanifest
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-content/themes/WhiteBIT/slice/dist/js/global.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=494000
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-content/plugins/rocket-lazy-load/assets/js/16.1/lazyload.min.js
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-content/themes/WhiteBIT/slice/dist/js/global.min.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/mediaelement/wp-mediaelement.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/media-views.min.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2
+https://blog.whitebit-tr.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.whitebit-tr.com%2F
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/wp-util.js?ver=7.1.4
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/jquery/ui/sortable.min.js?ver=1.14.2
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/mediaelement/mediaelement-and-player.js?ver=4.2.17
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://blog.whitebit-tr.com/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17

@@ -1,0 +1,10 @@
+https://game.crunchrapps.com/
+https://game.crunchrapps.com/auth/realms/game/protocol/openid-connect/auth?response_type=code&scope=openid&client_id=apache2&state=WrsquEEpwvtDE1shl1KXs-BK0p1sQWys2P-IYGjQMaw&redirect_uri=https%3A%2F%2Fgame.crunchrapps.com%2Fredirect&nonce=T_s5h_xZz9LiNoPfYcwJq4cNSGrNNEfJKu7pdF38Eps&code_challenge=aUeSpmwW9BpPX0e4Q7K59qJhRakcdROVzX0vJ0iJdG8&code_challenge_method=S256
+https://game.crunchrapps.com/auth/realms/game/protocol/openid-connect/auth?response_type=code&scope=openid&client_id=apache2&state=cdlMCSLSiMuFmMW3yvsk_zGUQ7f7nTw_NWf1g7lMFsc&redirect_uri=https%3A%2F%2Fgame.crunchrapps.com%2Fredirect&nonce=RwGJM_EM6b3zyXcdI3TrqMTe5j_oy2ZNLAHNBsZLEpw&code_challenge=EK6vohrZlcScEL71TrpX0JkBcHLFtyzkFm-2OnTssOA&code_challenge_method=S256
+[url] - [code-200] - https://game.crunchrapps.com/auth/resources/1mwn6/login/crunchr/js/intercom.js
+
+[url] - [code-200] - https://game.crunchrapps.com/auth/resources/1mwn6/login/crunchr/js/menu-button-links.js
+https://game.crunchrapps.com/auth/realms/game/login-actions/reset-credentials?client_id=apache2&tab_id=zkBgLHtx9Yo&client_data=eyJydSI6Imh0dHBzOi8vZ2FtZS5jcnVuY2hyYXBwcy5jb20vcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6Ildyc3F1RUVwd3Z0REUxc2hsMUtYcy1CSzBwMXNRV3lzMlAtSVlHalFNYXcifQ
+https://game.crunchrapps.com/auth/realms/game/login-actions/reset-credentials?client_id=apache2&tab_id=6ihsedEaEak&client_data=eyJydSI6Imh0dHBzOi8vZ2FtZS5jcnVuY2hyYXBwcy5jb20vcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6ImNkbE1DU0xTaU11Rm1NVzN5dnNrX3pHVVE3ZjduVHdfTldmMWc3bE1Gc2MifQ
+https://game.crunchrapps.com/auth/realms/game/protocol/openid-connect/auth?response_type=code&scope=openid&client_id=apache2&state=kYQA3W6zg98wfNhR0GyKWrcu2CY0UCYZ_F3e4Oru_Vo&redirect_uri=https%3A%2F%2Fgame.crunchrapps.com%2Fredirect&nonce=MHSEHLfGeB5Im_gj2rrhLMVhPa3FULkZwinLvqxiIFc&code_challenge=rhcuPMWpKPIwo6Xc9PAa86mlrJGg9_eXERx_MoSSTmM&code_challenge_method=S256
+https://game.crunchrapps.com/auth/realms/game/login-actions/reset-credentials?client_id=apache2&tab_id=bAgdsjiGHHI&client_data=eyJydSI6Imh0dHBzOi8vZ2FtZS5jcnVuY2hyYXBwcy5jb20vcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6ImtZUUEzVzZ6Zzk4d2ZOaFIwR3lLV3JjdTJDWTBVQ1laX0YzZTRPcnVfVm8ifQ

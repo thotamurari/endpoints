@@ -1,0 +1,151 @@
+https://effectory.com/wp-admin/
+https://effectory.com/wp-admin/admin-ajax.php
+https://effectory.com/*.pdf
+https://effectory.com/BingSiteAuth.xml
+https://www.effectory.com/wp-login.php?redirect_to=https%3A%2F%2Feffectory.com%2Fwp-admin%2F&reauth=1
+https://www.effectory.com/
+https://www.effectory.com/wp-login.php?action=lostpassword
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/hooks.js?ver=f0f188028580e8dc1255
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/jquery/jquery.js?ver=3.7.1
+
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/underscore.min.js?ver=1.13.8
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/wp-util.js?ver=7.1.5
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/a11y.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/i18n.js?ver=1dfe7db3940c23ea9216
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/wp-tooltip.js?ver=7.1.5
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+[url] - [code-200] - https://www.effectory.com/wp-admin/js/password-strength-meter.js?ver=7.1.5
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/clipboard.min.js?ver=2.0.11
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/dom-ready.js?ver=3fe927cab37bf38d6a23
+[url] - [code-200] - https://www.effectory.com/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/zxcvbn-async.js?ver=1.0
+[url] - [code-200] - https://www.effectory.com/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/clipboard.js?ver=2.0.11
+[url] - [code-200] - https://www.effectory.com/wp-admin/js/user-profile.min.js?ver=7.1.5
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/underscore.js?ver=1.13.8
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d
+[url] - [code-200] - https://www.effectory.com/wp-includes/js/wp-util.min.js?ver=7.1.5
+https://www.effectory.com/wp-login.php
+https://www.effectory.com/nl/
+https://www.effectory.com/de/
+https://www.effectory.com/nl/tevredenheidsindex/
+https://www.effectory.com/themes/
+https://www.effectory.com/nl/themas/
+https://www.effectory.com/benefits/
+https://www.effectory.com/nl/voordelen/
+https://www.effectory.com/de/nutzen/
+https://www.effectory.com/knowledge/
+https://www.effectory.com/de/wissen/
+https://www.effectory.com/nl/kennis/
+https://www.effectory.com/de/allgemeine-geschaftsbedingungen/
+https://www.effectory.com/nl/responsible-disclosure-beleid/
+https://www.effectory.com/de/haftungsausschluss/
+https://www.effectory.com/de/offenlegung-von-sicherheitslucken/
+https://www.effectory.com/responsible-disclosure-policy/
+https://www.effectory.com/careers/
+https://www.effectory.com/de/karriere/
+https://www.effectory.com/nl/werken-bij/
+https://www.effectory.com/about-effectory/
+https://www.effectory.com/de/uber-effectory/
+https://www.effectory.com/effectory-employee-engagement-agency/
+https://www.effectory.com/security/
+https://www.effectory.com/nl/algemene-voorwaarden/
+https://www.effectory.com/terms-and-conditions/
+https://www.effectory.com/nl/informatiebeveiliging/
+https://www.effectory.com/de/informationssicherheit/
+https://www.effectory.com/de/themen/
+https://www.effectory.com/nl/over-effectory/
+https://www.effectory.com/integrations/
+https://www.effectory.com/nl/integraties/
+https://www.effectory.com/de/integrationen/
+https://www.effectory.com/products/
+https://www.effectory.com/nl/producten/
+https://www.effectory.com/nl/inloggen/
+https://www.effectory.com/de/einloggen/
+https://www.effectory.com/login/
+https://www.effectory.com/videos/
+https://www.effectory.com/de/videos/
+https://www.effectory.com/nl/videos/
+https://www.effectory.com/nl/plans/
+https://www.effectory.com/plans/
+https://www.effectory.com/de/modelle/
+https://www.effectory.com/de/kontakt/
+https://www.effectory.com/nl/contact/
+https://www.effectory.com/contact/
+https://www.effectory.com/de/impressum/
+https://www.effectory.com/facts/
+https://www.effectory.com/de/facts/
+https://www.effectory.com/de/produkte/
+https://www.effectory.com/effectory-and-the-community/
+https://www.effectory.com/nl/effectory-in-de-samenleving/
+https://www.effectory.com/de/effectorys-corporate-social-responsibility-and-sustainability-pledge/
+https://www.effectory.com/nl/facts/
+https://www.effectory.com/downloads/
+https://www.effectory.com/de/downloads/
+https://www.effectory.com/nl/downloads/
+https://www.effectory.com/privacy-policy/
+https://www.effectory.com/de/datenschutzhinweise/
+https://www.effectory.com/nl/privacy-en-cookiebeleid/
+https://www.effectory.com/nl/klanten/
+https://www.effectory.com/case-studies/
+https://www.effectory.com/de/case-studies/
+https://www.effectory.com/case-studies/icelandair/
+https://www.effectory.com/products/organization/leadership-role-compass/
+[url] - [code-200] - https://www.effectory.com/wp-content/themes/effectory/js/vendor/bootstrap.min.js
+[url] - [code-200] - https://www.effectory.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js
+https://www.effectory.com/products/organization/flight-risk-screening/
+https://www.effectory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.effectory.com%2F
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/themes/effectory/js/blocks/columnsmedia.js?ver=1793705665
+https://www.effectory.com/wp-json/wp/v2/pages/35161
+[url] - [code-200] - https://www.effectory.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-consent-mode-5ef17bce870a966299fc.js
+https://www.effectory.com/knowledge/you-cant-improve-what-you-cant-see-why-we-built-the-ai-adoption-scan/
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=1793705664
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/themes/effectory/js/blocks/accordion.js?ver=1793705665
+https://www.effectory.com/xmlrpc.php?rsd
+https://www.effectory.com/wp-json/
+https://login.effectory.com/
+[url] - [code-200] - https://www.effectory.com/wp-content/themes/effectory/js/vendor/headroom.min.js
+[url] - [code-200] - https://www.effectory.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.js
+[url] - [code-200] - https://www.effectory.com/wp-content/themes/effectory/js/vendor/owl.carousel.min.js
+https://www.effectory.com/products/organization/exit-survey/
+https://www.effectory.com/products/organization/onboarding-survey/
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/themes/effectory/js/blocks/proofpoints.js?ver=1793705665
+https://www.effectory.com/comments/feed/
+https://www.effectory.com/knowledge/ai-doesnt-fail-because-of-technology-it-fails-because-adoption-gets-stuck/
+https://www.effectory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.effectory.com%2F&format=xml
+https://www.effectory.com/request/online-demo/
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/themes/effectory/js/base.js?ver=1793705664
+https://www.effectory.com/feed/
+[url] - [code-200] - https://js-eu1.hs-scripts.com/27043721.js
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/themes/effectory/js/blocks/carousel.js?ver=1793705665
+https://www.effectory.com/products/organization/employee-survey/
+[url] - [code-200] - https://www.effectory.com/wp-content/cache/min/1/wp-content/themes/effectory/js/vendor/modernizr-custom.js?ver=1793705664
+https://www.effectory.com/products/organization/strategic-fitness-model/
+https://my.effectory.com/
+https://www.effectory.com/knowledge/look-at-the-minus-sign-whats-really-getting-in-the-way-of-performance/
+https://www.effectory.com/products/organization/esg-for-hr/
+https://www.effectory.com/nl/kennis/global-employee-engagement-index/
+https://go.effectory.com/organizational-impact
+https://www.effectory.com
+https://www.effectory.com/products/team/team-development-scan/
+https://go.effectory.com/partnerships
+https://jobs.effectory.com/l/de/
+https://my.effectory.com/chunk-DkPORXGe.js
+https://jobs.effectory.com/
+[url] - [code-200] - https://consent.cookiebot.com/uc.js
+https://my.effectory.com/chunk-CNH-4bBG.js
+[url] - [code-200] - https://login.effectory.com/polyfills-5CFQRCPP.js
+[url] - [code-200] - https://login.effectory.com/main-FTVZGKZO.js
+https://my.effectory.com/chunk-Cayhe7HZ.js
+[url] - [code-200] - https://my.effectory.com/polyfills-5CFQRCPP.js
+https://my.effectory.com/chunk-lgarNMYV.js
+https://my.effectory.com/chunk-Cx38TfML.js
+https://my.effectory.com/chunk-lPA0sNvC.js
+https://my.effectory.com/chunk-DgYZmCG-.js
+https://my.effectory.com/chunk-ykuFYLXO.js

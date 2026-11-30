@@ -1,0 +1,15 @@
+https://at.openfoodfacts.org/api
+https://at.openfoodfacts.org/cgi
+https://at.openfoodfacts.org/facets
+https://at.openfoodfacts.org/cgi/product_image.pl
+https://at.openfoodfacts.org/cgi/opensearch.pl
+https://at.openfoodfacts.org/
+https://at.openfoodfacts.org
+https://at.openfoodfacts.org/contribute
+https://at.openfoodfacts.org/cgi/search.pl?graph=1
+https://at.openfoodfacts.org/cgi/product.pl?type=search_or_add&action=display
+https://at.openfoodfacts.org/cgi/manifest.pl
+https://at.openfoodfacts.org/discover
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/jquery.cookie.js
+[url] - [code-200] - https://static.openfoodfacts.org/js/dist/barcode-scanner-button.js
+https://at.openfoodfacts.org/open-food-facts-mobile-app?utm_source=off&utm_medium=web&utm_campaign=search_and_links_promo_de

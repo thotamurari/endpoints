@@ -1,0 +1,8 @@
+https://app.gifty.nl
+https://app.gifty.nl/
+[url] - [code-200] - https://analytics.gifty.nl/script.js
+[url] - [code-200] - https://app.gifty.nl/assets/index-CyTHt9oI.js
+[url] - [code-200] - https://app.gifty.nl/umami-scrub.js
+
+https://app.gifty.nl/:path
+https://app.gifty.nl/:code/:secret

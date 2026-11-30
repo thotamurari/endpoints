@@ -1,0 +1,18 @@
+https://id.q2c.eu/Account/Login/v2?ReturnUrl=
+[url] - [code-200] - https://id.q2c.eu/Scripts/jquery.validate.unobtrusive.js
+[url] - [code-200] - https://id.q2c.eu/Scripts/jquery.validate.js
+https://id.q2c.eu/nl-BE/Account/Login/v2?ReturnUrl=
+https://id.q2c.eu/en-US/Account/Login/v2?ReturnUrl=
+[url] - [code-200] - https://id.q2c.eu/Scripts/bootstrap.js
+https://id.q2c.eu/fr-FR/Account/Login/v2?ReturnUrl=
+[url] - [code-200] - https://id.q2c.eu/Scripts/respond.js
+https://id.q2c.eu/fr-BE/Account/Login/v2?ReturnUrl=
+https://id.q2c.eu/en-US/Account/ForgotPassword
+[url] - [code-200] - https://id.q2c.eu/Scripts/jquery.unobtrusive-ajax.js
+[url] - [code-200] - https://id.q2c.eu/Scripts/jquery.unobtrusive-ajax.min.js
+[url] - [code-200] - https://id.q2c.eu/Scripts/jquery-3.6.0.js
+[url] - [code-200] - https://id.q2c.eu/scripts/main.js
+
+https://id.q2c.eu/nl-BE/Account/ForgotPassword
+https://id.q2c.eu/fr-FR/Account/ForgotPassword
+https://id.q2c.eu/fr-BE/Account/ForgotPassword

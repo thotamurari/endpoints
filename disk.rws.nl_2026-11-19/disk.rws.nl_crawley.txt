@@ -1,0 +1,10 @@
+https://disk.rws.nl/css/site.css
+https://disk.rws.nl/site.js
+https://disk.rws.nl/BlazorDownloadFile.js
+https://disk.rws.nl/_content/DevExpress.Blazor.Themes/blazing-berry.bs4.min.css
+https://disk.rws.nl/_content/DevExpress.Blazor.Themes/bootstrap-external.bs5.min.css
+https://code.jquery.com/jquery-3.4.1.min.js
+https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js
+https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js
+https://disk.rws.nl/
+https://disk.rws.nl/_framework/blazor.server.js

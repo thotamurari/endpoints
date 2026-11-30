@@ -1,0 +1,17 @@
+https://community.keragon.com/
+https://community.keragon.com/admin/
+https://community.keragon.com/auth/
+https://community.keragon.com/assets/browser-update*.js
+https://community.keragon.com/email/
+https://community.keragon.com/session
+https://community.keragon.com/user-api-key
+https://community.keragon.com/*?api_key*
+https://community.keragon.com/*?*api_key*
+https://community.keragon.com/badges
+https://community.keragon.com/my
+https://community.keragon.com/search
+https://community.keragon.com/tag/*/l
+https://community.keragon.com/g
+https://community.keragon.com/t/*/*.rss
+https://community.keragon.com/c/*.rss
+https://community.keragon.com

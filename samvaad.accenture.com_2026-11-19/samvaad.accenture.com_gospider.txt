@@ -1,0 +1,3 @@
+https://samvaad.accenture.com
+https://login.microsoftonline.com/e0793d39-0939-496d-b129-198edd916feb/oauth2/v2.0/authorize?scope=openid%20profile%20email%20User.Read&state=a0d5756895efc07f76986852a13a8891&response_type=code&approval_prompt=auto&redirect_uri=https%3A%2F%2Fsamvaad.accenture.com%2Fmicrosoft-callback&client_id=bfe4cd88-e54b-47f3-b4eb-a18ff55210dd
+[url] - [code-200] - https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_8k_MLTH5HA-ha6OAu4vroQ2.js

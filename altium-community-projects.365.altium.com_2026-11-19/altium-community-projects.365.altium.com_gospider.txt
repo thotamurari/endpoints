@@ -1,0 +1,4 @@
+https://altium-community-projects.365.altium.com/
+https://auth.altium.com/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallback%3fauthzId%3dBDA95EF793E9083554027B4A44407D1A48F0C8D11A10C7699C28C501BA484254_1795056832%26client_id%3d04189187-35DF-4C54-8941-A6FAB52CEE9B%26redirect_uri%3dhttps%253a%252f%252faltium-community-projects.365.altium.com%252faltiumidentity%252foauthcallback
+https://auth.altium.com/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallback%3fauthzId%3d44E136595C9596E701A3D2936F9428280DBCD3BB33E31233A79D17662A0E3D5D_1795056833%26client_id%3d04189187-35DF-4C54-8941-A6FAB52CEE9B%26redirect_uri%3dhttps%253a%252f%252faltium-community-projects.365.altium.com%252faltiumidentity%252foauthcallback
+[url] - [code-200] - https://auth.altium.com/auth-module.js?ver=20261030131706

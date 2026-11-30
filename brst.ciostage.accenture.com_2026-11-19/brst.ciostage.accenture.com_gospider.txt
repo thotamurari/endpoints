@@ -1,0 +1,14 @@
+https://brst.ciostage.accenture.com/
+https://brst.ciostage.accenture.com/?*un=*&pw=*
+https://brst.ciostage.accenture.com/?*pw=*&un=*
+https://brst.ciostage.accenture.com/secur/frontdoor.jsp?*sid=*
+https://brst.ciostage.accenture.com/secur/contentDoor?*sid=*
+https://brst.ciostage.accenture.com/secur/myDomainDoor?*sid=*
+https://brst.ciostage.accenture.com/secur/LoginInterstitial.apexp
+https://brst.ciostage.accenture.com/secur/login_portal.jsp?*pw=*
+https://brst.ciostage.accenture.com/sserv/login.jsp?*pw=*
+https://brst.ciostage.accenture.com/login.jsp?*pw=*
+https://brst.ciostage.accenture.com/login/login.jsp?*pw=*
+https://brst.ciostage.accenture.com/secur/login_page.jsp?*pw=*
+https://brst.ciostage.accenture.com/%20%20%20%20%20%20#%20disallow%20indexing%20of%20all%20pages
+https://brst.ciostage.accenture.com

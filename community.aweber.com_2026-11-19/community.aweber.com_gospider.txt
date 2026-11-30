@@ -1,0 +1,17 @@
+https://community.aweber.com/
+https://community.aweber.com/admin/
+https://community.aweber.com/auth/
+https://community.aweber.com/assets/js/browser-update*.js
+https://community.aweber.com/email/
+https://community.aweber.com/session
+https://community.aweber.com/user-api-key
+https://community.aweber.com/*?api_key*
+https://community.aweber.com/*?*api_key*
+https://community.aweber.com/badges
+https://community.aweber.com/my
+https://community.aweber.com/search
+https://community.aweber.com/tag/*/l
+https://community.aweber.com/g
+https://community.aweber.com/t/*/*.rss
+https://community.aweber.com/c/*.rss
+https://community.aweber.com

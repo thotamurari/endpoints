@@ -1,0 +1,151 @@
+https://elibrary.zendesk.com/children
+https://elibrary.zendesk.com/groups
+https://elibrary.zendesk.com/organizations
+https://elibrary.zendesk.com/requests
+https://elibrary.zendesk.com/registration
+https://elibrary.zendesk.com/plans
+https://elibrary.zendesk.com/accounts
+https://elibrary.zendesk.com/account
+https://elibrary.zendesk.com/proxy
+https://elibrary.zendesk.com/rules
+https://elibrary.zendesk.com/tags
+https://elibrary.zendesk.com/ticket_fields
+https://elibrary.zendesk.com/reports
+https://elibrary.zendesk.com/search
+https://elibrary.zendesk.com/slas
+https://elibrary.zendesk.com/integrations
+https://elibrary.zendesk.com/users
+https://elibrary.zendesk.com/suspended_tickets
+https://elibrary.zendesk.com/events
+https://elibrary.zendesk.com/console
+https://elibrary.zendesk.com/requests/*/satisfaction/
+https://elibrary.zendesk.com/hc/activity
+https://elibrary.zendesk.com/hc/change_language/
+https://elibrary.zendesk.com/hc/communities/public/topics/*?*filter=
+https://elibrary.zendesk.com/hc/communities/public/questions$
+https://elibrary.zendesk.com/hc/communities/public/questions?*filter=
+https://elibrary.zendesk.com/hc/communities/public/questions/unanswered
+https://elibrary.zendesk.com/hc/*/signin
+https://elibrary.zendesk.com/hc/requests/
+https://elibrary.zendesk.com/hc/*/requests/
+https://elibrary.zendesk.com/hc/*/requests/new
+https://elibrary.zendesk.com/hc/*/search
+https://elibrary.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://elibrary.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://elibrary.zendesk.com/access/normal
+https://elibrary.zendesk.com/access/sso_bypass
+https://elibrary.zendesk.com/access/unauthenticated
+https://elibrary.zendesk.com/theming
+https://elibrary.zendesk.com/knowledge
+https://elibrary.zendesk.com/access/
+https://elibrary.zendesk.com/auth/
+https://elibrary.zendesk.com/cdn-cgi/
+https://elibrary.zendesk.com/tickets
+https://elibrary.zendesk.com
+https://elibrary.zendesk.com/auth/v3/signin?role=end_user
+https://elibrary.zendesk.com/auth/v3/signin?brand_id=14233300548879&return_to=https%3A%2F%2Felibrary.zendesk.com%2Ftheming&role=end_user
+https://elibrary.zendesk.com/agent/admin/ticket_fields
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+https://elibrary.zendesk.com/hc/favicon
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Freports&role=agent
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://elibrary.zendesk.com/hc
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Ftags&role=end_user
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Frules&role=end_user
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Fusers&role=end_user
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Ftickets&role=agent
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Fsuspended_tickets&role=end_user
+https://mrta-eservice.mrta.co.th/auth/v3/signin?return_to=https%3A%2F%2Felibrary.zendesk.com%2Forganizations&role=end_user
+https://elibrary.zendesk.com/auth/v3/password/forgot?brand_id=14233300548879&return_to=null&locale=th
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+https://elibrary.zendesk.com/auth/v3/register?brand_id=14233300548879&return_to=null&locale=th
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+https://elibrary.zendesk.com/auth/v3/_next/
+https://elibrary.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://elibrary.zendesk.com/register
+https://elibrary.zendesk.com/_error
+https://elibrary.zendesk.com/password/reset
+https://elibrary.zendesk.com/error
+https://elibrary.zendesk.com/mfa/required
+https://elibrary.zendesk.com/password/forgot
+https://elibrary.zendesk.com/mfa/setup
+https://elibrary.zendesk.com/mfa
+https://elibrary.zendesk.com/mfa/manage
+https://elibrary.zendesk.com/password/set
+https://elibrary.zendesk.com/signin
+https://elibrary.zendesk.com/static/chunks/
+https://elibrary.zendesk.com/_app
+https://elibrary.zendesk.com/tsv
+https://elibrary.zendesk.com/sso_bypass
+https://elibrary.zendesk.com/access/login
+https://elibrary.zendesk.com/auth/v3/api/v1/login/magic
+[url] - [code-200] - https://elibrary.zendesk.com/api/v2/users/me.json
+https://elibrary.zendesk.com/auth/v3/_next/image
+https://elibrary.zendesk.com/auth/v3/signin
+https://elibrary.zendesk.com/_next/static/immutable
+https://elibrary.zendesk.com/auth/v3/password/forgot
+https://elibrary.zendesk.com/mobile/redirect
+https://elibrary.zendesk.com/application/json
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+https://elibrary.zendesk.com/Asia/Bangkok
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/150-cbe4a9c33368eb34.js
+https://elibrary.zendesk.com/mobile/switcher?is_mobile=false
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/pages/signin-b5fa21d876ea70ce.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/605-f9c602dd44361f1a.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/572-a522ffd37cd964ed.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://mrta-eservice.mrta.co.th/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://elibrary.zendesk.com/auth/v3/_next/static/chunks/pages/password/forgot-2733a7b39d0fd801.js
+https://elibrary.zendesk.com/a/b
+https://elibrary.zendesk.com/a/i
+https://elibrary.zendesk.com/
+https://elibrary.zendesk.com/auth/v3/api/v1/password/forgot
+https://elibrary.zendesk.com/auth/v3/register
+https://elibrary.zendesk.com/YYYY/MM/DD
+https://elibrary.zendesk.com/password/validate_password
+https://elibrary.zendesk.com/YY/MM/DD
+https://elibrary.zendesk.com/verification/details
+https://elibrary.zendesk.com/404
+https://elibrary.zendesk.com/api
+https://elibrary.zendesk.com/_next/image
+https://elibrary.zendesk.com/index/
+https://elibrary.zendesk.com/next/router
+https://elibrary.zendesk.com/_not-found
+https://elibrary.zendesk.com/_document
+https://elibrary.zendesk.com/500
+https://elibrary.zendesk.com/api/
+https://elibrary.zendesk.com/image/webp
+https://elibrary.zendesk.com/:path*
+https://elibrary.zendesk.com/_next/data/
+https://elibrary.zendesk.com/_next/development/request-insights
+https://elibrary.zendesk.com/_next/
+https://elibrary.zendesk.com/_global-error
+https://elibrary.zendesk.com/_next
+https://elibrary.zendesk.com/text/plain
+https://elibrary.zendesk.com/text/partytown
+https://elibrary.zendesk.com/index
+https://elibrary.zendesk.com/text/css
+https://elibrary.zendesk.com/#?
+https://elibrary.zendesk.com/fantasy-land/equals
+https://elibrary.zendesk.com/fantasy-land/reduce
+https://elibrary.zendesk.com/i18next/PATH_KEY
+https://elibrary.zendesk.com/public/locales
+https://elibrary.zendesk.com/fantasy-land/map
+https://elibrary.zendesk.com/fantasy-land/filter

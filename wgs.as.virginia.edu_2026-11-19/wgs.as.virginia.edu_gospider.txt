@@ -1,0 +1,78 @@
+https://wgs.as.virginia.edu/core/*.css$
+https://wgs.as.virginia.edu/core/*.css?
+https://wgs.as.virginia.edu/core/*.js$
+https://wgs.as.virginia.edu/core/*.js?
+https://wgs.as.virginia.edu/core/*.avif
+https://wgs.as.virginia.edu/core/*.gif
+https://wgs.as.virginia.edu/core/*.jpg
+https://wgs.as.virginia.edu/core/*.jpeg
+https://wgs.as.virginia.edu/core/*.png
+https://wgs.as.virginia.edu/core/*.svg
+https://wgs.as.virginia.edu/core/*.webp
+https://wgs.as.virginia.edu/profiles/*.css$
+https://wgs.as.virginia.edu/profiles/*.css?
+https://wgs.as.virginia.edu/profiles/*.js$
+https://wgs.as.virginia.edu/profiles/*.js?
+https://wgs.as.virginia.edu/profiles/*.avif
+https://wgs.as.virginia.edu/profiles/*.gif
+https://wgs.as.virginia.edu/profiles/*.jpg
+https://wgs.as.virginia.edu/profiles/*.jpeg
+https://wgs.as.virginia.edu/profiles/*.png
+https://wgs.as.virginia.edu/profiles/*.svg
+https://wgs.as.virginia.edu/profiles/*.webp
+https://wgs.as.virginia.edu/core/
+https://wgs.as.virginia.edu/profiles/
+https://wgs.as.virginia.edu/README.md
+https://wgs.as.virginia.edu/composer/Metapackage/README.txt
+https://wgs.as.virginia.edu/composer/Plugin/ProjectMessage/README.md
+https://wgs.as.virginia.edu/composer/Plugin/Scaffold/README.md
+https://wgs.as.virginia.edu/composer/Plugin/VendorHardening/README.txt
+https://wgs.as.virginia.edu/composer/Template/README.txt
+https://wgs.as.virginia.edu/modules/README.txt
+https://wgs.as.virginia.edu/sites/README.txt
+https://wgs.as.virginia.edu/themes/README.txt
+https://wgs.as.virginia.edu/admin/
+https://wgs.as.virginia.edu/comment/reply/
+https://wgs.as.virginia.edu/filter/tips
+https://wgs.as.virginia.edu/node/add/
+https://wgs.as.virginia.edu/search/
+https://wgs.as.virginia.edu/search?
+https://wgs.as.virginia.edu/user/register
+https://wgs.as.virginia.edu/user/password
+https://wgs.as.virginia.edu/user/login
+https://wgs.as.virginia.edu/user/logout
+https://wgs.as.virginia.edu/media/oembed
+https://wgs.as.virginia.edu/*/media/oembed
+https://wgs.as.virginia.edu/index.php/admin/
+https://wgs.as.virginia.edu/index.php/comment/reply/
+https://wgs.as.virginia.edu/index.php/filter/tips
+https://wgs.as.virginia.edu/index.php/node/add/
+https://wgs.as.virginia.edu/index.php/search/
+https://wgs.as.virginia.edu/index.php/search?
+https://wgs.as.virginia.edu/index.php/user/password
+https://wgs.as.virginia.edu/index.php/user/register
+https://wgs.as.virginia.edu/index.php/user/login
+https://wgs.as.virginia.edu/index.php/user/logout
+https://wgs.as.virginia.edu/index.php/media/oembed
+https://wgs.as.virginia.edu/index.php/*/media/oembed
+https://wgs.as.virginia.edu
+https://wgs.as.virginia.edu/
+https://wgs.as.virginia.edu/overview
+https://wgs.as.virginia.edu/contact-us
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/once/once.js?v=1.0.1
+[url] - [code-200] - https://wgs.as.virginia.edu/core/misc/debounce.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/core/misc/drupal.init.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/themes/custom/uva_artsci_multibase/lib/js/app.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/jquery.ui/ui/version-min.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/jquery.ui/ui/disable-selection-min.js?v=11.4.11
+
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/jquery.ui/ui/keycode-min.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/libraries/slick/slick/slick.js?v=1.x
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/jquery.ui/ui/scroll-parent-min.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/jquery.ui/ui/focusable-min.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/modules/contrib/slick/js/jquery-type-polyfill.min.js?tonk6b
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/once/once.min.js?v=1.0.1
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/tua-body-scroll-lock/tua-bsl.umd.min.js?v=11.4.11
+[url] - [code-200] - https://wgs.as.virginia.edu/modules/custom/braid_uva_shortcodes/assets/js/accordion.js?v=1.x
+[url] - [code-200] - https://wgs.as.virginia.edu/core/assets/vendor/jquery.ui/ui/data-min.js?v=11.4.11
+https://wgs.as.virginia.edu/faculty

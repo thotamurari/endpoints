@@ -1,0 +1,131 @@
+https://extend.vtiger.com/
+https://extend.vtiger.com/autocomplete/users
+https://extend.vtiger.com/autocomplete/projects
+https://extend.vtiger.com/search
+https://extend.vtiger.com/admin
+https://extend.vtiger.com/profile
+https://extend.vtiger.com/dashboard
+https://extend.vtiger.com/users
+https://extend.vtiger.com/api/v*
+https://extend.vtiger.com/help
+https://extend.vtiger.com/s/
+https://extend.vtiger.com/-/profile
+https://extend.vtiger.com/-/profile/
+https://extend.vtiger.com/-/user_settings/
+https://extend.vtiger.com/-/ide/
+https://extend.vtiger.com/-/experiment
+https://extend.vtiger.com/users/sign_in
+https://extend.vtiger.com/users/sign_up
+https://extend.vtiger.com/users/*/snippets
+https://extend.vtiger.com/*/new
+https://extend.vtiger.com/*/edit
+https://extend.vtiger.com/*/raw
+https://extend.vtiger.com/*/realtime_changes
+https://extend.vtiger.com/groups/*/-/analytics
+https://extend.vtiger.com/groups/*/-/analytics/
+https://extend.vtiger.com/groups/*/-/insights/
+https://extend.vtiger.com/groups/*/-/issues_analytics
+https://extend.vtiger.com/groups/*/-/contribution_analytics
+https://extend.vtiger.com/groups/*/-/group_members
+https://extend.vtiger.com/groups/*/-/saml/
+https://extend.vtiger.com/groups/*/-/saml_group_links
+https://extend.vtiger.com/groups/*/-/settings/
+https://extend.vtiger.com/groups/*/-/billings
+https://extend.vtiger.com/groups/*/-/hooks
+https://extend.vtiger.com/groups/*/-/projects
+https://extend.vtiger.com/*/*.git$
+https://extend.vtiger.com/*/*.git/*
+https://extend.vtiger.com/*/archive/
+https://extend.vtiger.com/*/repository/archive*
+https://extend.vtiger.com/*/activity
+https://extend.vtiger.com/*/-/project_members
+https://extend.vtiger.com/*/-/blame/
+https://extend.vtiger.com/*/-/branches
+https://extend.vtiger.com/*/-/commits/
+https://extend.vtiger.com/*/-/commit
+https://extend.vtiger.com/*/commit/*.patch
+https://extend.vtiger.com/*/commit/*.diff
+https://extend.vtiger.com/*/-/compare/
+https://extend.vtiger.com/*/-/network/
+https://extend.vtiger.com/*/path_locks
+https://extend.vtiger.com/*/merge_requests/*.patch
+https://extend.vtiger.com/*/merge_requests/*.diff
+https://extend.vtiger.com/*/merge_requests/*/diffs
+https://extend.vtiger.com/*/services
+https://extend.vtiger.com/*/uploads/
+https://extend.vtiger.com/*/-/import
+https://extend.vtiger.com/*/-/requirements_management/
+https://extend.vtiger.com/*/-/pipelines
+https://extend.vtiger.com/*/-/pipeline_schedules
+https://extend.vtiger.com/*/-/jobs
+https://extend.vtiger.com/*/-/ci/
+https://extend.vtiger.com/*/-/quality/
+https://extend.vtiger.com/*/-/licenses
+https://extend.vtiger.com/*/-/security/
+https://extend.vtiger.com/*/-/dependencies
+https://extend.vtiger.com/*/-/audit_events
+https://extend.vtiger.com/*/-/on_demand_scans
+https://extend.vtiger.com/*/-/feature_flags
+https://extend.vtiger.com/*/-/ml/
+https://extend.vtiger.com/*/-/environments
+https://extend.vtiger.com/*/-/clusters
+https://extend.vtiger.com/*/-/terraform
+https://extend.vtiger.com/*/-/terraform_module_registry
+https://extend.vtiger.com/*/-/*/configuration
+https://extend.vtiger.com/*/-/error_tracking
+https://extend.vtiger.com/*/-/metrics
+https://extend.vtiger.com/*/-/alert_management
+https://extend.vtiger.com/*/-/incidents
+https://extend.vtiger.com/*/-/oncall_schedules
+https://extend.vtiger.com/*/-/escalation_policies
+https://extend.vtiger.com/*/-/*/service_desk
+https://extend.vtiger.com/*/-/analytics
+https://extend.vtiger.com/*/-/analytics/
+https://extend.vtiger.com/*/-/value_stream_analytics
+https://extend.vtiger.com/*/-/graphs/
+https://extend.vtiger.com/*/insights/
+https://extend.vtiger.com/*/-/pipelines/
+https://extend.vtiger.com/*/-/settings/
+https://extend.vtiger.com/*/-/hooks
+https://extend.vtiger.com/*/-/usage_quotas
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/commons-pages.search.show-super_sidebar.3d3a4264.chunk.js
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/pages.help.index.787caa59.chunk.js
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/runtime.dfe71255.bundle.js
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.sessions-p-ea3be603.58b2db9e.chunk.js
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/pages.sessions.new.431d3702.chunk.js
+https://extend.vtiger.com/-/manifest.json
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/commons-pages.explore.catalog-pages.groups.harbor.repositories-pages.groups.issues-pages.groups.new--aa29c505.0ea1bdf9.chunk.js
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/tracker.1eb446cb.chunk.js
+https://extend.vtiger.com/explore
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.tree.show-pages.search.show.2f2edfb3.chunk.js
+https://extend.vtiger.com/search/opensearch.xml
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/commons-pages.registrations.new-pages.sessions.new.d9de2f1d.chunk.js
+https://extend.vtiger.com/help/administration/_index.md
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/commons-pages.admin.sessions-pages.ldap.omniauth_callbacks-pages.omniauth_callbacks-pages.profiles.p-27bfc84e.cfe4b2b4.chunk.js
+https://extend.vtiger.com/help/install/_index.md
+https://extend.vtiger.com/help/user/_index.md
+https://extend.vtiger.com/help/instance_configuration
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/super_sidebar.5c142ba2.chunk.js
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/pages.search.show.14b2e6cd.chunk.js
+https://extend.vtiger.com/help/user/gitlab_duo/_index.md
+https://extend.vtiger.com/help/subscriptions/_index.md
+https://extend.vtiger.com/help/api/rest/_index.md
+https://extend.vtiger.com/help/
+https://extend.vtiger.com/help/tutorials/_index.md
+https://extend.vtiger.com/help/development/_index.md
+https://extend.vtiger.com/help/user/profile/_index.md
+https://extend.vtiger.com/help/administration/auth/_index.md
+https://extend.vtiger.com/help/policy/maintenance.md
+
+https://extend.vtiger.com/help/update/_index.md
+https://extend.vtiger.com/help/development/documentation/_index.md
+https://extend.vtiger.com/help/administration/reference_architectures/_index.md
+https://extend.vtiger.com/help/administration/backup_restore/_index.md
+https://extend.vtiger.com/help/ci/runners/configure_runners.md
+https://extend.vtiger.com/help/user/profile/account/two_factor_authentication.md
+https://extend.vtiger.com/help/integration/_index.md
+https://extend.vtiger.com/help/api/graphql/_index.md
+https://extend.vtiger.com/help/user/import/_index.md
+https://extend.vtiger.com/help/ci/environments/_index.md
+https://extend.vtiger.com/help/user/ssh.md
+[url] - [code-200] - https://extend.vtiger.com/assets/webpack/pages.help.show.7d63db94.chunk.js

@@ -1,0 +1,4 @@
+https://yakunectstage.ai.accenture.com/favicon.svg
+https://yakunectstage.ai.accenture.com/assets/index-U9ttrZSd.js
+https://yakunectstage.ai.accenture.com/assets/index-CKYjP7Wx.css
+\" in an environment that doesn't expose the `require` function. See https://rolldown.rs/in-depth/bundling-cjs#require-external-modules for more details.

@@ -1,0 +1,10 @@
+https://banana.yourepo.com/
+https://banana.yourepo.com/.well-known/
+https://banana.yourepo.com/Release
+https://banana.yourepo.com/cgi-bin
+https://banana.yourepo.com/payment_endpoint
+https://banana.yourepo.com/*.inc$
+https://banana.yourepo.com/*.cgi
+https://banana.yourepo.com/*.bz2$
+https://banana.yourepo.com/*.deb$
+https://banana.yourepo.com

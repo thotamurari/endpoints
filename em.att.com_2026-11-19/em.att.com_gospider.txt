@@ -1,0 +1,21 @@
+https://www.em.att.com/
+https://www.em.att.com/KWUA-K/BgZ6/A7DeQ/EwE/0qO5iQMRI/hNNi1a/VE84GSk/JCBTMzg/8FV1X
+https://www.em.att.com/webmail.htm
+[url] - [code-200] - https://www.em.att.com/dcscripts/common.8.1.06-05.js
+
+[url] - [code-200] - https://www.em.att.com/dcscripts/dcwebmail.8.1.06-05.js
+https://www.em.att.com/servlet/AddressBookServlet?Action=
+https://www.em.att.com/dchelp/
+https://www.em.att.com/servlet/EmailServlet?Action=Logoff&Redirect=
+https://em.att.com/dchelp/
+[url] - [code-200] - https://www.em.att.com/dcscripts/header.8.1.06-05.js
+[url] - [code-200] - https://www.em.att.com/dcscripts/footer.8.1.06-05.js
+https://www.em.att.com/servlet/AddressBookServlet?Action=HelpPage&PageTemplate=helpcenter.html&OuterTemplate=helptemplatenav.html&from=wizard
+https://www.em.att.com/servlet/EmailServlet?Action=Logoff
+https://www.em.att.com/servlet/AddressBookServlet?Action=ManageMailbox&Template=wizardtesttemplate.html&Page=wizardaccountsettings.html&CMBRequired=true
+https://www.em.att.com/servlet/AddressBookServlet?Action=ManageMailbox&Template=wizardtesttemplate.html&Page=wizardtestuser.html&CMBRequired=true
+https://www.em.att.com/servlet/AddressBookServlet?Action=ManageMailbox&Template=wizardtesttemplate.html&Page=wizardconsumer.html&CMBRequired=true
+[url] - [code-200] - https://www.em.att.com/dcscripts/menu.8.1.06-05.js
+https://em.att.com/dcgifs/ums/
+https://www.em.att.com/dcgifs/ums/
+https://www.em.att.com/servlet/EmailServlet?Action=Home&Lang=EN

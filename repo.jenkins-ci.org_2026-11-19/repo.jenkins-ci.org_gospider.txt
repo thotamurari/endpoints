@@ -1,0 +1,30 @@
+https://repo.jenkins-ci.org/ui/
+https://repo.jenkins-ci.org/ui/externals/vue-router/dist/vue-router.min.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/systemjs/dist/extras/amd.min.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/coralogix-browser-sdk-init.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/systemjs/dist/system.min.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/systemjs/dist/system.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/js/app.f7894d12.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/coralogix-browser.bundle.js
+https://repo.jenkins-ci.org/ui/externals/single-spa/lib/umd/single-spa.min.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/js/preloader.b7736ed7.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/systemjs/dist/extras/amd.js
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/systemjs/dist/extras/named-exports.min.js
+
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/systemjs/dist/extras/named-exports.js
+https://repo.jenkins-ci.org/ui/externals/vue/dist/vue.min.js
+https://repo.jenkins-ci.org/ui/externals/systemjs/dist/application/javascript
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/js/chunk-vendors.b933e514.js
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/application/xml
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/text/css
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/application/octet-stream
+[url] - [code-200] - https://cdn.rum-ingress-coralogix.com/coralogix/browser/latest/pako_deflate.es5.min.js
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/text/html
+[url] - [code-200] - https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/cx-metadata.json
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/application/javascript
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/multipart/form-data
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako_deflate.es5.js
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/application/json
+[url] - [code-200] - https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako_deflate.es5.min.js
+https://repo.jenkins-ci.org/ui/externals/@coralogix/browser/text/plain
+https://repo.jenkins-ci.org/ui/js/text/css

@@ -1,0 +1,14 @@
+https://app.coolblue.be
+https://app.coolblue.be/
+https://app.coolblue.be/.well-known/
+[url] - [code-200] - https://app.coolblue.be/static/js/main.41ac80b8.js
+
+https://app.coolblue.be/static/js/multipart/form-data
+https://app.coolblue.be/static/js/application/x-www-form-urlencoded
+https://app.coolblue.be/multipart/form-data
+https://app.coolblue.be/application/json
+https://app.coolblue.be/static/js/application/json
+https://app.coolblue.be/projects/
+https://app.coolblue.be/installations
+https://app.coolblue.be/authTokens:generate
+https://app.coolblue.be/application/x-www-form-urlencoded

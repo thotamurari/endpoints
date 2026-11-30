@@ -1,0 +1,44 @@
+https://community.uploadcare.com/
+https://community.uploadcare.com/admin/
+https://community.uploadcare.com/auth/
+https://community.uploadcare.com/assets/browser-update*.js
+https://community.uploadcare.com/email/
+https://community.uploadcare.com/session
+https://community.uploadcare.com/user-api-key
+https://community.uploadcare.com/*?api_key*
+https://community.uploadcare.com/*?*api_key*
+https://community.uploadcare.com/badges
+https://community.uploadcare.com/my
+https://community.uploadcare.com/search
+https://community.uploadcare.com/tag/*/l
+https://community.uploadcare.com/g
+https://community.uploadcare.com/t/*/*.rss
+https://community.uploadcare.com/c/*.rss
+https://community.uploadcare.com
+https://community.uploadcare.com/assets/browser-update-296c1fea.js
+https://community.uploadcare.com/manifest.webmanifest
+[url] - [code-200] - https://community.uploadcare.com/assets/vendor.0af4d4d8af23e6be09ced889cef1534e-071a296a.js
+https://community.uploadcare.com/assets/start-discourse-6f03a463.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-algolia-d3d5b90a.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/checklist-aded2cb0.js
+[url] - [code-200] - https://community.uploadcare.com/assets/chunk.fb43b0b9be698bdcddd6.d41d8cd9.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-lazy-videos-da0156f3.js
+[url] - [code-200] - https://community.uploadcare.com/extra-locales/ca382c69f8e6b85162b2ba58f2ce100bfe741966/en/mf.js?__ws=community.uploadcare.com
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-details-39803aaa.js
+
+[url] - [code-200] - https://community.uploadcare.com/assets/browser-detect-eda0902d.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-templates-3ef20003.js
+https://community.uploadcare.com/opensearch.xml
+https://community.uploadcare.com/theme-javascripts/bbecf56b177bcb3fde88c7102eab0d15237de400.js?__ws=community.uploadcare.com
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-local-dates-296e821e.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-topic-voting-5809cb26.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-cakeday-55321da9.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/footnote-13fa58c7.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-algolia_extra-f9f70a93.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-presence-f0c39f4a.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/spoiler-alert-8a3ada44.js
+[url] - [code-200] - https://community.uploadcare.com/extra-locales/c66df893f5e62b48fc82773562fa01e40cc99b84/en/main.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/footnote_extra-95ffab71.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/poll-56bc2764.js
+[url] - [code-200] - https://community.uploadcare.com/assets/plugins/discourse-solved-06c172d7.js
+[url] - [code-200] - https://community.uploadcare.com/assets/chunk.d5e90d43919036f283ef.d41d8cd9.js

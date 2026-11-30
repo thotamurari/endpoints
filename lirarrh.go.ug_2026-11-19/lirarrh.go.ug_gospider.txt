@@ -1,0 +1,16 @@
+https://lirarrh.go.ug/wp-admin/
+https://lirarrh.go.ug/wp-admin/admin-ajax.php
+https://lirarrh.go.ug/wp-login.php?redirect_to=https%3A%2F%2Flirarrh.go.ug%2Fwp-admin%2F&reauth=1
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/jquery/jquery-migrate.min.js,qver=3.4.1.pagespeed.jm.bhhu-RahTI.js
+https://lirarrh.go.ug/wp-login.php?action=lostpassword
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/jquery/jquery-migrate.js,qver=3.4.1.pagespeed.jm.bhhu-RahTI.js
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/jquery/jquery.min.js,qver=3.7.1.pagespeed.jm.PoWN7KAtLT.js
+[url] - [code-200] - https://lirarrh.go.ug/wp-admin/js/user-profile.js?ver=7.1.5
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/clipboard.min.js,qver=2.0.11.pagespeed.jm.YfYqgmCkvt.js
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/underscore.js,qver=1.13.8.pagespeed.jm.FUIvWvhpZe.js
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/wp-util.min.js,qver==7.1.5+dist,_dom-ready.min.js,qver==3fe927cab37bf38d6a23+dist,_a11y.min.js,qver==31c6cec5a4ff7aff483d.pagespeed.jc.3vVHqnL2k8.js
+[url] - [code-200] - https://lirarrh.go.ug/wp-admin/js/password-strength-meter.js?ver=7.1.5
+[url] - [code-200] - https://lirarrh.go.ug/wp-admin/js/password-strength-meter.min.js?ver=7.1.5
+[url] - [code-200] - https://lirarrh.go.ug/wp-includes/js/wp-util.js,qver==7.1.5+dist,_dom-ready.js,qver==3fe927cab37bf38d6a23+dist,_a11y.js,qver==31c6cec5a4ff7aff483d.pagespeed.jc.3vVHqnL2k8.js

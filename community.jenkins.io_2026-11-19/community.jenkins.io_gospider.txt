@@ -1,0 +1,17 @@
+https://community.jenkins.io/
+https://community.jenkins.io/admin/
+https://community.jenkins.io/auth/
+https://community.jenkins.io/assets/js/browser-update*.js
+https://community.jenkins.io/email/
+https://community.jenkins.io/session
+https://community.jenkins.io/user-api-key
+https://community.jenkins.io/*?api_key*
+https://community.jenkins.io/*?*api_key*
+https://community.jenkins.io/badges
+https://community.jenkins.io/my
+https://community.jenkins.io/search
+https://community.jenkins.io/tag/*/l
+https://community.jenkins.io/g
+https://community.jenkins.io/t/*/*.rss
+https://community.jenkins.io/c/*.rss
+https://community.jenkins.io

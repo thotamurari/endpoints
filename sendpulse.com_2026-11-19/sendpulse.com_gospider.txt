@@ -1,0 +1,85 @@
+https://sendpulse.com/*.js*
+https://sendpulse.com/*.css*
+https://sendpulse.com/*.png*
+https://sendpulse.com/*.jpg*
+https://sendpulse.com/*.gif*
+https://sendpulse.com/templates/sendpulsev1/css/
+https://sendpulse.com/templates/sendpulsev1/js/
+https://sendpulse.com/templates/sendpulsev1/img/
+https://sendpulse.com/templates/sendpulsev1/fonts/
+https://sendpulse.com/llms.txt
+https://sendpulse.com/llms-full.txt
+https://sendpulse.com/templates/sendpulsev1/helper/support/*
+https://sendpulse.com/administrator/
+https://sendpulse.com/bin/
+https://sendpulse.com/cache/
+https://sendpulse.com/cli/
+https://sendpulse.com/component/
+https://sendpulse.com/includes/
+https://sendpulse.com/installation/
+https://sendpulse.com/language/
+https://sendpulse.com/layouts/
+https://sendpulse.com/libraries/
+https://sendpulse.com/logs/
+https://sendpulse.com/tmp/
+https://sendpulse.com/knowledge-base/search
+https://sendpulse.com/ru/knowledge-base/search
+https://sendpulse.com/de/knowledge-base/search
+https://sendpulse.com/latam/knowledge-base/search
+https://sendpulse.com/br/knowledge-base/search
+https://sendpulse.com/it/knowledge-base/search
+https://sendpulse.com/tr/knowledge-base/search
+https://sendpulse.com/search
+https://sendpulse.com/ru/search
+https://sendpulse.com/de/search
+https://sendpulse.com/latam/search
+https://sendpulse.com/br/search
+https://sendpulse.com/it/search
+https://sendpulse.com/tr/search
+https://sendpulse.com/home
+https://sendpulse.com/
+https://sendpulse.com
+https://sendpulse.com/templates/sendpulsev1/img/favicons/manifest.json
+https://data.sendpulse.com
+[url] - [code-200] - https://sendpulse.com/media/legacy/js/jquery-noconflict.min.js?647005fc12b79b3ca2bb30c059899d5994e3e34d
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/js/bootstrap-select.min.js
+[url] - [code-200] - https://sendpulse.com/media/vendor/jquery/js/jquery.min.js?3.7.1
+https://login.sendpulse.com/login/?l=tr
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/Registry.js
+https://sendpulse.com/tr/pricing
+https://login.sendpulse.com/forgot/?l=en
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/Registry.min.js
+https://login.sendpulse.com/login/?l=en
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/intersection-observer.min.js?v=20250526-104822
+https://sendpulse.com/tr/tools/free-whatsapp-qr-generator
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/vendor.min.js?v=20260708-195251
+https://sendpulse.com/tr/features/pop-up
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/vendor.js?v=20260708-195251
+https://sendpulse.com/tr/features/webpush
+https://sendpulse.com/tr/startup
+https://sendpulse.com/tr/integrations/api
+[url] - [code-200] - https://sendpulse.com/media/legacy/js/jquery-noconflict.js?647005fc12b79b3ca2bb30c059899d5994e3e34d
+https://status.sendpulse.com/
+https://sendpulse.com/tr/features/email
+https://sendpulse.com/tr/partner-directory
+https://sendpulse.com/tr/partner-directory/
+https://sendpulse.com/tr/partners
+[url] - [code-200] - https://consent.cookiebot.com/uc.js
+https://sendpulse.com/tr/solutions/content-creators
+https://sendpulse.com/tr/partners/agency/marketplace/certificate
+https://sendpulse.com/tr/features/email/draganddropeditor
+https://sendpulse.com/tr/legal/cookies
+[url] - [code-200] - https://sendpulse.com/components/com_searchgooglecustom/media/js/gcs_component.js
+[url] - [code-200] - https://sendpulse.com/media/k2/assets/js/k2.frontend.js?v=2.11.0&b=20220701&sitepath=/
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/intersection-observer.js?v=20250526-104822
+https://sendpulse.com/tr/features/edu
+https://sendpulse.com/tr/features/automation-360
+https://sendpulse.com/tr/features/chatbot
+https://sendpulse.com/tr/support/video
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/main.js?v=20261119-150936 
+https://sendpulse.com/tr/features
+https://sendpulse.com/tr/solutions/omnichannel-inbox
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/vendor/bootstrap.bundle.min.js
+https://sendpulse.com/tr/features/live-chat
+https://sendpulse.com/tr/features/biolink
+[url] - [code-200] - https://sendpulse.com/templates/sendpulsev1/js-bs5/main.min.js?v=20261119-150936 

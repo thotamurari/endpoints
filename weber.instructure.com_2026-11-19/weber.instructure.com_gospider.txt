@@ -1,0 +1,9 @@
+https://weber.instructure.com/page_views/
+https://cas.weber.edu/login?service=https%3A%2F%2Fweber.instructure.com%2Flogin%2Fcas
+[url] - [code-200] - https://cas.weber.edu/js/cas-cd46228f2a9b608731f0c9dacfb9758c.js
+[url] - [code-200] - https://cas.weber.edu/js/custom-63dd40a49197131d92472a1288f662f6.js
+[url] - [code-200] - https://cas.weber.edu/webjars/clientjs/0.2.1/dist/client.min-5b6a46b3fb2ab9307d013def98fd7289.js
+[url] - [code-200] - https://cas.weber.edu/js/material-b55ff53584b5e775934a54f8a5dd3ba8.js
+[url] - [code-200] - https://cas.weber.edu/webjars/jquery/3.7.1/jquery.min-2c872dbe60f4ba70fb85356113d8b35e.js
+[url] - [code-200] - https://cas.weber.edu/webjars/material-components-web/14.0.0/dist/material-components-web.min-3c99031127092dd1984f2e3aa6aeed8b.js
+[url] - [code-200] - https://cas.weber.edu/webjars/datatables/2.3.2/js/dataTables-8e31487c41abe2938c55b5dcde42a604.js

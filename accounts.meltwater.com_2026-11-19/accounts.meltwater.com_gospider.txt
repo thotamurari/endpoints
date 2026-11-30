@@ -1,0 +1,35 @@
+https://accounts.meltwater.com
+https://accounts.meltwater.com/
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-aria.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-messages.min.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/angular-translate/2.17.0/angular-translate-loader-static-files/angular-translate-loader-static-files.min.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-sanitize.min.js
+[url] - [code-200] - https://assets.meltwater.io/unpkg/@uirouter/angularjs@1.0.15/release/ui-router-angularjs.min.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-cookies.min.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/angular-translate/2.17.0/angular-translate-interpolation-messageformat/angular-translate-interpolation-messageformat.min.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-messages.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-animate.min.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-aria.min.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/reflect-metadata/0.1.12/Reflect.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/reflect-metadata/0.1.12/Reflect.min.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-cookies.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/moment-timezone/0.5.14/moment-timezone.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular.min.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/angular-translate/2.17.0/angular-translate.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/angular-translate/2.17.0/angular-translate-interpolation-messageformat/angular-translate-interpolation-messageformat.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/moment.js/2.22.0/moment.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-sanitize.js
+[url] - [code-200] - https://assets.meltwater.io/unpkg/@uirouter/angularjs@1.0.15/release/ui-router-angularjs.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular-animate.js
+[url] - [code-200] - https://assets.meltwater.io/gaf-ng-components/v5.27.0/gaf-ng-components.min.js
+[url] - [code-200] - https://assets.meltwater.io/gaf-identity-provider-app/v1.17.14/main.bundle.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/angular-translate/2.17.0/angular-translate-loader-static-files/angular-translate-loader-static-files.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/moment-timezone/0.5.14/moment-timezone.min.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/angular-translate/2.17.0/angular-translate.min.js
+[url] - [code-200] - https://assets.meltwater.io/cdnjs/ajax/libs/moment.js/2.22.0/moment.min.js
+[url] - [code-200] - https://assets.meltwater.io/unpkg/@uirouter/core@5.0.17/_bundles/ui-router-core.min.js
+[url] - [code-200] - https://assets.meltwater.io/unpkg/@uirouter/core@5.0.17/_bundles/ui-router-core.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angular_material/1.1.8/angular-material.min.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angular_material/1.1.8/angular-material.js
+[url] - [code-200] - https://assets.meltwater.io/ajax-googleapis/ajax/libs/angularjs/1.6.9/angular.js
+[url] - [code-200] - https://assets.meltwater.io/gaf-ng-components/v5.27.0/gaf-ng-components.js

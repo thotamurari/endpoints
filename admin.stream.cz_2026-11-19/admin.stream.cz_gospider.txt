@@ -1,0 +1,22 @@
+https://admin.stream.cz/login?return_url=https%3A%2F%2Fadmin.stream.cz%2F
+[url] - [code-200] - https://admin.stream.cz/static/js/hoverable-collapse.js
+https://admin.stream.cz/static/images/site.webmanifest
+[url] - [code-200] - https://admin.stream.cz/static/js/settings.js
+[url] - [code-200] - https://admin.stream.cz/static/js/todolist.js
+[url] - [code-200] - https://admin.stream.cz/static/js/off-canvas.js
+[url] - [code-200] - https://admin.stream.cz/static/js/misc.js
+
+[url] - [code-200] - https://admin.stream.cz/static/vendors/js/vendor.bundle.base.js
+https://login.szn.cz/?service=tv&return_url=https%3A%2F%2Flogin.stream.cz%2FloginDone%3Fservice%3Dtv%26return_url%3Dhttps%253A%252F%252Fadmin.stream.cz%252F
+https://auth2.szn.cz/login/?next=/oauth2/authorize/%3Fresponse_type%3Dcode%26client_id%3DmVWFLrSdCJj8NaEPATXuVAF1aSaAhuJ1CxjdqQPn%26redirect_uri%3Dhttps%253A%252F%252Fadmin.stream.cz%252Foauth2-callback%252Fneznam%253Freturn_url%253Dhttps%253A%252F%252Fadmin.stream.cz%252F
+[url] - [code-200] - https://admin.stream.cz/static/vendors/js/vendor.bundle.addons.js
+[url] - [code-200] - https://auth2.szn.cz/static/userweb.js?v1.52.0
+[url] - [code-200] - https://login.szn.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://h.seznam.cz/js/dot-small.js
+[url] - [code-200] - https://login.szn.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+https://login.seznam.cz/?service=tv&return_url=https%3A%2F%2Flogin.stream.cz%2FloginDone%3Fservice%3Dtv%26return_url%3Dhttps%253A%252F%252Fadmin.stream.cz%252F
+https://registrace.seznam.cz/?service=tv&return_url=https%3A%2F%2Flogin.stream.cz%2FloginDone%3Fservice%3Dtv%26return_url%3Dhttps%253A%252F%252Fadmin.stream.cz%252F
+[url] - [code-200] - https://login.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://registrace.seznam.cz/static/js/app.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://registrace.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e
+[url] - [code-200] - https://login.seznam.cz/static/js/locale/cs.js?3.3.73-4fbdfce853793d613219639bccc6b6390ec7a97e

@@ -1,0 +1,86 @@
+https://country.zendesk.com/children
+https://country.zendesk.com/groups
+https://country.zendesk.com/organizations
+https://country.zendesk.com/requests
+https://country.zendesk.com/registration
+https://country.zendesk.com/plans
+https://country.zendesk.com/accounts
+https://country.zendesk.com/account
+https://country.zendesk.com/proxy
+https://country.zendesk.com/rules
+https://country.zendesk.com/tags
+https://country.zendesk.com/ticket_fields
+https://country.zendesk.com/reports
+https://country.zendesk.com/search
+https://country.zendesk.com/slas
+https://country.zendesk.com/integrations
+https://country.zendesk.com/users
+https://country.zendesk.com/suspended_tickets
+https://country.zendesk.com/events
+https://country.zendesk.com/console
+https://country.zendesk.com/requests/*/satisfaction/
+https://country.zendesk.com/hc/activity
+https://country.zendesk.com/hc/change_language/
+https://country.zendesk.com/hc/communities/public/topics/*?*filter=
+https://country.zendesk.com/hc/communities/public/questions$
+https://country.zendesk.com/hc/communities/public/questions?*filter=
+https://country.zendesk.com/hc/communities/public/questions/unanswered
+https://country.zendesk.com/hc/*/signin
+https://country.zendesk.com/hc/requests/
+https://country.zendesk.com/hc/*/requests/
+https://country.zendesk.com/hc/*/requests/new
+https://country.zendesk.com/hc/*/search
+https://country.zendesk.com/api/v2/help_center/*/articles/*/stats/view
+https://country.zendesk.com/api/v2/help_center/community/posts/*/stats/view
+https://country.zendesk.com/access/normal
+https://country.zendesk.com/access/sso_bypass
+https://country.zendesk.com/access/unauthenticated
+https://country.zendesk.com/theming
+https://country.zendesk.com/knowledge
+https://country.zendesk.com/access/
+https://country.zendesk.com/auth/
+https://country.zendesk.com/cdn-cgi/
+https://country.zendesk.com/tickets
+https://country.zendesk.com
+https://country.zendesk.com/auth/v3/sso_bypass?auth_domain=https%3A%2F%2F23andme.zendesk.com&auth_origin=613417%2Cfalse%2Ctrue&brand_id=613417&locale=1&return_to=https%3A%2F%2Fcountry.zendesk.com%2F&theme=hc
+https://country.zendesk.com/agent/admin/ticket_fields
+https://23andme.okta.com/app/zendesk/exk1kvx2inEIaBOMQ0x7/sso/saml?RelayState=https%3A%2F%2Fcountry.zendesk.com%2Ftickets&brand_id=613417&SAMLRequest=fZFPT8JAEMXvfIrN3rfdLY3AhpY0EJMmaAygB2%2FLdgiN%2Bwd3toh%2BekOVBBP1%0AOvNe3szvTWcna8gRArbeFVQknM7KwRSVNQdZdXHvVvDaAUZyssah7BcF7YKT%0AXmGL0ikLKKOW6%2BpuKbOEy0Pw0Wtv6JXlf4dChBBb7yipFwU9GwITXMNwC8Dy%0ARmUsF3rIxrDdsnwy5nku8tFOASU1Yge1w6hcLGjGsxsmBBOTDR9JziUXz5Q8%0AXb7LEk5JdQmbe4edhbCGcGw1PK6WBd3HeECZptlQucZC8gGuAXxJtLep0hoQ%0A0%2FN1tOwJyT49lL%2Bop%2Bm14JvnvbJQLx68afU7qYzxb%2FMAKkJBY%2BiAklsfrIp%2F%0AsxKJ6Cdtw3a9VIJVramaJgAiTcuv1J%2FFlYNP%0A
+https://23andme.okta.com/app/zendesk/exk1kvx2inEIaBOMQ0x7/sso/saml?RelayState=https%3A%2F%2Fcountry.zendesk.com%2Freports&brand_id=613417&SAMLRequest=fZFRS8MwFIXf9ytC3tMmcXNrWDvKhlCYIpv64FuaXlmxSWZuOqe%2FXlYVJqiv%0A957Dufc788XRduQAAVvvcioSThfFaI7adntV9nHnNvDSA0ZytJ1DNSxy2gen%0AvMYWldMWUEWjtuX1WsmEq33w0Rvf0TPL%2Fw6NCCG23lFSrXJ6MgQ2k%2FW0Hmea%0A1VMDbDyrJZvxRrI6E6KeTDjIrKakQuyhchi1izmVXF4yIZjI7vhUca64eKTk%0A4fs7mXBKyu%2BwpXfYWwhbCIfWwP1mndNdjHtUaSovtGssJO%2FgGsDnxHibamMA%0AMT1dR4uBkBrSQ%2FGLep6eC7543mgL1erWd615I2XX%2BddlAB0hpzH0QMmVD1bH%0Av1mJRAyTtmFPg1SB1W1XNk0ARJoWn6k%2FiytGHw%3D%3D%0A
+[url] - [code-200] - https://static.zdassets.com/auth/9e6dd8e98f31c20fb1a8ca605bc86cb4b03344d3/v2/host-without-iframe.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/vendor/jquery-3.5.1.min-38e4a628cb015ff0e8a45fee06dba5f7698d1d311a322d3654d3f3c722e0adc0.js
+[url] - [code-200] - https://static.zdassets.com/classic/assets/help_center-41895b3dda62037680fabdee285c9a218f73146ae65de9308e778a204c5b3f15.js
+https://country.zendesk.com/hc/favicon
+https://country.zendesk.com/hc
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/pages/sso_bypass-3a43b99c2da217ec.js
+
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/webpack-83dcce9d191b4615.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/polyfills-42372ed130431b0a.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/framework-3f4e1219f5ed74d3.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_ssgManifest.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/main-c8f6e54004581320.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/747-3a2464f91622f3b1.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/YEbYkCGi41AQV_RxTFOfo/_buildManifest.js
+[url] - [code-200] - https://country.zendesk.com/auth/v3/_next/static/chunks/pages/_app-afc44be54e2456ff.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/loginpage-render/okta-loginpage-render-0.2.10-71-gac626a6.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/mvc/sentry-wrapper/sentry-wrapper.pack.df0341117f37a4556d86db4ca920273b.js
+https://country.zendesk.com/auth/v3/_next/
+https://country.zendesk.com/sso_bypass
+https://country.zendesk.com/access/token
+https://country.zendesk.com/_error
+https://country.zendesk.com/auth/v3/_next/static/chunks/static/chunks/
+https://country.zendesk.com/application/json
+https://country.zendesk.com/password/set
+https://country.zendesk.com/signin
+https://country.zendesk.com/error
+https://country.zendesk.com/mfa/manage
+https://country.zendesk.com/static/chunks/
+https://country.zendesk.com/mfa/required
+https://country.zendesk.com/tsv
+https://country.zendesk.com/mfa
+https://country.zendesk.com/mfa/setup
+https://country.zendesk.com/password/reset
+https://country.zendesk.com/_app
+https://country.zendesk.com/register
+https://country.zendesk.com/password/forgot
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.min.js
+[url] - [code-200] - https://ok2static2.oktacdn.com/assets/js/sdk/okta-signin-widget/7.51.0/js/okta-sign-in.js

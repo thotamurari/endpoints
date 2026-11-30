@@ -1,0 +1,10 @@
+https://ariel.yourepo.com
+https://ariel.yourepo.com/
+https://ariel.yourepo.com/.well-known/
+https://ariel.yourepo.com/Release
+https://ariel.yourepo.com/cgi-bin
+https://ariel.yourepo.com/payment_endpoint
+https://ariel.yourepo.com/*.inc$
+https://ariel.yourepo.com/*.cgi
+https://ariel.yourepo.com/*.bz2$
+https://ariel.yourepo.com/*.deb$

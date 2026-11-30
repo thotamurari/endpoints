@@ -1,0 +1,23 @@
+https://app.getpostman.com/api/
+https://app.getpostman.com/invoice/
+https://app.getpostman.com/invites/
+https://app.getpostman.com/join-team
+https://app.getpostman.com/run-collection/
+https://app.getpostman.com/view-collection/
+https://app.getpostman.com/admin-transfer
+https://app.getpostman.com/invite-signup
+https://app.getpostman.com/web-invite-accept
+https://app.getpostman.com/validate-email
+https://app.getpostman.com/reset-password
+https://app.getpostman.com/quote/
+https://app.getpostman.com/pay/
+https://app.getpostman.com/api/profiles/
+https://app.getpostman.com
+[url] - [code-200] - https://app.getpostman.com/js/signup.js
+[url] - [code-200] - https://app.getpostman.com/js/scripts.min.js
+[url] - [code-200] - https://app.getpostman.com/js/scripts.js
+[url] - [code-200] - https://app.getpostman.com/js/navigation.js
+
+[url] - [code-200] - https://app.getpostman.com/js/tracker.js?v=1
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+https://app.getpostman.com/dashboard

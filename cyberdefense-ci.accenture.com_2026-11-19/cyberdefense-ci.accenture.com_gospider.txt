@@ -1,0 +1,91 @@
+https://cyberdefense-ci.accenture.com
+https://cyberdefense-ci.accenture.com/manifest.webmanifest
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js
+https://cyberdefense-ci.accenture.com/
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/runtime.e5a09490629d0385.js
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/main.939db75399d5f18c.js
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/polyfills.163bea52a7300d40.js
+https://cyberdefense-ci.accenture.com/assets/favicon/site.webmanifest
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/vendor.6ff84303197a81a5.js
+
+https://cyberdefense-ci.accenture.com/users/menu/client/
+https://cyberdefense-ci.accenture.com/users/session
+https://cyberdefense-ci.accenture.com/auth/otp
+https://cyberdefense-ci.accenture.com/auth/update/changeFirtsTime
+https://cyberdefense-ci.accenture.com/auth/update/hasToChange
+https://cyberdefense-ci.accenture.com/ctls/marcas/get/
+https://cyberdefense-ci.accenture.com/users/list/client/
+https://cyberdefense-ci.accenture.com/users/update_user
+https://cyberdefense-ci.accenture.com/multipart/form-data
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/version-sw.js
+https://cyberdefense-ci.accenture.com/auth/multi-factor-authentication
+https://cyberdefense-ci.accenture.com/application/x-www-form-urlencoded
+https://cyberdefense-ci.accenture.com/users/admin/update_pass
+https://cyberdefense-ci.accenture.com/users/admin/add
+https://cyberdefense-ci.accenture.com/auth/user-login
+https://cyberdefense-ci.accenture.com/root
+https://cyberdefense-ci.accenture.com/users/forclient/
+https://cyberdefense-ci.accenture.com/ctls/marcas/clients/
+https://cyberdefense-ci.accenture.com/blocked/misp
+https://cyberdefense-ci.accenture.com/documents/alert/uploadimgprueba
+https://cyberdefense-ci.accenture.com/ctls/marcas/sectors
+https://cyberdefense-ci.accenture.com/users/admin/update_user
+https://cyberdefense-ci.accenture.com/auth/verify
+https://cyberdefense-ci.accenture.com/ctls/clients/add
+https://cyberdefense-ci.accenture.com/users/sso/update_pass
+https://cyberdefense-ci.accenture.com/addon/jira
+https://cyberdefense-ci.accenture.com/users/list/client/all/
+https://cyberdefense-ci.accenture.com/ctls/clients/monitoring/exposed_credentials
+https://cyberdefense-ci.accenture.com/ctls/marcas/delete/
+https://cyberdefense-ci.accenture.com/users/forclient/root
+https://cyberdefense-ci.accenture.com/users/add/root
+https://cyberdefense-ci.accenture.com/users/admin/update_pass/root
+https://cyberdefense-ci.accenture.com/users/update_user/root
+https://cyberdefense-ci.accenture.com/weeks/client/root
+https://cyberdefense-ci.accenture.com/users/add_brand
+https://cyberdefense-ci.accenture.com/users/cssVar/update_pass
+https://cyberdefense-ci.accenture.com/uploadimg/
+https://cyberdefense-ci.accenture.com/assets/i18n/
+https://cyberdefense-ci.accenture.com/auth/login
+https://cyberdefense-ci.accenture.com/auth/ssologin
+https://cyberdefense-ci.accenture.com/users/list/client/root
+https://cyberdefense-ci.accenture.com/users/update_pass
+https://cyberdefense-ci.accenture.com/users/operator/add
+https://cyberdefense-ci.accenture.com/api/
+https://cyberdefense-ci.accenture.com/verifyOTP
+https://cyberdefense-ci.accenture.com/text/csv
+https://cyberdefense-ci.accenture.com/ctls/marcas/add
+https://cyberdefense-ci.accenture.com/blocked/kymatio
+https://cyberdefense-ci.accenture.com/users/duplicate_email
+https://cyberdefense-ci.accenture.com/ctls/clients/own/
+https://cyberdefense-ci.accenture.com/ctls/clients/points/
+https://cyberdefense-ci.accenture.com/documents/clients/setprofimg/
+https://cyberdefense-ci.accenture.com/auth/renew/token
+https://cyberdefense-ci.accenture.com/documents/clients/setdocimg/
+https://cyberdefense-ci.accenture.com/home
+https://cyberdefense-ci.accenture.com/application/xml
+https://cyberdefense-ci.accenture.com/auth/authorizationOTP
+https://cyberdefense-ci.accenture.com/ctls/marcas/sectors/
+https://cyberdefense-ci.accenture.com/ctls/clients/all
+https://cyberdefense-ci.accenture.com/client/root
+https://cyberdefense-ci.accenture.com/text/html
+https://cyberdefense-ci.accenture.com/auth/countries
+https://cyberdefense-ci.accenture.com/application/json
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/mixed-sw.js
+https://cyberdefense-ci.accenture.com/ctls/clients/catalog/states
+https://cyberdefense-ci.accenture.com/users/menu/all
+https://cyberdefense-ci.accenture.com/auth/verify/email
+https://cyberdefense-ci.accenture.com/deleteimg/
+https://cyberdefense-ci.accenture.com/weeks/all
+https://cyberdefense-ci.accenture.com/reset
+https://cyberdefense-ci.accenture.com/control/multi_factor_auth
+https://cyberdefense-ci.accenture.com/users/update_email
+https://cyberdefense-ci.accenture.com/users/all
+https://cyberdefense-ci.accenture.com/blocked/digitalshadows
+https://cyberdefense-ci.accenture.com/ctls/marcas/update
+https://cyberdefense-ci.accenture.com/ctls/clients/
+https://cyberdefense-ci.accenture.com/ctls/clients/all/multi
+https://cyberdefense-ci.accenture.com/text/plain
+https://cyberdefense-ci.accenture.com/users/recovery/pass
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/ngsw-worker.js
+[url] - [code-200] - https://cyberdefense-ci.accenture.com/firebase-messaging-sw.js

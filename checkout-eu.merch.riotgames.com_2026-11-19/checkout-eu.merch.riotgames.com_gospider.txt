@@ -1,0 +1,89 @@
+https://checkout-eu.merch.riotgames.com/
+https://checkout-eu.merch.riotgames.com/products/account
+https://checkout-eu.merch.riotgames.com/products/orders
+https://checkout-eu.merch.riotgames.com/products/checkout
+https://checkout-eu.merch.riotgames.com/*/products/account
+https://checkout-eu.merch.riotgames.com/*/products/orders
+https://checkout-eu.merch.riotgames.com/*/products/checkout
+https://checkout-eu.merch.riotgames.com/collections/account
+https://checkout-eu.merch.riotgames.com/collections/orders
+https://checkout-eu.merch.riotgames.com/collections/checkout
+https://checkout-eu.merch.riotgames.com/*/collections/account
+https://checkout-eu.merch.riotgames.com/*/collections/orders
+https://checkout-eu.merch.riotgames.com/*/collections/checkout
+https://checkout-eu.merch.riotgames.com
+https://checkout-eu.merch.riotgames.com/pages/checkout
+https://checkout-eu.merch.riotgames.com/*/pages/checkout
+https://checkout-eu.merch.riotgames.com/blogs/*account
+https://checkout-eu.merch.riotgames.com/blogs/*orders
+https://checkout-eu.merch.riotgames.com/blogs/*checkout
+https://checkout-eu.merch.riotgames.com/*/blogs/*account
+https://checkout-eu.merch.riotgames.com/*/blogs/*orders
+https://checkout-eu.merch.riotgames.com/*/blogs/*checkout
+https://checkout-eu.merch.riotgames.com/admin
+https://checkout-eu.merch.riotgames.com/cart/
+https://checkout-eu.merch.riotgames.com/*/cart/
+https://checkout-eu.merch.riotgames.com/checkout
+https://checkout-eu.merch.riotgames.com/*/checkout
+https://checkout-eu.merch.riotgames.com/checkouts/
+https://checkout-eu.merch.riotgames.com/*/checkouts/
+https://checkout-eu.merch.riotgames.com/orders
+https://checkout-eu.merch.riotgames.com/*/orders
+https://checkout-eu.merch.riotgames.com/account/login
+https://checkout-eu.merch.riotgames.com/*/account/login
+https://checkout-eu.merch.riotgames.com/account
+https://checkout-eu.merch.riotgames.com/*/account
+https://checkout-eu.merch.riotgames.com/6756728914
+https://checkout-eu.merch.riotgames.com/cdn/wpm/*.js
+https://checkout-eu.merch.riotgames.com/services
+https://checkout-eu.merch.riotgames.com/sf_*
+https://checkout-eu.merch.riotgames.com/.well-known/shopify/monorail
+https://checkout-eu.merch.riotgames.com/cart.js
+https://checkout-eu.merch.riotgames.com/*/cart.js
+https://checkout-eu.merch.riotgames.com/recommendations/products
+https://checkout-eu.merch.riotgames.com/*/recommendations/products
+https://checkout-eu.merch.riotgames.com/collections/*sort_by*
+https://checkout-eu.merch.riotgames.com/*/collections/*sort_by*
+https://checkout-eu.merch.riotgames.com/collections/*+*
+https://checkout-eu.merch.riotgames.com/collections/*%2B*
+https://checkout-eu.merch.riotgames.com/collections/*%2b*
+https://checkout-eu.merch.riotgames.com/*/collections/*+*
+https://checkout-eu.merch.riotgames.com/*/collections/*%2B*
+https://checkout-eu.merch.riotgames.com/*/collections/*%2b*
+https://checkout-eu.merch.riotgames.com/collections/*filter*&*filter*
+https://checkout-eu.merch.riotgames.com/*/collections/*filter*&*filter*
+https://checkout-eu.merch.riotgames.com/blogs/*+*
+https://checkout-eu.merch.riotgames.com/blogs/*%2B*
+https://checkout-eu.merch.riotgames.com/blogs/*%2b*
+https://checkout-eu.merch.riotgames.com/*/blogs/*+*
+https://checkout-eu.merch.riotgames.com/*/blogs/*%2B*
+https://checkout-eu.merch.riotgames.com/*/blogs/*%2b*
+https://checkout-eu.merch.riotgames.com/*?*ls=*&ls=*
+https://checkout-eu.merch.riotgames.com/*?*ls%3*ls%3*
+https://checkout-eu.merch.riotgames.com/*?*oseid=*
+https://checkout-eu.merch.riotgames.com/*?*preview_theme_id=*
+https://checkout-eu.merch.riotgames.com/*?*preview_script_id=*
+https://checkout-eu.merch.riotgames.com/products/
+https://checkout-eu.merch.riotgames.com/*/products/
+https://checkout-eu.merch.riotgames.com/collections/
+https://checkout-eu.merch.riotgames.com/*/collections/
+https://checkout-eu.merch.riotgames.com/pages/
+https://checkout-eu.merch.riotgames.com/*/pages/
+https://checkout-eu.merch.riotgames.com/blogs/
+https://checkout-eu.merch.riotgames.com/*/blogs/
+https://checkout-eu.merch.riotgames.com/tr/cart
+https://checkout-eu.merch.riotgames.com/es/cart
+https://checkout-eu.merch.riotgames.com/.well-known/ucp
+[url] - [code-200] - https://shop.app/checkouts/internal/preloads.js?locale=en-IE&default_configuration_id=4661084506&shop_id=6756728914
+https://checkout-eu.merch.riotgames.com/pl/cart
+[url] - [code-200] - https://checkout-eu.merch.riotgames.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812
+[url] - [code-200] - https://checkout-eu.merch.riotgames.com/checkouts/internal/preloads.js?locale=en-IE&default_configuration_id=4661084506
+[url] - [code-200] - https://checkout-eu.merch.riotgames.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js
+https://checkout-eu.merch.riotgames.com/fr/cart
+[url] - [code-200] - https://checkout-eu.merch.riotgames.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js
+https://checkout-eu.merch.riotgames.com/cart
+[url] - [code-200] - https://cdn.shopify.com/storefront/standard-actions.js
+[url] - [code-200] - https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js
+https://checkout-eu.merch.riotgames.com/de/cart
+https://checkout-eu.merch.riotgames.com/it/cart

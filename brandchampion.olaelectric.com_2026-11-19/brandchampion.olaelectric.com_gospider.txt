@@ -1,0 +1,126 @@
+https://brandchampion.olaelectric.com
+[url] - [code-200] - https://www.google.com/recaptcha/api.js?render=6LeEeBwoAAAAAA_gIDmzAe1adEBYCpGJ1Xh9CFd7
+[url] - [code-200] - https://brandchampion.olaelectric.com/static/js/main.ff391577.chunk.js
+https://brandchampion.olaelectric.com/manifest.json
+[url] - [code-200] - https://brandchampion.olaelectric.com/static/js/2.605894bd.chunk.js
+
+https://brandchampion.olaelectric.com/check-scooter-eligibility
+https://brandchampion.olaelectric.com/transaction-status?status=success
+https://brandchampion.olaelectric.com/transaction-status?status=failure
+https://brandchampion.olaelectric.com/manage-orders
+https://brandchampion.olaelectric.com/api/auth/login
+https://brandchampion.olaelectric.com/booking-list
+https://brandchampion.olaelectric.com/search-exchange
+https://brandchampion.olaelectric.com/api/pos/initiatePayuPayment
+https://brandchampion.olaelectric.com/api/xc/getXcOrders?page=1&status=
+https://brandchampion.olaelectric.com/myReservations
+https://brandchampion.olaelectric.com/api/ride/lists
+https://brandchampion.olaelectric.com/paymentProcess
+https://brandchampion.olaelectric.com/api/ride/completeRide
+https://brandchampion.olaelectric.com/pos-customer-search
+https://brandchampion.olaelectric.com/orderDetail?show=order_detail
+https://brandchampion.olaelectric.com/otp
+https://brandchampion.olaelectric.com/offline-finance-search
+https://brandchampion.olaelectric.com/orderDetail?show=order_detail&orderID=
+https://brandchampion.olaelectric.com/api/loan/initiateOfflinePayment
+https://brandchampion.olaelectric.com/api/loan/getElectricRedirectUrl
+https://brandchampion.olaelectric.com/cloakCustomer
+https://brandchampion.olaelectric.com/api/auth/2fa/send-reset-password-link
+https://brandchampion.olaelectric.com/password
+https://brandchampion.olaelectric.com/api/user/logout
+https://brandchampion.olaelectric.com/api/loan/getFinanceRedirectUrl
+https://brandchampion.olaelectric.com/Debit/Creditcard
+https://brandchampion.olaelectric.com/apply-coupon-search
+https://brandchampion.olaelectric.com/create-order
+https://brandchampion.olaelectric.com/set-cookie
+https://brandchampion.olaelectric.com/api/auth/resend-login-otp
+https://brandchampion.olaelectric.com/account
+https://brandchampion.olaelectric.com/customer-details
+https://brandchampion.olaelectric.com/accessoryStore
+https://brandchampion.olaelectric.com/api/pos/validatePosMachineId
+https://brandchampion.olaelectric.com/api/loan/initiateFinance
+https://brandchampion.olaelectric.com/application/json
+https://brandchampion.olaelectric.com/bike
+https://brandchampion.olaelectric.com/api/pos/getOrderTransactionId
+https://brandchampion.olaelectric.com/api/auth/getCaptchaKey
+https://brandchampion.olaelectric.com/phoneNumber
+https://brandchampion.olaelectric.com/api/auth/2fa/verify-password
+https://brandchampion.olaelectric.com/offline-transaction-status
+https://brandchampion.olaelectric.com/api/ride/startRide
+https://brandchampion.olaelectric.com/api/customer/getUserData
+https://brandchampion.olaelectric.com/api/pos/reconcilePayuPayment
+https://brandchampion.olaelectric.com/api/pos/initiatePayment
+https://brandchampion.olaelectric.com/pos-unique-code
+https://brandchampion.olaelectric.com/selectSavedCards
+https://brandchampion.olaelectric.com/api/user/getUserFromPhone
+https://brandchampion.olaelectric.com/customer-search
+https://brandchampion.olaelectric.com/auto
+https://brandchampion.olaelectric.com/scooter-exchange-data
+https://brandchampion.olaelectric.com/api/xc/getXcOrders?page=
+https://brandchampion.olaelectric.com/policy
+https://brandchampion.olaelectric.com/scooter-exchange-verify
+https://brandchampion.olaelectric.com/scooter-exchange-edit
+https://brandchampion.olaelectric.com/api/auth/verify-login-otp
+https://brandchampion.olaelectric.com/tnc
+https://brandchampion.olaelectric.com/api/exchange/verifyExchange
+https://brandchampion.olaelectric.com/scooter-exchange-online-edit
+https://brandchampion.olaelectric.com/api/exchange/deleteExchangeDetail
+https://brandchampion.olaelectric.com/codeOfflinePayment
+https://brandchampion.olaelectric.com/multipart/form-data
+https://brandchampion.olaelectric.com/api/exchange/getExchangeStaticData
+https://brandchampion.olaelectric.com/api/exchange/get-variant-colors
+https://brandchampion.olaelectric.com/offlinePayment
+https://brandchampion.olaelectric.com/api/exchange/uploadScooter
+https://brandchampion.olaelectric.com/cash-type
+https://brandchampion.olaelectric.com/api/coupon/modifyCoupon?couponId=
+https://brandchampion.olaelectric.com/image/png
+https://brandchampion.olaelectric.com/api/exchange/saveExchange
+https://brandchampion.olaelectric.com/api/offlinePayment/checkUniqueCode
+https://brandchampion.olaelectric.com/api/exchange/get-brand-models
+https://brandchampion.olaelectric.com/apply-coupon
+https://brandchampion.olaelectric.com/api/offlinePayment/postOfflinepaymentDoc
+https://brandchampion.olaelectric.com/api/coupon/getCouponStaticData
+https://brandchampion.olaelectric.com/api/exchange/get-all-brands
+https://brandchampion.olaelectric.com/api/exchange/get-model-variants
+https://brandchampion.olaelectric.com/samples/Auth%20letter%20for%20exchange.pdf
+https://brandchampion.olaelectric.com/samples/Form%2030.pdf
+https://brandchampion.olaelectric.com/offlinePaymentSuccess
+https://brandchampion.olaelectric.com/api/pos/cancelPaymentByBc?offline_payment=true
+https://brandchampion.olaelectric.com/offlinePayment?olaCareEwPayment=true
+https://brandchampion.olaelectric.com/api/offlinePayment/initiatePayment
+https://brandchampion.olaelectric.com/samples/Form%2029.pdf
+https://brandchampion.olaelectric.com/check-scooter-status
+https://brandchampion.olaelectric.com/api/offlinePayment/postOfflinepaymentDetails?customer_uuid=
+https://brandchampion.olaelectric.com/api/offlinePayment/postingOfflinePaymentFile
+https://brandchampion.olaelectric.com/offlinePayment?
+https://brandchampion.olaelectric.com/create-account
+https://brandchampion.olaelectric.com/env_const
+https://brandchampion.olaelectric.com/initiate-loan
+https://brandchampion.olaelectric.com/upload-scooter
+https://brandchampion.olaelectric.com/apply-coupon-search?offinepayment=true
+https://brandchampion.olaelectric.com/cash-type-payments
+https://brandchampion.olaelectric.com/transaction-status
+https://brandchampion.olaelectric.com/text/css
+https://brandchampion.olaelectric.com/text/plain
+https://brandchampion.olaelectric.com/?
+[url] - [code-200] - https://brandchampion.olaelectric.com/hash.js
+https://brandchampion.olaelectric.com/usr/src/app
+https://brandchampion.olaelectric.com/create-ecdh
+[url] - [code-200] - https://brandchampion.olaelectric.com/lib/adapters/xhr.js
+https://brandchampion.olaelectric.com/ecdsa/rsa
+https://brandchampion.olaelectric.com/application/x-www-form-urlencoded
+https://brandchampion.olaelectric.com/clickthrgh.asp?
+[url] - [code-200] - https://brandchampion.olaelectric.com/index.js
+https://brandchampion.olaelectric.com/hth107.com/
+[url] - [code-200] - https://brandchampion.olaelectric.com/dist/axios.min.js
+https://brandchampion.olaelectric.com/browserify-sign
+[url] - [code-200] - https://brandchampion.olaelectric.com/bn.js
+https://brandchampion.olaelectric.com/magazin/
+https://brandchampion.olaelectric.com/index.d.ts
+https://brandchampion.olaelectric.com/axios
+[url] - [code-200] - https://brandchampion.olaelectric.com/recaptcha/api.js?onload=onloadcallback&render=explicit
+https://brandchampion.olaelectric.com/framework/resources/forms/ads.aspx
+https://brandchampion.olaelectric.com/elliptic
+[url] - [code-200] - https://brandchampion.olaelectric.com/lib/adapters/http.js
+[url] - [code-200] - https://brandchampion.olaelectric.com/lib/elliptic.js
+[url] - [code-200] - https://brandchampion.olaelectric.com/dist/axios.js

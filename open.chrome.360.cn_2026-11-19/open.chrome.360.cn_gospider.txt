@@ -1,0 +1,41 @@
+https://open.chrome.360.cn
+[url] - [code-200] - https://open.chrome.360.cn/static/js/qui_ajax.min.js
+https://i.360.cn/reg/?destUrl=https://open.chrome.360.cn
+
+https://open.chrome.360.cn/html/launch.html
+[url] - [code-200] - https://open.chrome.360.cn/static/js/login.js
+https://open.chrome.360.cn/extension_dev/case.html
+https://open.chrome.360.cn/extension_dev/overview.html
+https://i.360.cn/login/?destUrl=https://open.chrome.360.cn
+https://open.chrome.360.cn/extension_dev/upload.html
+[url] - [code-200] - https://s.ssl.qhimg.com/quc/quc7.js
+[url] - [code-200] - https://s.ssl.qhimg.com/static/32ea1a8972889917/monitor_analytic.js
+[url] - [code-200] - https://lib.baomitu.com/jquery/1.12.4/jquery.min.js
+https://open.chrome.360.cn/static/js/multipart/form-data
+[url] - [code-200] - https://lib.baomitu.com/jquery/1.12.4/jquery.js
+https://open.chrome.360.cn/user/getuserinfo?callback=onData
+[url] - [code-200] - https://s.ssl.qhres2.com/static/44e144b8de75b2ea/i360utils.js
+https://open.chrome.360.cn/multipart/form-data
+[url] - [code-200] - https://s.ssl.qhres2.com/static/0614efc0ee109dc2/base/swiper.min.js
+[url] - [code-200] - https://s.ssl.qhres2.com/static/424b021dca68a789/modules/uc_reg_new.js
+[url] - [code-200] - https://s.ssl.qhres2.com/static/5c56f4dd49d35016/modules/uc_login_new.js
+https://open.chrome.360.cn/extension_dev/extension.html
+https://open.chrome.360.cn/extension_dev/content_scripts.html
+[url] - [code-200] - https://s.ssl.qhres2.com/static/0614efc0ee109dc2/base/swiper.js
+https://open.chrome.360.cn/extension_dev/getstarted.html
+https://open.chrome.360.cn/extension_dev/browserAction.html
+[url] - [code-200] - https://open.chrome.360.cn/extension_dev/sidebar.js
+https://open.chrome.360.cn/extension_dev/samples.html
+https://open.chrome.360.cn/extension_dev/360_eula.html
+https://open.chrome.360.cn/extension_dev/tut_debugging.html
+https://open.chrome.360.cn/extension_dev/devguide.html
+https://open.chrome.360.cn/extension_dev/manifest.html
+https://open.chrome.360.cn/
+https://open.chrome.360.cn/html/dev_doc.html
+https://open.chrome.360.cn/extension_dev/360_design_guidelines.html
+http://i.360.cn/login/?destUrl=https://open.chrome.360.cn
+https://open.chrome.360.cn/extension_dev/events.html
+https://open.chrome.360.cn/extension_dev/a11y.html
+http://i.360.cn/reg/?destUrl=https://open.chrome.360.cn
+https://open.chrome.360.cn/extension_dev/packaging.html
+https://open.chrome.360.cn/extension_dev/messaging.html

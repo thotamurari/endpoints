@@ -1,0 +1,7 @@
+https://expertassist.ciostage.accenture.com/robots.txt
+https://expertassist.ciostage.accenture.com/sitemap.xml
+https://expertassist.ciostage.accenture.com/
+https://portal.accenture.com/images/favicon.ico
+[ xml ] https://expertassist.ciostage.accenture.com/sitemap.xml matched!
+[ txt ] https://expertassist.ciostage.accenture.com/robots.txt matched!
+[ HTML comment ] <!-- Version: 1.0.1 --> in https://expertassist.ciostage.accenture.com/

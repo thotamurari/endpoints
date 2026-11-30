@@ -1,0 +1,17 @@
+https://administrador.com.ar/usuarios/login
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/startmin.js
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/bootstrap.min.js
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/metisMenu.min.js
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/bootstrap.js
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/jquery.js
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/metisMenu.js
+[url] - [code-200] - https://administrador.com.ar/views/layout/login/js/jquery.min.js
+
+https://administrador.com.ar/views/layout/login/js/text/plain
+https://administrador.com.ar/text/plain
+https://administrador.com.ar/views/layout/login/js/text/xml
+https://administrador.com.ar/application/x-www-form-urlencoded
+https://administrador.com.ar/views/layout/login/js/text/html
+https://administrador.com.ar/text/html
+https://administrador.com.ar/text/xml
+https://administrador.com.ar/views/layout/login/js/application/x-www-form-urlencoded

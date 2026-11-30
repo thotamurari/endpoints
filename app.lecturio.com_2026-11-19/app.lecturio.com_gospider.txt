@@ -1,0 +1,33 @@
+https://app.lecturio.com/$
+https://app.lecturio.com/*/login
+https://app.lecturio.com/*/auth/registration-flow/form
+https://app.lecturio.com/
+https://app.lecturio.com
+[url] - [code-200] - https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js
+https://app.lecturio.com/en/auth/password/forgotten
+https://app.lecturio.com/es/login
+[url] - [code-200] - https://app.lecturio.com/app/core.js
+[url] - [code-200] - https://app.lecturio.com/js/jquery/jquery-migrate-3.5.2.min.js
+[url] - [code-200] - https://app.lecturio.com/js/jquery/jquery-3.7.1.min.js
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=254
+
+https://app.lecturio.com/en/auth/registration-flow/form
+https://app.lecturio.com/change/language/en
+https://app.lecturio.com/en/login
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=152
+https://app.lecturio.com/change/language/en?ut=&t=&rp=auth_registration_flow
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=827
+[url] - [code-200] - https://d24tigbl4jyjl7.cloudfront.net/widgets/countdown-2.0.1/jquery.plugin.min.js
+[url] - [code-200] - https://www.google.com/recaptcha/api.js
+[url] - [code-200] - https://d24tigbl4jyjl7.cloudfront.net/widgets/countdown-2.0.1/jquery.countdown.min.js
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=274
+https://app.lecturio.com/es/auth/password/forgotten
+https://app.lecturio.com/es/auth/registration-flow/form
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=480
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=5
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=173
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=652
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=761
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=753
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=384
+[url] - [code-200] - https://app.lecturio.com/app/bundle.free_trial.js?r=626

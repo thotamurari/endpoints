@@ -1,0 +1,17 @@
+https://dealer.com.ar/auth/facebook/redirect
+https://dealer.com.ar/auth/google/redirect
+https://dealer.com.ar
+https://www.facebook.com/login.php?skip_api_login=1&api_key=1320755308591283&kid_directed_site=0&app_id=1320755308591283&signed_next=1&next=https%3A%2F%2Fwww.facebook.com%2Fv23.0%2Fdialog%2Foauth%3Fclient_id%3D1320755308591283%26redirect_uri%3Dhttps%253A%252F%252Fservices.sitiosimple.com%252Fapi%252Fv1%252Fexternal%252Fautorization%252Ffacebook%252Fcallback%26scope%3Demail%26response_type%3Dcode%26state%3Dhttps%253A%252F%252Fdealer.com.ar%26ret%3Dlogin%26fbapp_pres%3D0%26logger_id%3D33801030-e35c-484e-a431-f9dd174280a5%26tp%3Dunspecified&cancel_url=https%3A%2F%2Fservices.sitiosimple.com%2Fapi%2Fv1%2Fexternal%2Fautorization%2Ffacebook%2Fcallback%3Ferror%3Daccess_denied%26error_code%3D200%26error_description%3DPermissions%2Berror%26error_reason%3Duser_denied%26state%3Dhttps%253A%252F%252Fdealer.com.ar%23_%3D_&display=page&locale=en_US&pl_dbl=0&is_business_login=0
+https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1625552353%3A1795076260091330&client_id=76716672093-3fjkddh8vt3nv1rlbvk64ie6tch5vb8c.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fservices.sitiosimple.com%2Fapi%2Fv1%2Fexternal%2Fautorization%2Fgoogle%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=https%3A%2F%2Fdealer.com.ar&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOruqCJOZmFIvA7h3HO1IW8QOTp-ENQr_ygqP_4uevCKRE9XNulIWA_VmJOBu46CfOaHcw1KFAOkq9vtgWqF15vvb65IyzY2qr0ysrPo5TqdnFca-D3nT8CDtNn3RrKndMwZe6qOa0W217bHILq-Q_jP5jzzfIx3Xv4bGoXFv8dK05jZKbq8HbNf4UxWQnpoAuDrtExqFJHNWHeUsu1Uvlp-MtXx0b5hIR__V2BaWCW4Upkqh6l93qhE-Y7jPeyZJnUKnDaN2XWlQeEv5b7cMZQjhZdDaDcTfXDqLZuWPnvA6Kyys2ICpU3wkGZe1O5LgUlaVcZVISYLPL1KLP2GOrUOPyDl6zlTLv-OTmbxw1q0GhZbilIf7VAaqt6Q3v_CSoLb63OgLnq1tYSQxbLf7uy4xsrHUTycnj5vwcHfOf-nanjnx3cpM_lSrWwpEaxxHawSut-EWWZOjsuTn1TKoMVB-xlYrA1evYV7RUsbgIWdnnbhQI%26flowName%3DGeneralOAuthFlow%26as%3DS-1625552353%253A1795076260091330%26client_id%3D76716672093-3fjkddh8vt3nv1rlbvk64ie6tch5vb8c.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fservices.sitiosimple.com&rart=ANgoxcdjEzh1uIqUzF5WRTQsRADCw8wyCrXL51bBdME8adkjGfIe9Uqeuirt9bdIbqt_uMj7BpKD_QhvBEvvnFb9suA8I9OP4y34rf34DVWuXInMIK7UOyg
+[url] - [code-200] - https://ss-static-001c.esmsv.com/js/contact.js
+[url] - [code-200] - https://www.google.com/recaptcha/enterprise.js?render=6LcnWJ8eAAAAACjtSSt7Qt7tjWdsF6hFVklWHTBV
+[url] - [code-200] - https://ss-static-001c.esmsv.com/js/content_maps.js
+[url] - [code-200] - https://ss-static-001c.esmsv.com/js/app_footer.js
+[url] - [code-200] - https://ss-static-001c.esmsv.com/js/i18n.js
+[url] - [code-200] - https://ss-static-001c.esmsv.com/js/bootstrap.bundle.min.js
+https://dealer.com.ar/catalogo
+[url] - [code-200] - https://dealer.com.ar/js/show_toast.js
+https://dealer.com.ar/
+[url] - [code-200] - https://dealer.com.ar/vendor/livewire/livewire.min.js?id=61e33937
+[url] - [code-200] - https://dealer.com.ar/vendor/livewire/livewire.js?id=61e33937
+

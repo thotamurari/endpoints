@@ -1,0 +1,24 @@
+https://academy.cbs.nl/login/index.php
+[url] - [code-200] - https://academy.cbs.nl/lib/javascript.php/1792749397/theme/remui/js/edw_aw.js
+[url] - [code-200] - https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?delayStartupUntil=configured
+[url] - [code-200] - https://academy.cbs.nl/lib/javascript.php/1792749397/lib/requirejs/require.min.js
+[url] - [code-200] - https://academy.cbs.nl/lib/javascript.php/1792749397/lib/javascript-static.js
+[url] - [code-200] - https://academy.cbs.nl/lib/javascript.php/1792749397/lib/requirejs/require.js
+https://academy.cbs.nl/course/format/onetopic/styles.php
+https://academy.cbs.nl/admin/tool/policy/viewall.php?returnurl=https%3A%2F%2Facademy.cbs.nl%2Flogin%2Findex.php
+https://academy.cbs.nl/login/forgot_password.php
+[url] - [code-200] - https://academy.cbs.nl/lib/javascript.php/1792749397/lib/polyfills/polyfill.js
+https://academy.cbs.nl/admin/tool/policy/view.php?versionid=2&returnurl=https%3A%2F%2Facademy.cbs.nl%2Flogin%2Findex.php
+https://academy.cbs.nl/login/index.php?lang=en
+https://academy.cbs.nl/theme/styles.php/remui/1792749397_1792749640/all
+https://academy.cbs.nl/admin/tool/dataprivacy/summary.php
+
+https://academy.cbs.nl/auth/saml2/login.php?wants&idp=c1cb818a9bb122ecf866a00955a29c2a&passive=off
+https://academy.cbs.nl/admin/tool/policy/view.php?versionid=2&returnurl=https%3A%2F%2Facademy.cbs.nl%2Fadmin%2Ftool%2Fpolicy%2Fviewall.php
+https://academy.cbs.nl/admin/tool/policy/viewall.php?returnurl=https%3A%2F%2Facademy.cbs.nl%2Flogin%2Fforgot_password.php
+https://academy.cbs.nl/admin/tool/policy/view.php?versionid=2&returnurl=https%3A%2F%2Facademy.cbs.nl%2Flogin%2Fforgot_password.php
+https://academy.cbs.nl/login/index.php?lang=nl
+https://academy.cbs.nl/admin/tool/policy/viewall.php?returnurl=https%3A%2F%2Facademy.cbs.nl%2Fadmin%2Ftool%2Fdataprivacy%2Fsummary.php
+https://academy.cbs.nl/admin/tool/policy/view.php?versionid=2&returnurl=https%3A%2F%2Facademy.cbs.nl%2Fadmin%2Ftool%2Fdataprivacy%2Fsummary.php
+https://academy.cbs.nl/auth/saml2/login.php?wants=https%3A%2F%2Facademy.cbs.nl%2Fadmin%2Ftool%2Fdataprivacy%2Fsummary.php&idp=c1cb818a9bb122ecf866a00955a29c2a&passive=off
+https://academy.cbs.nl/admin/tool/dataprivacy/summary.php?lang=en

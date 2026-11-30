@@ -1,0 +1,46 @@
+https://beta.fastmail.com/$
+https://beta.fastmail.com/login/$
+https://beta.fastmail.com/signup/$
+https://beta.fastmail.com/recover/$
+https://beta.fastmail.com/sievetester/$
+https://beta.fastmail.com/
+https://app.beta.fastmail.com/
+https://app.beta.fastmail.com/signup/$
+https://app.beta.fastmail.com/recover/$
+https://app.beta.fastmail.com/login/$
+https://app.beta.fastmail.com/static/jmapui/423ffd438a-d0d23c390ef88952/app.webmanifest
+[url] - [code-200] - https://app.beta.fastmail.com/static/jmapui/423ffd438a-d0d23c390ef88952/bootstrap/bootstrap.js
+
+[url] - [code-200] - https://app.beta.fastmail.com/locale/cs.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/fr.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/da.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/de.js
+https://app.beta.fastmail.com/static/jmapui
+[url] - [code-200] - https://app.beta.fastmail.com/locale/en-gb.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/en.js
+[url] - [code-200] - https://app.beta.fastmail.com/settings/vacation/settings-vacation.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/zh-tw.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/es.js
+https://beta.fastmail.com/static/jmapui
+[url] - [code-200] - https://app.beta.fastmail.com/modals/sudo/sudo.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/fi.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/tr.js
+[url] - [code-200] - https://app.beta.fastmail.com/shell/newMailNotifications.js
+[url] - [code-200] - https://app.beta.fastmail.com/mail/contextualsidebar/people/contextualsenders.js
+[url] - [code-200] - https://app.beta.fastmail.com/locale/nb.js
+[url] - [code-200] - https://app.beta.fastmail.com/modals/dogfood/dogfood.js
+[url] - [code-200] - https://app.beta.fastmail.com/emojidata/pt.json
+[url] - [code-200] - https://app.beta.fastmail.com/emojidata/zh-hant.json
+[url] - [code-200] - https://app.beta.fastmail.com/emojidata/tr.json
+[url] - [code-200] - https://app.beta.fastmail.com/settings/users/settings-users.js
+[url] - [code-200] - https://app.beta.fastmail.com/signup/signup.js
+[url] - [code-200] - https://app.beta.fastmail.com/settings/calendarGroups/settings-calendarGroups.js
+[url] - [code-200] - https://app.beta.fastmail.com/settings/aliases/settings-aliases.js
+[url] - [code-200] - https://app.beta.fastmail.com/settings/preferences/settings-preferences.js
+[url] - [code-200] - https://app.beta.fastmail.com/modals/apphelp/apphelp.js
+[url] - [code-200] - https://app.beta.fastmail.com/settings/signatures/settings-signatures.js
+[url] - [code-200] - https://app.beta.fastmail.com/modals/beta/beta.js
+[url] - [code-200] - https://app.beta.fastmail.com/calendar/eventimport/eventimport.js
+[url] - [code-200] - https://app.beta.fastmail.com/modals/recoveryreview/recoveryreview.js
+[url] - [code-200] - https://app.beta.fastmail.com/oauth/oauth.js
+[url] - [code-200] - https://app.beta.fastmail.com/files/websites/files-websites.js

@@ -1,0 +1,14 @@
+https://account.sendcloud.com/login/
+https://account.sendcloud.com/signup/
+https://account.sendcloud.com/logout/
+https://account.sendcloud.com/dashboard/
+https://account.sendcloud.com/settings/
+https://account.sendcloud.com/api/
+https://account.sendcloud.com/internal/
+https://account.sendcloud.com/account/delete/
+https://account.sendcloud.com/2fa/
+https://account.sendcloud.com/account-notice/
+https://account.sendcloud.com
+https://account.sendcloud.com/privacy/
+[url] - [code-200] - https://cdn.sendcloud.com/accounts-static/accounts-service-frontend.min.e4cf8671de60.js
+[url] - [code-200] - https://js-eu1.hs-scripts.com/4114841.js
